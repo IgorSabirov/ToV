@@ -1,0 +1,22 @@
+# Illustrative example: not a new ToV scientific claim.
+example_only: true
+operator_id: OP-example-6plus1
+operators:
+  - name: adjacency-shift
+    symbol: B
+    definition: "S + S† + (g/N)|0><0|"
+    spectral_variable: z
+    characteristic_polynomial: "P_B(z)=det(zI-B)"
+  - name: shifted operator
+    symbol: A
+    definition: "2I-B"
+    spectral_variable: lambda
+    mapping_from_B: "lambda=2-z"
+comparison_rule:
+  invalid: "Compare sorted roots z directly with eigenvalues lambda(A)."
+  valid: "Map every root lambda=2-z, then sort mapped values and compare multiplicities and residuals."
+required_checks:
+  - "State matrix dimension and basis order."
+  - "Check P_B(z_i) on direct eigenvalues of B."
+  - "Check mapped spectrum against direct eigenvalues of A."
+  - "Measure conditioning; do not discard imaginary parts before measuring them."
