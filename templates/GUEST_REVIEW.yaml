@@ -1,0 +1,31 @@
+review_id: REVIEW-YYYYMMDD-guest-shortslug
+reviewer: "name or anonymous"
+review_date: YYYY-MM-DD
+review_scope:
+  questions: [Q-07]
+  records: [CLM-example, OP-example, EXP-example]
+  source_commit: "full commit SHA reviewed"
+findings:
+  - finding_id: FIND-001
+    class: numerical_instability # scientific_error | missing_assumption | numerical_instability | provenance_gap | schema_or_navigation_bug | useful_extension
+    severity: major # blocker | major | minor | suggestion
+    target_record: OP-example
+    location: "path:line or function"
+    statement_under_review: "Exact claim/code behaviour"
+    observed: "What was found"
+    expected: "What should happen"
+    reproduction:
+      command: "exact command"
+      environment: "runtime and dependency versions"
+      inputs: ["paths and SHA-256"]
+      seed: null
+      output_excerpt: "minimal output"
+    reasoning: "Derivation and assumptions"
+    proposed_change: "Specific correction"
+    scientific_consequence: "Effect on interpretation"
+    confidence: high # high | medium | low
+    evidence: [SRC-example, RUN-example]
+summary:
+  confirmed_strengths: []
+  unresolved_questions: []
+  recommendation: accept_with_changes # accept | accept_with_changes | major_revision | reject_scope
