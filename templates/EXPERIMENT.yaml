@@ -1,0 +1,31 @@
+experiment_id: EXP-domain-shortslug
+version: 1
+question_ids: [Q-07]
+claim_ids: [CLM-example]
+operator_ids: [OP-example]
+preparation_ids: [PRP-example]
+purpose: "Which hypotheses does this experiment distinguish?"
+hypotheses:
+  H0: "Control model"
+  H1: "Alternative model"
+observable: "Exact quantity"
+protocol:
+  steps: []
+  controls: []
+  falsification_criterion: "Predeclared criterion"
+inputs:
+  config: config.yaml
+  data: []
+  source_revisions: []
+execution:
+  command: "Exact command"
+  environment: "Runtime/dependencies"
+  seeds: []
+  resource_budget: "Time/memory"
+expected_outputs: []
+known_failure_modes: ["Degeneracy", "threshold", "conditioning", "phase", "truncation"]
+acceptance:
+  numerical_tolerances: {}
+  required_diagnostics: []
+  independent_check: "Different method or implementation"
+limitations: []
