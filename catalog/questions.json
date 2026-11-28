@@ -1,0 +1,73 @@
+{
+  "programme": "ToV",
+  "mode": "cluster_research",
+  "scales": [
+    "massless",
+    "massive",
+    "composite_massive"
+  ],
+  "questions": [
+    {
+      "id": "Q-01",
+      "title": "Dynamic gauge fields, confinement and node thermodynamics",
+      "file": "science/questions/Q-01.md",
+      "status": "active"
+    },
+    {
+      "id": "Q-02",
+      "title": "Gauge covariance of transport and Wilson loops",
+      "file": "science/questions/Q-02.md",
+      "status": "active"
+    },
+    {
+      "id": "Q-03",
+      "title": "Continuum expansion and scaling",
+      "file": "science/questions/Q-03.md",
+      "status": "active"
+    },
+    {
+      "id": "Q-04",
+      "title": "Physical effects versus fixed-background artefacts",
+      "file": "science/questions/Q-04.md",
+      "status": "active"
+    },
+    {
+      "id": "Q-05",
+      "title": "Zero modes, index, chirality and topological protection",
+      "file": "science/questions/Q-05.md",
+      "status": "active"
+    },
+    {
+      "id": "Q-06",
+      "title": "Fermionization",
+      "file": "science/questions/Q-06.md",
+      "status": "active"
+    },
+    {
+      "id": "Q-07",
+      "title": "Spectra and determinant formulae",
+      "file": "science/questions/Q-07.md",
+      "status": "active"
+    },
+    {
+      "id": "Q-08",
+      "title": "Solitons, electron fractionalization and Lieb's theorem",
+      "file": "science/questions/Q-08.md",
+      "status": "active"
+    },
+    {
+      "id": "Q-09",
+      "title": "Mass preconditioning and centre-vortex dynamics",
+      "file": "science/questions/Q-09.md",
+      "status": "active"
+    },
+    {
+      "id": "Q-10",
+      "title": "Gravity and dynamical geometry",
+      "file": "science/questions/Q-10_gravity_proposal.md",
+      "status": "proposed",
+      "ratification_required": true
+    }
+  ],
+  "note": "Question briefs define programme scope, not completion."
+}
