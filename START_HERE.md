@@ -1,20 +1,26 @@
 # START HERE — ToV
 
-ToV is a research corpus, not a single unified physical theory. It compares mathematical and physical constructions while preserving their assumptions and limits.
+ToV is a cluster research programme, not a single unified physical theory and not a sequence in which one question must be completed before all others can proceed.
 
-## Read in order
-1. `README.md` — purpose and evidence rules.
-2. `ARCHITECTURE.md` — canonical data model.
-3. `GUEST_GUIDE.md` — independent inspection protocol.
-4. `science/questions/` — select the question.
-5. `catalog/` — follow stable IDs to claims, operators and preparations.
-6. `experiments/` and `results/` — inspect protocol and execution evidence.
+## First route
+1. Read [README.md](README.md).
+2. Read [PROGRAMME_MAP.md](PROGRAMME_MAP.md): ten-question map, three scales, theory clusters, interface matrix and parallel work packages.
+3. Read [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md): two-stage implementation.
+4. Read [ARCHITECTURE.md](ARCHITECTURE.md) and [GUEST_GUIDE.md](GUEST_GUIDE.md).
+5. Select any question in [science/questions/](science/questions/README.md).
+6. Follow linked preparation, operator, claim, experiment, run and source records.
+
+## Whole-programme rule
+Review the cluster before deep-diving into a single branch. Identify interfaces to other questions and parallel work packages. A local result must not be generalized to another theory family without a named mapping and test.
 
 ## Three scales
-Controlled values: `massless`, `massive`, `composite_massive`. Every preparation-to-scale edge requires a typed role and physical justification. A method used at a scale does not make its donor system a physical carrier at that scale.
+Controlled values: `massless`, `massive`, `composite_massive`. Each preparation-to-scale edge needs a typed role and physical justification. A method used at a scale does not make its donor system a physical carrier there.
+
+## Q-10 gravity
+Gravity is present in the macro as a full proposal, but remains `proposed` pending owner ratification. Its LQG, spin-foam, IsingCauset, CDT, semiclassical, GW and BH1 strands are not presumed equivalent.
 
 ## Before making a scientific statement
-Identify the exact operator, state space, boundary conditions, units, spectral variable and multiplicities. Read primary evidence. Check execution provenance. State scope and non-conclusions.
+Identify exact operator, state space, boundary conditions, units, spectral variable and multiplicities. Read primary evidence. Check execution provenance. State scope and non-conclusions.
 
-## Scope warning
-The first nine questions form the initial programme. Gravity is proposed as Q10 and is not ratified yet. Pilot claim/operator catalogues are selective, not exhaustive. Missing from a short context packet does not mean absent from the repository.
+## Completeness warning
+Question briefs define scope, not completion. The preparation and claim catalogues are migrated in Stage II. A record missing from a bounded AI context packet may have been omitted by truncation; inspect the canonical index and follow continuation links.
