@@ -1,0 +1,17 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"ToV Immutable Run Manifest","type":"object",
+ "required":["run_id","experiment_id","experiment_version","status","source","inputs","environment","execution","outputs","conclusion"],
+ "properties":{
+  "run_id":{"type":"string","pattern":"^RUN-[A-Za-z0-9-]+$"},
+  "experiment_id":{"type":"string","pattern":"^EXP-[a-z0-9][a-z0-9-]*$"},
+  "experiment_version":{"type":"integer","minimum":1},
+  "status":{"enum":["not_run","prepared","running","passed","failed","blocked","not_applicable"]},
+  "source":{"type":"object","required":["repository","commit","dirty_worktree","code_files"],"properties":{"repository":{"type":"string"},"commit":{"type":"string","pattern":"^[0-9a-f]{40,64}$"},"dirty_worktree":{"type":"boolean"},"code_files":{"type":"array","items":{"type":"object","required":["path","sha256"],"properties":{"path":{"type":"string"},"sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"}}}}},"additionalProperties":true},
+  "inputs":{"type":"object","required":["config_sha256","data"],"properties":{"config_sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"},"data":{"type":"array","items":{"type":"object","required":["path","sha256"],"properties":{"path":{"type":"string"},"sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"}}}}},"additionalProperties":true},
+  "environment":{"type":"object","required":["os","python","dependencies"],"properties":{"os":{"type":"string"},"python":{"type":"string"},"dependencies":{"type":"object"}}},
+  "execution":{"type":"object","required":["command","seeds","exit_code"],"properties":{"command":{"type":"string"},"seeds":{"type":"array"},"exit_code":{"type":["integer","null"]}}},
+  "outputs":{"type":"array","items":{"type":"object","required":["path","sha256"],"properties":{"path":{"type":"string"},"sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"}}}},
+  "conclusion":{"type":"object","required":["bounded_result","scientific_status_change","non_conclusions","next_test"],"properties":{"bounded_result":{"type":"string"},"scientific_status_change":{"type":"string"},"non_conclusions":{"type":"array","items":{"type":"string"}},"next_test":{"type":"string"}}}
+ },"additionalProperties":false
+}
