@@ -31,7 +31,8 @@
       "six_cycle_phase_ambiguity"
     ],
     "Q-02": [
-      "q02_frame_transport"
+      "q02_frame_transport",
+      "q02_paired_orientation"
     ]
   },
   "residuals": [
@@ -79,6 +80,7 @@
     }
   ],
   "received": {
-    "q02_frame_transport": "RUN-20261130-9d0bedfee5b0"
+    "q02_frame_transport": "RUN-20261130-9d0bedfee5b0",
+    "q02_paired_orientation": "RUN-20261130-58dcfb09dc2d"
   }
 }
