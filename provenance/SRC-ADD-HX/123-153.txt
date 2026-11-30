@@ -1,0 +1,31 @@
+
+A first open-system kinetic law is the single-site heat-bath generator on the \(a_i\) bits:
+
+\[
+(\mathcal L_X f)(a)=\sum_i
+\frac{\Gamma_0}{1+e^{\beta\Delta_iH_X}}
+\big[f(a^{(i)})-f(a)\big].
+\]
+
+It obeys detailed balance for the canonical distribution. Diagonalizing the finite generator for \(L=8\) gives:
+
+| \(\beta J\) | Spectral gap / \(\Gamma_0\) | \(\tau_X\Gamma_0\) |
+|---:|---:|---:|
+| 0.25 | 0.936927 | 1.067319 |
+| 0.50 | 0.878358 | 1.138489 |
+| 1.00 | 0.790029 | 1.265776 |
+| 2.00 | 0.699861 | 1.428855 |
+
+At the BBN comparison point \(h/T_X=0.5,\ J/h=1\), \(\beta J=0.5\), hence
+
+\[
+\tau_X=\frac{1.13849}{\Gamma_0}.
+\]
+
+The condition \(\tau_X\le H^{-1}\) becomes
+
+\[
+\boxed{\Gamma_0/H\ge1.13849.}
+\]
+
+This is a **conditional threshold**, not a measured result: \(\Gamma_0\) is an arbitrary attempt rate in the chosen Glauber completion. This generator is not the deterministic reversible ADD map \(F=QI\). A microscopic coupling to the radiation port bits must replace it before claiming an ADD-derived relaxation time.
