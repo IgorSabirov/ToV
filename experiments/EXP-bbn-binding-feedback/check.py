@@ -42,7 +42,7 @@ def read_inputs():
     return records
 
 
-def integrate(inputs, coupling, tolerance):
+def rate_system(inputs, photon_fraction=1.):
     doc = inputs['doc']
     history = doc['history']
     plasma = inputs['plasma']
@@ -71,7 +71,7 @@ def integrate(inputs, coupling, tolerance):
                 np.array([len(v)==2 for v in lists]), np.array([0.5 if len(v)==2 and v[0]==v[1] else 1 for v in lists]))
     li, lj, lpair, lsym = indices(lhs)
     ri, rj, rpair, rsym = indices(rhs)
-    def evaluate(v, state, diagnostics=False):
+    def evaluate(v, state, coupling, diagnostics=False):
         t = math.exp(v)
         j = min(max(logt.searchsorted(v)-1, 0), len(slopes)-1)
         h0 = slopes[j]/t
@@ -82,15 +82,15 @@ def integrate(inputs, coupling, tolerance):
         rho_b = plasma['rho_b_g_cm3'][0] * dilution
         nb = history['n_b_cm3'][0] * dilution
         w = state[8]
-        b = float(BINDING @ (state[:8]-initial))
+        b = BINDING @ (state[:8]-initial)
         z = -coupling * nb*w*MEV_G/(3*h0*h0/(8*math.pi*G_CGS))
-        heat = coupling*nb*(b-w)*HBARC**3/(math.pi**2*temp0**4/15)
-        root = math.sqrt(1+z)
+        heat = photon_fraction*coupling*nb*(b-w)*HBARC**3/(math.pi**2*temp0**4/15)
+        root = np.sqrt(1+z)
         temp = temp0 * (1+heat)**0.25
         if diagnostics:
             return (z/(root+1), heat, b, w, h0)
         t9 = temp/0.08617333262
-        k = np.searchsorted(grid, t9)-1
+        k = np.searchsorted(grid, np.real(t9))-1
         if not 0 <= k < len(grid)-1:
             raise ValueError('Temperature outside the common nuclear rate table')
         f = table[:,k]+(table[:,k+1]-table[:,k])*((t9-grid[k])/(grid[k+1]-grid[k]))
@@ -99,12 +99,27 @@ def integrate(inputs, coupling, tolerance):
         flux = (f*lsym*np.where(lpair,rho_b,1.)*y[li]*y[lj]
                -rev*rsym*np.where(rpair,rho_b,1.)*y[ri]*y[rj])
         dy = change @ flux
-        weak = (np.interp(temp,plasma['weak_T_MeV'],plasma['n_to_p_s_inv'])*y[0]
-                -np.interp(temp,plasma['weak_T_MeV'],plasma['p_to_n_s_inv'])*y[1])
+        weak_grid = plasma['weak_T_MeV']
+        def weak_rate(values):
+            real_t = np.real(temp)
+            value = np.interp(real_t, weak_grid, values)
+            if not np.iscomplexobj(temp) or not weak_grid[0] < real_t < weak_grid[-1]:
+                return value
+            i = weak_grid.searchsorted(real_t)-1
+            return value + (temp-real_t)*(values[i+1]-values[i])/(weak_grid[i+1]-weak_grid[i])
+        weak = weak_rate(plasma['n_to_p_s_inv'])*y[0] - weak_rate(plasma['p_to_n_s_inv'])*y[1]
         dy[0] -= weak
         dy[1] += weak
         return np.r_[dy*t/root, slopes[j]*(b-w), -t*z/(root*(root+1))]
     v0, v1 = np.log(times[[START,END]])
+    return evaluate, initial, logt, v0, v1
+
+
+def integrate(inputs, coupling, tolerance):
+    field, initial, logt, v0, v1 = rate_system(inputs)
+    def evaluate(v, state, diagnostics=False):
+        return field(v, state, coupling, diagnostics)
+
     state = np.r_[initial, 0., 0.]
     # Restart exactly at the knots of the archived piecewise power-law a(t).
     stops = [*logt[(logt>v0) & (logt<v1)], v1]
