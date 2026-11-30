@@ -5,7 +5,7 @@ from fractions import Fraction
 from itertools import product
 import json
 
-from model import ARCHIVE, R, State, backward, contact, forward, radiation
+from model import ARCHIVE, R, State, absorption_shell, backward, contact, forward, radiation
 
 
 def prepare(word, values=None):
@@ -89,7 +89,7 @@ def main(profile):
     separate = prepare(separate_block*2,[(7,6),(7,-6)])
     partly_accepted = contact(separate)
     old_table = ARCHIVE['shell'](-1)
-    alternative = {**old_table, 3:2, 5:1}
+    alternative = absorption_shell(-1)
     def directions(mask):
         return (int(bool(mask&1))+int(bool(mask&4)),int(bool(mask&2))+int(bool(mask&8)))
     def pure(i,o):

@@ -43,11 +43,18 @@ class State:
         return R['equal'](self.ring, other.ring) and self.carriers == other.carriers
 
 
-def contact(state):
+def absorption_shell(cost):
+    """Change only q=-1. Each admitted merge removes one right-moving quantum."""
+    if cost == -1:
+        return {1:0, 3:2, 5:1, 7:3}
+    return ARCHIVE['shell'](cost)
+
+
+def contact(state, *, shell_for_cost=ARCHIVE['shell']):
     carried = dict(state.carriers)
 
     def step(block, ring, policy):
-        proposal = ARCHIVE['block_step'](block, ring, policy)
+        proposal = ARCHIVE['block_step'](block, ring, policy, shell_for_cost=shell_for_cost)
         before = [node for nodes, active in block for node in nodes]
         if len(proposal) == len(before):
             return proposal
@@ -87,9 +94,9 @@ def transport(state, inverse=False):
     return State(ring, carriers)
 
 
-def forward(state):
-    return transport(contact(state))
+def forward(state, *, shell_for_cost=ARCHIVE['shell']):
+    return transport(contact(state, shell_for_cost=shell_for_cost))
 
 
-def backward(state):
-    return contact(transport(state, inverse=True))
+def backward(state, *, shell_for_cost=ARCHIVE['shell']):
+    return contact(transport(state, inverse=True), shell_for_cost=shell_for_cost)
