@@ -1,0 +1,42 @@
+{
+  "id": "EXP-x27-channel-drain",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-X27-HQ",
+    "IF-C2-U010"
+  ],
+  "sources": [
+    "SRC-X27-SCOPE",
+    "SRC-U010-PLAN"
+  ],
+  "entry": "run_drain.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Байты в FIFO, выход держателя, pending у приёмника, EOF, отдельное подтверждение, приращения маркеров и завершение третьей пары.",
+  "criterion": "192 реальные остановки за прогон. В 72 случаях с копией закрытие, исчерпание FIFO и подтверждение дают 72/72 правильных третьих пар, чтение длины очереди 0/72. Дополнительный конец записи и задержанное подтверждение удерживают возврат.",
+  "argument": "Прекращение старых отправок и подтверждение обработки охватывают хранимую копию, ядро и исполнение уже извлечённой команды до открытия повторной метки.",
+  "limit": "Один старый Linux FIFO, полный учёт владельцев и отложенных эффектов, исправный приёмник, одна копия. Без гарантии конечного времени ожидания.",
+  "next_test": "Проверить сохранность свидетельства закрытия при потере самого приёмника между обработкой пакета и подтверждением.",
+  "code_paths": [
+    "experiments/EXP-x27-channel-drain/old_writer.py",
+    "experiments/EXP-x27-channel-drain/verify_drain.py",
+    "experiments/EXP-x27-generation-wrap/run_wrap.py",
+    "experiments/EXP-x27-generation-wrap/apparatus.py",
+    "experiments/EXP-x27-generation-wrap/verify_wrap.py",
+    "experiments/EXP-x27-second-generation-output/verify_generation.py",
+    "experiments/EXP-x27-addressed-output/run_address.py",
+    "experiments/EXP-x27-addressed-output/instruments.py",
+    "experiments/EXP-x27-addressed-output/verify_address.py",
+    "experiments/EXP-x27-external-pulse/devices.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-x27-channel-drain/PREREG.md",
+    "results/RUN-20261130-f4f68ca2bd42/evidence.jsonl.xz"
+  ]
+}

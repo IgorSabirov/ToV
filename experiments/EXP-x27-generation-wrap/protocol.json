@@ -1,0 +1,39 @@
+{
+  "id": "EXP-x27-generation-wrap",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-X27-HQ",
+    "IF-C2-U010"
+  ],
+  "sources": [
+    "SRC-X27-SCOPE",
+    "SRC-U010-PLAN"
+  ],
+  "entry": "run_wrap.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Исходные места отправок, захват и выпуск копии, вход устройства без служебных данных, поканальные импульсы и стоимость трёх поколений.",
+  "criterion": "1920 реальных остановок на прогон. Для M=2 копия поколения 1 подменяет текущую работу во всех 384 историях и копия поколения 2 подавляется во всех 384. Для M=3 обе группы из 384 проходят строгий критерий.",
+  "argument": "При обороте метки два байтовых пакета совпадают. Измеритель связывает физический импульс с исходной отправкой через место копии, недоступное выходу и исполнителю.",
+  "limit": "Одна копия возраста 1 или 2, сериализованные выдачи, завершённые пары, подтверждённая смена метки и сохранный выход.",
+  "next_test": "Проверить, может ли модель устанавливать срок жизни копий до повторного использования метки.",
+  "code_paths": [
+    "experiments/EXP-x27-generation-wrap/apparatus.py",
+    "experiments/EXP-x27-generation-wrap/verify_wrap.py",
+    "experiments/EXP-x27-second-generation-output/verify_generation.py",
+    "experiments/EXP-x27-addressed-output/run_address.py",
+    "experiments/EXP-x27-addressed-output/instruments.py",
+    "experiments/EXP-x27-addressed-output/verify_address.py",
+    "experiments/EXP-x27-external-pulse/devices.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-x27-generation-wrap/PREREG.md",
+    "results/RUN-20261130-f4f68ca2bd42/evidence.jsonl.xz"
+  ]
+}
