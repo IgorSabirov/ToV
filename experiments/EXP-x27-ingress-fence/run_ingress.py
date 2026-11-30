@@ -52,7 +52,7 @@ def trial(root, spec, gate, meter):
         def decide(proof):
             return request(gate, "coordinator", mode, view, proof)
 
-        assert exchange(plant, ["open", str(root)]) == "ready"
+        assert exchange(plant, ["open", str(root), 2]) == "ready"
         assert exchange(meter, ["open", str(root)]) == "ready"
         for role in order:
             packet = "0" + lines[role]
