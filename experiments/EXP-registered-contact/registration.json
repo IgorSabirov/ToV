@@ -1,0 +1,111 @@
+{
+  "preparation": {
+    "event": "first complete QI of the two (5,5) seams from rest",
+    "word": [
+      1,
+      1,
+      5,
+      6,
+      5,
+      6
+    ],
+    "seams": [
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "carriers": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "before_Rkk": "3/8"
+  },
+  "area_trigger": {
+    "rule": "Fire the named block once at the FIRST outward area signal of the archived receiver. Use only its first area setting; ignore its times, matter preparation and later signals.",
+    "calibration_path": "experiments/EXP-optical-readouts/check.py",
+    "calibration_commit": "9d4a0c8c8c1f74bfc79e70e71ba762dc0db50b2f",
+    "calibration_sha256": "f22243151f116cf5c24fcb463a13b41ad4ef8aad3e4166caaa5652d8082f1dc6",
+    "function": "bundle",
+    "setting": "radii",
+    "index": 0,
+    "sheet": "outgoing sheet from one vertex before a caustic",
+    "generator_on_both_sides": "+x",
+    "screen_basis_on_both_sides": [
+      "y",
+      "z"
+    ],
+    "area_readout": "Jacobi area density per unit initial solid angle, in the common length unit squared",
+    "screen": "round",
+    "vertex_slope": 1,
+    "seam_to_cut": "Both simultaneous named joins fire on the same area signal. All angular tags of this round screen are transported by identity."
+  },
+  "port_register": {
+    "phase": "after Q",
+    "bit_right": 4,
+    "bit_left": 8,
+    "readout": "Count occupied directed ports. Select the full-source branch using only these two counts. Unknown direction keeps both; a conflicting record rejects this pair.",
+    "Rkk_by_direction": {
+      "left": "17/32",
+      "right": "9/32"
+    },
+    "archive": "results/RUN-20261130-ebfd50fe25a2/stdout.txt",
+    "archive_commit": "f26ea72eec3ffc3be74017d041e63a5a65b8a01b",
+    "archive_sha256": "1d59c2e61be1343fb33305e8b66702511a98429e47c69127ed965210800d6830",
+    "model_receipts": [
+      {
+        "id": "A",
+        "archive_key": "old",
+        "post_Q_word": [
+          1,
+          1,
+          11,
+          11
+        ]
+      },
+      {
+        "id": "B",
+        "archive_key": "absorption",
+        "post_Q_word": [
+          1,
+          5,
+          7,
+          3
+        ]
+      }
+    ]
+  },
+  "delay_test": {
+    "receiver_cuts": [
+      "1/5",
+      "9/20",
+      "3/4"
+    ],
+    "chi": "1/8",
+    "W": 0,
+    "h_over_V": "1/16",
+    "eight_pi_G": 1,
+    "impulse_at_switch": false,
+    "observable": "J = tau12 / (tau01 * sqrt(1+2*chi))",
+    "sign": "sign(J_left-J_right) = sign(17/32-9/32) if s < final cut, else 0",
+    "gravity_off": "Both predictions must equal the flat radius-increment ratio.",
+    "comparison": "For a separately acquired record of the same trial compare the predicted J to the reported interval for measured J with uncertainty fixed independently. Outside the interval rejects that branch. A later registration must not change the frozen cut or branch.",
+    "absolute_solver_tolerance": 1e-10
+  },
+  "evidence": {
+    "geometry": "externally triggered model protocol",
+    "directions": "two archived simulator output records",
+    "physical_trial_direction": null,
+    "physical_trial_delay": null
+  }
+}
