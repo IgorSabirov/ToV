@@ -1,0 +1,1706 @@
+{
+  "profile": "fast",
+  "assertions": {
+    "trigger": true,
+    "forecast": true,
+    "transport": true,
+    "write_and_restore": true,
+    "named_outcomes": true,
+    "cut_write": true,
+    "cut_read": true,
+    "late_write": true
+  },
+  "contact_after_Q": 768,
+  "changed_readings": [
+    720,
+    721
+  ],
+  "changed_path_sites": [
+    [
+      2,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "readings_0_at_720": {
+    "refused": 1,
+    "control": 0,
+    "write_off": 0,
+    "first_read_lost": null,
+    "relay_unread": null,
+    "one_lap_later": 0
+  },
+  "runs": {
+    "refused": {
+      "receipts_at_2": [
+        [
+          646,
+          0,
+          "NO"
+        ],
+        [
+          647,
+          1,
+          "NO"
+        ],
+        [
+          670,
+          0,
+          "NO"
+        ],
+        [
+          671,
+          1,
+          "NO"
+        ]
+      ],
+      "origin_grant_13": [],
+      "relay_writes": [
+        {
+          "t": 718,
+          "operation": "relay_no",
+          "sites": [
+            2,
+            3
+          ],
+          "names": [
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "before": [
+            0,
+            1
+          ],
+          "after": [
+            1,
+            0
+          ]
+        },
+        {
+          "t": 742,
+          "operation": "restore_relay",
+          "sites": [
+            2,
+            3
+          ],
+          "names": [
+            [
+              "atom",
+              13
+            ],
+            [
+              "atom",
+              14
+            ]
+          ],
+          "before": [
+            1,
+            0
+          ],
+          "after": [
+            0,
+            1
+          ]
+        }
+      ],
+      "relay_reads_0": [
+        [
+          696,
+          0,
+          0,
+          true,
+          true
+        ],
+        [
+          697,
+          1,
+          1,
+          true,
+          true
+        ],
+        [
+          720,
+          1,
+          0,
+          true,
+          false
+        ],
+        [
+          721,
+          0,
+          1,
+          false,
+          false
+        ],
+        [
+          744,
+          0,
+          0,
+          false,
+          false
+        ],
+        [
+          745,
+          1,
+          1,
+          false,
+          false
+        ]
+      ],
+      "path_after_local_write": [
+        {
+          "t": 718,
+          "sites": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "bits": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "names": [
+            [
+              "atom",
+              23
+            ],
+            [
+              "atom",
+              0
+            ],
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ]
+        },
+        {
+          "t": 719,
+          "sites": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "names": [
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  23
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  0
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  1
+                ]
+              ]
+            ],
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  1
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  2
+                ]
+              ]
+            ],
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  2
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "t": 720,
+          "sites": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "bits": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "names": [
+            [
+              "atom",
+              0
+            ],
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ]
+        }
+      ],
+      "final_local_grants": {
+        "0": false,
+        "2": false,
+        "10": false,
+        "13": false,
+        "15": false
+      },
+      "vertices": 24,
+      "photons": [
+        0,
+        0
+      ],
+      "totals": [
+        28,
+        0
+      ],
+      "residual": 0,
+      "exact_hold": true,
+      "exact_contact": false
+    },
+    "control": {
+      "receipts_at_2": [
+        [
+          646,
+          1,
+          "YES"
+        ],
+        [
+          647,
+          0,
+          "YES"
+        ],
+        [
+          670,
+          1,
+          "YES"
+        ],
+        [
+          671,
+          0,
+          "YES"
+        ]
+      ],
+      "origin_grant_13": [
+        131,
+        155
+      ],
+      "relay_writes": [],
+      "relay_reads_0": [
+        [
+          696,
+          0,
+          0,
+          true,
+          true
+        ],
+        [
+          697,
+          1,
+          1,
+          true,
+          true
+        ],
+        [
+          720,
+          0,
+          0,
+          true,
+          true
+        ],
+        [
+          721,
+          1,
+          1,
+          true,
+          true
+        ],
+        [
+          744,
+          0,
+          0,
+          true,
+          true
+        ],
+        [
+          745,
+          1,
+          1,
+          true,
+          true
+        ]
+      ],
+      "path_after_local_write": [
+        {
+          "t": 718,
+          "sites": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "names": [
+            [
+              "atom",
+              23
+            ],
+            [
+              "atom",
+              0
+            ],
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ]
+        },
+        {
+          "t": 719,
+          "sites": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "names": [
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  23
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  0
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  1
+                ]
+              ]
+            ],
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  1
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  2
+                ]
+              ]
+            ],
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  2
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "t": 720,
+          "sites": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "bits": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "names": [
+            [
+              "atom",
+              0
+            ],
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ]
+        }
+      ],
+      "final_local_grants": {
+        "0": true,
+        "2": true,
+        "10": true,
+        "13": true,
+        "15": true
+      },
+      "vertices": 19,
+      "photons": [
+        1,
+        1
+      ],
+      "totals": [
+        28,
+        0
+      ],
+      "residual": 0,
+      "exact_hold": false,
+      "exact_contact": true
+    },
+    "write_off": {
+      "receipts_at_2": [
+        [
+          646,
+          0,
+          "NO"
+        ],
+        [
+          647,
+          1,
+          "NO"
+        ],
+        [
+          670,
+          0,
+          "NO"
+        ],
+        [
+          671,
+          1,
+          "NO"
+        ]
+      ],
+      "origin_grant_13": [],
+      "relay_writes": [],
+      "relay_reads_0": [
+        [
+          696,
+          0,
+          0,
+          true,
+          true
+        ],
+        [
+          697,
+          1,
+          1,
+          true,
+          true
+        ],
+        [
+          720,
+          0,
+          0,
+          true,
+          true
+        ],
+        [
+          721,
+          1,
+          1,
+          true,
+          true
+        ],
+        [
+          744,
+          0,
+          0,
+          true,
+          true
+        ],
+        [
+          745,
+          1,
+          1,
+          true,
+          true
+        ]
+      ],
+      "path_after_local_write": [
+        {
+          "t": 718,
+          "sites": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "names": [
+            [
+              "atom",
+              23
+            ],
+            [
+              "atom",
+              0
+            ],
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ]
+        },
+        {
+          "t": 719,
+          "sites": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "names": [
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  23
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  0
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  1
+                ]
+              ]
+            ],
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  1
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  2
+                ]
+              ]
+            ],
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  2
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "t": 720,
+          "sites": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "bits": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "names": [
+            [
+              "atom",
+              0
+            ],
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ]
+        }
+      ],
+      "final_local_grants": {
+        "0": true,
+        "2": false,
+        "10": false,
+        "13": false,
+        "15": false
+      },
+      "vertices": 23,
+      "photons": [
+        1,
+        1
+      ],
+      "totals": null,
+      "residual": 1,
+      "exact_hold": false,
+      "exact_contact": false
+    },
+    "first_read_lost": {
+      "receipts_at_2": [
+        [
+          646,
+          0,
+          "NO"
+        ],
+        [
+          647,
+          1,
+          "NO"
+        ],
+        [
+          670,
+          0,
+          "NO"
+        ],
+        [
+          671,
+          1,
+          "NO"
+        ]
+      ],
+      "origin_grant_13": [],
+      "relay_writes": [
+        {
+          "t": 718,
+          "operation": "relay_no",
+          "sites": [
+            2,
+            3
+          ],
+          "names": [
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "before": [
+            0,
+            1
+          ],
+          "after": [
+            1,
+            0
+          ]
+        },
+        {
+          "t": 742,
+          "operation": "restore_relay",
+          "sites": [
+            2,
+            3
+          ],
+          "names": [
+            [
+              "atom",
+              13
+            ],
+            [
+              "atom",
+              14
+            ]
+          ],
+          "before": [
+            1,
+            0
+          ],
+          "after": [
+            0,
+            1
+          ]
+        }
+      ],
+      "relay_reads_0": [
+        [
+          696,
+          0,
+          0,
+          true,
+          true
+        ],
+        [
+          697,
+          1,
+          1,
+          true,
+          true
+        ],
+        [
+          720,
+          null,
+          0,
+          true,
+          true
+        ],
+        [
+          721,
+          0,
+          1,
+          true,
+          false
+        ],
+        [
+          744,
+          0,
+          0,
+          false,
+          false
+        ],
+        [
+          745,
+          1,
+          1,
+          false,
+          false
+        ]
+      ],
+      "path_after_local_write": [
+        {
+          "t": 718,
+          "sites": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "bits": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "names": [
+            [
+              "atom",
+              23
+            ],
+            [
+              "atom",
+              0
+            ],
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ]
+        },
+        {
+          "t": 719,
+          "sites": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "names": [
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  23
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  0
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  1
+                ]
+              ]
+            ],
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  1
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  2
+                ]
+              ]
+            ],
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  2
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "t": 720,
+          "sites": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "bits": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "names": [
+            [
+              "atom",
+              0
+            ],
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ]
+        }
+      ],
+      "final_local_grants": {
+        "0": false,
+        "2": false,
+        "10": false,
+        "13": false,
+        "15": false
+      },
+      "vertices": 24,
+      "photons": [
+        0,
+        0
+      ],
+      "totals": [
+        28,
+        0
+      ],
+      "residual": 0,
+      "exact_hold": true,
+      "exact_contact": false
+    },
+    "relay_unread": {
+      "receipts_at_2": [
+        [
+          646,
+          0,
+          "NO"
+        ],
+        [
+          647,
+          1,
+          "NO"
+        ],
+        [
+          670,
+          0,
+          "NO"
+        ],
+        [
+          671,
+          1,
+          "NO"
+        ]
+      ],
+      "origin_grant_13": [],
+      "relay_writes": [
+        {
+          "t": 718,
+          "operation": "relay_no",
+          "sites": [
+            2,
+            3
+          ],
+          "names": [
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "before": [
+            0,
+            1
+          ],
+          "after": [
+            1,
+            0
+          ]
+        },
+        {
+          "t": 742,
+          "operation": "restore_relay",
+          "sites": [
+            2,
+            3
+          ],
+          "names": [
+            [
+              "atom",
+              13
+            ],
+            [
+              "atom",
+              14
+            ]
+          ],
+          "before": [
+            1,
+            0
+          ],
+          "after": [
+            0,
+            1
+          ]
+        }
+      ],
+      "relay_reads_0": [
+        [
+          696,
+          0,
+          0,
+          true,
+          true
+        ],
+        [
+          697,
+          1,
+          1,
+          true,
+          true
+        ],
+        [
+          720,
+          null,
+          0,
+          true,
+          true
+        ],
+        [
+          721,
+          null,
+          1,
+          true,
+          true
+        ],
+        [
+          744,
+          0,
+          0,
+          true,
+          true
+        ],
+        [
+          745,
+          1,
+          1,
+          true,
+          true
+        ]
+      ],
+      "path_after_local_write": [
+        {
+          "t": 718,
+          "sites": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "bits": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "names": [
+            [
+              "atom",
+              23
+            ],
+            [
+              "atom",
+              0
+            ],
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ]
+        },
+        {
+          "t": 719,
+          "sites": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "names": [
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  23
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  0
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  1
+                ]
+              ]
+            ],
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  1
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  2
+                ]
+              ]
+            ],
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  2
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "t": 720,
+          "sites": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "bits": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "names": [
+            [
+              "atom",
+              0
+            ],
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ]
+        }
+      ],
+      "final_local_grants": {
+        "0": true,
+        "2": false,
+        "10": false,
+        "13": false,
+        "15": false
+      },
+      "vertices": 23,
+      "photons": [
+        1,
+        1
+      ],
+      "totals": null,
+      "residual": 1,
+      "exact_hold": false,
+      "exact_contact": false
+    },
+    "one_lap_later": {
+      "receipts_at_2": [
+        [
+          646,
+          0,
+          "NO"
+        ],
+        [
+          647,
+          1,
+          "NO"
+        ],
+        [
+          670,
+          0,
+          "NO"
+        ],
+        [
+          671,
+          1,
+          "NO"
+        ]
+      ],
+      "origin_grant_13": [],
+      "relay_writes": [
+        {
+          "t": 742,
+          "operation": "relay_no",
+          "sites": [
+            2,
+            3
+          ],
+          "names": [
+            [
+              "atom",
+              13
+            ],
+            [
+              "atom",
+              14
+            ]
+          ],
+          "before": [
+            0,
+            1
+          ],
+          "after": [
+            1,
+            0
+          ]
+        },
+        {
+          "t": 766,
+          "operation": "restore_relay",
+          "sites": [
+            2,
+            3
+          ],
+          "names": [
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "before": [
+            1,
+            0
+          ],
+          "after": [
+            0,
+            1
+          ]
+        }
+      ],
+      "relay_reads_0": [
+        [
+          696,
+          0,
+          0,
+          true,
+          true
+        ],
+        [
+          697,
+          1,
+          1,
+          true,
+          true
+        ],
+        [
+          720,
+          0,
+          0,
+          true,
+          true
+        ],
+        [
+          721,
+          1,
+          1,
+          true,
+          true
+        ],
+        [
+          744,
+          1,
+          0,
+          true,
+          false
+        ],
+        [
+          745,
+          0,
+          1,
+          false,
+          false
+        ]
+      ],
+      "path_after_local_write": [
+        {
+          "t": 718,
+          "sites": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "bits": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "names": [
+            [
+              "atom",
+              23
+            ],
+            [
+              "atom",
+              0
+            ],
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ]
+        },
+        {
+          "t": 719,
+          "sites": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "bits": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "names": [
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  23
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  0
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  1
+                ]
+              ]
+            ],
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  1
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  2
+                ]
+              ]
+            ],
+            [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  2
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "t": 720,
+          "sites": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "bits": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "names": [
+            [
+              "atom",
+              0
+            ],
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ]
+        }
+      ],
+      "final_local_grants": {
+        "0": false,
+        "2": false,
+        "10": false,
+        "13": false,
+        "15": false
+      },
+      "vertices": 24,
+      "photons": [
+        0,
+        0
+      ],
+      "totals": [
+        28,
+        0
+      ],
+      "residual": 0,
+      "exact_hold": true,
+      "exact_contact": false
+    }
+  },
+  "dependencies": {
+    "python": "3.12.14"
+  }
+}
