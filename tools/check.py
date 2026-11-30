@@ -119,7 +119,7 @@ def validate_run(p, spec, experiments):
     require(m['status'] in ('failed','passed'), 'Only completed attempts belong in results/')
     require(m['conclusion']['scientific_status_change']=='none','Run cannot admit a scientific result')
     sha=m['source']['commit']
-    require(re.fullmatch('[0-9a-f]{40}',sha) and m['source']['repository']=='IgorSabirov/tov-math-13.5.2','Unknown code origin')
+    require(re.fullmatch('[0-9a-f]{40}',sha) and m['source']['repository'] in {'IgorSabirov/ToV', 'IgorSabirov/tov-math-13.5.2'},'Unknown code origin')
     def check_blob(path, sha256):
         require(valid_path(path) and digest(git('show',sha+':'+path))==sha256,f'{p}: pinned input {path}')
     for f in m['source']['code_files']+m['inputs']['data']:

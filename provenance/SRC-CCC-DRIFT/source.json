@@ -1,0 +1,20 @@
+{
+  "id": "SRC-CCC-DRIFT",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "9f57d11a156bdccf9baeebb288989b3c75938ae1",
+  "path": "analysis/CCC_BBN_DRIFT_20261113/PLAN.json",
+  "pr": null,
+  "sha256": "4156c53e81e478ed56d5231bf1d2b120640939831a9870b375b693fe30dec595",
+  "line_count": 24,
+  "excerpts": [
+    {
+      "lines": [
+        1,
+        24
+      ],
+      "file": "provenance/SRC-CCC-DRIFT/plan.json",
+      "sha256": "4156c53e81e478ed56d5231bf1d2b120640939831a9870b375b693fe30dec595"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}

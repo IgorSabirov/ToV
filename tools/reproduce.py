@@ -56,7 +56,7 @@ def run_experiment(experiment, profile, out):
     passed = report.returncode == 0 and valid
     manifest = dict(run_id=run_id, experiment_id=experiment, experiment_version=spec['version'],
         status='passed' if passed else 'failed',
-        source=dict(repository='IgorSabirov/tov-math-13.5.2', commit=commit, dirty_worktree=dirty,
+        source=dict(repository='IgorSabirov/ToV', commit=commit, dirty_worktree=dirty,
                     code_files=[dict(path=str(f), sha256=digest(f.read_bytes())) for f in files]),
         inputs=dict(config_sha256=digest(protocol.read_bytes()),config_path=str(protocol),
                     data=[dict(path=str(f), sha256=digest(f.read_bytes())) for f in data_files]),
