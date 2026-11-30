@@ -1,0 +1,43 @@
+{
+  "id": "EXP-q10-native-writer",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-ADD-HX"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q10-veto-lineage/native.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt",
+    "experiments/EXP-q10-lorentz/seams.py",
+    "experiments/EXP-q10-veto-arrival/ordered.py",
+    "experiments/EXP-q10-local-arrival/arrival.py",
+    "experiments/EXP-q10-veto-lineage/journal.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-native-writer/PLAN.md",
+    "experiments/EXP-q10-native-writer/VALIDATION.md"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Два a₂ на помеченных a₁ соседей R и местное присутствие b₁ при штатном контакте.",
+  "criterion": "Проверить фиксированный код (G,1−G) и признак склейки при двух порядках, сравнить полные состояния и указать границу любого отрицательного результата. На 60 новых приготовлениях проверить прогноз однопортового кода исполнения и предел при независимом левом запрете.",
+  "argument": "Сорок приготовлений в свободном и удержанном I₀, с контрольным сбросом и без него. Пассивное отслеживание материальных портов.",
+  "limit": "Вывод относится к таблице A и заданным приготовлениям, проверяется через Q₃₁. Точные совпадения полного состояния дают индуктивный предел для соответствующих историй.",
+  "next_test": "Проверить, какая локальная информация о предложении остаётся до необратимого сброса при вето другого участника."
+}
