@@ -1,0 +1,1 @@
+{"assertions": {"conserved": true, "distinct_states": true, "exact_named_period_six": true, "same_transition": true}, "charge_changes": 0, "mismatches": 0, "named_states": 24, "reference_sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1", "seed_periods": [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6], "words": 4368}

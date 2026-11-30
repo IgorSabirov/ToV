@@ -16,4 +16,4 @@
 
 **Быстрый старт.** После установки зависимостей выполните `python tools/check.py`. Первый опыт проверяет, что одинаковые 14 зарядов допускают как периодическую, так и растущую траекторию. [Протокол](experiments/EXP-charge-orbits/protocol.json) · [команды и регистрация попытки](CONTRIBUTING.md).
 
-[Независимая сверка шага с именованной динамикой R130](experiments/EXP-r130-crosscheck/protocol.json) · [Зарегистрированные попытки](results/).
+[Независимая сверка шага с именованной динамикой R130](experiments/EXP-r130-crosscheck/protocol.json) · [Два результата и паспорта запусков](experiments/RESULTS.md).
