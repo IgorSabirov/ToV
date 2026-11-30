@@ -1,0 +1,28 @@
+{
+  "id": "SRC-R133-PORT-ENERGY",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "27b931c71c9c17c3fc3657c5ac868d431ad883a4",
+  "path": "analysis/R150_R132_SPECTRAL_BRIDGE_20261126/dirac/R133_SU2_FIRST_ORDER_TRANSPORT.md",
+  "pr": 235,
+  "sha256": "1f9e2e3fa6aa059e909c38f39d2945804fc9a169d4012b86b9a2942bf452bbe9",
+  "line_count": 52,
+  "excerpts": [
+    {
+      "lines": [
+        29,
+        29
+      ],
+      "file": "provenance/SRC-R133-PORT-ENERGY/29-29.txt",
+      "sha256": "50671d848b49ad8bc722e53de043a5a0be6d702b372203b819beafa8d63e65b0"
+    },
+    {
+      "lines": [
+        45,
+        50
+      ],
+      "file": "provenance/SRC-R133-PORT-ENERGY/45-50.txt",
+      "sha256": "54476cd27b2ea5513483a94c2110396a7fbe36c930a747fe07fd3fd875e488ed"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}
