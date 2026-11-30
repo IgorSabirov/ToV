@@ -47,6 +47,7 @@ class Receiver(Station):
     armed: bool = False     # immutable after GRANT: the answer this seam puts on the rail
     replies: list = field(default_factory=lambda: [[] for _ in range(SEAMS)])
     grants_heard: list = field(default_factory=list)
+    read_both: bool = False
 
     def learn(self, tick, sample):
         if tick <= N:
@@ -72,7 +73,8 @@ class Receiver(Station):
         if START <= tick < START+SEAMS*SLOT:
             slot, offset = divmod(tick-START, SLOT)
             phase = tick % N
-            if N <= offset < 3*N and phase == self.plan[1]:
+            at_bit = phase == self.plan[1] or (self.read_both and phase == (self.plan[1]+1) % N)
+            if N <= offset < 3*N and at_bit:
                 verdict = classify(sample, self.baseline[phase])
                 self.replies[slot].append((tick, sample, verdict))
                 self.granted = retain(self.granted, verdict)
@@ -129,7 +131,8 @@ def permits(armed, replies):
     return armed
 
 
-def attempt(start, *, erasures=None, silent_since=None, veto_sender=False, check_native=False):
+def attempt(start, *, erasures=None, silent_since=None, veto_sender=False, check_native=False,
+            read_both=False, trace_site=None):
     erasures = erasures or {}
     silent_since = silent_since or {}
     ring = start.ring
@@ -137,9 +140,10 @@ def attempt(start, *, erasures=None, silent_since=None, veto_sender=False, check
     for i, (name, m) in enumerate(ring):
         if m == 2 and ring[i-1][1] == 1:
             energy = start.carriers[name][0]
-            stations[i] = Receiver(True, energy == 6, energy)
+            stations[i] = Receiver(True, energy == 6, energy, read_both=read_both)
     assert len(stations)==SEAMS and sum(p.is_payer for p in stations.values())==1
     log = []
+    raw_trace = []
     energy_before = N + four([m & 1 for _,m in ring])
     # The left/right name algebra under Q does not depend on masks. Tabulate the
     # 48 actual named slices, then use the exact one-position a shift on this rail.
@@ -149,7 +153,10 @@ def attempt(start, *, erasures=None, silent_since=None, veto_sender=False, check
     for tick in range(CONTACT):
         for i, s in stations.items():
             lost = tick in erasures.get(i, ()) or tick >= silent_since.get(i, CONTACT)
-            s.learn(tick, None if lost else a_track[i])
+            sample = None if lost else a_track[i]
+            if i == trace_site:
+                raw_trace.append(sample)
+            s.learn(tick, sample)
         if tick >= N:
             edits = []
             for i, s in stations.items():
@@ -186,10 +193,13 @@ def attempt(start, *, erasures=None, silent_since=None, veto_sender=False, check
                             offer_times=s.reads['offer'], grant_times=s.grants_heard, replies=s.replies,
                             baseline_bit=s.baseline[s.plan[1]] if s.plan else None)
                     for i,s in stations.items()}
-    return dict(execution=sum(s.granted for s in stations.values()), length=len(merged),
+    report = dict(execution=sum(s.granted for s in stations.values()), length=len(merged),
                 matches=matches, hold=hold, residual=residual,
                 photons=[sum(bool(m & bit) for _,m in merged) for bit in (4,8)],
-                events=log, stations=observations), physical
+                events=log, stations=observations)
+    if trace_site is not None:
+        report['raw_trace'] = raw_trace
+    return report, physical
 
 
 @lru_cache(maxsize=16)
