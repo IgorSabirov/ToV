@@ -1,181 +1,219 @@
-"""Forecast a recoil-corrected ratio after registering the area trigger and port counts."""
+"""Compare two independent raw logs with the frozen PR #21 forecasts."""
 import argparse
-import ast
+from decimal import Decimal, getcontext
 from fractions import Fraction
-import hashlib
+from hashlib import sha256
 import json
-import math
 from pathlib import Path
-import runpy
-
-import scipy
+import sys
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
 REGISTER = HERE / 'registration.json'
+ARCHIVE = HERE.parents[1] / 'results/RUN-20261130-ace22f66d754/stdout.txt'
+ARCHIVE_SHA = '0cfbc9a8f0606fe576b92314f17ccb123b7b619dee65ed89df600c1662d36612'
+getcontext().prec = 60
+D = Decimal
+AREA = D('0.25')
+CHI = D('0.125')
 
 
-def verified_bytes(path, digest):
-    data = (ROOT / path).read_bytes()
-    if hashlib.sha256(data).hexdigest() != digest:
-        raise ValueError(f'Changed registration input: {path}')
-    return data
+def unique_object(pairs):
+    obj = dict(pairs)
+    if len(obj) != len(pairs):
+        raise ValueError('Duplicate JSON field')
+    return obj
 
 
-def trigger(setting):
-    # Extract the receiver setting without running the donor or loading any times.
-    source = verified_bytes(setting['calibration_path'], setting['calibration_sha256'])
-    bundle, = (n for n in ast.parse(source).body if isinstance(n, ast.FunctionDef)
-               and n.name == setting['function'])
-    radii, = (ast.literal_eval(n.value) for n in bundle.body
-              if isinstance(n, ast.Assign) and isinstance(n.targets[0], ast.Name)
-              and n.targets[0].id == setting['setting'])
-    return Fraction(str(radii[setting['index']]))
+def decode(raw):
+    return json.loads(raw, object_pairs_hook=unique_object, parse_float=D)
 
 
-def classify(counts):
+def fields(obj, names):
+    if not isinstance(obj, dict) or set(obj) != set(names.split()):
+        raise ValueError('Expected exactly these fields: ' + names)
+
+
+def number(value):
+    if not isinstance(value, (int, str, Decimal)) or isinstance(value, bool):
+        raise ValueError('Expected a finite number')
+    r = Fraction(str(value))
+    return D(r.numerator) / D(r.denominator)
+
+
+def published_record():
+    data = ARCHIVE.read_bytes()
+    if sha256(data).hexdigest() != ARCHIVE_SHA:
+        raise ValueError('Published forecast checksum mismatch')
+    return decode(data)
+
+
+def selected(counts):
     if counts is None:
         return ['left', 'right']
-    if not isinstance(counts,(list,tuple)) or any(type(v) is not int for v in counts):
-        raise ValueError('Expected integer hit counts after Q')
-    if list(counts) == [0, 2]:
+    if not isinstance(counts, list) or any(type(n) is not int for n in counts):
+        raise ValueError('Expected integer port counts [right,left]')
+    if counts == [0,2]:
         return ['left']
-    if list(counts) == [2, 0]:
+    if counts == [2,0]:
         return ['right']
-    raise ValueError('Incompatible post-Q counts for this prepared pair (right, left)')
+    raise ValueError('Counts incompatible with the prepared pair')
 
 
-def register_model(spec):
-    """Read matter and verify the named transaction before opening the optical solver."""
-    port = spec['port_register']
-    saved = json.loads(verified_bytes(port['archive'], port['archive_sha256']))['full_steps']
-    shell = runpy.run_path(str(HERE.parent / 'EXP-contact-shell-comparison/compare.py'))
-    model = runpy.run_path(str(HERE.parent / 'EXP-contact-recoil/model.py'))
-    prep = spec['preparation']
-    initial = shell['prepare'](prep['word'], [tuple(p) for p in prep['carriers']])
-    seams = [(initial.ring[a][0], initial.ring[b][0]) for a,b in prep['seams']]
-    joined = {model['R']['join'](a,b) for a,b in seams}
-    unchanged = {n for n,v in initial.ring} - {n for pair in seams for n in pair}
-    tables = {'old':model['ARCHIVE']['shell'], 'absorption':model['absorption_shell']}
-    receipts = {}
-    for fixture in port['model_receipts']:
-        key = fixture['archive_key']
-        word = fixture['post_Q_word']
-        if word != saved[key]['55']['word']:
-            raise ValueError('Archived post-Q word differs')
-        contact = model['contact'](initial, shell_for_cost=tables[key])
-        if {n for n,v in contact.ring} != unchanged | joined:
-            raise ValueError('The two named seams did not merge in one block')
-        after = model['transport'](contact)
-        if list(model['R']['word'](after.ring)) != word:
-            raise ValueError('Replayed Q disagrees with the independent archived word')
-        counts = [sum(bool(x & port[b]) for x in word) for b in ('bit_right','bit_left')]
-        receipts[fixture['id']] = dict(named_input_seams=seams, phase=port['phase'],
-                                      post_Q_word=word, counts_right_left=counts,
-                                      direction=classify(counts)[0])
-    return receipts
+def forecast(port, hypotheses, spec):
+    fields(port, 'trial_id sheet generator named_seams phase counts_right_left calibration_sha256')
+    if not isinstance(port['trial_id'], str) or not port['trial_id'].strip():
+        raise ValueError('Missing trial_id')
+    settings_hash = port['calibration_sha256']
+    if (not isinstance(settings_hash, str) or len(settings_hash) != 64
+            or any(c not in '0123456789abcdef' for c in settings_hash)):
+        raise ValueError('Invalid calibration SHA-256')
+    return port_values(port,hypotheses,spec)
 
 
-def optics(spec, switch, direction, coupled=True):
-    jump = runpy.run_path(str(HERE.parent / 'EXP-source-jump-delay/jump.py'))
-    setup = spec['delay_test']
-    cuts = [float(Fraction(r)) for r in setup['receiver_cuts']]
-    chi = float(Fraction(setup['chi']))
-    before = float(Fraction(spec['preparation']['before_Rkk'])) if coupled else 0.
-    after = float(Fraction(spec['port_register']['Rkk_by_direction'][direction])) if coupled else 0.
-    s = float(switch)
-    boundaries = sorted(set(cuts + ([s] if 0 < s < cuts[-1] else [])))
-    zones = [(r, before if r <= s else after) for r in boundaries]
-    solution = jump['DELAY']['CONTROL']['crossed_cuts'](zones, weyl=setup['W'])
-    arrivals = {r:row['u'] for r,row in zip(boundaries,solution,strict=True)}
-    detector = jump['DELAY']['read_detector'](arrivals,cuts,chi)
-    exact = [jump['matched_cut'](r,s,before,after)[0] for r in cuts] if coupled else cuts
-    j = (exact[2]-exact[1])/(exact[1]-exact[0])
-    return dict(J=j, detector_J=detector['J'], delta_tau01=detector['tau1'],
-                corrected_tau12=detector['corrected_second'],
-                max_u_error=max(abs(arrivals[r]-t) for r,t in zip(cuts,exact,strict=True)),
-                min_p=min(row['p'] for row in solution))
+def port_values(port,hypotheses,spec):
+    setup = spec['area_trigger']
+    if (port['sheet'] != setup['sheet'] or port['generator'] != setup['generator_on_both_sides']
+            or port['phase'] != spec['port_register']['phase']
+            or not isinstance(port['named_seams'], list)
+            or sorted(port['named_seams']) != sorted(spec['preparation']['seams'])):
+        raise ValueError('Wrong sheet, generator, named seams or acquisition phase')
+    return {d:hypotheses[d] for d in selected(port['counts_right_left'])}
 
 
-def score(prediction, measured):
-    """Bounds for an independently measured, recoil-corrected J on the same trial."""
-    if measured['trial'] != prediction['trial']:
-        raise ValueError('Different prediction and measurement trial IDs')
-    lo, hi = measured['J_bounds']
-    if not all(math.isfinite(v) for v in (lo,hi)) or not 0 < lo <= hi:
-        raise ValueError('Invalid positive interval for measured J')
-    return {d:('compatible' if lo <= j <= hi else 'rejected')
-            for d,j in prediction['J'].items()}
+def interval(a, b, delta, chi_lo, chi_hi):
+    margin = 2 * delta
+    if min(a,b) <= margin:
+        raise ValueError('Intervals must exceed twice the tick error')
+    lo = (b-margin) / ((a+margin) * (1+2*chi_hi).sqrt())
+    hi = (b+margin) / ((a-margin) * (1+2*chi_lo).sqrt())
+    return lo,hi
+
+
+def area_allowance(excursion):
+    # For A=s² within the second window: |dJ/dA| <= |R1-R0| * .30 / (4 * .25 * .9³).
+    # du01 >= .25, and p² >= 1 - (17/32)*(.75²)/2 > .9² throughout the pencil.
+    return {d:excursion * abs(ricci-D(3)/8) * D('.30') / (4*D('.25')*D('.9')**3)
+            for d,ricci in [('left',D(17)/32),('right',D(9)/32)]}
+
+
+def require_resolution(width, allowances, hypotheses):
+    gap = hypotheses['left'] - hypotheses['right']
+    if width + sum(allowances.values()) >= gap:
+        raise ValueError('Insufficient resolution for the published branch separation')
+
+
+def calibration(settings, hypotheses):
+    keys = 'delta chi_lo chi_hi area_error min_first_ticks'
+    fields(settings, keys)
+    delta,low,high,error,amin = [number(settings[k]) for k in keys.split()]
+    if delta < 0 or not 0 <= low <= CHI <= high or error < 0 or amin <= 2*delta:
+        raise ValueError('Invalid calibration or nominal recoil outside calibrated bounds')
+    # Accepted area readouts contain the setpoint; allow the entire uncertainty interval.
+    excursion = 2*error
+    if AREA-excursion < D('.45')**2 or AREA+excursion > D('.75')**2:
+        raise ValueError('Area envelope leaves the registered second window')
+    allowances = area_allowance(excursion)
+    largest = max(j+allowances[d] for d,j in hypotheses.items())
+    # An observed first interval of amin admits a true first interval at most amin+2δ.
+    bmax = largest * (1+2*high).sqrt() * (amin+2*delta) + 2*delta
+    lo,hi = interval(amin,bmax,delta,low,high)
+    require_resolution(hi-lo, allowances, hypotheses)
+    # Equivalent finite decimals and fractions have the same commitment.
+    canonical = {k:str(Fraction(str(settings[k]))) for k in keys.split()}
+    digest = sha256(json.dumps(canonical, sort_keys=True, separators=(',',':')).encode()).hexdigest()
+    return digest, (delta,low,high,error,amin)
+
+
+def compare(port, receiver, hypotheses, *, control=False):
+    fields(receiver, 'trial_id timing_origin ticks calibration area_density switching_nx')
+    if receiver['trial_id'] != port['trial_id']:
+        raise ValueError('Different trial IDs')
+    if receiver['timing_origin'] != ('synthetic_control' if control else 'independent_probe'):
+        raise ValueError('Expected independently acquired probe timestamps')
+    if number(receiver['switching_nx']) != 0:
+        raise ValueError('The registered simultaneous switching requires n_x=0')
+    if port['counts_right_left'] is None:
+        raise ValueError('Joint comparison requires observed port counts')
+    digest, (delta,low,high,error,amin) = calibration(receiver['calibration'], hypotheses)
+    if digest != port['calibration_sha256']:
+        raise ValueError('Calibration differs from the pre-trial commitment')
+    ticks = receiver['ticks']
+    if not isinstance(ticks,list) or len(ticks)!=3 or any(type(t) is not int for t in ticks):
+        raise ValueError('Expected three ordered integer tick readings')
+    t0,t1,t2 = ticks
+    a,b = D(t1-t0),D(t2-t1)
+    if a < amin:
+        raise ValueError('First interval shorter than the prequalified minimum')
+    lo,hi = interval(a,b,delta,low,high)
+    offset = abs(number(receiver['area_density']) - AREA)
+    if offset > error:
+        raise ValueError('Area measurement excludes the registered setpoint')
+    allowances = area_allowance(offset+error)
+    require_resolution(hi-lo, allowances, hypotheses)
+    # The area envelope gates acquisition. Score the published points against raw bounds.
+    return {d:('compatible' if lo <= j <= hi else 'rejected') for d,j in hypotheses.items()}
+
+
+def score_logs(port_path, receiver_path, hypotheses, spec, port_sha256, *, control=False):
+    raw_ports = port_path.read_bytes()
+    if sha256(raw_ports).hexdigest() != port_sha256:
+        raise ValueError('Port log differs from the forecast issued before unblinding')
+    port = decode(raw_ports)
+    prediction = forecast(port, hypotheses, spec)  # Port-only forecast before receiver access.
+    statuses = compare(port, decode(receiver_path.read_bytes()), hypotheses, control=control)
+    # Timing tests both hypotheses, including the counterfactual. Keep the selected branch first.
+    return {d:statuses[d] for d in dict.fromkeys([*prediction, *hypotheses])}
 
 
 def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument('--profile', choices=['fast','deep'], default='deep')
+    parser = argparse.ArgumentParser(description=__doc__)
     modes = parser.add_mutually_exclusive_group()
-    modes.add_argument('--trial', type=Path, help='trial ID, registered trigger and post-Q counts')
-    modes.add_argument('--score', type=Path, nargs=2, metavar=('FORECAST','MEASUREMENT'))
+    modes.add_argument('--profile', choices=['fast','deep'])
+    modes.add_argument('--preflight', action='store_true', help='check calibration from JSON on stdin')
+    modes.add_argument('--trial', type=Path, metavar='PORTS', help='emit forecast before unblinding')
+    modes.add_argument('--score', type=Path, nargs=2, metavar=('PORTS','RECEIVER'))
+    parser.add_argument('--port-sha256', help='port receipt fixed before unblinding')
     args = parser.parse_args()
-    if args.score:
-        forecast, measurement = (json.loads(p.read_bytes()) for p in args.score)
-        print(json.dumps(score(forecast,measurement),indent=2))
-        return True
-    spec = json.loads(REGISTER.read_bytes())
-    radius = trigger(spec['area_trigger'])
-    area = radius**2
-    if args.trial:
-        trial = json.loads(args.trial.read_bytes())
-        if set(trial) != {'trial','sheet','named_seams','phase','area_density','generator','counts_right_left'}:
-            raise ValueError('Expected the trial ID, named seams, sheet, area, generator, phase and counts')
-        if not isinstance(trial['trial'],str) or not trial['trial'].strip():
-            raise ValueError('Missing trial identifier')
-        if (trial['sheet'] != spec['area_trigger']['sheet'] or
-            sorted(trial['named_seams']) != sorted(spec['preparation']['seams']) or
-            trial['phase'] != spec['port_register']['phase'] or
-            Fraction(str(trial['area_density'])) != area or
-            trial['generator'] != spec['area_trigger']['generator_on_both_sides']):
-            raise ValueError('Registration does not match the named event, cut, generator or Q phase')
-        directions = classify(trial['counts_right_left'])
-        print(json.dumps(dict(trial=trial['trial'], inputs=trial,
-                              registration_sha256=hashlib.sha256(REGISTER.read_bytes()).hexdigest(),
-                              J={d:optics(spec,radius,d)['J'] for d in directions}),indent=2))
-        return True
-
-    receipts = register_model(spec)
-    forecasts = {key:optics(spec,radius,r['direction']) for key,r in receipts.items()}
-    off = {key:optics(spec,radius,r['direction'],False) for key,r in receipts.items()}
-    results = {r['direction']:forecasts[k] for k,r in receipts.items()}
-    left, right = results['left'],results['right']
-    delta = left['J'] - right['J']
-    tolerance = spec['delay_test']['absolute_solver_tolerance']
-    invalid_rejected = False
-    try:
-        classify([1,1])
-    except ValueError:
-        invalid_rejected = True
-    candidates = {'trial':'numerical score control','J':{d:v['J'] for d,v in results.items()}}
-    test_bounds = [left['J']-tolerance,left['J']+tolerance]
-    verdict = score(candidates,dict(trial=candidates['trial'],J_bounds=test_bounds))
-    checks = dict(
-        independent_first_area_setting=area==Fraction(1,4) and
-            radius not in [Fraction(x) for x in spec['delay_test']['receiver_cuts']],
-        named_event_and_raw_ports=receipts['A']['counts_right_left']==[0,2]
-            and receipts['B']['counts_right_left']==[2,0],
-        missing_and_invalid_direction=classify(None)==['left','right'] and invalid_rejected,
-        same_first_interval=left['delta_tau01']==right['delta_tau01'],
-        two_optical_solutions=all(abs(v['detector_J']-v['J']) < tolerance
-            and v['max_u_error'] < tolerance and v['min_p']>0 for v in [*forecasts.values(),*off.values()]),
-        signed_prediction=delta>0 and left['corrected_tau12']>right['corrected_tau12'],
-        coupling_off=off['A']['J']==off['B']['J'] and abs(off['A']['J']-1.2)<tolerance
-            and off['A']['corrected_tau12']==off['B']['corrected_tau12'],
-        separate_readout_scoring=verdict=={'left':'compatible','right':'rejected'})
-    print(json.dumps(dict(assertions=checks,registration_sha256=hashlib.sha256(REGISTER.read_bytes()).hexdigest(),
-          radius=str(radius),area_density=str(area),p_at_trigger=math.sqrt(1-3*float(area)/16),
-          sheet=spec['area_trigger']['sheet'],generator_before_after=[spec['area_trigger']['generator_on_both_sides']]*2,
-          qbar_before_after=[[[1,0],[0,1]]]*2,receipts=receipts,
-          forecasts=forecasts,gravity_off=off,delta_J=delta,relative_J=delta/right['J'],
-          independent_measurement=None,physical_table=None,dependencies={'scipy':scipy.__version__}),indent=2))
-    return all(checks.values())
+    if bool(args.score) != bool(args.port_sha256):
+        parser.error('--score requires --port-sha256 from the issued forecast')
+    record = published_record()
+    hypotheses = {r['direction']:record['forecasts'][key]['J'] for key,r in record['receipts'].items()}
+    spec = decode(REGISTER.read_bytes())
+    if args.preflight:
+        digest,_ = calibration(decode(sys.stdin.read()), hypotheses)
+        print(digest)
+    elif args.trial:
+        raw_ports = args.trial.read_bytes()
+        ports = decode(raw_ports)
+        if 'trial' in ports:
+            # Existing PR #21 port-only records can still issue their original forecast.
+            fields(ports, 'trial sheet named_seams phase area_density generator counts_right_left')
+            if number(ports['area_density']) != AREA:
+                raise ValueError('Wrong archived trigger')
+            if not isinstance(ports['trial'],str) or not ports['trial'].strip():
+                raise ValueError('Missing trial ID')
+            values = port_values(ports,hypotheses,spec)
+            print(json.dumps({'trial':ports['trial'], 'inputs':ports,
+                              'registration_sha256':record['registration_sha256'],
+                              'J':{d:float(j) for d,j in values.items()}}))
+            return True
+        values = forecast(ports, hypotheses, spec)
+        print(json.dumps({'trial_id':ports['trial_id'], 'calibration_sha256':ports['calibration_sha256'],
+                          'port_sha256':sha256(raw_ports).hexdigest(),
+                          'registration_sha256':sha256(REGISTER.read_bytes()).hexdigest(),
+                          'J':{d:float(j) for d,j in values.items()}}))
+    elif args.score:
+        print(json.dumps(score_logs(*args.score,hypotheses,spec,args.port_sha256)))
+    else:
+        from controls import run_controls
+        checks = run_controls(sys.modules[__name__], hypotheses, spec)
+        print(json.dumps({'assertions':checks,'evidence':'synthetic_controls_only'}))
+        return all(checks.values())
+    return True
 
 
 if __name__=='__main__':
-    raise SystemExit(0 if main() else 1)
+    try:
+        raise SystemExit(0 if main() else 1)
+    except (OSError, ValueError, TypeError, ArithmeticError) as exc:
+        sys.exit(str(exc))

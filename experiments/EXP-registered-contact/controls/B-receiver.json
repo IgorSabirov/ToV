@@ -1,0 +1,18 @@
+{
+  "trial_id": "synthetic-B",
+  "timing_origin": "synthetic_control",
+  "ticks": [
+    0,
+    1000,
+    2372
+  ],
+  "calibration": {
+    "delta": 1,
+    "chi_lo": "1/8",
+    "chi_hi": "1/8",
+    "area_error": "0",
+    "min_first_ticks": 1000
+  },
+  "area_density": "1/4",
+  "switching_nx": 0
+}
