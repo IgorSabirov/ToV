@@ -1,0 +1,102 @@
+{
+  "pulsing": {
+    "F1": {
+      "time_points_by_levels": [
+        29,
+        3
+      ],
+      "fit_levels_by_time": [
+        3,
+        100
+      ],
+      "time_range_seconds": [
+        0.0001,
+        0.0031
+      ],
+      "max_normalization_residual": 2.220446049250313e-16,
+      "min_fraction": 0.010233214241406736,
+      "negative_entries": 0
+    },
+    "F2": {
+      "time_points_by_levels": [
+        30,
+        5
+      ],
+      "fit_levels_by_time": [
+        5,
+        100
+      ],
+      "time_range_seconds": [
+        0.0001,
+        0.0031
+      ],
+      "max_normalization_residual": 2.220446049250313e-16,
+      "min_fraction": -0.013207448656045737,
+      "negative_entries": 2
+    }
+  },
+  "cdt": {
+    "vertices": 15,
+    "tetrahedra": 54,
+    "slices": [
+      {
+        "slice": 0,
+        "vertices": 5,
+        "mean_shells_from_r0": [
+          1.0,
+          3.6,
+          0.4,
+          0.0,
+          0.0
+        ],
+        "return_probability": {
+          "0": 1.0,
+          "1": 0.0,
+          "2": 0.275,
+          "4": 0.21406249999999996,
+          "8": 0.20078735351562496
+        }
+      },
+      {
+        "slice": 1,
+        "vertices": 5,
+        "mean_shells_from_r0": [
+          1.0,
+          3.6,
+          0.4,
+          0.0,
+          0.0
+        ],
+        "return_probability": {
+          "0": 1.0,
+          "1": 0.0,
+          "2": 0.275,
+          "4": 0.21406249999999996,
+          "8": 0.20078735351562496
+        }
+      },
+      {
+        "slice": 2,
+        "vertices": 5,
+        "mean_shells_from_r0": [
+          1.0,
+          3.6,
+          0.4,
+          0.0,
+          0.0
+        ],
+        "return_probability": {
+          "0": 1.0,
+          "1": 0.0,
+          "2": 0.275,
+          "4": 0.21406249999999996,
+          "8": 0.20078735351562496
+        }
+      }
+    ]
+  },
+  "checked_native_gram_counts": {
+    "(1, 0, 2)": 2702,
+    "(2, 1, 0)": 3486
+  }
+}
