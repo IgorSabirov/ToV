@@ -79,22 +79,22 @@ def block_step(block, ring, policy):
     return out
 
 
-def contact(x,policy='middle'):
+def contact(x,policy='middle',*,step=block_step):
     tiles=list(pieces(x))
     zeros=[i for i,(nodes,active) in enumerate(tiles) if not active and nodes[0][1]&3==0]
     if not zeros:
-        return tuple(block_step(tiles,True,policy))
+        return tuple(step(tiles,True,policy))
     start=zeros[0]
     out=[]
     block=[]
     for nodes,active in tiles[start:]+tiles[:start]:
         if not active and nodes[0][1]&3==0:
-            out.extend(block_step(block,False,policy))
+            out.extend(step(block,False,policy))
             block=[]
             out.extend(nodes)
         else:
             block.append((nodes,active))
-    out.extend(block_step(block,False,policy))
+    out.extend(step(block,False,policy))
     return tuple(out)
 
 
