@@ -77,8 +77,8 @@ def instrument(mobility, forecast, parent, deep):
         table.append(f'{plus[0]}{plus[1]} {minus[0]}{minus[1]} {hits} {area}')
     checks['sign_reversal'] = all(a==by_pair[m,p] for (p,m),a in by_pair.items())
     checks['two_named_holdouts'] = [(v['plus'],v['minus']) for v in held] == [PATCH, PATCH[::-1]]
-    checks['counts'] = (counts['axial_pair']=={0:22,1:12,2:2}
-                        and counts['diagonal_pair']=={0:20,1:16,2:0})
+    checks['counts'] = (counts['axial_pair'] == Counter({0:22,1:12,2:2})
+                        and counts['diagonal_pair'] == Counter({0:20,1:16,2:0}))
     prior = parent['W_real_by_transverse_area']
     checks['same_matter_preparations'] = all(sum(w)/len(w)==F(prior[k]['2']) for k,w in wilson.items())
     mixed = F(held[0]['area']) - (2*single-base)
