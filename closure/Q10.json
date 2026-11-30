@@ -33,7 +33,8 @@
     "Q-06": [
       "q06_fock_exchange",
       "q06_calibrated_exchange",
-      "q06_native_radius_exchange"
+      "q06_native_radius_exchange",
+      "q06_coherent_port_memory"
     ]
   },
   "residuals": [
@@ -83,6 +84,7 @@
   "received": {
     "q06_fock_exchange": "RUN-20261130-40db4b0721d7",
     "q06_calibrated_exchange": "RUN-20261130-caf77e8e49a3",
-    "q06_native_radius_exchange": "RUN-20261130-7a61cd530a41"
+    "q06_native_radius_exchange": "RUN-20261130-7a61cd530a41",
+    "q06_coherent_port_memory": "RUN-20261130-8e0dc0176c8b"
   }
 }
