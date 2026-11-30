@@ -1,0 +1,4848 @@
+{
+  "run_id": "RUN-20261130-7cde028335c0",
+  "experiment_id": "EXP-q01-material-restart",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "2830aa4675396d31dbb854442811d902aabd5740",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q01-material-restart/protocol.json",
+        "sha256": "e3568335e3719de0ae230d526712658c6c053f7abb5258d637d7289f1adb0878"
+      },
+      {
+        "path": "experiments/EXP-q01-material-restart/audit.py",
+        "sha256": "5e857f5dde6ef0fa127555d497aeaaf7def7d17b74aff6f70ffad58959ab6ffc"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q01-material-restart/restart.py",
+        "sha256": "e038f122c6a03fca20d96540403b15f2ed940d1750df2a78d287b245c38e7931"
+      },
+      {
+        "path": "experiments/EXP-q01-missing-receipt/missing.py",
+        "sha256": "e89847344d445fb9a46db3089cd02e36bff2abf1e2cbcec8bd2d0a75994bbb8d"
+      },
+      {
+        "path": "experiments/EXP-q01-local-witness/witness.py",
+        "sha256": "533dab7ae524dd75685c95e179e138f5fc8fc1a6702b94f44cd2cb604a543374"
+      },
+      {
+        "path": "experiments/EXP-q01-confirm/confirm.py",
+        "sha256": "33bbfa74faf2f280be6da7432c305b1d2bfec2604e7f029173e69aa9c136cccd"
+      },
+      {
+        "path": "experiments/EXP-q01-permission/permission.py",
+        "sha256": "7749aba2b09c00f2f2e3b86b166d0cb48fdc23ef0003f516989c75adf90dcad7"
+      },
+      {
+        "path": "experiments/EXP-q01-signal/signal_trace.py",
+        "sha256": "f3b6dadfec584f3dbb6a14727aea549a1764f352dfb9a6815fb2d4f313923029"
+      },
+      {
+        "path": "experiments/EXP-q01-exchange/exchange.py",
+        "sha256": "51c7ad6cd13b3ca6fea374e1fc823bbace5e09a6ec9200a9dd309ab4132a39a9"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "e3568335e3719de0ae230d526712658c6c053f7abb5258d637d7289f1adb0878",
+    "config_path": "experiments/EXP-q01-material-restart/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q01-material-restart/PROTOCOL.md",
+        "sha256": "ffc756fbe99c9e0ef3a80d2aec465629c2554c763c70d10a555d58581b3a4ed0"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "python": "3.12.14"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q01-material-restart/audit.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:49:08.631585+00:00",
+    "finished_at_utc": "2026-11-30T20:49:09.881776+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "profile": "deep",
+      "assertions": {
+        "ordinary_A": true,
+        "both_predicted_reads": true,
+        "same_five_controllers": true,
+        "five_fresh_positive_slots": true,
+        "required_controls": true,
+        "no_starts_on_blocked": true
+      },
+      "ordinary_contact": [
+        [
+          768,
+          [
+            0,
+            2,
+            10,
+            13,
+            15
+          ]
+        ]
+      ],
+      "horizon": 1728,
+      "runs": {
+        "grant13_normal": {
+          "same_objects": true,
+          "events": [
+            {
+              "t": 754,
+              "site": 15,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 756,
+              "site": 13,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 759,
+              "site": 10,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 767,
+              "site": 2,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 769,
+              "site": 0,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": true,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": 4,
+                "own_write": 696,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 816,
+              "site": 0,
+              "event": "payer_start",
+              "origin": 816
+            },
+            {
+              "t": 850,
+              "site": 15,
+              "event": "offer_start",
+              "origin": 816
+            },
+            {
+              "t": 852,
+              "site": 13,
+              "event": "offer_start",
+              "origin": 816
+            },
+            {
+              "t": 855,
+              "site": 10,
+              "event": "offer_start",
+              "origin": 816
+            },
+            {
+              "t": 863,
+              "site": 2,
+              "event": "offer_start",
+              "origin": 816
+            }
+          ],
+          "commands": [
+            [
+              24,
+              0,
+              "send"
+            ],
+            [
+              192,
+              0,
+              "restore"
+            ],
+            [
+              225,
+              15,
+              "write_yes"
+            ],
+            [
+              297,
+              15,
+              "clear_yes"
+            ],
+            [
+              312,
+              0,
+              "write_yes"
+            ],
+            [
+              384,
+              0,
+              "clear_yes"
+            ],
+            [
+              430,
+              2,
+              "write_yes"
+            ],
+            [
+              502,
+              2,
+              "clear_yes"
+            ],
+            [
+              518,
+              10,
+              "write_yes"
+            ],
+            [
+              590,
+              10,
+              "clear_yes"
+            ],
+            [
+              611,
+              13,
+              "write_yes"
+            ],
+            [
+              683,
+              13,
+              "clear_yes"
+            ],
+            [
+              696,
+              0,
+              "relay_no"
+            ],
+            [
+              744,
+              0,
+              "restore_relay"
+            ],
+            [
+              840,
+              0,
+              "send"
+            ],
+            [
+              1008,
+              0,
+              "restore"
+            ],
+            [
+              1041,
+              15,
+              "write_yes"
+            ],
+            [
+              1113,
+              15,
+              "clear_yes"
+            ],
+            [
+              1128,
+              0,
+              "write_yes"
+            ],
+            [
+              1200,
+              0,
+              "clear_yes"
+            ],
+            [
+              1246,
+              2,
+              "write_yes"
+            ],
+            [
+              1318,
+              2,
+              "clear_yes"
+            ],
+            [
+              1334,
+              10,
+              "write_yes"
+            ],
+            [
+              1406,
+              10,
+              "clear_yes"
+            ],
+            [
+              1427,
+              13,
+              "write_yes"
+            ],
+            [
+              1499,
+              13,
+              "clear_yes"
+            ]
+          ],
+          "edits": [
+            [
+              24,
+              0,
+              "send"
+            ],
+            [
+              192,
+              0,
+              "restore"
+            ],
+            [
+              225,
+              15,
+              "write_yes"
+            ],
+            [
+              297,
+              15,
+              "clear_yes"
+            ],
+            [
+              312,
+              0,
+              "write_yes"
+            ],
+            [
+              384,
+              0,
+              "clear_yes"
+            ],
+            [
+              430,
+              2,
+              "write_yes"
+            ],
+            [
+              502,
+              2,
+              "clear_yes"
+            ],
+            [
+              518,
+              10,
+              "write_yes"
+            ],
+            [
+              590,
+              10,
+              "clear_yes"
+            ],
+            [
+              611,
+              13,
+              "write_yes"
+            ],
+            [
+              683,
+              13,
+              "clear_yes"
+            ],
+            [
+              696,
+              0,
+              "relay_no"
+            ],
+            [
+              744,
+              0,
+              "restore_relay"
+            ],
+            [
+              840,
+              0,
+              "send"
+            ],
+            [
+              1008,
+              0,
+              "restore"
+            ],
+            [
+              1041,
+              15,
+              "write_yes"
+            ],
+            [
+              1113,
+              15,
+              "clear_yes"
+            ],
+            [
+              1128,
+              0,
+              "write_yes"
+            ],
+            [
+              1200,
+              0,
+              "clear_yes"
+            ],
+            [
+              1246,
+              2,
+              "write_yes"
+            ],
+            [
+              1318,
+              2,
+              "clear_yes"
+            ],
+            [
+              1334,
+              10,
+              "write_yes"
+            ],
+            [
+              1406,
+              10,
+              "clear_yes"
+            ],
+            [
+              1427,
+              13,
+              "write_yes"
+            ],
+            [
+              1499,
+              13,
+              "clear_yes"
+            ]
+          ],
+          "contacts": [
+            [
+              1584,
+              [
+                0,
+                2,
+                10,
+                13,
+                15
+              ]
+            ]
+          ],
+          "first_due": {
+            "equal": true,
+            "old_commits": []
+          },
+          "read_15": [
+            0,
+            1
+          ],
+          "read_0": [
+            0,
+            1
+          ],
+          "offer_delays": {
+            "2": 47,
+            "10": 39,
+            "13": 36,
+            "15": 34
+          },
+          "same_last_named_slices": false,
+          "stopped": 1584,
+          "receipts": {
+            "0": {
+              "origin": 816,
+              "offers": [
+                888,
+                912
+              ],
+              "grants": [
+                960,
+                984
+              ],
+              "receipt_times": [
+                [
+                  1056,
+                  1057,
+                  1080,
+                  1081
+                ],
+                [
+                  1152,
+                  1153,
+                  1176,
+                  1177
+                ],
+                [
+                  1248,
+                  1249,
+                  1272,
+                  1273
+                ],
+                [
+                  1344,
+                  1345,
+                  1368,
+                  1369
+                ],
+                [
+                  1440,
+                  1441,
+                  1464,
+                  1465
+                ]
+              ]
+            },
+            "2": {
+              "origin": 816,
+              "offers": [
+                886,
+                910
+              ],
+              "grants": [
+                958,
+                982
+              ],
+              "receipt_times": [
+                [
+                  1078,
+                  1079,
+                  1102,
+                  1103
+                ],
+                [
+                  1174,
+                  1175,
+                  1198,
+                  1199
+                ],
+                [
+                  1270,
+                  1271,
+                  1294,
+                  1295
+                ],
+                [
+                  1366,
+                  1367,
+                  1390,
+                  1391
+                ],
+                [
+                  1462,
+                  1463,
+                  1486,
+                  1487
+                ]
+              ]
+            },
+            "10": {
+              "origin": 816,
+              "offers": [
+                878,
+                902
+              ],
+              "grants": [
+                950,
+                974
+              ],
+              "receipt_times": [
+                [
+                  1070,
+                  1071,
+                  1094,
+                  1095
+                ],
+                [
+                  1166,
+                  1167,
+                  1190,
+                  1191
+                ],
+                [
+                  1262,
+                  1263,
+                  1286,
+                  1287
+                ],
+                [
+                  1358,
+                  1359,
+                  1382,
+                  1383
+                ],
+                [
+                  1454,
+                  1455,
+                  1478,
+                  1479
+                ]
+              ]
+            },
+            "13": {
+              "origin": 816,
+              "offers": [
+                875,
+                899
+              ],
+              "grants": [
+                947,
+                971
+              ],
+              "receipt_times": [
+                [
+                  1067,
+                  1068,
+                  1091,
+                  1092
+                ],
+                [
+                  1163,
+                  1164,
+                  1187,
+                  1188
+                ],
+                [
+                  1259,
+                  1260,
+                  1283,
+                  1284
+                ],
+                [
+                  1355,
+                  1356,
+                  1379,
+                  1380
+                ],
+                [
+                  1451,
+                  1452,
+                  1475,
+                  1476
+                ]
+              ]
+            },
+            "15": {
+              "origin": 816,
+              "offers": [
+                873,
+                897
+              ],
+              "grants": [
+                945,
+                969
+              ],
+              "receipt_times": [
+                [
+                  1065,
+                  1066,
+                  1089,
+                  1090
+                ],
+                [
+                  1161,
+                  1162,
+                  1185,
+                  1186
+                ],
+                [
+                  1257,
+                  1258,
+                  1281,
+                  1282
+                ],
+                [
+                  1353,
+                  1354,
+                  1377,
+                  1378
+                ],
+                [
+                  1449,
+                  1450,
+                  1473,
+                  1474
+                ]
+              ]
+            }
+          },
+          "physical_contact": {
+            "tick": 1584,
+            "vertices": 19,
+            "photons": [
+              1,
+              1
+            ],
+            "conserved_totals": [
+              28,
+              0
+            ],
+            "named_match": true
+          },
+          "last_vertices": 19
+        },
+        "grant13_blocked": {
+          "same_objects": true,
+          "events": [],
+          "commands": [
+            [
+              24,
+              0,
+              "send"
+            ],
+            [
+              192,
+              0,
+              "restore"
+            ],
+            [
+              225,
+              15,
+              "write_yes"
+            ],
+            [
+              297,
+              15,
+              "clear_yes"
+            ],
+            [
+              312,
+              0,
+              "write_yes"
+            ],
+            [
+              384,
+              0,
+              "clear_yes"
+            ],
+            [
+              430,
+              2,
+              "write_yes"
+            ],
+            [
+              502,
+              2,
+              "clear_yes"
+            ],
+            [
+              518,
+              10,
+              "write_yes"
+            ],
+            [
+              590,
+              10,
+              "clear_yes"
+            ],
+            [
+              611,
+              13,
+              "write_yes"
+            ],
+            [
+              683,
+              13,
+              "clear_yes"
+            ],
+            [
+              696,
+              0,
+              "relay_no"
+            ],
+            [
+              744,
+              0,
+              "restore_relay"
+            ]
+          ],
+          "edits": [
+            [
+              24,
+              0,
+              "send"
+            ],
+            [
+              192,
+              0,
+              "restore"
+            ],
+            [
+              225,
+              15,
+              "write_yes"
+            ],
+            [
+              297,
+              15,
+              "clear_yes"
+            ],
+            [
+              312,
+              0,
+              "write_yes"
+            ],
+            [
+              384,
+              0,
+              "clear_yes"
+            ],
+            [
+              430,
+              2,
+              "write_yes"
+            ],
+            [
+              502,
+              2,
+              "clear_yes"
+            ],
+            [
+              518,
+              10,
+              "write_yes"
+            ],
+            [
+              590,
+              10,
+              "clear_yes"
+            ],
+            [
+              611,
+              13,
+              "write_yes"
+            ],
+            [
+              683,
+              13,
+              "clear_yes"
+            ],
+            [
+              696,
+              0,
+              "relay_no"
+            ]
+          ],
+          "contacts": [],
+          "first_due": {
+            "equal": false,
+            "old_commits": []
+          },
+          "read_15": [
+            1,
+            0
+          ],
+          "read_0": [
+            1,
+            0
+          ],
+          "offer_delays": {
+            "2": 47,
+            "10": 39,
+            "13": 36,
+            "15": 34
+          },
+          "same_last_named_slices": true,
+          "stopped": 1728,
+          "receipts": {},
+          "physical_contact": null,
+          "last_vertices": 24
+        },
+        "grant13_offer_cut": {
+          "same_objects": true,
+          "events": [
+            {
+              "t": 754,
+              "site": 15,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 756,
+              "site": 13,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 759,
+              "site": 10,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 767,
+              "site": 2,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 769,
+              "site": 0,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": true,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": 4,
+                "own_write": 696,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 816,
+              "site": 0,
+              "event": "payer_start",
+              "origin": 816
+            }
+          ],
+          "commands": [
+            [
+              24,
+              0,
+              "send"
+            ],
+            [
+              192,
+              0,
+              "restore"
+            ],
+            [
+              225,
+              15,
+              "write_yes"
+            ],
+            [
+              297,
+              15,
+              "clear_yes"
+            ],
+            [
+              312,
+              0,
+              "write_yes"
+            ],
+            [
+              384,
+              0,
+              "clear_yes"
+            ],
+            [
+              430,
+              2,
+              "write_yes"
+            ],
+            [
+              502,
+              2,
+              "clear_yes"
+            ],
+            [
+              518,
+              10,
+              "write_yes"
+            ],
+            [
+              590,
+              10,
+              "clear_yes"
+            ],
+            [
+              611,
+              13,
+              "write_yes"
+            ],
+            [
+              683,
+              13,
+              "clear_yes"
+            ],
+            [
+              696,
+              0,
+              "relay_no"
+            ],
+            [
+              744,
+              0,
+              "restore_relay"
+            ],
+            [
+              840,
+              0,
+              "send"
+            ]
+          ],
+          "edits": [
+            [
+              24,
+              0,
+              "send"
+            ],
+            [
+              192,
+              0,
+              "restore"
+            ],
+            [
+              225,
+              15,
+              "write_yes"
+            ],
+            [
+              297,
+              15,
+              "clear_yes"
+            ],
+            [
+              312,
+              0,
+              "write_yes"
+            ],
+            [
+              384,
+              0,
+              "clear_yes"
+            ],
+            [
+              430,
+              2,
+              "write_yes"
+            ],
+            [
+              502,
+              2,
+              "clear_yes"
+            ],
+            [
+              518,
+              10,
+              "write_yes"
+            ],
+            [
+              590,
+              10,
+              "clear_yes"
+            ],
+            [
+              611,
+              13,
+              "write_yes"
+            ],
+            [
+              683,
+              13,
+              "clear_yes"
+            ],
+            [
+              696,
+              0,
+              "relay_no"
+            ],
+            [
+              744,
+              0,
+              "restore_relay"
+            ]
+          ],
+          "contacts": [],
+          "first_due": {
+            "equal": true,
+            "old_commits": []
+          },
+          "read_15": [
+            0,
+            1
+          ],
+          "read_0": [
+            0,
+            1
+          ],
+          "offer_delays": {
+            "2": 47,
+            "10": 39,
+            "13": 36,
+            "15": 34
+          },
+          "same_last_named_slices": true,
+          "stopped": 1728,
+          "receipts": {},
+          "physical_contact": null,
+          "last_vertices": 24
+        },
+        "grant13_delay48": {
+          "same_objects": true,
+          "events": [
+            {
+              "t": 802,
+              "site": 15,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 804,
+              "site": 13,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 807,
+              "site": 10,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 815,
+              "site": 2,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 817,
+              "site": 0,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": true,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": 4,
+                "own_write": 696,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 864,
+              "site": 0,
+              "event": "payer_start",
+              "origin": 864
+            },
+            {
+              "t": 898,
+              "site": 15,
+              "event": "offer_start",
+              "origin": 864
+            },
+            {
+              "t": 900,
+              "site": 13,
+              "event": "offer_start",
+              "origin": 864
+            },
+            {
+              "t": 903,
+              "site": 10,
+              "event": "offer_start",
+              "origin": 864
+            },
+            {
+              "t": 911,
+              "site": 2,
+              "event": "offer_start",
+              "origin": 864
+            }
+          ],
+          "commands": [
+            [
+              24,
+              0,
+              "send"
+            ],
+            [
+              192,
+              0,
+              "restore"
+            ],
+            [
+              225,
+              15,
+              "write_yes"
+            ],
+            [
+              297,
+              15,
+              "clear_yes"
+            ],
+            [
+              312,
+              0,
+              "write_yes"
+            ],
+            [
+              384,
+              0,
+              "clear_yes"
+            ],
+            [
+              430,
+              2,
+              "write_yes"
+            ],
+            [
+              502,
+              2,
+              "clear_yes"
+            ],
+            [
+              518,
+              10,
+              "write_yes"
+            ],
+            [
+              590,
+              10,
+              "clear_yes"
+            ],
+            [
+              611,
+              13,
+              "write_yes"
+            ],
+            [
+              683,
+              13,
+              "clear_yes"
+            ],
+            [
+              696,
+              0,
+              "relay_no"
+            ],
+            [
+              744,
+              0,
+              "restore_relay"
+            ],
+            [
+              888,
+              0,
+              "send"
+            ],
+            [
+              1056,
+              0,
+              "restore"
+            ],
+            [
+              1089,
+              15,
+              "write_yes"
+            ],
+            [
+              1161,
+              15,
+              "clear_yes"
+            ],
+            [
+              1176,
+              0,
+              "write_yes"
+            ],
+            [
+              1248,
+              0,
+              "clear_yes"
+            ],
+            [
+              1294,
+              2,
+              "write_yes"
+            ],
+            [
+              1366,
+              2,
+              "clear_yes"
+            ],
+            [
+              1382,
+              10,
+              "write_yes"
+            ],
+            [
+              1454,
+              10,
+              "clear_yes"
+            ],
+            [
+              1475,
+              13,
+              "write_yes"
+            ],
+            [
+              1547,
+              13,
+              "clear_yes"
+            ]
+          ],
+          "edits": [
+            [
+              24,
+              0,
+              "send"
+            ],
+            [
+              192,
+              0,
+              "restore"
+            ],
+            [
+              225,
+              15,
+              "write_yes"
+            ],
+            [
+              297,
+              15,
+              "clear_yes"
+            ],
+            [
+              312,
+              0,
+              "write_yes"
+            ],
+            [
+              384,
+              0,
+              "clear_yes"
+            ],
+            [
+              430,
+              2,
+              "write_yes"
+            ],
+            [
+              502,
+              2,
+              "clear_yes"
+            ],
+            [
+              518,
+              10,
+              "write_yes"
+            ],
+            [
+              590,
+              10,
+              "clear_yes"
+            ],
+            [
+              611,
+              13,
+              "write_yes"
+            ],
+            [
+              683,
+              13,
+              "clear_yes"
+            ],
+            [
+              696,
+              0,
+              "relay_no"
+            ],
+            [
+              792,
+              0,
+              "restore_relay"
+            ],
+            [
+              888,
+              0,
+              "send"
+            ],
+            [
+              1056,
+              0,
+              "restore"
+            ],
+            [
+              1089,
+              15,
+              "write_yes"
+            ],
+            [
+              1161,
+              15,
+              "clear_yes"
+            ],
+            [
+              1176,
+              0,
+              "write_yes"
+            ],
+            [
+              1248,
+              0,
+              "clear_yes"
+            ],
+            [
+              1294,
+              2,
+              "write_yes"
+            ],
+            [
+              1366,
+              2,
+              "clear_yes"
+            ],
+            [
+              1382,
+              10,
+              "write_yes"
+            ],
+            [
+              1454,
+              10,
+              "clear_yes"
+            ],
+            [
+              1475,
+              13,
+              "write_yes"
+            ],
+            [
+              1547,
+              13,
+              "clear_yes"
+            ]
+          ],
+          "contacts": [
+            [
+              1632,
+              [
+                0,
+                2,
+                10,
+                13,
+                15
+              ]
+            ]
+          ],
+          "first_due": {
+            "equal": false,
+            "old_commits": []
+          },
+          "read_15": [
+            1,
+            0
+          ],
+          "read_0": [
+            1,
+            0
+          ],
+          "offer_delays": {
+            "2": 47,
+            "10": 39,
+            "13": 36,
+            "15": 34
+          },
+          "same_last_named_slices": false,
+          "stopped": 1632,
+          "receipts": {
+            "0": {
+              "origin": 864,
+              "offers": [
+                936,
+                960
+              ],
+              "grants": [
+                1008,
+                1032
+              ],
+              "receipt_times": [
+                [
+                  1104,
+                  1105,
+                  1128,
+                  1129
+                ],
+                [
+                  1200,
+                  1201,
+                  1224,
+                  1225
+                ],
+                [
+                  1296,
+                  1297,
+                  1320,
+                  1321
+                ],
+                [
+                  1392,
+                  1393,
+                  1416,
+                  1417
+                ],
+                [
+                  1488,
+                  1489,
+                  1512,
+                  1513
+                ]
+              ]
+            },
+            "2": {
+              "origin": 864,
+              "offers": [
+                934,
+                958
+              ],
+              "grants": [
+                1006,
+                1030
+              ],
+              "receipt_times": [
+                [
+                  1126,
+                  1127,
+                  1150,
+                  1151
+                ],
+                [
+                  1222,
+                  1223,
+                  1246,
+                  1247
+                ],
+                [
+                  1318,
+                  1319,
+                  1342,
+                  1343
+                ],
+                [
+                  1414,
+                  1415,
+                  1438,
+                  1439
+                ],
+                [
+                  1510,
+                  1511,
+                  1534,
+                  1535
+                ]
+              ]
+            },
+            "10": {
+              "origin": 864,
+              "offers": [
+                926,
+                950
+              ],
+              "grants": [
+                998,
+                1022
+              ],
+              "receipt_times": [
+                [
+                  1118,
+                  1119,
+                  1142,
+                  1143
+                ],
+                [
+                  1214,
+                  1215,
+                  1238,
+                  1239
+                ],
+                [
+                  1310,
+                  1311,
+                  1334,
+                  1335
+                ],
+                [
+                  1406,
+                  1407,
+                  1430,
+                  1431
+                ],
+                [
+                  1502,
+                  1503,
+                  1526,
+                  1527
+                ]
+              ]
+            },
+            "13": {
+              "origin": 864,
+              "offers": [
+                923,
+                947
+              ],
+              "grants": [
+                995,
+                1019
+              ],
+              "receipt_times": [
+                [
+                  1115,
+                  1116,
+                  1139,
+                  1140
+                ],
+                [
+                  1211,
+                  1212,
+                  1235,
+                  1236
+                ],
+                [
+                  1307,
+                  1308,
+                  1331,
+                  1332
+                ],
+                [
+                  1403,
+                  1404,
+                  1427,
+                  1428
+                ],
+                [
+                  1499,
+                  1500,
+                  1523,
+                  1524
+                ]
+              ]
+            },
+            "15": {
+              "origin": 864,
+              "offers": [
+                921,
+                945
+              ],
+              "grants": [
+                993,
+                1017
+              ],
+              "receipt_times": [
+                [
+                  1113,
+                  1114,
+                  1137,
+                  1138
+                ],
+                [
+                  1209,
+                  1210,
+                  1233,
+                  1234
+                ],
+                [
+                  1305,
+                  1306,
+                  1329,
+                  1330
+                ],
+                [
+                  1401,
+                  1402,
+                  1425,
+                  1426
+                ],
+                [
+                  1497,
+                  1498,
+                  1521,
+                  1522
+                ]
+              ]
+            }
+          },
+          "physical_contact": {
+            "tick": 1632,
+            "vertices": 19,
+            "photons": [
+              1,
+              1
+            ],
+            "conserved_totals": [
+              28,
+              0
+            ],
+            "named_match": true
+          },
+          "last_vertices": 19
+        },
+        "grant13_delay96": {
+          "same_objects": true,
+          "events": [
+            {
+              "t": 850,
+              "site": 15,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 852,
+              "site": 13,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 855,
+              "site": 10,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 863,
+              "site": 2,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 865,
+              "site": 0,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": true,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": 4,
+                "own_write": 696,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 912,
+              "site": 0,
+              "event": "payer_start",
+              "origin": 912
+            },
+            {
+              "t": 946,
+              "site": 15,
+              "event": "offer_start",
+              "origin": 912
+            },
+            {
+              "t": 948,
+              "site": 13,
+              "event": "offer_start",
+              "origin": 912
+            },
+            {
+              "t": 951,
+              "site": 10,
+              "event": "offer_start",
+              "origin": 912
+            },
+            {
+              "t": 959,
+              "site": 2,
+              "event": "offer_start",
+              "origin": 912
+            }
+          ],
+          "commands": [
+            [
+              24,
+              0,
+              "send"
+            ],
+            [
+              192,
+              0,
+              "restore"
+            ],
+            [
+              225,
+              15,
+              "write_yes"
+            ],
+            [
+              297,
+              15,
+              "clear_yes"
+            ],
+            [
+              312,
+              0,
+              "write_yes"
+            ],
+            [
+              384,
+              0,
+              "clear_yes"
+            ],
+            [
+              430,
+              2,
+              "write_yes"
+            ],
+            [
+              502,
+              2,
+              "clear_yes"
+            ],
+            [
+              518,
+              10,
+              "write_yes"
+            ],
+            [
+              590,
+              10,
+              "clear_yes"
+            ],
+            [
+              611,
+              13,
+              "write_yes"
+            ],
+            [
+              683,
+              13,
+              "clear_yes"
+            ],
+            [
+              696,
+              0,
+              "relay_no"
+            ],
+            [
+              744,
+              0,
+              "restore_relay"
+            ],
+            [
+              936,
+              0,
+              "send"
+            ],
+            [
+              1104,
+              0,
+              "restore"
+            ],
+            [
+              1137,
+              15,
+              "write_yes"
+            ],
+            [
+              1209,
+              15,
+              "clear_yes"
+            ],
+            [
+              1224,
+              0,
+              "write_yes"
+            ],
+            [
+              1296,
+              0,
+              "clear_yes"
+            ],
+            [
+              1342,
+              2,
+              "write_yes"
+            ],
+            [
+              1414,
+              2,
+              "clear_yes"
+            ],
+            [
+              1430,
+              10,
+              "write_yes"
+            ],
+            [
+              1502,
+              10,
+              "clear_yes"
+            ],
+            [
+              1523,
+              13,
+              "write_yes"
+            ],
+            [
+              1595,
+              13,
+              "clear_yes"
+            ]
+          ],
+          "edits": [
+            [
+              24,
+              0,
+              "send"
+            ],
+            [
+              192,
+              0,
+              "restore"
+            ],
+            [
+              225,
+              15,
+              "write_yes"
+            ],
+            [
+              297,
+              15,
+              "clear_yes"
+            ],
+            [
+              312,
+              0,
+              "write_yes"
+            ],
+            [
+              384,
+              0,
+              "clear_yes"
+            ],
+            [
+              430,
+              2,
+              "write_yes"
+            ],
+            [
+              502,
+              2,
+              "clear_yes"
+            ],
+            [
+              518,
+              10,
+              "write_yes"
+            ],
+            [
+              590,
+              10,
+              "clear_yes"
+            ],
+            [
+              611,
+              13,
+              "write_yes"
+            ],
+            [
+              683,
+              13,
+              "clear_yes"
+            ],
+            [
+              696,
+              0,
+              "relay_no"
+            ],
+            [
+              840,
+              0,
+              "restore_relay"
+            ],
+            [
+              936,
+              0,
+              "send"
+            ],
+            [
+              1104,
+              0,
+              "restore"
+            ],
+            [
+              1137,
+              15,
+              "write_yes"
+            ],
+            [
+              1209,
+              15,
+              "clear_yes"
+            ],
+            [
+              1224,
+              0,
+              "write_yes"
+            ],
+            [
+              1296,
+              0,
+              "clear_yes"
+            ],
+            [
+              1342,
+              2,
+              "write_yes"
+            ],
+            [
+              1414,
+              2,
+              "clear_yes"
+            ],
+            [
+              1430,
+              10,
+              "write_yes"
+            ],
+            [
+              1502,
+              10,
+              "clear_yes"
+            ],
+            [
+              1523,
+              13,
+              "write_yes"
+            ],
+            [
+              1595,
+              13,
+              "clear_yes"
+            ]
+          ],
+          "contacts": [
+            [
+              1680,
+              [
+                0,
+                2,
+                10,
+                13,
+                15
+              ]
+            ]
+          ],
+          "first_due": {
+            "equal": false,
+            "old_commits": []
+          },
+          "read_15": [
+            1,
+            0
+          ],
+          "read_0": [
+            1,
+            0
+          ],
+          "offer_delays": {
+            "2": 47,
+            "10": 39,
+            "13": 36,
+            "15": 34
+          },
+          "same_last_named_slices": false,
+          "stopped": 1680,
+          "receipts": {
+            "0": {
+              "origin": 912,
+              "offers": [
+                984,
+                1008
+              ],
+              "grants": [
+                1056,
+                1080
+              ],
+              "receipt_times": [
+                [
+                  1152,
+                  1153,
+                  1176,
+                  1177
+                ],
+                [
+                  1248,
+                  1249,
+                  1272,
+                  1273
+                ],
+                [
+                  1344,
+                  1345,
+                  1368,
+                  1369
+                ],
+                [
+                  1440,
+                  1441,
+                  1464,
+                  1465
+                ],
+                [
+                  1536,
+                  1537,
+                  1560,
+                  1561
+                ]
+              ]
+            },
+            "2": {
+              "origin": 912,
+              "offers": [
+                982,
+                1006
+              ],
+              "grants": [
+                1054,
+                1078
+              ],
+              "receipt_times": [
+                [
+                  1174,
+                  1175,
+                  1198,
+                  1199
+                ],
+                [
+                  1270,
+                  1271,
+                  1294,
+                  1295
+                ],
+                [
+                  1366,
+                  1367,
+                  1390,
+                  1391
+                ],
+                [
+                  1462,
+                  1463,
+                  1486,
+                  1487
+                ],
+                [
+                  1558,
+                  1559,
+                  1582,
+                  1583
+                ]
+              ]
+            },
+            "10": {
+              "origin": 912,
+              "offers": [
+                974,
+                998
+              ],
+              "grants": [
+                1046,
+                1070
+              ],
+              "receipt_times": [
+                [
+                  1166,
+                  1167,
+                  1190,
+                  1191
+                ],
+                [
+                  1262,
+                  1263,
+                  1286,
+                  1287
+                ],
+                [
+                  1358,
+                  1359,
+                  1382,
+                  1383
+                ],
+                [
+                  1454,
+                  1455,
+                  1478,
+                  1479
+                ],
+                [
+                  1550,
+                  1551,
+                  1574,
+                  1575
+                ]
+              ]
+            },
+            "13": {
+              "origin": 912,
+              "offers": [
+                971,
+                995
+              ],
+              "grants": [
+                1043,
+                1067
+              ],
+              "receipt_times": [
+                [
+                  1163,
+                  1164,
+                  1187,
+                  1188
+                ],
+                [
+                  1259,
+                  1260,
+                  1283,
+                  1284
+                ],
+                [
+                  1355,
+                  1356,
+                  1379,
+                  1380
+                ],
+                [
+                  1451,
+                  1452,
+                  1475,
+                  1476
+                ],
+                [
+                  1547,
+                  1548,
+                  1571,
+                  1572
+                ]
+              ]
+            },
+            "15": {
+              "origin": 912,
+              "offers": [
+                969,
+                993
+              ],
+              "grants": [
+                1041,
+                1065
+              ],
+              "receipt_times": [
+                [
+                  1161,
+                  1162,
+                  1185,
+                  1186
+                ],
+                [
+                  1257,
+                  1258,
+                  1281,
+                  1282
+                ],
+                [
+                  1353,
+                  1354,
+                  1377,
+                  1378
+                ],
+                [
+                  1449,
+                  1450,
+                  1473,
+                  1474
+                ],
+                [
+                  1545,
+                  1546,
+                  1569,
+                  1570
+                ]
+              ]
+            }
+          },
+          "physical_contact": {
+            "tick": 1680,
+            "vertices": 19,
+            "photons": [
+              1,
+              1
+            ],
+            "conserved_totals": [
+              28,
+              0
+            ],
+            "named_match": true
+          },
+          "last_vertices": 19
+        },
+        "refusal13_normal": {
+          "same_objects": true,
+          "events": [
+            {
+              "t": 754,
+              "site": 15,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": true
+              }
+            },
+            {
+              "t": 756,
+              "site": 13,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": false,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 0,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 759,
+              "site": 10,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": true
+              }
+            },
+            {
+              "t": 767,
+              "site": 2,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": true
+              }
+            },
+            {
+              "t": 769,
+              "site": 0,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": true,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": 4,
+                "own_write": 696,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 816,
+              "site": 0,
+              "event": "payer_start",
+              "origin": 816
+            },
+            {
+              "t": 850,
+              "site": 15,
+              "event": "offer_start",
+              "origin": 816
+            },
+            {
+              "t": 852,
+              "site": 13,
+              "event": "offer_start",
+              "origin": 816
+            },
+            {
+              "t": 855,
+              "site": 10,
+              "event": "offer_start",
+              "origin": 816
+            },
+            {
+              "t": 863,
+              "site": 2,
+              "event": "offer_start",
+              "origin": 816
+            }
+          ],
+          "commands": [
+            [
+              24,
+              0,
+              "send"
+            ],
+            [
+              192,
+              0,
+              "restore"
+            ],
+            [
+              225,
+              15,
+              "write_yes"
+            ],
+            [
+              297,
+              15,
+              "clear_yes"
+            ],
+            [
+              312,
+              0,
+              "write_yes"
+            ],
+            [
+              384,
+              0,
+              "clear_yes"
+            ],
+            [
+              430,
+              2,
+              "write_yes"
+            ],
+            [
+              502,
+              2,
+              "clear_yes"
+            ],
+            [
+              518,
+              10,
+              "write_yes"
+            ],
+            [
+              590,
+              10,
+              "clear_yes"
+            ],
+            [
+              696,
+              0,
+              "relay_no"
+            ],
+            [
+              744,
+              0,
+              "restore_relay"
+            ],
+            [
+              840,
+              0,
+              "send"
+            ],
+            [
+              1008,
+              0,
+              "restore"
+            ],
+            [
+              1041,
+              15,
+              "write_yes"
+            ],
+            [
+              1113,
+              15,
+              "clear_yes"
+            ],
+            [
+              1128,
+              0,
+              "write_yes"
+            ],
+            [
+              1200,
+              0,
+              "clear_yes"
+            ],
+            [
+              1246,
+              2,
+              "write_yes"
+            ],
+            [
+              1318,
+              2,
+              "clear_yes"
+            ],
+            [
+              1334,
+              10,
+              "write_yes"
+            ],
+            [
+              1406,
+              10,
+              "clear_yes"
+            ],
+            [
+              1427,
+              13,
+              "write_yes"
+            ],
+            [
+              1499,
+              13,
+              "clear_yes"
+            ]
+          ],
+          "edits": [
+            [
+              24,
+              0,
+              "send"
+            ],
+            [
+              192,
+              0,
+              "restore"
+            ],
+            [
+              225,
+              15,
+              "write_yes"
+            ],
+            [
+              297,
+              15,
+              "clear_yes"
+            ],
+            [
+              312,
+              0,
+              "write_yes"
+            ],
+            [
+              384,
+              0,
+              "clear_yes"
+            ],
+            [
+              430,
+              2,
+              "write_yes"
+            ],
+            [
+              502,
+              2,
+              "clear_yes"
+            ],
+            [
+              518,
+              10,
+              "write_yes"
+            ],
+            [
+              590,
+              10,
+              "clear_yes"
+            ],
+            [
+              696,
+              0,
+              "relay_no"
+            ],
+            [
+              744,
+              0,
+              "restore_relay"
+            ],
+            [
+              840,
+              0,
+              "send"
+            ],
+            [
+              1008,
+              0,
+              "restore"
+            ],
+            [
+              1041,
+              15,
+              "write_yes"
+            ],
+            [
+              1113,
+              15,
+              "clear_yes"
+            ],
+            [
+              1128,
+              0,
+              "write_yes"
+            ],
+            [
+              1200,
+              0,
+              "clear_yes"
+            ],
+            [
+              1246,
+              2,
+              "write_yes"
+            ],
+            [
+              1318,
+              2,
+              "clear_yes"
+            ],
+            [
+              1334,
+              10,
+              "write_yes"
+            ],
+            [
+              1406,
+              10,
+              "clear_yes"
+            ],
+            [
+              1427,
+              13,
+              "write_yes"
+            ],
+            [
+              1499,
+              13,
+              "clear_yes"
+            ]
+          ],
+          "contacts": [
+            [
+              1584,
+              [
+                0,
+                2,
+                10,
+                13,
+                15
+              ]
+            ]
+          ],
+          "first_due": {
+            "equal": true,
+            "old_commits": []
+          },
+          "read_15": [
+            0,
+            1
+          ],
+          "read_0": [
+            0,
+            1
+          ],
+          "offer_delays": {
+            "2": 47,
+            "10": 39,
+            "13": 36,
+            "15": 34
+          },
+          "same_last_named_slices": false,
+          "stopped": 1584,
+          "receipts": {
+            "0": {
+              "origin": 816,
+              "offers": [
+                888,
+                912
+              ],
+              "grants": [
+                960,
+                984
+              ],
+              "receipt_times": [
+                [
+                  1056,
+                  1057,
+                  1080,
+                  1081
+                ],
+                [
+                  1152,
+                  1153,
+                  1176,
+                  1177
+                ],
+                [
+                  1248,
+                  1249,
+                  1272,
+                  1273
+                ],
+                [
+                  1344,
+                  1345,
+                  1368,
+                  1369
+                ],
+                [
+                  1440,
+                  1441,
+                  1464,
+                  1465
+                ]
+              ]
+            },
+            "2": {
+              "origin": 816,
+              "offers": [
+                886,
+                910
+              ],
+              "grants": [
+                958,
+                982
+              ],
+              "receipt_times": [
+                [
+                  1078,
+                  1079,
+                  1102,
+                  1103
+                ],
+                [
+                  1174,
+                  1175,
+                  1198,
+                  1199
+                ],
+                [
+                  1270,
+                  1271,
+                  1294,
+                  1295
+                ],
+                [
+                  1366,
+                  1367,
+                  1390,
+                  1391
+                ],
+                [
+                  1462,
+                  1463,
+                  1486,
+                  1487
+                ]
+              ]
+            },
+            "10": {
+              "origin": 816,
+              "offers": [
+                878,
+                902
+              ],
+              "grants": [
+                950,
+                974
+              ],
+              "receipt_times": [
+                [
+                  1070,
+                  1071,
+                  1094,
+                  1095
+                ],
+                [
+                  1166,
+                  1167,
+                  1190,
+                  1191
+                ],
+                [
+                  1262,
+                  1263,
+                  1286,
+                  1287
+                ],
+                [
+                  1358,
+                  1359,
+                  1382,
+                  1383
+                ],
+                [
+                  1454,
+                  1455,
+                  1478,
+                  1479
+                ]
+              ]
+            },
+            "13": {
+              "origin": 816,
+              "offers": [
+                875,
+                899
+              ],
+              "grants": [
+                947,
+                971
+              ],
+              "receipt_times": [
+                [
+                  1067,
+                  1068,
+                  1091,
+                  1092
+                ],
+                [
+                  1163,
+                  1164,
+                  1187,
+                  1188
+                ],
+                [
+                  1259,
+                  1260,
+                  1283,
+                  1284
+                ],
+                [
+                  1355,
+                  1356,
+                  1379,
+                  1380
+                ],
+                [
+                  1451,
+                  1452,
+                  1475,
+                  1476
+                ]
+              ]
+            },
+            "15": {
+              "origin": 816,
+              "offers": [
+                873,
+                897
+              ],
+              "grants": [
+                945,
+                969
+              ],
+              "receipt_times": [
+                [
+                  1065,
+                  1066,
+                  1089,
+                  1090
+                ],
+                [
+                  1161,
+                  1162,
+                  1185,
+                  1186
+                ],
+                [
+                  1257,
+                  1258,
+                  1281,
+                  1282
+                ],
+                [
+                  1353,
+                  1354,
+                  1377,
+                  1378
+                ],
+                [
+                  1449,
+                  1450,
+                  1473,
+                  1474
+                ]
+              ]
+            }
+          },
+          "physical_contact": {
+            "tick": 1584,
+            "vertices": 19,
+            "photons": [
+              1,
+              1
+            ],
+            "conserved_totals": [
+              28,
+              0
+            ],
+            "named_match": true
+          },
+          "last_vertices": 19
+        },
+        "refusal13_blocked": {
+          "same_objects": true,
+          "events": [],
+          "commands": [
+            [
+              24,
+              0,
+              "send"
+            ],
+            [
+              192,
+              0,
+              "restore"
+            ],
+            [
+              225,
+              15,
+              "write_yes"
+            ],
+            [
+              297,
+              15,
+              "clear_yes"
+            ],
+            [
+              312,
+              0,
+              "write_yes"
+            ],
+            [
+              384,
+              0,
+              "clear_yes"
+            ],
+            [
+              430,
+              2,
+              "write_yes"
+            ],
+            [
+              502,
+              2,
+              "clear_yes"
+            ],
+            [
+              518,
+              10,
+              "write_yes"
+            ],
+            [
+              590,
+              10,
+              "clear_yes"
+            ],
+            [
+              696,
+              0,
+              "relay_no"
+            ],
+            [
+              744,
+              0,
+              "restore_relay"
+            ]
+          ],
+          "edits": [
+            [
+              24,
+              0,
+              "send"
+            ],
+            [
+              192,
+              0,
+              "restore"
+            ],
+            [
+              225,
+              15,
+              "write_yes"
+            ],
+            [
+              297,
+              15,
+              "clear_yes"
+            ],
+            [
+              312,
+              0,
+              "write_yes"
+            ],
+            [
+              384,
+              0,
+              "clear_yes"
+            ],
+            [
+              430,
+              2,
+              "write_yes"
+            ],
+            [
+              502,
+              2,
+              "clear_yes"
+            ],
+            [
+              518,
+              10,
+              "write_yes"
+            ],
+            [
+              590,
+              10,
+              "clear_yes"
+            ],
+            [
+              696,
+              0,
+              "relay_no"
+            ]
+          ],
+          "contacts": [],
+          "first_due": {
+            "equal": false,
+            "old_commits": []
+          },
+          "read_15": [
+            1,
+            0
+          ],
+          "read_0": [
+            1,
+            0
+          ],
+          "offer_delays": {
+            "2": 47,
+            "10": 39,
+            "13": 36,
+            "15": 34
+          },
+          "same_last_named_slices": true,
+          "stopped": 1728,
+          "receipts": {},
+          "physical_contact": null,
+          "last_vertices": 24
+        },
+        "refusal13_offer_cut": {
+          "same_objects": true,
+          "events": [
+            {
+              "t": 754,
+              "site": 15,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": true
+              }
+            },
+            {
+              "t": 756,
+              "site": 13,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": false,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 0,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 759,
+              "site": 10,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": true
+              }
+            },
+            {
+              "t": 767,
+              "site": 2,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": true
+              }
+            },
+            {
+              "t": 769,
+              "site": 0,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": true,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": 4,
+                "own_write": 696,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 816,
+              "site": 0,
+              "event": "payer_start",
+              "origin": 816
+            }
+          ],
+          "commands": [
+            [
+              24,
+              0,
+              "send"
+            ],
+            [
+              192,
+              0,
+              "restore"
+            ],
+            [
+              225,
+              15,
+              "write_yes"
+            ],
+            [
+              297,
+              15,
+              "clear_yes"
+            ],
+            [
+              312,
+              0,
+              "write_yes"
+            ],
+            [
+              384,
+              0,
+              "clear_yes"
+            ],
+            [
+              430,
+              2,
+              "write_yes"
+            ],
+            [
+              502,
+              2,
+              "clear_yes"
+            ],
+            [
+              518,
+              10,
+              "write_yes"
+            ],
+            [
+              590,
+              10,
+              "clear_yes"
+            ],
+            [
+              696,
+              0,
+              "relay_no"
+            ],
+            [
+              744,
+              0,
+              "restore_relay"
+            ],
+            [
+              840,
+              0,
+              "send"
+            ]
+          ],
+          "edits": [
+            [
+              24,
+              0,
+              "send"
+            ],
+            [
+              192,
+              0,
+              "restore"
+            ],
+            [
+              225,
+              15,
+              "write_yes"
+            ],
+            [
+              297,
+              15,
+              "clear_yes"
+            ],
+            [
+              312,
+              0,
+              "write_yes"
+            ],
+            [
+              384,
+              0,
+              "clear_yes"
+            ],
+            [
+              430,
+              2,
+              "write_yes"
+            ],
+            [
+              502,
+              2,
+              "clear_yes"
+            ],
+            [
+              518,
+              10,
+              "write_yes"
+            ],
+            [
+              590,
+              10,
+              "clear_yes"
+            ],
+            [
+              696,
+              0,
+              "relay_no"
+            ],
+            [
+              744,
+              0,
+              "restore_relay"
+            ]
+          ],
+          "contacts": [],
+          "first_due": {
+            "equal": true,
+            "old_commits": []
+          },
+          "read_15": [
+            0,
+            1
+          ],
+          "read_0": [
+            0,
+            1
+          ],
+          "offer_delays": {
+            "2": 47,
+            "10": 39,
+            "13": 36,
+            "15": 34
+          },
+          "same_last_named_slices": true,
+          "stopped": 1728,
+          "receipts": {},
+          "physical_contact": null,
+          "last_vertices": 24
+        },
+        "refusal13_delay48": {
+          "same_objects": true,
+          "events": [
+            {
+              "t": 802,
+              "site": 15,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": true
+              }
+            },
+            {
+              "t": 804,
+              "site": 13,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": false,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 0,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 807,
+              "site": 10,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": true
+              }
+            },
+            {
+              "t": 815,
+              "site": 2,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": true
+              }
+            },
+            {
+              "t": 817,
+              "site": 0,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": true,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": 4,
+                "own_write": 696,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 864,
+              "site": 0,
+              "event": "payer_start",
+              "origin": 864
+            },
+            {
+              "t": 898,
+              "site": 15,
+              "event": "offer_start",
+              "origin": 864
+            },
+            {
+              "t": 900,
+              "site": 13,
+              "event": "offer_start",
+              "origin": 864
+            },
+            {
+              "t": 903,
+              "site": 10,
+              "event": "offer_start",
+              "origin": 864
+            },
+            {
+              "t": 911,
+              "site": 2,
+              "event": "offer_start",
+              "origin": 864
+            }
+          ],
+          "commands": [
+            [
+              24,
+              0,
+              "send"
+            ],
+            [
+              192,
+              0,
+              "restore"
+            ],
+            [
+              225,
+              15,
+              "write_yes"
+            ],
+            [
+              297,
+              15,
+              "clear_yes"
+            ],
+            [
+              312,
+              0,
+              "write_yes"
+            ],
+            [
+              384,
+              0,
+              "clear_yes"
+            ],
+            [
+              430,
+              2,
+              "write_yes"
+            ],
+            [
+              502,
+              2,
+              "clear_yes"
+            ],
+            [
+              518,
+              10,
+              "write_yes"
+            ],
+            [
+              590,
+              10,
+              "clear_yes"
+            ],
+            [
+              696,
+              0,
+              "relay_no"
+            ],
+            [
+              744,
+              0,
+              "restore_relay"
+            ],
+            [
+              888,
+              0,
+              "send"
+            ],
+            [
+              1056,
+              0,
+              "restore"
+            ],
+            [
+              1089,
+              15,
+              "write_yes"
+            ],
+            [
+              1161,
+              15,
+              "clear_yes"
+            ],
+            [
+              1176,
+              0,
+              "write_yes"
+            ],
+            [
+              1248,
+              0,
+              "clear_yes"
+            ],
+            [
+              1294,
+              2,
+              "write_yes"
+            ],
+            [
+              1366,
+              2,
+              "clear_yes"
+            ],
+            [
+              1382,
+              10,
+              "write_yes"
+            ],
+            [
+              1454,
+              10,
+              "clear_yes"
+            ],
+            [
+              1475,
+              13,
+              "write_yes"
+            ],
+            [
+              1547,
+              13,
+              "clear_yes"
+            ]
+          ],
+          "edits": [
+            [
+              24,
+              0,
+              "send"
+            ],
+            [
+              192,
+              0,
+              "restore"
+            ],
+            [
+              225,
+              15,
+              "write_yes"
+            ],
+            [
+              297,
+              15,
+              "clear_yes"
+            ],
+            [
+              312,
+              0,
+              "write_yes"
+            ],
+            [
+              384,
+              0,
+              "clear_yes"
+            ],
+            [
+              430,
+              2,
+              "write_yes"
+            ],
+            [
+              502,
+              2,
+              "clear_yes"
+            ],
+            [
+              518,
+              10,
+              "write_yes"
+            ],
+            [
+              590,
+              10,
+              "clear_yes"
+            ],
+            [
+              696,
+              0,
+              "relay_no"
+            ],
+            [
+              792,
+              0,
+              "restore_relay"
+            ],
+            [
+              888,
+              0,
+              "send"
+            ],
+            [
+              1056,
+              0,
+              "restore"
+            ],
+            [
+              1089,
+              15,
+              "write_yes"
+            ],
+            [
+              1161,
+              15,
+              "clear_yes"
+            ],
+            [
+              1176,
+              0,
+              "write_yes"
+            ],
+            [
+              1248,
+              0,
+              "clear_yes"
+            ],
+            [
+              1294,
+              2,
+              "write_yes"
+            ],
+            [
+              1366,
+              2,
+              "clear_yes"
+            ],
+            [
+              1382,
+              10,
+              "write_yes"
+            ],
+            [
+              1454,
+              10,
+              "clear_yes"
+            ],
+            [
+              1475,
+              13,
+              "write_yes"
+            ],
+            [
+              1547,
+              13,
+              "clear_yes"
+            ]
+          ],
+          "contacts": [
+            [
+              1632,
+              [
+                0,
+                2,
+                10,
+                13,
+                15
+              ]
+            ]
+          ],
+          "first_due": {
+            "equal": false,
+            "old_commits": []
+          },
+          "read_15": [
+            1,
+            0
+          ],
+          "read_0": [
+            1,
+            0
+          ],
+          "offer_delays": {
+            "2": 47,
+            "10": 39,
+            "13": 36,
+            "15": 34
+          },
+          "same_last_named_slices": false,
+          "stopped": 1632,
+          "receipts": {
+            "0": {
+              "origin": 864,
+              "offers": [
+                936,
+                960
+              ],
+              "grants": [
+                1008,
+                1032
+              ],
+              "receipt_times": [
+                [
+                  1104,
+                  1105,
+                  1128,
+                  1129
+                ],
+                [
+                  1200,
+                  1201,
+                  1224,
+                  1225
+                ],
+                [
+                  1296,
+                  1297,
+                  1320,
+                  1321
+                ],
+                [
+                  1392,
+                  1393,
+                  1416,
+                  1417
+                ],
+                [
+                  1488,
+                  1489,
+                  1512,
+                  1513
+                ]
+              ]
+            },
+            "2": {
+              "origin": 864,
+              "offers": [
+                934,
+                958
+              ],
+              "grants": [
+                1006,
+                1030
+              ],
+              "receipt_times": [
+                [
+                  1126,
+                  1127,
+                  1150,
+                  1151
+                ],
+                [
+                  1222,
+                  1223,
+                  1246,
+                  1247
+                ],
+                [
+                  1318,
+                  1319,
+                  1342,
+                  1343
+                ],
+                [
+                  1414,
+                  1415,
+                  1438,
+                  1439
+                ],
+                [
+                  1510,
+                  1511,
+                  1534,
+                  1535
+                ]
+              ]
+            },
+            "10": {
+              "origin": 864,
+              "offers": [
+                926,
+                950
+              ],
+              "grants": [
+                998,
+                1022
+              ],
+              "receipt_times": [
+                [
+                  1118,
+                  1119,
+                  1142,
+                  1143
+                ],
+                [
+                  1214,
+                  1215,
+                  1238,
+                  1239
+                ],
+                [
+                  1310,
+                  1311,
+                  1334,
+                  1335
+                ],
+                [
+                  1406,
+                  1407,
+                  1430,
+                  1431
+                ],
+                [
+                  1502,
+                  1503,
+                  1526,
+                  1527
+                ]
+              ]
+            },
+            "13": {
+              "origin": 864,
+              "offers": [
+                923,
+                947
+              ],
+              "grants": [
+                995,
+                1019
+              ],
+              "receipt_times": [
+                [
+                  1115,
+                  1116,
+                  1139,
+                  1140
+                ],
+                [
+                  1211,
+                  1212,
+                  1235,
+                  1236
+                ],
+                [
+                  1307,
+                  1308,
+                  1331,
+                  1332
+                ],
+                [
+                  1403,
+                  1404,
+                  1427,
+                  1428
+                ],
+                [
+                  1499,
+                  1500,
+                  1523,
+                  1524
+                ]
+              ]
+            },
+            "15": {
+              "origin": 864,
+              "offers": [
+                921,
+                945
+              ],
+              "grants": [
+                993,
+                1017
+              ],
+              "receipt_times": [
+                [
+                  1113,
+                  1114,
+                  1137,
+                  1138
+                ],
+                [
+                  1209,
+                  1210,
+                  1233,
+                  1234
+                ],
+                [
+                  1305,
+                  1306,
+                  1329,
+                  1330
+                ],
+                [
+                  1401,
+                  1402,
+                  1425,
+                  1426
+                ],
+                [
+                  1497,
+                  1498,
+                  1521,
+                  1522
+                ]
+              ]
+            }
+          },
+          "physical_contact": {
+            "tick": 1632,
+            "vertices": 19,
+            "photons": [
+              1,
+              1
+            ],
+            "conserved_totals": [
+              28,
+              0
+            ],
+            "named_match": true
+          },
+          "last_vertices": 19
+        },
+        "refusal13_delay96": {
+          "same_objects": true,
+          "events": [
+            {
+              "t": 850,
+              "site": 15,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": true
+              }
+            },
+            {
+              "t": 852,
+              "site": 13,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": false,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 0,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 855,
+              "site": 10,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": true
+              }
+            },
+            {
+              "t": 863,
+              "site": 2,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": false,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": null,
+                "own_write": null,
+                "heard_no": true
+              }
+            },
+            {
+              "t": 865,
+              "site": 0,
+              "event": "clear",
+              "origin": null,
+              "before": {
+                "armed": true,
+                "granted": false,
+                "offered": true,
+                "sent": true,
+                "receipts": 20,
+                "grants": 2,
+                "offers": 2,
+                "missing": 4,
+                "own_write": 696,
+                "heard_no": false
+              }
+            },
+            {
+              "t": 912,
+              "site": 0,
+              "event": "payer_start",
+              "origin": 912
+            },
+            {
+              "t": 946,
+              "site": 15,
+              "event": "offer_start",
+              "origin": 912
+            },
+            {
+              "t": 948,
+              "site": 13,
+              "event": "offer_start",
+              "origin": 912
+            },
+            {
+              "t": 951,
+              "site": 10,
+              "event": "offer_start",
+              "origin": 912
+            },
+            {
+              "t": 959,
+              "site": 2,
+              "event": "offer_start",
+              "origin": 912
+            }
+          ],
+          "commands": [
+            [
+              24,
+              0,
+              "send"
+            ],
+            [
+              192,
+              0,
+              "restore"
+            ],
+            [
+              225,
+              15,
+              "write_yes"
+            ],
+            [
+              297,
+              15,
+              "clear_yes"
+            ],
+            [
+              312,
+              0,
+              "write_yes"
+            ],
+            [
+              384,
+              0,
+              "clear_yes"
+            ],
+            [
+              430,
+              2,
+              "write_yes"
+            ],
+            [
+              502,
+              2,
+              "clear_yes"
+            ],
+            [
+              518,
+              10,
+              "write_yes"
+            ],
+            [
+              590,
+              10,
+              "clear_yes"
+            ],
+            [
+              696,
+              0,
+              "relay_no"
+            ],
+            [
+              744,
+              0,
+              "restore_relay"
+            ],
+            [
+              936,
+              0,
+              "send"
+            ],
+            [
+              1104,
+              0,
+              "restore"
+            ],
+            [
+              1137,
+              15,
+              "write_yes"
+            ],
+            [
+              1209,
+              15,
+              "clear_yes"
+            ],
+            [
+              1224,
+              0,
+              "write_yes"
+            ],
+            [
+              1296,
+              0,
+              "clear_yes"
+            ],
+            [
+              1342,
+              2,
+              "write_yes"
+            ],
+            [
+              1414,
+              2,
+              "clear_yes"
+            ],
+            [
+              1430,
+              10,
+              "write_yes"
+            ],
+            [
+              1502,
+              10,
+              "clear_yes"
+            ],
+            [
+              1523,
+              13,
+              "write_yes"
+            ],
+            [
+              1595,
+              13,
+              "clear_yes"
+            ]
+          ],
+          "edits": [
+            [
+              24,
+              0,
+              "send"
+            ],
+            [
+              192,
+              0,
+              "restore"
+            ],
+            [
+              225,
+              15,
+              "write_yes"
+            ],
+            [
+              297,
+              15,
+              "clear_yes"
+            ],
+            [
+              312,
+              0,
+              "write_yes"
+            ],
+            [
+              384,
+              0,
+              "clear_yes"
+            ],
+            [
+              430,
+              2,
+              "write_yes"
+            ],
+            [
+              502,
+              2,
+              "clear_yes"
+            ],
+            [
+              518,
+              10,
+              "write_yes"
+            ],
+            [
+              590,
+              10,
+              "clear_yes"
+            ],
+            [
+              696,
+              0,
+              "relay_no"
+            ],
+            [
+              840,
+              0,
+              "restore_relay"
+            ],
+            [
+              936,
+              0,
+              "send"
+            ],
+            [
+              1104,
+              0,
+              "restore"
+            ],
+            [
+              1137,
+              15,
+              "write_yes"
+            ],
+            [
+              1209,
+              15,
+              "clear_yes"
+            ],
+            [
+              1224,
+              0,
+              "write_yes"
+            ],
+            [
+              1296,
+              0,
+              "clear_yes"
+            ],
+            [
+              1342,
+              2,
+              "write_yes"
+            ],
+            [
+              1414,
+              2,
+              "clear_yes"
+            ],
+            [
+              1430,
+              10,
+              "write_yes"
+            ],
+            [
+              1502,
+              10,
+              "clear_yes"
+            ],
+            [
+              1523,
+              13,
+              "write_yes"
+            ],
+            [
+              1595,
+              13,
+              "clear_yes"
+            ]
+          ],
+          "contacts": [
+            [
+              1680,
+              [
+                0,
+                2,
+                10,
+                13,
+                15
+              ]
+            ]
+          ],
+          "first_due": {
+            "equal": false,
+            "old_commits": []
+          },
+          "read_15": [
+            1,
+            0
+          ],
+          "read_0": [
+            1,
+            0
+          ],
+          "offer_delays": {
+            "2": 47,
+            "10": 39,
+            "13": 36,
+            "15": 34
+          },
+          "same_last_named_slices": false,
+          "stopped": 1680,
+          "receipts": {
+            "0": {
+              "origin": 912,
+              "offers": [
+                984,
+                1008
+              ],
+              "grants": [
+                1056,
+                1080
+              ],
+              "receipt_times": [
+                [
+                  1152,
+                  1153,
+                  1176,
+                  1177
+                ],
+                [
+                  1248,
+                  1249,
+                  1272,
+                  1273
+                ],
+                [
+                  1344,
+                  1345,
+                  1368,
+                  1369
+                ],
+                [
+                  1440,
+                  1441,
+                  1464,
+                  1465
+                ],
+                [
+                  1536,
+                  1537,
+                  1560,
+                  1561
+                ]
+              ]
+            },
+            "2": {
+              "origin": 912,
+              "offers": [
+                982,
+                1006
+              ],
+              "grants": [
+                1054,
+                1078
+              ],
+              "receipt_times": [
+                [
+                  1174,
+                  1175,
+                  1198,
+                  1199
+                ],
+                [
+                  1270,
+                  1271,
+                  1294,
+                  1295
+                ],
+                [
+                  1366,
+                  1367,
+                  1390,
+                  1391
+                ],
+                [
+                  1462,
+                  1463,
+                  1486,
+                  1487
+                ],
+                [
+                  1558,
+                  1559,
+                  1582,
+                  1583
+                ]
+              ]
+            },
+            "10": {
+              "origin": 912,
+              "offers": [
+                974,
+                998
+              ],
+              "grants": [
+                1046,
+                1070
+              ],
+              "receipt_times": [
+                [
+                  1166,
+                  1167,
+                  1190,
+                  1191
+                ],
+                [
+                  1262,
+                  1263,
+                  1286,
+                  1287
+                ],
+                [
+                  1358,
+                  1359,
+                  1382,
+                  1383
+                ],
+                [
+                  1454,
+                  1455,
+                  1478,
+                  1479
+                ],
+                [
+                  1550,
+                  1551,
+                  1574,
+                  1575
+                ]
+              ]
+            },
+            "13": {
+              "origin": 912,
+              "offers": [
+                971,
+                995
+              ],
+              "grants": [
+                1043,
+                1067
+              ],
+              "receipt_times": [
+                [
+                  1163,
+                  1164,
+                  1187,
+                  1188
+                ],
+                [
+                  1259,
+                  1260,
+                  1283,
+                  1284
+                ],
+                [
+                  1355,
+                  1356,
+                  1379,
+                  1380
+                ],
+                [
+                  1451,
+                  1452,
+                  1475,
+                  1476
+                ],
+                [
+                  1547,
+                  1548,
+                  1571,
+                  1572
+                ]
+              ]
+            },
+            "15": {
+              "origin": 912,
+              "offers": [
+                969,
+                993
+              ],
+              "grants": [
+                1041,
+                1065
+              ],
+              "receipt_times": [
+                [
+                  1161,
+                  1162,
+                  1185,
+                  1186
+                ],
+                [
+                  1257,
+                  1258,
+                  1281,
+                  1282
+                ],
+                [
+                  1353,
+                  1354,
+                  1377,
+                  1378
+                ],
+                [
+                  1449,
+                  1450,
+                  1473,
+                  1474
+                ],
+                [
+                  1545,
+                  1546,
+                  1569,
+                  1570
+                ]
+              ]
+            }
+          },
+          "physical_contact": {
+            "tick": 1680,
+            "vertices": 19,
+            "photons": [
+              1,
+              1
+            ],
+            "conserved_totals": [
+              28,
+              0
+            ],
+            "named_match": true
+          },
+          "last_vertices": 19
+        }
+      },
+      "dependencies": {
+        "python": "3.12.14"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "08eb2895d27ee282d4ab775b3c3932acf876b474815b6ce7e282f7b010d42f15"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "При исполненном возврате обе истории A дают пять местных очисток, общее начало и точный контакт с 2h. При блокировке возврата все остаются в ожидании.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Испытаны A и пара швов (13,0), постоянный Q, калиброванная фаза и задержки, исправное чтение и доставка нового предложения после разрыва. Правило контроллера является расширением. Физическая калибровка h открыта."
+    ],
+    "next_test": "Испытать потерю первого чтения нового предложения отдельным швом и проверить возможность общего начала без неоднозначности на целый оборот."
+  }
+}
