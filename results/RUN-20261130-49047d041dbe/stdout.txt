@@ -1,0 +1,450 @@
+{
+  "assertions": {
+    "parent_input_hash": true,
+    "forecast_agrees_with_parent_Q08": true,
+    "two_signed_calibration_loads": true,
+    "all_stable_interior_positions": true,
+    "forces_within_registered_tolerance": true,
+    "halving_compliance_converges": true,
+    "marked_A_equals_B": true,
+    "marked_C_less_compressive": true,
+    "contrast_vanishes_on_weak_center": true,
+    "zero_length_coupling_zero_signal": true,
+    "reversing_slope_reverses_force": true
+  },
+  "cases": {
+    "marked": {
+      "A": {
+        "readings": [
+          {
+            "stiffness": 512,
+            "displacement": -0.0016973413758432556,
+            "spring_readout": -0.8690387844317469,
+            "total_curvature": 511.80491638183594
+          },
+          {
+            "stiffness": 1024,
+            "displacement": -0.0008485088223004289,
+            "spring_readout": -0.8688730340356392,
+            "total_curvature": 1023.8045520782471
+          },
+          {
+            "stiffness": 2048,
+            "displacement": -0.0004242138994599323,
+            "spring_readout": -0.8687900660939414,
+            "total_curvature": 2047.804365158081
+          },
+          {
+            "stiffness": 4096,
+            "displacement": -0.0002120968161942055,
+            "spring_readout": -0.8687485591314658,
+            "total_curvature": 4095.804262161255
+          }
+        ],
+        "force_at_reference": -0.8687070521689901,
+        "previous_extrapolation": -0.8687070981522436
+      },
+      "B": {
+        "readings": [
+          {
+            "stiffness": 512,
+            "displacement": -0.0016973413758432556,
+            "spring_readout": -0.8690387844317469,
+            "total_curvature": 511.80491638183594
+          },
+          {
+            "stiffness": 1024,
+            "displacement": -0.0008485088223004289,
+            "spring_readout": -0.8688730340356392,
+            "total_curvature": 1023.8045520782471
+          },
+          {
+            "stiffness": 2048,
+            "displacement": -0.0004242138994599323,
+            "spring_readout": -0.8687900660939414,
+            "total_curvature": 2047.804365158081
+          },
+          {
+            "stiffness": 4096,
+            "displacement": -0.0002120968161942055,
+            "spring_readout": -0.8687485591314658,
+            "total_curvature": 4095.804262161255
+          }
+        ],
+        "force_at_reference": -0.8687070521689901,
+        "previous_extrapolation": -0.8687070981522436
+      },
+      "C": {
+        "readings": [
+          {
+            "stiffness": 512,
+            "displacement": -0.0016846069451962246,
+            "spring_readout": -0.862518755940467,
+            "total_curvature": 511.7810363769531
+          },
+          {
+            "stiffness": 1024,
+            "displacement": -0.0008421231185433997,
+            "spring_readout": -0.8623340733884413,
+            "total_curvature": 1023.7805576324463
+          },
+          {
+            "stiffness": 2048,
+            "displacement": -0.0004210164123445342,
+            "spring_readout": -0.862241612481606,
+            "total_curvature": 2047.7803173065186
+          },
+          {
+            "stiffness": 4096,
+            "displacement": -0.0002104969121663497,
+            "spring_readout": -0.8621953522333684,
+            "total_curvature": 4095.7801837921143
+          }
+        ],
+        "force_at_reference": -0.8621490919851308,
+        "previous_extrapolation": -0.8621491515747708
+      }
+    },
+    "weak_center": {
+      "A": {
+        "readings": [
+          {
+            "stiffness": 512,
+            "displacement": -0.00042431847102517554,
+            "spring_readout": -0.21725105716488988,
+            "total_curvature": 511.8249206542969
+          },
+          {
+            "stiffness": 1024,
+            "displacement": -0.00021212295322454934,
+            "spring_readout": -0.21721390410193853,
+            "total_curvature": 1023.8248996734619
+          },
+          {
+            "stiffness": 2048,
+            "displacement": -0.00010605240746749251,
+            "spring_readout": -0.21719533049342465,
+            "total_curvature": 2047.8248863220215
+          },
+          {
+            "stiffness": 4096,
+            "displacement": -5.3023936659265554e-05,
+            "spring_readout": -0.2171860445563517,
+            "total_curvature": 4095.82488822937
+          }
+        ],
+        "force_at_reference": -0.21717675861927876,
+        "previous_extrapolation": -0.21717675688491078
+      },
+      "B": {
+        "readings": [
+          {
+            "stiffness": 512,
+            "displacement": -0.00042431847102517554,
+            "spring_readout": -0.21725105716488988,
+            "total_curvature": 511.8249206542969
+          },
+          {
+            "stiffness": 1024,
+            "displacement": -0.00021212295322454934,
+            "spring_readout": -0.21721390410193853,
+            "total_curvature": 1023.8248996734619
+          },
+          {
+            "stiffness": 2048,
+            "displacement": -0.00010605240746749251,
+            "spring_readout": -0.21719533049342465,
+            "total_curvature": 2047.8248863220215
+          },
+          {
+            "stiffness": 4096,
+            "displacement": -5.3023936659265554e-05,
+            "spring_readout": -0.2171860445563517,
+            "total_curvature": 4095.82488822937
+          }
+        ],
+        "force_at_reference": -0.21717675861927876,
+        "previous_extrapolation": -0.21717675688491078
+      },
+      "C": {
+        "readings": [
+          {
+            "stiffness": 512,
+            "displacement": -0.00042431847102517554,
+            "spring_readout": -0.21725105716488988,
+            "total_curvature": 511.8249206542969
+          },
+          {
+            "stiffness": 1024,
+            "displacement": -0.00021212295322454934,
+            "spring_readout": -0.21721390410193853,
+            "total_curvature": 1023.8248996734619
+          },
+          {
+            "stiffness": 2048,
+            "displacement": -0.00010605240746749251,
+            "spring_readout": -0.21719533049342465,
+            "total_curvature": 2047.8248863220215
+          },
+          {
+            "stiffness": 4096,
+            "displacement": -5.3023936659265554e-05,
+            "spring_readout": -0.2171860445563517,
+            "total_curvature": 4095.82488822937
+          }
+        ],
+        "force_at_reference": -0.21717675861927876,
+        "previous_extrapolation": -0.21717675688491078
+      }
+    },
+    "uncoupled": {
+      "A": {
+        "readings": [
+          {
+            "stiffness": 512,
+            "displacement": 0.0,
+            "spring_readout": 0.0,
+            "total_curvature": 512.0
+          },
+          {
+            "stiffness": 1024,
+            "displacement": 0.0,
+            "spring_readout": 0.0,
+            "total_curvature": 1024.0
+          },
+          {
+            "stiffness": 2048,
+            "displacement": 0.0,
+            "spring_readout": 0.0,
+            "total_curvature": 2048.0
+          },
+          {
+            "stiffness": 4096,
+            "displacement": 0.0,
+            "spring_readout": 0.0,
+            "total_curvature": 4096.0
+          }
+        ],
+        "force_at_reference": 0.0,
+        "previous_extrapolation": 0.0
+      },
+      "B": {
+        "readings": [
+          {
+            "stiffness": 512,
+            "displacement": 0.0,
+            "spring_readout": 0.0,
+            "total_curvature": 512.0
+          },
+          {
+            "stiffness": 1024,
+            "displacement": 0.0,
+            "spring_readout": 0.0,
+            "total_curvature": 1024.0
+          },
+          {
+            "stiffness": 2048,
+            "displacement": 0.0,
+            "spring_readout": 0.0,
+            "total_curvature": 2048.0
+          },
+          {
+            "stiffness": 4096,
+            "displacement": 0.0,
+            "spring_readout": 0.0,
+            "total_curvature": 4096.0
+          }
+        ],
+        "force_at_reference": 0.0,
+        "previous_extrapolation": 0.0
+      },
+      "C": {
+        "readings": [
+          {
+            "stiffness": 512,
+            "displacement": 0.0,
+            "spring_readout": 0.0,
+            "total_curvature": 512.0
+          },
+          {
+            "stiffness": 1024,
+            "displacement": 0.0,
+            "spring_readout": 0.0,
+            "total_curvature": 1024.0
+          },
+          {
+            "stiffness": 2048,
+            "displacement": 0.0,
+            "spring_readout": 0.0,
+            "total_curvature": 2048.0
+          },
+          {
+            "stiffness": 4096,
+            "displacement": 0.0,
+            "spring_readout": 0.0,
+            "total_curvature": 4096.0
+          }
+        ],
+        "force_at_reference": 0.0,
+        "previous_extrapolation": 0.0
+      }
+    },
+    "reversed_slope": {
+      "A": {
+        "readings": [
+          {
+            "stiffness": 512,
+            "displacement": 0.0016973413758432556,
+            "spring_readout": 0.8690387844317469,
+            "total_curvature": 511.80491638183594
+          },
+          {
+            "stiffness": 1024,
+            "displacement": 0.0008485088223004289,
+            "spring_readout": 0.8688730340356392,
+            "total_curvature": 1023.8045520782471
+          },
+          {
+            "stiffness": 2048,
+            "displacement": 0.0004242138994599323,
+            "spring_readout": 0.8687900660939414,
+            "total_curvature": 2047.804365158081
+          },
+          {
+            "stiffness": 4096,
+            "displacement": 0.0002120968161942055,
+            "spring_readout": 0.8687485591314658,
+            "total_curvature": 4095.804262161255
+          }
+        ],
+        "force_at_reference": 0.8687070521689901,
+        "previous_extrapolation": 0.8687070981522436
+      },
+      "B": {
+        "readings": [
+          {
+            "stiffness": 512,
+            "displacement": 0.0016973413758432556,
+            "spring_readout": 0.8690387844317469,
+            "total_curvature": 511.80491638183594
+          },
+          {
+            "stiffness": 1024,
+            "displacement": 0.0008485088223004289,
+            "spring_readout": 0.8688730340356392,
+            "total_curvature": 1023.8045520782471
+          },
+          {
+            "stiffness": 2048,
+            "displacement": 0.0004242138994599323,
+            "spring_readout": 0.8687900660939414,
+            "total_curvature": 2047.804365158081
+          },
+          {
+            "stiffness": 4096,
+            "displacement": 0.0002120968161942055,
+            "spring_readout": 0.8687485591314658,
+            "total_curvature": 4095.804262161255
+          }
+        ],
+        "force_at_reference": 0.8687070521689901,
+        "previous_extrapolation": 0.8687070981522436
+      },
+      "C": {
+        "readings": [
+          {
+            "stiffness": 512,
+            "displacement": 0.0016846069451962246,
+            "spring_readout": 0.862518755940467,
+            "total_curvature": 511.7810363769531
+          },
+          {
+            "stiffness": 1024,
+            "displacement": 0.0008421231185433997,
+            "spring_readout": 0.8623340733884413,
+            "total_curvature": 1023.7805576324463
+          },
+          {
+            "stiffness": 2048,
+            "displacement": 0.0004210164123445342,
+            "spring_readout": 0.862241612481606,
+            "total_curvature": 2047.7803173065186
+          },
+          {
+            "stiffness": 4096,
+            "displacement": 0.0002104969121663497,
+            "spring_readout": 0.8621953522333684,
+            "total_curvature": 4095.7801837921143
+          }
+        ],
+        "force_at_reference": 0.8621490919851308,
+        "previous_extrapolation": 0.8621491515747708
+      }
+    }
+  },
+  "calibration": [
+    {
+      "load": -0.5,
+      "stiffness": 512,
+      "displacement": -0.0009765625,
+      "spring_readout": -0.5,
+      "total_curvature": 512.0
+    },
+    {
+      "load": 0.5,
+      "stiffness": 512,
+      "displacement": 0.0009765625,
+      "spring_readout": 0.5,
+      "total_curvature": 512.0
+    },
+    {
+      "load": -0.5,
+      "stiffness": 1024,
+      "displacement": -0.00048828125,
+      "spring_readout": -0.5,
+      "total_curvature": 1024.0
+    },
+    {
+      "load": 0.5,
+      "stiffness": 1024,
+      "displacement": 0.00048828125,
+      "spring_readout": 0.5,
+      "total_curvature": 1024.0
+    },
+    {
+      "load": -0.5,
+      "stiffness": 2048,
+      "displacement": -0.000244140625,
+      "spring_readout": -0.5,
+      "total_curvature": 2048.0
+    },
+    {
+      "load": 0.5,
+      "stiffness": 2048,
+      "displacement": 0.000244140625,
+      "spring_readout": 0.5,
+      "total_curvature": 2048.0
+    },
+    {
+      "load": -0.5,
+      "stiffness": 4096,
+      "displacement": -0.0001220703125,
+      "spring_readout": -0.5,
+      "total_curvature": 4096.0
+    },
+    {
+      "load": 0.5,
+      "stiffness": 4096,
+      "displacement": 0.0001220703125,
+      "spring_readout": 0.5,
+      "total_curvature": 4096.0
+    }
+  ],
+  "max_force_error": 1.997610166171171e-08,
+  "max_refinement_difference": 5.9589640000190514e-08,
+  "marked_C_minus_A": 0.006557960183859346,
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}

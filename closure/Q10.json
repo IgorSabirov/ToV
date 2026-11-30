@@ -31,7 +31,8 @@
       "six_cycle_phase_ambiguity"
     ],
     "Q-08": [
-      "ssh_wall_number_and_bond_energy"
+      "ssh_wall_number_and_bond_energy",
+      "ssh_marked_bond_force"
     ]
   },
   "residuals": [

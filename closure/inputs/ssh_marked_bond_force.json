@@ -1,0 +1,323 @@
+{
+  "id": "ssh_marked_bond_force",
+  "producer": "Q-08",
+  "consumer": "Q10",
+  "interface": "IF-Q08-Q10-WALL",
+  "parent_input": "closure/inputs/ssh_wall_number_and_bond_energy.json",
+  "parent_input_sha256": "2096968b2f30d51e4efcb3fca9fffc4f988d0197c66b1c969874de8042a4e61b",
+  "forecast_commit": "969865f75b6b5e15370764947f64bddea31678c1",
+  "forecast_path": "experiments/EXP-q08-bond-force/forecast.json",
+  "runs": [
+    "RUN-20261130-49047d041dbe",
+    "RUN-20261130-01adf52a5928"
+  ],
+  "model": "Static adiabatic SSH chain plus one harmonic spring; no external laboratory data.",
+  "units": {
+    "length": "unstrained bond length",
+    "energy": "strong hopping",
+    "force": "strong hopping / unstrained bond length"
+  },
+  "force_sign": "positive for increasing bond length",
+  "reference_length": 1,
+  "observable": "Equilibrium displacement from spectrum-only total-energy minimization. Extrapolate Kx to zero compliance.",
+  "states": {
+    "A": "32 lowest occupied",
+    "B": "33 lowest occupied",
+    "C": "31 lowest and first positive occupied"
+  },
+  "cases": {
+    "marked": {
+      "bond": 30,
+      "slope": 1,
+      "states": {
+        "A": {
+          "forecast": -0.8687070366221871,
+          "measured": -0.8687070521689901,
+          "stiffness": [
+            512,
+            1024,
+            2048,
+            4096
+          ],
+          "displacement": [
+            -0.0016973413758432556,
+            -0.0008485088223004289,
+            -0.0004242138994599323,
+            -0.0002120968161942055
+          ],
+          "raw_spring_force": [
+            -0.8690387844317469,
+            -0.8688730340356392,
+            -0.8687900660939414,
+            -0.8687485591314658
+          ]
+        },
+        "B": {
+          "forecast": -0.8687070366221871,
+          "measured": -0.8687070521689901,
+          "stiffness": [
+            512,
+            1024,
+            2048,
+            4096
+          ],
+          "displacement": [
+            -0.0016973413758432556,
+            -0.0008485088223004289,
+            -0.0004242138994599323,
+            -0.0002120968161942055
+          ],
+          "raw_spring_force": [
+            -0.8690387844317469,
+            -0.8688730340356392,
+            -0.8687900660939414,
+            -0.8687485591314658
+          ]
+        },
+        "C": {
+          "forecast": -0.8621490720090291,
+          "measured": -0.8621490919851308,
+          "stiffness": [
+            512,
+            1024,
+            2048,
+            4096
+          ],
+          "displacement": [
+            -0.0016846069451962246,
+            -0.0008421231185433997,
+            -0.0004210164123445342,
+            -0.0002104969121663497
+          ],
+          "raw_spring_force": [
+            -0.862518755940467,
+            -0.8623340733884413,
+            -0.862241612481606,
+            -0.8621953522333684
+          ]
+        }
+      }
+    },
+    "weak_center": {
+      "bond": 31,
+      "slope": 1,
+      "states": {
+        "A": {
+          "forecast": -0.21717675915241347,
+          "measured": -0.21717675861927876,
+          "stiffness": [
+            512,
+            1024,
+            2048,
+            4096
+          ],
+          "displacement": [
+            -0.00042431847102517554,
+            -0.00021212295322454934,
+            -0.00010605240746749251,
+            -5.3023936659265554e-05
+          ],
+          "raw_spring_force": [
+            -0.21725105716488988,
+            -0.21721390410193853,
+            -0.21719533049342465,
+            -0.2171860445563517
+          ]
+        },
+        "B": {
+          "forecast": -0.21717675915241344,
+          "measured": -0.21717675861927876,
+          "stiffness": [
+            512,
+            1024,
+            2048,
+            4096
+          ],
+          "displacement": [
+            -0.00042431847102517554,
+            -0.00021212295322454934,
+            -0.00010605240746749251,
+            -5.3023936659265554e-05
+          ],
+          "raw_spring_force": [
+            -0.21725105716488988,
+            -0.21721390410193853,
+            -0.21719533049342465,
+            -0.2171860445563517
+          ]
+        },
+        "C": {
+          "forecast": -0.21717675915241383,
+          "measured": -0.21717675861927876,
+          "stiffness": [
+            512,
+            1024,
+            2048,
+            4096
+          ],
+          "displacement": [
+            -0.00042431847102517554,
+            -0.00021212295322454934,
+            -0.00010605240746749251,
+            -5.3023936659265554e-05
+          ],
+          "raw_spring_force": [
+            -0.21725105716488988,
+            -0.21721390410193853,
+            -0.21719533049342465,
+            -0.2171860445563517
+          ]
+        }
+      }
+    },
+    "uncoupled": {
+      "bond": 30,
+      "slope": 0,
+      "states": {
+        "A": {
+          "forecast": -0.0,
+          "measured": 0.0,
+          "stiffness": [
+            512,
+            1024,
+            2048,
+            4096
+          ],
+          "displacement": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_spring_force": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "B": {
+          "forecast": -0.0,
+          "measured": 0.0,
+          "stiffness": [
+            512,
+            1024,
+            2048,
+            4096
+          ],
+          "displacement": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_spring_force": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "C": {
+          "forecast": -0.0,
+          "measured": 0.0,
+          "stiffness": [
+            512,
+            1024,
+            2048,
+            4096
+          ],
+          "displacement": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "raw_spring_force": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "reversed_slope": {
+      "bond": 30,
+      "slope": -1,
+      "states": {
+        "A": {
+          "forecast": 0.8687070366221871,
+          "measured": 0.8687070521689901,
+          "stiffness": [
+            512,
+            1024,
+            2048,
+            4096
+          ],
+          "displacement": [
+            0.0016973413758432556,
+            0.0008485088223004289,
+            0.0004242138994599323,
+            0.0002120968161942055
+          ],
+          "raw_spring_force": [
+            0.8690387844317469,
+            0.8688730340356392,
+            0.8687900660939414,
+            0.8687485591314658
+          ]
+        },
+        "B": {
+          "forecast": 0.8687070366221871,
+          "measured": 0.8687070521689901,
+          "stiffness": [
+            512,
+            1024,
+            2048,
+            4096
+          ],
+          "displacement": [
+            0.0016973413758432556,
+            0.0008485088223004289,
+            0.0004242138994599323,
+            0.0002120968161942055
+          ],
+          "raw_spring_force": [
+            0.8690387844317469,
+            0.8688730340356392,
+            0.8687900660939414,
+            0.8687485591314658
+          ]
+        },
+        "C": {
+          "forecast": 0.8621490720090291,
+          "measured": 0.8621490919851308,
+          "stiffness": [
+            512,
+            1024,
+            2048,
+            4096
+          ],
+          "displacement": [
+            0.0016846069451962246,
+            0.0008421231185433997,
+            0.0004210164123445342,
+            0.0002104969121663497
+          ],
+          "raw_spring_force": [
+            0.862518755940467,
+            0.8623340733884413,
+            0.862241612481606,
+            0.8621953522333684
+          ]
+        }
+      }
+    }
+  },
+  "marked_C_minus_A": 0.006557960183859346,
+  "max_force_error": 1.997610166171171e-08,
+  "force_at_reference_tolerance": 2e-05,
+  "stress_energy_tensor": null,
+  "physical_ToV_metric_response": null
+}
