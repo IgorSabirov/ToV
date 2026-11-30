@@ -1,0 +1,20 @@
+{
+  "snapshot": "RUN-20261130-bccadedcc86a",
+  "proposals": 36,
+  "changed_acceptance": 11,
+  "paired_disagreement": 0.014737877998138103,
+  "branches": {
+    "feedback": {
+      "acceptance": 0.2977621220018618,
+      "mean_Re_W_left": -0.3553386234938249,
+      "mean_area": 4.051456831134765
+    },
+    "fixed_measure": {
+      "acceptance": 0.3125,
+      "mean_Re_W_left": -0.3333333333333333,
+      "mean_area": 4.039734734429252
+    }
+  },
+  "mean_paired_area_contrast": 0.011722096705513607,
+  "absolute_tolerance": 1e-13
+}
