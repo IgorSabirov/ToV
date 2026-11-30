@@ -1,0 +1,128 @@
+{
+  "design_sha256": "3b465a85f0dc22fc49df833918987dab9ff9ecd697cba0a7e252ee43f55f249a",
+  "full_input_journal_sha256": {
+    "13501": "c876677cd00869d65df4dcc992d31202d56fc5ac199963fa1244271f31c57c11",
+    "13502": "1f7d4716ea43799e785a3d1d97802961de0c559c43a382ced9ae4b00862f5b71",
+    "13503": "2b181af75858fbcb57f842338cdd5ba2b5c5208ef4cf73f26a1a4e6fc757e8fa",
+    "13504": "befdf08ea10e188d8448b8d377015de59215b15e4880a54126fac3e5ae9a0f8f"
+  },
+  "trials_per_block": 1999,
+  "chronological": [
+    6,
+    26.94659507265332
+  ],
+  "reverse": [
+    6,
+    26.94659507265332
+  ],
+  "permutations": {
+    "1": {
+      "n_fail_median": 0.0,
+      "n_fail_histogram_0_through_12": [
+        1982,
+        16,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tau_max_q025_q50_q975": [
+        0.5385823362507682,
+        0.6582176978240747,
+        0.8998218115366073
+      ],
+      "n_fail_at_least_observed": 0,
+      "max_tau_at_least_observed": 0,
+      "n_fail_tail_plus_one": 0.0005,
+      "tau_tail_plus_one": 0.0005
+    },
+    "8": {
+      "n_fail_median": 1.0,
+      "n_fail_histogram_0_through_12": [
+        957,
+        528,
+        250,
+        171,
+        55,
+        21,
+        16,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tau_max_q025_q50_q975": [
+        3.2174011125357915,
+        4.425930601134145,
+        9.535756329111262
+      ],
+      "n_fail_at_least_observed": 17,
+      "max_tau_at_least_observed": 0,
+      "n_fail_tail_plus_one": 0.009,
+      "tau_tail_plus_one": 0.0005
+    },
+    "32": {
+      "n_fail_median": 7.0,
+      "n_fail_histogram_0_through_12": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        808,
+        991,
+        167,
+        33,
+        0,
+        0,
+        0
+      ],
+      "tau_max_q025_q50_q975": [
+        10.152616162498326,
+        15.769772793584721,
+        36.11183463337355
+      ],
+      "n_fail_at_least_observed": 1999,
+      "max_tau_at_least_observed": 230,
+      "n_fail_tail_plus_one": 1.0,
+      "tau_tail_plus_one": 0.1155
+    },
+    "64": {
+      "n_fail_median": 7.0,
+      "n_fail_histogram_0_through_12": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        906,
+        700,
+        307,
+        86,
+        0,
+        0,
+        0
+      ],
+      "tau_max_q025_q50_q975": [
+        14.947162188818595,
+        20.580967899788334,
+        36.336074702269045
+      ],
+      "n_fail_at_least_observed": 1999,
+      "max_tau_at_least_observed": 496,
+      "n_fail_tail_plus_one": 1.0,
+      "tau_tail_plus_one": 0.2485
+    }
+  }
+}
