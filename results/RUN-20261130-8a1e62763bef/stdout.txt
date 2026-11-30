@@ -1,0 +1,296 @@
+{
+  "assertions": {
+    "vacuum_equal_edge_all_launches": true,
+    "vacuum_inherited_all_launches": true,
+    "reference_and_vacuum": true,
+    "common_initial_material": true,
+    "native_first_named_returns": true,
+    "distinguishable_metric_controls": true,
+    "same_relay_packet_in_both_worlds": true,
+    "symmetries": true
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "profile": "fast",
+  "calibration": [
+    0,
+    1536
+  ],
+  "tolerance_over_Lstar": "1/1536",
+  "matched_relabellings": 0,
+  "paths": {
+    "A": {
+      "before": {
+        "station": "J(3,4)",
+        "path": [
+          "J(3,4)",
+          "J(5,L(0))",
+          "J(R(0),L(1))",
+          "J(R(1),2)"
+        ],
+        "words": [
+          7,
+          3,
+          1,
+          5
+        ],
+        "clock_trace": [
+          0,
+          2,
+          3,
+          4,
+          6
+        ],
+        "first_return_Q": 8
+      },
+      "after": {
+        "station": "J(R(3),L(4))",
+        "path": [
+          "J(R(3),L(4))",
+          "J(R(4),L(5))",
+          "J(R(5),L(L(0)))",
+          "J(R(L(0)),R(0))",
+          "1",
+          "J(2,L(3))"
+        ],
+        "words": [
+          8,
+          7,
+          0,
+          3,
+          5,
+          5
+        ],
+        "clock_trace": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          8,
+          10
+        ],
+        "first_return_Q": 12
+      },
+      "metric_arcs_in_b_order": {
+        "equal_edge": [
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4"
+        ],
+        "inherited": [
+          "1/8",
+          "1/8",
+          "1/8",
+          "3/16",
+          "1/4",
+          "3/16"
+        ]
+      }
+    },
+    "B": {
+      "before": {
+        "station": "J(3,4)",
+        "path": [
+          "J(3,4)",
+          "J(5,L(0))",
+          "J(R(0),L(1))",
+          "J(R(1),2)"
+        ],
+        "words": [
+          7,
+          3,
+          1,
+          5
+        ],
+        "clock_trace": [
+          0,
+          2,
+          3,
+          4,
+          6
+        ],
+        "first_return_Q": 8
+      },
+      "after": {
+        "station": "J(4,5)",
+        "path": [
+          "J(4,5)",
+          "0",
+          "1",
+          "J(2,3)"
+        ],
+        "words": [
+          3,
+          3,
+          5,
+          5
+        ],
+        "clock_trace": [
+          0,
+          1,
+          2,
+          4,
+          6
+        ],
+        "first_return_Q": 8
+      },
+      "metric_arcs_in_b_order": {
+        "equal_edge": [
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4"
+        ],
+        "inherited": [
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4"
+        ]
+      }
+    }
+  },
+  "raw_clock_packets": {
+    "A": {
+      "before_vacuum": [
+        0,
+        1536
+      ],
+      "launches": [
+        {
+          "direction": "b",
+          "phase": 0,
+          "before": [
+            0,
+            1536
+          ],
+          "after_relay": [
+            0,
+            2560
+          ],
+          "vacuum_equal_edge": [
+            0,
+            2304
+          ],
+          "vacuum_inherited": [
+            0,
+            1536
+          ]
+        }
+      ]
+    },
+    "B": {
+      "before_vacuum": [
+        0,
+        1536
+      ],
+      "launches": [
+        {
+          "direction": "b",
+          "phase": 0,
+          "before": [
+            0,
+            1536
+          ],
+          "after_relay": [
+            0,
+            1536
+          ],
+          "vacuum_equal_edge": [
+            0,
+            1536
+          ],
+          "vacuum_inherited": [
+            0,
+            1536
+          ]
+        }
+      ]
+    }
+  },
+  "primary_comparison": {
+    "relay_equal_edge": {
+      "ratios": {
+        "A": "5/3",
+        "B": "1"
+      },
+      "contrast": "2/3",
+      "fits_locked_law": false
+    },
+    "vacuum_equal_edge": {
+      "ratios": {
+        "A": "3/2",
+        "B": "1"
+      },
+      "contrast": "1/2",
+      "fits_locked_law": true
+    },
+    "relay_inherited": {
+      "ratios": {
+        "A": "5/3",
+        "B": "1"
+      },
+      "contrast": "2/3",
+      "fits_locked_law": false
+    },
+    "vacuum_inherited": {
+      "ratios": {
+        "A": "1",
+        "B": "1"
+      },
+      "contrast": "0",
+      "fits_locked_law": true
+    }
+  },
+  "q10_input": {
+    "held_ring_return": {
+      "unit": "Lstar after one common gated-clock calibration",
+      "primary": {
+        "relay_equal_edge": {
+          "ratios": {
+            "A": "5/3",
+            "B": "1"
+          },
+          "contrast": "2/3",
+          "fits_locked_law": false
+        },
+        "vacuum_equal_edge": {
+          "ratios": {
+            "A": "3/2",
+            "B": "1"
+          },
+          "contrast": "1/2",
+          "fits_locked_law": true
+        },
+        "relay_inherited": {
+          "ratios": {
+            "A": "5/3",
+            "B": "1"
+          },
+          "contrast": "2/3",
+          "fits_locked_law": false
+        },
+        "vacuum_inherited": {
+          "ratios": {
+            "A": "1",
+            "B": "1"
+          },
+          "contrast": "0",
+          "fits_locked_law": true
+        }
+      },
+      "metric_identified": false,
+      "preparations": [
+        "A",
+        "B"
+      ],
+      "scope": "Held slices; native Q routing and imposed occupancy-dependent clock. Vacuum controls use stipulated metrics."
+    }
+  }
+}

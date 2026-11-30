@@ -1,0 +1,39 @@
+{
+  "id": "EXP-q04-ring-return",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-Q04-Q10-Sol"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-ADD-HX",
+    "SRC-SOL"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "code_paths": [
+    "experiments/EXP-q04-ring-return/capture.py",
+    "experiments/EXP-q04-ring-return/read_clock.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "data_paths": [
+    "experiments/EXP-q04-ring-return/lock.json",
+    "experiments/EXP-q04-ring-return/DESIGN.md"
+  ],
+  "observable": "Первый возврат на тот же именованный шов, две отметки одних часов и отношение интервала к общей калибровке.",
+  "criterion": "Трассер обходит каждый удержанный цикл один раз. Общая калибровка и оптические контроли различают два заданных вложения A. Проверяется однозначность метрической интерпретации материального отсчёта.",
+  "argument": "Штатный перенос Q на теневом канале, точный событийный расчёт ворот и независимый проход с постоянной скоростью по контрольным дугам. Считыватель видит только пары целых отметок.",
+  "limit": "Удержанные срезы, модельные ворота, внешние часы и два заданных метрических вложения. Связь собственного цикла кольца с осью Sol открыта.",
+  "next_test": "Независимо проверить скорость передачи на отдельных дугах до и после расщепления."
+}

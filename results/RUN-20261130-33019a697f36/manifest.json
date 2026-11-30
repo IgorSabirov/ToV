@@ -1,0 +1,846 @@
+{
+  "run_id": "RUN-20261130-33019a697f36",
+  "experiment_id": "EXP-q04-ring-return",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "65d495a3cfd61d85e37b048721024e599cd02671",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q04-ring-return/protocol.json",
+        "sha256": "245a5770e2bc16b8d5af7a5fb97a60bae9b64f708ea691a366563c8f21e86c85"
+      },
+      {
+        "path": "experiments/EXP-q04-ring-return/check.py",
+        "sha256": "c31b143b4b07ed5f5739c5e67fffdff3c277e0849f490b4fe203606b890b8fc5"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q04-ring-return/capture.py",
+        "sha256": "df14d7482e5bf372c0238fc7def644c71247ed89e5b8b90fc9878f8dd500bb8d"
+      },
+      {
+        "path": "experiments/EXP-q04-ring-return/read_clock.py",
+        "sha256": "a0253af438d5d8689974cbcbbfc315641d9a26f21db441ca3740465937d9a548"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "245a5770e2bc16b8d5af7a5fb97a60bae9b64f708ea691a366563c8f21e86c85",
+    "config_path": "experiments/EXP-q04-ring-return/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q04-ring-return/lock.json",
+        "sha256": "9a0ac86c0401cd26780114bd3fd5148fe2022ce133a2ffbe1bc429f1718b9253"
+      },
+      {
+        "path": "experiments/EXP-q04-ring-return/DESIGN.md",
+        "sha256": "20d8f7d955f6cde93ecfb647eb3df57b94f93f34cbbfee7c7b7052612b6b345d"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q04-ring-return/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T21:01:54.199855+00:00",
+    "finished_at_utc": "2026-11-30T21:01:54.686028+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "vacuum_equal_edge_all_launches": true,
+        "vacuum_inherited_all_launches": true,
+        "reference_and_vacuum": true,
+        "common_initial_material": true,
+        "native_first_named_returns": true,
+        "distinguishable_metric_controls": true,
+        "same_relay_packet_in_both_worlds": true,
+        "symmetries": true
+      },
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      },
+      "profile": "deep",
+      "calibration": [
+        0,
+        1536
+      ],
+      "tolerance_over_Lstar": "1/1536",
+      "matched_relabellings": 12,
+      "paths": {
+        "A": {
+          "before": {
+            "station": "J(3,4)",
+            "path": [
+              "J(3,4)",
+              "J(5,L(0))",
+              "J(R(0),L(1))",
+              "J(R(1),2)"
+            ],
+            "words": [
+              7,
+              3,
+              1,
+              5
+            ],
+            "clock_trace": [
+              0,
+              2,
+              3,
+              4,
+              6
+            ],
+            "first_return_Q": 8
+          },
+          "after": {
+            "station": "J(R(3),L(4))",
+            "path": [
+              "J(R(3),L(4))",
+              "J(R(4),L(5))",
+              "J(R(5),L(L(0)))",
+              "J(R(L(0)),R(0))",
+              "1",
+              "J(2,L(3))"
+            ],
+            "words": [
+              8,
+              7,
+              0,
+              3,
+              5,
+              5
+            ],
+            "clock_trace": [
+              0,
+              2,
+              4,
+              5,
+              6,
+              8,
+              10
+            ],
+            "first_return_Q": 12
+          },
+          "metric_arcs_in_b_order": {
+            "equal_edge": [
+              "1/4",
+              "1/4",
+              "1/4",
+              "1/4",
+              "1/4",
+              "1/4"
+            ],
+            "inherited": [
+              "1/8",
+              "1/8",
+              "1/8",
+              "3/16",
+              "1/4",
+              "3/16"
+            ]
+          }
+        },
+        "B": {
+          "before": {
+            "station": "J(3,4)",
+            "path": [
+              "J(3,4)",
+              "J(5,L(0))",
+              "J(R(0),L(1))",
+              "J(R(1),2)"
+            ],
+            "words": [
+              7,
+              3,
+              1,
+              5
+            ],
+            "clock_trace": [
+              0,
+              2,
+              3,
+              4,
+              6
+            ],
+            "first_return_Q": 8
+          },
+          "after": {
+            "station": "J(4,5)",
+            "path": [
+              "J(4,5)",
+              "0",
+              "1",
+              "J(2,3)"
+            ],
+            "words": [
+              3,
+              3,
+              5,
+              5
+            ],
+            "clock_trace": [
+              0,
+              1,
+              2,
+              4,
+              6
+            ],
+            "first_return_Q": 8
+          },
+          "metric_arcs_in_b_order": {
+            "equal_edge": [
+              "1/4",
+              "1/4",
+              "1/4",
+              "1/4"
+            ],
+            "inherited": [
+              "1/4",
+              "1/4",
+              "1/4",
+              "1/4"
+            ]
+          }
+        }
+      },
+      "raw_clock_packets": {
+        "A": {
+          "before_vacuum": [
+            0,
+            1536
+          ],
+          "launches": [
+            {
+              "direction": "a",
+              "phase": 0,
+              "before": [
+                0,
+                1536
+              ],
+              "after_relay": [
+                0,
+                2560
+              ],
+              "vacuum_equal_edge": [
+                0,
+                2304
+              ],
+              "vacuum_inherited": [
+                0,
+                1536
+              ]
+            },
+            {
+              "direction": "a",
+              "phase": 1,
+              "before": [
+                256,
+                1536
+              ],
+              "after_relay": [
+                256,
+                2560
+              ],
+              "vacuum_equal_edge": [
+                256,
+                2560
+              ],
+              "vacuum_inherited": [
+                256,
+                1792
+              ]
+            },
+            {
+              "direction": "a",
+              "phase": 2,
+              "before": [
+                512,
+                2048
+              ],
+              "after_relay": [
+                512,
+                3072
+              ],
+              "vacuum_equal_edge": [
+                512,
+                2816
+              ],
+              "vacuum_inherited": [
+                512,
+                2048
+              ]
+            },
+            {
+              "direction": "a",
+              "phase": 3,
+              "before": [
+                768,
+                2048
+              ],
+              "after_relay": [
+                768,
+                3072
+              ],
+              "vacuum_equal_edge": [
+                768,
+                3072
+              ],
+              "vacuum_inherited": [
+                768,
+                2304
+              ]
+            },
+            {
+              "direction": "a",
+              "phase": 4,
+              "before": [
+                1024,
+                2560
+              ],
+              "after_relay": [
+                1024,
+                3584
+              ],
+              "vacuum_equal_edge": [
+                1024,
+                3328
+              ],
+              "vacuum_inherited": [
+                1024,
+                2560
+              ]
+            },
+            {
+              "direction": "a",
+              "phase": 5,
+              "before": [
+                1280,
+                2560
+              ],
+              "after_relay": [
+                1280,
+                3584
+              ],
+              "vacuum_equal_edge": [
+                1280,
+                3584
+              ],
+              "vacuum_inherited": [
+                1280,
+                2816
+              ]
+            },
+            {
+              "direction": "b",
+              "phase": 0,
+              "before": [
+                0,
+                1536
+              ],
+              "after_relay": [
+                0,
+                2560
+              ],
+              "vacuum_equal_edge": [
+                0,
+                2304
+              ],
+              "vacuum_inherited": [
+                0,
+                1536
+              ]
+            },
+            {
+              "direction": "b",
+              "phase": 1,
+              "before": [
+                256,
+                1536
+              ],
+              "after_relay": [
+                256,
+                2560
+              ],
+              "vacuum_equal_edge": [
+                256,
+                2560
+              ],
+              "vacuum_inherited": [
+                256,
+                1792
+              ]
+            },
+            {
+              "direction": "b",
+              "phase": 2,
+              "before": [
+                512,
+                2048
+              ],
+              "after_relay": [
+                512,
+                3072
+              ],
+              "vacuum_equal_edge": [
+                512,
+                2816
+              ],
+              "vacuum_inherited": [
+                512,
+                2048
+              ]
+            },
+            {
+              "direction": "b",
+              "phase": 3,
+              "before": [
+                768,
+                2048
+              ],
+              "after_relay": [
+                768,
+                3072
+              ],
+              "vacuum_equal_edge": [
+                768,
+                3072
+              ],
+              "vacuum_inherited": [
+                768,
+                2304
+              ]
+            },
+            {
+              "direction": "b",
+              "phase": 4,
+              "before": [
+                1024,
+                2560
+              ],
+              "after_relay": [
+                1024,
+                3584
+              ],
+              "vacuum_equal_edge": [
+                1024,
+                3328
+              ],
+              "vacuum_inherited": [
+                1024,
+                2560
+              ]
+            },
+            {
+              "direction": "b",
+              "phase": 5,
+              "before": [
+                1280,
+                2560
+              ],
+              "after_relay": [
+                1280,
+                3584
+              ],
+              "vacuum_equal_edge": [
+                1280,
+                3584
+              ],
+              "vacuum_inherited": [
+                1280,
+                2816
+              ]
+            }
+          ]
+        },
+        "B": {
+          "before_vacuum": [
+            0,
+            1536
+          ],
+          "launches": [
+            {
+              "direction": "a",
+              "phase": 0,
+              "before": [
+                0,
+                1536
+              ],
+              "after_relay": [
+                0,
+                1280
+              ],
+              "vacuum_equal_edge": [
+                0,
+                1536
+              ],
+              "vacuum_inherited": [
+                0,
+                1536
+              ]
+            },
+            {
+              "direction": "a",
+              "phase": 1,
+              "before": [
+                256,
+                1536
+              ],
+              "after_relay": [
+                256,
+                1792
+              ],
+              "vacuum_equal_edge": [
+                256,
+                1792
+              ],
+              "vacuum_inherited": [
+                256,
+                1792
+              ]
+            },
+            {
+              "direction": "a",
+              "phase": 2,
+              "before": [
+                512,
+                2048
+              ],
+              "after_relay": [
+                512,
+                1792
+              ],
+              "vacuum_equal_edge": [
+                512,
+                2048
+              ],
+              "vacuum_inherited": [
+                512,
+                2048
+              ]
+            },
+            {
+              "direction": "a",
+              "phase": 3,
+              "before": [
+                768,
+                2048
+              ],
+              "after_relay": [
+                768,
+                2304
+              ],
+              "vacuum_equal_edge": [
+                768,
+                2304
+              ],
+              "vacuum_inherited": [
+                768,
+                2304
+              ]
+            },
+            {
+              "direction": "a",
+              "phase": 4,
+              "before": [
+                1024,
+                2560
+              ],
+              "after_relay": [
+                1024,
+                2304
+              ],
+              "vacuum_equal_edge": [
+                1024,
+                2560
+              ],
+              "vacuum_inherited": [
+                1024,
+                2560
+              ]
+            },
+            {
+              "direction": "a",
+              "phase": 5,
+              "before": [
+                1280,
+                2560
+              ],
+              "after_relay": [
+                1280,
+                2816
+              ],
+              "vacuum_equal_edge": [
+                1280,
+                2816
+              ],
+              "vacuum_inherited": [
+                1280,
+                2816
+              ]
+            },
+            {
+              "direction": "b",
+              "phase": 0,
+              "before": [
+                0,
+                1536
+              ],
+              "after_relay": [
+                0,
+                1536
+              ],
+              "vacuum_equal_edge": [
+                0,
+                1536
+              ],
+              "vacuum_inherited": [
+                0,
+                1536
+              ]
+            },
+            {
+              "direction": "b",
+              "phase": 1,
+              "before": [
+                256,
+                1536
+              ],
+              "after_relay": [
+                256,
+                1536
+              ],
+              "vacuum_equal_edge": [
+                256,
+                1792
+              ],
+              "vacuum_inherited": [
+                256,
+                1792
+              ]
+            },
+            {
+              "direction": "b",
+              "phase": 2,
+              "before": [
+                512,
+                2048
+              ],
+              "after_relay": [
+                512,
+                2048
+              ],
+              "vacuum_equal_edge": [
+                512,
+                2048
+              ],
+              "vacuum_inherited": [
+                512,
+                2048
+              ]
+            },
+            {
+              "direction": "b",
+              "phase": 3,
+              "before": [
+                768,
+                2048
+              ],
+              "after_relay": [
+                768,
+                2048
+              ],
+              "vacuum_equal_edge": [
+                768,
+                2304
+              ],
+              "vacuum_inherited": [
+                768,
+                2304
+              ]
+            },
+            {
+              "direction": "b",
+              "phase": 4,
+              "before": [
+                1024,
+                2560
+              ],
+              "after_relay": [
+                1024,
+                2560
+              ],
+              "vacuum_equal_edge": [
+                1024,
+                2560
+              ],
+              "vacuum_inherited": [
+                1024,
+                2560
+              ]
+            },
+            {
+              "direction": "b",
+              "phase": 5,
+              "before": [
+                1280,
+                2560
+              ],
+              "after_relay": [
+                1280,
+                2560
+              ],
+              "vacuum_equal_edge": [
+                1280,
+                2816
+              ],
+              "vacuum_inherited": [
+                1280,
+                2816
+              ]
+            }
+          ]
+        }
+      },
+      "primary_comparison": {
+        "relay_equal_edge": {
+          "ratios": {
+            "A": "5/3",
+            "B": "1"
+          },
+          "contrast": "2/3",
+          "fits_locked_law": false
+        },
+        "vacuum_equal_edge": {
+          "ratios": {
+            "A": "3/2",
+            "B": "1"
+          },
+          "contrast": "1/2",
+          "fits_locked_law": true
+        },
+        "relay_inherited": {
+          "ratios": {
+            "A": "5/3",
+            "B": "1"
+          },
+          "contrast": "2/3",
+          "fits_locked_law": false
+        },
+        "vacuum_inherited": {
+          "ratios": {
+            "A": "1",
+            "B": "1"
+          },
+          "contrast": "0",
+          "fits_locked_law": true
+        }
+      },
+      "q10_input": {
+        "held_ring_return": {
+          "unit": "Lstar after one common gated-clock calibration",
+          "primary": {
+            "relay_equal_edge": {
+              "ratios": {
+                "A": "5/3",
+                "B": "1"
+              },
+              "contrast": "2/3",
+              "fits_locked_law": false
+            },
+            "vacuum_equal_edge": {
+              "ratios": {
+                "A": "3/2",
+                "B": "1"
+              },
+              "contrast": "1/2",
+              "fits_locked_law": true
+            },
+            "relay_inherited": {
+              "ratios": {
+                "A": "5/3",
+                "B": "1"
+              },
+              "contrast": "2/3",
+              "fits_locked_law": false
+            },
+            "vacuum_inherited": {
+              "ratios": {
+                "A": "1",
+                "B": "1"
+              },
+              "contrast": "0",
+              "fits_locked_law": true
+            }
+          },
+          "metric_identified": false,
+          "preparations": [
+            "A",
+            "B"
+          ],
+          "scope": "Held slices; native Q routing and imposed occupancy-dependent clock. Vacuum controls use stipulated metrics."
+        }
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "b4f625357f5b5354198a7eaa7cf179e9cc64af187058717e777ebac3e48571a6"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Трассер обходит каждый удержанный цикл один раз. Общая калибровка и оптические контроли различают два заданных вложения A. Проверяется однозначность метрической интерпретации материального отсчёта.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Удержанные срезы, модельные ворота, внешние часы и два заданных метрических вложения. Связь собственного цикла кольца с осью Sol открыта."
+    ],
+    "next_test": "Независимо проверить скорость передачи на отдельных дугах до и после расщепления."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "initial_word": [1, 1, 13, 2, 13, 2],
+  "carrier_p": {"A": 0, "B": 2},
+  "common_b": 1,
+  "Lstar": "2 log(phi) in the stipulated initial Sol reference",
+  "seam_atoms": [3, 4],
+  "primary_direction": "b",
+  "primary_launch_tick": 0,
+  "ticks_per_gate_unit": 256,
+  "gate_period": "1 + occupied(a2) + occupied(b2)",
+  "gate_event": "first multiple of the departure site's period strictly after arrival",
+  "route": "one spectator port displacement under two archived Q updates; stop on first named return",
+  "predicted_final_over_Lstar": {"equal_edge": {"A":"3/2","B":"1"}, "inherited": {"A":"1","B":"1"}},
+  "predicted_contrast_over_Lstar": {"equal_edge":"1/2","inherited":"0"},
+  "tolerance_readout_ticks": 1,
+  "deep_launch_ticks": [0,1,2,3,4,5],
+  "deep_directions": ["a","b"]
+}
