@@ -124,6 +124,10 @@ def validate_run(p, spec, experiments):
     require(inp['config_path']==f"experiments/{m['experiment_id']}/protocol.json",f'{p}: protocol mismatch')
     recorded_spec=json.loads(git('show',sha+':'+inp['config_path']))
     require(recorded_spec['version']==m['experiment_version'],f'{p}: protocol version')
+    required_code = {inp['config_path'], 'tools/reproduce.py', 'tools/intake.py',
+                     f"experiments/{m['experiment_id']}/{recorded_spec['entry']}", *recorded_spec.get('code_paths', [])}
+    require(required_code <= {f['path'] for f in m['source']['code_files']}, f'{p}: incomplete code manifest')
+    require(set(recorded_spec.get('data_paths', [])) == {f['path'] for f in inp['data']}, f'{p}: incomplete data manifest')
     exe=m['execution']
     require(datetime.fromisoformat(exe['started_at_utc']) <= datetime.fromisoformat(exe['finished_at_utc']), 'Run chronology')
     require(exe['outcome']==('EXECUTION_PASS' if exe['exit_code']==0 else 'EXECUTION_FAIL'), 'Run exit status')
@@ -236,6 +240,8 @@ def audit(base=None, online=False):
         schema('experiment',spec)
         require(valid_path(spec['entry']), 'Experiment entry path')
         local(f"experiments/{k}/{spec['entry']}")
+        for file in spec.get('code_paths', []) + spec.get('data_paths', []):
+            local(file)
         require(set(spec['question_ids'])<=qs.keys() and set(spec['sources'])<=sources.keys() and set(spec['interfaces'])<=edges.keys(),'Unresolved experiment inputs')
     for folder,stype,field in [('operators','operator','operator_id'),('claims','claim','claim_id'),('reviews','guest-review','review_id')]:
         records=[]

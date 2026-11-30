@@ -1,0 +1,1 @@
+{"assertions": {"conserves": true, "enters_family": true, "grows": true, "period_three": true, "positive_pair_control": true, "same_sector": true}, "charges": [1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "control": [1, 1, 1, 1, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0], "max_k": 128, "period": 3, "periodic_words": [[3, 4, 8], [0, 6, 0, 9], [1, 8, 4, 2], [3, 4, 8]]}

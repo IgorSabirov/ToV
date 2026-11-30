@@ -8,7 +8,7 @@ import subprocess
 import sys
 import uuid
 
-from intake import digest
+from intake import digest, valid_path
 
 
 def now():
@@ -25,8 +25,13 @@ def run_experiment(experiment, profile, out):
         raise ValueError('Unknown profile')
     entry = protocol.parent / spec['entry']
     files = [protocol, entry, Path(__file__).resolve().relative_to(Path.cwd()), Path('tools/intake.py')]
+    extra = spec.get('code_paths', []) + spec.get('data_paths', [])
+    if not all(valid_path(p) for p in extra):
+        raise ValueError('Invalid experiment input path')
+    files += [Path(p) for p in spec.get('code_paths', [])]
+    data_files = [Path(p) for p in spec.get('data_paths', [])]
     commit = subprocess.check_output(['git','rev-parse','HEAD'], text=True).strip()
-    for file in files:
+    for file in files + data_files:
         committed = subprocess.check_output(['git','show',f'{commit}:{file}'])
         if committed != file.read_bytes():
             raise ValueError(f'Commit the exact research inputs before running: {file}')
@@ -53,7 +58,8 @@ def run_experiment(experiment, profile, out):
         status='passed' if passed else 'failed',
         source=dict(repository='IgorSabirov/tov-math-13.5.2', commit=commit, dirty_worktree=dirty,
                     code_files=[dict(path=str(f), sha256=digest(f.read_bytes())) for f in files]),
-        inputs=dict(config_sha256=digest(protocol.read_bytes()),config_path=str(protocol),data=[]),
+        inputs=dict(config_sha256=digest(protocol.read_bytes()),config_path=str(protocol),
+                    data=[dict(path=str(f), sha256=digest(f.read_bytes())) for f in data_files])),
         environment=dict(os=platform.platform(),python=platform.python_version(),hardware=platform.machine(),dependencies={}),
         execution=dict(command=' '.join(args),profile=profile,seeds=[],started_at_utc=start.isoformat(),
                        finished_at_utc=end.isoformat(),exit_code=report.returncode,

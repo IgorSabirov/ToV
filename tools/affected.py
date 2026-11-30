@@ -12,6 +12,8 @@ def affected(spec, paths):
     roots += ['provenance/'+s+'/' for s in spec['sources']]
     exact={'requirements-ci.txt','architecture/interfaces.json','architecture/program.json',
            'catalog/questions.json','catalog/intake.json',*('questions/'+q+'.md' for q in spec['question_ids'])}
+    exact.update(spec.get('code_paths', []))
+    exact.update(spec.get('data_paths', []))
     return paths is None or any(p in exact or p.startswith(tuple(roots)) for p in paths)
 
 
