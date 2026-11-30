@@ -1,0 +1,285 @@
+{
+  "run_id": "RUN-20261130-ace22f66d754",
+  "experiment_id": "EXP-registered-contact",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "e3a3a85f9a0c07d4833e7ab106a68bbc43825ecd",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-registered-contact/protocol.json",
+        "sha256": "1f849caf53aeae98938e3c7a6d425c132daee832de60eba4c4a4dd965d25c00d"
+      },
+      {
+        "path": "experiments/EXP-registered-contact/predict.py",
+        "sha256": "57e8da00769e935047f7b26d29c469c1500385fe52f4df3b5981a74ea0b1f8dd"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-port-null-projection/controls.py",
+        "sha256": "a4f0da091474d771c452b61a066189ee9059f6eb8b9efad6f4162cb815c38691"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      },
+      {
+        "path": "experiments/EXP-total-source-delay/check.py",
+        "sha256": "8f6eec5a60089db971d655111872004f4dc4d4f891efc844d454d78c80ab7d6d"
+      },
+      {
+        "path": "experiments/EXP-contact-shell-comparison/compare.py",
+        "sha256": "708a3956e1d3356467a2a2f4ca13ecf9f0427b20da7655e33746db8699535578"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/check.py",
+        "sha256": "f107c4897709a6d39418f0a213caa0fa950b9edc26bfced3eb5c6afb1cd09c96"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-source-jump-delay/jump.py",
+        "sha256": "ef5e1a5462b01804af1c109c056e3d4dddb526dc448062ab2124258dde5f04a4"
+      },
+      {
+        "path": "experiments/EXP-optical-readouts/check.py",
+        "sha256": "f22243151f116cf5c24fcb463a13b41ad4ef8aad3e4166caaa5652d8082f1dc6"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "1f849caf53aeae98938e3c7a6d425c132daee832de60eba4c4a4dd965d25c00d",
+    "config_path": "experiments/EXP-registered-contact/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-registered-contact/registration.json",
+        "sha256": "fc488ca4411c9b8732f76b48bee5155367ad449a584c6ccb0895d7e5136f3f4d"
+      },
+      {
+        "path": "results/RUN-20261130-ebfd50fe25a2/stdout.txt",
+        "sha256": "1d59c2e61be1343fb33305e8b66702511a98429e47c69127ed965210800d6830"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-registered-contact/predict.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T14:48:20.394853+00:00",
+    "finished_at_utc": "2026-11-30T14:48:20.935499+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "independent_first_area_setting": true,
+        "named_event_and_raw_ports": true,
+        "missing_and_invalid_direction": true,
+        "same_first_interval": true,
+        "two_optical_solutions": true,
+        "signed_prediction": true,
+        "coupling_off": true,
+        "separate_readout_scoring": true
+      },
+      "registration_sha256": "fc488ca4411c9b8732f76b48bee5155367ad449a584c6ccb0895d7e5136f3f4d",
+      "radius": "1/2",
+      "area_density": "1/4",
+      "p_at_trigger": 0.9762812094883317,
+      "sheet": "outgoing sheet from one vertex before a caustic",
+      "generator_before_after": [
+        "+x",
+        "+x"
+      ],
+      "qbar_before_after": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "receipts": {
+        "A": {
+          "named_input_seams": [
+            [
+              [
+                "atom",
+                2
+              ],
+              [
+                "atom",
+                3
+              ]
+            ],
+            [
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ]
+            ]
+          ],
+          "phase": "after Q",
+          "post_Q_word": [
+            1,
+            1,
+            11,
+            11
+          ],
+          "counts_right_left": [
+            0,
+            2
+          ],
+          "direction": "left"
+        },
+        "B": {
+          "named_input_seams": [
+            [
+              [
+                "atom",
+                2
+              ],
+              [
+                "atom",
+                3
+              ]
+            ],
+            [
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ]
+            ]
+          ],
+          "phase": "after Q",
+          "post_Q_word": [
+            1,
+            5,
+            7,
+            3
+          ],
+          "counts_right_left": [
+            2,
+            0
+          ],
+          "direction": "right"
+        }
+      },
+      "forecasts": {
+        "A": {
+          "J": 1.2373132968402467,
+          "detector_J": 1.2373132968402738,
+          "delta_tau01": 0.3572962375233015,
+          "corrected_tau12": 0.4420873855985817,
+          "max_u_error": 5.5289106626332796e-14,
+          "min_p": 0.9328007222875213
+        },
+        "B": {
+          "J": 1.2269532029380306,
+          "detector_J": 1.2269532029380281,
+          "delta_tau01": 0.3572962375233015,
+          "corrected_tau12": 0.4383857630269212,
+          "max_u_error": 6.23945339839338e-14,
+          "min_p": 0.9535091438995997
+        }
+      },
+      "gravity_off": {
+        "A": {
+          "J": 1.2,
+          "detector_J": 1.1999999999999997,
+          "delta_tau01": 0.35355339059327406,
+          "corrected_tau12": 0.4242640687119288,
+          "max_u_error": 3.3306690738754696e-16,
+          "min_p": 0.9999999999999998
+        },
+        "B": {
+          "J": 1.2,
+          "detector_J": 1.1999999999999997,
+          "delta_tau01": 0.35355339059327406,
+          "corrected_tau12": 0.4242640687119288,
+          "max_u_error": 3.3306690738754696e-16,
+          "min_p": 0.9999999999999998
+        }
+      },
+      "delta_J": 0.01036009390221615,
+      "relative_J": 0.008443756353060683,
+      "independent_measurement": null,
+      "physical_table": null,
+      "dependencies": {
+        "scipy": "1.17.0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "0cfbc9a8f0606fe576b92314f17ccb123b7b619dee65ed89df600c1662d36612"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Склейка и независимый интегратор согласуются до 1e-10. Общий калибровочный интервал совпадает, контраст по двум архивным записям имеет предсказанный знак, при выключении связи исчезает.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Внешнее правило синхронизации на круглом экране. Обе записи принадлежат симулятору. Отдельного физического показания и выбранной в природе таблицы в запуске нет."
+    ],
+    "next_test": "Сопоставить заранее выпущенный прогноз с независимым отношением показаний того же опыта при раздельной регистрации его направления."
+  }
+}
