@@ -1,0 +1,26 @@
+{
+  "platform": "same local AI CPU, Linux",
+  "external_charge": 0,
+  "preregistration": "c791cd85572a041a767e0d00a6dc1124a97049a6",
+  "calibration": {
+    "seconds": [
+      2.73,
+      2.61
+    ],
+    "histories": 52,
+    "sigkills": 48,
+    "sum_view_pairs": 16,
+    "stdout_and_archives_identical": true
+  },
+  "deep": {
+    "source_pairs": 16,
+    "histories": 832,
+    "expected_sigkills": 768,
+    "point_seconds": 43,
+    "range_seconds": [
+      25,
+      85
+    ]
+  },
+  "method": "Полная матрица содержит в 16 раз больше подготовок при том же наборе политик и остановок. Оценка включает исполнение отдельных процессов, синхронные записи, опрос каналов, сжатие и сверку журнала; публикация и CI учитываются отдельно."
+}
