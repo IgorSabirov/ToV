@@ -726,5 +726,41 @@
     ],
     "unallocated": "Остальные сценарии сети, CLASS и оконные производные в подготовку не входят.",
     "duplicates": []
+  },
+  {
+    "source": "SRC-R150-LAYERS",
+    "targets": [
+      "Q-08",
+      "IF-Q08-Q10-WALL"
+    ],
+    "state": "PARTIAL",
+    "coverage": [
+      {
+        "lines": [
+          1,
+          180
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          181,
+          189
+        ],
+        "targets": [
+          "Q-08",
+          "IF-Q08-Q10-WALL"
+        ]
+      },
+      {
+        "lines": [
+          190,
+          262
+        ],
+        "targets": []
+      }
+    ],
+    "unallocated": "Здесь разобран пятислойный контроль. Остальные части отчёта R150 остаются в архиве.",
+    "duplicates": []
   }
 ]
