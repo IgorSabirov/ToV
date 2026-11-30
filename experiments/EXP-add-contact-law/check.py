@@ -35,7 +35,7 @@ def pieces(x):
             used+=1
 
 
-def block_step(block, ring, policy):
+def block_step(block, ring, policy, *, shell_for_cost=shell):
     old=[site for nodes,_ in block for site in nodes]
     candidates=[nodes for nodes,active in block if active]
     size=len(block)
@@ -62,7 +62,7 @@ def block_step(block, ring, policy):
         if not active:
             out.extend(nodes)
             continue
-        mapping=shell(cost[i])
+        mapping=shell_for_cost(cost[i])
         u,s=nodes[0]
         if merging:
             v,t=nodes[1]
