@@ -1,0 +1,159 @@
+{
+  "assertions": {
+    "two_schedules": true,
+    "native_balance": true,
+    "renamings": true
+  },
+  "forecast_met": true,
+  "parent_prefix": true,
+  "I45": [
+    {
+      "jR": 0,
+      "n_before": 8,
+      "n_after": 7,
+      "parent_n_after": 6,
+      "old": {
+        "L": {
+          "candidate": [
+            1,
+            0
+          ],
+          "eligible": true,
+          "side": "L",
+          "used": true
+        },
+        "R": {
+          "candidate": [
+            5,
+            2
+          ],
+          "eligible": true,
+          "side": "R",
+          "used": true
+        }
+      },
+      "new": {
+        "L": {
+          "side": "L",
+          "candidate": [
+            1,
+            -1
+          ],
+          "eligible": false,
+          "used": false
+        },
+        "R": {
+          "side": "R",
+          "candidate": [
+            5,
+            2
+          ],
+          "eligible": true,
+          "used": true
+        }
+      },
+      "blocks": [
+        [
+          "L"
+        ],
+        [
+          "R"
+        ]
+      ]
+    },
+    {
+      "jR": 1,
+      "n_before": 8,
+      "n_after": 7,
+      "parent_n_after": 6,
+      "old": {
+        "L": {
+          "candidate": [
+            1,
+            0
+          ],
+          "eligible": true,
+          "side": "L",
+          "used": true
+        },
+        "R": {
+          "candidate": [
+            5,
+            3
+          ],
+          "eligible": true,
+          "side": "R",
+          "used": true
+        }
+      },
+      "new": {
+        "L": {
+          "side": "L",
+          "candidate": [
+            1,
+            -1
+          ],
+          "eligible": false,
+          "used": false
+        },
+        "R": {
+          "side": "R",
+          "candidate": [
+            5,
+            3
+          ],
+          "eligible": true,
+          "used": true
+        }
+      },
+      "blocks": [
+        [
+          "L"
+        ],
+        [
+          "R"
+        ]
+      ]
+    }
+  ],
+  "cycle": {
+    "start": 0,
+    "first_return": 64,
+    "period": 64,
+    "same_named_inputs": false
+  },
+  "steps_per_branch_and_order": 128,
+  "first_external": null,
+  "first_left_read": null,
+  "first_left_name": null,
+  "masked": [
+    {
+      "t": 0,
+      "R": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "L": {
+        "side": "L",
+        "candidate": [
+          4,
+          4
+        ],
+        "eligible": false,
+        "used": false
+      }
+    }
+  ],
+  "cross_controls_on_left": 4,
+  "trace_sha256": "67cbdd3a6102f9f4504cb5163ff2a6d44cd7d5e349dcfa3769201a2c807548ea",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}
