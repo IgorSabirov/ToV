@@ -1,0 +1,25 @@
+{
+  "platform": "same local AI CPU, Linux",
+  "external_charge": 0,
+  "preregistration": "6d3656e14f962cfb210c5d203f90b5dd9793a9d2",
+  "calibration": {
+    "seconds": [
+      3.912,
+      3.774
+    ],
+    "histories": 24,
+    "worker_starts": 42,
+    "sigkills": 18,
+    "byte_identical": true
+  },
+  "deep": {
+    "histories": 320,
+    "worker_starts_expected": 556,
+    "point_seconds": 52,
+    "range_seconds": [
+      30,
+      95
+    ]
+  },
+  "method": "Полный перебор содержит в 13,2 раза больше запусков W, чем калибровка. Оценка включает синхронные транзакции, внешний процесс-получатель, запись и сверку архива; публикация и GitHub CI учитываются отдельно."
+}
