@@ -726,5 +726,36 @@
     ],
     "unallocated": "Остальные сценарии сети, CLASS и оконные производные в подготовку не входят.",
     "duplicates": []
+  },
+  {
+    "source": "SRC-Q03-SCALE",
+    "targets": [
+      "Q-03",
+      "IF-Q03-Q10-CIRCLE",
+      "Q10"
+    ],
+    "state": "PARTIAL",
+    "coverage": [
+      {
+        "lines": [
+          1,
+          6
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          7,
+          46
+        ],
+        "targets": [
+          "Q-03",
+          "IF-Q03-Q10-CIRCLE",
+          "Q10"
+        ]
+      }
+    ],
+    "unallocated": "Вводные строки 1–6 описывают выпуск архивного дополнения и его файлы.",
+    "duplicates": []
   }
 ]

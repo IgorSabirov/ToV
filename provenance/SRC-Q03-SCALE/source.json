@@ -1,0 +1,20 @@
+{
+  "id": "SRC-Q03-SCALE",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "27b931c71c9c17c3fc3657c5ac868d431ad883a4",
+  "path": "analysis/R150_R132_SPECTRAL_BRIDGE_20261126/continuum/finite_size_20261127/MULTI_ROOT_RICHARDSON.md",
+  "pr": null,
+  "sha256": "3b4f45df87154309777465cdcd1ede13a7ac40bc0385071e2e630f5c633a4ecf",
+  "line_count": 46,
+  "excerpts": [
+    {
+      "lines": [
+        7,
+        46
+      ],
+      "file": "provenance/SRC-Q03-SCALE/7-46.txt",
+      "sha256": "6353be44f88b028c9f58840322dd05de1a38b13f2a5738d44fb467b755d38d98"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}

@@ -220,5 +220,38 @@
       "review": "UNREVIEWED",
       "admission": "SOURCE_ONLY"
     }
+  },
+  {
+    "id": "IF-Q03-Q10-CIRCLE",
+    "source": "Q-03",
+    "target": "Q10",
+    "kind": "MATHEMATICAL",
+    "object": "Отношение спектральных интервалов и ведущая поправка сетки",
+    "statement": "Q03 передаёт R и C в R_N=R+C/N²+O(N⁻⁴) для двух фиксированных подготовок. Численные входы и происхождение записаны в closure/inputs/marked_circle_gap_ratio.json.",
+    "assumptions": "Отмеченная окружность длины 1, антипериодическая фаза, один скалярный порт. При уточнении фиксированы u=2, h=1/2 и выбранное g=1 или 2.",
+    "limit": "Только указанные простые низкие уровни и узловые моды. Для движущейся отметки, физического масштаба, обратного влияния материи и предела ОТО требуется собственное свидетельство.",
+    "evidence": [
+      {
+        "source": "SRC-Q03-SCALE",
+        "lines": [
+          7,
+          25
+        ]
+      },
+      {
+        "source": "SRC-Q03-SCALE",
+        "lines": [
+          40,
+          46
+        ]
+      }
+    ],
+    "status": {
+      "math": "ESTABLISHED_IN_SCOPE",
+      "physics": "NOT_ESTABLISHED",
+      "execution": "EXECUTION_PASS",
+      "review": "UNREVIEWED",
+      "admission": "SOURCE_ONLY"
+    }
   }
 ]
