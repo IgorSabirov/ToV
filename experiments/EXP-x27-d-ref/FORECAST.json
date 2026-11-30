@@ -1,0 +1,27 @@
+{
+  "platform": "same local AI CPU, Linux",
+  "additional_cost": 0,
+  "concurrent_processes_per_trial": 1,
+  "preregistration": "f0a0731b99be553ffe9dbbf017ca0061b41ef163",
+  "calibration": {
+    "seconds": [
+      5.235,
+      4.82
+    ],
+    "producers": 12,
+    "receivers": 32,
+    "trajectories": 192,
+    "stdout_and_archive_equal": true
+  },
+  "deep": {
+    "producers": 96,
+    "receivers": 256,
+    "trajectories": 6144,
+    "point_seconds": 42,
+    "range_seconds": [
+      22,
+      85
+    ]
+  },
+  "method": "В полном прогоне в восемь раз больше дочерних процессов и в четыре раза больше свежих слов на получателя. Оценка включает запись, сжатие и сверку событий, исключает публикацию и CI."
+}

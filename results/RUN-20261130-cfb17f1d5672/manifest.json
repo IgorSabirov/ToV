@@ -1,0 +1,236 @@
+{
+  "run_id": "RUN-20261130-cfb17f1d5672",
+  "experiment_id": "EXP-x27-d-ref",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "8f21afae54386ef8aa44cee0a8cb3ba60eaea28a",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-x27-d-ref/protocol.json",
+        "sha256": "c8fbb5a0709a64f7f34fcf173935f8c55ab7361ec6f7fbca97411757c8c078f2"
+      },
+      {
+        "path": "experiments/EXP-x27-d-ref/run_ref.py",
+        "sha256": "76d97258aa45a8e82c4e0729167ac03ed0397e187a60e463db5ad291b688c16d"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-x27-d-ref/apparatus.py",
+        "sha256": "b86ee7a3a2306530043dd194e48e6d68b6af309c0c70f8758503222e69c15390"
+      },
+      {
+        "path": "experiments/EXP-x27-d-ref/audit_ref.py",
+        "sha256": "b2621f748657664e25885039ae631562bb5833db0bfdd37dd0ecd52e8b38d0c5"
+      },
+      {
+        "path": "experiments/EXP-x27-d-buffer/check.py",
+        "sha256": "e55a167be6b55215cc1b5acce84f115a3d388783308bde9892ff324b3afd0862"
+      },
+      {
+        "path": "experiments/EXP-x27-d-buffer/worker.py",
+        "sha256": "d23b37d7ae28799566672ce75decf95627f7d03d6284fd399c5bdef2e2d330bf"
+      },
+      {
+        "path": "experiments/EXP-x27-d-buffer/verify.py",
+        "sha256": "6158fbc56a73b80e3e388e62c2632797cc1a4b28c39feab81e3a65c3fb69ca75"
+      },
+      {
+        "path": "experiments/EXP-x27-writer-swap/swap.py",
+        "sha256": "70ba7fe5d8de326635eccbbf2bd10103df2329b17c29764ef3c3ce270248d84f"
+      },
+      {
+        "path": "experiments/EXP-x27-once-boundary/permit.py",
+        "sha256": "03550bf648d98dae3c67a1e6caadc9dfed34c4ae6447bfb10c5ade2c9232bd44"
+      },
+      {
+        "path": "experiments/EXP-x27-combined-kernel/bench.py",
+        "sha256": "55bf9c236befb82803825524ea4d30c3a8a62767019d703f0380f686155e2525"
+      },
+      {
+        "path": "experiments/EXP-x27-repair-or-rebuild/recovery.py",
+        "sha256": "69924849ed4819cfbb6fcb2fa1afd503d19662057877051f43e0ae740cc4c88f"
+      },
+      {
+        "path": "experiments/EXP-x27-successor-readiness/model.py",
+        "sha256": "7008cebbbff051e5a7303dea301117008a87da33fcbb1bc9f28967a50751d73a"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "c8fbb5a0709a64f7f34fcf173935f8c55ab7361ec6f7fbca97411757c8c078f2",
+    "config_path": "experiments/EXP-x27-d-ref/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-x27-d-ref/PREREG.md",
+        "sha256": "5635ecb4bc9f6d45a010ccfe0ea52b032b4b81f06be2a1f79958465ec0f98254"
+      },
+      {
+        "path": "experiments/EXP-x27-d-ref/FORECAST.json",
+        "sha256": "accf6a1105d80a7aa6f877fc3375fd45c036c94ea6396a5aa9306ccfc23ff59d"
+      },
+      {
+        "path": "results/RUN-20261130-4133c83b3046/evidence.jsonl.xz",
+        "sha256": "df66caece7e302751720c87a658097a87456378975f266170a2d28fe1a6f3209"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 experiments/EXP-x27-d-ref/run_ref.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T18:27:29.196745+00:00",
+    "finished_at_utc": "2026-11-30T18:28:05.493086+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "artifact": {
+        "bytes": 22000,
+        "name": "evidence.jsonl.xz",
+        "sha256": "33975acdafb0edcfbef192355ae950d39dd32453050a3441242cc215a68064fe"
+      },
+      "assertions": {
+        "complete": true,
+        "equal_bits_mismatch": true,
+        "fuel_and_native_actions": true,
+        "identical_joint_inputs": true,
+        "independent_reference": true,
+        "unique_action_ids": true
+      },
+      "counts": {
+        "4/own/0/RESOURCE_EXHAUSTED": 128,
+        "4/own/1/REF_EMPTY": 128,
+        "4/own/2/REF_EMPTY": 128,
+        "4/own/3/REF_EMPTY": 128,
+        "4/own/6/REF_EMPTY": 128,
+        "4/own/7/REF_EMPTY": 128,
+        "5/own/0/RESOURCE_EXHAUSTED": 128,
+        "5/own/1/RESOURCE_EXHAUSTED": 128,
+        "5/own/2/BUF_EMPTY": 128,
+        "5/own/3/BUF_EMPTY": 128,
+        "5/own/6/BUF_EMPTY": 128,
+        "5/own/7/BUF_EMPTY": 128,
+        "6/both_other/0/RESOURCE_EXHAUSTED": 128,
+        "6/both_other/1/RESOURCE_EXHAUSTED": 128,
+        "6/both_other/2/ISSUE_FAILED": 128,
+        "6/both_other/3/RESOURCE_EXHAUSTED": 128,
+        "6/both_other/6/RESOURCE_EXHAUSTED": 128,
+        "6/both_other/7/SUCCESS": 128,
+        "6/both_same/0/RESOURCE_EXHAUSTED": 128,
+        "6/both_same/1/RESOURCE_EXHAUSTED": 128,
+        "6/both_same/2/ISSUE_FAILED": 128,
+        "6/both_same/3/RESOURCE_EXHAUSTED": 128,
+        "6/both_same/6/RESOURCE_EXHAUSTED": 128,
+        "6/both_same/7/SUCCESS": 128,
+        "6/buf_other/0/RESOURCE_EXHAUSTED": 128,
+        "6/buf_other/1/RESOURCE_EXHAUSTED": 128,
+        "6/buf_other/2/PARENT_MISMATCH": 128,
+        "6/buf_other/3/PARENT_MISMATCH": 128,
+        "6/buf_other/6/PARENT_MISMATCH": 128,
+        "6/buf_other/7/PARENT_MISMATCH": 128,
+        "6/buf_same/0/RESOURCE_EXHAUSTED": 128,
+        "6/buf_same/1/RESOURCE_EXHAUSTED": 128,
+        "6/buf_same/2/PARENT_MISMATCH": 128,
+        "6/buf_same/3/PARENT_MISMATCH": 128,
+        "6/buf_same/6/PARENT_MISMATCH": 128,
+        "6/buf_same/7/PARENT_MISMATCH": 128,
+        "6/own/0/RESOURCE_EXHAUSTED": 128,
+        "6/own/1/RESOURCE_EXHAUSTED": 128,
+        "6/own/2/ISSUE_FAILED": 128,
+        "6/own/3/RESOURCE_EXHAUSTED": 128,
+        "6/own/6/RESOURCE_EXHAUSTED": 128,
+        "6/own/7/SUCCESS": 128,
+        "6/ref_empty/0/RESOURCE_EXHAUSTED": 128,
+        "6/ref_empty/1/REF_EMPTY": 128,
+        "6/ref_empty/2/REF_EMPTY": 128,
+        "6/ref_empty/3/REF_EMPTY": 128,
+        "6/ref_empty/6/REF_EMPTY": 128,
+        "6/ref_empty/7/REF_EMPTY": 128
+      },
+      "indistinguishable_receiver_triples": 32,
+      "previous_indistinguishable_pairs": 256,
+      "producers": 96,
+      "public_groups": 24,
+      "receivers": 256,
+      "trajectories": 6144
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "b9baa9c418faa3d080e33f780312044669b335ed63fbc59b4eadf717bd3f6482"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence.jsonl.xz",
+      "sha256": "33975acdafb0edcfbef192355ae950d39dd32453050a3441242cc215a68064fe"
+    },
+    {
+      "path": "repeat.json",
+      "sha256": "b2cc1efa746db0efc257402a04511312a790d62273d4d3920018b1d5f2a35b49"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "В 128/128 пробах при 6F и +7F собственная пара дала своё продолжение, чужой буфер с теми же битами и собственной D.ref — 128/128 отказов до выдачи, пустая D.ref — 128/128 отказов. Согласованная замена двух ячеек дала продолжение партнёра в 128/128 пробах для каждого из двух вариантов слов. Внутри прогона 96 разных первых действий. Проверены все 6144 траектории.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Уникальность метки задана для одного прогона. Носители предоставлены в подготовке. Проверка относится к установленным ценам и внешнему обмену инструментов."
+    ],
+    "next_test": "Определить, сохраняется ли однократность выдачи при перезапуске после записи D.once и до погашения права."
+  },
+  "resource_plan": {
+    "platform": "same local AI CPU, Linux",
+    "additional_cost": 0,
+    "concurrent_processes_per_trial": 1,
+    "preregistration": "f0a0731b99be553ffe9dbbf017ca0061b41ef163",
+    "calibration": {
+      "seconds": [
+        5.235,
+        4.82
+      ],
+      "producers": 12,
+      "receivers": 32,
+      "trajectories": 192,
+      "stdout_and_archive_equal": true
+    },
+    "deep": {
+      "producers": 96,
+      "receivers": 256,
+      "trajectories": 6144,
+      "point_seconds": 42,
+      "range_seconds": [
+        22,
+        85
+      ]
+    },
+    "method": "В полном прогоне в восемь раз больше дочерних процессов и в четыре раза больше свежих слов на получателя. Оценка включает запись, сжатие и сверку событий, исключает публикацию и CI."
+  },
+  "resource_actual": {
+    "wall_seconds": 36.296341,
+    "repeat_seconds": 36.157931,
+    "external_charge": 0,
+    "repeat_run_id": "RUN-20261130-1ca84c0d9169",
+    "stdout_and_certificate_byte_identical": true
+  }
+}
