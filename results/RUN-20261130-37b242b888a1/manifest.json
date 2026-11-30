@@ -1,0 +1,110 @@
+{
+  "run_id": "RUN-20261130-37b242b888a1",
+  "experiment_id": "EXP-q03-moving-boundary-flux",
+  "experiment_version": 1,
+  "status": "failed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "9cf0cb15aed92ba72f42efe7b142224eead4af4f",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q03-moving-boundary-flux/protocol.json",
+        "sha256": "b5f7797f1d5da1148d40797dccee776bfff97c3646b5e0ef328f3664d3e503b7"
+      },
+      {
+        "path": "experiments/EXP-q03-moving-boundary-flux/check.py",
+        "sha256": "c4a44a333dccec7544504e5f2251335f3bf8004c9fa25dea36a7d23c637244c6"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q03-collision-counters/check.py",
+        "sha256": "f108d130e51c512922b0cd414fcbc272262825b12d2553f453bd81b4cfb7a41b"
+      },
+      {
+        "path": "experiments/EXP-q03-split-reservoir/check.py",
+        "sha256": "e5911af916d5741e5100f098fc130ffabe29f9ec057a8a92c0fb29ac8437235e"
+      },
+      {
+        "path": "experiments/EXP-q03-split-pulse/check.py",
+        "sha256": "89d34dbfb1fc89c117e919d4dca4d5645158b428e82311d408f97bbf2d6fa368"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "b5f7797f1d5da1148d40797dccee776bfff97c3646b5e0ef328f3664d3e503b7",
+    "config_path": "experiments/EXP-q03-moving-boundary-flux/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q03-split-conductance/forecast.json",
+        "sha256": "52529c1a78053f8f8cd2b207c29cc4959cc5660a7134863d1ef9062b73bc8b11"
+      },
+      {
+        "path": "experiments/EXP-q03-split-reservoir/drive.json",
+        "sha256": "8c1d8dba9b1b4cc32eaaa377f456e0a0b704a277f396d9a4d3bf3f7bf38c0d98"
+      },
+      {
+        "path": "experiments/EXP-q03-split-reservoir/second_period_forecast.json",
+        "sha256": "51fd3ae7b54a082c0e8d4436543dfdcf79c87f8bce421f39332adc31e6061db7"
+      },
+      {
+        "path": "results/RUN-20261130-88a7b1f37469/stdout.txt",
+        "sha256": "88a8c5cbb3480a7fb3a26af61050395092f425fe05323856d1febdd5ecafe46e"
+      },
+      {
+        "path": "results/RUN-20261130-ce6920661cc0/stdout.txt",
+        "sha256": "299042f4f4a06d40f5fb37dc707f671006af152cb655ae4f3fffc605bbb28653"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q03-moving-boundary-flux/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:18:23.288275+00:00",
+    "finished_at_utc": "2026-11-30T20:18:23.436729+00:00",
+    "exit_code": 1,
+    "outcome": "EXECUTION_FAIL"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_FAIL",
+    "details": {
+      "assertions": {}
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "0e98467ac1ffc6d9f20b60c1fe15d2bdc8fc34a7467a97a7257322929702932f"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Protocol failed. Inspect diagnostics and stderr.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Полный поток относится к выбранным именованным движущимся границам, с теми же внешними источниками и начальным размещением адресов. Добавочный счёт пересечений проверяется на тех же данных, где обнаружилось расхождение портовых показаний."
+    ],
+    "next_test": "Проверить устойчивость потока к выбору начальных адресов приборов и к увеличению длительности на новых приготовлениях."
+  }
+}

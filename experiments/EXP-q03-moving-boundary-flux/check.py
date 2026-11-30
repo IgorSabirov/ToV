@@ -10,11 +10,11 @@ ROOT = Path(__file__).resolve().parents[2]
 M = runpy.run_path(str(ROOT/'experiments/EXP-q03-collision-counters/check.py'))
 REF, A, B, SHOTS = (M[k] for k in ('REF','A','B','SHOTS'))
 PRIOR = json.loads((ROOT/'results/RUN-20261130-ce6920661cc0/stdout.txt').read_text())
-FAR = (0,F(1,3))
+CUTS = ((0,F(1,3)), (8,F(1,3)))
 
 
-def regions(state, marks):
-    left, right, far = M['hosts'](state, (*marks,FAR))
+def regions(state, marks, cut):
+    left, right, far = M['hosts'](state, (*marks,cut))
     names = [u for u,_ in state]
     start = names.index(far)
     names = names[start:]+names[:start]
@@ -45,12 +45,23 @@ def routes(state, half):
 
 
 def crossings(before, after, marks, tick, half):
-    src, dst = regions(before,marks), regions(after,marks)
+    maps = [(regions(before,marks,cut), regions(after,marks,cut)) for cut in CUTS]
     slots, log = Counter(), []
     for u,v,bit in routes(before,half):
         slots[v,bit] += 1
-        if src[u] != dst[v]:
-            log.append([tick,half,bit,src[u]+dst[v],M['display'](u),M['display'](v)])
+        primary, alternate = [src[u]+dst[v] for src,dst in maps]
+        code = None
+        if 'I' in primary or 'I' in alternate:
+            assert primary == alternate, 'The cuts disagree at the measured arc'
+            if primary != 'II':
+                code = primary
+        else:
+            changes = [x for x in (primary,alternate) if x[0] != x[1]]
+            assert len(changes) < 2, 'Both remote cuts see an unresolved exterior transition'
+            if changes:
+                code = 'cut0/'+primary if primary[0] != primary[1] else 'cut8/'+alternate
+        if code:
+            log.append([tick,half,bit,code,M['display'](u),M['display'](v)])
     actual = Counter((u,bit) for u,s in after for bit in (A,B) if s & bit)
     assert slots == actual, 'Route map disagrees with material words'
     return log
@@ -100,7 +111,8 @@ def measure(free, path, archived):
     marks = tuple((i,F(x)) for i,x in archived['anchors'])
     assert M['hosts'](free[0],marks) == (path[0],path[-1])
     first, second, histories = {}, {}, []
-    far_moves = count_checks = 0
+    remote_moves = Counter()
+    count_checks = 0
     for a in SHOTS:
         fork, first[a] = measured_period(free[0],marks,0,a)
         if a == 'both':
@@ -111,11 +123,10 @@ def measure(free, path, archived):
             old, = [h for h in archived['histories'] if (h['first'],h['second']) == (a,b)]
             assert [s['port'] for s in stages] == [old['Q1'],old['Q2']]
             for s in stages:
-                far_moves += s['net']['LR']+s['net']['RL']
+                remote_moves.update({k:n for k,n in s['net'].items() if k.startswith('cut')})
                 count_checks += s['checks']
             histories.append(dict(first=a,second=b,Q1=M['end'](first[a]),Q2=M['end'](second[a,b]),
                                   stock8=second[a,b]['reads'][-1]['stock']))
-    assert far_moves == 0, 'A direct exterior-to-exterior move requires a cut audit'
     d = [l-r for l,r in zip(M['end'](second['both','left']),M['end'](second['both','right']),strict=True)]
     currents = M['averages'](first,second)
     comparison = {}
@@ -129,7 +140,7 @@ def measure(free, path, archived):
         comparison[str(bias)] = item
     return dict(path=archived['path'],placement=archived['placement'],D=d,J=currents,G=comparison,histories=histories,
                 first_collision=first['both'],after_collision={b:second['both',b] for b in ('left','right')},
-                far_transitions=far_moves,local_balance_checks=count_checks)
+                remote_cut_transitions=dict(remote_moves),local_balance_checks=count_checks)
 
 
 def experiment(profile):
@@ -142,7 +153,7 @@ def experiment(profile):
             row = measure(free,path,prior)
             rows.append(row)
             tag = placement['name']+'/'+label
-            checks[tag+'/balance'] = row['far_transitions']==0 and row['local_balance_checks']==16*2*11
+            checks[tag+'/balance'] = row['local_balance_checks']==16*2*11
             checks[tag+'/forecast'] = all(c['direct']==c['predicted'] for v in row['G'].values() for c in v.values())
     return dict(profile=profile,rows=rows,assertions=checks)
 
