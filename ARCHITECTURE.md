@@ -27,7 +27,7 @@ Each run pins source commit, code/config/data hashes, environment, command, seed
 Заполняются степени свободы, возбуждения, наблюдаемые и статус реализации. Субстрат появляется только при требовании модели. NOT_IDENTIFIED оставляет физическое толкование открытым. Независимые оси и условия их заполнения приведены в [классификаторе](catalog/scale-model.md).
 
 ## HTML and AI retrieval
-Markdown/YAML/JSON plus code and run artefacts are canonical. HTML is generated, never hand-edited. Build metadata must state commit, timestamp, manifest digest, record counts and truncation. AI packets must include question, linked records, evidence paths, limitations and an explicit truncation flag/continuation. Never silently truncate.
+Markdown/YAML/JSON plus code and run artefacts are canonical. HTML is generated, never hand-edited. Build metadata must state commit, timestamp, manifest digest, record counts and truncation. Readers enter through the [topic guide](START_HERE.md) or the [ID index](catalog/index.json). The index holds paths and declared references. Scientific statements, status and evidence live in their canonical records. Source coverage and unallocated material are recorded in [intake](catalog/intake.json).
 
 ## CI gates
 Validate schemas, unique IDs, relation targets, local paths, hash syntax and recompute hashes when bytes are available. Check claims have scope/status/evidence or explicit open rationale; runs have immutable inputs; numerical tests cover degeneracies, thresholds, complex phases, multiplicities and conditioning. CI PASS is repository integrity, not scientific acceptance.

@@ -1,0 +1,306 @@
+{
+  "start": "START_HERE.md",
+  "records": {
+    "C1": {
+      "path": "architecture/program.json"
+    },
+    "C2": {
+      "path": "architecture/program.json",
+      "referenced_by": [
+        "H-MIRROR",
+        "IF-C2-C4-J",
+        "IF-C2-CHARGE",
+        "IF-C2-F"
+      ]
+    },
+    "C3": {
+      "path": "architecture/program.json"
+    },
+    "C4": {
+      "path": "architecture/program.json",
+      "referenced_by": [
+        "IF-C2-C4-J",
+        "IF-C4-Cobs",
+        "IF-C4-NO-M3"
+      ]
+    },
+    "C5": {
+      "path": "architecture/program.json"
+    },
+    "C6": {
+      "path": "architecture/program.json"
+    },
+    "C7": {
+      "path": "architecture/program.json",
+      "referenced_by": [
+        "H-MIRROR"
+      ]
+    },
+    "C8": {
+      "path": "architecture/program.json"
+    },
+    "EXP-charge-orbits": {
+      "path": "experiments/EXP-charge-orbits/protocol.json",
+      "questions": [
+        "Q-04"
+      ],
+      "sources": [
+        "SRC-CHARGE",
+        "SRC-R130"
+      ],
+      "interfaces": [
+        "IF-C2-CHARGE"
+      ],
+      "referenced_by": [
+        "RUN-20261130-ef417c8f1eff"
+      ]
+    },
+    "EXP-event-clock": {
+      "path": "experiments/EXP-event-clock/protocol.json",
+      "questions": [
+        "Q-04",
+        "Q-07"
+      ],
+      "sources": [
+        "SRC-R130",
+        "SRC-CHARGE",
+        "SRC-CONE-CLOCK"
+      ],
+      "interfaces": [
+        "IF-C2-F",
+        "IF-C2-C4-J"
+      ],
+      "referenced_by": [
+        "RUN-20261130-c32abc2cad7a"
+      ]
+    },
+    "EXP-r130-crosscheck": {
+      "path": "experiments/EXP-r130-crosscheck/protocol.json",
+      "questions": [
+        "Q-04"
+      ],
+      "sources": [
+        "SRC-R130",
+        "SRC-CHARGE"
+      ],
+      "interfaces": [
+        "IF-C2-F",
+        "IF-C2-CHARGE"
+      ],
+      "referenced_by": [
+        "RUN-20261130-9fff4b03d24e"
+      ]
+    },
+    "H-MIRROR": {
+      "path": "hypotheses/index.json",
+      "endpoints": [
+        "C2",
+        "C7"
+      ]
+    },
+    "IF-C2-C4-J": {
+      "path": "architecture/interfaces.json",
+      "endpoints": [
+        "C2",
+        "C4"
+      ],
+      "sources": [
+        "SRC-SOL"
+      ],
+      "referenced_by": [
+        "EXP-event-clock",
+        "SRC-SOL"
+      ]
+    },
+    "IF-C2-CHARGE": {
+      "path": "architecture/interfaces.json",
+      "endpoints": [
+        "C2",
+        "C2"
+      ],
+      "sources": [
+        "SRC-CHARGE"
+      ],
+      "referenced_by": [
+        "EXP-charge-orbits",
+        "EXP-r130-crosscheck",
+        "SRC-CHARGE"
+      ]
+    },
+    "IF-C2-F": {
+      "path": "architecture/interfaces.json",
+      "endpoints": [
+        "C2",
+        "C2"
+      ],
+      "sources": [
+        "SRC-CHARGE",
+        "SRC-R130"
+      ],
+      "referenced_by": [
+        "EXP-event-clock",
+        "EXP-r130-crosscheck",
+        "SRC-CHARGE",
+        "SRC-R130"
+      ]
+    },
+    "IF-C4-Cobs": {
+      "path": "architecture/interfaces.json",
+      "endpoints": [
+        "C4",
+        "Q-04"
+      ],
+      "sources": [
+        "SRC-SOL"
+      ],
+      "referenced_by": [
+        "SRC-SOL"
+      ]
+    },
+    "IF-C4-NO-M3": {
+      "path": "architecture/interfaces.json",
+      "endpoints": [
+        "C4",
+        "C4"
+      ],
+      "sources": [
+        "SRC-SOL"
+      ],
+      "referenced_by": [
+        "SRC-SOL"
+      ]
+    },
+    "Q-01": {
+      "path": "questions/Q-01.md",
+      "status_record": "catalog/questions.json"
+    },
+    "Q-02": {
+      "path": "questions/Q-02.md",
+      "status_record": "catalog/questions.json"
+    },
+    "Q-03": {
+      "path": "questions/Q-03.md",
+      "status_record": "catalog/questions.json"
+    },
+    "Q-04": {
+      "path": "questions/Q-04.md",
+      "status_record": "catalog/questions.json",
+      "referenced_by": [
+        "EXP-charge-orbits",
+        "EXP-event-clock",
+        "EXP-r130-crosscheck",
+        "IF-C4-Cobs",
+        "Q10",
+        "SRC-CONE-CLOCK",
+        "SRC-SOL"
+      ]
+    },
+    "Q-05": {
+      "path": "questions/Q-05.md",
+      "status_record": "catalog/questions.json"
+    },
+    "Q-06": {
+      "path": "questions/Q-06.md",
+      "status_record": "catalog/questions.json"
+    },
+    "Q-07": {
+      "path": "questions/Q-07.md",
+      "status_record": "catalog/questions.json",
+      "referenced_by": [
+        "EXP-event-clock",
+        "Q10",
+        "SRC-SOL"
+      ]
+    },
+    "Q-08": {
+      "path": "questions/Q-08.md",
+      "status_record": "catalog/questions.json"
+    },
+    "Q-09": {
+      "path": "questions/Q-09.md",
+      "status_record": "catalog/questions.json"
+    },
+    "Q10": {
+      "path": "closure/README.md",
+      "status_record": "closure/Q10.json",
+      "inventory_questions": [
+        "Q-04",
+        "Q-07"
+      ],
+      "referenced_by": [
+        "SRC-CONE-CLOCK"
+      ]
+    },
+    "RUN-20261130-9fff4b03d24e": {
+      "path": "results/RUN-20261130-9fff4b03d24e/manifest.json",
+      "experiment": "EXP-r130-crosscheck"
+    },
+    "RUN-20261130-c32abc2cad7a": {
+      "path": "results/RUN-20261130-c32abc2cad7a/manifest.json",
+      "experiment": "EXP-event-clock"
+    },
+    "RUN-20261130-ef417c8f1eff": {
+      "path": "results/RUN-20261130-ef417c8f1eff/manifest.json",
+      "experiment": "EXP-charge-orbits"
+    },
+    "SRC-CHARGE": {
+      "path": "provenance/SRC-CHARGE/source.json",
+      "original": "https://github.com/IgorSabirov/vm-lab/blob/3ae1d270f65dd353672dd15786add8394c419cb2/analysis/ADD_NEIGHBOR_SYNTHESIS_20261117/bit_rule/review/REPORT.md",
+      "allocation_record": "catalog/intake.json",
+      "allocated_to": [
+        "IF-C2-CHARGE",
+        "IF-C2-F"
+      ],
+      "referenced_by": [
+        "EXP-charge-orbits",
+        "EXP-event-clock",
+        "EXP-r130-crosscheck",
+        "IF-C2-CHARGE",
+        "IF-C2-F"
+      ]
+    },
+    "SRC-CONE-CLOCK": {
+      "path": "provenance/SRC-CONE-CLOCK/source.json",
+      "original": "https://github.com/IgorSabirov/vm-lab/blob/27b931c71c9c17c3fc3657c5ac868d431ad883a4/analysis/CAUSAL_DIAMOND_NOW_20261129/REPORT.md",
+      "allocation_record": "catalog/intake.json",
+      "allocated_to": [
+        "Q-04",
+        "Q10"
+      ],
+      "referenced_by": [
+        "EXP-event-clock"
+      ]
+    },
+    "SRC-R130": {
+      "path": "provenance/SRC-R130/source.json",
+      "original": "https://github.com/IgorSabirov/vm-lab/blob/27b931c71c9c17c3fc3657c5ac868d431ad883a4/analysis/R141_R148_MODEL/code/r130_reference.py",
+      "allocation_record": "catalog/intake.json",
+      "allocated_to": [
+        "IF-C2-F"
+      ],
+      "referenced_by": [
+        "EXP-charge-orbits",
+        "EXP-event-clock",
+        "EXP-r130-crosscheck",
+        "IF-C2-F"
+      ]
+    },
+    "SRC-SOL": {
+      "path": "provenance/SRC-SOL/source.json",
+      "original": "https://github.com/IgorSabirov/vm-lab/blob/27b931c71c9c17c3fc3657c5ac868d431ad883a4/analysis/SOL_PORTS_CYCLES_20261130/REPORT.md",
+      "allocation_record": "catalog/intake.json",
+      "allocated_to": [
+        "IF-C2-C4-J",
+        "IF-C4-Cobs",
+        "IF-C4-NO-M3",
+        "Q-04",
+        "Q-07"
+      ],
+      "referenced_by": [
+        "IF-C2-C4-J",
+        "IF-C4-Cobs",
+        "IF-C4-NO-M3"
+      ]
+    }
+  }
+}

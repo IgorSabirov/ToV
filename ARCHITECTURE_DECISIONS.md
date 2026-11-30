@@ -20,7 +20,7 @@
 - Separate question, preparation, operator, claim, experiment, run, source and review.
 - Stable IDs; atomic claims; immutable run folders.
 - Pin legacy sources by commit/path/licence.
-- AI retrieval returns bounded evidence packets with truncation metadata.
+- External readers follow the [topic guide](START_HERE.md) and the [record index](catalog/index.json) to canonical files. Donor coverage is recorded per source.
 - CI validates IDs, relations, schemas, paths, hashes and numerical invariants.
 
 ## Not decided

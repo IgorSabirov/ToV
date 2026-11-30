@@ -1,5 +1,7 @@
 # Направления и пакеты
 
+[Поиск по теме или ID](START_HERE.md) · [Гравитационное замыкание Q10](closure/README.md).
+
 | Направление | Основная роль | Пакет |
 |---|---|---|
 | [Q-01 · Dynamic gauge fields, confinement and node thermodynamics](questions/Q-01.md) | физический механизм | A |
