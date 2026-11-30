@@ -1,0 +1,27 @@
+{
+  "platform": "same local AI CPU, Linux",
+  "external_charge": 0,
+  "preregistration": "e4a1653027eea54b80be6677ee62cf24859775fc",
+  "calibration": {
+    "seconds": [
+      2.656,
+      2.517
+    ],
+    "histories": 24,
+    "identical_D_pairs": 8,
+    "sender_sigkills": 24,
+    "actuator_sigkills": 20,
+    "stdout_and_archives_identical": true
+  },
+  "deep": {
+    "parents": 32,
+    "histories": 384,
+    "identical_D_pairs": 128,
+    "point_seconds": 42,
+    "range_seconds": [
+      24,
+      80
+    ]
+  },
+  "method": "Матрица deep в 16 раз больше калибровочной, структура и относительные частоты сценариев одинаковы. Оценка включает перезапуски процессов, синхронные записи, опрос независимого регистра, сжатие и проверку архива; публикация и CI учитываются отдельно."
+}
