@@ -1,0 +1,38 @@
+{
+  "id": "EXP-x27-second-generation-output",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-X27-HQ",
+    "IF-C2-U010"
+  ],
+  "sources": [
+    "SRC-X27-SCOPE",
+    "SRC-U010-PLAN"
+  ],
+  "entry": "run_generation.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Приращения числа фактических маркеров по двум каналам за второе поколение, показания двух битов, очередь, ID и остатки при потере исполнителя.",
+  "criterion": "Обе серии по 64/64 основных остановок с (1,1), верными ID и 2F при переключении, ожидаемые столкновения при сохранении единицы; 832 истории и 768 SIGKILL на полный запуск.",
+  "argument": "Первое поколение оставляет 11 на прежних линиях. Два состояния после первого импульса второго поколения нуждаются в разных продолжениях.",
+  "limit": "Два последовательно завершённых поколения, постоянная карта, две выделенные линии и один отказ исполнителя после подтверждения. Физический носитель и перекрытие поколений открыты.",
+  "next_test": "Испытать запаздывающий импульс прежней заявки при повторном использовании линий.",
+  "code_paths": [
+    "experiments/EXP-x27-second-generation-output/generation_device.py",
+    "experiments/EXP-x27-second-generation-output/verify_generation.py",
+    "experiments/EXP-x27-addressed-output/run_address.py",
+    "experiments/EXP-x27-addressed-output/instruments.py",
+    "experiments/EXP-x27-addressed-output/verify_address.py",
+    "experiments/EXP-x27-external-pulse/devices.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-x27-second-generation-output/PREREG.md",
+    "results/RUN-20261130-f4f68ca2bd42/evidence.jsonl.xz"
+  ]
+}
