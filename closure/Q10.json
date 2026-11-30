@@ -21,7 +21,8 @@
       "sol_equal_axis_beat",
       "sol_expanding_phase",
       "sol_pair_readout",
-      "sol_second_window"
+      "sol_second_window",
+      "sol_window_bracket"
     ],
     "Q10": [
       "metric_b",
@@ -41,7 +42,8 @@
       "sol_equal_axis_beat",
       "sol_expanding_phase",
       "sol_pair_readout",
-      "sol_second_window"
+      "sol_second_window",
+      "sol_window_bracket"
     ]
   },
   "residuals": [
@@ -128,6 +130,14 @@
       "run": "RUN-20261130-553384902059",
       "fields": [
         "sol_second_window"
+      ]
+    },
+    {
+      "producer": "Q-07",
+      "interface": "IF-Q07-Q10-Sol",
+      "run": "RUN-20261130-78748cc9f251",
+      "fields": [
+        "sol_window_bracket"
       ]
     }
   ]
