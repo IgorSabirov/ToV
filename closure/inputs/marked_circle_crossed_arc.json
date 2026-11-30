@@ -1,0 +1,674 @@
+{
+  "id": "marked_circle_crossed_arc",
+  "version": 1,
+  "producer": "Q-03",
+  "consumer": "Q10",
+  "interface": "IF-Q03-Q10-CIRCLE",
+  "design_commit": "315a06baffa19d7e56c30aeb67c68d5bf2322b21",
+  "execution_commit": "39be367b12223f423e56488e4b91e414e5b7ad7b",
+  "source_manifest": "results/RUN-20261130-a358ec3bf46f/manifest.json",
+  "source_stdout": "results/RUN-20261130-a358ec3bf46f/stdout.txt",
+  "cases": {
+    "reference": {
+      "split_sites": [
+        3,
+        13,
+        19
+      ],
+      "native_edges": 1,
+      "native_word": 0,
+      "exterior_vertices": 26,
+      "snapshot": "8e6c40e027c4c711aa2d15cf18b5e61e4e6ea0c9399a698f2a6e85146d2c61e6",
+      "history": [
+        {
+          "tick": 1,
+          "before_I": {},
+          "after_I": {},
+          "after_Q": {
+            "21": 0
+          }
+        },
+        {
+          "tick": 2,
+          "before_I": {
+            "21": 0
+          },
+          "after_I": {
+            "21": 0
+          },
+          "after_Q": {}
+        },
+        {
+          "tick": 3,
+          "before_I": {},
+          "after_I": {},
+          "after_Q": {
+            "21": 2
+          }
+        },
+        {
+          "tick": 4,
+          "before_I": {
+            "21": 2
+          },
+          "after_I": {
+            "21": 2
+          },
+          "after_Q": {}
+        }
+      ],
+      "branches": {
+        "0": {
+          "1": {
+            "ring_size": 28,
+            "path_at_4": [
+              [
+                "v(r(20),l(21))",
+                0
+              ],
+              [
+                "v(r(21),l(22))",
+                2
+              ]
+            ],
+            "reads": [
+              {
+                "tick": 6,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 2,
+                "boundary_counts": [
+                  1,
+                  -1
+                ]
+              },
+              {
+                "tick": 8,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 2,
+                "boundary_counts": [
+                  1,
+                  -1
+                ]
+              },
+              {
+                "tick": 10,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 3,
+                "boundary_counts": [
+                  1,
+                  0
+                ]
+              },
+              {
+                "tick": 12,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 3,
+                "boundary_counts": [
+                  1,
+                  0
+                ]
+              }
+            ],
+            "balance_checks": 22
+          },
+          "2": {
+            "ring_size": 29,
+            "path_at_4": [
+              [
+                "v(r(20),l(l(21)))",
+                0
+              ],
+              [
+                "v(r(l(21)),l(r(21)))",
+                0
+              ],
+              [
+                "v(r(r(21)),l(22))",
+                2
+              ]
+            ],
+            "reads": [
+              {
+                "tick": 6,
+                "absorbed": [
+                  1,
+                  1
+                ],
+                "stock": 0,
+                "boundary_counts": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "tick": 8,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 0,
+                "boundary_counts": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "tick": 10,
+                "absorbed": [
+                  0,
+                  1
+                ],
+                "stock": 0,
+                "boundary_counts": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "tick": 12,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 0,
+                "boundary_counts": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "balance_checks": 22
+          }
+        },
+        "1": {
+          "1": {
+            "ring_size": 28,
+            "path_at_4": [
+              [
+                "v(r(20),l(21))",
+                1
+              ],
+              [
+                "v(r(21),l(22))",
+                2
+              ]
+            ],
+            "reads": [
+              {
+                "tick": 6,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 2,
+                "boundary_counts": [
+                  1,
+                  -1
+                ]
+              },
+              {
+                "tick": 8,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 2,
+                "boundary_counts": [
+                  1,
+                  -1
+                ]
+              },
+              {
+                "tick": 10,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 3,
+                "boundary_counts": [
+                  1,
+                  0
+                ]
+              },
+              {
+                "tick": 12,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 3,
+                "boundary_counts": [
+                  1,
+                  0
+                ]
+              }
+            ],
+            "balance_checks": 22
+          },
+          "2": {
+            "ring_size": 29,
+            "path_at_4": [
+              [
+                "v(r(20),l(l(21)))",
+                1
+              ],
+              [
+                "v(r(l(21)),l(r(21)))",
+                0
+              ],
+              [
+                "v(r(r(21)),l(22))",
+                2
+              ]
+            ],
+            "reads": [
+              {
+                "tick": 6,
+                "absorbed": [
+                  1,
+                  1
+                ],
+                "stock": 0,
+                "boundary_counts": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "tick": 8,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 0,
+                "boundary_counts": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "tick": 10,
+                "absorbed": [
+                  0,
+                  1
+                ],
+                "stock": 0,
+                "boundary_counts": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "tick": 12,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 0,
+                "boundary_counts": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "balance_checks": 22
+          }
+        }
+      }
+    },
+    "near_right": {
+      "split_sites": [
+        3,
+        19,
+        23
+      ],
+      "native_edges": 2,
+      "native_word": 1,
+      "exterior_vertices": 27,
+      "snapshot": "f900cad7e0d4a8dcea35ff34acf47446f093ed0a6684be7cab2f128f11608935",
+      "history": [
+        {
+          "tick": 1,
+          "before_I": {},
+          "after_I": {},
+          "after_Q": {
+            "21": 0
+          }
+        },
+        {
+          "tick": 2,
+          "before_I": {
+            "21": 0
+          },
+          "after_I": {
+            "21": 0
+          },
+          "after_Q": {}
+        },
+        {
+          "tick": 3,
+          "before_I": {},
+          "after_I": {},
+          "after_Q": {
+            "21": 3
+          }
+        },
+        {
+          "tick": 4,
+          "before_I": {
+            "21": 3
+          },
+          "after_I": {
+            "l(21)": 1,
+            "r(21)": 2
+          },
+          "after_Q": {}
+        }
+      ],
+      "branches": {
+        "0": {
+          "1": {
+            "ring_size": 29,
+            "path_at_4": [
+              [
+                "v(r(20),l(21))",
+                0
+              ],
+              [
+                "v(r(21),l(22))",
+                2
+              ]
+            ],
+            "reads": [
+              {
+                "tick": 6,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 2,
+                "boundary_counts": [
+                  1,
+                  -1
+                ]
+              },
+              {
+                "tick": 8,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 2,
+                "boundary_counts": [
+                  1,
+                  -1
+                ]
+              },
+              {
+                "tick": 10,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 3,
+                "boundary_counts": [
+                  1,
+                  0
+                ]
+              },
+              {
+                "tick": 12,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 3,
+                "boundary_counts": [
+                  1,
+                  0
+                ]
+              }
+            ],
+            "balance_checks": 22
+          },
+          "2": {
+            "ring_size": 30,
+            "path_at_4": [
+              [
+                "v(r(20),l(l(21)))",
+                0
+              ],
+              [
+                "v(r(l(21)),l(r(21)))",
+                0
+              ],
+              [
+                "v(r(r(21)),l(22))",
+                2
+              ]
+            ],
+            "reads": [
+              {
+                "tick": 6,
+                "absorbed": [
+                  1,
+                  1
+                ],
+                "stock": 0,
+                "boundary_counts": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "tick": 8,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 0,
+                "boundary_counts": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "tick": 10,
+                "absorbed": [
+                  0,
+                  1
+                ],
+                "stock": 0,
+                "boundary_counts": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "tick": 12,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 0,
+                "boundary_counts": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "balance_checks": 22
+          }
+        },
+        "1": {
+          "1": {
+            "ring_size": 29,
+            "path_at_4": [
+              [
+                "v(r(20),l(21))",
+                1
+              ],
+              [
+                "v(r(21),l(22))",
+                2
+              ]
+            ],
+            "reads": [
+              {
+                "tick": 6,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 2,
+                "boundary_counts": [
+                  1,
+                  -1
+                ]
+              },
+              {
+                "tick": 8,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 2,
+                "boundary_counts": [
+                  1,
+                  -1
+                ]
+              },
+              {
+                "tick": 10,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 3,
+                "boundary_counts": [
+                  1,
+                  0
+                ]
+              },
+              {
+                "tick": 12,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 3,
+                "boundary_counts": [
+                  1,
+                  0
+                ]
+              }
+            ],
+            "balance_checks": 22
+          },
+          "2": {
+            "ring_size": 30,
+            "path_at_4": [
+              [
+                "v(r(20),l(l(21)))",
+                1
+              ],
+              [
+                "v(r(l(21)),l(r(21)))",
+                0
+              ],
+              [
+                "v(r(r(21)),l(22))",
+                2
+              ]
+            ],
+            "reads": [
+              {
+                "tick": 6,
+                "absorbed": [
+                  1,
+                  1
+                ],
+                "stock": 0,
+                "boundary_counts": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "tick": 8,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 0,
+                "boundary_counts": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "tick": 10,
+                "absorbed": [
+                  0,
+                  1
+                ],
+                "stock": 0,
+                "boundary_counts": [
+                  1,
+                  1
+                ]
+              },
+              {
+                "tick": 12,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "stock": 0,
+                "boundary_counts": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "balance_checks": 22
+          }
+        }
+      }
+    }
+  },
+  "exchange_in_both_directions": true,
+  "absorption_and_stock_match_by_geometry": {
+    "reference/0/1": true,
+    "reference/0/2": true,
+    "reference/1/1": true,
+    "reference/1/2": true,
+    "near_right/0/1": true,
+    "near_right/0/2": true,
+    "near_right/1/1": true,
+    "near_right/1/2": true
+  },
+  "collision_matches_by_geometry": {
+    "reference/0/1": true,
+    "reference/0/2": true,
+    "reference/1/1": true,
+    "reference/1/2": true,
+    "near_right/0/1": true,
+    "near_right/0/2": true,
+    "near_right/1/1": true,
+    "near_right/1/2": true
+  },
+  "scope": "Взаимная внешняя вставка или удаление одного пустого узла в дуге вокруг 21 на двух снимках 4F. При обоих левых словах 0,1 на обоих фонах обменялись поглощения и запасы до шага 12."
+}

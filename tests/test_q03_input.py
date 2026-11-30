@@ -234,3 +234,31 @@ class Q03Input(unittest.TestCase):
             self.assertEqual(crossed['reads'],control['reads'])
             self.assertEqual(crossed['reads'][-1]['stock'],n)
             self.assertTrue(packet['comparisons'][prep]['same_as_own_control'])
+
+    def test_arc_intervention_handoff_matches_all_eight_trajectories(self):
+        key = 'marked_circle_crossed_arc'
+        packet = read(f'closure/inputs/{key}.json')
+        self.assertIn(key,read('closure/Q10.json')['outputs']['Q-03'])
+        data = read(packet['source_stdout'])
+        manifest = read(packet['source_manifest'])
+        self.assertEqual((manifest['status'],manifest['source']['commit']),('passed',packet['execution_commit']))
+        self.assertEqual(data,manifest['diagnostics']['details'])
+        self.assertTrue(packet['exchange_in_both_directions'])
+        self.assertEqual(packet['absorption_and_stock_match_by_geometry'],data['absorption_and_stock_match_by_geometry'])
+        self.assertEqual(packet['collision_matches_by_geometry'],data['collision_matches_by_geometry'])
+        self.assertEqual(set(packet['cases']),{'reference','near_right'})
+        for name,c in packet['cases'].items():
+            raw = data['cases'][name]
+            self.assertEqual(c['history'],raw['history'])
+            self.assertEqual(set(c['branches']),{'0','1'})
+            for bit,branches in c['branches'].items():
+                self.assertEqual(set(branches),{'1','2'})
+                for length,branch in branches.items():
+                    self.assertEqual(branch,{k:raw['branches'][bit][length][k] for k in branch})
+                    self.assertEqual(len(branch['path_at_4']),int(length)+1)
+                    self.assertEqual(branch['path_at_4'][0][1],int(bit))
+                    self.assertEqual(branch['path_at_4'][-1][1],2)
+                    self.assertEqual([r['stock'] for r in branch['reads']],
+                                     [2,2,3,3] if length=='1' else [0,0,0,0])
+                    self.assertEqual([r['absorbed'] for r in branch['reads']],
+                                     [[0,0]]*4 if length=='1' else [[1,1],[0,0],[0,1],[0,0]])
