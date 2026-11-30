@@ -65,9 +65,12 @@ def detector_trace(state, marks):
             assert moved.keys() == {(u, b) for u, s in after for b in (A, B) if s & b}
             state, labels = after, moved
             left, right = M['hosts'](state, marks)
-            trace.append(dict(tick=tick, half=half, left=M['display'](left), right=M['display'](right),
-                              positions={tag: M['display'](u) for (u, _), tag in labels.items()
-                                         if not tag.startswith('background/')}))
+            reading = dict(tick=tick, half=half, left=M['display'](left), right=M['display'](right),
+                           positions={tag: M['display'](u) for (u, _), tag in labels.items()
+                                      if not tag.startswith('background/')})
+            if (tick, half) in ((5, 'Q'), (6, 'I')):
+                reading['words_at_21'] = LOCAL['local_layout'](state)
+            trace.append(reading)
         if tick % 2 == 0:
             owners = M['hosts'](state, marks)
             absorbed = [labels.pop((u, b), None) for u, b in zip(owners, (A, B), strict=True)]
