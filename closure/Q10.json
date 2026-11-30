@@ -22,7 +22,8 @@
       "sol_expanding_phase",
       "sol_pair_readout",
       "sol_second_window",
-      "sol_window_bracket"
+      "sol_window_bracket",
+      "sol_fine_window_bracket"
     ],
     "Q10": [
       "metric_b",
@@ -43,7 +44,8 @@
       "sol_expanding_phase",
       "sol_pair_readout",
       "sol_second_window",
-      "sol_window_bracket"
+      "sol_window_bracket",
+      "sol_fine_window_bracket"
     ]
   },
   "residuals": [
@@ -138,6 +140,14 @@
       "run": "RUN-20261130-78748cc9f251",
       "fields": [
         "sol_window_bracket"
+      ]
+    },
+    {
+      "producer": "Q-07",
+      "interface": "IF-Q07-Q10-Sol",
+      "run": "RUN-20261130-0846e6abc3c7",
+      "fields": [
+        "sol_fine_window_bracket"
       ]
     }
   ]
