@@ -220,5 +220,38 @@
       "review": "UNREVIEWED",
       "admission": "SOURCE_ONLY"
     }
+  },
+  {
+    "id": "IF-Q07-Q10-Sol",
+    "source": "Q-07",
+    "target": "Q10",
+    "kind": "MATHEMATICAL",
+    "object": "Три нижних уровня L_b и переход 0→1 генератора Ω на одной орбите Sol",
+    "statement": "Q07 передаёт Q10 спектр с чётностью и весом нечётного зонда, а также безразмерный перенос частоты между заданными b.",
+    "assumptions": "A=((2,1),(1,1)), k₀=(1,0), ν=8π²/√5, реализация Фридрихса на прямой, генератор √L_b, общий масштаб частот и одинаковый зонд w.",
+    "limit": "Для физического переноса требуется независимое определение b, выбор линии и измеритель частоты. Собственная динамика метрики остаётся открытой.",
+    "evidence": [
+      {
+        "source": "SRC-SOL",
+        "lines": [
+          61,
+          63
+        ]
+      },
+      {
+        "source": "SRC-SOL",
+        "lines": [
+          83,
+          87
+        ]
+      }
+    ],
+    "status": {
+      "math": "CONDITIONAL",
+      "physics": "NOT_ESTABLISHED",
+      "execution": "NOT_RUN",
+      "review": "UNREVIEWED",
+      "admission": "SOURCE_ONLY"
+    }
   }
 ]
