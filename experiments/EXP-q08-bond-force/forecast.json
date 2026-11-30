@@ -1,0 +1,53 @@
+{
+  "parent_commit": "c6aabbbda350a437a3094815baed50db638b9083",
+  "parent_input_sha256": "2096968b2f30d51e4efcb3fca9fffc4f988d0197c66b1c969874de8042a4e61b",
+  "cases": {
+    "marked": {
+      "bond": 30,
+      "slope": 1,
+      "forecast": {
+        "A": -0.8687070366221871,
+        "B": -0.8687070366221871,
+        "C": -0.8621490720090291
+      }
+    },
+    "weak_center": {
+      "bond": 31,
+      "slope": 1,
+      "forecast": {
+        "A": -0.21717675915241347,
+        "B": -0.21717675915241344,
+        "C": -0.21717675915241383
+      }
+    },
+    "uncoupled": {
+      "bond": 30,
+      "slope": 0,
+      "forecast": {
+        "A": -0.0,
+        "B": -0.0,
+        "C": -0.0
+      }
+    },
+    "reversed_slope": {
+      "bond": 30,
+      "slope": -1,
+      "forecast": {
+        "A": 0.8687070366221871,
+        "B": 0.8687070366221871,
+        "C": 0.8621490720090291
+      }
+    }
+  },
+  "stiffnesses": [
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "tolerance": 2e-05,
+  "refinement_tolerance": 5e-05,
+  "min_contrast": 0.006,
+  "force_unit": "strong hopping / reference length",
+  "reference_length": 1.0
+}
