@@ -291,3 +291,83 @@ class RegisterSwitch(unittest.TestCase):
         self.assertGreaterEqual(hi,Fraction(3,4))
         self.assertLessEqual(hi-lo,Fraction(1,10**10))
         self.assertLess(abs(x-Fraction(1,3)),Fraction(1,1000))
+
+    def test_midpoint_detuning_reversal(self):
+        from scipy.linalg import expm
+        from scipy.optimize import brentq
+
+        packet_data = packet('q05_detuning_reversal')
+        n,h,twice_h1,edge,second,_,_,v,w = self.model_basis()
+        contact = np.zeros_like(h)
+        for site in edge+second:
+            contact[site,site] = 1
+        sigma = np.linalg.svd(w.T@contact@v,compute_uv=False)
+        theta = 7*np.pi/sigma.sum()
+        D = float(packet_data['amplitude_range'][1])
+        self.assertEqual(D,5e-5)
+        primary = packet_data['primary_comparison']
+        self.assertEqual(primary['readout_over_nominal'],'124/125')
+        self.assertEqual(primary['threshold_verdict'],'constant_below_and_reversal_at_or_above')
+
+        for d,row in zip((8,16,32,64),packet_data['row_results'],strict=True):
+            self.assertEqual(row['epsilon'],f'1/{d}')
+            s0 = d*theta
+            def spectral(delta):
+                return np.linalg.eigh(np.block([[h,contact/d],[contact/d,twice_h1/2+delta*np.eye(n)]]))
+            def sequence(a,b):
+                e1,u1 = spectral(a)
+                e2,u2 = spectral(b)
+                at_switch = (u1*np.exp(-1j*e1*s0/2))@(u1[:n].T@v)
+                columns = u2.T@at_switch
+                return lambda s: (u2[n:]*np.exp(-1j*e2*(s-s0/2)))@columns
+            def success(switched):
+                return np.linalg.svd(w.T@switched,compute_uv=False)[-1]**2
+
+            with self.subTest(epsilon=row['epsilon']):
+                if d==8:
+                    val = success(sequence(0,0)(s0))
+                    self.assertAlmostEqual(val,float(row['nominal_resonance'][0]),delta=3e-12)
+                    self.assertLess(val,.99)
+                    continue
+                left,right = map(float,row['guaranteed_readout_s'])
+                for a in np.linspace(-D,D,17):
+                    propagate = sequence(a,-a)
+                    self.assertGreaterEqual(min(success(propagate(s)) for s in np.linspace(left,right,21)),.99)
+                for key,sign in [('early',-1),('late',1)]:
+                    side = row[key]
+                    inner,outer = map(float,side['offset_inner_outer'])
+                    self.assertLess(outer-inner,.001)
+                    self.assertAlmostEqual(s0+sign*inner,left if sign<0 else right,delta=1e-10)
+                    self.assertGreaterEqual(float(side['rectangle_minimum_lower']),.99)
+                    witness = float(Fraction(side['exterior_detuning_witness']))
+                    for a in (witness,-witness):
+                        propagate = sequence(a,-a)
+                        def margin(t):
+                            return success(propagate(s0+sign*t))-.99
+                        self.assertLess(margin(outer),0)
+                        self.assertLessEqual(margin(outer)+.99,float(side['exterior_witness_upper'])+3e-12)
+                        root = brentq(margin,inner,outer,xtol=1e-10)
+                        self.assertLess(inner,root)
+                        self.assertLess(root,outer)
+                if d==64:
+                    s = float(Fraction(primary['readout_over_nominal']))*s0
+                    for name,a,b in [('zero',0,0),('constant',D,D),('reversal',D,-D)]:
+                        switched = sequence(a,b)(s)
+                        outside = switched-w@(w.T@switched)
+                        full = primary['full'][name]
+                        for val,key in [(success(switched),'joint_min'),
+                                        (np.linalg.norm(outside,ord=2)**2,'switched_leak_max')]:
+                            lo,hi = map(float,full[key])
+                            self.assertGreaterEqual(val,lo-3e-12)
+                            self.assertLessEqual(val,hi+3e-12)
+                            self.assertLess(hi-lo,1e-12)
+                        predicted = []
+                        for z in sigma:
+                            def two_level(detuning):
+                                return np.array([[0,z/d],[z/d,detuning]])
+                            op = expm(-1j*(s-s0/2)*two_level(b))@expm(-1j*(s0/2)*two_level(a))
+                            predicted.append(abs(op[1,0])**2)
+                        self.assertAlmostEqual(100*min(predicted),float(primary['projected_joint_percent_forecast'][name]),delta=.0000051)
+        for key in ('early','late'):
+            expected = min(Fraction(r[key]['guaranteed_relative_percent']) for r in packet_data['row_results'][1:])
+            self.assertEqual(Fraction(packet_data['common_allowed_percent_for_16_32_64'][key]),expected)
