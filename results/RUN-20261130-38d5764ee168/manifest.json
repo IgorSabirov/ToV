@@ -1,0 +1,1457 @@
+{
+  "run_id": "RUN-20261130-38d5764ee168",
+  "experiment_id": "EXP-q10-q4-port-write",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "ebf03eb79b312f51c8c058cdfc4cda09603883ab",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q10-q4-port-write/protocol.json",
+        "sha256": "e2a2999bbb9424bd4c8650be35aff25fec91eb4fe9cbe48459ecbc6ff671c7dd"
+      },
+      {
+        "path": "experiments/EXP-q10-q4-port-write/check.py",
+        "sha256": "a0397dac27cfc4cb65e071485ebcc6215af3a18a8f8dbbc2a90e28ece5b08f1d"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q10-veto-lineage/native.py",
+        "sha256": "4f370fafbb63eef7269d92c89fcd436532b4cf510d3c1733b7a03607616f2a4c"
+      },
+      {
+        "path": "experiments/EXP-q10-veto-lineage/journal.py",
+        "sha256": "b854dda71bf29e9499df909ca0f5b22ff93a421505ac17ba8e34f9a1f12edbcf"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/check.py",
+        "sha256": "f107c4897709a6d39418f0a213caa0fa950b9edc26bfced3eb5c6afb1cd09c96"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      },
+      {
+        "path": "experiments/EXP-q10-lorentz/seams.py",
+        "sha256": "39d942e722b6933550d5970a75d60ad20dc5e8b0ee0973b4b5b8425a4fc4d7b5"
+      },
+      {
+        "path": "experiments/EXP-q10-veto-arrival/ordered.py",
+        "sha256": "904c69fa9b4567c89f40833cdd60296efd47eb7bdb61663b96f5608c11a35935"
+      },
+      {
+        "path": "experiments/EXP-q10-local-arrival/arrival.py",
+        "sha256": "54dff70b5830919823759c4fc1d1a5c075ef3f075c3760de34df0b351722a15b"
+      },
+      {
+        "path": "experiments/EXP-q10-veto-arrival/check.py",
+        "sha256": "b8eff86b2ccec1c3151ed4505c5803f38f8775f55d981f612e690898f031ce47"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "e2a2999bbb9424bd4c8650be35aff25fec91eb4fe9cbe48459ecbc6ff671c7dd",
+    "config_path": "experiments/EXP-q10-q4-port-write/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q10-q4-port-write/PLAN.md",
+        "sha256": "6efb36277a7bfc89cef52833298b762b02d156c49189299f3662198960b14a88"
+      },
+      {
+        "path": "results/RUN-20261130-5c9af103c211/trace.json.xz",
+        "sha256": "714ff20cadb4275e7f82bd7a812e675393f19469754daff8b2c91039bd802db1"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q10-q4-port-write/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T19:41:32.240302+00:00",
+    "finished_at_utc": "2026-11-30T19:41:32.902158+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "eight_preparations_and_both_schedules": true,
+        "native_sham_reproduces_archived_traces": true,
+        "edge_support_involution_and_totals": true,
+        "triggered_at_named_sender": true
+      },
+      "profile": "deep",
+      "last_h": 33,
+      "forecasts_met_out_of_eight": {
+        "off": 4,
+        "conditional": 8,
+        "always": 4
+      },
+      "verdict": "supported",
+      "cases": {
+        "55-00": {
+          "swap": [
+            2,
+            2
+          ],
+          "modes": {
+            "off": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 1,
+                "bit": 0
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 5,
+                "bit": 1
+              },
+              "q3_word": 3,
+              "i5": {
+                "size": 8,
+                "owner": 10,
+                "word": 2,
+                "register": [
+                  5,
+                  2
+                ],
+                "gates": [
+                  {
+                    "block": [
+                      "L"
+                    ],
+                    "gates": [
+                      {
+                        "side": "L",
+                        "candidate": [
+                          5,
+                          2
+                        ],
+                        "eligible": true,
+                        "used": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              "trigger_h": 5,
+              "exchange": false,
+              "truth": 1,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 7,
+              "q4_bit": 1,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": true,
+              "first_matter_geometry_difference": null,
+              "first_a2_difference_at_reader": null
+            },
+            "conditional": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 1,
+                "bit": 0
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 5,
+                "bit": 1
+              },
+              "q3_word": 3,
+              "i5": {
+                "size": 8,
+                "owner": 10,
+                "word": 2,
+                "register": [
+                  5,
+                  2
+                ],
+                "gates": [
+                  {
+                    "block": [
+                      "L"
+                    ],
+                    "gates": [
+                      {
+                        "side": "L",
+                        "candidate": [
+                          5,
+                          2
+                        ],
+                        "eligible": true,
+                        "used": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              "trigger_h": 5,
+              "exchange": false,
+              "truth": 1,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 7,
+              "q4_bit": 1,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": true,
+              "first_matter_geometry_difference": null,
+              "first_a2_difference_at_reader": null
+            },
+            "always": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 5,
+                "bit": 1
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 1,
+                "bit": 0
+              },
+              "q3_word": 7,
+              "i5": {
+                "size": 7,
+                "owner": 11,
+                "word": 3,
+                "register": [
+                  4,
+                  1
+                ],
+                "gates": []
+              },
+              "trigger_h": 5,
+              "exchange": true,
+              "truth": 1,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 3,
+              "q4_bit": 0,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": false,
+              "first_matter_geometry_difference": 10,
+              "first_a2_difference_at_reader": 5
+            }
+          }
+        },
+        "55-11": {
+          "swap": [
+            3,
+            3
+          ],
+          "modes": {
+            "off": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 1,
+                "bit": 0
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 5,
+                "bit": 1
+              },
+              "q3_word": 3,
+              "i5": {
+                "size": 8,
+                "owner": 10,
+                "word": 2,
+                "register": [
+                  5,
+                  2
+                ],
+                "gates": [
+                  {
+                    "block": [
+                      "L"
+                    ],
+                    "gates": [
+                      {
+                        "side": "L",
+                        "candidate": [
+                          5,
+                          2
+                        ],
+                        "eligible": true,
+                        "used": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              "trigger_h": 5,
+              "exchange": false,
+              "truth": 0,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 7,
+              "q4_bit": 1,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": false,
+              "first_matter_geometry_difference": null,
+              "first_a2_difference_at_reader": null
+            },
+            "conditional": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 5,
+                "bit": 1
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 1,
+                "bit": 0
+              },
+              "q3_word": 7,
+              "i5": {
+                "size": 7,
+                "owner": 11,
+                "word": 3,
+                "register": [
+                  4,
+                  1
+                ],
+                "gates": []
+              },
+              "trigger_h": 5,
+              "exchange": true,
+              "truth": 0,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 3,
+              "q4_bit": 0,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": true,
+              "first_matter_geometry_difference": 10,
+              "first_a2_difference_at_reader": 5
+            },
+            "always": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 5,
+                "bit": 1
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 1,
+                "bit": 0
+              },
+              "q3_word": 7,
+              "i5": {
+                "size": 7,
+                "owner": 11,
+                "word": 3,
+                "register": [
+                  4,
+                  1
+                ],
+                "gates": []
+              },
+              "trigger_h": 5,
+              "exchange": true,
+              "truth": 0,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 3,
+              "q4_bit": 0,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": true,
+              "first_matter_geometry_difference": 10,
+              "first_a2_difference_at_reader": 5
+            }
+          }
+        },
+        "55-01": {
+          "swap": [
+            2,
+            3
+          ],
+          "modes": {
+            "off": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 1,
+                "bit": 0
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 5,
+                "bit": 1
+              },
+              "q3_word": 3,
+              "i5": {
+                "size": 8,
+                "owner": 10,
+                "word": 2,
+                "register": [
+                  5,
+                  2
+                ],
+                "gates": [
+                  {
+                    "block": [
+                      "L"
+                    ],
+                    "gates": [
+                      {
+                        "side": "L",
+                        "candidate": [
+                          5,
+                          2
+                        ],
+                        "eligible": true,
+                        "used": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              "trigger_h": 5,
+              "exchange": false,
+              "truth": 0,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 7,
+              "q4_bit": 1,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": false,
+              "first_matter_geometry_difference": null,
+              "first_a2_difference_at_reader": null
+            },
+            "conditional": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 5,
+                "bit": 1
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 1,
+                "bit": 0
+              },
+              "q3_word": 7,
+              "i5": {
+                "size": 7,
+                "owner": 11,
+                "word": 3,
+                "register": [
+                  4,
+                  1
+                ],
+                "gates": []
+              },
+              "trigger_h": 5,
+              "exchange": true,
+              "truth": 0,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 3,
+              "q4_bit": 0,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": true,
+              "first_matter_geometry_difference": 10,
+              "first_a2_difference_at_reader": 5
+            },
+            "always": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 5,
+                "bit": 1
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 1,
+                "bit": 0
+              },
+              "q3_word": 7,
+              "i5": {
+                "size": 7,
+                "owner": 11,
+                "word": 3,
+                "register": [
+                  4,
+                  1
+                ],
+                "gates": []
+              },
+              "trigger_h": 5,
+              "exchange": true,
+              "truth": 0,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 3,
+              "q4_bit": 0,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": true,
+              "first_matter_geometry_difference": 10,
+              "first_a2_difference_at_reader": 5
+            }
+          }
+        },
+        "55-10": {
+          "swap": [
+            3,
+            2
+          ],
+          "modes": {
+            "off": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 1,
+                "bit": 0
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 5,
+                "bit": 1
+              },
+              "q3_word": 3,
+              "i5": {
+                "size": 8,
+                "owner": 10,
+                "word": 2,
+                "register": [
+                  5,
+                  2
+                ],
+                "gates": [
+                  {
+                    "block": [
+                      "L"
+                    ],
+                    "gates": [
+                      {
+                        "side": "L",
+                        "candidate": [
+                          5,
+                          2
+                        ],
+                        "eligible": true,
+                        "used": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              "trigger_h": 5,
+              "exchange": false,
+              "truth": 1,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 7,
+              "q4_bit": 1,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": true,
+              "first_matter_geometry_difference": null,
+              "first_a2_difference_at_reader": null
+            },
+            "conditional": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 1,
+                "bit": 0
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 5,
+                "bit": 1
+              },
+              "q3_word": 3,
+              "i5": {
+                "size": 8,
+                "owner": 10,
+                "word": 2,
+                "register": [
+                  5,
+                  2
+                ],
+                "gates": [
+                  {
+                    "block": [
+                      "L"
+                    ],
+                    "gates": [
+                      {
+                        "side": "L",
+                        "candidate": [
+                          5,
+                          2
+                        ],
+                        "eligible": true,
+                        "used": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              "trigger_h": 5,
+              "exchange": false,
+              "truth": 1,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 7,
+              "q4_bit": 1,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": true,
+              "first_matter_geometry_difference": null,
+              "first_a2_difference_at_reader": null
+            },
+            "always": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 5,
+                "bit": 1
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 1,
+                "bit": 0
+              },
+              "q3_word": 7,
+              "i5": {
+                "size": 7,
+                "owner": 11,
+                "word": 3,
+                "register": [
+                  4,
+                  1
+                ],
+                "gates": []
+              },
+              "trigger_h": 5,
+              "exchange": true,
+              "truth": 1,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 3,
+              "q4_bit": 0,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": false,
+              "first_matter_geometry_difference": 10,
+              "first_a2_difference_at_reader": 5
+            }
+          }
+        },
+        "35-00": {
+          "swap": [
+            1,
+            1
+          ],
+          "modes": {
+            "off": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 1,
+                "bit": 0
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 5,
+                "bit": 1
+              },
+              "q3_word": 3,
+              "i5": {
+                "size": 8,
+                "owner": 10,
+                "word": 2,
+                "register": [
+                  5,
+                  2
+                ],
+                "gates": [
+                  {
+                    "block": [
+                      "L"
+                    ],
+                    "gates": [
+                      {
+                        "side": "L",
+                        "candidate": [
+                          5,
+                          2
+                        ],
+                        "eligible": true,
+                        "used": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              "trigger_h": 5,
+              "exchange": false,
+              "truth": 1,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 7,
+              "q4_bit": 1,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": true,
+              "first_matter_geometry_difference": null,
+              "first_a2_difference_at_reader": null
+            },
+            "conditional": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 1,
+                "bit": 0
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 5,
+                "bit": 1
+              },
+              "q3_word": 3,
+              "i5": {
+                "size": 8,
+                "owner": 10,
+                "word": 2,
+                "register": [
+                  5,
+                  2
+                ],
+                "gates": [
+                  {
+                    "block": [
+                      "L"
+                    ],
+                    "gates": [
+                      {
+                        "side": "L",
+                        "candidate": [
+                          5,
+                          2
+                        ],
+                        "eligible": true,
+                        "used": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              "trigger_h": 5,
+              "exchange": false,
+              "truth": 1,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 7,
+              "q4_bit": 1,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": true,
+              "first_matter_geometry_difference": null,
+              "first_a2_difference_at_reader": null
+            },
+            "always": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 5,
+                "bit": 1
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 1,
+                "bit": 0
+              },
+              "q3_word": 7,
+              "i5": {
+                "size": 7,
+                "owner": 11,
+                "word": 3,
+                "register": [
+                  4,
+                  1
+                ],
+                "gates": []
+              },
+              "trigger_h": 5,
+              "exchange": true,
+              "truth": 1,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 3,
+              "q4_bit": 0,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": false,
+              "first_matter_geometry_difference": 10,
+              "first_a2_difference_at_reader": 5
+            }
+          }
+        },
+        "35-11": {
+          "swap": [
+            2,
+            2
+          ],
+          "modes": {
+            "off": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 1,
+                "bit": 0
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 5,
+                "bit": 1
+              },
+              "q3_word": 3,
+              "i5": {
+                "size": 8,
+                "owner": 10,
+                "word": 2,
+                "register": [
+                  5,
+                  2
+                ],
+                "gates": [
+                  {
+                    "block": [
+                      "L"
+                    ],
+                    "gates": [
+                      {
+                        "side": "L",
+                        "candidate": [
+                          5,
+                          2
+                        ],
+                        "eligible": true,
+                        "used": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              "trigger_h": 5,
+              "exchange": false,
+              "truth": 0,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 7,
+              "q4_bit": 1,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": false,
+              "first_matter_geometry_difference": null,
+              "first_a2_difference_at_reader": null
+            },
+            "conditional": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 5,
+                "bit": 1
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 1,
+                "bit": 0
+              },
+              "q3_word": 7,
+              "i5": {
+                "size": 7,
+                "owner": 11,
+                "word": 3,
+                "register": [
+                  4,
+                  1
+                ],
+                "gates": []
+              },
+              "trigger_h": 5,
+              "exchange": true,
+              "truth": 0,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 3,
+              "q4_bit": 0,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": true,
+              "first_matter_geometry_difference": 10,
+              "first_a2_difference_at_reader": 5
+            },
+            "always": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 5,
+                "bit": 1
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 1,
+                "bit": 0
+              },
+              "q3_word": 7,
+              "i5": {
+                "size": 7,
+                "owner": 11,
+                "word": 3,
+                "register": [
+                  4,
+                  1
+                ],
+                "gates": []
+              },
+              "trigger_h": 5,
+              "exchange": true,
+              "truth": 0,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 3,
+              "q4_bit": 0,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": true,
+              "first_matter_geometry_difference": 10,
+              "first_a2_difference_at_reader": 5
+            }
+          }
+        },
+        "35-01": {
+          "swap": [
+            1,
+            2
+          ],
+          "modes": {
+            "off": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 1,
+                "bit": 0
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 5,
+                "bit": 1
+              },
+              "q3_word": 3,
+              "i5": {
+                "size": 8,
+                "owner": 10,
+                "word": 2,
+                "register": [
+                  5,
+                  2
+                ],
+                "gates": [
+                  {
+                    "block": [
+                      "L"
+                    ],
+                    "gates": [
+                      {
+                        "side": "L",
+                        "candidate": [
+                          5,
+                          2
+                        ],
+                        "eligible": true,
+                        "used": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              "trigger_h": 5,
+              "exchange": false,
+              "truth": 0,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 7,
+              "q4_bit": 1,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": false,
+              "first_matter_geometry_difference": null,
+              "first_a2_difference_at_reader": null
+            },
+            "conditional": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 5,
+                "bit": 1
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 1,
+                "bit": 0
+              },
+              "q3_word": 7,
+              "i5": {
+                "size": 7,
+                "owner": 11,
+                "word": 3,
+                "register": [
+                  4,
+                  1
+                ],
+                "gates": []
+              },
+              "trigger_h": 5,
+              "exchange": true,
+              "truth": 0,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 3,
+              "q4_bit": 0,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": true,
+              "first_matter_geometry_difference": 10,
+              "first_a2_difference_at_reader": 5
+            },
+            "always": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 5,
+                "bit": 1
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 1,
+                "bit": 0
+              },
+              "q3_word": 7,
+              "i5": {
+                "size": 7,
+                "owner": 11,
+                "word": 3,
+                "register": [
+                  4,
+                  1
+                ],
+                "gates": []
+              },
+              "trigger_h": 5,
+              "exchange": true,
+              "truth": 0,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 3,
+              "q4_bit": 0,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": true,
+              "first_matter_geometry_difference": 10,
+              "first_a2_difference_at_reader": 5
+            }
+          }
+        },
+        "35-10": {
+          "swap": [
+            2,
+            1
+          ],
+          "modes": {
+            "off": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 1,
+                "bit": 0
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 5,
+                "bit": 1
+              },
+              "q3_word": 3,
+              "i5": {
+                "size": 8,
+                "owner": 10,
+                "word": 2,
+                "register": [
+                  5,
+                  2
+                ],
+                "gates": [
+                  {
+                    "block": [
+                      "L"
+                    ],
+                    "gates": [
+                      {
+                        "side": "L",
+                        "candidate": [
+                          5,
+                          2
+                        ],
+                        "eligible": true,
+                        "used": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              "trigger_h": 5,
+              "exchange": false,
+              "truth": 1,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 7,
+              "q4_bit": 1,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": true,
+              "first_matter_geometry_difference": null,
+              "first_a2_difference_at_reader": null
+            },
+            "conditional": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 1,
+                "bit": 0
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 5,
+                "bit": 1
+              },
+              "q3_word": 3,
+              "i5": {
+                "size": 8,
+                "owner": 10,
+                "word": 2,
+                "register": [
+                  5,
+                  2
+                ],
+                "gates": [
+                  {
+                    "block": [
+                      "L"
+                    ],
+                    "gates": [
+                      {
+                        "side": "L",
+                        "candidate": [
+                          5,
+                          2
+                        ],
+                        "eligible": true,
+                        "used": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              "trigger_h": 5,
+              "exchange": false,
+              "truth": 1,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 7,
+              "q4_bit": 1,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": true,
+              "first_matter_geometry_difference": null,
+              "first_a2_difference_at_reader": null
+            },
+            "always": {
+              "q3_incoming": {
+                "node": 11,
+                "word": 5,
+                "bit": 1
+              },
+              "q4_incoming": {
+                "node": 2,
+                "word": 1,
+                "bit": 0
+              },
+              "q3_word": 7,
+              "i5": {
+                "size": 7,
+                "owner": 11,
+                "word": 3,
+                "register": [
+                  4,
+                  1
+                ],
+                "gates": []
+              },
+              "trigger_h": 5,
+              "exchange": true,
+              "truth": 1,
+              "first_reunion_h": 9,
+              "same_ports_Q4": true,
+              "q4_owners": {
+                "R": 17,
+                "a": 11,
+                "L": 11
+              },
+              "same_L_name_as_off": true,
+              "q4_word": 3,
+              "q4_bit": 0,
+              "q4_L_register": [
+                4,
+                1
+              ],
+              "forecast_met": false,
+              "first_matter_geometry_difference": 10,
+              "first_a2_difference_at_reader": 5
+            }
+          }
+        }
+      },
+      "trace_sha256": "b8c9feb82322bd51818af3e85f610fb1d117ddd087f4a998d26d1842eb66b4c0",
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "26194bbf09e590de08989c76384890302d708a8bd91856814195b11ed7ac59b8"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "trace.json.xz",
+      "sha256": "82465d1cd08da74171bdc2a7eaf2917205b4315fec30ef2903d6a71b8f5cfb89"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Установить на каждой маске, сохраняет ли условный обмен встречу на Q₄ и даёт ли ответы 1,0,0,1. Вердикт регистрируется отдельно от согласия порядков и технической целостности.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Две маски и два значения импульса в таблице A, однократный адресуемый обмен является дополнительным взаимодействием. Измеряются дискретные события после I₀."
+    ],
+    "next_test": "Установить, какое штатное локальное взаимодействие сохраняет записанное на a₂ значение и связывает его с действием исходного прибора."
+  }
+}
