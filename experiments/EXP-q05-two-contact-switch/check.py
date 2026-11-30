@@ -109,8 +109,8 @@ def scalar_interval(a, b, ea, eb=0):
     return int(lower), int(upper)
 
 
-def analyze(packet, modes, contacts):
-    rows = joint_generator(packet, contacts)
+def analyze(packet, modes, contacts, *, generator=joint_generator):
+    rows = generator(packet, contacts)
     n, na = len(packet['sites']), packet['n_A']
     vectors = [[0]*na + modes[k] for k in ('common', 'old_bright', 'new_bright')]
     g, x, y = vectors

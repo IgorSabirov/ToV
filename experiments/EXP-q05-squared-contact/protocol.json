@@ -1,0 +1,17 @@
+{
+  "id": "EXP-q05-squared-contact",
+  "version": 1,
+  "package": "C",
+  "question_ids": ["Q-05"],
+  "interfaces": ["IF-Q05-Q10-CHIRAL"],
+  "sources": ["SRC-R143-CHIRAL"],
+  "entry": "check.py",
+  "profiles": ["fast", "deep"],
+  "code_paths": ["experiments/EXP-q05-two-contact-switch/check.py"],
+  "data_paths": ["closure/inputs/q05_chiral_sector.json", "closure/inputs/q05_sector_transport.json", "closure/inputs/q05_two_contact_switch.json", "experiments/EXP-q05-squared-contact/PROTOCOL.md"],
+  "observable": "Минимум и максимум P(новое ядро | регистр 1), сингулярные числа блока переключения M и вероятности выхода по всем суперпозициям.",
+  "criterion": "Сравнить нижнюю границу контрольного минимума с верхней границей прежнего максимума при одном времени и классифицировать доступность переключения и точный перенос.",
+  "argument": "C переставляет концы двух непересекающихся рёбер. E=C² проецирует на их четыре вершины. Обе связи имеют одинаковую начальную форму вероятности переключения на всём старом ядре.",
+  "limit": "Конечный граф Q05, одно когерентное считывание при t tau / hbar = 1. Операторы C и E предложены как модельные взаимодействия.",
+  "next_test": "Проверить, может ли локально заданное взаимодействие приблизить результативный переход к целевому ядру по всей исходной подготовке."
+}
