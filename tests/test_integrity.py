@@ -41,6 +41,17 @@ class Corpus(unittest.TestCase):
     def test_q10_covers_residuals(self):
         self.reject('closure/Q10.json',lambda x:x['residuals'].pop(),'residual inventory')
 
+    def test_q09_packet_matches_run(self):
+        self.reject('closure/inputs/q09_centre_flux.json',
+                    lambda value: value.update(physical_geometry_response=0),
+                    'differs from producer output')
+
+    def test_q09_packet_direction(self):
+        def reverse(rows):
+            edge = next(row for row in rows if row['id'] == 'IF-Q09-Q10-GAUGE')
+            edge.update(source='Q10', target='Q-09')
+        self.reject('architecture/interfaces.json', reverse, 'direction or producer')
+
     def test_unallocated_is_visible(self):
         self.reject('catalog/intake.json',lambda x:x[0].update(unallocated=''),'remainder')
 

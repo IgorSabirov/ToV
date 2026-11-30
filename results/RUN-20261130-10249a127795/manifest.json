@@ -1,0 +1,350 @@
+{
+  "run_id": "RUN-20261130-10249a127795",
+  "experiment_id": "EXP-q09-gauge-controls",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "2784216d167d48b8daef42ba1851db2fc292876b",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q09-gauge-controls/protocol.json",
+        "sha256": "b774dc446b16782f48c97a12534827c6f5b8c9332306751619a4924df0722642"
+      },
+      {
+        "path": "experiments/EXP-q09-gauge-controls/check.py",
+        "sha256": "15f2ccc036f3bd6c55499f7bd1c55f6298bf73bceb562569f68e48b4d3e6a7c2"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q09-gauge-controls/ring.py",
+        "sha256": "4d09f39ff58c55204d77849de6dda20ad6672d63ac2021627ff886d86c4e39bb"
+      },
+      {
+        "path": "experiments/EXP-q09-gauge-controls/sheets.py",
+        "sha256": "284ea013649fef1830feeb74c1d580e9af0890d303a6bf13679965509fedefcf"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "b774dc446b16782f48c97a12534827c6f5b8c9332306751619a4924df0722642",
+    "config_path": "experiments/EXP-q09-gauge-controls/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q09-gauge-controls/PROTOCOL.md",
+        "sha256": "5cdbc18409669254ecadb118704c12ec44da27f800a93b704e15504c0097e13a"
+      },
+      {
+        "path": "provenance/SRC-R149-Q09-SEAM/3-16.txt",
+        "sha256": "5a7ceaf658463a0fa9432c24507fb24db06002eead1e4a65e84092ffe52eae4c"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q09-gauge-controls/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [
+      202609010,
+      202609011
+    ],
+    "started_at_utc": "2026-11-30T20:21:05.133782+00:00",
+    "finished_at_utc": "2026-11-30T20:21:06.019483+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "archive_full_and_cut": true,
+        "dense_seam_matches_uniform_modes": true,
+        "pointwise_factorization": true,
+        "quadrature_matches_Bessel": true,
+        "dropping_ratio_changes_W": true,
+        "both_gradients_and_reversals": true,
+        "both_HMC_readouts": true,
+        "neutral_sector": true,
+        "Stokes_all_states_all_origins": true,
+        "link_gauge_invariance": true,
+        "character_sum_matches": true,
+        "detailed_balance": true,
+        "uniform_and_empty": true,
+        "matched_pairs": true
+      },
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      },
+      "outputs": {
+        "q09_fixed_measure": {
+          "producer": "Q-09",
+          "recipient": "Q10",
+          "interface": "IF-Q09-Q10-GAUGE",
+          "ring_sites": 6,
+          "units": "lattice units",
+          "mass_squared": 0.0625,
+          "shift_squared": 0.5,
+          "beta": 0.8,
+          "observable": "Re W = cos(6x)",
+          "exact_W": 0.1691287402787757,
+          "wrong_target_heavy_factor_only_W": 0.3612096577944553,
+          "trajectory": {
+            "leapfrog_steps": 6,
+            "step_size": 0.08
+          },
+          "hmc": {
+            "direct": {
+              "seed": 202609010,
+              "chains": 48,
+              "retained_per_chain": 768,
+              "warmup_per_chain": 128,
+              "mean": 0.16745192093196357,
+              "se_between_chains": 0.003925573245359607,
+              "acceptance": 0.990234375,
+              "effective_measurements": 30275.594620028784,
+              "factor_gradients_per_effective_W": 8.523300805107512
+            },
+            "hasenbusch": {
+              "seed": 202609011,
+              "chains": 48,
+              "retained_per_chain": 768,
+              "warmup_per_chain": 128,
+              "mean": 0.1749368670578367,
+              "se_between_chains": 0.0037690740925544236,
+              "acceptance": 0.9921332465277778,
+              "effective_measurements": 32741.855783842817,
+              "factor_gradients_per_effective_W": 15.76257630010938
+            }
+          },
+          "physical_time_per_trajectory": null,
+          "metric_response": null
+        },
+        "q09_centre_flux": {
+          "producer": "Q-09",
+          "recipient": "Q10",
+          "interface": "IF-Q09-Q10-GAUGE",
+          "group": "Z3",
+          "periodic_shape_xyzt": [
+            3,
+            3,
+            2,
+            2
+          ],
+          "lattice_spacing": 1,
+          "restricted_sector": "f_xy(x,y) constant in z,t; other components zero; sum f_xy=0 mod 3",
+          "geometry": "held fixed by preparation",
+          "states": 6561,
+          "weight": "4^(number of zero xy fluxes on 3x3)",
+          "local_update": "one xy link shifted by +/-1 on every z,t copy, Metropolis correction",
+          "oriented_proposals_verified": 236196,
+          "matched_pair_density": "2/9",
+          "W_real_by_transverse_area": {
+            "sheet_action": {
+              "1": "259/514",
+              "2": "133/514",
+              "4": "49/514"
+            },
+            "uniform": {
+              "1": "0",
+              "2": "0",
+              "4": "0"
+            },
+            "empty": {
+              "1": "1",
+              "2": "1",
+              "4": "1"
+            },
+            "axial_pair": {
+              "1": "2/3",
+              "2": "1/2",
+              "4": "1/3"
+            },
+            "diagonal_pair": {
+              "1": "2/3",
+              "2": "1/3",
+              "4": "0"
+            }
+          },
+          "W_area_2_axial_minus_diagonal": "1/6",
+          "physical_geometry_response": null
+        }
+      },
+      "diagnostics": {
+        "ring": {
+          "dense_determinant_abs_error": 3.019873410673236e-14,
+          "factorization_relative_error": 8.881784197001252e-16,
+          "quadrature": 0.1691287402787757,
+          "archived_controls": {
+            "111111": [
+              319.99999999999994,
+              322.99999999999994
+            ],
+            "011111": [
+              88.99999999999999,
+              88.99999999999999
+            ]
+          },
+          "gradient_errors": [
+            2.0055135330210305e-09,
+            1.8513968136346648e-09
+          ],
+          "round_trip_errors": [
+            3.1086244689504383e-15,
+            3.9968028886505635e-15
+          ],
+          "chain_means": {
+            "direct": [
+              0.1479717479491431,
+              0.1597804356483202,
+              0.13409328044346877,
+              0.2026234173618762,
+              0.14157379326968209,
+              0.1674476526091654,
+              0.1893049417782362,
+              0.17181423576541008,
+              0.20128140125979121,
+              0.13695205466010033,
+              0.18022594428930672,
+              0.17013733918026386,
+              0.1349090529335861,
+              0.17170491600929938,
+              0.21883136549216073,
+              0.1944605828204121,
+              0.13801662594016745,
+              0.18827444684414749,
+              0.201230515394666,
+              0.1510533134038905,
+              0.18160653619481434,
+              0.19812815970492192,
+              0.13792886280369604,
+              0.16403974517405273,
+              0.1269069964927717,
+              0.198598666921458,
+              0.16595468615588277,
+              0.18200145623308636,
+              0.1368290240555971,
+              0.2042925416630191,
+              0.15639671294215512,
+              0.15153030414930213,
+              0.1742688276987411,
+              0.15960303582599508,
+              0.16137807684285846,
+              0.14944289924440374,
+              0.1492127453276787,
+              0.21398605313799327,
+              0.1851384832959326,
+              0.1377012766676281,
+              0.14017651657975852,
+              0.23736852220423524,
+              0.1513653609635901,
+              0.19473872271742307,
+              0.13728969211759653,
+              0.1522881669666534,
+              0.12345131766544822,
+              0.164381751934464
+            ],
+            "hasenbusch": [
+              0.12088710475689261,
+              0.20710540221418025,
+              0.13804710376455834,
+              0.17342008964501585,
+              0.14778951733296236,
+              0.17320257519771043,
+              0.18959710094265245,
+              0.16555421925393596,
+              0.17937086191571758,
+              0.2288464407474811,
+              0.1436054976016938,
+              0.20114827020698664,
+              0.15974185306085764,
+              0.18479052709696853,
+              0.20350342322640347,
+              0.16335025693570135,
+              0.15859949217830796,
+              0.17740051100469534,
+              0.19828180419795058,
+              0.18968373840515726,
+              0.1386090425927701,
+              0.1853254626719443,
+              0.21114600480315773,
+              0.19613985529652866,
+              0.14750289244573914,
+              0.18578644450675616,
+              0.20312543320828405,
+              0.16990314829440767,
+              0.18359386321428717,
+              0.15673600674576313,
+              0.1296809544693109,
+              0.1333546331292109,
+              0.19251027848021196,
+              0.21770701400810888,
+              0.2193314617733464,
+              0.17935292618540224,
+              0.14373986657351007,
+              0.1781340987724339,
+              0.1464265484149263,
+              0.16063316980777628,
+              0.19967131606295183,
+              0.18398977074958203,
+              0.1468009620984106,
+              0.1954737973700862,
+              0.17314228837424586,
+              0.1591911549185789,
+              0.20456307403304888,
+              0.15147236008955078
+            ]
+          }
+        },
+        "sheets": {
+          "normalization": 3372354,
+          "configurations": {
+            "sheet_action": 6561,
+            "uniform": 6561,
+            "empty": 1,
+            "axial_pair": 36,
+            "diagonal_pair": 36
+          }
+        }
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "5c277cb25c81771b8912687bfac869b965bd4ee1ff906368f1da008afb3d8039"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Два представления меры согласуются с точным эталоном в допусках протокола. При плотности 2/9 двухклеточные петли дают 1/2 и 1/3; точный баланс всех ходов и сверка по характерам.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Фиксированные конечные геометрии и модельные меры. Физическое время, обратное действие и полномасштабный QCD открыты."
+    ],
+    "next_test": "На тех же парных приготовлениях до измерения задать закон связи с геометрией и независимо считать длину или площадь."
+  }
+}

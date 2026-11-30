@@ -1,0 +1,49 @@
+{
+  "producer": "Q-09",
+  "recipient": "Q10",
+  "interface": "IF-Q09-Q10-GAUGE",
+  "group": "Z3",
+  "periodic_shape_xyzt": [
+    3,
+    3,
+    2,
+    2
+  ],
+  "lattice_spacing": 1,
+  "restricted_sector": "f_xy(x,y) constant in z,t; other components zero; sum f_xy=0 mod 3",
+  "geometry": "held fixed by preparation",
+  "states": 6561,
+  "weight": "4^(number of zero xy fluxes on 3x3)",
+  "local_update": "one xy link shifted by +/-1 on every z,t copy, Metropolis correction",
+  "oriented_proposals_verified": 236196,
+  "matched_pair_density": "2/9",
+  "W_real_by_transverse_area": {
+    "sheet_action": {
+      "1": "259/514",
+      "2": "133/514",
+      "4": "49/514"
+    },
+    "uniform": {
+      "1": "0",
+      "2": "0",
+      "4": "0"
+    },
+    "empty": {
+      "1": "1",
+      "2": "1",
+      "4": "1"
+    },
+    "axial_pair": {
+      "1": "2/3",
+      "2": "1/2",
+      "4": "1/3"
+    },
+    "diagonal_pair": {
+      "1": "2/3",
+      "2": "1/3",
+      "4": "0"
+    }
+  },
+  "W_area_2_axial_minus_diagonal": "1/6",
+  "physical_geometry_response": null
+}
