@@ -59,7 +59,7 @@ def run_experiment(experiment, profile, out):
         source=dict(repository='IgorSabirov/tov-math-13.5.2', commit=commit, dirty_worktree=dirty,
                     code_files=[dict(path=str(f), sha256=digest(f.read_bytes())) for f in files]),
         inputs=dict(config_sha256=digest(protocol.read_bytes()),config_path=str(protocol),
-                    data=[dict(path=str(f), sha256=digest(f.read_bytes())) for f in data_files])),
+                    data=[dict(path=str(f), sha256=digest(f.read_bytes())) for f in data_files]),
         environment=dict(os=platform.platform(),python=platform.python_version(),hardware=platform.machine(),dependencies={}),
         execution=dict(command=' '.join(args),profile=profile,seeds=[],started_at_utc=start.isoformat(),
                        finished_at_utc=end.isoformat(),exit_code=report.returncode,

@@ -10,6 +10,7 @@ sys.path.insert(0, str(Path('tools').resolve()))
 import check
 import affected
 import intake
+import reproduce
 
 
 class Corpus(unittest.TestCase):
@@ -57,6 +58,23 @@ class Corpus(unittest.TestCase):
             with self.subTest(flag=flag), patch.object(check,'git',side_effect=[b'a'*40, (flag+'\0results/RUN-x/data\0').encode()]):
                 with self.assertRaisesRegex(ValueError,'Append-only'):
                     check.git_changes('a'*40)
+
+    def test_research_manifest_on_failed_and_successful_attempt(self):
+        stdout = b'{"assertions":{"test":true}}'
+        for code, raw, expected in [(0,stdout,'passed'),(1,b'failed','failed'),(0,b'no diagnostics','failed')]:
+            with self.subTest(code=code,raw=raw), tempfile.TemporaryDirectory() as tmp:
+                import subprocess
+                real_run = subprocess.run
+                def launch(args, **kwargs):
+                    if len(args)>1 and args[1].endswith('/check.py'):
+                        return subprocess.CompletedProcess(args,code,stdout=raw,stderr=b'')
+                    return real_run(args,**kwargs)
+                with patch.object(reproduce.subprocess,'run',side_effect=launch), contextlib.redirect_stdout(io.StringIO()):
+                    reproduce.run_experiment('EXP-charge-orbits','fast',Path(tmp))
+                path=next(Path(tmp).glob('RUN-*/manifest.json'))
+                self.assertEqual(check.read(path)['status'],expected)
+                self.assertEqual((path.parent/'stdout.txt').read_bytes(),raw)
+                self.assertTrue((path.parent/'stderr.txt').exists())
 
     def test_hash_verified(self):
         source=next(Path('provenance').glob('*/source.json'))

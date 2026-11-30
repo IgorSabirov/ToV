@@ -101,7 +101,12 @@ def git_changes(base):
     base=git('merge-base',base,'HEAD').decode().strip()
     diff=git('diff','--name-status','--no-renames','-z',base).decode().split('\0')[:-1]
     rows=list(zip(diff[::2],diff[1::2]))
+    protected_dirs = set()
+    if any(flag == 'A' and path.startswith('results/') for flag, path in rows):
+        protected_dirs = set(git('ls-tree','--name-only',base+':results').decode().splitlines()) if 'results' in git('ls-tree','--name-only',base).decode().splitlines() else set()
     for flag,path in rows:
+        if flag == 'A' and path.startswith('results/'):
+            require(path.split('/')[1] not in protected_dirs, f'Existing run directory is immutable: {path}')
         if path.startswith(('results/','provenance/','decisions/')):
             require(flag=='A',f'Append-only record changed: {flag} {path}')
     return rows
@@ -259,6 +264,26 @@ def audit(base=None, online=False):
     for p in manifests:validate_run(p,rv,specs)
     check_links()
     changes=git_changes(base)
+    if base:
+        ancestor = git('merge-base',base,'HEAD').decode().strip()
+        flags = dict((path,flag) for flag,path in changes)
+        groups = [('catalog/questions.json','questions',qs),('architecture/program.json','clusters',clusters),
+                  ('architecture/interfaces.json',None,edges),('hypotheses/index.json',None,hypotheses)]
+        for path,field,current in groups:
+            if flags.get(path) != 'M':
+                continue
+            before = json.loads(git('show',ancestor+':'+path))
+            previous = indexed(before.get(field,[]) if field else before)
+            for ident,row in current.items():
+                old = previous.get(ident,{}).get('status')
+                if not isinstance(old,dict) or old == row['status']:
+                    continue
+                substantive = ('math','physics','admission')
+                if any(old.get(k) != row['status'][k] for k in substantive):
+                    decision = decisions.get(row.get('decision'))
+                    require(decision and decision['target']==ident and decision['status']==row['status'],
+                            f'{ident}: scientific status change needs a recorded review')
+
     print('# ToV · Research integrity\n')
     print('HEAD',git('rev-parse','HEAD').decode().strip(), '| comparison base',base or 'none')
     print(f'\n{len(qs)} questions · {len(clusters)} clusters · {len(edges)} E · {len(hypotheses)} H · {len(manifests)} registered runs.')
