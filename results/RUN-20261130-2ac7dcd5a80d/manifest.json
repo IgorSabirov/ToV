@@ -1,0 +1,864 @@
+{
+  "run_id": "RUN-20261130-2ac7dcd5a80d",
+  "experiment_id": "EXP-q10-source-mask",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "f8aea9680788c4340b7a6292880ad6b4403f04cd",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q10-source-mask/protocol.json",
+        "sha256": "5d5b04dc6da6b46d434f02541738e13dc8603287714be7852b6b8bd534ce4eb3"
+      },
+      {
+        "path": "experiments/EXP-q10-source-mask/check.py",
+        "sha256": "b9c0b922ce09820789d59cf42bb7e68a4f9fbe0fecc108ecdea084127c820c11"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q10-veto-lineage/native.py",
+        "sha256": "4f370fafbb63eef7269d92c89fcd436532b4cf510d3c1733b7a03607616f2a4c"
+      },
+      {
+        "path": "experiments/EXP-q10-veto-lineage/journal.py",
+        "sha256": "b854dda71bf29e9499df909ca0f5b22ff93a421505ac17ba8e34f9a1f12edbcf"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/check.py",
+        "sha256": "f107c4897709a6d39418f0a213caa0fa950b9edc26bfced3eb5c6afb1cd09c96"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      },
+      {
+        "path": "experiments/EXP-q10-lorentz/seams.py",
+        "sha256": "39d942e722b6933550d5970a75d60ad20dc5e8b0ee0973b4b5b8425a4fc4d7b5"
+      },
+      {
+        "path": "experiments/EXP-q10-veto-arrival/ordered.py",
+        "sha256": "904c69fa9b4567c89f40833cdd60296efd47eb7bdb61663b96f5608c11a35935"
+      },
+      {
+        "path": "experiments/EXP-q10-local-arrival/arrival.py",
+        "sha256": "54dff70b5830919823759c4fc1d1a5c075ef3f075c3760de34df0b351722a15b"
+      },
+      {
+        "path": "experiments/EXP-q10-veto-arrival/check.py",
+        "sha256": "b8eff86b2ccec1c3151ed4505c5803f38f8775f55d981f612e690898f031ce47"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "5d5b04dc6da6b46d434f02541738e13dc8603287714be7852b6b8bd534ce4eb3",
+    "config_path": "experiments/EXP-q10-source-mask/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q10-source-mask/PLAN.md",
+        "sha256": "0d1e7984e6b35bc027c45eb7204f2eb73d34432ef4cab0e4916fa2fde34f5911"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q10-source-mask/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T19:51:47.075348+00:00",
+    "finished_at_utc": "2026-11-30T19:51:47.713845+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "natural_matches_source": true,
+        "balanced_launch_and_writer_collision": true,
+        "named_orders_and_native_outputs": true,
+        "crossed_continuations": true
+      },
+      "last_h": 127,
+      "first_local": {
+        "a": {
+          "first": {
+            "11": {
+              "h": 82,
+              "node": 107,
+              "reading": [
+                7,
+                [
+                  3,
+                  0
+                ]
+              ],
+              "answer": 1,
+              "remaining": [
+                "11"
+              ],
+              "previous_opposite": [
+                "15"
+              ]
+            },
+            "15": {
+              "h": 82,
+              "node": 86,
+              "reading": [
+                1,
+                null
+              ],
+              "answer": 0,
+              "remaining": [
+                "15"
+              ],
+              "previous_opposite": [
+                "11"
+              ]
+            },
+            "51": {
+              "h": 76,
+              "node": 213,
+              "reading": [
+                7,
+                [
+                  4,
+                  2
+                ]
+              ],
+              "answer": 1,
+              "remaining": [
+                "51"
+              ],
+              "previous_opposite": [
+                "55"
+              ]
+            },
+            "55": {
+              "h": 76,
+              "node": 194,
+              "reading": [
+                1,
+                null
+              ],
+              "answer": 0,
+              "remaining": [
+                "55"
+              ],
+              "previous_opposite": [
+                "51"
+              ]
+            }
+          },
+          "all_resolved_h": 82,
+          "first_common_complement": null,
+          "unresolved": {}
+        },
+        "L": {
+          "first": {
+            "11": {
+              "h": 3,
+              "node": 30,
+              "reading": [
+                2,
+                [
+                  4,
+                  1
+                ]
+              ],
+              "answer": 1,
+              "remaining": [
+                "11"
+              ],
+              "previous_opposite": [
+                "15"
+              ]
+            },
+            "15": {
+              "h": 3,
+              "node": 30,
+              "reading": [
+                6,
+                [
+                  4,
+                  1
+                ]
+              ],
+              "answer": 0,
+              "remaining": [
+                "15"
+              ],
+              "previous_opposite": [
+                "11"
+              ]
+            },
+            "51": {
+              "h": 3,
+              "node": 30,
+              "reading": [
+                2,
+                [
+                  4,
+                  1
+                ]
+              ],
+              "answer": 1,
+              "remaining": [
+                "51"
+              ],
+              "previous_opposite": [
+                "55"
+              ]
+            },
+            "55": {
+              "h": 3,
+              "node": 30,
+              "reading": [
+                6,
+                [
+                  4,
+                  1
+                ]
+              ],
+              "answer": 0,
+              "remaining": [
+                "55"
+              ],
+              "previous_opposite": [
+                "51"
+              ]
+            }
+          },
+          "all_resolved_h": 3,
+          "first_common_complement": {
+            "11": {
+              "h": 3,
+              "node": 30,
+              "reading": [
+                2,
+                [
+                  4,
+                  1
+                ]
+              ]
+            },
+            "15": {
+              "h": 3,
+              "node": 30,
+              "reading": [
+                6,
+                [
+                  4,
+                  1
+                ]
+              ]
+            },
+            "51": {
+              "h": 3,
+              "node": 30,
+              "reading": [
+                2,
+                [
+                  4,
+                  1
+                ]
+              ]
+            },
+            "55": {
+              "h": 3,
+              "node": 30,
+              "reading": [
+                6,
+                [
+                  4,
+                  1
+                ]
+              ]
+            }
+          },
+          "unresolved": {}
+        }
+      },
+      "scheduled": {
+        "L": {
+          "11": {
+            "h": 3,
+            "node": 30,
+            "reading": [
+              2,
+              [
+                4,
+                1
+              ]
+            ],
+            "decoded": 1,
+            "truth": 1
+          },
+          "15": {
+            "h": 3,
+            "node": 30,
+            "reading": [
+              6,
+              [
+                4,
+                1
+              ]
+            ],
+            "decoded": 0,
+            "truth": 0
+          },
+          "51": {
+            "h": 3,
+            "node": 30,
+            "reading": [
+              2,
+              [
+                4,
+                1
+              ]
+            ],
+            "decoded": 1,
+            "truth": 1
+          },
+          "55": {
+            "h": 3,
+            "node": 30,
+            "reading": [
+              6,
+              [
+                4,
+                1
+              ]
+            ],
+            "decoded": 0,
+            "truth": 0
+          }
+        },
+        "a": {
+          "11": {
+            "h": 9,
+            "node": 23,
+            "reading": [
+              7,
+              [
+                4,
+                1
+              ]
+            ],
+            "decoded": 0,
+            "truth": 1
+          },
+          "15": {
+            "h": 9,
+            "node": 23,
+            "reading": [
+              7,
+              [
+                4,
+                1
+              ]
+            ],
+            "decoded": 0,
+            "truth": 0
+          },
+          "51": {
+            "h": 9,
+            "node": 23,
+            "reading": [
+              7,
+              [
+                4,
+                1
+              ]
+            ],
+            "decoded": 0,
+            "truth": 1
+          },
+          "55": {
+            "h": 9,
+            "node": 23,
+            "reading": [
+              7,
+              [
+                4,
+                1
+              ]
+            ],
+            "decoded": 0,
+            "truth": 0
+          }
+        }
+      },
+      "scheduled_scores": {
+        "L": 4,
+        "a": 2
+      },
+      "preparations": {
+        "11": {
+          "word": 2,
+          "natural": true,
+          "candidate": [
+            4,
+            2
+          ],
+          "totals_before": [
+            8,
+            3
+          ]
+        },
+        "15": {
+          "word": 6,
+          "natural": false,
+          "candidate": [
+            4,
+            4
+          ],
+          "totals_before": [
+            9,
+            4
+          ]
+        },
+        "51": {
+          "word": 2,
+          "natural": true,
+          "candidate": [
+            4,
+            2
+          ],
+          "totals_before": [
+            9,
+            4
+          ]
+        },
+        "55": {
+          "word": 6,
+          "natural": false,
+          "candidate": [
+            4,
+            4
+          ],
+          "totals_before": [
+            10,
+            5
+          ]
+        }
+      },
+      "balanced_edge_at_Q2": [
+        [
+          23,
+          1,
+          null
+        ],
+        [
+          8,
+          7,
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "routes": {
+        "1": {
+          "first_loss_of_single_bit": 82,
+          "at": {
+            "a": null,
+            "L": {
+              "h": 3,
+              "node": 30
+            }
+          },
+          "path": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              20
+            ],
+            [
+              2,
+              20
+            ],
+            [
+              3,
+              30
+            ],
+            [
+              4,
+              30
+            ],
+            [
+              5,
+              16
+            ],
+            [
+              6,
+              16
+            ],
+            [
+              7,
+              28
+            ],
+            [
+              8,
+              28
+            ],
+            [
+              9,
+              15
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              11,
+              25
+            ]
+          ],
+          "isolated_cuts": 82
+        },
+        "5": {
+          "first_loss_of_single_bit": 76,
+          "at": {
+            "a": null,
+            "L": {
+              "h": 3,
+              "node": 30
+            }
+          },
+          "path": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              20
+            ],
+            [
+              2,
+              20
+            ],
+            [
+              3,
+              30
+            ],
+            [
+              4,
+              30
+            ],
+            [
+              5,
+              16
+            ],
+            [
+              6,
+              16
+            ],
+            [
+              7,
+              28
+            ],
+            [
+              8,
+              28
+            ],
+            [
+              9,
+              15
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              11,
+              25
+            ]
+          ],
+          "isolated_cuts": 76
+        }
+      },
+      "late_interventions": {
+        "11": {
+          "after_matches": "15",
+          "historical": 1,
+          "transported": 0,
+          "totals": [
+            [
+              8,
+              3
+            ],
+            [
+              9,
+              4
+            ]
+          ]
+        },
+        "15": {
+          "after_matches": "11",
+          "historical": 0,
+          "transported": 1,
+          "totals": [
+            [
+              9,
+              4
+            ],
+            [
+              8,
+              3
+            ]
+          ]
+        },
+        "51": {
+          "after_matches": "55",
+          "historical": 1,
+          "transported": 0,
+          "totals": [
+            [
+              9,
+              4
+            ],
+            [
+              10,
+              5
+            ]
+          ]
+        },
+        "55": {
+          "after_matches": "51",
+          "historical": 0,
+          "transported": 1,
+          "totals": [
+            [
+              10,
+              5
+            ],
+            [
+              9,
+              4
+            ]
+          ]
+        }
+      },
+      "diagnostic_contacts": {
+        "1": {
+          "h": 82,
+          "worlds": [
+            {
+              "source_mask": 1,
+              "input_bit_owner": 105,
+              "reader_before": {
+                "h": 81,
+                "node": 86,
+                "reading": [
+                  1,
+                  null
+                ]
+              },
+              "reader_after": {
+                "h": 82,
+                "node": 107,
+                "reading": [
+                  7,
+                  [
+                    3,
+                    0
+                  ]
+                ]
+              },
+              "sizes": [
+                7,
+                5
+              ],
+              "queries": [
+                {
+                  "cost": 0,
+                  "mask": 1,
+                  "allowed": true
+                },
+                {
+                  "cost": 1,
+                  "mask": 0,
+                  "allowed": true
+                }
+              ],
+              "changed_matches_other": true
+            },
+            {
+              "source_mask": 5,
+              "input_bit_owner": 105,
+              "reader_before": {
+                "h": 81,
+                "node": 86,
+                "reading": [
+                  1,
+                  null
+                ]
+              },
+              "reader_after": {
+                "h": 82,
+                "node": 86,
+                "reading": [
+                  1,
+                  null
+                ]
+              },
+              "sizes": [
+                7,
+                7
+              ],
+              "queries": [
+                {
+                  "cost": 0,
+                  "mask": 5,
+                  "allowed": false
+                }
+              ],
+              "changed_matches_other": true
+            }
+          ]
+        },
+        "5": {
+          "h": 76,
+          "worlds": [
+            {
+              "source_mask": 1,
+              "input_bit_owner": 211,
+              "reader_before": {
+                "h": 75,
+                "node": 194,
+                "reading": [
+                  1,
+                  null
+                ]
+              },
+              "reader_after": {
+                "h": 76,
+                "node": 213,
+                "reading": [
+                  7,
+                  [
+                    4,
+                    2
+                  ]
+                ]
+              },
+              "sizes": [
+                7,
+                5
+              ],
+              "queries": [
+                {
+                  "cost": 0,
+                  "mask": 1,
+                  "allowed": true
+                },
+                {
+                  "cost": 1,
+                  "mask": 0,
+                  "allowed": true
+                }
+              ],
+              "changed_matches_other": true
+            },
+            {
+              "source_mask": 5,
+              "input_bit_owner": 211,
+              "reader_before": {
+                "h": 75,
+                "node": 194,
+                "reading": [
+                  1,
+                  null
+                ]
+              },
+              "reader_after": {
+                "h": 76,
+                "node": 194,
+                "reading": [
+                  1,
+                  null
+                ]
+              },
+              "sizes": [
+                7,
+                7
+              ],
+              "queries": [
+                {
+                  "cost": 0,
+                  "mask": 5,
+                  "allowed": false
+                }
+              ],
+              "changed_matches_other": true
+            }
+          ]
+        }
+      },
+      "trace_sha256": "fb6a8a85221f48686c40b2aee85e1555c0d4dee937a0f15db387f5ec6fcfe5f8",
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "4323a4908c27685a86e0f0feab95ae68d804c008c302d4412fba833c7fb96e15"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "trace.json.xz",
+      "sha256": "03b887bb2f213df723381b3e75e1ab403b8a559bed6b1ed0e39e314de77986fb"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Измерить сроки прямого и условного чтения, проверить различение всех четырёх масок и сравнить оба именованных порядка. Успех каждого заранее назначенного момента отражается отдельным счётом.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Четыре заявленные подготовки таблицы A и известное начало журнала. Оценка по каталогу использует заданную модель. При независимой подмене проверяются отдельно исторический ответ и сохранившееся состояние."
+    ],
+    "next_test": "Проверить найденный способ чтения при дополнительных входных импульсах с независимо изменяемым состоянием источника R."
+  }
+}

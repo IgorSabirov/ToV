@@ -1,0 +1,734 @@
+{
+  "assertions": {
+    "natural_matches_source": true,
+    "balanced_launch_and_writer_collision": true,
+    "named_orders_and_native_outputs": true,
+    "crossed_continuations": true
+  },
+  "last_h": 127,
+  "first_local": {
+    "a": {
+      "first": {
+        "11": {
+          "h": 82,
+          "node": 107,
+          "reading": [
+            7,
+            [
+              3,
+              0
+            ]
+          ],
+          "answer": 1,
+          "remaining": [
+            "11"
+          ],
+          "previous_opposite": [
+            "15"
+          ]
+        },
+        "15": {
+          "h": 82,
+          "node": 86,
+          "reading": [
+            1,
+            null
+          ],
+          "answer": 0,
+          "remaining": [
+            "15"
+          ],
+          "previous_opposite": [
+            "11"
+          ]
+        },
+        "51": {
+          "h": 76,
+          "node": 213,
+          "reading": [
+            7,
+            [
+              4,
+              2
+            ]
+          ],
+          "answer": 1,
+          "remaining": [
+            "51"
+          ],
+          "previous_opposite": [
+            "55"
+          ]
+        },
+        "55": {
+          "h": 76,
+          "node": 194,
+          "reading": [
+            1,
+            null
+          ],
+          "answer": 0,
+          "remaining": [
+            "55"
+          ],
+          "previous_opposite": [
+            "51"
+          ]
+        }
+      },
+      "all_resolved_h": 82,
+      "first_common_complement": null,
+      "unresolved": {}
+    },
+    "L": {
+      "first": {
+        "11": {
+          "h": 3,
+          "node": 30,
+          "reading": [
+            2,
+            [
+              4,
+              1
+            ]
+          ],
+          "answer": 1,
+          "remaining": [
+            "11"
+          ],
+          "previous_opposite": [
+            "15"
+          ]
+        },
+        "15": {
+          "h": 3,
+          "node": 30,
+          "reading": [
+            6,
+            [
+              4,
+              1
+            ]
+          ],
+          "answer": 0,
+          "remaining": [
+            "15"
+          ],
+          "previous_opposite": [
+            "11"
+          ]
+        },
+        "51": {
+          "h": 3,
+          "node": 30,
+          "reading": [
+            2,
+            [
+              4,
+              1
+            ]
+          ],
+          "answer": 1,
+          "remaining": [
+            "51"
+          ],
+          "previous_opposite": [
+            "55"
+          ]
+        },
+        "55": {
+          "h": 3,
+          "node": 30,
+          "reading": [
+            6,
+            [
+              4,
+              1
+            ]
+          ],
+          "answer": 0,
+          "remaining": [
+            "55"
+          ],
+          "previous_opposite": [
+            "51"
+          ]
+        }
+      },
+      "all_resolved_h": 3,
+      "first_common_complement": {
+        "11": {
+          "h": 3,
+          "node": 30,
+          "reading": [
+            2,
+            [
+              4,
+              1
+            ]
+          ]
+        },
+        "15": {
+          "h": 3,
+          "node": 30,
+          "reading": [
+            6,
+            [
+              4,
+              1
+            ]
+          ]
+        },
+        "51": {
+          "h": 3,
+          "node": 30,
+          "reading": [
+            2,
+            [
+              4,
+              1
+            ]
+          ]
+        },
+        "55": {
+          "h": 3,
+          "node": 30,
+          "reading": [
+            6,
+            [
+              4,
+              1
+            ]
+          ]
+        }
+      },
+      "unresolved": {}
+    }
+  },
+  "scheduled": {
+    "L": {
+      "11": {
+        "h": 3,
+        "node": 30,
+        "reading": [
+          2,
+          [
+            4,
+            1
+          ]
+        ],
+        "decoded": 1,
+        "truth": 1
+      },
+      "15": {
+        "h": 3,
+        "node": 30,
+        "reading": [
+          6,
+          [
+            4,
+            1
+          ]
+        ],
+        "decoded": 0,
+        "truth": 0
+      },
+      "51": {
+        "h": 3,
+        "node": 30,
+        "reading": [
+          2,
+          [
+            4,
+            1
+          ]
+        ],
+        "decoded": 1,
+        "truth": 1
+      },
+      "55": {
+        "h": 3,
+        "node": 30,
+        "reading": [
+          6,
+          [
+            4,
+            1
+          ]
+        ],
+        "decoded": 0,
+        "truth": 0
+      }
+    },
+    "a": {
+      "11": {
+        "h": 9,
+        "node": 23,
+        "reading": [
+          7,
+          [
+            4,
+            1
+          ]
+        ],
+        "decoded": 0,
+        "truth": 1
+      },
+      "15": {
+        "h": 9,
+        "node": 23,
+        "reading": [
+          7,
+          [
+            4,
+            1
+          ]
+        ],
+        "decoded": 0,
+        "truth": 0
+      },
+      "51": {
+        "h": 9,
+        "node": 23,
+        "reading": [
+          7,
+          [
+            4,
+            1
+          ]
+        ],
+        "decoded": 0,
+        "truth": 1
+      },
+      "55": {
+        "h": 9,
+        "node": 23,
+        "reading": [
+          7,
+          [
+            4,
+            1
+          ]
+        ],
+        "decoded": 0,
+        "truth": 0
+      }
+    }
+  },
+  "scheduled_scores": {
+    "L": 4,
+    "a": 2
+  },
+  "preparations": {
+    "11": {
+      "word": 2,
+      "natural": true,
+      "candidate": [
+        4,
+        2
+      ],
+      "totals_before": [
+        8,
+        3
+      ]
+    },
+    "15": {
+      "word": 6,
+      "natural": false,
+      "candidate": [
+        4,
+        4
+      ],
+      "totals_before": [
+        9,
+        4
+      ]
+    },
+    "51": {
+      "word": 2,
+      "natural": true,
+      "candidate": [
+        4,
+        2
+      ],
+      "totals_before": [
+        9,
+        4
+      ]
+    },
+    "55": {
+      "word": 6,
+      "natural": false,
+      "candidate": [
+        4,
+        4
+      ],
+      "totals_before": [
+        10,
+        5
+      ]
+    }
+  },
+  "balanced_edge_at_Q2": [
+    [
+      23,
+      1,
+      null
+    ],
+    [
+      8,
+      7,
+      [
+        3,
+        1
+      ]
+    ]
+  ],
+  "routes": {
+    "1": {
+      "first_loss_of_single_bit": 82,
+      "at": {
+        "a": null,
+        "L": {
+          "h": 3,
+          "node": 30
+        }
+      },
+      "path": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          20
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          30
+        ],
+        [
+          4,
+          30
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          7,
+          28
+        ],
+        [
+          8,
+          28
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          25
+        ]
+      ],
+      "isolated_cuts": 82
+    },
+    "5": {
+      "first_loss_of_single_bit": 76,
+      "at": {
+        "a": null,
+        "L": {
+          "h": 3,
+          "node": 30
+        }
+      },
+      "path": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          20
+        ],
+        [
+          2,
+          20
+        ],
+        [
+          3,
+          30
+        ],
+        [
+          4,
+          30
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          7,
+          28
+        ],
+        [
+          8,
+          28
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          25
+        ]
+      ],
+      "isolated_cuts": 76
+    }
+  },
+  "late_interventions": {
+    "11": {
+      "after_matches": "15",
+      "historical": 1,
+      "transported": 0,
+      "totals": [
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          4
+        ]
+      ]
+    },
+    "15": {
+      "after_matches": "11",
+      "historical": 0,
+      "transported": 1,
+      "totals": [
+        [
+          9,
+          4
+        ],
+        [
+          8,
+          3
+        ]
+      ]
+    },
+    "51": {
+      "after_matches": "55",
+      "historical": 1,
+      "transported": 0,
+      "totals": [
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          5
+        ]
+      ]
+    },
+    "55": {
+      "after_matches": "51",
+      "historical": 0,
+      "transported": 1,
+      "totals": [
+        [
+          10,
+          5
+        ],
+        [
+          9,
+          4
+        ]
+      ]
+    }
+  },
+  "diagnostic_contacts": {
+    "1": {
+      "h": 82,
+      "worlds": [
+        {
+          "source_mask": 1,
+          "input_bit_owner": 105,
+          "reader_before": {
+            "h": 81,
+            "node": 86,
+            "reading": [
+              1,
+              null
+            ]
+          },
+          "reader_after": {
+            "h": 82,
+            "node": 107,
+            "reading": [
+              7,
+              [
+                3,
+                0
+              ]
+            ]
+          },
+          "sizes": [
+            7,
+            5
+          ],
+          "queries": [
+            {
+              "cost": 0,
+              "mask": 1,
+              "allowed": true
+            },
+            {
+              "cost": 1,
+              "mask": 0,
+              "allowed": true
+            }
+          ],
+          "changed_matches_other": true
+        },
+        {
+          "source_mask": 5,
+          "input_bit_owner": 105,
+          "reader_before": {
+            "h": 81,
+            "node": 86,
+            "reading": [
+              1,
+              null
+            ]
+          },
+          "reader_after": {
+            "h": 82,
+            "node": 86,
+            "reading": [
+              1,
+              null
+            ]
+          },
+          "sizes": [
+            7,
+            7
+          ],
+          "queries": [
+            {
+              "cost": 0,
+              "mask": 5,
+              "allowed": false
+            }
+          ],
+          "changed_matches_other": true
+        }
+      ]
+    },
+    "5": {
+      "h": 76,
+      "worlds": [
+        {
+          "source_mask": 1,
+          "input_bit_owner": 211,
+          "reader_before": {
+            "h": 75,
+            "node": 194,
+            "reading": [
+              1,
+              null
+            ]
+          },
+          "reader_after": {
+            "h": 76,
+            "node": 213,
+            "reading": [
+              7,
+              [
+                4,
+                2
+              ]
+            ]
+          },
+          "sizes": [
+            7,
+            5
+          ],
+          "queries": [
+            {
+              "cost": 0,
+              "mask": 1,
+              "allowed": true
+            },
+            {
+              "cost": 1,
+              "mask": 0,
+              "allowed": true
+            }
+          ],
+          "changed_matches_other": true
+        },
+        {
+          "source_mask": 5,
+          "input_bit_owner": 211,
+          "reader_before": {
+            "h": 75,
+            "node": 194,
+            "reading": [
+              1,
+              null
+            ]
+          },
+          "reader_after": {
+            "h": 76,
+            "node": 194,
+            "reading": [
+              1,
+              null
+            ]
+          },
+          "sizes": [
+            7,
+            7
+          ],
+          "queries": [
+            {
+              "cost": 0,
+              "mask": 5,
+              "allowed": false
+            }
+          ],
+          "changed_matches_other": true
+        }
+      ]
+    }
+  },
+  "trace_sha256": "fb6a8a85221f48686c40b2aee85e1555c0d4dee937a0f15db387f5ec6fcfe5f8",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}

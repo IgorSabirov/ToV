@@ -1,0 +1,43 @@
+{
+  "id": "EXP-q10-source-mask",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-ADD-HX"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q10-veto-lineage/native.py",
+    "experiments/EXP-q10-veto-lineage/journal.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt",
+    "experiments/EXP-q10-lorentz/seams.py",
+    "experiments/EXP-q10-veto-arrival/ordered.py",
+    "experiments/EXP-q10-local-arrival/arrival.py",
+    "experiments/EXP-q10-veto-arrival/check.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-source-mask/PLAN.md"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Перенос правого a₂, первые достаточные локальные истории для двух левых читателей, прицельная замена источника после I₀.",
+  "criterion": "Измерить сроки прямого и условного чтения, проверить различение всех четырёх масок и сравнить оба именованных порядка. Успех каждого заранее назначенного момента отражается отдельным счётом.",
+  "argument": "Двухфакторное сравнение при j=(0,1). Сверка нативного допуска с кодом источника, тождественное ребро писателя, вмешательства и побитовая локализация.",
+  "limit": "Четыре заявленные подготовки таблицы A и известное начало журнала. Оценка по каталогу использует заданную модель. При независимой подмене проверяются отдельно исторический ответ и сохранившееся состояние.",
+  "next_test": "Проверить найденный способ чтения при дополнительных входных импульсах с независимо изменяемым состоянием источника R."
+}
