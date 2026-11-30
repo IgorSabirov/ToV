@@ -1,0 +1,10 @@
+{
+  "units": "rad",
+  "common_proper_time_window": 0.10,
+  "absolute_tolerance_rad": 0.00002,
+  "predictions": {
+    "frozen": {"A": 0.1066454, "B": 0.1066022, "A_minus_B": 0.0000432},
+    "instantaneous_gap_integral": {"A": 0.1022223, "B": 0.1010937, "A_minus_B": 0.0011286},
+    "ordered_full_state": {"A": 0.1011321, "B": 0.1001378, "A_minus_B": 0.0009943}
+  }
+}
