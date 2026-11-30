@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Два контакта Q10 в движущейся тетраде</title>
+<style>
+:root {color-scheme:light dark; font:16px/1.5 system-ui,sans-serif; --ink:#173a48; --accent:#006867; --line:#cbd9dc; --paper:#fcfdfc}
+@media(prefers-color-scheme:dark){:root{--ink:#e4f1f2;--accent:#74d7c8;--line:#45606b;--paper:#13252c}}
+*{box-sizing:border-box} body{margin:0 auto;padding:clamp(16px,5vw,48px);max-width:52rem;color:var(--ink);background:var(--paper)}
+h1{font-size:clamp(1.5rem,4vw,2.3rem);line-height:1.14;margin:0 0 .5rem} p{margin:.5rem 0 1.2rem}
+fieldset{border:1px solid var(--line);border-radius:8px;padding:1rem;margin:1.4rem 0}
+label,button{font:inherit}output,dd,td{font-variant-numeric:tabular-nums}label{display:flex;justify-content:space-between;gap:.5rem;font-weight:650}
+input{width:100%;height:2.7rem;accent-color:var(--accent)}button{border:1px solid var(--accent);color:var(--accent);background:transparent;border-radius:5px;padding:.35rem .75rem;cursor:pointer}
+table{border-collapse:collapse;width:100%;margin:1rem 0}th,td{text-align:right;padding:.45rem .25rem;border-bottom:1px solid var(--line)}th:first-child{text-align:left}
+dl{margin:0}dl>div{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem;padding:.4rem .25rem;border-bottom:1px solid var(--line)}
+dd{margin:0;text-align:right;font-weight:650}h2{font-size:1.05rem;margin:1.5rem 0 .4rem}
+</style>
+<main>
+<h1>Два контакта Q10 в движущейся тетраде</h1>
+<p>Приготовление (5,5), прежняя таблица A. Оба шва срабатывают на одном фронте. Скорость наблюдателя меняет координаты регистрации.</p>
+<fieldset>
+<label for="speed">Скорость наблюдателя <output id="speedText" for="speed">+0,50000 c</output></label>
+<input id="speed" type="range" min="-0.9" max="0.9" step="any" value="0.5">
+<button type="button" id="landau">Покой энергии</button>
+<button type="button" id="ports">Покой портов</button>
+</fieldset>
+<table>
+<caption>Компоненты источника после контакта</caption>
+<thead><tr><th scope="col">Величина</th><th scope="col">Порты</th><th scope="col">Наблюдатель</th></tr></thead>
+<tbody>
+<tr><th scope="row">Энергия T⁰⁰</th><td>5/8</td><td id="energy"></td></tr>
+<tr><th scope="row">Поток T⁰ˣ</th><td>1/4</td><td id="flux"></td></tr>
+<tr><th scope="row">Напряжение Tˣˣ</th><td>13/32</td><td id="stress"></td></tr>
+</tbody></table>
+<h2>События и прибор</h2>
+<dl>
+<div><dt>Проекция на тот же луч T(k,k)</dt><dd id="nullProjection"></dd></div>
+<div><dt>Время дальнего шва минус время ближнего</dt><dd id="gap"></dd></div>
+<div><dt>Первый интервал приёмника Δτ₀₁</dt><dd id="tau"></dd></div>
+<div><dt>Отношение с поправкой на отдачу J</dt><dd id="ratio"></dd></div>
+</dl>
+<p>Разнос швов в тетраде портов равен 1/4. Показания приведены в единицах подготовки. Второй возврат передаёт приёмнику энергию χM при χ=1/8.</p>
+<noscript>Для изменения скорости включите JavaScript. Таблица в отчёте содержит три контрольные скорости.</noscript>
+</main>
+<script>
+const byId = id => document.getElementById(id);
+const slider = byId('speed');
+const betaL = 16/(33+7*Math.sqrt(17));
+const format = (v,n=6) => (Math.abs(v)<1e-12?0:v).toFixed(n).replace('.',',');
+const radii = [.2,.45,.75], split=.5, before=3/8, after=17/32;
+function cut(r) {
+  const a=Math.sqrt(before/2), f=Math.sqrt(after/2);
+  if(r<=split) return Math.asin(a*r)/a;
+  const m=Math.sqrt(1+(after-before)*split*split/2);
+  return Math.asin(a*split)/a+(Math.asin(f*r/m)-Math.asin(f*split/m))/f;
+}
+function update(b) {
+  const g=1/Math.sqrt(1-b*b), k=g*(1-b);
+  const e=g*g*(5/8-b/2+b*b*13/32), f=g*g*((1+b*b)/4-b*33/32), p=g*g*(13/32-b/2+b*b*5/8);
+  byId('speedText').textContent=(b>0?'+':'')+format(b,5)+' c';
+  slider.setAttribute('aria-valuetext',byId('speedText').textContent);
+  const [u0,u1,u2]=radii.map(cut);
+  // Return planes obey t'+x'=2ku; w'⁰+w'ˣ=k√2 before recoil.
+  const elapsed=(deltaU,scale)=>2*k*deltaU/(k*Math.sqrt(2)/scale);
+  const recoil=Math.sqrt(1+2/8), t01=elapsed(u1-u0,1), t12=elapsed(u2-u1,recoil);
+  const values={energy:e,flux:f,stress:p,nullProjection:(e-2*f+p)*k*k,gap:-g*b/4,tau:t01,ratio:t12/(t01*recoil)};
+  for(const [id,v] of Object.entries(values)) byId(id).textContent=format(v);
+}
+slider.addEventListener('input',()=>update(Number(slider.value)));
+for(const [id,b] of [['landau',betaL],['ports',0]]) {
+  byId(id).addEventListener('click',()=>{slider.value=String(b);update(b);});
+}
+update(Number(slider.value));
+</script>
+</html>
