@@ -1,0 +1,42 @@
+{
+  "id": "EXP-q02-free-arrival",
+  "version": 1,
+  "package": "A",
+  "question_ids": [
+    "Q-02"
+  ],
+  "interfaces": [
+    "IF-Q02-Q10-TRANSPORT"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-R133-MARK",
+    "SRC-R133-PORT-ENERGY"
+  ],
+  "entry": "compare.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "code_paths": [
+    "experiments/EXP-q02-free-arrival/schedule.py",
+    "experiments/EXP-q02-bounded-seam/check.py",
+    "experiments/EXP-q02-bounded-seam/propagate.py",
+    "experiments/EXP-q02-seam-work/check.py",
+    "experiments/EXP-q02-receiver-rewrite/model.py",
+    "experiments/EXP-q02-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "data_paths": [
+    "closure/inputs/q02_paired_orientation.json",
+    "closure/inputs/q02_seam_work.json",
+    "experiments/EXP-q02-bounded-seam/fourier_result.json",
+    "experiments/EXP-q02-free-arrival/PROTOCOL.md"
+  ],
+  "observable": "Безусловные показания A/B и времена смены знака при общем свободном расписании и в полной массивной модели.",
+  "criterion": "Определить знак правой дочери при t=2 и время смены знака в [1,2] без обратного действия на накопитель.",
+  "argument": "Общий верхний квантиль воспроизводит обе свободные вероятности прохождения. Два способа упорядочения событий, жёсткий перенос и независимый полный интегратор проверяют расчёт.",
+  "limit": "Односторонняя модель с сохранением квантильного порядка, один именованный F, M=32 и заданный контакт.",
+  "next_test": "Проверить, какие свойства совместного распределения времён входа и выхода нужны для полученного знака."
+}
