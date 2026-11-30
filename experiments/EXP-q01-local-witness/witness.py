@@ -34,10 +34,13 @@ class Witness(Receiver):
         if phase in (start, (start + 1) % N) and sample != self.baseline[phase]:
             self.granted = False
 
+    def wants_relay(self):
+        return self.heard_foreign_no
+
     def drive(self, tick, pair, veto_sender):
         if tick < RELAY:
             return super().drive(tick, pair, veto_sender)
-        if not self.heard_foreign_no or tick % N != self.plan[1]:
+        if not self.wants_relay() or tick % N != self.plan[1]:
             return None
         phase = self.plan[1]
         baseline = (self.baseline[phase], self.baseline[(phase+1) % N])
