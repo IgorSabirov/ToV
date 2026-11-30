@@ -194,7 +194,8 @@ def audit(base=None, online=False):
     list(graph.static_order())
     q10=read('closure/Q10.json');schema('closure',q10)
     require(set(q10['outcomes'])=={'CLOSURE_IN_SCOPE','NO_GO','OPEN'},'Q10 outcomes')
-    require((q10['inputs'].keys()|q10['outputs'].keys())<=qs.keys(),'Unknown Q10 input/output owner')
+    require(q10['inputs'].keys() <= qs.keys() | {'Q10'} and q10['outputs'].keys() <= qs.keys(),
+            'Unknown Q10 input/output owner')
     expected={v for vs in q10['inputs'].values() for v in vs}-{v for vs in q10['outputs'].values() for v in vs}
     require(indexed(q10['residuals']).keys()==expected,'Q10 residual inventory mismatch')
     for r in q10['residuals']:
@@ -262,6 +263,18 @@ def audit(base=None, online=False):
     require({p.parent for p in Path('results').glob('RUN-*/*')}=={p.parent for p in manifests},'Orphan result files')
     rv=Draft202012Validator(read('schemas/run-manifest.schema.json'))
     for p in manifests:validate_run(p,rv,specs)
+    for receipt in q10.get('received_inputs', []):
+        producer = receipt['producer']
+        edge = edges.get(receipt['interface'], {})
+        require((edge.get('source'), edge.get('target')) == (producer, 'Q10'), 'Invalid Q10 input direction')
+        run = read(local(f"results/{receipt['run']}/manifest.json"))
+        require(run['status'] == 'passed' and producer in specs[run['experiment_id']]['question_ids'],
+                'Q10 receipt requires a successful producer run')
+        fields = set(receipt['fields'])
+        require(fields <= set(q10['inputs'].get(producer, [])) & set(q10['outputs'].get(producer, [])),
+                'Q10 receipt fields must be supplied and consumed')
+        payload = run['diagnostics']['details'].get('q10_input', {})
+        require(isinstance(payload, dict) and fields <= payload.keys(), 'Q10 receipt fields missing from result')
     check_links()
     changes=git_changes(base)
     if base:
