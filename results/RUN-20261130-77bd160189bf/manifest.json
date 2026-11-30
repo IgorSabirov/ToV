@@ -1,0 +1,304 @@
+{
+  "run_id": "RUN-20261130-77bd160189bf",
+  "experiment_id": "EXP-q10-sol-axial",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "612bab43c926a74d402533f9c58149a258d4d7ef",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q10-sol-axial/protocol.json",
+        "sha256": "547b13a623ebc75d3186412c4566f9a0fe882b1785c5248db1f4463781b3a9a3"
+      },
+      {
+        "path": "experiments/EXP-q10-sol-axial/check.py",
+        "sha256": "9c9fb7f4f01bd423743baa3260d21a7493ec8d734f0a127fbdae597039561908"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q10-sol-axial/predict.py",
+        "sha256": "2993d261c782a94a821fbe79bc0b667c58b52f66aa57aa5e99a54b3caf8b760a"
+      },
+      {
+        "path": "experiments/EXP-q10-sol-axial/photometer.py",
+        "sha256": "ea7e34bec4d6b1df721e59e673b1cb0751464dc4156d4d4ed4df3f9389d1dd9f"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "547b13a623ebc75d3186412c4566f9a0fe882b1785c5248db1f4463781b3a9a3",
+    "config_path": "experiments/EXP-q10-sol-axial/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q10-sol-axial/prediction.json",
+        "sha256": "13a72c0d58a14531439a2286204948305a5ef475f5e4f6ae995a8f76ba7e63e7"
+      },
+      {
+        "path": "experiments/EXP-q10-sol-axial/DESIGN.md",
+        "sha256": "f3dd3e1c2640759355315de3ff27867df1bb69df1b4cf171d584b7ccc6e1ceb3"
+      },
+      {
+        "path": "provenance/SRC-SOL-EKG/48-57.txt",
+        "sha256": "8454c2b880c526324d053aa4df5cde55689b37e0e5b15e3908d7c3bf2312ccee"
+      },
+      {
+        "path": "results/RUN-20261130-b16829ba97a5/stdout.txt",
+        "sha256": "195d744fc1dfb9ddaad144f7af90f4b18d15f37bf06f387610c6f553f40bb20c"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q10-sol-axial/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T19:27:33.000257+00:00",
+    "finished_at_utc": "2026-11-30T19:27:33.232617+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "q04_run_passed": true,
+        "clock_addresses_A": true,
+        "frozen_forecast_A": true,
+        "absolute_length_A": true,
+        "arc_refinement_A": true,
+        "time_integration_A": true,
+        "frozen_axis_A": true,
+        "hamiltonian_constraint_A": true,
+        "clock_addresses_B": true,
+        "frozen_forecast_B": true,
+        "absolute_length_B": true,
+        "arc_refinement_B": true,
+        "time_integration_B": true,
+        "frozen_axis_B": true,
+        "hamiltonian_constraint_B": true,
+        "signed_contrast": true,
+        "swapped_labels_rejected": true
+      },
+      "clock_records": {
+        "A": {
+          "events": [
+            {
+              "N": 128,
+              "proper_times": [
+                0.15,
+                0.1586935616240169,
+                0.1674550677822458
+              ]
+            },
+            {
+              "N": 256,
+              "proper_times": [
+                0.15,
+                0.15433833425767907,
+                0.1586935616241833
+              ]
+            },
+            {
+              "N": 512,
+              "proper_times": [
+                0.15,
+                0.15216706124352725,
+                0.15433833425768945
+              ]
+            },
+            {
+              "N": 1024,
+              "proper_times": [
+                0.15,
+                0.15108300486581666,
+                0.1521670612435281
+              ]
+            }
+          ],
+          "max_sampled_constraint": 1.0505013525730078e-11
+        },
+        "B": {
+          "events": [
+            {
+              "N": 128,
+              "proper_times": [
+                0.15,
+                0.15885073911559625,
+                0.16778806712307043
+              ]
+            },
+            {
+              "N": 256,
+              "proper_times": [
+                0.15,
+                0.1544146624359091,
+                0.15885073911590125
+              ]
+            },
+            {
+              "N": 512,
+              "proper_times": [
+                0.15,
+                0.15220466886221973,
+                0.1544146624359277
+              ]
+            },
+            {
+              "N": 1024,
+              "proper_times": [
+                0.15,
+                0.1511016706368394,
+                0.15220466886222098
+              ]
+            }
+          ],
+          "max_sampled_constraint": 4.9392046008733814e-11
+        },
+        "fixed_background": {
+          "A": [
+            {
+              "N": 128,
+              "proper_times": [
+                0.15,
+                0.15751893476655662,
+                0.16503786953311325
+              ]
+            },
+            {
+              "N": 256,
+              "proper_times": [
+                0.15,
+                0.1537594673832778,
+                0.15751893476655562
+              ]
+            },
+            {
+              "N": 512,
+              "proper_times": [
+                0.15,
+                0.15187973369163896,
+                0.15375946738327792
+              ]
+            },
+            {
+              "N": 1024,
+              "proper_times": [
+                0.15,
+                0.15093986684581992,
+                0.15187973369163985
+              ]
+            }
+          ],
+          "B": [
+            {
+              "N": 128,
+              "proper_times": [
+                0.15,
+                0.15751893476655662,
+                0.16503786953311325
+              ]
+            },
+            {
+              "N": 256,
+              "proper_times": [
+                0.15,
+                0.1537594673832778,
+                0.15751893476655562
+              ]
+            },
+            {
+              "N": 512,
+              "proper_times": [
+                0.15,
+                0.15187973369163896,
+                0.15375946738327792
+              ]
+            },
+            {
+              "N": 1024,
+              "proper_times": [
+                0.15,
+                0.15093986684581992,
+                0.15187973369163985
+              ]
+            }
+          ]
+        }
+      },
+      "length_by_preparation": {
+        "A": {
+          "predicted": 1.108459095403049,
+          "from_clocks": 1.1084590968737185,
+          "change_from_start": 0.14603544675451152,
+          "error": 1.4706693640675894e-09,
+          "raw_estimates": {
+            "128": 1.1084274376845968,
+            "256": 1.1084512520362217,
+            "512": 1.108457143403406,
+            "1024": 1.1084586085061403
+          },
+          "refinement_ratios": [
+            4.042245353216963,
+            4.021129062569978
+          ],
+          "integration_change": -9.35473920549157e-13,
+          "measured_on_fixed_axis": 0.9624236501197553
+        },
+        "B": {
+          "predicted": 1.1274322286788692,
+          "from_clocks": 1.1274322319481296,
+          "change_from_start": 0.16500858182892264,
+          "error": 3.269260417937403e-09,
+          "raw_estimates": {
+            "128": 1.1273529177161326,
+            "256": 1.1274125603500984,
+            "512": 1.1274273313155163,
+            "1024": 1.1274310067899762
+          },
+          "refinement_ratios": [
+            4.037829097719971,
+            4.018791472795379
+          ],
+          "integration_change": 3.0331293032759277e-13,
+          "measured_on_fixed_axis": 0.9624236501197553
+        }
+      },
+      "proper_time": 0.15,
+      "measured_contrast": -0.018973135074411118,
+      "contrast_error": -1.7985910538698135e-09,
+      "q04_fixed_background_delta_im": -0.24616513080408242
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "7122427e24ae98f1227589a64d241759c72a0c49082d83edecfd287f1d749e62"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "При τ=0.15 оба отсчёта согласуются с заранее зафиксированными длинами до 1e-8, их знаковая разность до 2e-8. Неподвижная ось, сужение плеч, шаг интегратора, маркировка и ограничение Гамильтона проверяются отдельно.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Численная сверка двух представлений общей Эйнштейн-скалярной модели, идеальные сопутствующие часы и тестовое распространение. Калиброванная лабораторная длина и источник давления из динамики ToV открыты."
+    ],
+    "next_test": "На одном исходном геометрическом срезе независимо извлечь напряжения двух приготовлений ToV и предсказать их осевой отклик с тем же протоколом часов."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "proper_time": 0.15,
+  "length0": 0.9624236501192069,
+  "predictions": {
+    "A": {
+      "length": 1.108459095403049,
+      "change": 0.14603544528384216
+    },
+    "B": {
+      "length": 1.1274322286788692,
+      "change": 0.16500857855966222
+    }
+  },
+  "contrast_A_minus_B": -0.018973133275820064,
+  "local_arc_denominators": [
+    128,
+    256,
+    512,
+    1024
+  ],
+  "extrapolation": "(4*estimate[1024]-estimate[512])/3",
+  "absolute_tolerance_per_length": 1e-08,
+  "absolute_tolerance_contrast": 2e-08
+}
