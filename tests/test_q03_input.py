@@ -114,3 +114,42 @@ class Q03Input(unittest.TestCase):
                          zip(first['left']['counts'][-1][:2], first['right']['counts'][-1][:2], strict=True)]
                     self.assertEqual([str(x) for x in g], reported)
                     self.assertEqual(g, [Fraction(1,4)]*2)
+
+    def test_two_period_forecast_collects_all_sixteen_history_weights(self):
+        spec = read('experiments/EXP-q03-split-reservoir/second_period_forecast.json')
+        baseline = Fraction(spec['baseline_G'])
+        reference_D = spec['D_for_baseline_G']
+        shots = ('none', 'left', 'right', 'both')
+        for row in read(spec['existing_run'])['rows']:
+            for path in row['path'].values():
+                blocks = path['blocks_from_free_snapshot']
+                for side in (0, 1):
+                    for delta_text, predicted in spec['coefficient_of_D_minus_2'].items():
+                        delta = Fraction(delta_text)
+                        for periods, observable in (((1,), 'second_period_G'), ((0, 1), 'eight_step_G')):
+                            coeff = {key: Fraction(0) for key in (
+                                'measured', 'first_both', 'second_free_both', *('after_both_'+s for s in shots))}
+                            for sign in (1, -1):
+                                p = Fraction(1, 4) + sign*delta/2
+                                q = Fraction(1, 4) - sign*delta/2
+                                weights = dict(zip(shots, ((1-p)*(1-q), p*(1-q), (1-p)*q, p*q), strict=True))
+                                self.assertEqual(weights['both'], Fraction(predicted['both_probability']))
+                                for first in shots:
+                                    for second in shots:
+                                        w = sign*weights[first]*weights[second]/(2*delta*4*len(periods))
+                                        if 0 in periods:
+                                            if first == 'both':
+                                                coeff['first_both'] += w
+                                            else:
+                                                coeff['measured'] += w*blocks[0][first]['counts'][-1][side]
+                                        if first == 'both':
+                                            coeff['after_both_'+second] += w
+                                        elif second == 'both':
+                                            coeff['second_free_both'] += w
+                                        else:
+                                            coeff['measured'] += w*blocks[1][second]['counts'][-1][side]
+                            a = Fraction(predicted[observable])
+                            self.assertEqual(coeff.pop('after_both_left'), a)
+                            self.assertEqual(coeff.pop('after_both_right'), -a)
+                            self.assertEqual(coeff.pop('measured'), baseline-reference_D*a)
+                            self.assertTrue(all(v == 0 for v in coeff.values()))

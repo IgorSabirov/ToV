@@ -1,0 +1,23 @@
+{
+  "status": "analytic_forecast",
+  "observable": "Odd response of each contact counter, averaged over the first eight F after the opening of the independent sources",
+  "existing_run": "results/RUN-20261130-88a7b1f37469/stdout.txt",
+  "contact": "independent",
+  "placements": ["reference", "holdout"],
+  "paths": ["intact", "split"],
+  "periods_F": [[1, 4], [5, 8]],
+  "new_histories": [["both", "left"], ["both", "right"]],
+  "D": "Second-period signed count in the both-then-left history minus the count in the both-then-right history, at the same endpoint",
+  "requirements": [
+    "Each period's two emission commands are independently drawn with the previously specified probabilities. Count actual local transfers.",
+    "Counters are passive memory. Given the same named state, port assignments and emission command, later updates are the same regardless of prior counts or bias sign.",
+    "A first-period shot with at most one carrier restores the free state and the original port assignments at the common strobe. The continuation reproduces the verified single shots.",
+    "The readout has a common, finite completion on every history. Crossed and coincident contacts must preserve a separate ledger for each side."
+  ],
+  "baseline_G": "1/4",
+  "D_for_baseline_G": 2,
+  "coefficient_of_D_minus_2": {
+    "1/8": {"both_probability": "15/256", "second_period_G": "15/2048", "eight_step_G": "15/4096"},
+    "1/4": {"both_probability": "3/64", "second_period_G": "3/512", "eight_step_G": "3/1024"}
+  }
+}
