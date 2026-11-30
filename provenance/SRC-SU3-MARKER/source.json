@@ -1,0 +1,20 @@
+{
+  "id": "SRC-SU3-MARKER",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "27b931c71c9c17c3fc3657c5ac868d431ad883a4",
+  "path": "analysis/R143_PHYSICAL_GENEALOGY/RESEARCH_MAP.md",
+  "pr": 235,
+  "sha256": "4ad2687d0b3902bb533e5ba28bb3cb956b196bc89347499f58aaa5e4319f502a",
+  "line_count": 118,
+  "excerpts": [
+    {
+      "lines": [
+        40,
+        54
+      ],
+      "file": "provenance/SRC-SU3-MARKER/40-54.txt",
+      "sha256": "2f2f6693049bb2cc5a64573fc8b0eda4c8898bebf9b6843575be742b3d35d2d3"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}

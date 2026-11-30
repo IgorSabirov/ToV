@@ -1,0 +1,20 @@
+{
+  "id": "SRC-SU3-D4",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "27b931c71c9c17c3fc3657c5ac868d431ad883a4",
+  "path": "analysis/R135_PHYSICAL_SECTOR_X_20261120/run_design/EXPERIMENT.md",
+  "pr": 235,
+  "sha256": "7d6b270fe677c3cc670db09e46341b40d2e60df174afec7fe220e2b749da8c9a",
+  "line_count": 77,
+  "excerpts": [
+    {
+      "lines": [
+        29,
+        50
+      ],
+      "file": "provenance/SRC-SU3-D4/29-50.txt",
+      "sha256": "eb2a860fd7ec3220311051f29168b52ebeb11e323dd60aaeffa2f2ad94292fa6"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}

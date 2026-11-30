@@ -73,6 +73,74 @@
     ]
   },
   {
+    "source": "SRC-SU3-D4",
+    "targets": [
+      "Q-01"
+    ],
+    "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
+    "state": "PARTIAL",
+    "duplicates": [],
+    "coverage": [
+      {
+        "lines": [
+          1,
+          28
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          29,
+          50
+        ],
+        "targets": [
+          "Q-01"
+        ]
+      },
+      {
+        "lines": [
+          51,
+          77
+        ],
+        "targets": []
+      }
+    ]
+  },
+  {
+    "source": "SRC-SU3-MARKER",
+    "targets": [
+      "Q-01"
+    ],
+    "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
+    "state": "PARTIAL",
+    "duplicates": [],
+    "coverage": [
+      {
+        "lines": [
+          1,
+          39
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          40,
+          54
+        ],
+        "targets": [
+          "Q-01"
+        ]
+      },
+      {
+        "lines": [
+          55,
+          118
+        ],
+        "targets": []
+      }
+    ]
+  },
+  {
     "source": "SRC-CHARGE",
     "targets": [
       "IF-C2-CHARGE",
