@@ -45,6 +45,12 @@ class RestartSeam(ReceiptSeam):
         for log in (*self.replies, *self.reads.values(), *self.sightings.values()):
             log.clear()
 
+    def infer_offer_origin(self):
+        inferred = self.clock - self.offer_latency
+        if inferred > self.closed_due and inferred % (2*N) == 0:
+            return inferred
+        return None
+
     def observe(self, bit):
         self.clock += 1
         mark = self.read_pair(bit)
@@ -54,8 +60,8 @@ class RestartSeam(ReceiptSeam):
                     self.origin = self.clock
                     return 'payer_start'
             elif mark == 'swapped' and self.offer_latency is not None:
-                inferred = self.clock - self.offer_latency
-                if inferred > self.closed_due and inferred % (2*N) == 0:
+                inferred = self.infer_offer_origin()
+                if inferred is not None:
                     self.origin = inferred
                     return 'offer_start'
             return None

@@ -1,0 +1,44 @@
+{
+  "id": "EXP-q01-offer-erasure",
+  "version": 1,
+  "question_ids": [
+    "Q-01"
+  ],
+  "package": "A",
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "data_paths": [
+    "experiments/EXP-q01-offer-erasure/PROTOCOL.md"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q01-offer-erasure/listener.py",
+    "experiments/EXP-q01-material-restart/audit.py",
+    "experiments/EXP-q01-material-restart/restart.py",
+    "experiments/EXP-q01-missing-receipt/missing.py",
+    "experiments/EXP-q01-local-witness/witness.py",
+    "experiments/EXP-q01-confirm/confirm.py",
+    "experiments/EXP-q01-permission/permission.py",
+    "experiments/EXP-q01-signal/signal_trace.py",
+    "experiments/EXP-q01-exchange/exchange.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "observable": "Местные чтения и регистры шва 15, два истинных начала, вывод на 874-м и 898-м, свежие квитанции и физический исход.",
+  "criterion": "После потери одного прохода шов 15 получает 816 на 874-м и все пять сливаются на 1584-м. При двух потерях 899 местных тактов одинаковы для разных истинных начал.",
+  "argument": "Сверить действующий и исправленный слушатели. Для альтернативного начала задержать только чтения плательщика. Сравнить полные местные истории при одинаковых стираниях шва 15.",
+  "limit": "Кольцо A, фиксированный порт 15 и его калибровка, подготовленная фаза и исправный перенос пары. Неопределённость проверяется до указанного такта. Физическая калибровка h открыта.",
+  "next_test": "Испытать местное разрешение выбора между 816 и 864 по следующему физически различающему отсчёту и проверить достижимость согласованного контакта."
+}
