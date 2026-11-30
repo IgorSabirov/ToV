@@ -214,3 +214,23 @@ class Q03Input(unittest.TestCase):
                                 str(Fraction(x)/Fraction(y)) for x,y in zip(b['G'][d][window],a['G'][d][window],strict=True)])
                 self.assertEqual(case['paths'],cases[0]['paths'])
         self.assertEqual(packet['post_hoc_trace'],runpy.run_path(packet['post_hoc_trace_code'])['run']())
+
+    def test_crossed_bit_handoff_keeps_the_observed_null_effect(self):
+        key = 'marked_circle_crossed_a1'
+        packet = read(f'closure/inputs/{key}.json')
+        self.assertIn(key,read('closure/Q10.json')['outputs']['Q-03'])
+        data = read(packet['source_stdout'])
+        manifest = read(packet['source_manifest'])
+        self.assertEqual((manifest['status'],manifest['source']['commit']),('passed',packet['protocol_commit']))
+        self.assertEqual(data,manifest['diagnostics']['details'])
+        self.assertEqual(packet['witness'],data['rows'])
+        self.assertEqual(packet['comparisons'],data['comparisons'])
+        self.assertFalse(packet['both_branches_exchange'])
+        for prep,original,n in [('reference',0,3),('near_right',1,0)]:
+            row = packet['witness'][prep]
+            control, crossed = (row['branches'][k] for k in ('control','crossed'))
+            self.assertEqual(control['changed'],[])
+            self.assertEqual(crossed['changed'],[[control['path_at_4'][0][0],original,1-original]])
+            self.assertEqual(crossed['reads'],control['reads'])
+            self.assertEqual(crossed['reads'][-1]['stock'],n)
+            self.assertTrue(packet['comparisons'][prep]['same_as_own_control'])

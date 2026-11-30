@@ -38,7 +38,8 @@
       "marked_circle_split_pulse",
       "marked_circle_split_reservoir",
       "marked_circle_collision_flux",
-      "marked_circle_address_duration"
+      "marked_circle_address_duration",
+      "marked_circle_crossed_a1"
     ]
   },
   "residuals": [
