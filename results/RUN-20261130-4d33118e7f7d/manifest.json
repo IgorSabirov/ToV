@@ -1,0 +1,801 @@
+{
+  "run_id": "RUN-20261130-4d33118e7f7d",
+  "experiment_id": "EXP-q10-gate-receipt",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "3beda1fc54749921a3dd266ece152f664cbb97a9",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q10-gate-receipt/protocol.json",
+        "sha256": "8a51092a63a94ebe3166d88964ec8e15c65044fe2113aeb7c734c99a3cdfa5ec"
+      },
+      {
+        "path": "experiments/EXP-q10-gate-receipt/check.py",
+        "sha256": "7c62a25ed0a7d04a5184a6efaf419265a87c341c3842b556275bcf15e029e257"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q10-veto-lineage/native.py",
+        "sha256": "4f370fafbb63eef7269d92c89fcd436532b4cf510d3c1733b7a03607616f2a4c"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/check.py",
+        "sha256": "f107c4897709a6d39418f0a213caa0fa950b9edc26bfced3eb5c6afb1cd09c96"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      },
+      {
+        "path": "experiments/EXP-q10-lorentz/seams.py",
+        "sha256": "39d942e722b6933550d5970a75d60ad20dc5e8b0ee0973b4b5b8425a4fc4d7b5"
+      },
+      {
+        "path": "experiments/EXP-q10-veto-arrival/ordered.py",
+        "sha256": "7cf182637e3cbfb1f555590f41a433bbb214b84afeb9add0c8c0e43489f45995"
+      },
+      {
+        "path": "experiments/EXP-q10-local-arrival/arrival.py",
+        "sha256": "54dff70b5830919823759c4fc1d1a5c075ef3f075c3760de34df0b351722a15b"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "8a51092a63a94ebe3166d88964ec8e15c65044fe2113aeb7c734c99a3cdfa5ec",
+    "config_path": "experiments/EXP-q10-gate-receipt/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q10-gate-receipt/PLAN.md",
+        "sha256": "55c8b7eaa489d1b7ed5752c3752f8ae0b603e8a263b4c6586bf25e426e256e3d"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q10-gate-receipt/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:03:45.932006+00:00",
+    "finished_at_utc": "2026-11-30T20:03:46.533749+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "all_physical_runs": true,
+        "both_orders_agree": true,
+        "budgets_and_source_erasure": true,
+        "full_state_classes": true,
+        "control_rows": true
+      },
+      "verdict": "supported",
+      "forecast_met": true,
+      "scores_by_order": {
+        "LR": {
+          "receipt": 20,
+          "off": 16,
+          "always": 4
+        },
+        "RL": {
+          "receipt": 20,
+          "off": 16,
+          "always": 4
+        }
+      },
+      "matrix": [
+        {
+          "left": 1,
+          "right": 1,
+          "j": -2,
+          "candidate": [
+            4,
+            -1
+          ],
+          "natural": 1,
+          "bits": {
+            "receipt": 1,
+            "off": 1,
+            "always": 0
+          }
+        },
+        {
+          "left": 1,
+          "right": 1,
+          "j": -1,
+          "candidate": [
+            4,
+            0
+          ],
+          "natural": 1,
+          "bits": {
+            "receipt": 1,
+            "off": 1,
+            "always": 0
+          }
+        },
+        {
+          "left": 1,
+          "right": 1,
+          "j": 0,
+          "candidate": [
+            4,
+            1
+          ],
+          "natural": 1,
+          "bits": {
+            "receipt": 1,
+            "off": 1,
+            "always": 0
+          }
+        },
+        {
+          "left": 1,
+          "right": 1,
+          "j": 1,
+          "candidate": [
+            4,
+            2
+          ],
+          "natural": 1,
+          "bits": {
+            "receipt": 1,
+            "off": 1,
+            "always": 0
+          }
+        },
+        {
+          "left": 1,
+          "right": 1,
+          "j": 2,
+          "candidate": [
+            4,
+            3
+          ],
+          "natural": 1,
+          "bits": {
+            "receipt": 1,
+            "off": 1,
+            "always": 0
+          }
+        },
+        {
+          "left": 1,
+          "right": 5,
+          "j": -2,
+          "candidate": [
+            4,
+            1
+          ],
+          "natural": 1,
+          "bits": {
+            "receipt": 1,
+            "off": 1,
+            "always": 0
+          }
+        },
+        {
+          "left": 1,
+          "right": 5,
+          "j": -1,
+          "candidate": [
+            4,
+            2
+          ],
+          "natural": 1,
+          "bits": {
+            "receipt": 1,
+            "off": 1,
+            "always": 0
+          }
+        },
+        {
+          "left": 1,
+          "right": 5,
+          "j": 0,
+          "candidate": [
+            4,
+            3
+          ],
+          "natural": 1,
+          "bits": {
+            "receipt": 1,
+            "off": 1,
+            "always": 0
+          }
+        },
+        {
+          "left": 1,
+          "right": 5,
+          "j": 1,
+          "candidate": [
+            4,
+            4
+          ],
+          "natural": 0,
+          "bits": {
+            "receipt": 0,
+            "off": 1,
+            "always": 0
+          }
+        },
+        {
+          "left": 1,
+          "right": 5,
+          "j": 2,
+          "candidate": [
+            4,
+            5
+          ],
+          "natural": 0,
+          "bits": {
+            "receipt": 0,
+            "off": 1,
+            "always": 0
+          }
+        },
+        {
+          "left": 5,
+          "right": 1,
+          "j": -2,
+          "candidate": [
+            4,
+            -1
+          ],
+          "natural": 1,
+          "bits": {
+            "receipt": 1,
+            "off": 1,
+            "always": 0
+          }
+        },
+        {
+          "left": 5,
+          "right": 1,
+          "j": -1,
+          "candidate": [
+            4,
+            0
+          ],
+          "natural": 1,
+          "bits": {
+            "receipt": 1,
+            "off": 1,
+            "always": 0
+          }
+        },
+        {
+          "left": 5,
+          "right": 1,
+          "j": 0,
+          "candidate": [
+            4,
+            1
+          ],
+          "natural": 1,
+          "bits": {
+            "receipt": 1,
+            "off": 1,
+            "always": 0
+          }
+        },
+        {
+          "left": 5,
+          "right": 1,
+          "j": 1,
+          "candidate": [
+            4,
+            2
+          ],
+          "natural": 1,
+          "bits": {
+            "receipt": 1,
+            "off": 1,
+            "always": 0
+          }
+        },
+        {
+          "left": 5,
+          "right": 1,
+          "j": 2,
+          "candidate": [
+            4,
+            3
+          ],
+          "natural": 1,
+          "bits": {
+            "receipt": 1,
+            "off": 1,
+            "always": 0
+          }
+        },
+        {
+          "left": 5,
+          "right": 5,
+          "j": -2,
+          "candidate": [
+            4,
+            1
+          ],
+          "natural": 1,
+          "bits": {
+            "receipt": 1,
+            "off": 1,
+            "always": 0
+          }
+        },
+        {
+          "left": 5,
+          "right": 5,
+          "j": -1,
+          "candidate": [
+            4,
+            2
+          ],
+          "natural": 1,
+          "bits": {
+            "receipt": 1,
+            "off": 1,
+            "always": 0
+          }
+        },
+        {
+          "left": 5,
+          "right": 5,
+          "j": 0,
+          "candidate": [
+            4,
+            3
+          ],
+          "natural": 1,
+          "bits": {
+            "receipt": 1,
+            "off": 1,
+            "always": 0
+          }
+        },
+        {
+          "left": 5,
+          "right": 5,
+          "j": 1,
+          "candidate": [
+            4,
+            4
+          ],
+          "natural": 0,
+          "bits": {
+            "receipt": 0,
+            "off": 1,
+            "always": 0
+          }
+        },
+        {
+          "left": 5,
+          "right": 5,
+          "j": 2,
+          "candidate": [
+            4,
+            5
+          ],
+          "natural": 0,
+          "bits": {
+            "receipt": 0,
+            "off": 1,
+            "always": 0
+          }
+        }
+      ],
+      "full_state_groups": [
+        {
+          "left": 1,
+          "mode": "receipt",
+          "cut": "reset",
+          "histories_by_answer": {
+            "0": 2,
+            "1": 8
+          },
+          "classes": 2,
+          "differences": [
+            [
+              [
+                "atom",
+                0
+              ],
+              1,
+              5
+            ],
+            [
+              [
+                "atom",
+                4
+              ],
+              5,
+              1
+            ]
+          ],
+          "matches_plan": true
+        },
+        {
+          "left": 1,
+          "mode": "receipt",
+          "cut": "Q0",
+          "histories_by_answer": {
+            "0": 2,
+            "1": 8
+          },
+          "classes": 2,
+          "differences": [
+            [
+              [
+                "v",
+                [
+                  "r",
+                  [
+                    "atom",
+                    3
+                  ]
+                ],
+                [
+                  "l",
+                  [
+                    "atom",
+                    4
+                  ]
+                ]
+              ],
+              7,
+              3
+            ],
+            [
+              [
+                "v",
+                [
+                  "r",
+                  [
+                    "atom",
+                    5
+                  ]
+                ],
+                [
+                  "l",
+                  [
+                    "atom",
+                    0
+                  ]
+                ]
+              ],
+              3,
+              7
+            ]
+          ],
+          "matches_plan": true
+        },
+        {
+          "left": 1,
+          "mode": "off",
+          "cut": "reset",
+          "histories_by_answer": {
+            "0": 2,
+            "1": 8
+          },
+          "classes": 1,
+          "differences": [],
+          "matches_plan": true
+        },
+        {
+          "left": 1,
+          "mode": "off",
+          "cut": "Q0",
+          "histories_by_answer": {
+            "0": 2,
+            "1": 8
+          },
+          "classes": 1,
+          "differences": [],
+          "matches_plan": true
+        },
+        {
+          "left": 1,
+          "mode": "always",
+          "cut": "reset",
+          "histories_by_answer": {
+            "0": 2,
+            "1": 8
+          },
+          "classes": 1,
+          "differences": [],
+          "matches_plan": true
+        },
+        {
+          "left": 1,
+          "mode": "always",
+          "cut": "Q0",
+          "histories_by_answer": {
+            "0": 2,
+            "1": 8
+          },
+          "classes": 1,
+          "differences": [],
+          "matches_plan": true
+        },
+        {
+          "left": 5,
+          "mode": "receipt",
+          "cut": "reset",
+          "histories_by_answer": {
+            "0": 2,
+            "1": 8
+          },
+          "classes": 2,
+          "differences": [
+            [
+              [
+                "atom",
+                0
+              ],
+              1,
+              5
+            ],
+            [
+              [
+                "atom",
+                4
+              ],
+              5,
+              1
+            ]
+          ],
+          "matches_plan": true
+        },
+        {
+          "left": 5,
+          "mode": "receipt",
+          "cut": "Q0",
+          "histories_by_answer": {
+            "0": 2,
+            "1": 8
+          },
+          "classes": 2,
+          "differences": [
+            [
+              [
+                "v",
+                [
+                  "r",
+                  [
+                    "atom",
+                    3
+                  ]
+                ],
+                [
+                  "l",
+                  [
+                    "atom",
+                    4
+                  ]
+                ]
+              ],
+              7,
+              3
+            ],
+            [
+              [
+                "v",
+                [
+                  "r",
+                  [
+                    "atom",
+                    5
+                  ]
+                ],
+                [
+                  "l",
+                  [
+                    "atom",
+                    0
+                  ]
+                ]
+              ],
+              3,
+              7
+            ]
+          ],
+          "matches_plan": true
+        },
+        {
+          "left": 5,
+          "mode": "off",
+          "cut": "reset",
+          "histories_by_answer": {
+            "0": 2,
+            "1": 8
+          },
+          "classes": 1,
+          "differences": [],
+          "matches_plan": true
+        },
+        {
+          "left": 5,
+          "mode": "off",
+          "cut": "Q0",
+          "histories_by_answer": {
+            "0": 2,
+            "1": 8
+          },
+          "classes": 1,
+          "differences": [],
+          "matches_plan": true
+        },
+        {
+          "left": 5,
+          "mode": "always",
+          "cut": "reset",
+          "histories_by_answer": {
+            "0": 2,
+            "1": 8
+          },
+          "classes": 1,
+          "differences": [],
+          "matches_plan": true
+        },
+        {
+          "left": 5,
+          "mode": "always",
+          "cut": "Q0",
+          "histories_by_answer": {
+            "0": 2,
+            "1": 8
+          },
+          "classes": 1,
+          "differences": [],
+          "matches_plan": true
+        }
+      ],
+      "reset_changes": [
+        {
+          "right": 1,
+          "j": -2,
+          "delta": [
+            0,
+            2
+          ]
+        },
+        {
+          "right": 1,
+          "j": -1,
+          "delta": [
+            0,
+            1
+          ]
+        },
+        {
+          "right": 1,
+          "j": 0,
+          "delta": [
+            0,
+            0
+          ]
+        },
+        {
+          "right": 1,
+          "j": 1,
+          "delta": [
+            0,
+            -1
+          ]
+        },
+        {
+          "right": 1,
+          "j": 2,
+          "delta": [
+            0,
+            -2
+          ]
+        },
+        {
+          "right": 5,
+          "j": -2,
+          "delta": [
+            -1,
+            1
+          ]
+        },
+        {
+          "right": 5,
+          "j": -1,
+          "delta": [
+            -1,
+            0
+          ]
+        },
+        {
+          "right": 5,
+          "j": 0,
+          "delta": [
+            -1,
+            -1
+          ]
+        },
+        {
+          "right": 5,
+          "j": 1,
+          "delta": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "right": 5,
+          "j": 2,
+          "delta": [
+            -1,
+            -3
+          ]
+        }
+      ],
+      "rotation_checks": 600,
+      "trace_sha256": "f45b6490c4cde2ae5d11c30db95bfab92763e746db2bfff89aec1acf231ade58",
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "d578da4b6aeeb339ea19a7a95c539f1715872d340bf1cd5a687ffa993efbb02c"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "trace.json.xz",
+      "sha256": "260699984216dfd28ee0d4a5cab67cbe8ad45364021051ab0b7b8859e5e54db7"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Для таблицы A проверить прогноз двух рядов из пяти битов, полные классы состояний после сброса, независимость порядка и раздельные балансы. Научный вердикт дан для всех 20 приготовлений.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Дополнительный условный обмен использует подготовленную пару и однократный строб. Исторический бит означает естественный допуск R. Фактический исход общего удержанного блока — отказ. Масштаба времени и реализации трёхузловой связи эксперимент не задаёт."
+    ],
+    "next_test": "Установить, можно ли реализовать запись результата только штатными локальными переходами и учесть повторную подготовку пары для следующего решения."
+  }
+}
