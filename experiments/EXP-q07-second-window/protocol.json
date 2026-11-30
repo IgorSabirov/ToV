@@ -1,0 +1,17 @@
+{
+  "id": "EXP-q07-second-window",
+  "version": 1,
+  "question_ids": ["Q-07"],
+  "package": "D",
+  "interfaces": ["IF-Q07-Q10-Sol"],
+  "sources": ["SRC-SOL"],
+  "entry": "check.py",
+  "code_paths": ["experiments/EXP-q07-pair-readout/generate.py", "experiments/EXP-q07-expanding-phase/probe.py", "experiments/EXP-q07-expanding-phase/reader.py", "experiments/EXP-q10-sol-axial/photometer.py", "requirements-ci.txt"],
+  "data_paths": ["experiments/EXP-q07-second-window/DESIGN.md", "experiments/EXP-q07-second-window/prediction.json", "results/RUN-20261130-519e46296663/stdout.txt", "results/RUN-20261130-5e2632b7776e/stdout.txt"],
+  "profiles": ["fast", "deep"],
+  "observable": "Контрасты фаз A−B во втором окне 0.10–0.20 при непрерывном ходе трёх зондов и при новой подготовке полного зонда.",
+  "criterion": "Пять прогнозов проходят прежний допуск 0.000020 рад, разность удаления 1↔2 с интегралом щели ниже допуска, а полный зонд различает перенос и новую подготовку. Сигналы первого окна воспроизведены.",
+  "argument": "Один непрерывный унитарный ход до 0.20 сравнивается с отдельной подготовкой на 0.10. Декодер читает две квадратуры и часы. Для интеграла щели используется отдельное пространственное разложение.",
+  "limit": "Две траектории Sol и заданные когерентные приготовления на одной орбите. Физическая реализация зонда и селективного чтения открыта.",
+  "next_test": "Определить границу применимости допущения о паре 1↔2 на других длительностях при фиксированном допуске и непрерывном ходе."
+}
