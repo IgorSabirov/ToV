@@ -1,6 +1,6 @@
 {
   "id": "EXP-q05-chiral-sector",
-  "version": 1,
+  "version": 2,
   "package": "C",
   "question_ids": ["Q-05"],
   "interfaces": ["IF-Q05-Q10-CHIRAL"],

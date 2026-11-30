@@ -2,7 +2,7 @@
 import argparse
 from fractions import Fraction
 import json
-from math import comb
+from math import comb, gcd, lcm
 
 
 CORNERS = [(2, 0), (1, 1), (-1, 1), (-2, 0), (-1, -1), (1, -1)]
@@ -117,6 +117,23 @@ def characterize(h, na, edge_sites):
                 port_weights=[str(w) for w in weights])
 
 
+def basis_on_b(projector, na):
+    """Two primitive integer columns spanning the rank-two nullspace on B."""
+    columns = []
+    for row in projector[na:]:  # Real symmetric, so a row also represents a column.
+        if any(row[:na]):
+            raise ValueError("Kernel is not supported on B")
+        values = row[na:]
+        scale = lcm(*(w.denominator for w in values))
+        integers = [int(w*scale) for w in values]
+        if rank(columns + [integers]) > len(columns):
+            norm = gcd(*integers)
+            columns.append([w//norm for w in integers])
+        if len(columns) == 2:
+            return columns
+    raise ValueError("Expected two independent vectors")
+
+
 def archive_control():
     # R143 C6+1, t=g=1. Real seam signs at flux 0 and pi.
     weights = []
@@ -161,7 +178,9 @@ def run():
     k1, _, p1 = spectral_data(h1)
     shared = n - rank(h0 + h1)
     overlap = sum(p0[i][j]*p1[j][i] for i in range(n) for j in range(n))
-    quench = dict(shared_zero_modes=shared, initial_state='rho=P_clean/2',
+    quench = dict(shared_zero_modes=shared, initial_state='rho=P_clean/2', U='identity',
+                  basis_encoding='two spanning vectors in B site order; all A amplitudes zero',
+                  clean_basis=basis_on_b(p0, na), bond_basis=basis_on_b(p1, na),
                   observable='Tr(P_bond rho) immediately after the sudden bond change',
                   survival_probability=str(overlap/k0),
                   common_line_probability='1', orthogonal_line_probability=str(overlap-shared))
@@ -207,6 +226,12 @@ def run():
                   n_A=na, n_B=n-na, edge_sites=edge_sites, ports=dict(A=a, B=b),
                   bonds=bonds, units='E/t; squared projection of a unit site vector',
                   grading='Gamma=(-I_A,+I_B); Q maps B to A',
+                  interventions=dict(clean='all listed bonds +t; zero diagonal',
+                                     bond='replace bond (port A,port B) by +3t/2',
+                                     isolate_A='zero all bonds at port A; keep site',
+                                     onsite_A='add +(t/4)|a><a| at port A',
+                                     onsite_B='add +(t/4)|b><b| at port B',
+                                     mass='add (t/4)Gamma'),
                   cases=cases, sudden_bond_change=quench,
                   single_bond_cut_nullities=single_cuts, single_site_quarter_nullities=onsite_counts,
                   finite_sizes=dict(columns=['side','n_A','n_B','rank_Q','zero_modes'], rows=sizes),
