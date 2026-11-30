@@ -1,0 +1,23 @@
+{
+  "source": "a44d1be69596c4def8a9bc5ad95ad5c5931e0480",
+  "forecast": {
+    "seconds_each": 9.3,
+    "two_run_interval_seconds": [
+      6,
+      90
+    ],
+    "calibration_seconds": 2.324958,
+    "calibration_histories": 12,
+    "calibration_id": "RUN-20261130-7c5c521cc925",
+    "compute_excludes_setup_queue_and_publication": true
+  },
+  "environment": {
+    "runner_os": "Linux",
+    "runner_arch": "X64",
+    "image": "ubuntu24",
+    "image_version": "20261122.23.1",
+    "kernel": "7.0.0-1018-aws",
+    "python": "3.12.3",
+    "cpu": "x86_64"
+  }
+}

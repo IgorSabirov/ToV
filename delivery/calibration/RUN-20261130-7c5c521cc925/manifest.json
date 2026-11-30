@@ -1,0 +1,199 @@
+{
+  "run_id": "RUN-20261130-7c5c521cc925",
+  "experiment_id": "EXP-x27-slot-reuse",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "a44d1be69596c4def8a9bc5ad95ad5c5931e0480",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-x27-slot-reuse/protocol.json",
+        "sha256": "6eb64b3137a80b0e41ee4b3e242451fb0d57ddeb52457175aaf608c8967b845f"
+      },
+      {
+        "path": "experiments/EXP-x27-slot-reuse/run_reuse.py",
+        "sha256": "7fefb060d88d2bfbc4594f16c5b02b4675289815cd4dc165d9c7985698bc9da2"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-x27-slot-reuse/slot.py",
+        "sha256": "24ca555624115be5dfad9092c11ddbeabd1e357e69cc201557fa9db5857a54a4"
+      },
+      {
+        "path": "experiments/EXP-x27-slot-reuse/verify_reuse.py",
+        "sha256": "af5c72165dd1fa923222d7d797252336d4281503f1ebeb72762d5478a2388058"
+      },
+      {
+        "path": "experiments/EXP-x27-receiver-restart/station.py",
+        "sha256": "2a828fc4824393ca455fc257e06ac9d18753cd607c6890ded3809bda5c66e7bb"
+      },
+      {
+        "path": "experiments/EXP-x27-generation-wrap/run_wrap.py",
+        "sha256": "1c49299f6b1835b40a2d5ee8be4b07e6324b8563d93255aba6cf010b855a2202"
+      },
+      {
+        "path": "experiments/EXP-x27-generation-wrap/apparatus.py",
+        "sha256": "2c61856fb97e18839074386f29ed60f15724b000b2c44be00f808771d4915bc1"
+      },
+      {
+        "path": "experiments/EXP-x27-generation-wrap/verify_wrap.py",
+        "sha256": "a149accedd6522fb13a44d8c720238b9c685a048a5d1c08e6a59fbe867519e43"
+      },
+      {
+        "path": "experiments/EXP-x27-second-generation-output/verify_generation.py",
+        "sha256": "c4dec40f61108838e8fd7a33f2438dea23d640bbb5bbd7f714df9d63529578b6"
+      },
+      {
+        "path": "experiments/EXP-x27-addressed-output/run_address.py",
+        "sha256": "a25eb4c6042f0dca298cf286555e2ff90609b06d7516375a869ea33f2f061a6f"
+      },
+      {
+        "path": "experiments/EXP-x27-addressed-output/instruments.py",
+        "sha256": "afe8df9a8d1c4501a02c5ba38436a8ad1245827f63b2600bc20e9dbfe2b1cad9"
+      },
+      {
+        "path": "experiments/EXP-x27-addressed-output/verify_address.py",
+        "sha256": "073a6f9c14a96956be80f72b5eca7feaba3914025c7900794a2a34fa2c523d58"
+      },
+      {
+        "path": "experiments/EXP-x27-external-pulse/devices.py",
+        "sha256": "2028aa636be00e2d7ef78d8f7ad85ab2b09bcefa661a3e009ce2683a32379a0c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "6eb64b3137a80b0e41ee4b3e242451fb0d57ddeb52457175aaf608c8967b845f",
+    "config_path": "experiments/EXP-x27-slot-reuse/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-x27-slot-reuse/PREREG.md",
+        "sha256": "4f24946ba65717463f356051dde98fb10a99c773c644e05e8e9868c2925a7b89"
+      },
+      {
+        "path": "results/RUN-20261130-f4f68ca2bd42/evidence.jsonl.xz",
+        "sha256": "38748e1f8bd3a484446c819c3b9c9779e25d6cb8395ea78c419aa4561b08b27f"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/usr/bin/python3 experiments/EXP-x27-slot-reuse/run_reuse.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T21:02:59.610455+00:00",
+    "finished_at_utc": "2026-11-30T21:03:01.935413+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "finite_slot": true,
+        "fuel": true,
+        "full_matrix": true,
+        "pending_and_writers_wait": true,
+        "provenance": true,
+        "same_fifo": true,
+        "second_reassignment": true
+      },
+      "evidence_sha256": "e562af877960b460571851adecd5fd8e053d28bb17833b4a4760c6eef6ed4464",
+      "histories": 12,
+      "results": {
+        "drain/clean": {
+          "again": 0,
+          "discarded": 0,
+          "eofs": 4,
+          "external_11": 4,
+          "old_impulses": 0,
+          "pending_waits": 0,
+          "reuses": 4,
+          "strict": 4
+        },
+        "drain/held": {
+          "again": 8,
+          "discarded": 4,
+          "eofs": 4,
+          "external_11": 4,
+          "old_impulses": 0,
+          "pending_waits": 0,
+          "reuses": 4,
+          "strict": 4
+        },
+        "drain/pending": {
+          "again": 0,
+          "discarded": 0,
+          "eofs": 4,
+          "external_11": 4,
+          "old_impulses": 0,
+          "pending_waits": 4,
+          "reuses": 4,
+          "strict": 4
+        },
+        "drain/queued": {
+          "again": 0,
+          "discarded": 4,
+          "eofs": 4,
+          "external_11": 4,
+          "old_impulses": 0,
+          "pending_waits": 0,
+          "reuses": 4,
+          "strict": 4
+        },
+        "immediate/held": {
+          "again": 0,
+          "discarded": 0,
+          "eofs": 0,
+          "external_11": 4,
+          "old_impulses": 4,
+          "pending_waits": 0,
+          "reuses": 4,
+          "strict": 0
+        },
+        "immediate/queued": {
+          "again": 0,
+          "discarded": 0,
+          "eofs": 0,
+          "external_11": 4,
+          "old_impulses": 4,
+          "pending_waits": 0,
+          "reuses": 4,
+          "strict": 0
+        }
+      },
+      "sigkills": 24
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "19adf7dfb5eb226a4711ced8adbeb77ba95248471fce92083a010f78c720cf01"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "48 историй и 96 переназначений. Полное правило даёт 64/64 правильных пар, немедленная очистка с копией 0/32 при внешнем (1,1) во всех 96.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Единственный учтённый FIFO и владелец выдачи, отсутствие запоздалого открытия и служебных команд. Одна пара родителей, два оборота одной записи, без оценки времени при бесконечном удержании."
+    ],
+    "next_test": "Проверить повтор служебной команды прежнего закрытия после нового назначения того же слота."
+  }
+}
