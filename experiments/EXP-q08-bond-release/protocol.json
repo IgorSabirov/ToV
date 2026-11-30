@@ -1,0 +1,35 @@
+{
+  "id": "EXP-q08-bond-release",
+  "version": 1,
+  "question_ids": [
+    "Q-08"
+  ],
+  "package": "C",
+  "interfaces": [
+    "IF-Q08-Q10-WALL"
+  ],
+  "sources": [
+    "SRC-R150-LAYERS"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "code_paths": [
+    "experiments/EXP-q08-bond-release/trajectory.py",
+    "experiments/EXP-q08-bond-force/meter.py",
+    "experiments/EXP-q08-wall-material/model.py",
+    "requirements-ci.txt"
+  ],
+  "data_paths": [
+    "experiments/EXP-q08-bond-release/forecast.json",
+    "experiments/EXP-q08-bond-release/PROTOCOL.md",
+    "closure/inputs/ssh_marked_bond_force.json"
+  ],
+  "observable": "Длины и скорости A, B, C на общем времени, начальная разность ускорений по длинам, первое максимальное сжатие и три энергии.",
+  "criterion": "C длиннее A на трёх ранних отсчётах. Оценка ускорения сходится к зарегистрированному контрасту. У каждого состояния наблюдаются первый разворот и сохранение энергии в указанных допусках.",
+  "argument": "Интегрировать уравнение координаты с силой из занятых орбиталей при текущей длине. Пересчитать энергию и корень разворота по независимой реализации спектра.",
+  "limit": "Одна механическая координата SSH, внешние M, K и t(ℓ), электроны следуют своим адиабатическим ветвям. Соответствие геометрии ToV и физическим единицам открыто.",
+  "next_test": "Разрешить электронным орбиталям эволюционировать во времени и сравнить отклонение длины и перенос заселённости с адиабатической траекторией C."
+}
