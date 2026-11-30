@@ -1,0 +1,28 @@
+{
+  "platform": "same local AI CPU",
+  "workers": 1,
+  "additional_cost": 0,
+  "preregistration": "883ab4d3ac208b536f1bf29c1d3c70ae7cc85cb9",
+  "calibration": {
+    "seconds": [
+      0.205,
+      0.175
+    ],
+    "rows": 80,
+    "matching_archives": true
+  },
+  "deep": {
+    "rows": 2560,
+    "main": 2304,
+    "ready": 128,
+    "clear": 64,
+    "disable": 64,
+    "point_seconds": 5,
+    "range_seconds": [
+      1,
+      10
+    ],
+    "scope": "Одна реализация deep, включая сжатие, запись событий и их повторное чтение проверяющим кодом. Публикация и CI учитываются отдельно."
+  },
+  "method": "В полном переборе в 32 раза больше траекторий. Масштабирование двух замеров с учётом постоянного времени запуска даёт порядок нескольких секунд."
+}
