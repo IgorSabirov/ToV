@@ -17,7 +17,8 @@
     ],
     "Q-07": [
       "orbit_spectrum",
-      "sol_transition_transfer"
+      "sol_transition_transfer",
+      "sol_equal_axis_beat"
     ],
     "Q10": [
       "metric_b",
@@ -33,7 +34,8 @@
     "Q-07": [
       "orbit_spectrum",
       "six_cycle_phase_ambiguity",
-      "sol_transition_transfer"
+      "sol_transition_transfer",
+      "sol_equal_axis_beat"
     ]
   },
   "residuals": [
@@ -88,6 +90,14 @@
       "fields": [
         "orbit_spectrum",
         "sol_transition_transfer"
+      ]
+    },
+    {
+      "producer": "Q-07",
+      "interface": "IF-Q07-Q10-Sol",
+      "run": "RUN-20261130-9a0d7bb66630",
+      "fields": [
+        "sol_equal_axis_beat"
       ]
     }
   ]
