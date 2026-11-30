@@ -32,7 +32,8 @@
     ],
     "Q-05": [
       "q05_chiral_sector",
-      "q05_sector_transport"
+      "q05_sector_transport",
+      "q05_two_contact_switch"
     ]
   },
   "residuals": [
@@ -81,6 +82,7 @@
   ],
   "received": {
     "q05_chiral_sector": "RUN-20261130-e84b5fa4a560",
-    "q05_sector_transport": "RUN-20261130-36412c72129f"
+    "q05_sector_transport": "RUN-20261130-36412c72129f",
+    "q05_two_contact_switch": "RUN-20261130-907a243d4038"
   }
 }
