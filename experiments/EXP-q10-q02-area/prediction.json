@@ -1,0 +1,45 @@
+{
+  "cases": {
+    "A": {
+      "singlet": {
+        "source": "144/625",
+        "front": 1.0,
+        "back": 0.8891562885352178
+      },
+      "triplet": {
+        "source": "481/625",
+        "front": 1.0,
+        "back": 0.6620930961746427
+      },
+      "off": {
+        "source": "0",
+        "front": 1.0,
+        "back": 1.0
+      }
+    },
+    "B": {
+      "singlet": {
+        "source": "2588688/9765625",
+        "front": 1.0,
+        "back": 0.8732123560901446
+      },
+      "triplet": {
+        "source": "7176937/9765625",
+        "front": 1.0,
+        "back": 0.6754013350382192
+      },
+      "off": {
+        "source": "0",
+        "front": 1.0,
+        "back": 1.0
+      }
+    }
+  },
+  "contrast_B_minus_A": {
+    "singlet": -0.015943932445073195,
+    "triplet": 0.01330823886357646,
+    "off": 0.0
+  },
+  "area_abs_tolerance": 2e-09,
+  "contrast_abs_tolerance": 4e-09
+}
