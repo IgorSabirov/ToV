@@ -82,7 +82,10 @@ def observe(state, table, clamp=None):
 
 
 def history(js, table, depth):
-    terminal = initial(js)
+    return history_from(initial(js), table, depth)
+
+
+def history_from(terminal, table, depth):
     reverse = [terminal]
     for _ in range(depth):
         reverse.append(native.backward(reverse[-1],shell_for_cost=TABLES[table]))

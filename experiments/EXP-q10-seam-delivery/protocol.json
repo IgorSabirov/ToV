@@ -1,0 +1,41 @@
+{
+  "id": "EXP-q10-seam-delivery",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-ADD-HX"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q10-veto-lineage/native.py",
+    "experiments/EXP-q10-veto-lineage/journal.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt",
+    "experiments/EXP-q10-lorentz/seams.py",
+    "experiments/EXP-q10-lorentz/axis.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-seam-delivery/PROTOCOL.md"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Именованные плитка и носитель L до записи, первый различимый выход после поздней замены импульса на R и исход в двух порядках записи.",
+  "criterion": "Для обеих масок исходы четырёх ходов совпадают с допуском фактического R, а парные входы L после замены до цели тождественны. Обе последовательности дают штатные I и QI.",
+  "argument": "Проследить именованных владельцев назад и вперёд, удержать раннее чтение в контрольном регистре, поменять только j_R. Сравнить полные срезы и решить целевой блок двумя порядками.",
+  "limit": "Две пары масок, таблица A, заданный прибор с доступом к своей плитке и носителю. Строб ранней регистрации и координаты двух целевых швов заданы извне. Длительность и физическая скорость ADD открыты.",
+  "next_test": "Задать переход, которым правое разрешение доставляется локальному прибору, и различить запись исходного шва и более позднее подтверждение."
+}

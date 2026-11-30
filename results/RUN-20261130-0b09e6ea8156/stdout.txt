@@ -1,0 +1,683 @@
+{
+  "assertions": {
+    "55_early": true,
+    "55_four_moves": true,
+    "55_frozen_record": true,
+    "55_all_cuts": true,
+    "35_early": true,
+    "35_four_moves": true,
+    "35_frozen_record": true,
+    "35_all_cuts": true
+  },
+  "results": {
+    "5,5": {
+      "early": {
+        "cut": [
+          -64,
+          "before_I"
+        ],
+        "nearest_difference": [
+          -64,
+          "before_I"
+        ],
+        "equal_following_cuts": 128,
+        "readings": [
+          {
+            "owner": 151,
+            "tile": [
+              [
+                151,
+                11
+              ]
+            ],
+            "active": true,
+            "carrier": [
+              4,
+              3
+            ],
+            "bit": true
+          },
+          {
+            "owner": 145,
+            "tile": [
+              [
+                85,
+                5
+              ],
+              [
+                145,
+                6
+              ]
+            ],
+            "active": true,
+            "carrier": [
+              3,
+              0
+            ],
+            "bit": false
+          }
+        ]
+      },
+      "primary": [
+        {
+          "source": 0,
+          "continuation": 0,
+          "cut": -16,
+          "actual_j": [
+            2,
+            2
+          ],
+          "total_impulse_change": 0,
+          "isolated": true,
+          "replay": true,
+          "cuts": 33,
+          "equal_local": 33,
+          "only_right_j": 33,
+          "right_outside": 33,
+          "differing_left_output_after_I": true,
+          "local_receipt": true,
+          "left_owner_after_I": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ],
+          "target_reads": [
+            {
+              "side": "R",
+              "candidate": [
+                4,
+                3
+              ],
+              "eligible": true
+            },
+            {
+              "side": "L",
+              "candidate": [
+                4,
+                3
+              ],
+              "eligible": true
+            }
+          ],
+          "joined": [
+            true,
+            true
+          ],
+          "orders": [
+            {
+              "boost": -0.5,
+              "order": "LR",
+              "delta_t": 0.14433756729740646,
+              "named_I": true,
+              "named_QI": true,
+              "joins": [
+                true,
+                true
+              ]
+            },
+            {
+              "boost": 0.5,
+              "order": "RL",
+              "delta_t": -0.14433756729740646,
+              "named_I": true,
+              "named_QI": true,
+              "joins": [
+                true,
+                true
+              ]
+            }
+          ],
+          "own_only_join": true
+        },
+        {
+          "source": 1,
+          "continuation": 1,
+          "cut": -16,
+          "actual_j": [
+            3,
+            3
+          ],
+          "total_impulse_change": 0,
+          "isolated": true,
+          "replay": true,
+          "cuts": 33,
+          "equal_local": 33,
+          "only_right_j": 33,
+          "right_outside": 33,
+          "differing_left_output_after_I": true,
+          "local_receipt": false,
+          "left_owner_after_I": [
+            "atom",
+            3
+          ],
+          "target_reads": [
+            {
+              "side": "R",
+              "candidate": [
+                4,
+                4
+              ],
+              "eligible": false
+            }
+          ],
+          "joined": [
+            false,
+            false
+          ],
+          "orders": [
+            {
+              "boost": -0.5,
+              "order": "LR",
+              "delta_t": 0.14433756729740646,
+              "named_I": true,
+              "named_QI": true,
+              "joins": [
+                false,
+                false
+              ]
+            },
+            {
+              "boost": 0.5,
+              "order": "RL",
+              "delta_t": -0.14433756729740646,
+              "named_I": true,
+              "named_QI": true,
+              "joins": [
+                false,
+                false
+              ]
+            }
+          ],
+          "own_only_join": true
+        },
+        {
+          "source": 0,
+          "continuation": 1,
+          "cut": -16,
+          "actual_j": [
+            2,
+            3
+          ],
+          "total_impulse_change": 1,
+          "isolated": true,
+          "replay": true,
+          "cuts": 33,
+          "equal_local": 33,
+          "only_right_j": 33,
+          "right_outside": 33,
+          "differing_left_output_after_I": true,
+          "local_receipt": false,
+          "left_owner_after_I": [
+            "atom",
+            3
+          ],
+          "target_reads": [
+            {
+              "side": "R",
+              "candidate": [
+                4,
+                4
+              ],
+              "eligible": false
+            }
+          ],
+          "joined": [
+            false,
+            false
+          ],
+          "orders": [
+            {
+              "boost": -0.5,
+              "order": "LR",
+              "delta_t": 0.14433756729740646,
+              "named_I": true,
+              "named_QI": true,
+              "joins": [
+                false,
+                false
+              ]
+            },
+            {
+              "boost": 0.5,
+              "order": "RL",
+              "delta_t": -0.14433756729740646,
+              "named_I": true,
+              "named_QI": true,
+              "joins": [
+                false,
+                false
+              ]
+            }
+          ],
+          "own_only_join": true
+        },
+        {
+          "source": 1,
+          "continuation": 0,
+          "cut": -16,
+          "actual_j": [
+            3,
+            2
+          ],
+          "total_impulse_change": -1,
+          "isolated": true,
+          "replay": true,
+          "cuts": 33,
+          "equal_local": 33,
+          "only_right_j": 33,
+          "right_outside": 33,
+          "differing_left_output_after_I": true,
+          "local_receipt": true,
+          "left_owner_after_I": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ],
+          "target_reads": [
+            {
+              "side": "R",
+              "candidate": [
+                4,
+                3
+              ],
+              "eligible": true
+            },
+            {
+              "side": "L",
+              "candidate": [
+                4,
+                3
+              ],
+              "eligible": true
+            }
+          ],
+          "joined": [
+            true,
+            true
+          ],
+          "orders": [
+            {
+              "boost": -0.5,
+              "order": "LR",
+              "delta_t": 0.14433756729740646,
+              "named_I": true,
+              "named_QI": true,
+              "joins": [
+                true,
+                true
+              ]
+            },
+            {
+              "boost": 0.5,
+              "order": "RL",
+              "delta_t": -0.14433756729740646,
+              "named_I": true,
+              "named_QI": true,
+              "joins": [
+                true,
+                true
+              ]
+            }
+          ],
+          "own_only_join": true
+        }
+      ],
+      "frozen_record_correct": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "crossed_cuts_checked": 34
+    },
+    "3,5": {
+      "early": {
+        "cut": [
+          -99,
+          "after_I"
+        ],
+        "nearest_difference": [
+          -99,
+          "after_I"
+        ],
+        "equal_following_cuts": 197,
+        "readings": [
+          {
+            "owner": 327,
+            "tile": [
+              [
+                326,
+                5
+              ],
+              [
+                327,
+                2
+              ]
+            ],
+            "active": true,
+            "carrier": [
+              3,
+              -2
+            ],
+            "bit": true
+          },
+          {
+            "owner": 327,
+            "tile": [
+              [
+                327,
+                2
+              ]
+            ],
+            "active": false,
+            "carrier": [
+              3,
+              -2
+            ],
+            "bit": false
+          }
+        ]
+      },
+      "primary": [
+        {
+          "source": 0,
+          "continuation": 0,
+          "cut": -16,
+          "actual_j": [
+            1,
+            1
+          ],
+          "total_impulse_change": 0,
+          "isolated": true,
+          "replay": true,
+          "cuts": 33,
+          "equal_local": 33,
+          "only_right_j": 33,
+          "right_outside": 33,
+          "differing_left_output_after_I": true,
+          "local_receipt": true,
+          "left_owner_after_I": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ],
+          "target_reads": [
+            {
+              "side": "R",
+              "candidate": [
+                4,
+                3
+              ],
+              "eligible": true
+            },
+            {
+              "side": "L",
+              "candidate": [
+                4,
+                -1
+              ],
+              "eligible": true
+            }
+          ],
+          "joined": [
+            true,
+            true
+          ],
+          "orders": [
+            {
+              "boost": -0.5,
+              "order": "LR",
+              "delta_t": 0.14433756729740646,
+              "named_I": true,
+              "named_QI": true,
+              "joins": [
+                true,
+                true
+              ]
+            },
+            {
+              "boost": 0.5,
+              "order": "RL",
+              "delta_t": -0.14433756729740646,
+              "named_I": true,
+              "named_QI": true,
+              "joins": [
+                true,
+                true
+              ]
+            }
+          ],
+          "own_only_join": true
+        },
+        {
+          "source": 1,
+          "continuation": 1,
+          "cut": -16,
+          "actual_j": [
+            2,
+            2
+          ],
+          "total_impulse_change": 0,
+          "isolated": true,
+          "replay": true,
+          "cuts": 33,
+          "equal_local": 33,
+          "only_right_j": 33,
+          "right_outside": 33,
+          "differing_left_output_after_I": true,
+          "local_receipt": false,
+          "left_owner_after_I": [
+            "atom",
+            3
+          ],
+          "target_reads": [
+            {
+              "side": "R",
+              "candidate": [
+                4,
+                4
+              ],
+              "eligible": false
+            }
+          ],
+          "joined": [
+            false,
+            false
+          ],
+          "orders": [
+            {
+              "boost": -0.5,
+              "order": "LR",
+              "delta_t": 0.14433756729740646,
+              "named_I": true,
+              "named_QI": true,
+              "joins": [
+                false,
+                false
+              ]
+            },
+            {
+              "boost": 0.5,
+              "order": "RL",
+              "delta_t": -0.14433756729740646,
+              "named_I": true,
+              "named_QI": true,
+              "joins": [
+                false,
+                false
+              ]
+            }
+          ],
+          "own_only_join": true
+        },
+        {
+          "source": 0,
+          "continuation": 1,
+          "cut": -16,
+          "actual_j": [
+            1,
+            2
+          ],
+          "total_impulse_change": 1,
+          "isolated": true,
+          "replay": true,
+          "cuts": 33,
+          "equal_local": 33,
+          "only_right_j": 33,
+          "right_outside": 33,
+          "differing_left_output_after_I": true,
+          "local_receipt": false,
+          "left_owner_after_I": [
+            "atom",
+            3
+          ],
+          "target_reads": [
+            {
+              "side": "R",
+              "candidate": [
+                4,
+                4
+              ],
+              "eligible": false
+            }
+          ],
+          "joined": [
+            false,
+            false
+          ],
+          "orders": [
+            {
+              "boost": -0.5,
+              "order": "LR",
+              "delta_t": 0.14433756729740646,
+              "named_I": true,
+              "named_QI": true,
+              "joins": [
+                false,
+                false
+              ]
+            },
+            {
+              "boost": 0.5,
+              "order": "RL",
+              "delta_t": -0.14433756729740646,
+              "named_I": true,
+              "named_QI": true,
+              "joins": [
+                false,
+                false
+              ]
+            }
+          ],
+          "own_only_join": true
+        },
+        {
+          "source": 1,
+          "continuation": 0,
+          "cut": -16,
+          "actual_j": [
+            2,
+            1
+          ],
+          "total_impulse_change": -1,
+          "isolated": true,
+          "replay": true,
+          "cuts": 33,
+          "equal_local": 33,
+          "only_right_j": 33,
+          "right_outside": 33,
+          "differing_left_output_after_I": true,
+          "local_receipt": true,
+          "left_owner_after_I": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ],
+          "target_reads": [
+            {
+              "side": "R",
+              "candidate": [
+                4,
+                3
+              ],
+              "eligible": true
+            },
+            {
+              "side": "L",
+              "candidate": [
+                4,
+                -1
+              ],
+              "eligible": true
+            }
+          ],
+          "joined": [
+            true,
+            true
+          ],
+          "orders": [
+            {
+              "boost": -0.5,
+              "order": "LR",
+              "delta_t": 0.14433756729740646,
+              "named_I": true,
+              "named_QI": true,
+              "joins": [
+                true,
+                true
+              ]
+            },
+            {
+              "boost": 0.5,
+              "order": "RL",
+              "delta_t": -0.14433756729740646,
+              "named_I": true,
+              "named_QI": true,
+              "joins": [
+                true,
+                true
+              ]
+            }
+          ],
+          "own_only_join": true
+        }
+      ],
+      "frozen_record_correct": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "crossed_cuts_checked": 34
+    }
+  },
+  "trace_sha256": "526044e487753f3942b332fb85084811256df54741c0b79c6ef0c554c972e7b8",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}
