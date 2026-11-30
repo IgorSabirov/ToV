@@ -44,8 +44,8 @@ def routes(state, half):
             yield u,v,bit
 
 
-def crossings(before, after, marks, tick, half):
-    maps = [(regions(before,marks,cut), regions(after,marks,cut)) for cut in CUTS]
+def crossings(before, after, marks, tick, half, cuts=CUTS):
+    maps = [(regions(before,marks,cut), regions(after,marks,cut)) for cut in cuts]
     slots, log = Counter(), []
     for u,v,bit in routes(before,half):
         slots[v,bit] += 1
@@ -59,7 +59,7 @@ def crossings(before, after, marks, tick, half):
             changes = [x for x in (primary,alternate) if x[0] != x[1]]
             assert len(changes) < 2, 'Both remote cuts see an unresolved exterior transition'
             if changes:
-                code = 'cut0/'+primary if primary[0] != primary[1] else 'cut8/'+alternate
+                code = f'cut{cuts[0][0]}/'+primary if primary[0] != primary[1] else f'cut{cuts[1][0]}/'+alternate
         if code:
             log.append([tick,half,bit,code,M['display'](u),M['display'](v)])
     actual = Counter((u,bit) for u,s in after for bit in (A,B) if s & bit)
@@ -67,7 +67,7 @@ def crossings(before, after, marks, tick, half):
     return log
 
 
-def measured_period(initial, marks, start, shot):
+def measured_period(initial, marks, start, shot, cuts=CUTS):
     # Run the port-only experiment separately to verify every contact operation.
     expected_state, old = M['period'](initial,marks,start,shot)
     state, issued = M['contact'](initial,marks,(B,A),(shot in ('left','both'),shot in ('right','both')),True)
@@ -90,7 +90,7 @@ def measured_period(initial, marks, start, shot):
     for tick in range(start+1,start+5):
         for half in ('I','Q'):
             after = REF['interact'](state,M['PULSE']['EPS']) if half == 'I' else REF['transport'](state,2)
-            changes = crossings(state,after,marks,tick,half)
+            changes = crossings(state,after,marks,tick,half,cuts)
             moves.extend(changes)
             net.update(e[3] for e in changes)
             state = after

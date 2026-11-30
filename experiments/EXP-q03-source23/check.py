@@ -102,9 +102,18 @@ def execute(initial, marks, arm):
     path=BIT['arc'](state,marks)
     q4_digest=M['digest'](state)
     state,got4=M['contact'](state,marks,(M['A'],M['B']),(True,True),False)
-    readings,emitted=[],[]
+    readings,emitted,cut_log=[],[],[]
     for start,cmd in ((4,'both'),(8,'left')):
-        out,full=BIT['FLUX']['measured_period'](state,marks,start,cmd)
+        flux=BIT['FLUX']
+        cuts=flux['CUTS']
+        try:
+            out,full=flux['measured_period'](state,marks,start,cmd,cuts)
+        except ValueError as err:
+            if str(err)!='Reference cut entered the measured interval':
+                raise
+            cuts=((6,Fraction(1,3)),(12,Fraction(1,3)))
+            out,full=flux['measured_period'](state,marks,start,cmd,cuts)
+        cut_log.append(dict(start=start,atoms=[i for i,_ in cuts],checks=full['checks']))
         replay,port=M['period'](state,marks,start,cmd)
         assert REF['equal'](out,replay) and full['checks']==11
         emitted.append(port['emitted'])
@@ -115,7 +124,7 @@ def execute(initial, marks, arm):
     assert emitted==[[1,1],[1,0]]
     return dict(edit=edit,initial_I=prepared_geometry,trace=trace,q3_word=word,q3_parents=parents,
                 q3_digest=q3_digest,i4=LOCAL['local_layout'](middle),q4_digest=q4_digest,
-                q4_path=path,q4_edges=len(path)-1,q4_absorptions=got4,emitted=emitted,reads=readings,
+                q4_path=path,q4_edges=len(path)-1,q4_absorptions=got4,emitted=emitted,reads=readings,flux_audit=cut_log,
                 final_digest=M['digest'](state))
 
 
