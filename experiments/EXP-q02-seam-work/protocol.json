@@ -1,0 +1,36 @@
+{
+  "id": "EXP-q02-seam-work",
+  "version": 1,
+  "package": "A",
+  "question_ids": [
+    "Q-02"
+  ],
+  "interfaces": [
+    "IF-Q02-Q10-TRANSPORT"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-R133-MARK",
+    "SRC-R133-PORT-ENERGY"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "code_paths": [
+    "experiments/EXP-q02-receiver-rewrite/model.py",
+    "experiments/EXP-q02-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "data_paths": [
+    "closure/inputs/q02_paired_orientation.json",
+    "experiments/EXP-q02-seam-work/PROTOCOL.md"
+  ],
+  "observable": "Полный баланс, отдельно считанные энергия накопителя и контакт, четыре порта и чистота кольца.",
+  "criterion": "Получить направление обмена на двух фазовых пробах и знаки на A/B при одном автономном гамильтониане. Зафиксировать любой исход совместного критерия.",
+  "argument": "Импульс регистра измеряется преобразованием Фурье, поле и локальный контакт — средними отдельных операторов. Два отключения и независимая пространственная квадратура.",
+  "limit": "Один шаг, движущийся регистр с линейным спектром на прямой, предписанные контакт и момент приготовления пакета.",
+  "next_test": "Проверить рабочий накопитель с ограниченной снизу энергией и динамически определяемой скоростью на тех же четырёх приготовлениях."
+}
