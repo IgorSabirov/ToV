@@ -1,0 +1,236 @@
+{
+  "producer": "Q-02",
+  "recipient": "Q10",
+  "interface": "IF-Q02-Q10-TRANSPORT",
+  "pre_names_and_labels": [
+    [
+      [
+        "v",
+        [
+          "atom",
+          1
+        ],
+        [
+          "l",
+          [
+            "l",
+            [
+              "atom",
+              2
+            ]
+          ]
+        ]
+      ],
+      2
+    ],
+    [
+      [
+        "v",
+        [
+          "r",
+          [
+            "l",
+            [
+              "atom",
+              2
+            ]
+          ]
+        ],
+        [
+          "l",
+          [
+            "r",
+            [
+              "atom",
+              2
+            ]
+          ]
+        ]
+      ],
+      12
+    ],
+    [
+      [
+        "v",
+        [
+          "r",
+          [
+            "r",
+            [
+              "atom",
+              2
+            ]
+          ]
+        ],
+        [
+          "atom",
+          0
+        ]
+      ],
+      1
+    ]
+  ],
+  "post_names_and_labels": [
+    [
+      [
+        "v",
+        [
+          "r",
+          [
+            "r",
+            [
+              "l",
+              [
+                "atom",
+                2
+              ]
+            ]
+          ]
+        ],
+        [
+          "l",
+          [
+            "l",
+            [
+              "r",
+              [
+                "atom",
+                2
+              ]
+            ]
+          ]
+        ]
+      ],
+      12
+    ],
+    [
+      [
+        "v",
+        [
+          "r",
+          [
+            "l",
+            [
+              "r",
+              [
+                "atom",
+                2
+              ]
+            ]
+          ]
+        ],
+        [
+          "v",
+          [
+            "r",
+            [
+              "r",
+              [
+                "atom",
+                2
+              ]
+            ]
+          ],
+          [
+            "atom",
+            0
+          ]
+        ]
+      ],
+      1
+    ],
+    [
+      [
+        "v",
+        [
+          "v",
+          [
+            "atom",
+            1
+          ],
+          [
+            "l",
+            [
+              "l",
+              [
+                "atom",
+                2
+              ]
+            ]
+          ]
+        ],
+        [
+          "l",
+          [
+            "r",
+            [
+              "l",
+              [
+                "atom",
+                2
+              ]
+            ]
+          ]
+        ]
+      ],
+      2
+    ]
+  ],
+  "post_role_order": [
+    "left daughter",
+    "right daughter",
+    "merger"
+  ],
+  "pre_port_order": [
+    "X:2",
+    "Y:12",
+    "Z:1"
+  ],
+  "delta_before_B_minus_A": [
+    0.0,
+    0.015034363212064583,
+    -0.015034363212064571
+  ],
+  "contrasts_B_minus_A": [
+    {
+      "s": 0.0,
+      "left": 0.007517181606032288,
+      "right": 0.007517181606032289,
+      "both_daughters": 0.015034363212064576,
+      "merged_old_Z": -0.015034363212064571,
+      "merged_old_X": 6.938893903907228e-18,
+      "all_ports": 1.214306433183765e-17
+    },
+    {
+      "s": 0.5,
+      "left": 0.013948883313736124,
+      "right": 0.011214294310315228,
+      "both_daughters": 0.025163177624051354,
+      "merged_old_Z": -0.024868133240874845,
+      "merged_old_X": 0.011017326862713357,
+      "all_ports": 0.011312371245889866
+    },
+    {
+      "s": 1.0,
+      "left": 0.007049416334082359,
+      "right": 0.003087211374431716,
+      "both_daughters": 0.010136627708514076,
+      "merged_old_Z": -0.01681858224140779,
+      "merged_old_X": 0.013220027634888557,
+      "all_ports": 0.0065380731019948415
+    }
+  ],
+  "switch_work": {
+    "A": -1.0356968443713943,
+    "B": -0.8775303942942694
+  },
+  "energy_closed_at_switch": {
+    "A": false,
+    "B": false
+  },
+  "energy_closed_for_all_states": false,
+  "operator_defect_norm": 3.515255753990065,
+  "work_source": null,
+  "physical_clock": null,
+  "scope": "One specified 12-to-16 isometry, one actual named F, rebuilt unit-weight covariant graph Laplacian, hbar=1."
+}
