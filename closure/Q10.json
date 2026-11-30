@@ -34,7 +34,8 @@
       "marked_circle_gap_ratio",
       "marked_circle_paired_distance",
       "marked_circle_two_point",
-      "marked_circle_split_conductance"
+      "marked_circle_split_conductance",
+      "marked_circle_split_pulse"
     ]
   },
   "residuals": [

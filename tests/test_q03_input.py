@@ -66,3 +66,18 @@ class Q03Input(unittest.TestCase):
         self.assertEqual(source, manifest['diagnostics']['details'])
         self.assertEqual(packet['witness'], [r for r in source['rows'] if r['N0'] == 24])
         self.assertEqual([p['placement'] for p in packet['witness']], ['reference', 'holdout'])
+
+    def test_pulse_handoff_contains_both_placements_and_direction_controls(self):
+        key = 'marked_circle_split_pulse'
+        packet = read(f'closure/inputs/{key}.json')
+        self.assertIn(key, read('closure/Q10.json')['outputs']['Q-03'])
+        source = read(packet['source_stdout'])
+        self.assertEqual(read(packet['source_manifest'])['status'], 'passed')
+        self.assertEqual(packet['witness'], source['rows'])
+        self.assertEqual([r['placement'] for r in source['rows']], ['reference', 'holdout'])
+        for r in source['rows']:
+            self.assertEqual(len(r['delayed']), 8)
+            for shot in r['delayed']:
+                t2, t4 = shot['detected_at_2F_4F']
+                self.assertEqual(t2, shot['launched_toward'] and shot['path'] == 'intact')
+                self.assertEqual(t4, shot['launched_toward'] and shot['path'] == 'split')
