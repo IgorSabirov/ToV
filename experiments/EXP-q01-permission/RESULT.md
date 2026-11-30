@@ -40,4 +40,6 @@
 
 [Исполнение контакта](permission.py) · [Независимые сверки и отказы](audit.py)
 
-Воспроизведение из корня репозитория: `python tools/reproduce.py EXP-q01-permission --profile deep`.
+Команда воспроизведения из корня репозитория — `python tools/reproduce.py EXP-q01-permission --profile deep`.
+
+Оба профиля воспроизведены на чистом коммите `63390cdab80cea5798731a7cb9ec5408a4f7f58d`. [Fast](../../results/RUN-20261130-bbd990ccb607/manifest.json) · [Deep](../../results/RUN-20261130-aa25279b6c56/manifest.json) · [Журнал швов и контролей](../../results/RUN-20261130-aa25279b6c56/stdout.txt).
