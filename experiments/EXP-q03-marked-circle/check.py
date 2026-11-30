@@ -1,5 +1,6 @@
 """Spectral gaps of one marked antiperiodic ring, at fixed circumference."""
 import argparse
+import cmath
 import json
 import math
 from pathlib import Path
@@ -54,6 +55,26 @@ def gap_ratio(active, nodes):
     return (active[1] - active[0]) / (nodes[1] - nodes[0])
 
 
+
+def active_coefficient(energy, u, g, h):
+    # Differentiate 1-a(E)G(E) and perturb its simple root to first order in N^-2.
+    k = cmath.sqrt(energy)
+    tan = cmath.tan(k/2)
+    sec_sq = 1 / cmath.cos(k/2)**2
+    green = tan / (2*k)
+    green_prime = sec_sq / (8*k**2) - tan / (4*k**3)
+    green_correction = energy * (green/8 + sec_sq/96)
+    a = g - h*h/(energy+u)
+    a_prime = h*h/(energy+u)**2
+    return (a * green_correction / (-a_prime*green - a*green_prime)).real
+
+
+def ratio_coefficient(active, nodes, u, g, h):
+    lower, upper = [active_coefficient(e, u, g, h) for e in active[:2]]
+    denominator_correction = -(nodes[1]**2 - nodes[0]**2)/12
+    return (upper-lower-gap_ratio(active, nodes)*denominator_correction)/(nodes[1]-nodes[0])
+
+
 def evaluate(config, profile):
     sizes = config['regular_sizes'][profile]
     holdouts = config['independent_sizes'][profile]
@@ -63,13 +84,16 @@ def evaluate(config, profile):
     for g in config['g_values']:
         active, nodes = continuum(u, g, h)
         limit = gap_ratio(active, nodes)
+        coefficient = ratio_coefficient(active, nodes, u, g, h)
         rows, ratios, raw_errors, corr_errors = [], {}, [], []
         for n in sorted(sizes + holdouts):
             levels, dark, residual = finite(n, u, g, h)
             ratio = gap_ratio(levels, dark)
             ratios[n] = ratio
             row = dict(N=n, active=levels, nodal=dark, nodal_max_residual=residual,
-                       ratio=ratio, ratio_minus_limit=ratio-limit)
+                       ratio=ratio, ratio_minus_limit=ratio-limit,
+                       scaled_error=n**2*(ratio-limit),
+                       coefficient_residual=n**2*(ratio-limit)-coefficient)
             if g == config['reference_g'] and n in holdouts:
                 predicted = [a + b/n**2 + c/n**4 for a, b, c in config['reference_e_A_B']]
                 row['active_minus_prediction'] = [v-w for v, w in zip(levels, predicted)]
@@ -84,15 +108,15 @@ def evaluate(config, profile):
         checks[f'{label} nodal levels'] = max(r['nodal_max_residual'] for r in rows) < 2e-8
         checks[f'{label} gap ratio convergence'] = 3.8 < raw_factor < 4.2
         checks[f'{label} Richardson convergence'] = 14 < rich_factor < 18
-        checks[f'{label} independent sizes'] = all(
-            abs(ratios[k]-limit) < 0.5/k**2 for k in holdouts)
+        checks[f'{label} predicted error coefficient on new sizes'] = all(
+            abs(row['coefficient_residual']) < 0.01 for row in rows if row['N'] in holdouts)
         if g == config['reference_g']:
             checks['archived continuum levels'] = all(
                 abs(v-ref[0]) < 2e-11 for v, ref in zip(active, config['reference_e_A_B']))
             checks['archived correction predicts independent matrices'] = all(
                 err < 0.002*uncorrected for err, uncorrected in zip(corr_errors, raw_errors))
         preparations.append(dict(g=g, continuum_active=active, continuum_nodal=nodes,
-                                 continuum_ratio=limit, matrices=rows, richardson=rich,
+                                 continuum_ratio=limit, predicted_coefficient=coefficient, matrices=rows, richardson=rich,
                                  raw_error_factor=raw_factor, richardson_error_factor=rich_factor))
     ref, changed = preparations
     difference = changed['continuum_ratio'] - ref['continuum_ratio']
