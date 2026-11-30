@@ -1,0 +1,202 @@
+{
+  "run_id": "RUN-20261130-4133c83b3046",
+  "experiment_id": "EXP-x27-d-buffer",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "b7e88f39cf1b58c629517b1e337b3391fbe3acdd",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-x27-d-buffer/protocol.json",
+        "sha256": "2e43b266ea739d46c29b9880ca325563fb16e84ea3192f5bc09e7f5e6030a786"
+      },
+      {
+        "path": "experiments/EXP-x27-d-buffer/check.py",
+        "sha256": "e55a167be6b55215cc1b5acce84f115a3d388783308bde9892ff324b3afd0862"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-x27-d-buffer/worker.py",
+        "sha256": "d23b37d7ae28799566672ce75decf95627f7d03d6284fd399c5bdef2e2d330bf"
+      },
+      {
+        "path": "experiments/EXP-x27-d-buffer/verify.py",
+        "sha256": "6158fbc56a73b80e3e388e62c2632797cc1a4b28c39feab81e3a65c3fb69ca75"
+      },
+      {
+        "path": "experiments/EXP-x27-writer-swap/swap.py",
+        "sha256": "70ba7fe5d8de326635eccbbf2bd10103df2329b17c29764ef3c3ce270248d84f"
+      },
+      {
+        "path": "experiments/EXP-x27-once-boundary/permit.py",
+        "sha256": "03550bf648d98dae3c67a1e6caadc9dfed34c4ae6447bfb10c5ade2c9232bd44"
+      },
+      {
+        "path": "experiments/EXP-x27-combined-kernel/bench.py",
+        "sha256": "55bf9c236befb82803825524ea4d30c3a8a62767019d703f0380f686155e2525"
+      },
+      {
+        "path": "experiments/EXP-x27-repair-or-rebuild/recovery.py",
+        "sha256": "69924849ed4819cfbb6fcb2fa1afd503d19662057877051f43e0ae740cc4c88f"
+      },
+      {
+        "path": "experiments/EXP-x27-successor-readiness/model.py",
+        "sha256": "7008cebbbff051e5a7303dea301117008a87da33fcbb1bc9f28967a50751d73a"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "2e43b266ea739d46c29b9880ca325563fb16e84ea3192f5bc09e7f5e6030a786",
+    "config_path": "experiments/EXP-x27-d-buffer/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-x27-d-buffer/PREREG.md",
+        "sha256": "b2ea517f579f6f2718817ea0bba1e32478221fb7932606af20e9dd3bddd0e7e1"
+      },
+      {
+        "path": "experiments/EXP-x27-d-buffer/FORECAST.json",
+        "sha256": "cf747aef321c5b491c996c6ca7cecfa289237d1295f235656344a705d1fe3c62"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 experiments/EXP-x27-d-buffer/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T18:09:07.530741+00:00",
+    "finished_at_utc": "2026-11-30T18:09:43.201003+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "artifact": {
+        "bytes": 8928,
+        "name": "evidence.jsonl.xz",
+        "sha256": "df66caece7e302751720c87a658097a87456378975f266170a2d28fe1a6f3209"
+      },
+      "assertions": {
+        "blinded_inputs_equal": true,
+        "coverage": true,
+        "exact_bytes": true,
+        "fresh_native_action": true,
+        "named_parent": true,
+        "resource_ledger": true
+      },
+      "counts": {
+        "late/4/own/1/EMPTY": 128,
+        "late/4/own/2/EMPTY": 128,
+        "late/4/own/5/EMPTY": 128,
+        "late/4/own/6/EMPTY": 128,
+        "late/5/cross/1/ISSUE_FAILED": 128,
+        "late/5/cross/2/RESOURCE_EXHAUSTED": 128,
+        "late/5/cross/5/RESOURCE_EXHAUSTED": 128,
+        "late/5/cross/6/SUCCESS": 128,
+        "late/5/empty/1/EMPTY": 128,
+        "late/5/empty/2/EMPTY": 128,
+        "late/5/empty/5/EMPTY": 128,
+        "late/5/empty/6/EMPTY": 128,
+        "late/5/own/1/ISSUE_FAILED": 128,
+        "late/5/own/2/RESOURCE_EXHAUSTED": 128,
+        "late/5/own/5/RESOURCE_EXHAUSTED": 128,
+        "late/5/own/6/SUCCESS": 128,
+        "prepaid/4/own/1/EMPTY": 128,
+        "prepaid/4/own/2/EMPTY": 128,
+        "prepaid/4/own/5/EMPTY": 128,
+        "prepaid/4/own/6/EMPTY": 128,
+        "prepaid/5/cross/1/ISSUE_FAILED": 128,
+        "prepaid/5/cross/2/RESOURCE_EXHAUSTED": 128,
+        "prepaid/5/cross/5/RESOURCE_EXHAUSTED": 128,
+        "prepaid/5/cross/6/SUCCESS": 128,
+        "prepaid/5/empty/1/EMPTY": 128,
+        "prepaid/5/empty/2/EMPTY": 128,
+        "prepaid/5/empty/5/EMPTY": 128,
+        "prepaid/5/empty/6/EMPTY": 128,
+        "prepaid/5/own/1/ISSUE_FAILED": 128,
+        "prepaid/5/own/2/RESOURCE_EXHAUSTED": 128,
+        "prepaid/5/own/5/RESOURCE_EXHAUSTED": 128,
+        "prepaid/5/own/6/SUCCESS": 128
+      },
+      "producers": 128,
+      "public_input_groups": 32,
+      "receivers": 256,
+      "trajectories": 4096
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "918a3d981a83d95bf5847338f62264f325c780455870d3a042dfa1e14ab40841"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence.jsonl.xz",
+      "sha256": "df66caece7e302751720c87a658097a87456378975f266170a2d28fe1a6f3209"
+    },
+    {
+      "path": "repeat.json",
+      "sha256": "1d49e3cd96fb077ec46a13a33dbbfb5c5161cb38b14f3b872188acbd993e4813"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "При 5F на стороне исходного W и +6F у сменного процесса получены своё точное слово в 256/256, слово и родитель партнёра в 256/256, отказ пустой ячейки в 256/256. При 4F поздняя оплата не сохранила объект, предоплата исчерпала рабочий бюджет до первого действия. Проверены 4096 проб.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Файл является предоставленным носителем стенда. Стоимости в F задаются моделью. Производство ячейки, аппаратная энергонезависимость и стоимость операции файловой системы не измеряются."
+    ],
+    "next_test": "Проверить однократную выдачу при остановке между записью D.once и пометкой об использовании носителя."
+  },
+  "resource_plan": {
+    "platform": "same local AI CPU, Linux",
+    "extra_charge": 0,
+    "parallel_workers": 1,
+    "preregistration": "712be1a243d10687f448223e58872d0805201c52",
+    "calibration": {
+      "seconds": [
+        4.67,
+        4.315
+      ],
+      "producers": 16,
+      "receivers": 32,
+      "trajectories": 128,
+      "matching_stdout_and_archive": true
+    },
+    "deep": {
+      "producers": 128,
+      "receivers": 256,
+      "trajectories": 4096,
+      "point_seconds": 38,
+      "range_seconds": [
+        20,
+        80
+      ]
+    },
+    "method": "Один полный прогон запускает в 8 раз больше дочерних процессов. У каждого получателя в 4 раза больше локальных проб. Основной вклад калибровки — запуск новых интерпретаторов. Интервал включает запись и проверку журнала, исключает публикацию и CI."
+  },
+  "resource_actual": {
+    "wall_seconds": 35.670262,
+    "repeat_seconds": 35.113413,
+    "external_charge": 0,
+    "repeat_run_id": "RUN-20261130-53a36a912a6d",
+    "stdout_and_certificate_byte_identical": true
+  }
+}
