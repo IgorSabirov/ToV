@@ -13,7 +13,8 @@
     "Q-04": [
       "background_register",
       "sol_coherence_control",
-      "named_cut_momentum"
+      "named_cut_momentum",
+      "receiver_displacement"
     ],
     "Q-07": [
       "metric_b",
@@ -30,7 +31,8 @@
       "background_register",
       "bounded_null_interval",
       "sol_coherence_control",
-      "named_cut_momentum"
+      "named_cut_momentum",
+      "receiver_displacement"
     ],
     "Q-07": [
       "orbit_spectrum",
@@ -90,6 +92,14 @@
       "run": "RUN-20261130-121e3f1a1382",
       "fields": [
         "named_cut_momentum"
+      ]
+    },
+    {
+      "producer": "Q-04",
+      "interface": "IF-Q04-Q10-MomentumCut",
+      "run": "RUN-20261130-e490ea26a74e",
+      "fields": [
+        "receiver_displacement"
       ]
     }
   ]

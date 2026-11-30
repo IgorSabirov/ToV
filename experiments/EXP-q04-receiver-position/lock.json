@@ -1,0 +1,18 @@
+{
+  "rest_energy_over_h": 8,
+  "c": 1,
+  "detector_origin": 0,
+  "station_positions": [-4, 4],
+  "strobe_lab_times": [2, 7],
+  "ticks_per_time_unit": 1024,
+  "rounding": "nearest tick",
+  "length_unit": "c times one model lab time unit",
+  "preparations": {"A": 0, "B": 2, "C": -2},
+  "predicted_dx": {
+    "b2": {"A": "-5/9", "B": "0", "C": "-5/9"},
+    "off": {"A": "0", "B": "0", "C": "0"},
+    "a2": {"A": "5/9", "B": "5/9", "C": "5/9"}
+  },
+  "max_abs_displacement_error": "1/1024",
+  "max_abs_lab_interval_error": "1/1024"
+}

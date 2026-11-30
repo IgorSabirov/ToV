@@ -1,0 +1,17 @@
+{
+  "id":"EXP-q04-receiver-position",
+  "version":1,
+  "question_ids":["Q-04"],
+  "package":"B",
+  "interfaces":["IF-Q04-Q10-MomentumCut"],
+  "sources":["SRC-R130","SRC-ADD-HX"],
+  "entry":"check.py",
+  "profiles":["fast","deep"],
+  "code_paths":["experiments/EXP-q04-receiver-position/capture.py","experiments/EXP-q04-receiver-position/read_positions.py","experiments/EXP-contact-recoil/model.py","experiments/EXP-add-contact-law/check.py","experiments/EXP-add-port-energy/check.py","experiments/EXP-r130-crosscheck/r130_reference.py","requirements-ci.txt"],
+  "data_paths":["experiments/EXP-q04-receiver-position/lock.json","experiments/EXP-q04-receiver-position/DESIGN.md","results/RUN-20261130-121e3f1a1382/stdout.txt"],
+  "observable":"Две координаты поглотителя, восстановленные по отсчётам двух станций в общей лабораторной системе, и смещение между стробами.",
+  "criterion":"На стробах 2 и 7 поглощение b₂ даёт смещения в пределах одного такта от −5/9,0,−5/9 в A,B,C. При выключенном канале все три смещения нулевые, на a₂ все три имеют положительный знак. Проверяются баланс энергии-импульса и состав входа считывателя.",
+  "argument":"Реконструкция по разностям встречных времён прихода. Станции наблюдают световые метки свободного поглотителя. Его состояние после приёма вычислено в мгновенном репере.",
+  "limit":"Плоская внешняя метрическая лаборатория, модельное поглощение, идеальные синхронизированные часы с округлением и пренебрежимо слабые отметки. Физическое давление кольца и его собственные длины и времена открыты.",
+  "next_test":"Получить собственный интервал и площадь материального датчика на отмеченном разрезе, затем сопоставить нормированный импульс с кандидатным напряжением."
+}
