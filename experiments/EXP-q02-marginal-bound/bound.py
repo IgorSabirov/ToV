@@ -22,13 +22,15 @@ from schedule import Hamiltonians, gates
 RATES={"fast":256,"deep":384}
 
 
-def candidate(c,rate,values):
+def candidate(c,rate,values,coarse_padding):
     # Optimization proposes an exit potential on a much smaller problem.
     # Every fine-cell constraint is reconstructed and verified independently.
     stride=8
     use=values[::stride]
     masses=np.diff(np.vstack([np.zeros(2),use,np.ones(2)]),axis=0)
-    allow,cost=boxes(c[::stride,::stride],rate//stride)
+    # A trial potential can be obtained using either padding. Its fine-grid
+    # feasibility is established afterwards, with the actual full error budget.
+    allow,cost=boxes(c[::stride,::stride],rate//stride if coarse_padding else rate)
     i,j=np.where(allow)
     n=len(cost)
     idx=np.arange(len(i))
@@ -49,7 +51,9 @@ def run(profile):
     cost=corners(rate)
     allowed,cell_cost=boxes(cost,rate)
     alpha_only=dual(allowed,cell_cost,np.zeros(len(cell_cost),dtype=np.int64),lower,upper)
-    joint=dual(allowed,cell_cost,candidate(cost,rate,values),lower,upper)
+    trial_duals=[dual(allowed,cell_cost,candidate(cost,rate,values,use_coarse),lower,upper)
+                 for use_coarse in (True,False)]
+    joint=min(trial_duals+[alpha_only],key=lambda d:d["upper_numerator"])
     # Witness for the relaxed time-cell probability constraints.
     witness=np.maximum.accumulate(np.rint(values*SCALE).astype(np.int64),axis=0)
     witness[:,0]=np.maximum(witness[:,0],witness[:,1])
@@ -86,7 +90,8 @@ def run(profile):
                 regular_cell_interpolation=244/(8*rate**2),early_entrance_upper_mass=float(upper[0,0]/SCALE),
                 scope="One common one-entry/one-exit causal probability measure, fixed ring operators and A/B, t=2. No rank pairing required.")
     return dict(assertions=checks,dependencies=dict(numpy=np.__version__,scipy=scipy.__version__),
-                free_fft_max_diff=fft_error,independent_corner_max_diff=corner_error,certificate=cert,
+                free_fft_max_diff=fft_error,independent_corner_max_diff=corner_error,
+                trial_upper_numerators=[d["upper_numerator"] for d in trial_duals],certificate=cert,
                 outputs={"q02_marginal_bound":packet} if all(checks.values()) else {})
 
 
