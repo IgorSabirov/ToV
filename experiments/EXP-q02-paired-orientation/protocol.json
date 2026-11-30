@@ -1,0 +1,12 @@
+{
+  "id": "EXP-q02-paired-orientation", "version": 1, "package": "A", "question_ids": ["Q-02"],
+  "interfaces": ["IF-Q02-Q10-TRANSPORT"], "sources": ["SRC-R133-MARK", "SRC-R133-SPINOR"],
+  "entry": "check.py", "profiles": ["fast","deep"],
+  "code_paths": ["experiments/EXP-q02-frame-transport/check.py", "experiments/EXP-r133-marked-spinor/check.py", "experiments/EXP-r130-crosscheck/r130_reference.py"],
+  "data_paths": ["closure/inputs/q02_frame_transport.json", "experiments/EXP-r133-marked-spinor/PROTOCOL.md"],
+  "observable": "Именованные связи и спинор после одного F, проектор, голономия и вероятность потери исходного луча при обходе.",
+  "criterion": "В обеих историях и обоих реперах совпадают конец и три прежние скалярные наблюдаемые. Для приготовлений A и B заранее рассчитаны χ=288/625 и 5177376/9765625; сверяются две формулы.",
+  "argument": "Первый вход e1, второй (x†)²e1. Проверяются сопряжения полных H и P и совпадение прежнего паспорта A.",
+  "limit": "Один конечный граф с заданными связями и спиновым законом R133; внутренние матрицы и их модельное чтение.",
+  "next_test": "Передать восемь именованных выходов в независимый расчёт отклика площади."
+}
