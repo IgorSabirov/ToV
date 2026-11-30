@@ -341,6 +341,90 @@
     ]
   },
   {
+    "source": "SRC-R133-MARK",
+    "targets": [
+      "Q-02"
+    ],
+    "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
+    "state": "PARTIAL",
+    "duplicates": [],
+    "coverage": [
+      {
+        "lines": [
+          1,
+          2
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          3,
+          5
+        ],
+        "targets": [
+          "Q-02"
+        ]
+      },
+      {
+        "lines": [
+          6,
+          33
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          34,
+          34
+        ],
+        "targets": [
+          "Q-02"
+        ]
+      },
+      {
+        "lines": [
+          35,
+          166
+        ],
+        "targets": []
+      }
+    ]
+  },
+  {
+    "source": "SRC-R133-SPINOR",
+    "targets": [
+      "Q-02"
+    ],
+    "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
+    "state": "PARTIAL",
+    "duplicates": [],
+    "coverage": [
+      {
+        "lines": [
+          1,
+          145
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          146,
+          146
+        ],
+        "targets": [
+          "Q-02"
+        ]
+      },
+      {
+        "lines": [
+          147,
+          334
+        ],
+        "targets": []
+      }
+    ]
+  },
+  {
     "source": "SRC-CCC-FLRW",
     "targets": [
       "IF-C7-C8-FLRW",

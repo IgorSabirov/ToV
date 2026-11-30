@@ -1,0 +1,28 @@
+{
+  "id": "SRC-R133-MARK",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "27b931c71c9c17c3fc3657c5ac868d431ad883a4",
+  "path": "analysis/R133_LOOP_CONNES_20261120/REPORT.md",
+  "pr": 235,
+  "sha256": "bb6371b4faa36bdfe3c8a784369f4f9e0b9d0001b28fe7944dc16a2d2741abd5",
+  "line_count": 166,
+  "excerpts": [
+    {
+      "lines": [
+        3,
+        5
+      ],
+      "file": "provenance/SRC-R133-MARK/3-5.txt",
+      "sha256": "0a97833c1655e84b900b431ea72c63113cf63407f91b9ffa10635f4d7a150c44"
+    },
+    {
+      "lines": [
+        34,
+        34
+      ],
+      "file": "provenance/SRC-R133-MARK/34-34.txt",
+      "sha256": "acff12f4f1c05893d0d9087c09d435d7e9bbe0286ee554904079df9c6a129a55"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}
