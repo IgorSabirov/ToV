@@ -1,0 +1,17 @@
+{
+  "max_ring": 16,
+  "quadruples": 6188,
+  "inertia_positive_negative_zero": {
+    "(1, 0, 2)": 2702,
+    "(2, 1, 0)": 3486
+  },
+  "assertions": {
+    "all_unordered_quadruples": true,
+    "no_positive_definite_cycle_tetrahedron": true,
+    "exact_matches_eigensolver": true,
+    "regular_unit_tetrahedron_positive": true
+  },
+  "dependencies": {
+    "numpy": "2.3.5"
+  }
+}

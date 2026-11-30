@@ -1,0 +1,156 @@
+{
+  "run_id": "RUN-20261130-f47ad5c3d0d9",
+  "experiment_id": "EXP-x27-second-generation-output",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "4a0f4529f4507187b8ba5a5f172fd39a75eceb15",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-x27-second-generation-output/protocol.json",
+        "sha256": "aee55518ff6139015e89ee28627bb42ac93987c3dcd7d5b625a95400cdca5669"
+      },
+      {
+        "path": "experiments/EXP-x27-second-generation-output/run_generation.py",
+        "sha256": "5b22f22344cfda0dadfaf31ed418c115973bcad6e8108710ccfe32b2cdfe16b1"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-x27-second-generation-output/generation_device.py",
+        "sha256": "e2c23a9bbc84feaf64ced1ba03bdf6dfe5acc1695f59710f8d9b266f60e7c0ac"
+      },
+      {
+        "path": "experiments/EXP-x27-second-generation-output/verify_generation.py",
+        "sha256": "c4dec40f61108838e8fd7a33f2438dea23d640bbb5bbd7f714df9d63529578b6"
+      },
+      {
+        "path": "experiments/EXP-x27-addressed-output/run_address.py",
+        "sha256": "a25eb4c6042f0dca298cf286555e2ff90609b06d7516375a869ea33f2f061a6f"
+      },
+      {
+        "path": "experiments/EXP-x27-addressed-output/instruments.py",
+        "sha256": "afe8df9a8d1c4501a02c5ba38436a8ad1245827f63b2600bc20e9dbfe2b1cad9"
+      },
+      {
+        "path": "experiments/EXP-x27-addressed-output/verify_address.py",
+        "sha256": "073a6f9c14a96956be80f72b5eca7feaba3914025c7900794a2a34fa2c523d58"
+      },
+      {
+        "path": "experiments/EXP-x27-external-pulse/devices.py",
+        "sha256": "2028aa636be00e2d7ef78d8f7ad85ab2b09bcefa661a3e009ce2683a32379a0c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "aee55518ff6139015e89ee28627bb42ac93987c3dcd7d5b625a95400cdca5669",
+    "config_path": "experiments/EXP-x27-second-generation-output/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-x27-second-generation-output/PREREG.md",
+        "sha256": "ab7482dfd772bfbb42f1cb7caddc238fe48f2337b4dadb4a1f1636c9d29f7a3c"
+      },
+      {
+        "path": "results/RUN-20261130-f4f68ca2bd42/evidence.jsonl.xz",
+        "sha256": "38748e1f8bd3a484446c819c3b9c9779e25d6cb8395ea78c419aa4561b08b27f"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/usr/bin/python3 experiments/EXP-x27-second-generation-output/run_generation.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T19:37:07.058079+00:00",
+    "finished_at_utc": "2026-11-30T19:38:33.041507+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "after_first_success": {
+        "A": 64,
+        "B": 64
+      },
+      "assertions": {
+        "durable_inputs": true,
+        "fuel_and_ids": true,
+        "full_matrix": true,
+        "independent_pulses": true,
+        "per_generation_once": true
+      },
+      "evidence_sha256": "5d9c6438a798b09f1d8a3b2548b7b6adcc71682c50ceade34c5892b6d6def4c9",
+      "histories": 832,
+      "outcomes": {
+        "sticky/main/both": {
+          "12": 64,
+          "21": 64
+        },
+        "sticky/main/first": {
+          "02": 32,
+          "11": 64,
+          "20": 32
+        },
+        "sticky/main/none": {
+          "01": 64,
+          "10": 64
+        },
+        "sticky/main/second": {
+          "02": 32,
+          "11": 64,
+          "20": 32
+        },
+        "toggle/both/marked": {
+          "11": 64
+        },
+        "toggle/both/uncut": {
+          "11": 64
+        },
+        "toggle/main/marked": {
+          "11": 128
+        },
+        "toggle/zero/marked": {
+          "11": 64
+        }
+      },
+      "preparations": 64,
+      "sigkills": 768
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "d392e9ef0b68117c66657c3a1449c3113e34f682202c0631fecdb772b941e340"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence.jsonl.xz",
+      "sha256": "5d9c6438a798b09f1d8a3b2548b7b6adcc71682c50ceade34c5892b6d6def4c9"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Обе серии по 64/64 основных остановок с (1,1), верными ID и 2F при переключении, ожидаемые столкновения при сохранении единицы; 832 истории и 768 SIGKILL на полный запуск.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Два последовательно завершённых поколения, постоянная карта, две выделенные линии и один отказ исполнителя после подтверждения. Физический носитель и перекрытие поколений открыты."
+    ],
+    "next_test": "Испытать запаздывающий импульс прежней заявки при повторном использовании линий."
+  }
+}

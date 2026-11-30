@@ -1,0 +1,40 @@
+{
+  "histories": 832,
+  "modelStops": 768,
+  "byStop": {
+    "A": 64,
+    "B": 64
+  },
+  "byRule": {
+    "sticky/main/none": {
+      "10": 64,
+      "01": 64
+    },
+    "sticky/main/first": {
+      "11": 64,
+      "20": 32,
+      "02": 32
+    },
+    "sticky/main/second": {
+      "11": 64,
+      "20": 32,
+      "02": 32
+    },
+    "sticky/main/both": {
+      "12": 64,
+      "21": 64
+    },
+    "toggle/main/marked": {
+      "11": 128
+    },
+    "toggle/zero/marked": {
+      "11": 64
+    },
+    "toggle/both/marked": {
+      "11": 64
+    },
+    "toggle/both/uncut": {
+      "11": 64
+    }
+  }
+}
