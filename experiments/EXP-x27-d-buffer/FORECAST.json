@@ -1,0 +1,27 @@
+{
+  "platform": "same local AI CPU, Linux",
+  "extra_charge": 0,
+  "parallel_workers": 1,
+  "preregistration": "712be1a243d10687f448223e58872d0805201c52",
+  "calibration": {
+    "seconds": [
+      4.67,
+      4.315
+    ],
+    "producers": 16,
+    "receivers": 32,
+    "trajectories": 128,
+    "matching_stdout_and_archive": true
+  },
+  "deep": {
+    "producers": 128,
+    "receivers": 256,
+    "trajectories": 4096,
+    "point_seconds": 38,
+    "range_seconds": [
+      20,
+      80
+    ]
+  },
+  "method": "Один полный прогон запускает в 8 раз больше дочерних процессов. У каждого получателя в 4 раза больше локальных проб. Основной вклад калибровки — запуск новых интерпретаторов. Интервал включает запись и проверку журнала, исключает публикацию и CI."
+}
