@@ -1,0 +1,20 @@
+{
+  "id": "SRC-PAIRED-BBN",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "9f57d11a156bdccf9baeebb288989b3c75938ae1",
+  "path": "analysis/PRIMAT_LINX_BBN_BRIDGE_20261117/PAIRED_RUN_20261120.md",
+  "pr": null,
+  "sha256": "ffb849b71ac6ced944397d8f2b6dc37efcb6d44fdac32966149374c95e26ccb2",
+  "line_count": 65,
+  "excerpts": [
+    {
+      "lines": [
+        1,
+        14
+      ],
+      "file": "provenance/SRC-PAIRED-BBN/1-14.txt",
+      "sha256": "14322f6b422e66e85de91bba0c19dad267ecb1e360fe286d6d018433a625f379"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}
