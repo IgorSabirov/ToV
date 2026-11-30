@@ -1,0 +1,337 @@
+{
+  "assertions": {
+    "exact_small_domain": true,
+    "exact_full_contact_domain": true,
+    "same_named_matter": true,
+    "null_transfer": true,
+    "spacelike_increment": true,
+    "mixed_preparations": true,
+    "pressure_under_particle_dictionary": true,
+    "same_visible_probe": true,
+    "feedback_without_reset": true,
+    "disjoint_blocks": true,
+    "rename_and_rotation": true,
+    "alternative_injection": true
+  },
+  "counts": {
+    "small_words": 65224,
+    "small_failures": 0,
+    "decorated": 6400,
+    "changed": 324,
+    "decorated_failures": 0
+  },
+  "reference_witnesses": {
+    "3,3": {
+      "after": {
+        "word": [
+          1,
+          5,
+          7,
+          3
+        ],
+        "carriers_in_ring_order": [
+          [
+            4,
+            -1
+          ],
+          [
+            4,
+            -1
+          ]
+        ],
+        "total": [
+          10,
+          0
+        ],
+        "kinetic_Txx": "5/2"
+      },
+      "transfer": [
+        2,
+        -2
+      ],
+      "transfer_norm": 0
+    },
+    "3,5": {
+      "after": {
+        "word": [
+          1,
+          5,
+          3,
+          11
+        ],
+        "carriers_in_ring_order": [
+          [
+            4,
+            -1
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "total": [
+          10,
+          2
+        ],
+        "kinetic_Txx": "9/2"
+      },
+      "transfer": [
+        2,
+        2
+      ],
+      "transfer_norm": 0
+    },
+    "5,3": {
+      "after": {
+        "word": [
+          1,
+          1,
+          15,
+          3
+        ],
+        "carriers_in_ring_order": [
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            -1
+          ]
+        ],
+        "total": [
+          10,
+          2
+        ],
+        "kinetic_Txx": "9/2"
+      },
+      "transfer": [
+        2,
+        2
+      ],
+      "transfer_norm": 0
+    },
+    "5,5": {
+      "after": {
+        "word": [
+          1,
+          1,
+          11,
+          11
+        ],
+        "carriers_in_ring_order": [
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "total": [
+          10,
+          4
+        ],
+        "kinetic_Txx": "13/2"
+      },
+      "transfer": [
+        2,
+        6
+      ],
+      "transfer_norm": -32
+    }
+  },
+  "two_closed_orbits": [
+    [
+      {
+        "word": [
+          1,
+          1,
+          13,
+          2,
+          13,
+          2
+        ],
+        "carriers_in_ring_order": [
+          [
+            3,
+            -2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "total": [
+          10,
+          0
+        ],
+        "kinetic_Txx": "20/3"
+      },
+      {
+        "word": [
+          1,
+          5,
+          7,
+          3
+        ],
+        "carriers_in_ring_order": [
+          [
+            4,
+            -3
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "total": [
+          10,
+          0
+        ],
+        "kinetic_Txx": "9/2"
+      },
+      {
+        "word": [
+          5,
+          5,
+          8,
+          7,
+          0,
+          3
+        ],
+        "carriers_in_ring_order": [
+          [
+            3,
+            -2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "total": [
+          10,
+          0
+        ],
+        "kinetic_Txx": "16/3"
+      }
+    ],
+    [
+      {
+        "word": [
+          1,
+          1,
+          13,
+          2,
+          13,
+          2
+        ],
+        "carriers_in_ring_order": [
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            -2
+          ]
+        ],
+        "total": [
+          10,
+          0
+        ],
+        "kinetic_Txx": "20/3"
+      },
+      {
+        "word": [
+          1,
+          5,
+          7,
+          3
+        ],
+        "carriers_in_ring_order": [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            -3
+          ]
+        ],
+        "total": [
+          10,
+          0
+        ],
+        "kinetic_Txx": "9/2"
+      },
+      {
+        "word": [
+          5,
+          5,
+          3,
+          3
+        ],
+        "carriers_in_ring_order": [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            -3
+          ]
+        ],
+        "total": [
+          10,
+          0
+        ],
+        "kinetic_Txx": "9/2"
+      }
+    ]
+  ],
+  "independent_blocks": {
+    "word": [
+      0,
+      1,
+      5,
+      6,
+      1,
+      1,
+      1,
+      0,
+      1,
+      11,
+      1,
+      1,
+      1
+    ],
+    "carriers_in_ring_order": [
+      [
+        7,
+        6
+      ],
+      [
+        8,
+        -3
+      ]
+    ],
+    "total": [
+      18,
+      4
+    ],
+    "kinetic_Txx": "519/56"
+  },
+  "alternative_q_minus_one": {
+    "1": 0,
+    "3": 2,
+    "5": 1,
+    "7": 3
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}

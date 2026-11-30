@@ -1,0 +1,430 @@
+{
+  "run_id": "RUN-20261130-2544f40d110a",
+  "experiment_id": "EXP-contact-recoil",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "c7469f450da44b3eb1663b2098a7096538b3ae78",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-contact-recoil/protocol.json",
+        "sha256": "76a5f3be552810363b9c86dbee9e6264cc5b1c163cbb1eca3d4f33650ec106a1"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/check.py",
+        "sha256": "fe22ac16fd6081cd530aa7a7f7ca727b087188b175e59b0af4d836da008c280d"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "41c0ef133106933d49114e5154911279ff258c3855fdcf6e2fb7c16aa2860f0c"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "e4544bd632e40ad5765c85f3249e7e0e2b2355d5d614b68f08cf361f34885925"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "76a5f3be552810363b9c86dbee9e6264cc5b1c163cbb1eca3d4f33650ec106a1",
+    "config_path": "experiments/EXP-contact-recoil/protocol.json",
+    "data": []
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-contact-recoil/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T14:00:49.100365+00:00",
+    "finished_at_utc": "2026-11-30T14:00:59.967753+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "exact_small_domain": true,
+        "exact_full_contact_domain": true,
+        "same_named_matter": true,
+        "null_transfer": true,
+        "spacelike_increment": true,
+        "mixed_preparations": true,
+        "pressure_under_particle_dictionary": true,
+        "same_visible_probe": true,
+        "feedback_without_reset": true,
+        "disjoint_blocks": true,
+        "rename_and_rotation": true,
+        "alternative_injection": true
+      },
+      "counts": {
+        "small_words": 65224,
+        "small_failures": 0,
+        "decorated": 6400,
+        "changed": 324,
+        "decorated_failures": 0
+      },
+      "reference_witnesses": {
+        "3,3": {
+          "after": {
+            "word": [
+              1,
+              5,
+              7,
+              3
+            ],
+            "carriers_in_ring_order": [
+              [
+                4,
+                -1
+              ],
+              [
+                4,
+                -1
+              ]
+            ],
+            "total": [
+              10,
+              0
+            ],
+            "kinetic_Txx": "5/2"
+          },
+          "transfer": [
+            2,
+            -2
+          ],
+          "transfer_norm": 0
+        },
+        "3,5": {
+          "after": {
+            "word": [
+              1,
+              5,
+              3,
+              11
+            ],
+            "carriers_in_ring_order": [
+              [
+                4,
+                -1
+              ],
+              [
+                4,
+                3
+              ]
+            ],
+            "total": [
+              10,
+              2
+            ],
+            "kinetic_Txx": "9/2"
+          },
+          "transfer": [
+            2,
+            2
+          ],
+          "transfer_norm": 0
+        },
+        "5,3": {
+          "after": {
+            "word": [
+              1,
+              1,
+              15,
+              3
+            ],
+            "carriers_in_ring_order": [
+              [
+                4,
+                3
+              ],
+              [
+                4,
+                -1
+              ]
+            ],
+            "total": [
+              10,
+              2
+            ],
+            "kinetic_Txx": "9/2"
+          },
+          "transfer": [
+            2,
+            2
+          ],
+          "transfer_norm": 0
+        },
+        "5,5": {
+          "after": {
+            "word": [
+              1,
+              1,
+              11,
+              11
+            ],
+            "carriers_in_ring_order": [
+              [
+                4,
+                3
+              ],
+              [
+                4,
+                3
+              ]
+            ],
+            "total": [
+              10,
+              4
+            ],
+            "kinetic_Txx": "13/2"
+          },
+          "transfer": [
+            2,
+            6
+          ],
+          "transfer_norm": -32
+        }
+      },
+      "two_closed_orbits": [
+        [
+          {
+            "word": [
+              1,
+              1,
+              13,
+              2,
+              13,
+              2
+            ],
+            "carriers_in_ring_order": [
+              [
+                3,
+                -2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "total": [
+              10,
+              0
+            ],
+            "kinetic_Txx": "20/3"
+          },
+          {
+            "word": [
+              1,
+              5,
+              7,
+              3
+            ],
+            "carriers_in_ring_order": [
+              [
+                4,
+                -3
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "total": [
+              10,
+              0
+            ],
+            "kinetic_Txx": "9/2"
+          },
+          {
+            "word": [
+              5,
+              5,
+              8,
+              7,
+              0,
+              3
+            ],
+            "carriers_in_ring_order": [
+              [
+                3,
+                -2
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            "total": [
+              10,
+              0
+            ],
+            "kinetic_Txx": "16/3"
+          }
+        ],
+        [
+          {
+            "word": [
+              1,
+              1,
+              13,
+              2,
+              13,
+              2
+            ],
+            "carriers_in_ring_order": [
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                -2
+              ]
+            ],
+            "total": [
+              10,
+              0
+            ],
+            "kinetic_Txx": "20/3"
+          },
+          {
+            "word": [
+              1,
+              5,
+              7,
+              3
+            ],
+            "carriers_in_ring_order": [
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                -3
+              ]
+            ],
+            "total": [
+              10,
+              0
+            ],
+            "kinetic_Txx": "9/2"
+          },
+          {
+            "word": [
+              5,
+              5,
+              3,
+              3
+            ],
+            "carriers_in_ring_order": [
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                -3
+              ]
+            ],
+            "total": [
+              10,
+              0
+            ],
+            "kinetic_Txx": "9/2"
+          }
+        ]
+      ],
+      "independent_blocks": {
+        "word": [
+          0,
+          1,
+          5,
+          6,
+          1,
+          1,
+          1,
+          0,
+          1,
+          11,
+          1,
+          1,
+          1
+        ],
+        "carriers_in_ring_order": [
+          [
+            7,
+            6
+          ],
+          [
+            8,
+            -3
+          ]
+        ],
+        "total": [
+          18,
+          4
+        ],
+        "kinetic_Txx": "519/56"
+      },
+      "alternative_q_minus_one": {
+        "1": 0,
+        "3": 2,
+        "5": 1,
+        "7": 3
+      },
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "9c98abbee1f4c859d4adb308e575829dbcd1e3f4af5887c8e6035a3e8e0460db"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "На (3,3) и (5,5) остаток принимает (2,−2) и (2,+6) в единицах h. При одинаковых видимых первых двух состояниях и глобальных моментах предсказаны конечные длины 6 и 4. Проверяются оба обратных хода, переименование, разделённые блоки и альтернативная инъекция.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Двухпоточный словарь, выбор b₁, переменная внутренняя масса, критерий будущего времениподобного состояния и поток свободных носителей заданы. Источник полного физического тензора, размерность h, V, Γ₀ и карта событий в срез остаются открытыми."
+    ],
+    "next_test": "Различить две перестановки локальных импульсов по второму видимому шагу на независимо заданном носителе или вывести его состояние из отдельного закона."
+  }
+}
