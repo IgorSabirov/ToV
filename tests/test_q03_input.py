@@ -29,3 +29,17 @@ class Q03Input(unittest.TestCase):
             residuals = [abs(m['coefficient_residual']) for m in actual['matrices']
                          if m['N'] in packet['independent_sizes']]
             self.assertEqual(row['max_abs_coefficient_residual'], max(residuals))
+
+    def test_paired_distance_uses_same_named_snapshots_as_spectrum(self):
+        key = 'marked_circle_paired_distance'
+        self.assertIn(key, read('closure/Q10.json')['outputs']['Q-03'])
+        packet = read(f'closure/inputs/{key}.json')
+        manifest = read(packet['source_manifest'])
+        self.assertEqual((manifest['status'], manifest['experiment_id']), ('passed', packet['experiment']))
+        source = read(packet['source_stdout'])
+        self.assertEqual(source, manifest['diagnostics']['details'])
+        rows = [r for r in source['trajectories'] if r['N0'] == packet['N0']]
+        self.assertEqual(len(rows), 3)
+        self.assertEqual(packet['witness'], [{k: t[k] for k in ('placement', 'before', 'after')} for t in rows])
+        for k in ('initial_continuum_ratios', 'extended_continuum_ratios', 'shift_limit', 'fresh_predictions'):
+            self.assertEqual(packet[k], source[k])

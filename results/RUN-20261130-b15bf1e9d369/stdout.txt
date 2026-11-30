@@ -1,0 +1,538 @@
+{
+  "profile": "deep",
+  "u": 2,
+  "h": 0.5,
+  "g_order": [
+    1,
+    2
+  ],
+  "original": [
+    {
+      "N": 24,
+      "state_and_markers_sha256": "7c7424cd48ad1ed42a744039416408418839d1984753a5f49afa09ab53ae830b",
+      "geometry": {
+        "forward": 8,
+        "backward": 16,
+        "lap": 24,
+        "shortest": 8,
+        "fraction": "1/3"
+      },
+      "ratios": [
+        0.12687509624587967,
+        0.09760334303140819
+      ]
+    },
+    {
+      "N": 48,
+      "state_and_markers_sha256": "e17e0b71e6e3d642a64dc72878a20d95e4ff29f9d17e9fd81df9703d9fadd615",
+      "geometry": {
+        "forward": 16,
+        "backward": 32,
+        "lap": 48,
+        "shortest": 16,
+        "fraction": "1/3"
+      },
+      "ratios": [
+        0.12565071369549172,
+        0.09667565575560817
+      ]
+    },
+    {
+      "N": 96,
+      "state_and_markers_sha256": "9c9a02c61daeea5f7d7ffc0c41708e6a8f3fba749c66f9d82c77aed4cc13087b",
+      "geometry": {
+        "forward": 32,
+        "backward": 64,
+        "lap": 96,
+        "shortest": 32,
+        "fraction": "1/3"
+      },
+      "ratios": [
+        0.12534708392003702,
+        0.09644559881605423
+      ]
+    },
+    {
+      "N": 192,
+      "state_and_markers_sha256": "8166dad528b4883750110bb496e542d5237026ea992ee12ae5948a65cf7b7c7e",
+      "geometry": {
+        "forward": 64,
+        "backward": 128,
+        "lap": 192,
+        "shortest": 64,
+        "fraction": "1/3"
+      },
+      "ratios": [
+        0.12527132945610014,
+        0.09638820027468885
+      ]
+    },
+    {
+      "N": 53,
+      "state_and_markers_sha256": "554ea57f428d260328b23186ac186d430f3b638ac96c4ec9745a7d74200f5107",
+      "geometry": {
+        "forward": 17,
+        "backward": 36,
+        "lap": 53,
+        "shortest": 17,
+        "fraction": "17/53"
+      },
+      "ratios": [
+        0.1255778425621806,
+        0.09662044222647474
+      ]
+    },
+    {
+      "N": 101,
+      "state_and_markers_sha256": "1f21a6043422f9517c0dbc6f2f4c04551cd573be07493b2952275919be305934",
+      "geometry": {
+        "forward": 33,
+        "backward": 68,
+        "lap": 101,
+        "shortest": 33,
+        "fraction": "33/101"
+      },
+      "ratios": [
+        0.12533732744300508,
+        0.09643820641778035
+      ]
+    },
+    {
+      "N": 157,
+      "state_and_markers_sha256": "42e93576c43baa6d9110aa6fdf6d39cda1087d5e59e7f99cdd5a6c42447bdb44",
+      "geometry": {
+        "forward": 52,
+        "backward": 105,
+        "lap": 157,
+        "shortest": 52,
+        "fraction": "52/157"
+      },
+      "ratios": [
+        0.12528383881115904,
+        0.09639767851774507
+      ]
+    }
+  ],
+  "trajectories": [
+    {
+      "N0": 24,
+      "placement": "quiet",
+      "before": {
+        "state_and_markers_sha256": "7c7424cd48ad1ed42a744039416408418839d1984753a5f49afa09ab53ae830b",
+        "geometry": {
+          "forward": 8,
+          "backward": 16,
+          "lap": 24,
+          "shortest": 8,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12687509624587967,
+          0.09760334303140819
+        ]
+      },
+      "after": {
+        "state_and_markers_sha256": "d19b79f0977be3299e7c85cff978367c02a5ce1432695afbc037ee85f3d65287",
+        "geometry": {
+          "forward": 8,
+          "backward": 16,
+          "lap": 24,
+          "shortest": 8,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12687509624587967,
+          0.09760334303140819
+        ]
+      }
+    },
+    {
+      "N0": 24,
+      "placement": "inside",
+      "before": {
+        "state_and_markers_sha256": "b8b1d1d359221a6e92b533bd094082cfc4e46288bd023b5f2882f8733699c642",
+        "geometry": {
+          "forward": 8,
+          "backward": 16,
+          "lap": 24,
+          "shortest": 8,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12687509624587967,
+          0.09760334303140819
+        ]
+      },
+      "after": {
+        "state_and_markers_sha256": "9b05b26b2a9d3d007ea206a3e4876c2bb30e1af6279182efd14486df0e083662",
+        "geometry": {
+          "forward": 12,
+          "backward": 16,
+          "lap": 28,
+          "shortest": 12,
+          "fraction": "3/7"
+        },
+        "ratios": [
+          0.1318091240948427,
+          0.0973414790655889
+        ]
+      }
+    },
+    {
+      "N0": 24,
+      "placement": "outside",
+      "before": {
+        "state_and_markers_sha256": "8f19cc66344eed77697c8de1f4c11339fe5e650a77ed1d8302e7dd45547cb277",
+        "geometry": {
+          "forward": 8,
+          "backward": 16,
+          "lap": 24,
+          "shortest": 8,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12687509624587967,
+          0.09760334303140819
+        ]
+      },
+      "after": {
+        "state_and_markers_sha256": "b0b807b9e7f77beb6f52030797f6b2c0e3608c6b1bb7f9c062b407d031e13b06",
+        "geometry": {
+          "forward": 8,
+          "backward": 20,
+          "lap": 28,
+          "shortest": 8,
+          "fraction": "2/7"
+        },
+        "ratios": [
+          0.1318091240948427,
+          0.0973414790655889
+        ]
+      }
+    },
+    {
+      "N0": 48,
+      "placement": "quiet",
+      "before": {
+        "state_and_markers_sha256": "e17e0b71e6e3d642a64dc72878a20d95e4ff29f9d17e9fd81df9703d9fadd615",
+        "geometry": {
+          "forward": 16,
+          "backward": 32,
+          "lap": 48,
+          "shortest": 16,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12565071369549172,
+          0.09667565575560817
+        ]
+      },
+      "after": {
+        "state_and_markers_sha256": "4dbd1cdb8430a949f9d618967a0c140b2000ad38cd0862ea6450ae856d256356",
+        "geometry": {
+          "forward": 16,
+          "backward": 32,
+          "lap": 48,
+          "shortest": 16,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12565071369549172,
+          0.09667565575560817
+        ]
+      }
+    },
+    {
+      "N0": 48,
+      "placement": "inside",
+      "before": {
+        "state_and_markers_sha256": "0a3202db356e3bdc57a3ea6d910a94372064fb346bf6390f963d003d294c9c99",
+        "geometry": {
+          "forward": 16,
+          "backward": 32,
+          "lap": 48,
+          "shortest": 16,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12565071369549172,
+          0.09667565575560817
+        ]
+      },
+      "after": {
+        "state_and_markers_sha256": "c5f14b7f69f733b4069befee7a531bddff7fa08fd04ea77ee838d61caa84763e",
+        "geometry": {
+          "forward": 24,
+          "backward": 32,
+          "lap": 56,
+          "shortest": 24,
+          "fraction": "3/7"
+        },
+        "ratios": [
+          0.13086907110327803,
+          0.09665516514531175
+        ]
+      }
+    },
+    {
+      "N0": 48,
+      "placement": "outside",
+      "before": {
+        "state_and_markers_sha256": "6be530a498bdf050e88c8658f712e49ae8ffeb39f44513be0732391539bc87ee",
+        "geometry": {
+          "forward": 16,
+          "backward": 32,
+          "lap": 48,
+          "shortest": 16,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12565071369549172,
+          0.09667565575560817
+        ]
+      },
+      "after": {
+        "state_and_markers_sha256": "33eaf2d4914cf3f26b57cd5746911fd5c8ff3fb5b9e225e7ce6fb0fb6b2bf6d9",
+        "geometry": {
+          "forward": 16,
+          "backward": 40,
+          "lap": 56,
+          "shortest": 16,
+          "fraction": "2/7"
+        },
+        "ratios": [
+          0.13086907110327803,
+          0.09665516514531175
+        ]
+      }
+    },
+    {
+      "N0": 96,
+      "placement": "quiet",
+      "before": {
+        "state_and_markers_sha256": "9c9a02c61daeea5f7d7ffc0c41708e6a8f3fba749c66f9d82c77aed4cc13087b",
+        "geometry": {
+          "forward": 32,
+          "backward": 64,
+          "lap": 96,
+          "shortest": 32,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12534708392003702,
+          0.09644559881605423
+        ]
+      },
+      "after": {
+        "state_and_markers_sha256": "d60133cfe90928bebf84b5d828e893d2ded0b87c4f91165ec587fce7f3d9ed1d",
+        "geometry": {
+          "forward": 32,
+          "backward": 64,
+          "lap": 96,
+          "shortest": 32,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12534708392003702,
+          0.09644559881605423
+        ]
+      }
+    },
+    {
+      "N0": 96,
+      "placement": "inside",
+      "before": {
+        "state_and_markers_sha256": "91b3e024fb75fedb05b5a5af8abde0d6fb4c6f1123fc49f0efe6c8e69dbeaac7",
+        "geometry": {
+          "forward": 32,
+          "backward": 64,
+          "lap": 96,
+          "shortest": 32,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12534708392003702,
+          0.09644559881605423
+        ]
+      },
+      "after": {
+        "state_and_markers_sha256": "e2211cd64ba1c634f870562d918ca08327b51985ccf45c8f5b15ad086f0aeefd",
+        "geometry": {
+          "forward": 48,
+          "backward": 64,
+          "lap": 112,
+          "shortest": 48,
+          "fraction": "3/7"
+        },
+        "ratios": [
+          0.13063545430470613,
+          0.09648460850172186
+        ]
+      }
+    },
+    {
+      "N0": 96,
+      "placement": "outside",
+      "before": {
+        "state_and_markers_sha256": "47de9f93fd7615c7c160388ec01a5fdce37bf35576f86526c1f5b540cbe7bc68",
+        "geometry": {
+          "forward": 32,
+          "backward": 64,
+          "lap": 96,
+          "shortest": 32,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12534708392003702,
+          0.09644559881605423
+        ]
+      },
+      "after": {
+        "state_and_markers_sha256": "f291058270c7d26cc1d8bc56b3a1e51c34a350f1f364ae9c4d0464bb6b4e9e28",
+        "geometry": {
+          "forward": 32,
+          "backward": 80,
+          "lap": 112,
+          "shortest": 32,
+          "fraction": "2/7"
+        },
+        "ratios": [
+          0.13063545430470613,
+          0.09648460850172186
+        ]
+      }
+    },
+    {
+      "N0": 192,
+      "placement": "quiet",
+      "before": {
+        "state_and_markers_sha256": "8166dad528b4883750110bb496e542d5237026ea992ee12ae5948a65cf7b7c7e",
+        "geometry": {
+          "forward": 64,
+          "backward": 128,
+          "lap": 192,
+          "shortest": 64,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12527132945610014,
+          0.09638820027468885
+        ]
+      },
+      "after": {
+        "state_and_markers_sha256": "5612c35e8108d04a9e101df3420d6ed31544f00d3cae690030c76419e40d81fb",
+        "geometry": {
+          "forward": 64,
+          "backward": 128,
+          "lap": 192,
+          "shortest": 64,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12527132945610014,
+          0.09638820027468885
+        ]
+      }
+    },
+    {
+      "N0": 192,
+      "placement": "inside",
+      "before": {
+        "state_and_markers_sha256": "08f522122c219d9e0aff1d8a97e583c82cc831c23b136bdec33cc74ef65a174c",
+        "geometry": {
+          "forward": 64,
+          "backward": 128,
+          "lap": 192,
+          "shortest": 64,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12527132945610014,
+          0.09638820027468885
+        ]
+      },
+      "after": {
+        "state_and_markers_sha256": "67e31edb4733904dee2c1e0e253d28eb245aaeb4b5330b201f4e37c807991e61",
+        "geometry": {
+          "forward": 96,
+          "backward": 128,
+          "lap": 224,
+          "shortest": 96,
+          "fraction": "3/7"
+        },
+        "ratios": [
+          0.13057713690961076,
+          0.09644203285778559
+        ]
+      }
+    },
+    {
+      "N0": 192,
+      "placement": "outside",
+      "before": {
+        "state_and_markers_sha256": "4baf26d12e3589d6105979c6b1ebbd5d32462954438058d5bea6e5356aea26df",
+        "geometry": {
+          "forward": 64,
+          "backward": 128,
+          "lap": 192,
+          "shortest": 64,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12527132945610014,
+          0.09638820027468885
+        ]
+      },
+      "after": {
+        "state_and_markers_sha256": "e868250f8d69dd2fb76ae4a0a082e85215355c4c14c79c17cb575274bb777194",
+        "geometry": {
+          "forward": 64,
+          "backward": 160,
+          "lap": 224,
+          "shortest": 64,
+          "fraction": "2/7"
+        },
+        "ratios": [
+          0.13057713690961076,
+          0.09644203285778559
+        ]
+      }
+    }
+  ],
+  "max_archive_error": 3.277100812937306e-13,
+  "max_ratio_difference_equal_circumference": 0.0,
+  "initial_continuum_ratios": [
+    0.12524609154046618,
+    0.09636907769257651
+  ],
+  "extended_continuum_ratios": [
+    0.13055770548257023,
+    0.09642784661426752
+  ],
+  "extended_error_reduction": [
+    [
+      4.019129052936947,
+      4.019172775419819
+    ],
+    [
+      4.004763186811207,
+      4.0047739995803715
+    ],
+    [
+      4.0011895149925065,
+      4.001192238244631
+    ]
+  ],
+  "assertions": {
+    "same finite preparations as archived spectrum": true,
+    "initial geometric and spectral coincidence": true,
+    "exact named arc predictions for all three placements": true,
+    "equal spectra with unequal named distances": true,
+    "response at fixed microscopic coefficients for both contacts": false,
+    "extended ring agrees with continuum at second order": true
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}
