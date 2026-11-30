@@ -1,0 +1,352 @@
+{
+  "assertions": {
+    "metric": true,
+    "torus": true,
+    "positive": true,
+    "zero_momentum": true,
+    "other_diagonal": true,
+    "first_kick_matches_parent": true,
+    "first_cell_areas": true,
+    "first_rim": true,
+    "named_preparation": true,
+    "single_link_move": true,
+    "feedback_metric": true,
+    "feedback_torus": true,
+    "feedback_positive": true,
+    "feedback_zero_momentum": true,
+    "feedback_other_diagonal": true,
+    "feedback_forecast": true,
+    "feedback_controls": true,
+    "fixed_measure_metric": true,
+    "fixed_measure_torus": true,
+    "fixed_measure_positive": true,
+    "fixed_measure_zero_momentum": true,
+    "fixed_measure_other_diagonal": true,
+    "fixed_measure_forecast": true,
+    "fixed_measure_controls": true,
+    "same_snapshot_for_both": true,
+    "paired_uniform_contrast": true,
+    "previous_input_replayed": true,
+    "local_gauge": true,
+    "frozen_measure_balance": true
+  },
+  "outputs": {
+    "q09_sheet_feedback": {
+      "producer": "Q-09",
+      "recipient": "Q10",
+      "interface": "IF-Q09-Q10-GAUGE",
+      "g": "1/4",
+      "u": "9/10",
+      "initial_plus": [
+        0,
+        0
+      ],
+      "stationary_minus": [
+        2,
+        2
+      ],
+      "offered_plus_destination": [
+        1,
+        0
+      ],
+      "t1_areas": [
+        "25/16",
+        "63/64"
+      ],
+      "t1_rim_area": "163/64",
+      "branches": {
+        "feedback": {
+          "delta_action": "37/256",
+          "conditional_acceptance": 0.8654278673596753,
+          "move": false,
+          "field": {
+            "positive": [
+              [
+                0,
+                0
+              ]
+            ],
+            "negative": [
+              [
+                2,
+                2
+              ]
+            ],
+            "Re_W_left": "-1/2",
+            "Re_W_right": "1",
+            "Re_W_patch": "-1/2"
+          },
+          "t2_rim_area": "4219/1024",
+          "t2_area_from_lengths": "4219/1024",
+          "reverse_acceptance_same_geometry": 1.0,
+          "flat_acceptance": 1.0
+        },
+        "fixed_measure": {
+          "delta_action": "0",
+          "conditional_acceptance": 1.0,
+          "move": true,
+          "field": {
+            "positive": [
+              [
+                1,
+                0
+              ]
+            ],
+            "negative": [
+              [
+                2,
+                2
+              ]
+            ],
+            "Re_W_left": "1",
+            "Re_W_right": "-1/2",
+            "Re_W_patch": "-1/2"
+          },
+          "t2_rim_area": "15165/4096",
+          "t2_area_from_lengths": "15165/4096",
+          "reverse_acceptance_same_geometry": 1.0,
+          "flat_acceptance": 1.0
+        }
+      },
+      "t2_area_contrast": "1711/4096",
+      "disagreement_probability_given_proposal_and_common_uniform_u": 0.13457213264032475,
+      "conditional_mean_paired_area_contrast": 0.05621409153994034,
+      "units": "squared initial edge; two model steps",
+      "physical_geometry_response": null
+    }
+  },
+  "diagnostics": {
+    "vertex_columns": "original_x original_y x y px py",
+    "common_t1": [
+      [
+        0,
+        0,
+        "-1/8",
+        "-1/8",
+        "-1/8",
+        "-1/8"
+      ],
+      [
+        0,
+        1,
+        "-1/8",
+        "9/8",
+        "-1/8",
+        "1/8"
+      ],
+      [
+        0,
+        2,
+        "0",
+        "2",
+        "0",
+        "0"
+      ],
+      [
+        1,
+        0,
+        "9/8",
+        "-1/8",
+        "1/8",
+        "-1/8"
+      ],
+      [
+        1,
+        1,
+        "9/8",
+        "9/8",
+        "1/8",
+        "1/8"
+      ],
+      [
+        1,
+        2,
+        "1",
+        "2",
+        "0",
+        "0"
+      ],
+      [
+        2,
+        0,
+        "2",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        2,
+        1,
+        "2",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        2,
+        2,
+        "2",
+        "2",
+        "0",
+        "0"
+      ]
+    ],
+    "t2": {
+      "feedback": [
+        [
+          0,
+          0,
+          "-13/32",
+          "-13/32",
+          "-9/32",
+          "-9/32"
+        ],
+        [
+          0,
+          1,
+          "-13/32",
+          "45/32",
+          "-9/32",
+          "9/32"
+        ],
+        [
+          0,
+          2,
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          1,
+          0,
+          "45/32",
+          "-13/32",
+          "9/32",
+          "-9/32"
+        ],
+        [
+          1,
+          1,
+          "45/32",
+          "45/32",
+          "9/32",
+          "9/32"
+        ],
+        [
+          1,
+          2,
+          "1",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          2,
+          0,
+          "2",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          2,
+          1,
+          "2",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          2,
+          2,
+          "2",
+          "2",
+          "0",
+          "0"
+        ]
+      ],
+      "fixed_measure": [
+        [
+          0,
+          0,
+          "-1/4",
+          "-1/4",
+          "-1/8",
+          "-1/8"
+        ],
+        [
+          0,
+          1,
+          "-1/4",
+          "5/4",
+          "-1/8",
+          "1/8"
+        ],
+        [
+          0,
+          2,
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          1,
+          0,
+          "71/64",
+          "-23/64",
+          "-1/64",
+          "-15/64"
+        ],
+        [
+          1,
+          1,
+          "71/64",
+          "87/64",
+          "-1/64",
+          "15/64"
+        ],
+        [
+          1,
+          2,
+          "1",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          2,
+          0,
+          "137/64",
+          "-7/64",
+          "9/64",
+          "-7/64"
+        ],
+        [
+          2,
+          1,
+          "137/64",
+          "71/64",
+          "9/64",
+          "7/64"
+        ],
+        [
+          2,
+          2,
+          "2",
+          "2",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    "detailed_balance": {
+      "directed_proposals": 236196,
+      "worst_relative_error": 1.9367074660626616e-16
+    }
+  },
+  "dependencies": {
+    "numpy": "2.3.5"
+  }
+}
