@@ -1,0 +1,39 @@
+{
+  "id": "EXP-x27-d-buffer",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-X27-HQ",
+    "IF-C2-U010"
+  ],
+  "sources": [
+    "SRC-X27-SCOPE",
+    "SRC-U010-PLAN"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Точные биты и родитель D.once при чтении своей, пустой и подменённой ячейки, второе действие и остаток топлива.",
+  "criterion": "Проверить все 4096 траекторий, равенство открытых входов партнёров и два порога оплаты при раздельных процессах.",
+  "argument": "Обмен носителями переносит другое слово той же чётности при одинаковом открытом входе нового процесса. Отложенная и предварительная оплаты имеют разные последствия при 4F.",
+  "limit": "Файл является предоставленным носителем стенда. Стоимости в F задаются моделью. Производство ячейки, аппаратная энергонезависимость и стоимость операции файловой системы не измеряются.",
+  "next_test": "Проверить однократную выдачу при остановке между записью D.once и пометкой об использовании носителя.",
+  "code_paths": [
+    "experiments/EXP-x27-d-buffer/worker.py",
+    "experiments/EXP-x27-d-buffer/verify.py",
+    "experiments/EXP-x27-writer-swap/swap.py",
+    "experiments/EXP-x27-once-boundary/permit.py",
+    "experiments/EXP-x27-combined-kernel/bench.py",
+    "experiments/EXP-x27-repair-or-rebuild/recovery.py",
+    "experiments/EXP-x27-successor-readiness/model.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-x27-d-buffer/PREREG.md",
+    "experiments/EXP-x27-d-buffer/FORECAST.json"
+  ]
+}
