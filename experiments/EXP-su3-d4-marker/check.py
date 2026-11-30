@@ -6,6 +6,7 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "marker165"))
+from closure_audit import run_audit
 from graph_test import check_three, family, graph, registration
 from markov_control import run as markov_control
 
@@ -25,6 +26,12 @@ def check(profile):
         "symmetrized_cumulant_difference": Fraction(first[pooled]) - Fraction(second[pooled]) == signed,
     }
     results = {"A": first, "B": second}
+    # Only the two pinned JSON inputs are opened by the retrospective audit.
+    closure = run_audit()
+    encoded = json.dumps(closure, indent=2, default=str) + "\n"
+    reference = Path(__file__).resolve().parent / "marker165" / "closure_audit.json"
+    assertions["closure_replays_exactly"] = encoded == reference.read_text()
+    results["closure"] = json.loads(encoded)
     if profile == "deep":
         sweep = family(a, b)
         chain = markov_control()
@@ -34,7 +41,7 @@ def check(profile):
             "markov_counterexample": chain == {"1/3": {"H6": "1/243", "K4": "0"}, "2/3": {"H6": "32/243", "K4": "-1/216"}},
         })
         results.update(family=sweep, markov=chain)
-    return {"assertions": assertions, "results": results, "dependencies": {}, "scope": "Exact graph controls. No field inputs."}
+    return {"assertions": assertions, "results": results, "dependencies": {}, "scope": "Rings and existing calibration H6 aggregates only. Held-out fields were never opened."}
 
 
 if __name__ == "__main__":
