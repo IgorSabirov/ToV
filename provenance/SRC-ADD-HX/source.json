@@ -1,0 +1,36 @@
+{
+  "id": "SRC-ADD-HX",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "9f57d11a156bdccf9baeebb288989b3c75938ae1",
+  "path": "analysis/HX_ADD_CONTACT_MODEL_20261120/REPORT.md",
+  "pr": null,
+  "sha256": "a96ef0a2349284a78d92affac101e8eb01d4d63d676722a64706077f0adebd36",
+  "line_count": 195,
+  "excerpts": [
+    {
+      "lines": [
+        39,
+        76
+      ],
+      "file": "provenance/SRC-ADD-HX/39-76.txt",
+      "sha256": "6c956482072fd3c3f6c0a165a658cc41d0322c893a84594e9cf20f1c43dfb544"
+    },
+    {
+      "lines": [
+        123,
+        153
+      ],
+      "file": "provenance/SRC-ADD-HX/123-153.txt",
+      "sha256": "890cea9ea02c26f63092d60ec090452f073c203e3e724c1d4a997f00bbbb78e8"
+    },
+    {
+      "lines": [
+        189,
+        193
+      ],
+      "file": "provenance/SRC-ADD-HX/189-193.txt",
+      "sha256": "9d73f183288033bf509a2786c08f6fb7475b1ae19774cfc3db507ffb365a5c46"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}

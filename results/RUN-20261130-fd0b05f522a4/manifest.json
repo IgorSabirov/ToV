@@ -1,0 +1,240 @@
+{
+  "run_id": "RUN-20261130-fd0b05f522a4",
+  "experiment_id": "EXP-add-port-energy",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "ce32bd2384642952391e420848a0789199913d70",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-add-port-energy/protocol.json",
+        "sha256": "c5625aa97c2de9842c3cd6730259409b2c75051496a061267188deb55980eee5"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "81c9274a4db321e7bdd0bec6b39ee01c8caa437965bbe72899c196dab14b47f2"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "c5625aa97c2de9842c3cd6730259409b2c75051496a061267188deb55980eee5",
+    "config_path": "experiments/EXP-add-port-energy/protocol.json",
+    "data": [
+      {
+        "path": "provenance/SRC-ADD-HX/39-76.txt",
+        "sha256": "6c956482072fd3c3f6c0a165a658cc41d0322c893a84594e9cf20f1c43dfb544"
+      },
+      {
+        "path": "provenance/SRC-ADD-HX/123-153.txt",
+        "sha256": "890cea9ea02c26f63092d60ec090452f073c203e3e724c1d4a997f00bbbb78e8"
+      },
+      {
+        "path": "provenance/SRC-ADD-HX/189-193.txt",
+        "sha256": "9d73f183288033bf509a2786c08f6fb7475b1ae19774cfc3db507ffb365a5c46"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-add-port-energy/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T12:31:13.822037+00:00",
+    "finished_at_utc": "2026-11-30T12:31:15.990537+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "four_charge_conservation": true,
+        "named_free_transport_and_inverse": true,
+        "matched_preparations": true,
+        "prediction_from_incoming_ports": true,
+        "four_exchange_prices": true,
+        "overlapping_contact_windows": true,
+        "optimal_guarded_marked_contact": true,
+        "glauber_support_conflict": true
+      },
+      "native": {
+        "states": 69904,
+        "port_charge_failures": 0,
+        "free_n4_failures": 0,
+        "inverse_failures": 0,
+        "flux_failures": 0
+      },
+      "matched_named_contacts": [
+        {
+          "before": "121011101",
+          "after": "30111011",
+          "length": 9,
+          "input_ports": [
+            6,
+            1,
+            0,
+            0
+          ],
+          "input_n4": 0,
+          "delta_length": -1,
+          "delta_n4": 0,
+          "delta_radiation": 0,
+          "required_radiation": 1,
+          "native_delta_energy_over_h": -1
+        },
+        {
+          "before": "121011011",
+          "after": "30110111",
+          "length": 9,
+          "input_ports": [
+            6,
+            1,
+            0,
+            0
+          ],
+          "input_n4": 0,
+          "delta_length": -1,
+          "delta_n4": 1,
+          "delta_radiation": 0,
+          "required_radiation": 0,
+          "native_delta_energy_over_h": 0
+        },
+        {
+          "before": "121101011",
+          "after": "31010111",
+          "length": 9,
+          "input_ports": [
+            6,
+            1,
+            0,
+            0
+          ],
+          "input_n4": 0,
+          "delta_length": -1,
+          "delta_n4": 2,
+          "delta_radiation": 0,
+          "required_radiation": -1,
+          "native_delta_energy_over_h": 1
+        },
+        {
+          "before": "121110011",
+          "after": "31100111",
+          "length": 9,
+          "input_ports": [
+            6,
+            1,
+            0,
+            0
+          ],
+          "input_n4": 0,
+          "delta_length": -1,
+          "delta_n4": 3,
+          "delta_radiation": 0,
+          "required_radiation": -2,
+          "native_delta_energy_over_h": 2
+        }
+      ],
+      "prediction_census": {
+        "preparations": 248,
+        "prediction_errors": 0
+      },
+      "simultaneous_contacts": {
+        "preparations": 6771,
+        "nonadditive": 844,
+        "errors": 0,
+        "witness_111212": {
+          "starts": [
+            2,
+            4
+          ],
+          "windows_by_seam_count": [
+            0,
+            2,
+            2,
+            0
+          ],
+          "sum_isolated": 0,
+          "predicted_parallel": -2,
+          "observed_required": -2
+        }
+      },
+      "marked_contact_controls": [
+        {
+          "q": 1,
+          "accepted": 2,
+          "maximum": 2,
+          "incoming": 16,
+          "selected_rule_roundtrip_and_energy": true,
+          "expected_context": true
+        },
+        {
+          "q": 0,
+          "accepted": 4,
+          "maximum": 4,
+          "incoming": 16,
+          "selected_rule_roundtrip_and_energy": true,
+          "expected_context": true
+        },
+        {
+          "q": -1,
+          "accepted": 4,
+          "maximum": 4,
+          "incoming": 16,
+          "selected_rule_roundtrip_and_energy": true,
+          "expected_context": true
+        },
+        {
+          "q": -2,
+          "accepted": 4,
+          "maximum": 4,
+          "incoming": 16,
+          "selected_rule_roundtrip_and_energy": true,
+          "expected_context": true
+        }
+      ],
+      "kinetic_support": {
+        "states": 256,
+        "positive_charge_changing_edges": 2048,
+        "vacuum_exit_rate_over_Gamma0": 4.0,
+        "native_vacuum_exits": 0
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "0ddf91e10b5b51f695d3582dc9ad1f1d649822e428833c51fd681f5b36bba907"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "При J=h штатный шаг даёт четыре разных изменения H_X на четырёх согласованных входах. Для одного выбранного события обратимый обмен достигает пределов 2,4,4,4 из 16. Поправка за четыре позиции, пересекающие несколько швов, предсказывает совместную цену. Для восьми a-битов все 2048 переходов ванны меняют сохраняемый ADD заряд.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Расчёт даёт носитель и счёт портовых переходов. Физическая энергия кванта, размерная частота, объём, давление, четырёхскорость, правило выбора контакта и карта событий в срезы остаются открыты."
+    ],
+    "next_test": "Предъявить динамику выбора и совместного выполнения контактов, независимые размерные данные и проверяемую локальную скорость обмена."
+  }
+}

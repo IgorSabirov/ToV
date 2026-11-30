@@ -1,0 +1,38 @@
+## 2. Effective Hamiltonian
+
+At fixed ring length \(L\), let \(a_i,b_i\in\{0,1\}\) be the matter-channel port bits and \(r_i^L,r_i^R\in\{0,1\}\) the two radiation-channel port bits. Define
+
+\[
+N_4(a)=\sum_{i=0}^{L-1}a_i a_{i+1}a_{i+2}a_{i+3}
+\]
+
+with cyclic indices. The minimal effective Hamiltonian is
+
+\[
+\boxed{H_X=hL+J N_4(a)+hN_\gamma,\qquad
+N_\gamma=\sum_i(r_i^L+r_i^R).}
+\]
+
+The \(b_i\) bits are retained as a \(2^L\) zero-energy degeneracy in this first version. \(J\) is the neighbor-sensitive contact-order coupling. \(h\) is the base energy per graph vertex/contact and the proposed energy quantum of a radiation bit. The ratio \(J/h\) is not derived by ADD; the scan keeps it explicit.
+
+For one merge \(12\to3\), \(\Delta L=-1\), so
+
+\[
+\Delta H_{\rm graph}=-h+J\Delta N_4,
+\qquad E_{\rm release}=h-J\Delta N_4.
+\]
+
+The reservoir must gain the opposite energy. This is the energy-ledger completion; a port-by-port radiation update is still to be derived.
+
+### Exact event-context check
+
+Enumerating cyclic C1 words of lengths 3–8 with no pre-existing 3 and exactly one 12 redex gives:
+
+| \(\Delta N_4\) | Number of contexts | Released energy for \(J=h\) |
+|---:|---:|---:|
+| 0 | 4155 | \(+h\) |
+| 1 | 242 | \(0\) |
+| 2 | 65 | \(-h\) |
+| 3 | 38 | \(-2h\) |
+
+Thus a fixed one-bit emission of \(+h\) per merge is **not** compatible with this neighbor-sensitive term in every context. Depending on the surrounding word, the radiation sector must also absorb one or two quanta. This is why the article's conserved bit count alone is not a dimensional energy law.
