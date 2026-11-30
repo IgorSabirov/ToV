@@ -1,0 +1,233 @@
+{
+  "run_id": "RUN-20261130-1f7e4dfd38d6",
+  "experiment_id": "EXP-x27-once-restart",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "6d81776cfa136d0c67b062a824e1a656845d5006",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-x27-once-restart/protocol.json",
+        "sha256": "3c240d4a3b48bd8653318b6d24298b04cb89e9f4ba2b49f76598d4d3f5aedaac"
+      },
+      {
+        "path": "experiments/EXP-x27-once-restart/run_once.py",
+        "sha256": "629cfa5e0999c900e6364bdbd2406601874300591472408186a9aa0fb609755c"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-x27-once-restart/attempt.py",
+        "sha256": "7ed6de1273fdca82d5c58f496cbd22354c409b0adfa94176a5c566262f872b25"
+      },
+      {
+        "path": "experiments/EXP-x27-once-restart/recipient.py",
+        "sha256": "f06f0fce2149502c44653046be3913b750cece9bc32b92290c3554406e488f66"
+      },
+      {
+        "path": "experiments/EXP-x27-once-restart/store_once.py",
+        "sha256": "327f7546a1bc39e350809bcdbff7cc6a9dbcb5fdd3912ca571ccb73db42675b1"
+      },
+      {
+        "path": "experiments/EXP-x27-once-restart/verify_once.py",
+        "sha256": "82b1d0ee7cb2a1c282ad6b2a464754ebfdb104cba635a930c1cdf606c8f7df03"
+      },
+      {
+        "path": "experiments/EXP-x27-d-ref/apparatus.py",
+        "sha256": "b86ee7a3a2306530043dd194e48e6d68b6af309c0c70f8758503222e69c15390"
+      },
+      {
+        "path": "experiments/EXP-x27-d-buffer/worker.py",
+        "sha256": "d23b37d7ae28799566672ce75decf95627f7d03d6284fd399c5bdef2e2d330bf"
+      },
+      {
+        "path": "experiments/EXP-x27-writer-swap/swap.py",
+        "sha256": "70ba7fe5d8de326635eccbbf2bd10103df2329b17c29764ef3c3ce270248d84f"
+      },
+      {
+        "path": "experiments/EXP-x27-once-boundary/permit.py",
+        "sha256": "03550bf648d98dae3c67a1e6caadc9dfed34c4ae6447bfb10c5ade2c9232bd44"
+      },
+      {
+        "path": "experiments/EXP-x27-combined-kernel/bench.py",
+        "sha256": "55bf9c236befb82803825524ea4d30c3a8a62767019d703f0380f686155e2525"
+      },
+      {
+        "path": "experiments/EXP-x27-repair-or-rebuild/recovery.py",
+        "sha256": "69924849ed4819cfbb6fcb2fa1afd503d19662057877051f43e0ae740cc4c88f"
+      },
+      {
+        "path": "experiments/EXP-x27-successor-readiness/model.py",
+        "sha256": "7008cebbbff051e5a7303dea301117008a87da33fcbb1bc9f28967a50751d73a"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "3c240d4a3b48bd8653318b6d24298b04cb89e9f4ba2b49f76598d4d3f5aedaac",
+    "config_path": "experiments/EXP-x27-once-restart/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-x27-once-restart/PREREG.md",
+        "sha256": "bba24284bcfb215d5199eb8ccb28b4521271557fbf52737746d26abed1a38329"
+      },
+      {
+        "path": "experiments/EXP-x27-once-restart/FORECAST.json",
+        "sha256": "3cac833680e385660c6cfd7849b6c7ef105f0f12f69f859c569f9e6f8f5609fe"
+      },
+      {
+        "path": "results/RUN-20261130-cfb17f1d5672/evidence.jsonl.xz",
+        "sha256": "33975acdafb0edcfbef192355ae950d39dd32453050a3441242cc215a68064fe"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "sqlite": "3.53.1"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 experiments/EXP-x27-once-restart/run_once.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T18:49:18.728719+00:00",
+    "finished_at_utc": "2026-11-30T18:50:08.874315+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "artifact": {
+        "bytes": 8308,
+        "name": "evidence.jsonl.xz",
+        "sha256": "0567723d26ac60e540937e31764ffc01d1ae8a12f396d1e0cd3b79ae7c8c37c8"
+      },
+      "assertions": {
+        "ack_identity": true,
+        "actual_sigkill": true,
+        "external_recipient": true,
+        "full_grid": true,
+        "persistent_fuel": true,
+        "visible_before_and_after": true
+      },
+      "dependencies": {
+        "sqlite": "3.53.1"
+      },
+      "groups": {
+        "joint/after/12/1/REPLAY": 32,
+        "joint/after/3/0/RESOURCE_EXHAUSTED": 2,
+        "joint/after/5/1/RESOURCE_EXHAUSTED": 2,
+        "joint/after/6/1/REPLAY": 2,
+        "joint/after/7/1/REPLAY": 2,
+        "joint/before/12/1/ISSUED": 32,
+        "joint/before/3/0/RESOURCE_EXHAUSTED": 2,
+        "joint/before/5/0/RESOURCE_EXHAUSTED": 2,
+        "joint/before/6/1/ISSUED": 2,
+        "joint/before/7/1/ISSUED": 2,
+        "joint/middle/12/1/ISSUED": 32,
+        "joint/middle/3/0/RESOURCE_EXHAUSTED": 2,
+        "joint/middle/5/0/RESOURCE_EXHAUSTED": 2,
+        "joint/middle/6/1/ISSUED": 2,
+        "joint/middle/7/1/ISSUED": 2,
+        "joint/none/12/1/ISSUED": 32,
+        "joint/none/3/0/RESOURCE_EXHAUSTED": 2,
+        "joint/none/5/1/ISSUED": 2,
+        "joint/none/6/1/ISSUED": 2,
+        "joint/none/7/1/ISSUED": 2,
+        "split/after/12/1/REPLAY": 32,
+        "split/after/3/1/RESOURCE_EXHAUSTED": 2,
+        "split/after/5/1/RESOURCE_EXHAUSTED": 2,
+        "split/after/6/1/REPLAY": 2,
+        "split/after/7/1/REPLAY": 2,
+        "split/before/12/1/ISSUED": 32,
+        "split/before/3/0/RESOURCE_EXHAUSTED": 2,
+        "split/before/5/1/RESOURCE_EXHAUSTED": 2,
+        "split/before/6/1/ISSUED": 2,
+        "split/before/7/1/ISSUED": 2,
+        "split/middle/12/2/ISSUED": 32,
+        "split/middle/3/1/RESOURCE_EXHAUSTED": 2,
+        "split/middle/5/1/RESOURCE_EXHAUSTED": 2,
+        "split/middle/6/2/RESOURCE_EXHAUSTED": 2,
+        "split/middle/7/2/ISSUED": 2,
+        "split/none/12/1/ISSUED": 32,
+        "split/none/3/1/RESOURCE_EXHAUSTED": 2,
+        "split/none/5/1/ISSUED": 2,
+        "split/none/6/1/ISSUED": 2,
+        "split/none/7/1/ISSUED": 2
+      },
+      "histories": 320,
+      "parents": 32,
+      "sigkills": 236,
+      "workers": 556
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "939622c2420000b24ac3907480cecd2167b9ac7890056e8227d076d66ed79bf4"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence.jsonl.xz",
+      "sha256": "0567723d26ac60e540937e31764ffc01d1ae8a12f396d1e0cd3b79ae7c8c37c8"
+    },
+    {
+      "path": "repeat.json",
+      "sha256": "93b4a99e4d97e5daa908732a93ec848101e85ffe521a03338434e2ae325bed21"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "При единственном приходе 12F совместная фиксация дала одну видимую выдачу и подтверждение её номера в 128/128 историях. Раздельная дала одну выдачу в 96/128 и две выдачи одного родителя в 32/32 остановках между публикацией и погашением. После погашения оба правила вернули прежний номер. Проверены также 64 истории с запасами 3, 5, 6 и 7F.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Один последовательный повтор, один хост Linux и локальная транзакционная база SQLite при полных синхронных записях. Не исследуются потеря питания, конкуренция писателей и внешние действия вне базы."
+    ],
+    "next_test": "Проверить, где сохраняется однократность при самостоятельном необратимом действии получателя за пределами хранилища D."
+  },
+  "resource_plan": {
+    "platform": "same local AI CPU, Linux",
+    "external_charge": 0,
+    "preregistration": "6d3656e14f962cfb210c5d203f90b5dd9793a9d2",
+    "calibration": {
+      "seconds": [
+        3.912,
+        3.774
+      ],
+      "histories": 24,
+      "worker_starts": 42,
+      "sigkills": 18,
+      "byte_identical": true
+    },
+    "deep": {
+      "histories": 320,
+      "worker_starts_expected": 556,
+      "point_seconds": 52,
+      "range_seconds": [
+        30,
+        95
+      ]
+    },
+    "method": "Полный перебор содержит в 13,2 раза больше запусков W, чем калибровка. Оценка включает синхронные транзакции, внешний процесс-получатель, запись и сверку архива; публикация и GitHub CI учитываются отдельно."
+  },
+  "resource_actual": {
+    "wall_seconds": 50.145596,
+    "repeat_seconds": 50.369636,
+    "external_charge": 0,
+    "repeat_run_id": "RUN-20261130-e88a45335ca6",
+    "stdout_and_certificate_byte_identical": true
+  }
+}
