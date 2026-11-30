@@ -1,0 +1,20 @@
+{
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "9f57d11a156bdccf9baeebb288989b3c75938ae1",
+  "path": "experiments/X27_PACKAGES_20261110/v051",
+  "files": {
+    "spec/X27_HQ_INTERVENTION_SEQUENCES.yaml": "5272eda9d113c4ec388778db30b8bf197f40897076e0c65fac2a0135b6224cfe",
+    "spec/X27_HQ_OBSERVABLES.yaml": "3134c141a1bb2aa54297c49c2d17396899cdce255046c8dd59149f47c3ae96a7",
+    "spec/X27_ORACLE_TASKS.yaml": "4bea4f0f2eada131949d4617d7d5dec522158361d72831205d16ce027cb869c1",
+    "src/x27v051/__init__.py": "a30aafc7b883da7c075941f4e64e56368d9d2a980320263070f842d98f0dee62",
+    "src/x27v051/audit.py": "2cc27a1db098358b87613a3722f64bebef0fe0578b4533eaabdb3457b90308cc",
+    "src/x27v051/engine.py": "b02645a0bb65cc36284d9801a33cd1961be57af101a8f6244be9c11e1f577a2a",
+    "src/x27v051/evaluation.py": "1094cde930675f90295e0e2f020c34e0a562abd3fc7a837c0a2ee3438383d892",
+    "src/x27v051/hq.py": "30ff8abd3b800abaf3deba29e749be94a7bf86d954771da8814197938040a95c",
+    "src/x27v051/metrics.py": "e5c42f471762cea857c4c1b216c319706c4f7981e28908677805304f8a704c18",
+    "src/x27v051/model.py": "6fa316650d5bc23a2a6ebc0283f7223d09a3a7fe889661a06648306ec26c1a58",
+    "src/x27v051/oracle.py": "415599da407bba648191c396b9523b7b241d45d5f6e28d851e2d483febde8ee1",
+    "src/x27v051/policies.py": "319cf4525dd1091416132de6d5d9211bea8fc7a1fa4a188312eae1319b7ed742",
+    "src/x27v051/resources.py": "aea98b730952485dfec00aedc8e3c00e1087f6e399032161fb97ff68f0e30186"
+  }
+}
