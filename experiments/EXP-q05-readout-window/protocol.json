@@ -1,0 +1,38 @@
+{
+  "id": "EXP-q05-readout-window",
+  "version": 1,
+  "package": "C",
+  "question_ids": [
+    "Q-05"
+  ],
+  "interfaces": [
+    "IF-Q05-Q10-CHIRAL"
+  ],
+  "sources": [
+    "SRC-R143-CHIRAL"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "code_paths": [
+    "experiments/EXP-q05-detuning-window/check.py",
+    "experiments/EXP-q05-weak-contact/check.py",
+    "experiments/EXP-q05-squared-contact/check.py",
+    "experiments/EXP-q05-two-contact-switch/check.py"
+  ],
+  "data_paths": [
+    "closure/inputs/q05_chiral_sector.json",
+    "closure/inputs/q05_sector_transport.json",
+    "closure/inputs/q05_squared_contact.json",
+    "closure/inputs/q05_weak_contact.json",
+    "closure/inputs/q05_detuning_window.json",
+    "experiments/EXP-q05-readout-window/PROTOCOL.md"
+  ],
+  "observable": "Совместный минимум по всему старому ядру во всей полосе энергии и на интервале времени.",
+  "criterion": "Два внутренних допуска по времени на всём прямоугольнике уровня 99% и две внешние точки с нарушением, точность края не хуже 0,001 по s; контроль 1/8.",
+  "argument": "Полная сертифицированная эволюция и нижние оценки по энергии и времени охватывают все точки и все входы.",
+  "limit": "Когерентная конечная модель и постоянная в ходе одного приготовления однородная расстройка.",
+  "next_test": "Испытать допуски при изменяющейся в ходе одного чтения расстройке с заранее заданным законом изменения."
+}
