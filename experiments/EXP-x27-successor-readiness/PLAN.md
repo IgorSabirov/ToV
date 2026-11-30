@@ -2,7 +2,7 @@
 id: EXP-x27-successor-readiness
 status: PARTIALLY_EXECUTED
 execution: U010_EXECUTED
-x27_full_kernel: NOT_RUN
+x27_full_kernel: G0_COUNTEREXAMPLE_PARTIAL_HQ_COMPUTED
 question_ids: [Q-04]
 sources: [SRC-U010-PLAN, SRC-X27-SCOPE]
 ---
@@ -13,7 +13,7 @@ sources: [SRC-U010-PLAN, SRC-X27-SCOPE]
 
 Владелец выбрал П06/П12, получателя D и среду ИИ. [Исполнимая постановка U010](PREREG.md) · [прогноз основного прогона](FORECAST.json).
 
-**U010 выполнен.** После списания готовность D зависела от адреса, на котором был собран новый комплект. [Отчёт и границы](RESULT.md) · [паспорт и исходные результаты](../../results/RUN-20261130-1a48b66a8fff/manifest.json). H-Q/G0 полного ядра остаётся открытым.
+**U010 выполнен.** После списания готовность D зависела от адреса, на котором был собран новый комплект. [Отчёт и границы](RESULT.md) · [паспорт и исходные результаты](../../results/RUN-20261130-1a48b66a8fff/manifest.json). В отдельном [расчёте H-Q/G0](../EXP-x27-hq-g0/RESULT.md) получен контрпример к замыканию и четыре разбиения частичных профилей.
 
 ## Полное ядро X27
 

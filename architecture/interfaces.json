@@ -194,5 +194,31 @@
       "review": "UNREVIEWED",
       "admission": "SOURCE_ONLY"
     }
+  },
+  {
+    "id": "IF-C2-X27-HQ",
+    "source": "C2",
+    "target": "Q-04",
+    "kind": "MATHEMATICAL",
+    "object": "Частичные профили продолжений X27 v0.5.1",
+    "statement": "После успешной Task1 удаление аппарата на стадии 3 перед обеспеченным ремонтом нарушает G0. На зарегистрированных частичных профилях task/control/R1/R2 получены 735/1137/330/632 класса.",
+    "assumptions": "Управление глубины ≤2, строгая семантика отсутствующего аппарата; область и наблюдаемые задаёт протокол.",
+    "limit": "Конечная модель. Генеалогический опыт U010, физический механизм и G7 имеют самостоятельные критерии.",
+    "evidence": [
+      {
+        "source": "SRC-X27-SCOPE",
+        "lines": [
+          35,
+          47
+        ]
+      }
+    ],
+    "status": {
+      "math": "CONDITIONAL",
+      "physics": "NOT_ESTABLISHED",
+      "execution": "EXECUTION_PASS",
+      "review": "UNREVIEWED",
+      "admission": "SOURCE_ONLY"
+    }
   }
 ]
