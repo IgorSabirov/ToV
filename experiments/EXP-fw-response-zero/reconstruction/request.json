@@ -1,1 +1,20 @@
-{"phase":"calibration"}
+{
+  "phase": "main",
+  "calibration_run": "46470350666",
+  "calibration_result_commit": "2499530e57e62135445bdfd4b6b49f84ae192624",
+  "expected_compute_seconds": 19.725300633000057,
+  "forecast_seconds": [
+    12.794744732250058,
+    32.61452469165004
+  ],
+  "blocks": 32,
+  "paths_per_block": 64,
+  "sites": 49,
+  "settings": 3,
+  "actuator_levels": 8,
+  "trajectory_steps": 250,
+  "path_steps": 602112000,
+  "separate_reachability": true,
+  "ready": true,
+  "reason": "Spectral handle resolved; software checks, finite outputs and held-out controls passed. Stage and protocol frozen at 400c11747440ed6afc72549852d5279b8fdd692a."
+}
