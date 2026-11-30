@@ -1,0 +1,28 @@
+name: Weekly research audit
+on:
+  schedule:
+    - cron: '10 5 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: python3 -m venv .venv && .venv/bin/pip install -r requirements-ci.txt
+      - name: Verify pinned donor bytes and report seven days of changes
+        shell: bash
+        run: |
+          base=$(git rev-list -1 --before='7 days ago' HEAD)
+          if [[ -z "$base" ]]; then base=$(git rev-list --max-parents=0 HEAD | head -1); fi
+          .venv/bin/python tools/check.py --base "$base" --online --matrix | tee WEEKLY_RESEARCH_INTEGRITY_REPORT.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: integrity-${{ github.run_id }}
+          path: WEEKLY_RESEARCH_INTEGRITY_REPORT.md
