@@ -1,0 +1,11 @@
+{
+  "proper_time_window": 0.1,
+  "absolute_contrast_tolerance_rad": 0.00002,
+  "contrast_A_minus_B_rad": {
+    "omit_12": 0.001128303,
+    "omit_03": 0.000992888
+  },
+  "reference_run": "RUN-20261130-519e46296663",
+  "full_contrast_reference_rad": 0.000994303949,
+  "integral_gap_reference_rad": 0.001128624273
+}
