@@ -17,7 +17,7 @@ from model import P_AXIS, H_AXIS, X, U, SETTINGS, SIG, KT, fields, interpolate, 
 from reach import run as reach_control
 
 HERE = Path(__file__).resolve().parent
-SEEDS = {'calibration': 290071, 'main': 290072}
+SEEDS = {'calibration': 290071, 'main': 290072, 'precision': 290073}
 
 
 def native(temp):
@@ -65,7 +65,7 @@ def write_json(path,data):
 def run(phase, out):
     start=perf_counter()
     out.mkdir(parents=True,exist_ok=False)
-    n=2 if phase=='calibration' else 32
+    n={'calibration':2, 'main':32, 'precision':256}[phase]
     tables=[fields(l)[0] for l in SETTINGS]
     roots=[spectral(l) for l in SETTINGS]
     pilot_time=[]
@@ -85,10 +85,13 @@ def run(phase, out):
             pilot_time.append(perf_counter()-since)
     assert np.isfinite(actions).all()
     then=perf_counter()
-    reach,dist,s0=reach_control(SEEDS[phase]+1000)
+    extras={}
+    if phase!='precision':
+        reach,dist,s0=reach_control(SEEDS[phase]+1000)
+        extras=dict(reach_distances=dist,reach_s0=s0)
     reach_time=perf_counter()-then
     np.savez_compressed(out/'blocks.npz',actions=actions,setting=SETTINGS,x=X,u=U,
-                        reach_distances=dist,reach_s0=s0)
+                        **extras)
     result=dict(phase=phase,seed=SEEDS[phase],n_blocks=n,paths_per_block=64,
                 shapes=list(actions.shape),steps=250,spectral=roots,scalar_error=err,
                 grid_shape=[len(P_AXIS),len(H_AXIS)],block_seconds=pilot_time,
@@ -101,8 +104,9 @@ def run(phase, out):
                 execution=dict(sha=os.environ.get('GITHUB_SHA'),run_id=os.environ.get('GITHUB_RUN_ID'),
                                command=f'python run.py {phase} OUTPUT'),
                 raw_sha256=hashlib.sha256((out/'blocks.npz').read_bytes()).hexdigest())
-    if phase=='main':
+    if phase!='calibration':
         result.update(analyze(actions))
+    if phase=='main':
         result['reach']=reach
     result['seconds']=perf_counter()-start
     if phase=='calibration':

@@ -22,8 +22,9 @@ jobs:
           OMP_NUM_THREADS: '1'
         run: |
           dir=experiments/EXP-fw-response-zero/reconstruction
-          phase=$(jq -er '.phase | select(. == "calibration" or . == "main")' "$dir/request.json")
+          phase=$(jq -er '.phase | select(. == "calibration" or . == "main" or . == "precision")' "$dir/request.json")
           .venv/bin/python "$dir/run.py" "$phase" block24-result
+          if [ "$phase" != calibration ]; then .venv/bin/python "$dir/verify.py" block24-result; fi
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: block24-result
