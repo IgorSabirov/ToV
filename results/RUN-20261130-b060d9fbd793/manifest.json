@@ -1,0 +1,691 @@
+{
+  "run_id": "RUN-20261130-b060d9fbd793",
+  "experiment_id": "EXP-q10-profile-readout",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "4898ed5554268f1ccd945b66e419b38975375ef3",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q10-profile-readout/protocol.json",
+        "sha256": "3b24fe2e9f0615ac1b574db82fd12fa27fc069caffd22352a38822062db0816c"
+      },
+      {
+        "path": "experiments/EXP-q10-profile-readout/check.py",
+        "sha256": "77565c5b2c0fe4f35591aaaf891fdf534429dfd0f47e0635fb9b260ca24fafda"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q10-profile-readout/calibration.py",
+        "sha256": "2d453f9b8611ebe9c223e29b0116037ed4ccf2ab5ee9611709b41234f084b4e0"
+      },
+      {
+        "path": "experiments/EXP-q10-profile-readout/forecast.py",
+        "sha256": "904e04ee545b92526641431f64dc4ff7e7879f2f9e5e63ea69f9dbda788ab053"
+      },
+      {
+        "path": "experiments/EXP-q10-profile-readout/instrument.py",
+        "sha256": "ffbc8a470e7f53c4300417933737f89650bcbbcbd34933cf267522f7709d683e"
+      },
+      {
+        "path": "experiments/EXP-q10-profile-readout/readout.py",
+        "sha256": "722ce7e858a857411b04c838b27f84bef771622977ed8376b5b426fb1ab458d1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "3b24fe2e9f0615ac1b574db82fd12fa27fc069caffd22352a38822062db0816c",
+    "config_path": "experiments/EXP-q10-profile-readout/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q10-profile-readout/PLAN.md",
+        "sha256": "306f420f66b9b3949b9037efc217577ebc3fc01a8e8ea22f073f70b5fe3bebf1"
+      },
+      {
+        "path": "experiments/EXP-q10-profile-readout/areas.json",
+        "sha256": "a0bd5408a7491ed633b69a08da838eb8027faf322aa732d5b8bb942314d7d5a1"
+      },
+      {
+        "path": "experiments/EXP-q10-profile-readout/forecasts.json",
+        "sha256": "475023ad88e696eab7cbe9d09bfb46edfa33811a13ba28f8601e82c158c42ddd"
+      },
+      {
+        "path": "results/RUN-20261130-fe055dbb1d65/stdout.txt",
+        "sha256": "f9cb02d9dbbddd746abe269d750ef577dc452f65d1948b2368802d3ae9e7abbc"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q10-profile-readout/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T19:37:52.175357+00:00",
+    "finished_at_utc": "2026-11-30T19:37:52.738935+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "replayed_named_bounds": true,
+        "area_only_lock": true,
+        "separate_ODE_and_clock": true,
+        "fine_active_identified": true,
+        "null_and_early_controls": true,
+        "damaged_record_rejected": true
+      },
+      "profile": "fast",
+      "areas": {
+        "reference": [
+          0.2500000000000001,
+          1.9775390625000007,
+          3.8891239250002565
+        ],
+        "second": [
+          0.2500000000000001,
+          1.4361455588740397,
+          3.0398483192930006
+        ],
+        "null": [
+          0.2500000000000001,
+          1.9775390625000007,
+          4.197696685791017
+        ]
+      },
+      "step_in_model_units": {
+        "fine": 1e-05,
+        "coarse": 0.01
+      },
+      "raw_synthetic": {
+        "K7": {
+          "1.1/fine": {
+            "ticks": [
+              41347,
+              77077,
+              126243,
+              186748
+            ],
+            "D_over_C_interval": [
+              1.6933195264616159,
+              1.6934702902404208
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          },
+          "1.1/coarse": {
+            "ticks": [
+              13056,
+              13091,
+              13141,
+              13201
+            ],
+            "D_over_C_interval": [
+              1.6388888888888888,
+              1.7941176470588236
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          },
+          "1.6/fine": {
+            "ticks": [
+              41347,
+              77077,
+              126243,
+              284949
+            ],
+            "D_over_C_interval": [
+              4.4416613025104255,
+              4.441965910045061
+            ],
+            "compatible": [
+              "late"
+            ]
+          },
+          "1.6/coarse": {
+            "ticks": [
+              13056,
+              13091,
+              13141,
+              13299
+            ],
+            "D_over_C_interval": [
+              4.361111111111111,
+              4.676470588235294
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          }
+        },
+        "M2": {
+          "1.1/fine": {
+            "ticks": [
+              41347,
+              77077,
+              126243,
+              186748
+            ],
+            "D_over_C_interval": [
+              1.6933195264616159,
+              1.6934702902404208
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          },
+          "1.1/coarse": {
+            "ticks": [
+              13056,
+              13091,
+              13141,
+              13201
+            ],
+            "D_over_C_interval": [
+              1.6388888888888888,
+              1.7941176470588236
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          },
+          "1.6/fine": {
+            "ticks": [
+              41347,
+              77077,
+              126243,
+              285991
+            ],
+            "D_over_C_interval": [
+              4.4708236545296804,
+              4.4711298944834725
+            ],
+            "compatible": [
+              "full"
+            ]
+          },
+          "1.6/coarse": {
+            "ticks": [
+              13056,
+              13091,
+              13141,
+              13300
+            ],
+            "D_over_C_interval": [
+              4.388888888888889,
+              4.705882352941177
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          }
+        },
+        "R9": {
+          "1.1/fine": {
+            "ticks": [
+              41347,
+              77077,
+              126243,
+              186748
+            ],
+            "D_over_C_interval": [
+              1.6933195264616159,
+              1.6934702902404208
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          },
+          "1.1/coarse": {
+            "ticks": [
+              13056,
+              13091,
+              13141,
+              13201
+            ],
+            "D_over_C_interval": [
+              1.6388888888888888,
+              1.7941176470588236
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          },
+          "1.6/fine": {
+            "ticks": [
+              41347,
+              77077,
+              126243,
+              286438
+            ],
+            "D_over_C_interval": [
+              4.483333799781702,
+              4.4836407400151135
+            ],
+            "compatible": [
+              "early"
+            ]
+          },
+          "1.6/coarse": {
+            "ticks": [
+              13056,
+              13091,
+              13141,
+              13301
+            ],
+            "D_over_C_interval": [
+              4.416666666666667,
+              4.735294117647059
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          }
+        },
+        "H5": {
+          "1.1/fine": {
+            "ticks": [
+              41347,
+              77077,
+              126243,
+              186748
+            ],
+            "D_over_C_interval": [
+              1.6933195264616159,
+              1.6934702902404208
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          },
+          "1.1/coarse": {
+            "ticks": [
+              13056,
+              13091,
+              13141,
+              13201
+            ],
+            "D_over_C_interval": [
+              1.6388888888888888,
+              1.7941176470588236
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          },
+          "1.6/fine": {
+            "ticks": [
+              41347,
+              77077,
+              126243,
+              288379
+            ],
+            "D_over_C_interval": [
+              4.53765637681565,
+              4.537966357860562
+            ],
+            "compatible": [
+              "early"
+            ]
+          },
+          "1.6/coarse": {
+            "ticks": [
+              13056,
+              13091,
+              13141,
+              13303
+            ],
+            "D_over_C_interval": [
+              4.472222222222222,
+              4.794117647058823
+            ],
+            "compatible": [
+              "early",
+              "full"
+            ]
+          }
+        },
+        "J8": {
+          "1.1/fine": {
+            "ticks": [
+              41347,
+              77077,
+              126243,
+              186748
+            ],
+            "D_over_C_interval": [
+              1.6933195264616159,
+              1.6934702902404208
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          },
+          "1.1/coarse": {
+            "ticks": [
+              13056,
+              13091,
+              13141,
+              13201
+            ],
+            "D_over_C_interval": [
+              1.6388888888888888,
+              1.7941176470588236
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          },
+          "1.6/fine": {
+            "ticks": [
+              41347,
+              77077,
+              126243,
+              285643
+            ],
+            "D_over_C_interval": [
+              4.461084212588508,
+              4.461389907358169
+            ],
+            "compatible": [
+              "late"
+            ]
+          },
+          "1.6/coarse": {
+            "ticks": [
+              13056,
+              13091,
+              13141,
+              13300
+            ],
+            "D_over_C_interval": [
+              4.388888888888889,
+              4.705882352941177
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          }
+        },
+        "W1": {
+          "1.1/fine": {
+            "ticks": [
+              41347,
+              77077,
+              126243,
+              186748
+            ],
+            "D_over_C_interval": [
+              1.6933195264616159,
+              1.6934702902404208
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          },
+          "1.1/coarse": {
+            "ticks": [
+              13056,
+              13091,
+              13141,
+              13201
+            ],
+            "D_over_C_interval": [
+              1.6388888888888888,
+              1.7941176470588236
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          },
+          "1.6/fine": {
+            "ticks": [
+              41347,
+              77077,
+              126243,
+              287599
+            ],
+            "D_over_C_interval": [
+              4.5158265931544035,
+              4.516135352234879
+            ],
+            "compatible": [
+              "full"
+            ]
+          },
+          "1.6/coarse": {
+            "ticks": [
+              13056,
+              13091,
+              13141,
+              13302
+            ],
+            "D_over_C_interval": [
+              4.444444444444445,
+              4.764705882352941
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          }
+        },
+        "V4": {
+          "1.1/fine": {
+            "ticks": [
+              41347,
+              77077,
+              126243,
+              186748
+            ],
+            "D_over_C_interval": [
+              1.6933195264616159,
+              1.6934702902404208
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          },
+          "1.1/coarse": {
+            "ticks": [
+              13056,
+              13091,
+              13141,
+              13201
+            ],
+            "D_over_C_interval": [
+              1.6388888888888888,
+              1.7941176470588236
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          },
+          "1.6/fine": {
+            "ticks": [
+              41347,
+              77077,
+              126243,
+              284949
+            ],
+            "D_over_C_interval": [
+              4.4416613025104255,
+              4.441965910045061
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          },
+          "1.6/coarse": {
+            "ticks": [
+              13056,
+              13091,
+              13141,
+              13299
+            ],
+            "D_over_C_interval": [
+              4.361111111111111,
+              4.676470588235294
+            ],
+            "compatible": [
+              "early",
+              "full",
+              "late"
+            ]
+          }
+        }
+      },
+      "synthetic_source_key": {
+        "K7": "late",
+        "M2": "full",
+        "R9": "early",
+        "H5": "early",
+        "J8": "late",
+        "W1": "full",
+        "V4": "full"
+      },
+      "classification_counts_by_set_size": {
+        "reference/1.1/fine": {
+          "3": 3
+        },
+        "reference/1.1/coarse": {
+          "3": 3
+        },
+        "reference/1.6/fine": {
+          "1": 3
+        },
+        "reference/1.6/coarse": {
+          "3": 3
+        },
+        "second/1.1/fine": {
+          "3": 3
+        },
+        "second/1.1/coarse": {
+          "3": 3
+        },
+        "second/1.6/fine": {
+          "1": 3
+        },
+        "second/1.6/coarse": {
+          "2": 1,
+          "3": 2
+        },
+        "null/1.1/fine": {
+          "3": 1
+        },
+        "null/1.1/coarse": {
+          "3": 1
+        },
+        "null/1.6/fine": {
+          "3": 1
+        },
+        "null/1.6/coarse": {
+          "3": 1
+        }
+      },
+      "shifted_fourth_control": {
+        "ticks": [
+          41347,
+          77077,
+          126243,
+          325991
+        ],
+        "D_over_C_interval": [
+          5.59029973972181,
+          5.590668644518458
+        ],
+        "compatible": []
+      },
+      "tested_area_grid": {},
+      "max_stamp_error": 8.881784197001252e-15,
+      "max_lock_error": 0.0,
+      "physical_areas": null,
+      "physical_ticks": null,
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "b8ddfbaebc4ee06454bced2ed8548a6a738bd73fc6b9f9531ade630167e5a0a3"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "На двух модельных калибровках три профиля различимы при четвёртом радиусе 1.60 и шаге 0.00001; нулевая связь, ранний четвёртый срез и искажённая запись дают предусмотренные контроли. Невязка независимых решений меньше 1e-9.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Синтетические повторы в заданном кинетическом и оптическом словаре. Физические площади, ошибки их регистрации, независимые тики и форма связи неизвестны."
+    ],
+    "next_test": "При штатном ходе записать три площади на именованных границах, затем на независимом повторе четыре тика с поздним четвёртым срезом. Учесть ошибки площадей и прибора."
+  }
+}
