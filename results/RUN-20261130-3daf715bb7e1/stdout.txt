@@ -1,0 +1,257 @@
+{
+  "assertions": {
+    "coverage": true,
+    "schedules": true,
+    "native_transport_and_balances": true,
+    "crossed_natural_outputs": true
+  },
+  "profile": "deep",
+  "forecast_met": true,
+  "scores": {
+    "LR": {
+      "G0": 2,
+      "executed": 10
+    },
+    "RL": {
+      "G0": 2,
+      "executed": 10
+    }
+  },
+  "matrix": [
+    {
+      "left": 1,
+      "right": -2,
+      "order": "RL",
+      "prefix": true,
+      "G0": 1,
+      "G6": 0,
+      "size_in": 8,
+      "size_out": 8,
+      "first_external": "I6",
+      "first_read": "Q6",
+      "input_R": [
+        3,
+        -2
+      ],
+      "candidate": [
+        2,
+        -3
+      ],
+      "executed": false,
+      "word": 3,
+      "D": 0
+    },
+    {
+      "left": 1,
+      "right": -1,
+      "order": "RL",
+      "prefix": true,
+      "G0": 1,
+      "G6": 0,
+      "size_in": 8,
+      "size_out": 8,
+      "first_external": "I6",
+      "first_read": "Q6",
+      "input_R": [
+        3,
+        -1
+      ],
+      "candidate": [
+        2,
+        -2
+      ],
+      "executed": false,
+      "word": 3,
+      "D": 0
+    },
+    {
+      "left": 1,
+      "right": 0,
+      "order": "RL",
+      "prefix": true,
+      "G0": 1,
+      "G6": 1,
+      "size_in": 8,
+      "size_out": 7,
+      "first_external": null,
+      "first_read": null,
+      "input_R": [
+        3,
+        0
+      ],
+      "candidate": [
+        2,
+        -1
+      ],
+      "executed": true,
+      "word": 7,
+      "D": 1
+    },
+    {
+      "left": 1,
+      "right": 1,
+      "order": "RL",
+      "prefix": true,
+      "G0": 0,
+      "G6": 1,
+      "size_in": 8,
+      "size_out": 7,
+      "first_external": null,
+      "first_read": null,
+      "input_R": [
+        3,
+        1
+      ],
+      "candidate": [
+        2,
+        0
+      ],
+      "executed": true,
+      "word": 7,
+      "D": 1
+    },
+    {
+      "left": 1,
+      "right": 2,
+      "order": "RL",
+      "prefix": true,
+      "G0": 0,
+      "G6": 1,
+      "size_in": 8,
+      "size_out": 7,
+      "first_external": null,
+      "first_read": null,
+      "input_R": [
+        3,
+        2
+      ],
+      "candidate": [
+        2,
+        1
+      ],
+      "executed": true,
+      "word": 7,
+      "D": 1
+    },
+    {
+      "left": 2,
+      "right": -2,
+      "order": "RL",
+      "prefix": true,
+      "G0": 1,
+      "G6": 0,
+      "size_in": 8,
+      "size_out": 8,
+      "first_external": "I6",
+      "first_read": "Q6",
+      "input_R": [
+        3,
+        -2
+      ],
+      "candidate": [
+        2,
+        -3
+      ],
+      "executed": false,
+      "word": 3,
+      "D": 0
+    },
+    {
+      "left": 2,
+      "right": -1,
+      "order": "RL",
+      "prefix": true,
+      "G0": 1,
+      "G6": 0,
+      "size_in": 8,
+      "size_out": 8,
+      "first_external": "I6",
+      "first_read": "Q6",
+      "input_R": [
+        3,
+        -1
+      ],
+      "candidate": [
+        2,
+        -2
+      ],
+      "executed": false,
+      "word": 3,
+      "D": 0
+    },
+    {
+      "left": 2,
+      "right": 0,
+      "order": "RL",
+      "prefix": true,
+      "G0": 1,
+      "G6": 1,
+      "size_in": 8,
+      "size_out": 7,
+      "first_external": null,
+      "first_read": null,
+      "input_R": [
+        3,
+        0
+      ],
+      "candidate": [
+        2,
+        -1
+      ],
+      "executed": true,
+      "word": 7,
+      "D": 1
+    },
+    {
+      "left": 2,
+      "right": 1,
+      "order": "RL",
+      "prefix": true,
+      "G0": 0,
+      "G6": 1,
+      "size_in": 8,
+      "size_out": 7,
+      "first_external": null,
+      "first_read": null,
+      "input_R": [
+        3,
+        1
+      ],
+      "candidate": [
+        2,
+        0
+      ],
+      "executed": true,
+      "word": 7,
+      "D": 1
+    },
+    {
+      "left": 2,
+      "right": 2,
+      "order": "RL",
+      "prefix": true,
+      "G0": 0,
+      "G6": 1,
+      "size_in": 8,
+      "size_out": 7,
+      "first_external": null,
+      "first_read": null,
+      "input_R": [
+        3,
+        2
+      ],
+      "candidate": [
+        2,
+        1
+      ],
+      "executed": true,
+      "word": 7,
+      "D": 1
+    }
+  ],
+  "trace_sha256": "96f148b6f3e0c7c7aa24866f3097008de05b5a51cd10f8a5b7605bf9ef951b4e",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}

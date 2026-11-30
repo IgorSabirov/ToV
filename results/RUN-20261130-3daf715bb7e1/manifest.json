@@ -1,0 +1,395 @@
+{
+  "run_id": "RUN-20261130-3daf715bb7e1",
+  "experiment_id": "EXP-q10-i6-read",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "1aae0489d5a1a684a9159dab31a55b8439753a37",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q10-i6-read/protocol.json",
+        "sha256": "25501fd9560a1f1f54a98079812eff57ce1fc97042a54fc170e3e134ed76e508"
+      },
+      {
+        "path": "experiments/EXP-q10-i6-read/check.py",
+        "sha256": "fa70568a0461f8d983477e3947e98e333b96358382098f249640a2aecec9bf30"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q10-veto-lineage/native.py",
+        "sha256": "4f370fafbb63eef7269d92c89fcd436532b4cf510d3c1733b7a03607616f2a4c"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/check.py",
+        "sha256": "f107c4897709a6d39418f0a213caa0fa950b9edc26bfced3eb5c6afb1cd09c96"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      },
+      {
+        "path": "experiments/EXP-q10-lorentz/seams.py",
+        "sha256": "39d942e722b6933550d5970a75d60ad20dc5e8b0ee0973b4b5b8425a4fc4d7b5"
+      },
+      {
+        "path": "experiments/EXP-q10-veto-arrival/ordered.py",
+        "sha256": "7cf182637e3cbfb1f555590f41a433bbb214b84afeb9add0c8c0e43489f45995"
+      },
+      {
+        "path": "experiments/EXP-q10-local-arrival/arrival.py",
+        "sha256": "54dff70b5830919823759c4fc1d1a5c075ef3f075c3760de34df0b351722a15b"
+      },
+      {
+        "path": "experiments/EXP-q10-veto-lineage/journal.py",
+        "sha256": "b854dda71bf29e9499df909ca0f5b22ff93a421505ac17ba8e34f9a1f12edbcf"
+      },
+      {
+        "path": "experiments/EXP-q10-native-writer/check.py",
+        "sha256": "848bde54d4b5cb65a90623cc1015d9a15a152c3a078e38d7be9044e12805182a"
+      },
+      {
+        "path": "experiments/EXP-q10-delayed-reset/check.py",
+        "sha256": "9df15cab706376f7a229d21483e0a90f3d3135101215deae4d98bca6272a1759"
+      },
+      {
+        "path": "experiments/EXP-q10-left-shift/check.py",
+        "sha256": "2e464ed6567d4c960a488bb4574a54ad9d8fb996aaf51568188c17834db653ca"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "25501fd9560a1f1f54a98079812eff57ce1fc97042a54fc170e3e134ed76e508",
+    "config_path": "experiments/EXP-q10-i6-read/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q10-i6-read/PLAN.md",
+        "sha256": "4184e58f1f784c0b609b3362126d63b32fb3dae397c26c7b312a837187914959"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q10-i6-read/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:48:00.368587+00:00",
+    "finished_at_utc": "2026-11-30T20:48:00.814905+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "coverage": true,
+        "schedules": true,
+        "native_transport_and_balances": true,
+        "crossed_natural_outputs": true
+      },
+      "profile": "deep",
+      "forecast_met": true,
+      "scores": {
+        "LR": {
+          "G0": 2,
+          "executed": 10
+        },
+        "RL": {
+          "G0": 2,
+          "executed": 10
+        }
+      },
+      "matrix": [
+        {
+          "left": 1,
+          "right": -2,
+          "order": "RL",
+          "prefix": true,
+          "G0": 1,
+          "G6": 0,
+          "size_in": 8,
+          "size_out": 8,
+          "first_external": "I6",
+          "first_read": "Q6",
+          "input_R": [
+            3,
+            -2
+          ],
+          "candidate": [
+            2,
+            -3
+          ],
+          "executed": false,
+          "word": 3,
+          "D": 0
+        },
+        {
+          "left": 1,
+          "right": -1,
+          "order": "RL",
+          "prefix": true,
+          "G0": 1,
+          "G6": 0,
+          "size_in": 8,
+          "size_out": 8,
+          "first_external": "I6",
+          "first_read": "Q6",
+          "input_R": [
+            3,
+            -1
+          ],
+          "candidate": [
+            2,
+            -2
+          ],
+          "executed": false,
+          "word": 3,
+          "D": 0
+        },
+        {
+          "left": 1,
+          "right": 0,
+          "order": "RL",
+          "prefix": true,
+          "G0": 1,
+          "G6": 1,
+          "size_in": 8,
+          "size_out": 7,
+          "first_external": null,
+          "first_read": null,
+          "input_R": [
+            3,
+            0
+          ],
+          "candidate": [
+            2,
+            -1
+          ],
+          "executed": true,
+          "word": 7,
+          "D": 1
+        },
+        {
+          "left": 1,
+          "right": 1,
+          "order": "RL",
+          "prefix": true,
+          "G0": 0,
+          "G6": 1,
+          "size_in": 8,
+          "size_out": 7,
+          "first_external": null,
+          "first_read": null,
+          "input_R": [
+            3,
+            1
+          ],
+          "candidate": [
+            2,
+            0
+          ],
+          "executed": true,
+          "word": 7,
+          "D": 1
+        },
+        {
+          "left": 1,
+          "right": 2,
+          "order": "RL",
+          "prefix": true,
+          "G0": 0,
+          "G6": 1,
+          "size_in": 8,
+          "size_out": 7,
+          "first_external": null,
+          "first_read": null,
+          "input_R": [
+            3,
+            2
+          ],
+          "candidate": [
+            2,
+            1
+          ],
+          "executed": true,
+          "word": 7,
+          "D": 1
+        },
+        {
+          "left": 2,
+          "right": -2,
+          "order": "RL",
+          "prefix": true,
+          "G0": 1,
+          "G6": 0,
+          "size_in": 8,
+          "size_out": 8,
+          "first_external": "I6",
+          "first_read": "Q6",
+          "input_R": [
+            3,
+            -2
+          ],
+          "candidate": [
+            2,
+            -3
+          ],
+          "executed": false,
+          "word": 3,
+          "D": 0
+        },
+        {
+          "left": 2,
+          "right": -1,
+          "order": "RL",
+          "prefix": true,
+          "G0": 1,
+          "G6": 0,
+          "size_in": 8,
+          "size_out": 8,
+          "first_external": "I6",
+          "first_read": "Q6",
+          "input_R": [
+            3,
+            -1
+          ],
+          "candidate": [
+            2,
+            -2
+          ],
+          "executed": false,
+          "word": 3,
+          "D": 0
+        },
+        {
+          "left": 2,
+          "right": 0,
+          "order": "RL",
+          "prefix": true,
+          "G0": 1,
+          "G6": 1,
+          "size_in": 8,
+          "size_out": 7,
+          "first_external": null,
+          "first_read": null,
+          "input_R": [
+            3,
+            0
+          ],
+          "candidate": [
+            2,
+            -1
+          ],
+          "executed": true,
+          "word": 7,
+          "D": 1
+        },
+        {
+          "left": 2,
+          "right": 1,
+          "order": "RL",
+          "prefix": true,
+          "G0": 0,
+          "G6": 1,
+          "size_in": 8,
+          "size_out": 7,
+          "first_external": null,
+          "first_read": null,
+          "input_R": [
+            3,
+            1
+          ],
+          "candidate": [
+            2,
+            0
+          ],
+          "executed": true,
+          "word": 7,
+          "D": 1
+        },
+        {
+          "left": 2,
+          "right": 2,
+          "order": "RL",
+          "prefix": true,
+          "G0": 0,
+          "G6": 1,
+          "size_in": 8,
+          "size_out": 7,
+          "first_external": null,
+          "first_read": null,
+          "input_R": [
+            3,
+            2
+          ],
+          "candidate": [
+            2,
+            1
+          ],
+          "executed": true,
+          "word": 7,
+          "D": 1
+        }
+      ],
+      "trace_sha256": "96f148b6f3e0c7c7aa24866f3097008de05b5a51cd10f8a5b7605bf9ef951b4e",
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "345846a83c5f8c1eb332ed2e631f678bee582b74cd487d575166744f016d5988"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "trace.json.xz",
+      "sha256": "e12fe3b6b74d6c8c8108b60a321da87a37826c653ee4f6550e0fd9d629477300"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Сравнить заранее заданные слова 3/7, размеры 8/7 и оба допуска на десяти приготовлениях. Проверить встречный обмен полных выходов при смене только j_R.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Маски (5,5), энергии (3,3), j_L=1,2 и j_R от −2 до 2; правое исполнение проверено на I₆, исходное местное чтение — на Q₆."
+    ],
+    "next_test": "Проверить, при каких других приготовлениях и именованных контактах тот же перенос порта позволяет исходному прибору зарегистрировать исполнение."
+  }
+}
