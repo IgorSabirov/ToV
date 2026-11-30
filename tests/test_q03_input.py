@@ -323,3 +323,37 @@ class Q03Input(unittest.TestCase):
             self.assertEqual((branch['q3_word'],branch['q4_edges'],branch['reads'][-1]['stock']),(3,2,0))
             self.assertEqual([(r['tick'],r['absorbed']) for r in branch['reads'] if any(r['absorbed'])],
                              [(times[0],[1,1]),(times[1],[0,1])])
+
+    def test_right_a1_handoff_reproduces_the_reciprocal_timing_exchange(self):
+        key = 'marked_circle_right_a1'
+        self.assertIn(key, read('closure/Q10.json')['outputs']['Q-03'])
+        packet = read(f'closure/inputs/{key}.json')
+        data = read(packet['source_stdout'])
+        original = read(packet['original_manifest'])
+        self.assertEqual(original['source']['commit'], packet['design_commit'])
+        manifest = read(packet['source_manifest'])
+        self.assertEqual((manifest['status'],manifest['source']['commit']),('passed',packet['execution_commit']))
+        self.assertEqual(manifest['diagnostics']['details'], data)
+        self.assertEqual(packet['cases'], data['cases'])
+        self.assertTrue(packet['full_exchange'] and data['full_exchange'])
+        self.assertEqual(packet['comparisons'], data['comparisons'])
+        archive = read(packet['source_snapshots'])['cases']['reference']['arms']
+        for phase, native in [('initial',3),('after_initial_I',2)]:
+            case = packet['cases'][phase]
+            self.assertEqual(case['q4_digest'], archive[phase]['q4_digest'])
+            self.assertEqual(case['branches']['control']['reads'], archive[phase]['reads'])
+            for arm, word in [('control',native),('crossed',native ^ 1)]:
+                row = case['branches'][arm]
+                old = original['diagnostics']['details']['cases'][phase]['branches'][arm]
+                self.assertEqual(row['reads'], old['reads'])
+                self.assertEqual(row['edits'], [] if arm=='control' else [[row['q4_path'][-1][0],native,word]])
+                self.assertEqual([v for v,_ in row['q4_path']], [v for v,_ in archive[phase]['q4_path']])
+                self.assertEqual(row['balance_checks'],22)
+                fast = word==2
+                expected_words = {'l(21)':8,'r(21)':4 if fast else 5}
+                central = [entry['words_at_21'] for entry in row['trace'] if 'words_at_21' in entry]
+                self.assertEqual(central, [expected_words, {'21':12} if fast else expected_words])
+                times = [6,10] if fast else [8,12]
+                self.assertEqual([(r['tick'],tags) for r,tags in zip(row['reads'],row['detected']) if any(tags)],
+                                 [(times[0],['R4','L4']),(times[1],[None,'L8'])])
+                self.assertEqual([r['stock'] for r in row['reads']], [0,0,0,0] if fast else [2,0,1,0])
