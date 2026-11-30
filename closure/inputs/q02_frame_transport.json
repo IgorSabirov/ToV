@@ -1,0 +1,185 @@
+{
+  "producer": "Q-02",
+  "recipient": "Q10",
+  "interface": "IF-Q02-Q10-TRANSPORT",
+  "preparation": {
+    "model": "R133",
+    "initial_ring": [
+      [
+        [
+          "atom",
+          0
+        ],
+        1
+      ],
+      [
+        [
+          "atom",
+          1
+        ],
+        2
+      ],
+      [
+        [
+          "atom",
+          2
+        ],
+        12
+      ]
+    ],
+    "initial_mark": [
+      "atom",
+      1
+    ],
+    "histories": [
+      "MSQ",
+      "SMQ"
+    ],
+    "group": "SU(2)",
+    "probe": "q_A=eta_port=e1",
+    "phase_reference": "common coherent port",
+    "units": "dimensionless"
+  },
+  "final_ring": [
+    [
+      [
+        "v",
+        [
+          "atom",
+          1
+        ],
+        [
+          "l",
+          [
+            "l",
+            [
+              "atom",
+              2
+            ]
+          ]
+        ]
+      ],
+      2
+    ],
+    [
+      [
+        "v",
+        [
+          "r",
+          [
+            "l",
+            [
+              "atom",
+              2
+            ]
+          ]
+        ],
+        [
+          "l",
+          [
+            "r",
+            [
+              "atom",
+              2
+            ]
+          ]
+        ]
+      ],
+      12
+    ],
+    [
+      [
+        "v",
+        [
+          "r",
+          [
+            "r",
+            [
+              "atom",
+              2
+            ]
+          ]
+        ],
+        [
+          "atom",
+          0
+        ]
+      ],
+      1
+    ]
+  ],
+  "base": [
+    "v",
+    [
+      "atom",
+      1
+    ],
+    [
+      "l",
+      [
+        "l",
+        [
+          "atom",
+          2
+        ]
+      ]
+    ]
+  ],
+  "frame": "inherited from A",
+  "matrix_encoding": "entries are [Re, Im] as rational strings",
+  "covariant": {
+    "based_holonomy": [
+      [
+        [
+          "-37/125",
+          "-12/125"
+        ],
+        [
+          "84/125",
+          "84/125"
+        ]
+      ],
+      [
+        [
+          "-84/125",
+          "84/125"
+        ],
+        [
+          "-37/125",
+          "12/125"
+        ]
+      ]
+    ],
+    "matter_projector": [
+      [
+        [
+          "9/25",
+          "0"
+        ],
+        [
+          "0",
+          "-12/25"
+        ]
+      ],
+      [
+        [
+          "0",
+          "12/25"
+        ],
+        [
+          "16/25",
+          "0"
+        ]
+      ]
+    ]
+  },
+  "invariant": {
+    "wilson_trace_half": "-37/125",
+    "probe_probability": "9/25",
+    "coherent_contact": [
+      "12/25",
+      "-12/25"
+    ]
+  },
+  "scope": "One named full F from (1,2,12); the declared links, port and two histories."
+}

@@ -1,0 +1,374 @@
+{
+  "run_id": "RUN-20261130-9d0bedfee5b0",
+  "experiment_id": "EXP-q02-frame-transport",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "e787a7dd03c73073b624d60df5c907d1f436fe84",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q02-frame-transport/protocol.json",
+        "sha256": "a1b8dba48d3f8b6d3c99e4daa58fa5be31468019db6fc95e24dd19400760404f"
+      },
+      {
+        "path": "experiments/EXP-q02-frame-transport/check.py",
+        "sha256": "fc4369394652c04de8795af324749a3ff5648e2155fb8de06dedc4666b8e1042"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-r133-marked-spinor/check.py",
+        "sha256": "652354780624b154d8c7a4c8f61aed9107255732df67ab57296919622d44e513"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "a1b8dba48d3f8b6d3c99e4daa58fa5be31468019db6fc95e24dd19400760404f",
+    "config_path": "experiments/EXP-q02-frame-transport/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-r133-marked-spinor/PROTOCOL.md",
+        "sha256": "498fad251cb7a27802a5938cc0837f8209f1c5449eaa0449bcdc4978262f37f3"
+      },
+      {
+        "path": "experiments/EXP-q02-frame-transport/PROTOCOL.md",
+        "sha256": "d1e27adf246767b21c7e86f65cf9cabd476f1bc13b4812e6b3fc5a9bdd445ff9"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q02-frame-transport/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T19:07:50.533070+00:00",
+    "finished_at_utc": "2026-11-30T19:07:50.788010+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "q8_covariance": true,
+        "q8_complete": true,
+        "q8_trace_counts": true,
+        "same_trace_wrong_matrix": true,
+        "MS_named_step": true,
+        "MS_based_holonomy": true,
+        "MS_matter_covariance": true,
+        "SM_named_step": true,
+        "SM_based_holonomy": true,
+        "SM_matter_covariance": true,
+        "same_full_decorated_endpoint": true,
+        "wrong_material_transport": true,
+        "relative_centre_sign": true,
+        "port_quadratures_nonzero": true,
+        "observable_domains": true
+      },
+      "q8": {
+        "link_triples": 512,
+        "frame_triples": 512,
+        "combinations": 262144,
+        "matrix_changed": 98304,
+        "wilson_histogram": {
+          "1": 64,
+          "-1": 64,
+          "0": 384
+        },
+        "failures": {
+          "matrix": 0,
+          "trace": 0,
+          "cyclic_base": 0,
+          "reverse": 0
+        },
+        "opposite_order": {
+          "xy": [
+            [
+              [
+                "0",
+                "-1"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ],
+            [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "1"
+              ]
+            ]
+          ],
+          "yx": [
+            [
+              [
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "0"
+              ]
+            ],
+            [
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "-1"
+              ]
+            ]
+          ]
+        }
+      },
+      "material_controls": {
+        "omit": {
+          "same_graph_and_links": true,
+          "projector_distance": "4/5",
+          "coherent_contact": [
+            "4/5",
+            "0"
+          ]
+        },
+        "sign": {
+          "same_graph_and_links": true,
+          "projector_distance": "0",
+          "coherent_contact": [
+            "-12/25",
+            "12/25"
+          ]
+        }
+      },
+      "outputs": {
+        "q02_frame_transport": {
+          "producer": "Q-02",
+          "recipient": "Q10",
+          "interface": "IF-Q02-Q10-TRANSPORT",
+          "preparation": {
+            "model": "R133",
+            "initial_ring": [
+              [
+                [
+                  "atom",
+                  0
+                ],
+                1
+              ],
+              [
+                [
+                  "atom",
+                  1
+                ],
+                2
+              ],
+              [
+                [
+                  "atom",
+                  2
+                ],
+                12
+              ]
+            ],
+            "initial_mark": [
+              "atom",
+              1
+            ],
+            "histories": [
+              "MSQ",
+              "SMQ"
+            ],
+            "group": "SU(2)",
+            "probe": "q_A=eta_port=e1",
+            "phase_reference": "common coherent port",
+            "units": "dimensionless"
+          },
+          "final_ring": [
+            [
+              [
+                "v",
+                [
+                  "atom",
+                  1
+                ],
+                [
+                  "l",
+                  [
+                    "l",
+                    [
+                      "atom",
+                      2
+                    ]
+                  ]
+                ]
+              ],
+              2
+            ],
+            [
+              [
+                "v",
+                [
+                  "r",
+                  [
+                    "l",
+                    [
+                      "atom",
+                      2
+                    ]
+                  ]
+                ],
+                [
+                  "l",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      2
+                    ]
+                  ]
+                ]
+              ],
+              12
+            ],
+            [
+              [
+                "v",
+                [
+                  "r",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      2
+                    ]
+                  ]
+                ],
+                [
+                  "atom",
+                  0
+                ]
+              ],
+              1
+            ]
+          ],
+          "base": [
+            "v",
+            [
+              "atom",
+              1
+            ],
+            [
+              "l",
+              [
+                "l",
+                [
+                  "atom",
+                  2
+                ]
+              ]
+            ]
+          ],
+          "frame": "inherited from A",
+          "matrix_encoding": "entries are [Re, Im] as rational strings",
+          "covariant": {
+            "based_holonomy": [
+              [
+                [
+                  "-37/125",
+                  "-12/125"
+                ],
+                [
+                  "84/125",
+                  "84/125"
+                ]
+              ],
+              [
+                [
+                  "-84/125",
+                  "84/125"
+                ],
+                [
+                  "-37/125",
+                  "12/125"
+                ]
+              ]
+            ],
+            "matter_projector": [
+              [
+                [
+                  "9/25",
+                  "0"
+                ],
+                [
+                  "0",
+                  "-12/25"
+                ]
+              ],
+              [
+                [
+                  "0",
+                  "12/25"
+                ],
+                [
+                  "16/25",
+                  "0"
+                ]
+              ]
+            ]
+          },
+          "invariant": {
+            "wilson_trace_half": "-37/125",
+            "probe_probability": "9/25",
+            "coherent_contact": [
+              "12/25",
+              "-12/25"
+            ]
+          },
+          "scope": "One named full F from (1,2,12); the declared links, port and two histories."
+        }
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "f8e3326797d7c32d555e6c1311a2c35e355316e6e328bfb00b6e4604f17819b0"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Нулевая точная невязка законов смены репера на полном Q8-треугольнике и в обеих именованных историях R133. Обе истории имеют общий декорированный выход. Каждый заданный дефект различим предписанным каналом.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Конечный перебор Q8; для изменяющегося графа одна подготовка SU(2), один F и фиксированная фазовая опора."
+    ],
+    "next_test": "Проверить тот же набор показаний на другой подготовке с взаимодействующими ходами и известными именами читателя и владельца."
+  }
+}

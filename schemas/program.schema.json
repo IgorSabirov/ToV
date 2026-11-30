@@ -814,6 +814,17 @@
             ],
             "additionalProperties": false
           }
+        },
+        "received": {
+          "description": "Published input files under closure/inputs, keyed by producer output; each value names its verified RUN.",
+          "type": "object",
+          "propertyNames": {
+            "pattern": "^[a-z][a-z0-9_]*$"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^RUN-[0-9]{8}-[a-zA-Z0-9]+$"
+          }
         }
       },
       "required": [
