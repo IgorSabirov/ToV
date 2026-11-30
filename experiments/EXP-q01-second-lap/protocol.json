@@ -1,0 +1,41 @@
+{
+  "id": "EXP-q01-second-lap",
+  "version": 1,
+  "question_ids": [
+    "Q-01"
+  ],
+  "package": "A",
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "data_paths": [
+    "experiments/EXP-q01-second-lap/PROTOCOL.md",
+    "experiments/EXP-q01-local-witness/placements.csv"
+  ],
+  "entry": "audit.py",
+  "code_paths": [
+    "experiments/EXP-q01-local-witness/witness.py",
+    "experiments/EXP-q01-confirm/confirm.py",
+    "experiments/EXP-q01-permission/permission.py",
+    "experiments/EXP-q01-signal/signal_trace.py",
+    "experiments/EXP-q01-exchange/exchange.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "observable": "Два сырых отсчёта следующего прохода, такт снятия записи, локальные решения, число вершин, излучение и остаток энергии.",
+  "criterion": "Во всех размещениях при утрате первого прохода достаточно одного из двух отсчётов второго для общего ожидания. В исправном контроле все пять слияний сохраняют именованный эталон.",
+  "argument": "Сравнить сроки возврата 24 и 48 тактов при одних и тех же потерях и проследить все 768 сырых чтений. По отдельности и вместе стереть оба отсчёта повторного прохода.",
+  "limit": "Пять адресуемых швов, известный период 24, сохранная нейтральная пара, общий срок контакта 768 и хотя бы одно доставленное чтение из второго прохода после полного стирания первого. Физическая калибровка h открыта.",
+  "next_test": "Для шва с полностью стёртыми обоими проходами сравнить безопасное ожидание и возможность исправного контакта при тех же местных наблюдениях."
+}

@@ -12,6 +12,7 @@ CONTACT = 768
 
 @dataclass
 class Witness(Receiver):
+    restore_laps = 1
     heard_foreign_no: bool = False
     written_at: int | None = None
 
@@ -43,7 +44,7 @@ class Witness(Receiver):
         if tick < RELAY + N and pair == baseline:
             self.written_at = tick
             return 'relay_no'
-        if self.written_at is not None and tick == self.written_at + N:
+        if self.written_at is not None and tick == self.written_at + self.restore_laps * N:
             assert pair == baseline[::-1]
             return 'restore_relay'
         return None
