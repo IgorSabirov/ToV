@@ -132,7 +132,7 @@ def permits(armed, replies):
 
 
 def attempt(start, *, erasures=None, silent_since=None, veto_sender=False, check_native=False,
-            read_both=False, trace_site=None):
+            read_both=False, trace_site=None, station_type=Receiver, contact_tick=CONTACT):
     erasures = erasures or {}
     silent_since = silent_since or {}
     ring = start.ring
@@ -140,7 +140,7 @@ def attempt(start, *, erasures=None, silent_since=None, veto_sender=False, check
     for i, (name, m) in enumerate(ring):
         if m == 2 and ring[i-1][1] == 1:
             energy = start.carriers[name][0]
-            stations[i] = Receiver(True, energy == 6, energy, read_both=read_both)
+            stations[i] = station_type(True, energy == 6, energy, read_both=read_both)
     assert len(stations)==SEAMS and sum(p.is_payer for p in stations.values())==1
     log = []
     raw_trace = []
@@ -150,9 +150,9 @@ def attempt(start, *, erasures=None, silent_since=None, veto_sender=False, check
     name_slices = transport_names(tuple(n for n,_ in ring))
     b_track = tuple(m & 2 for _,m in ring)
     a_track = [m & 1 for _,m in ring]
-    for tick in range(CONTACT):
+    for tick in range(contact_tick):
         for i, s in stations.items():
-            lost = tick in erasures.get(i, ()) or tick >= silent_since.get(i, CONTACT)
+            lost = tick in erasures.get(i, ()) or tick >= silent_since.get(i, contact_tick)
             sample = None if lost else a_track[i]
             if i == trace_site:
                 raw_trace.append(sample)
@@ -175,7 +175,7 @@ def attempt(start, *, erasures=None, silent_since=None, veto_sender=False, check
         a_track = a_track[1:] + a_track[:1]
         if check_native:
             assert direct == tuple((n,a+b) for n,a,b in zip(name_slices[(tick+1)%(2*N)],a_track,b_track))
-    ring = tuple((n, a+b) for n,a,b in zip(name_slices[CONTACT % (2*N)], a_track, b_track))
+    ring = tuple((n, a+b) for n,a,b in zip(name_slices[contact_tick % (2*N)], a_track, b_track))
     assert ring == start.ring
     # local_contact addresses only the right-hand endpoint of an initial 12 pair.
     merged, recoil = local_contact(ring,start.carriers,stations)
