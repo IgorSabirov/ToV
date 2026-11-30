@@ -1,0 +1,510 @@
+{
+  "run_id": "RUN-20261130-66e38d0b335c",
+  "experiment_id": "EXP-q06-calibrated-exchange",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "ad36e4a17b340d7aee56a79750c8262c26a5efb6",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q06-calibrated-exchange/protocol.json",
+        "sha256": "6501d14638e2951ef71e282350ef8eb4ed3ce012432fb66f412000d1ae8e546f"
+      },
+      {
+        "path": "experiments/EXP-q06-calibrated-exchange/check.py",
+        "sha256": "f1c0eb21f76f87a95cdb552f5c42ccaa3b6265c6e86dbe6067dedc5151f3d70e"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q06-calibrated-exchange/calibrate.py",
+        "sha256": "235b4f6878c2b6a65547c520a15af7a044fabde4217536501d332ee87bcce2d7"
+      },
+      {
+        "path": "experiments/EXP-q06-calibrated-exchange/device.py",
+        "sha256": "e2dde8e3bee769e23ac1d54a06cca61cf87df5076e4584f7922d3c7bbae42f1e"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "6501d14638e2951ef71e282350ef8eb4ed3ce012432fb66f412000d1ae8e546f",
+    "config_path": "experiments/EXP-q06-calibrated-exchange/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q06-calibrated-exchange/PROTOCOL.md",
+        "sha256": "006c54b63246a80214c4485427ac4a1d5dd36b3ca58d4a957576c24e1650e5ed"
+      },
+      {
+        "path": "experiments/EXP-q06-calibrated-exchange/forecasts.jsonl",
+        "sha256": "1421d6d39c461a906723475f324e9c1024a765badf43dffb410fb5bf890a55ba"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q06-calibrated-exchange/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:04:03.953589+00:00",
+    "finished_at_utc": "2026-11-30T20:04:04.536753+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "outputs": {
+        "q06_calibrated_exchange": {
+          "producer": "Q-06",
+          "recipient": "Q10",
+          "interface": "IF-Q06-Q10-FOCK",
+          "phase_cases": 65,
+          "law_schedule_phase_settings": 520,
+          "complex_pair_readouts": 1040,
+          "forecasts_sha256": "1421d6d39c461a906723475f324e9c1024a765badf43dffb410fb5bf890a55ba",
+          "readings_sha256": "d195e781552d98fea5d6e9e9ca04aa44b97dc692d134a01c1dcc6ad892b648d6",
+          "conditions": "Quiet C4; ports a1(0),a1(2); shared arm phase; two calibrated quadratures; explicit gate schedules.",
+          "schedule_start_meaning": "First bond starts at this named site; the marked bond stays (1,2).",
+          "lambda_on_bonds_01_12_23_30": {
+            "uniform_0": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "uniform_2": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "uniform_1": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "bond_12": [
+              2,
+              0,
+              2,
+              2
+            ]
+          },
+          "observations": [
+            {
+              "start": 0,
+              "law": "uniform_0",
+              "occupied_bond_hits": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "eta4": [
+                -1.0,
+                0.0
+              ],
+              "eta8": [
+                1.0,
+                -0.0
+              ],
+              "matched": {
+                "positive4": 0,
+                "negative4": 65,
+                "positive8": 65
+              }
+            },
+            {
+              "start": 0,
+              "law": "uniform_2",
+              "occupied_bond_hits": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "eta4": [
+                1.0,
+                -0.0
+              ],
+              "eta8": [
+                1.0,
+                -0.0
+              ],
+              "matched": {
+                "positive4": 65,
+                "negative4": 0,
+                "positive8": 65
+              }
+            },
+            {
+              "start": 0,
+              "law": "uniform_1",
+              "occupied_bond_hits": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "eta4": [
+                0.0,
+                1.0
+              ],
+              "eta8": [
+                -1.0,
+                0.0
+              ],
+              "matched": {
+                "positive4": 0,
+                "negative4": 0,
+                "positive8": 0
+              }
+            },
+            {
+              "start": 0,
+              "law": "bond_12",
+              "occupied_bond_hits": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "eta4": [
+                -1.0,
+                0.0
+              ],
+              "eta8": [
+                1.0,
+                -0.0
+              ],
+              "matched": {
+                "positive4": 0,
+                "negative4": 65,
+                "positive8": 65
+              }
+            },
+            {
+              "start": 1,
+              "law": "uniform_0",
+              "occupied_bond_hits": [
+                0,
+                0,
+                1,
+                0
+              ],
+              "eta4": [
+                -1.0,
+                0.0
+              ],
+              "eta8": [
+                1.0,
+                -0.0
+              ],
+              "matched": {
+                "positive4": 0,
+                "negative4": 65,
+                "positive8": 65
+              }
+            },
+            {
+              "start": 1,
+              "law": "uniform_2",
+              "occupied_bond_hits": [
+                0,
+                0,
+                1,
+                0
+              ],
+              "eta4": [
+                1.0,
+                -0.0
+              ],
+              "eta8": [
+                1.0,
+                -0.0
+              ],
+              "matched": {
+                "positive4": 65,
+                "negative4": 0,
+                "positive8": 65
+              }
+            },
+            {
+              "start": 1,
+              "law": "uniform_1",
+              "occupied_bond_hits": [
+                0,
+                0,
+                1,
+                0
+              ],
+              "eta4": [
+                0.0,
+                1.0
+              ],
+              "eta8": [
+                -1.0,
+                0.0
+              ],
+              "matched": {
+                "positive4": 0,
+                "negative4": 0,
+                "positive8": 0
+              }
+            },
+            {
+              "start": 1,
+              "law": "bond_12",
+              "occupied_bond_hits": [
+                0,
+                0,
+                1,
+                0
+              ],
+              "eta4": [
+                1.0,
+                -0.0
+              ],
+              "eta8": [
+                1.0,
+                -0.0
+              ],
+              "matched": {
+                "positive4": 65,
+                "negative4": 0,
+                "positive8": 65
+              }
+            }
+          ],
+          "off_grid": {
+            "forecasts": {
+              "id": "off_grid",
+              "controls4": {
+                "vac": [
+                  0.8,
+                  0.9
+                ],
+                "X": [
+                  0.12601809954751,
+                  0.75361990950226
+                ],
+                "Y": [
+                  0.32285067873303,
+                  0.62013574660633
+                ]
+              },
+              "controls8": {
+                "vac": [
+                  0.8,
+                  0.9
+                ],
+                "site0": [
+                  0.2393665158371,
+                  0.07330316742081
+                ],
+                "site2": [
+                  0.2393665158371,
+                  0.07330316742081
+                ]
+              },
+              "forecast": {
+                "unsigned4": [
+                  -0.52126696832577,
+                  -0.85339366515838
+                ],
+                "fock4": [
+                  0.52126696832577,
+                  0.85339366515838
+                ],
+                "both8": [
+                  0.43781658852195,
+                  0.89906431072257
+                ]
+              }
+            },
+            "pair": [
+              {
+                "start": 0,
+                "law": "uniform_0",
+                "probabilities4": [
+                  0.7606334841629,
+                  0.92669683257919
+                ],
+                "A4": [
+                  0.52126696832579,
+                  0.85339366515837
+                ],
+                "A8": [
+                  0.43781658852194,
+                  0.89906431072255
+                ]
+              },
+              {
+                "start": 0,
+                "law": "uniform_2",
+                "probabilities4": [
+                  0.2393665158371,
+                  0.07330316742081
+                ],
+                "A4": [
+                  -0.52126696832579,
+                  -0.85339366515837
+                ],
+                "A8": [
+                  0.43781658852194,
+                  0.89906431072255
+                ]
+              },
+              {
+                "start": 0,
+                "law": "uniform_1",
+                "probabilities4": [
+                  0.92669683257919,
+                  0.2393665158371
+                ],
+                "A4": [
+                  0.85339366515837,
+                  -0.52126696832579
+                ],
+                "A8": [
+                  -0.43781658852194,
+                  -0.89906431072255
+                ]
+              },
+              {
+                "start": 0,
+                "law": "bond_12",
+                "probabilities4": [
+                  0.7606334841629,
+                  0.92669683257919
+                ],
+                "A4": [
+                  0.52126696832579,
+                  0.85339366515837
+                ],
+                "A8": [
+                  0.43781658852194,
+                  0.89906431072255
+                ]
+              },
+              {
+                "start": 1,
+                "law": "uniform_0",
+                "probabilities4": [
+                  0.7606334841629,
+                  0.92669683257919
+                ],
+                "A4": [
+                  0.52126696832579,
+                  0.85339366515837
+                ],
+                "A8": [
+                  0.43781658852194,
+                  0.89906431072255
+                ]
+              },
+              {
+                "start": 1,
+                "law": "uniform_2",
+                "probabilities4": [
+                  0.2393665158371,
+                  0.07330316742081
+                ],
+                "A4": [
+                  -0.52126696832579,
+                  -0.85339366515837
+                ],
+                "A8": [
+                  0.43781658852194,
+                  0.89906431072255
+                ]
+              },
+              {
+                "start": 1,
+                "law": "uniform_1",
+                "probabilities4": [
+                  0.92669683257919,
+                  0.2393665158371
+                ],
+                "A4": [
+                  0.85339366515837,
+                  -0.52126696832579
+                ],
+                "A8": [
+                  -0.43781658852194,
+                  -0.89906431072255
+                ]
+              },
+              {
+                "start": 1,
+                "law": "bond_12",
+                "probabilities4": [
+                  0.2393665158371,
+                  0.07330316742081
+                ],
+                "A4": [
+                  -0.52126696832579,
+                  -0.85339366515837
+                ],
+                "A8": [
+                  0.43781658852194,
+                  0.89906431072255
+                ]
+              }
+            ]
+          },
+          "max_errors": {
+            "control": 5.329070518200751e-15,
+            "analytic": 2.4986557815192468e-14,
+            "named": 6.661338147750939e-16
+          },
+          "physical_pair_readout": null,
+          "native_R130_phase_law": null
+        }
+      },
+      "assertions": {
+        "named_sweep": true,
+        "calibration_independent": true,
+        "pair_eigenphase_crosscheck": true,
+        "signed_unsigned_and_interacting_controls": true,
+        "complete_grid": true
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "11256010b33e15088f608b824505498a3cc5b784973e24e8d510d38a5740041e"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Оба расписания воспроизводят именованные заполнения F². Для всех 65 фазовых троек сырые контрольные вероятности согласуются с замороженной калибровкой, амплитуды пары совпадают со спектральной проверкой ворот до 1e−11. Локализованный закон различается на двух расписаниях.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Модельный прибор с выбранными связями, временами ворот и общей когерентной опорой. Физическое испытание и собственный фазовый закон R130 открыты."
+    ],
+    "next_test": "На независимом носителе с общей опорой зарегистрировать обе квадратуры пары для двух расписаний при закреплённой физической связи."
+  }
+}
