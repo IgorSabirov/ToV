@@ -1,0 +1,30 @@
+{
+  "id": "EXP-q10-lorentz",
+  "version": 1,
+  "question_ids": ["Q-04", "Q-07"],
+  "package": "B",
+  "interfaces": ["IF-C2-F", "IF-C2-CHARGE"],
+  "sources": ["SRC-ADD-HX", "SRC-R130", "SRC-CONE-CLOCK"],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q10-lorentz/axis.py",
+    "experiments/EXP-q10-lorentz/seams.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-lorentz/PROTOCOL.md",
+    "experiments/EXP-registered-contact/registration.json",
+    "results/RUN-20261130-ace22f66d754/stdout.txt"
+  ],
+  "profiles": ["fast", "deep"],
+  "observable": "Координаты девяти именованных событий, оба собственных интервала зонда, J, компоненты и инварианты источника и исход двухшовного блока.",
+  "criterion": "При продольном бусте невязки для той же подготовки меньше 1e-10. Оба порядка дают полный именованный QI архива во всех 800 приготовлениях. Подмены луча, фронта, приёмника и допуска различимы.",
+  "argument": "Решить оптическое уравнение по времени каждой тетрады и пересечь три обратных сигнала с мировой линией до и после отдачи. Сравнить с прежним регистрационным прогнозом. Выполнить обе последовательности записи на общем входном срезе.",
+  "limit": "Осевая модель, внешнее расстояние между швами, заданная метрика и согласование тетрад. Сохраняются входной блок и общее вето. Физический выбор таблицы, секундная калибровка и произвольное разбиение ADD остаются открытыми.",
+  "next_test": "Задать локальную эволюцию без чтения одновременного полного блока и проверить два порядка на подготовке с одним запрещённым швом."
+}
