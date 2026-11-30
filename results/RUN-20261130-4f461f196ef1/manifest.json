@@ -1,0 +1,425 @@
+{
+  "run_id": "RUN-20261130-4f461f196ef1",
+  "experiment_id": "EXP-q10-delayed-reset",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "41f8491e291f5d02bb8d8ab024b0ee388e660073",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q10-delayed-reset/protocol.json",
+        "sha256": "9cd6c58a35fe36ff3b03dae17580ad06a0a45763ac2d6075bae6b0283e21ccb5"
+      },
+      {
+        "path": "experiments/EXP-q10-delayed-reset/check.py",
+        "sha256": "9df15cab706376f7a229d21483e0a90f3d3135101215deae4d98bca6272a1759"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q10-veto-lineage/native.py",
+        "sha256": "4f370fafbb63eef7269d92c89fcd436532b4cf510d3c1733b7a03607616f2a4c"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/check.py",
+        "sha256": "f107c4897709a6d39418f0a213caa0fa950b9edc26bfced3eb5c6afb1cd09c96"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      },
+      {
+        "path": "experiments/EXP-q10-lorentz/seams.py",
+        "sha256": "39d942e722b6933550d5970a75d60ad20dc5e8b0ee0973b4b5b8425a4fc4d7b5"
+      },
+      {
+        "path": "experiments/EXP-q10-veto-arrival/ordered.py",
+        "sha256": "7cf182637e3cbfb1f555590f41a433bbb214b84afeb9add0c8c0e43489f45995"
+      },
+      {
+        "path": "experiments/EXP-q10-local-arrival/arrival.py",
+        "sha256": "54dff70b5830919823759c4fc1d1a5c075ef3f075c3760de34df0b351722a15b"
+      },
+      {
+        "path": "experiments/EXP-q10-veto-lineage/journal.py",
+        "sha256": "b854dda71bf29e9499df909ca0f5b22ff93a421505ac17ba8e34f9a1f12edbcf"
+      },
+      {
+        "path": "experiments/EXP-q10-native-writer/check.py",
+        "sha256": "848bde54d4b5cb65a90623cc1015d9a15a152c3a078e38d7be9044e12805182a"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "9cd6c58a35fe36ff3b03dae17580ad06a0a45763ac2d6075bae6b0283e21ccb5",
+    "config_path": "experiments/EXP-q10-delayed-reset/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q10-delayed-reset/PLAN.md",
+        "sha256": "5e0bd26cf2bf05b15edd4675cf9f7973dd39baade63309cbd154ee1139951dfd"
+      },
+      {
+        "path": "results/RUN-20261130-a84832339d04/trace.json.xz",
+        "sha256": "c8d36c39fa4154bab7c0340535e5fa7b47f280a831b8889ec4d3606185bb2ad6"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q10-delayed-reset/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:28:36.660920+00:00",
+    "finished_at_utc": "2026-11-30T20:28:37.558995+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "short_coverage": true,
+        "full_schedules": true,
+        "balances": true,
+        "parent_replay": true,
+        "renaming": true
+      },
+      "profile": "deep",
+      "forecast_met": true,
+      "short_readings": {
+        "free": {
+          "impulse_yes": {
+            "owner": 30,
+            "word": 6,
+            "register": [
+              4,
+              3
+            ],
+            "answer": 0
+          },
+          "port_yes": {
+            "owner": 30,
+            "word": 2,
+            "register": [
+              4,
+              3
+            ],
+            "answer": 1
+          },
+          "common_no": {
+            "owner": 30,
+            "word": 6,
+            "register": [
+              4,
+              3
+            ],
+            "answer": 0
+          }
+        },
+        "I0": {
+          "impulse_yes": {
+            "owner": 30,
+            "word": 2,
+            "register": [
+              4,
+              3
+            ],
+            "answer": 1
+          },
+          "port_yes": {
+            "owner": 30,
+            "word": 2,
+            "register": [
+              4,
+              3
+            ],
+            "answer": 1
+          },
+          "common_no": {
+            "owner": 30,
+            "word": 2,
+            "register": [
+              4,
+              3
+            ],
+            "answer": 1
+          }
+        },
+        "Q0": {
+          "impulse_yes": {
+            "owner": 30,
+            "word": 6,
+            "register": [
+              4,
+              3
+            ],
+            "answer": 0
+          },
+          "port_yes": {
+            "owner": 30,
+            "word": 2,
+            "register": [
+              4,
+              3
+            ],
+            "answer": 1
+          },
+          "common_no": {
+            "owner": 30,
+            "word": 6,
+            "register": [
+              4,
+              3
+            ],
+            "answer": 0
+          }
+        }
+      },
+      "equal_after_reset": {
+        "I0": {
+          "port_yes": true,
+          "impulse_yes": true
+        },
+        "Q0": {
+          "port_yes": false,
+          "impulse_yes": true
+        }
+      },
+      "orbit": "material_cycle",
+      "cycle": {
+        "start": 0,
+        "period": 78,
+        "first_return": 78,
+        "same_named_input": false,
+        "start_cuts": [
+          [
+            0,
+            4,
+            0,
+            5,
+            3
+          ],
+          [
+            12,
+            4,
+            0,
+            5,
+            3
+          ]
+        ],
+        "return_cuts": [
+          [
+            216,
+            158,
+            139,
+            159,
+            161
+          ],
+          [
+            217,
+            158,
+            139,
+            159,
+            161
+          ]
+        ]
+      },
+      "verified_steps_per_order": 156,
+      "masked": [
+        {
+          "t": 0,
+          "right_candidates": [
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "left_LR": [
+            {
+              "side": "L",
+              "candidate": [
+                4,
+                5
+              ],
+              "eligible": false,
+              "used": false
+            },
+            {
+              "side": "L",
+              "candidate": [
+                4,
+                5
+              ],
+              "eligible": false,
+              "used": false
+            }
+          ]
+        },
+        {
+          "t": 46,
+          "right_candidates": [
+            [
+              6,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "left_LR": [
+            {
+              "side": "L",
+              "candidate": [
+                2,
+                3
+              ],
+              "eligible": false,
+              "used": false
+            },
+            {
+              "side": "L",
+              "candidate": [
+                2,
+                3
+              ],
+              "eligible": false,
+              "used": false
+            }
+          ]
+        }
+      ],
+      "intervention_budgets": {
+        "impulse_yes": {
+          "I0": [
+            [
+              10,
+              6
+            ],
+            [
+              9,
+              5
+            ]
+          ],
+          "Q0": [
+            [
+              10,
+              6
+            ],
+            [
+              10,
+              6
+            ]
+          ]
+        },
+        "port_yes": {
+          "I0": [
+            [
+              9,
+              6
+            ],
+            [
+              9,
+              5
+            ]
+          ],
+          "Q0": [
+            [
+              9,
+              6
+            ],
+            [
+              9,
+              5
+            ]
+          ]
+        },
+        "common_no": {
+          "I0": [
+            [
+              10,
+              7
+            ],
+            [
+              9,
+              5
+            ]
+          ],
+          "Q0": [
+            [
+              10,
+              7
+            ],
+            [
+              10,
+              6
+            ]
+          ]
+        }
+      },
+      "trace_sha256": "788e0923dee16e5854ad22224080d0826a5f54b1eb4ca99307afa5767e5f0e18",
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "42118f21a728f1541e26ccfdac85880ee33f40f5626de5c83da7ec7374cd8b03"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "trace.json.xz",
+      "sha256": "985dc83263100d34dee605c8dde5ffc5fe116b78940204804423f65b7e226c88"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Задать ответы двух сравнений при сдвиге сброса с I₀ на Q₀. Найти первое внешнее различие либо удостоверить период полного материального описания с метками.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Две пары при независимом левом вето, таблица A. Собственное время не калибруется. Индукция по циклу требует независимости материальной динамики от составных имён."
+    ],
+    "next_test": "Проверить, для каких других приготовлений импульс может изменить решение блока при допускающем левом шве."
+  }
+}

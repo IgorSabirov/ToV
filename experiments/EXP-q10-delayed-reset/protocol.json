@@ -1,0 +1,44 @@
+{
+  "id": "EXP-q10-delayed-reset",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-ADD-HX"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q10-veto-lineage/native.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt",
+    "experiments/EXP-q10-lorentz/seams.py",
+    "experiments/EXP-q10-veto-arrival/ordered.py",
+    "experiments/EXP-q10-local-arrival/arrival.py",
+    "experiments/EXP-q10-veto-lineage/journal.py",
+    "experiments/EXP-q10-native-writer/check.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-delayed-reset/PLAN.md",
+    "results/RUN-20261130-a84832339d04/trace.json.xz"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Локальное чтение 1−a₂ после задержки сброса и первая запись вне правого b₁ в свободной импульсной паре.",
+  "criterion": "Задать ответы двух сравнений при сдвиге сброса с I₀ на Q₀. Найти первое внешнее различие либо удостоверить период полного материального описания с метками.",
+  "argument": "Проследить три приготовления в двух порядках, проверять полные именованные срезы и материальный переход при смене имён.",
+  "limit": "Две пары при независимом левом вето, таблица A. Собственное время не калибруется. Индукция по циклу требует независимости материальной динамики от составных имён.",
+  "next_test": "Проверить, для каких других приготовлений импульс может изменить решение блока при допускающем левом шве."
+}
