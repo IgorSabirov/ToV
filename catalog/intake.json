@@ -140,6 +140,56 @@
     ]
   },
   {
+    "source": "SRC-BKT-E55",
+    "targets": [
+      "Q-03"
+    ],
+    "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
+    "state": "PARTIAL",
+    "duplicates": [],
+    "coverage": [
+      {
+        "lines": [
+          1,
+          2
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          3,
+          14
+        ],
+        "targets": [
+          "Q-03"
+        ]
+      },
+      {
+        "lines": [
+          15,
+          21
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          22,
+          28
+        ],
+        "targets": [
+          "Q-03"
+        ]
+      },
+      {
+        "lines": [
+          29,
+          30
+        ],
+        "targets": []
+      }
+    ]
+  },
+  {
     "source": "SRC-R130",
     "targets": [
       "IF-C2-F"
