@@ -1,0 +1,701 @@
+{
+  "profile": "deep",
+  "assertions": {
+    "onsite_work": true,
+    "named_matter": true,
+    "paired_radiation": true,
+    "zero_exchange": true,
+    "intervention": true,
+    "third_step": true,
+    "independent_checks": true,
+    "local_obstruction": true
+  },
+  "experiments": [
+    {
+      "word": "111111221212222222112121",
+      "seams": {
+        "starts": [
+          5,
+          8,
+          10,
+          19,
+          21
+        ],
+        "windows_by_seam_count": [
+          4,
+          1,
+          2,
+          0
+        ],
+        "sum_isolated": 4,
+        "predicted_parallel": 2,
+        "observed_required": 2,
+        "allocation": {
+          "first": [
+            1,
+            1,
+            1,
+            -1,
+            0
+          ],
+          "middle": [
+            1,
+            1,
+            1,
+            0,
+            -1
+          ],
+          "last": [
+            1,
+            1,
+            1,
+            1,
+            -2
+          ]
+        }
+      },
+      "native": [
+        {
+          "L": 24,
+          "N4": 4,
+          "H": 28,
+          "photons": 0
+        },
+        {
+          "L": 19,
+          "N4": 7,
+          "H": 26,
+          "photons": 0
+        },
+        {
+          "L": 23,
+          "N4": 4,
+          "H": 27,
+          "photons": 0
+        },
+        {
+          "L": 29,
+          "N4": 3,
+          "H": 32,
+          "photons": 0
+        }
+      ],
+      "published": {
+        "published": {
+          "L": 24,
+          "N4": 4,
+          "plus": 0,
+          "minus": 0,
+          "recoil": [
+            6,
+            0
+          ],
+          "total_EP": [
+            28,
+            0
+          ],
+          "port_positions": []
+        },
+        "length_cutoff_relaxed": {
+          "L": 24,
+          "N4": 4,
+          "plus": 0,
+          "minus": 0,
+          "recoil": [
+            6,
+            0
+          ],
+          "total_EP": [
+            28,
+            0
+          ],
+          "port_positions": []
+        }
+      },
+      "collect": {
+        "hops": 24,
+        "start": 6,
+        "final": 2,
+        "a_owner_votes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "prefix_sums": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      "history": [
+        {
+          "L": 24,
+          "N4": 4,
+          "plus": 0,
+          "minus": 0,
+          "recoil": [
+            6,
+            0
+          ],
+          "total_EP": [
+            28,
+            0
+          ],
+          "port_positions": []
+        },
+        {
+          "L": 19,
+          "N4": 7,
+          "plus": 1,
+          "minus": 1,
+          "recoil": [
+            4,
+            0
+          ],
+          "total_EP": [
+            28,
+            0
+          ],
+          "port_positions": [
+            [
+              4,
+              1
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          "event": {
+            "work": 2,
+            "accepted": true,
+            "reason": "ok",
+            "before": [
+              6,
+              0
+            ],
+            "after": [
+              4,
+              0
+            ],
+            "radiation_momentum_change": 0
+          },
+          "native_matter": true
+        },
+        {
+          "L": 23,
+          "N4": 4,
+          "plus": 1,
+          "minus": 0,
+          "recoil": [
+            5,
+            -1
+          ],
+          "total_EP": [
+            28,
+            0
+          ],
+          "port_positions": [
+            [
+              3,
+              1
+            ]
+          ],
+          "event": {
+            "work": -1,
+            "accepted": true,
+            "reason": "ok",
+            "before": [
+              4,
+              0
+            ],
+            "after": [
+              5,
+              -1
+            ],
+            "radiation_momentum_change": 1
+          },
+          "native_matter": true
+        },
+        {
+          "L": 23,
+          "N4": 4,
+          "plus": 1,
+          "minus": 0,
+          "recoil": [
+            5,
+            -1
+          ],
+          "total_EP": [
+            28,
+            0
+          ],
+          "port_positions": [
+            [
+              2,
+              1
+            ]
+          ],
+          "event": {
+            "work": -5,
+            "accepted": false,
+            "reason": "two-port capacity"
+          },
+          "native_matter": false
+        }
+      ],
+      "locations": 12,
+      "alternative_second_accepted": 7,
+      "intervention": {
+        "swap_indices": [
+          5,
+          6
+        ],
+        "before_total": [
+          28,
+          0
+        ],
+        "intact": {
+          "L": 23,
+          "N4": 4,
+          "plus": 1,
+          "minus": 0,
+          "recoil": [
+            5,
+            -1
+          ],
+          "total_EP": [
+            28,
+            0
+          ],
+          "port_positions": [
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        "moved": {
+          "L": 19,
+          "N4": 7,
+          "plus": 1,
+          "minus": 1,
+          "recoil": [
+            4,
+            0
+          ],
+          "total_EP": [
+            28,
+            0
+          ],
+          "port_positions": [
+            [
+              3,
+              1
+            ],
+            [
+              6,
+              2
+            ]
+          ]
+        },
+        "reason": "occupied or empty port"
+      }
+    },
+    {
+      "word": "111112111121222221222212",
+      "seams": {
+        "starts": [
+          4,
+          9,
+          11,
+          17,
+          22
+        ],
+        "windows_by_seam_count": [
+          3,
+          5,
+          0,
+          0
+        ],
+        "sum_isolated": 0,
+        "predicted_parallel": 0,
+        "observed_required": 0,
+        "allocation": {
+          "first": [
+            -2,
+            0,
+            1,
+            1,
+            0
+          ],
+          "middle": [
+            -2,
+            0,
+            1,
+            1,
+            0
+          ],
+          "last": [
+            -2,
+            0,
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      "native": [
+        {
+          "L": 24,
+          "N4": 3,
+          "H": 27,
+          "photons": 0
+        },
+        {
+          "L": 19,
+          "N4": 8,
+          "H": 27,
+          "photons": 0
+        },
+        {
+          "L": 24,
+          "N4": 3,
+          "H": 27,
+          "photons": 0
+        },
+        {
+          "L": 29,
+          "N4": 1,
+          "H": 30,
+          "photons": 0
+        }
+      ],
+      "published": {
+        "published": {
+          "L": 24,
+          "N4": 3,
+          "plus": 0,
+          "minus": 0,
+          "recoil": [
+            6,
+            0
+          ],
+          "total_EP": [
+            27,
+            0
+          ],
+          "port_positions": []
+        },
+        "length_cutoff_relaxed": {
+          "L": 24,
+          "N4": 3,
+          "plus": 0,
+          "minus": 0,
+          "recoil": [
+            6,
+            0
+          ],
+          "total_EP": [
+            27,
+            0
+          ],
+          "port_positions": []
+        }
+      },
+      "collect": {
+        "hops": 24,
+        "start": 5,
+        "final": 0,
+        "a_owner_votes": [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "prefix_sums": [
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          0,
+          0
+        ]
+      },
+      "history": [
+        {
+          "L": 24,
+          "N4": 3,
+          "plus": 0,
+          "minus": 0,
+          "recoil": [
+            6,
+            0
+          ],
+          "total_EP": [
+            27,
+            0
+          ],
+          "port_positions": []
+        },
+        {
+          "L": 19,
+          "N4": 8,
+          "plus": 0,
+          "minus": 0,
+          "recoil": [
+            6,
+            0
+          ],
+          "total_EP": [
+            27,
+            0
+          ],
+          "port_positions": [],
+          "event": {
+            "work": 0,
+            "accepted": true,
+            "reason": "ok",
+            "before": [
+              6,
+              0
+            ],
+            "after": [
+              6,
+              0
+            ],
+            "radiation_momentum_change": 0
+          },
+          "native_matter": true
+        },
+        {
+          "L": 24,
+          "N4": 3,
+          "plus": 0,
+          "minus": 0,
+          "recoil": [
+            6,
+            0
+          ],
+          "total_EP": [
+            27,
+            0
+          ],
+          "port_positions": [],
+          "event": {
+            "work": 0,
+            "accepted": true,
+            "reason": "ok",
+            "before": [
+              6,
+              0
+            ],
+            "after": [
+              6,
+              0
+            ],
+            "radiation_momentum_change": 0
+          },
+          "native_matter": true
+        },
+        {
+          "L": 24,
+          "N4": 3,
+          "plus": 0,
+          "minus": 0,
+          "recoil": [
+            6,
+            0
+          ],
+          "total_EP": [
+            27,
+            0
+          ],
+          "port_positions": [],
+          "event": {
+            "work": -3,
+            "accepted": false,
+            "reason": "two-port capacity"
+          },
+          "native_matter": false
+        }
+      ],
+      "locations": 12,
+      "alternative_second_accepted": 12,
+      "intervention": null
+    }
+  ],
+  "independent": {
+    "preparations": 1968,
+    "accepted": 630,
+    "occupied or empty port": 1022,
+    "ok": 630,
+    "non-timelike recoil": 66,
+    "carrier no longer unique": 82,
+    "two-port capacity": 168
+  },
+  "locality": [
+    {
+      "centre": 20,
+      "neighbourhood": [
+        [
+          -2,
+          1,
+          null
+        ],
+        [
+          -1,
+          1,
+          null
+        ],
+        [
+          0,
+          2,
+          [
+            6,
+            0
+          ]
+        ],
+        [
+          1,
+          1,
+          null
+        ],
+        [
+          2,
+          2,
+          [
+            2,
+            0
+          ]
+        ]
+      ],
+      "work": 2
+    },
+    {
+      "centre": 10,
+      "neighbourhood": [
+        [
+          -2,
+          1,
+          null
+        ],
+        [
+          -1,
+          1,
+          null
+        ],
+        [
+          0,
+          2,
+          [
+            6,
+            0
+          ]
+        ],
+        [
+          1,
+          1,
+          null
+        ],
+        [
+          2,
+          2,
+          [
+            2,
+            0
+          ]
+        ]
+      ],
+      "work": 0
+    }
+  ],
+  "dependencies": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "protocol_sha256": "dbf9b5fcaf0df8be2563151358dbd2ca1ee297385b987a878a7246dd34bfce04"
+}
