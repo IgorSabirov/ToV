@@ -1,0 +1,131 @@
+{
+  "run_id": "RUN-20261130-28e1ee90dd56",
+  "experiment_id": "EXP-x27-addressed-output",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "ea9bf757421322b48ca785c9bfe9d1228ba564e3",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-x27-addressed-output/protocol.json",
+        "sha256": "fbf5cf07056770c0199c99a8b8dd28c6a475da9b509dcce9240f698ece071f6a"
+      },
+      {
+        "path": "experiments/EXP-x27-addressed-output/run_address.py",
+        "sha256": "a25eb4c6042f0dca298cf286555e2ff90609b06d7516375a869ea33f2f061a6f"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-x27-addressed-output/instruments.py",
+        "sha256": "afe8df9a8d1c4501a02c5ba38436a8ad1245827f63b2600bc20e9dbfe2b1cad9"
+      },
+      {
+        "path": "experiments/EXP-x27-addressed-output/verify_address.py",
+        "sha256": "073a6f9c14a96956be80f72b5eca7feaba3914025c7900794a2a34fa2c523d58"
+      },
+      {
+        "path": "experiments/EXP-x27-external-pulse/devices.py",
+        "sha256": "2028aa636be00e2d7ef78d8f7ad85ab2b09bcefa661a3e009ce2683a32379a0c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "fbf5cf07056770c0199c99a8b8dd28c6a475da9b509dcce9240f698ece071f6a",
+    "config_path": "experiments/EXP-x27-addressed-output/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-x27-addressed-output/PREREG.md",
+        "sha256": "7217b0d6d210f84ecf9a338af08d290da7c0b071234e87c6f0c2d24abcddbb58"
+      },
+      {
+        "path": "experiments/EXP-x27-addressed-output/FORECAST.json",
+        "sha256": "4645eb5073f606e69ebf372663ebb304e1d57999fedfac01ee2ba059086b00f0"
+      },
+      {
+        "path": "results/RUN-20261130-0f6b510a686d/evidence.jsonl.xz",
+        "sha256": "7b26db2fc3cded13b06ed0a300c5889f314a6758e4219bd7219db296ff8bf4db"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 experiments/EXP-x27-addressed-output/run_address.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T19:14:31.655846+00:00",
+    "finished_at_utc": "2026-11-30T19:15:13.491599+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "addressed_view_pairs": 64,
+      "artifact": {
+        "bytes": 14144,
+        "name": "evidence.jsonl.xz",
+        "sha256": "38748e1f8bd3a484446c819c3b9c9779e25d6cb8395ea78c419aa4561b08b27f"
+      },
+      "assertions": {
+        "actual_crashes": true,
+        "complete": true,
+        "independent_byte_counts": true,
+        "indistinguishable_sum": true,
+        "per_parent_once": true,
+        "persistent_spending": true
+      },
+      "histories": 832,
+      "outcomes": {
+        "control_both/addressed/11": 64,
+        "control_both/uncut/11": 64,
+        "control_zero/addressed/11": 64,
+        "main/addressed/11": 128,
+        "main/both/12": 64,
+        "main/both/21": 64,
+        "main/first/02": 32,
+        "main/first/11": 64,
+        "main/first/20": 32,
+        "main/none/01": 64,
+        "main/none/10": 64,
+        "main/second/02": 32,
+        "main/second/11": 64,
+        "main/second/20": 32
+      },
+      "sigkills": 768,
+      "source_pairs": 16,
+      "sum_view_pairs": 256
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "56abe5d220f598d750d656774df12e38a7a35a2147d91ec5d9c3299ba98a067d"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Проверить 832 истории, парное совпадение входов при суммарном чтении и ровно по одному импульсу каждому из двух родителей во всех 128 основных историях при адресуемом чтении.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Две заданные выделенные линии и сохраняющееся положение двух ячеек, один отказ процесса, без потери носителей. Проверяется цифровая модель физического выхода."
+    ],
+    "next_test": "Если выход переиспользуется, проверить, как соотнести его сохранившийся след с конкретным поколением работы."
+  }
+}
