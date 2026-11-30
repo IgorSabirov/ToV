@@ -1,0 +1,38 @@
+{
+  "id": "EXP-x27-writer-swap",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-X27-HQ",
+    "IF-C2-U010"
+  ],
+  "sources": [
+    "SRC-X27-SCOPE",
+    "SRC-U010-PLAN"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Родитель записи D.once, исполнитель записи и свежего действия, чтение D.1.R, исход и остаток топлива после замены W.",
+  "criterion": "Проверить 2304 основные истории и 256 контролей по фактической цепочке событий, равенству объекта при повторе и обеим книгам ресурсов.",
+  "argument": "Один и тот же префикс до отказа по топливу допускает возврат старого инструмента и явную передачу его незавершённой записи новому.",
+  "limit": "Конечный опыт на локальной паре. Место хранения задаётся правилом, время паузы задаётся холостыми тактами. Результат относится к указанным вмешательствам.",
+  "next_test": "Установить, существует ли в конкретной реализации доступный после демонтажа W носитель незавершённой записи, и проследить путь чтения до входа запасного W.",
+  "code_paths": [
+    "experiments/EXP-x27-writer-swap/swap.py",
+    "experiments/EXP-x27-writer-swap/verify.py",
+    "experiments/EXP-x27-once-boundary/permit.py",
+    "experiments/EXP-x27-combined-kernel/bench.py",
+    "experiments/EXP-x27-repair-or-rebuild/recovery.py",
+    "experiments/EXP-x27-successor-readiness/model.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-x27-writer-swap/PREREG.md",
+    "experiments/EXP-x27-writer-swap/FORECAST.json"
+  ]
+}
