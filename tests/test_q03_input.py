@@ -43,3 +43,14 @@ class Q03Input(unittest.TestCase):
         self.assertEqual(packet['witness'], [{k: t[k] for k in ('placement', 'before', 'after')} for t in rows])
         for k in ('initial_continuum_ratios', 'extended_continuum_ratios', 'shift_limit', 'fresh_predictions'):
             self.assertEqual(packet[k], source[k])
+
+    def test_two_point_witness_matches_field_run(self):
+        key = 'marked_circle_two_point'
+        packet = read(f'closure/inputs/{key}.json')
+        self.assertIn(key, read('closure/Q10.json')['outputs']['Q-03'])
+        data = read(packet['source_stdout'])
+        manifest = read(packet['source_manifest'])
+        self.assertEqual((manifest['experiment_id'], manifest['status']), (packet['experiment'], 'passed'))
+        self.assertEqual(data, manifest['diagnostics']['details'])
+        self.assertEqual(packet['witness'], [r for r in data['rows'] if r['N0'] == packet['N0']])
+        self.assertEqual(packet['max_fraction_error'], data['max_fraction_error'])

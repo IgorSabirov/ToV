@@ -1,0 +1,524 @@
+{
+  "run_id": "RUN-20261130-b1c15a7d91a5",
+  "experiment_id": "EXP-q03-two-point",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "664621ffb5a1bf51c86fbae766618c00947d9b50",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q03-two-point/protocol.json",
+        "sha256": "7ccd0089f2ed383287da61398dc30751e72b2cc02a2a95bb170c19914797022f"
+      },
+      {
+        "path": "experiments/EXP-q03-two-point/check.py",
+        "sha256": "8e5a46757d1fc3fcb0e9cce17dbb5d419270a79b3bd42fd1aa8f53cf9337828f"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q03-paired-distance/check.py",
+        "sha256": "cdf23330597d935c141ae6ea99d11f594f83a85776e3eec49d9f3bf172051020"
+      },
+      {
+        "path": "experiments/EXP-q03-marked-circle/check.py",
+        "sha256": "fc0e3f36a0d71a21340c37c67f2b7d88efcae6366ce64e65ae7d1c7858c6c508"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "7ccd0089f2ed383287da61398dc30751e72b2cc02a2a95bb170c19914797022f",
+    "config_path": "experiments/EXP-q03-two-point/protocol.json",
+    "data": [
+      {
+        "path": "results/RUN-20261130-d136a32e2d2c/stdout.txt",
+        "sha256": "1bf9984f38bc17e739a29ae4f675091b2739a855b7ee936405a9cf85e7e2ac74"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q03-two-point/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T19:35:47.605616+00:00",
+    "finished_at_utc": "2026-11-30T19:35:48.119284+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "sizes": [
+        24,
+        54
+      ],
+      "rows": [
+        {
+          "N0": 24,
+          "placement": "quiet",
+          "events_I2": [
+            "intact",
+            "intact"
+          ],
+          "first": {
+            "state_and_markers_sha256": "d19b79f0977be3299e7c85cff978367c02a5ce1432695afbc037ee85f3d65287",
+            "geometry": {
+              "forward": 8,
+              "backward": 16,
+              "lap": 24,
+              "shortest": 8,
+              "fraction": "1/3"
+            },
+            "ratios": [
+              0.12687509624587967,
+              0.09760334303140819
+            ],
+            "fields": [
+              {
+                "P": 0.016329931618554526,
+                "B": 0.0054433105395181765,
+                "amplitude": 0.3333333333333334,
+                "inferred_fraction": 0.33333333333333326,
+                "equation_residual": 3.0277911687687574e-15
+              },
+              {
+                "P": 0.024014605321403718,
+                "B": 0.008004868440467909,
+                "amplitude": 0.3333333333333335,
+                "inferred_fraction": 0.33333333333333326,
+                "equation_residual": 3.552713678800501e-15
+              }
+            ]
+          },
+          "second": {
+            "state_and_markers_sha256": "7c7b596acad500b009cc4c771e1ee704ab6bd8b6dcfa459d7f4b6f525e079b8e",
+            "geometry": {
+              "forward": 8,
+              "backward": 16,
+              "lap": 24,
+              "shortest": 8,
+              "fraction": "1/3"
+            },
+            "ratios": [
+              0.12687509624587967,
+              0.09760334303140819
+            ],
+            "fields": [
+              {
+                "P": 0.016329931618554526,
+                "B": 0.0054433105395181765,
+                "amplitude": 0.3333333333333334,
+                "inferred_fraction": 0.33333333333333326,
+                "equation_residual": 3.0277911687687574e-15
+              },
+              {
+                "P": 0.024014605321403718,
+                "B": 0.008004868440467909,
+                "amplitude": 0.3333333333333335,
+                "inferred_fraction": 0.33333333333333326,
+                "equation_residual": 3.552713678800501e-15
+              }
+            ]
+          }
+        },
+        {
+          "N0": 24,
+          "placement": "inside",
+          "events_I2": [
+            "split_to_right",
+            "intact"
+          ],
+          "first": {
+            "state_and_markers_sha256": "9b05b26b2a9d3d007ea206a3e4876c2bb30e1af6279182efd14486df0e083662",
+            "geometry": {
+              "forward": 12,
+              "backward": 16,
+              "lap": 28,
+              "shortest": 12,
+              "fraction": "3/7"
+            },
+            "ratios": [
+              0.1318091240948427,
+              0.0973414790655889
+            ],
+            "fields": [
+              {
+                "P": 0.019984182050678624,
+                "B": 0.002854883150096953,
+                "amplitude": 0.14285714285714318,
+                "inferred_fraction": 0.4285714285714284,
+                "equation_residual": 3.552713678800501e-15
+              },
+              {
+                "P": 0.03284756360054074,
+                "B": 0.004692509085791543,
+                "amplitude": 0.14285714285714313,
+                "inferred_fraction": 0.42857142857142844,
+                "equation_residual": 7.105427357601002e-15
+              }
+            ]
+          },
+          "second": {
+            "state_and_markers_sha256": "c4ace5dfcaf4e24e4e185921f18aa650303e25aad9e2e860e0d05e5d66f241ca",
+            "geometry": {
+              "forward": 12,
+              "backward": 17,
+              "lap": 29,
+              "shortest": 12,
+              "fraction": "12/29"
+            },
+            "ratios": [
+              0.13331058695214015,
+              0.09753840886504511
+            ],
+            "fields": [
+              {
+                "P": 0.020954337032658397,
+                "B": 0.003612816729768695,
+                "amplitude": 0.17241379310344856,
+                "inferred_fraction": 0.4137931034482757,
+                "equation_residual": 3.552713678800501e-15
+              },
+              {
+                "P": 0.03555315442478072,
+                "B": 0.0061298542111691,
+                "amplitude": 0.17241379310344856,
+                "inferred_fraction": 0.4137931034482757,
+                "equation_residual": 7.105427357601002e-15
+              }
+            ]
+          }
+        },
+        {
+          "N0": 24,
+          "placement": "outside",
+          "events_I2": [
+            "intact",
+            "intact"
+          ],
+          "first": {
+            "state_and_markers_sha256": "b0b807b9e7f77beb6f52030797f6b2c0e3608c6b1bb7f9c062b407d031e13b06",
+            "geometry": {
+              "forward": 8,
+              "backward": 20,
+              "lap": 28,
+              "shortest": 8,
+              "fraction": "2/7"
+            },
+            "ratios": [
+              0.1318091240948427,
+              0.0973414790655889
+            ],
+            "fields": [
+              {
+                "P": 0.019984182050678624,
+                "B": 0.008564649450290843,
+                "amplitude": 0.42857142857142877,
+                "inferred_fraction": 0.2857142857142856,
+                "equation_residual": 3.552713678800501e-15
+              },
+              {
+                "P": 0.03284756360054074,
+                "B": 0.014077527257374609,
+                "amplitude": 0.42857142857142877,
+                "inferred_fraction": 0.2857142857142856,
+                "equation_residual": 7.105427357601002e-15
+              }
+            ]
+          },
+          "second": {
+            "state_and_markers_sha256": "307bae85f3c6fcc6425be1556193a1ff965babdda88b468e582904c45e4dd37e",
+            "geometry": {
+              "forward": 8,
+              "backward": 20,
+              "lap": 28,
+              "shortest": 8,
+              "fraction": "2/7"
+            },
+            "ratios": [
+              0.1318091240948427,
+              0.0973414790655889
+            ],
+            "fields": [
+              {
+                "P": 0.019984182050678624,
+                "B": 0.008564649450290843,
+                "amplitude": 0.42857142857142877,
+                "inferred_fraction": 0.2857142857142856,
+                "equation_residual": 3.552713678800501e-15
+              },
+              {
+                "P": 0.03284756360054074,
+                "B": 0.014077527257374609,
+                "amplitude": 0.42857142857142877,
+                "inferred_fraction": 0.2857142857142856,
+                "equation_residual": 7.105427357601002e-15
+              }
+            ]
+          }
+        },
+        {
+          "N0": 54,
+          "placement": "quiet",
+          "events_I2": [
+            "intact",
+            "intact"
+          ],
+          "first": {
+            "state_and_markers_sha256": "30def385aae66c999ba8d6aea735b6bd79aaed747bc89b80ddff950c30f0392a",
+            "geometry": {
+              "forward": 18,
+              "backward": 36,
+              "lap": 54,
+              "shortest": 18,
+              "fraction": "1/3"
+            },
+            "ratios": [
+              0.1255656485491108,
+              0.09661120297038223
+            ],
+            "fields": [
+              {
+                "P": 0.010886621079036256,
+                "B": 0.0036288736930121207,
+                "amplitude": 0.3333333333333366,
+                "inferred_fraction": 0.3333333333333317,
+                "equation_residual": 7.105427357601002e-15
+              },
+              {
+                "P": 0.016009736880935606,
+                "B": 0.005336578960311917,
+                "amplitude": 0.3333333333333363,
+                "inferred_fraction": 0.3333333333333318,
+                "equation_residual": 1.4210854715202004e-14
+              }
+            ]
+          },
+          "second": {
+            "state_and_markers_sha256": "61796fd66b02ad56c14d36e77d98ce2d0cd782e7bf00cc3827a086e53cc6b9c6",
+            "geometry": {
+              "forward": 18,
+              "backward": 36,
+              "lap": 54,
+              "shortest": 18,
+              "fraction": "1/3"
+            },
+            "ratios": [
+              0.1255656485491108,
+              0.09661120297038223
+            ],
+            "fields": [
+              {
+                "P": 0.010886621079036256,
+                "B": 0.0036288736930121207,
+                "amplitude": 0.3333333333333366,
+                "inferred_fraction": 0.3333333333333317,
+                "equation_residual": 7.105427357601002e-15
+              },
+              {
+                "P": 0.016009736880935606,
+                "B": 0.005336578960311917,
+                "amplitude": 0.3333333333333363,
+                "inferred_fraction": 0.3333333333333318,
+                "equation_residual": 1.4210854715202004e-14
+              }
+            ]
+          }
+        },
+        {
+          "N0": 54,
+          "placement": "inside",
+          "events_I2": [
+            "split_to_right",
+            "intact"
+          ],
+          "first": {
+            "state_and_markers_sha256": "c4426a9c02e64ec10bab264feca65bf51b74be4462c72faed9c2a0e107f2d260",
+            "geometry": {
+              "forward": 27,
+              "backward": 36,
+              "lap": 63,
+              "shortest": 27,
+              "fraction": "3/7"
+            },
+            "ratios": [
+              0.13080364081999443,
+              0.09660739635784334
+            ],
+            "fields": [
+              {
+                "P": 0.013322788033785558,
+                "B": 0.0019032554333979915,
+                "amplitude": 0.14285714285714696,
+                "inferred_fraction": 0.4285714285714265,
+                "equation_residual": 2.1316282072803006e-14
+              },
+              {
+                "P": 0.021898375733693316,
+                "B": 0.0031283393905277073,
+                "amplitude": 0.142857142857147,
+                "inferred_fraction": 0.4285714285714265,
+                "equation_residual": 2.842170943040401e-14
+              }
+            ]
+          },
+          "second": {
+            "state_and_markers_sha256": "2b97cfd4a85c44c3499ed8c0c986f0a4ab20eae702c990decad1677b5717de72",
+            "geometry": {
+              "forward": 27,
+              "backward": 37,
+              "lap": 64,
+              "shortest": 27,
+              "fraction": "27/64"
+            },
+            "ratios": [
+              0.1314836407467901,
+              0.09670341872505299
+            ],
+            "fields": [
+              {
+                "P": 0.013608276348795354,
+                "B": 0.002126293179499335,
+                "amplitude": 0.15625000000000447,
+                "inferred_fraction": 0.4218749999999978,
+                "equation_residual": 1.4210854715202004e-14
+              },
+              {
+                "P": 0.02268046058132543,
+                "B": 0.0035438219658321902,
+                "amplitude": 0.15625000000000405,
+                "inferred_fraction": 0.421874999999998,
+                "equation_residual": 2.842170943040401e-14
+              }
+            ]
+          }
+        },
+        {
+          "N0": 54,
+          "placement": "outside",
+          "events_I2": [
+            "intact",
+            "intact"
+          ],
+          "first": {
+            "state_and_markers_sha256": "f98f61714a416ddc4572e77b7eecb15bdfeec1c1bad7667b800c7b57c15074b1",
+            "geometry": {
+              "forward": 18,
+              "backward": 45,
+              "lap": 63,
+              "shortest": 18,
+              "fraction": "2/7"
+            },
+            "ratios": [
+              0.13080364081999443,
+              0.09660739635784334
+            ],
+            "fields": [
+              {
+                "P": 0.013322788033785558,
+                "B": 0.005709766300193861,
+                "amplitude": 0.4285714285714323,
+                "inferred_fraction": 0.2857142857142838,
+                "equation_residual": 2.1316282072803006e-14
+              },
+              {
+                "P": 0.021898375733693316,
+                "B": 0.00938501817158293,
+                "amplitude": 0.42857142857143227,
+                "inferred_fraction": 0.28571428571428387,
+                "equation_residual": 2.842170943040401e-14
+              }
+            ]
+          },
+          "second": {
+            "state_and_markers_sha256": "96c2449f85f779a5eab4f750c757ce35db5b43e06115e724b30b42e41ca21633",
+            "geometry": {
+              "forward": 18,
+              "backward": 45,
+              "lap": 63,
+              "shortest": 18,
+              "fraction": "2/7"
+            },
+            "ratios": [
+              0.13080364081999443,
+              0.09660739635784334
+            ],
+            "fields": [
+              {
+                "P": 0.013322788033785558,
+                "B": 0.005709766300193861,
+                "amplitude": 0.4285714285714323,
+                "inferred_fraction": 0.2857142857142838,
+                "equation_residual": 2.1316282072803006e-14
+              },
+              {
+                "P": 0.021898375733693316,
+                "B": 0.00938501817158293,
+                "amplitude": 0.42857142857143227,
+                "inferred_fraction": 0.28571428571428387,
+                "equation_residual": 2.842170943040401e-14
+              }
+            ]
+          }
+        }
+      ],
+      "g_order": [
+        1,
+        2
+      ],
+      "max_fraction_error": 2.220446049250313e-15,
+      "assertions": {
+        "continued from published first step": true,
+        "predicted material events": true,
+        "predicted second geometry": true,
+        "recovered distance from scalar field": true,
+        "source equation solved": true,
+        "contact independent response": true,
+        "cyclic presentation": true
+      },
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "49f9092346ec2586a02df6cf7c9b8b0f40b9a4a1756e24349be83c521521a221"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Совпадение первого снимка и меток по хешу с журналом предшественника. На втором I только внутреннее приготовление расщепляет P, прежний b1 получает правая дочь. Во втором снимке (полный обход, прямая дуга) равны (N,N/3), (7N/6+1,N/2), (7N/6,N/3) для тихого, внутреннего и внешнего размещения. На обоих снимках и при обоих g разность (1−X)/2 и доли короткой дуги <1e-9. Невязка уравнения <1e-9; смена начала списка сохраняет имена и X.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Идеальный статический линейный отклик антипериодического равнорёберного кольца, существующий резольвентный оператор при нуле. Метки и биты переносятся по двум фактическим F в прежних приготовлениях. Физическая постановка источника и детекторов открыта."
+    ],
+    "next_test": "Проверить, когда восстановление расстояния по двум амплитудам сохраняется при неоднородных рёбрах и независимо заданной метрике."
+  }
+}
