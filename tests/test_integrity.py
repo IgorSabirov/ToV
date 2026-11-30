@@ -41,6 +41,21 @@ class Corpus(unittest.TestCase):
     def test_q10_covers_residuals(self):
         self.reject('closure/Q10.json',lambda x:x['residuals'].pop(),'residual inventory')
 
+    def test_q10_rejects_altered_input_and_reversed_edge(self):
+        q10 = check.read('closure/Q10.json')
+        edges = check.indexed(check.read('architecture/interfaces.json'))
+        specs = check.indexed([check.read(p) for p in Path('experiments').glob('*/protocol.json')])
+        path = 'closure/inputs/q02_frame_transport.json'
+        packet = check.read(path)
+        packet['invariant']['probe_probability'] = '1'
+        read = check.read
+        with patch.object(check, 'read', side_effect=lambda p: packet if str(p) == path else read(p)):
+            with self.assertRaisesRegex(ValueError, 'differs from producer output'):
+                check.validate_received_inputs(q10, edges, specs)
+        edges['IF-Q02-Q10-TRANSPORT'].update(source='Q10', target='Q-02')
+        with self.assertRaisesRegex(ValueError, 'direction or producer'):
+            check.validate_received_inputs(q10, edges, specs)
+
     def test_unallocated_is_visible(self):
         self.reject('catalog/intake.json',lambda x:x[0].update(unallocated=''),'remainder')
 
