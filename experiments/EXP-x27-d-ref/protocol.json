@@ -1,0 +1,43 @@
+{
+  "id": "EXP-x27-d-ref",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-X27-HQ",
+    "IF-C2-U010"
+  ],
+  "sources": [
+    "SRC-X27-SCOPE",
+    "SRC-U010-PLAN"
+  ],
+  "entry": "run_ref.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Ожидаемый и фактический родитель, исход допуска и записанная D.once, остаток топлива и следующая работа.",
+  "criterion": "Проверить 96 уникальных первых действий, 256 сменных процессов, 6144 траектории и полное совпадение входов и исходов при совместной подмене с собственными пробами партнёра.",
+  "argument": "Чтение отдельной D.ref различает работы с одинаковыми битами при одиночной подмене D.buf. Совместная подмена проверяет границу этой привязки.",
+  "limit": "Уникальность метки задана для одного прогона. Носители предоставлены в подготовке. Проверка относится к установленным ценам и внешнему обмену инструментов.",
+  "next_test": "Определить, сохраняется ли однократность выдачи при перезапуске после записи D.once и до погашения права.",
+  "code_paths": [
+    "experiments/EXP-x27-d-ref/apparatus.py",
+    "experiments/EXP-x27-d-ref/audit_ref.py",
+    "experiments/EXP-x27-d-buffer/check.py",
+    "experiments/EXP-x27-d-buffer/worker.py",
+    "experiments/EXP-x27-d-buffer/verify.py",
+    "experiments/EXP-x27-writer-swap/swap.py",
+    "experiments/EXP-x27-once-boundary/permit.py",
+    "experiments/EXP-x27-combined-kernel/bench.py",
+    "experiments/EXP-x27-repair-or-rebuild/recovery.py",
+    "experiments/EXP-x27-successor-readiness/model.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-x27-d-ref/PREREG.md",
+    "experiments/EXP-x27-d-ref/FORECAST.json",
+    "results/RUN-20261130-4133c83b3046/evidence.jsonl.xz"
+  ]
+}
