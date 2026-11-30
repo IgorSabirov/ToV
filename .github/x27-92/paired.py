@@ -12,7 +12,7 @@ import sys
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "results"
 SOURCE = Path(os.environ["GITHUB_WORKSPACE"]) / "source"
-SHA = "d96e77230a95b4dbadeb0ffde9168fd498a1ad12"
+SHA = "c02e199ac5f0f04b5008009f2875bee4f2af4298"
 EXP = "EXP-x27-ingress-fence"
 
 

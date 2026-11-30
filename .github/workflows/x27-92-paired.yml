@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           path: source
-          ref: d96e77230a95b4dbadeb0ffde9168fd498a1ad12
+          ref: c02e199ac5f0f04b5008009f2875bee4f2af4298
           persist-credentials: false
       - name: Prepare the fixed task
         id: prepare
@@ -70,7 +70,7 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: d96e77230a95b4dbadeb0ffde9168fd498a1ad12
+          ref: c02e199ac5f0f04b5008009f2875bee4f2af4298
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
         with:
           name: x27-paired-evidence
