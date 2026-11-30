@@ -1,0 +1,629 @@
+{
+  "run_id": "RUN-20261130-85616a0aa48b",
+  "experiment_id": "EXP-r133-marked-spinor",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "025ac3ed5d5b388fba6131c90530e7befa3e9558",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-r133-marked-spinor/protocol.json",
+        "sha256": "6ebdf95c99114634a830b927a13ac525466933e481802aa5dbe718362a9d3fcf"
+      },
+      {
+        "path": "experiments/EXP-r133-marked-spinor/check.py",
+        "sha256": "652354780624b154d8c7a4c8f61aed9107255732df67ab57296919622d44e513"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "6ebdf95c99114634a830b927a13ac525466933e481802aa5dbe718362a9d3fcf",
+    "config_path": "experiments/EXP-r133-marked-spinor/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-r133-marked-spinor/PROTOCOL.md",
+        "sha256": "498fad251cb7a27802a5938cc0837f8209f1c5449eaa0449bcdc4978262f37f3"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-r133-marked-spinor/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T16:08:06.943274+00:00",
+    "finished_at_utc": "2026-11-30T16:08:07.060985+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "unitary_inputs": true,
+        "normalized_at_both_ends": true,
+        "noncommuting_links": true,
+        "named_archival_step": true,
+        "all_cyclic_starts": true,
+        "common_decorated_end_before_and_after_Q": true,
+        "exact_projector_norm_zero": true,
+        "exact_contact_agreement_and_two_quadratures": true,
+        "local_frames_including_probes": true,
+        "disjoint_refinements": true,
+        "fixed_coordinates_then_rotated": true,
+        "omitted_transport_detected": true,
+        "relative_sign_detected_only_by_contact": true
+      },
+      "encoding": "Each complex entry is [Re, Im] in rational strings; atom indices 0,1,2 denote A,B,C.",
+      "histories": {
+        "MS": {
+          "pre_Q_names_and_labels": [
+            [
+              [
+                "v",
+                [
+                  "atom",
+                  0
+                ],
+                [
+                  "atom",
+                  1
+                ]
+              ],
+              3
+            ],
+            [
+              [
+                "l",
+                [
+                  "atom",
+                  2
+                ]
+              ],
+              8
+            ],
+            [
+              [
+                "r",
+                [
+                  "atom",
+                  2
+                ]
+              ],
+              4
+            ]
+          ],
+          "final_name_label_link": [
+            [
+              [
+                "v",
+                [
+                  "atom",
+                  1
+                ],
+                [
+                  "l",
+                  [
+                    "l",
+                    [
+                      "atom",
+                      2
+                    ]
+                  ]
+                ]
+              ],
+              2,
+              [
+                [
+                  [
+                    "9/25",
+                    "12/25"
+                  ],
+                  [
+                    "16/25",
+                    "12/25"
+                  ]
+                ],
+                [
+                  [
+                    "-16/25",
+                    "12/25"
+                  ],
+                  [
+                    "9/25",
+                    "-12/25"
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "v",
+                [
+                  "r",
+                  [
+                    "l",
+                    [
+                      "atom",
+                      2
+                    ]
+                  ]
+                ],
+                [
+                  "l",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      2
+                    ]
+                  ]
+                ]
+              ],
+              12,
+              [
+                [
+                  [
+                    "4/5",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "3/5"
+                  ]
+                ],
+                [
+                  [
+                    "0",
+                    "3/5"
+                  ],
+                  [
+                    "4/5",
+                    "0"
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "v",
+                [
+                  "r",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      2
+                    ]
+                  ]
+                ],
+                [
+                  "atom",
+                  0
+                ]
+              ],
+              1,
+              [
+                [
+                  [
+                    "12/25",
+                    "12/25"
+                  ],
+                  [
+                    "16/25",
+                    "-9/25"
+                  ]
+                ],
+                [
+                  [
+                    "-16/25",
+                    "-9/25"
+                  ],
+                  [
+                    "12/25",
+                    "-12/25"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "mark": [
+            "v",
+            [
+              "atom",
+              1
+            ],
+            [
+              "l",
+              [
+                "l",
+                [
+                  "atom",
+                  2
+                ]
+              ]
+            ]
+          ],
+          "psi": [
+            [
+              [
+                "3/5",
+                "0"
+              ]
+            ],
+            [
+              [
+                "0",
+                "4/5"
+              ]
+            ]
+          ],
+          "projector": [
+            [
+              [
+                "9/25",
+                "0"
+              ],
+              [
+                "0",
+                "-12/25"
+              ]
+            ],
+            [
+              [
+                "0",
+                "12/25"
+              ],
+              [
+                "16/25",
+                "0"
+              ]
+            ]
+          ],
+          "contact_block": [
+            [
+              [
+                "12/25",
+                "-12/25"
+              ],
+              [
+                "9/25",
+                "16/25"
+              ]
+            ],
+            [
+              [
+                "-9/25",
+                "16/25"
+              ],
+              [
+                "12/25",
+                "12/25"
+              ]
+            ]
+          ],
+          "m": [
+            "12/25",
+            "-12/25"
+          ]
+        },
+        "SM": {
+          "pre_Q_names_and_labels": [
+            [
+              [
+                "v",
+                [
+                  "atom",
+                  0
+                ],
+                [
+                  "atom",
+                  1
+                ]
+              ],
+              3
+            ],
+            [
+              [
+                "l",
+                [
+                  "atom",
+                  2
+                ]
+              ],
+              8
+            ],
+            [
+              [
+                "r",
+                [
+                  "atom",
+                  2
+                ]
+              ],
+              4
+            ]
+          ],
+          "final_name_label_link": [
+            [
+              [
+                "v",
+                [
+                  "atom",
+                  1
+                ],
+                [
+                  "l",
+                  [
+                    "l",
+                    [
+                      "atom",
+                      2
+                    ]
+                  ]
+                ]
+              ],
+              2,
+              [
+                [
+                  [
+                    "9/25",
+                    "12/25"
+                  ],
+                  [
+                    "16/25",
+                    "12/25"
+                  ]
+                ],
+                [
+                  [
+                    "-16/25",
+                    "12/25"
+                  ],
+                  [
+                    "9/25",
+                    "-12/25"
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "v",
+                [
+                  "r",
+                  [
+                    "l",
+                    [
+                      "atom",
+                      2
+                    ]
+                  ]
+                ],
+                [
+                  "l",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      2
+                    ]
+                  ]
+                ]
+              ],
+              12,
+              [
+                [
+                  [
+                    "4/5",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "3/5"
+                  ]
+                ],
+                [
+                  [
+                    "0",
+                    "3/5"
+                  ],
+                  [
+                    "4/5",
+                    "0"
+                  ]
+                ]
+              ]
+            ],
+            [
+              [
+                "v",
+                [
+                  "r",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      2
+                    ]
+                  ]
+                ],
+                [
+                  "atom",
+                  0
+                ]
+              ],
+              1,
+              [
+                [
+                  [
+                    "12/25",
+                    "12/25"
+                  ],
+                  [
+                    "16/25",
+                    "-9/25"
+                  ]
+                ],
+                [
+                  [
+                    "-16/25",
+                    "-9/25"
+                  ],
+                  [
+                    "12/25",
+                    "-12/25"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "mark": [
+            "v",
+            [
+              "atom",
+              1
+            ],
+            [
+              "l",
+              [
+                "l",
+                [
+                  "atom",
+                  2
+                ]
+              ]
+            ]
+          ],
+          "psi": [
+            [
+              [
+                "3/5",
+                "0"
+              ]
+            ],
+            [
+              [
+                "0",
+                "4/5"
+              ]
+            ]
+          ],
+          "projector": [
+            [
+              [
+                "9/25",
+                "0"
+              ],
+              [
+                "0",
+                "-12/25"
+              ]
+            ],
+            [
+              [
+                "0",
+                "12/25"
+              ],
+              [
+                "16/25",
+                "0"
+              ]
+            ]
+          ],
+          "contact_block": [
+            [
+              [
+                "12/25",
+                "-12/25"
+              ],
+              [
+                "9/25",
+                "16/25"
+              ]
+            ],
+            [
+              [
+                "-9/25",
+                "16/25"
+              ],
+              [
+                "12/25",
+                "12/25"
+              ]
+            ]
+          ],
+          "m": [
+            "12/25",
+            "-12/25"
+          ]
+        }
+      },
+      "projector_operator_norm": "0",
+      "delta_m_MS_minus_SM": [
+        "0",
+        "0"
+      ],
+      "fixed_frame_control": [
+        "1",
+        "0",
+        "1"
+      ],
+      "defective_SM_against_intact_MS": {
+        "omit": {
+          "projector_distance": "4/5",
+          "m_SM": [
+            "4/5",
+            "0"
+          ],
+          "same_graph": true
+        },
+        "sign": {
+          "projector_distance": "0",
+          "m_SM": [
+            "-12/25",
+            "12/25"
+          ],
+          "same_graph": true
+        }
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "277d82ab62d2f9c28b2317bd62f985af0f1d1cb05e2a5598f3bbd103f0ac9fed"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "На выбранной паре историй именованные концы совпадают, обе разности точно нулевые, ковариантность и предписанные контроли чувствительности выполнены.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Одна пара непересекающихся блоков, одночастичный вход и заданная когерентная опора; общие T3/T4 и физический выбор закона остаются открытыми."
+    ],
+    "next_test": "Построить две допустимые истории с общим именованным концом, в которых второй ход затрагивает связь переноса материи."
+  }
+}

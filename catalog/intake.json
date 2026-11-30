@@ -1,5 +1,39 @@
 [
   {
+    "source": "SRC-R151-RING",
+    "targets": [
+      "Q10"
+    ],
+    "state": "PARTIAL",
+    "coverage": [
+      {
+        "lines": [
+          1,
+          9
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          10,
+          26
+        ],
+        "targets": [
+          "Q10"
+        ]
+      },
+      {
+        "lines": [
+          27,
+          72
+        ],
+        "targets": []
+      }
+    ],
+    "unallocated": "Для сверки использованы локальные правила, орбита и разрывы связей. Прочие строки о регистрах, подготовках и переносе интервалов остаются в архивном источнике.",
+    "duplicates": []
+  },
+  {
     "source": "SRC-SOL",
     "targets": [
       "IF-C2-C4-J",
@@ -67,78 +101,6 @@
         "lines": [
           103,
           116
-        ],
-        "targets": []
-      }
-    ]
-  },
-  {
-    "source": "SRC-SU3-D4",
-    "targets": [
-      "Q-01",
-      "IF-C2-C1-SU3-MARKER"
-    ],
-    "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
-    "state": "PARTIAL",
-    "duplicates": [],
-    "coverage": [
-      {
-        "lines": [
-          1,
-          28
-        ],
-        "targets": []
-      },
-      {
-        "lines": [
-          29,
-          50
-        ],
-        "targets": [
-          "Q-01",
-          "IF-C2-C1-SU3-MARKER"
-        ]
-      },
-      {
-        "lines": [
-          51,
-          77
-        ],
-        "targets": []
-      }
-    ]
-  },
-  {
-    "source": "SRC-SU3-MARKER",
-    "targets": [
-      "Q-01",
-      "IF-C2-C1-SU3-MARKER"
-    ],
-    "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
-    "state": "PARTIAL",
-    "duplicates": [],
-    "coverage": [
-      {
-        "lines": [
-          1,
-          39
-        ],
-        "targets": []
-      },
-      {
-        "lines": [
-          40,
-          54
-        ],
-        "targets": [
-          "Q-01",
-          "IF-C2-C1-SU3-MARKER"
-        ]
-      },
-      {
-        "lines": [
-          55,
-          118
         ],
         "targets": []
       }
@@ -413,6 +375,90 @@
     ]
   },
   {
+    "source": "SRC-R133-MARK",
+    "targets": [
+      "Q-02"
+    ],
+    "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
+    "state": "PARTIAL",
+    "duplicates": [],
+    "coverage": [
+      {
+        "lines": [
+          1,
+          2
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          3,
+          5
+        ],
+        "targets": [
+          "Q-02"
+        ]
+      },
+      {
+        "lines": [
+          6,
+          33
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          34,
+          34
+        ],
+        "targets": [
+          "Q-02"
+        ]
+      },
+      {
+        "lines": [
+          35,
+          166
+        ],
+        "targets": []
+      }
+    ]
+  },
+  {
+    "source": "SRC-R133-SPINOR",
+    "targets": [
+      "Q-02"
+    ],
+    "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
+    "state": "PARTIAL",
+    "duplicates": [],
+    "coverage": [
+      {
+        "lines": [
+          1,
+          145
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          146,
+          146
+        ],
+        "targets": [
+          "Q-02"
+        ]
+      },
+      {
+        "lines": [
+          147,
+          334
+        ],
+        "targets": []
+      }
+    ]
+  },
+  {
     "source": "SRC-CCC-FLRW",
     "targets": [
       "IF-C7-C8-FLRW",
@@ -447,6 +493,112 @@
     ],
     "unallocated": "Остальные вопросы и подготовки отчёта за пределами проверки луча.",
     "duplicates": []
+  },
+  {
+    "source": "SRC-U010-PLAN",
+    "targets": [
+      "Q-04",
+      "IF-C2-U010"
+    ],
+    "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
+    "state": "PARTIAL",
+    "duplicates": [],
+    "coverage": [
+      {
+        "lines": [
+          1,
+          7
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          8,
+          12
+        ],
+        "targets": [
+          "Q-04"
+        ]
+      },
+      {
+        "lines": [
+          13,
+          13
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          14,
+          37
+        ],
+        "targets": [
+          "Q-04",
+          "IF-C2-U010"
+        ]
+      },
+      {
+        "lines": [
+          38,
+          47
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          48,
+          56
+        ],
+        "targets": [
+          "Q-04"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "SRC-X27-SCOPE",
+    "targets": [
+      "Q-04",
+      "IF-C2-X27-HQ"
+    ],
+    "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
+    "state": "PARTIAL",
+    "duplicates": [],
+    "coverage": [
+      {
+        "lines": [
+          1,
+          10
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          11,
+          25
+        ],
+        "targets": [
+          "Q-04"
+        ]
+      },
+      {
+        "lines": [
+          26,
+          34
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          35,
+          47
+        ],
+        "targets": [
+          "Q-04",
+          "IF-C2-X27-HQ"
+        ]
+      }
+    ]
   },
   {
     "source": "SRC-CCC-DRIFT",
@@ -574,5 +726,77 @@
     ],
     "unallocated": "Остальные сценарии сети, CLASS и оконные производные в подготовку не входят.",
     "duplicates": []
+  },
+  {
+    "source": "SRC-SU3-D4",
+    "targets": [
+      "Q-01",
+      "IF-C2-C1-SU3-MARKER"
+    ],
+    "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
+    "state": "PARTIAL",
+    "duplicates": [],
+    "coverage": [
+      {
+        "lines": [
+          1,
+          28
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          29,
+          50
+        ],
+        "targets": [
+          "Q-01",
+          "IF-C2-C1-SU3-MARKER"
+        ]
+      },
+      {
+        "lines": [
+          51,
+          77
+        ],
+        "targets": []
+      }
+    ]
+  },
+  {
+    "source": "SRC-SU3-MARKER",
+    "targets": [
+      "Q-01",
+      "IF-C2-C1-SU3-MARKER"
+    ],
+    "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
+    "state": "PARTIAL",
+    "duplicates": [],
+    "coverage": [
+      {
+        "lines": [
+          1,
+          39
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          40,
+          54
+        ],
+        "targets": [
+          "Q-01",
+          "IF-C2-C1-SU3-MARKER"
+        ]
+      },
+      {
+        "lines": [
+          55,
+          118
+        ],
+        "targets": []
+      }
+    ]
   }
 ]

@@ -1,0 +1,1107 @@
+{
+  "run_id": "RUN-20261130-a7fc759e25c6",
+  "experiment_id": "EXP-r133-common-edge",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "ae1d239745bcbcc8822dd00e54dbb5c4cf7948e3",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-r133-common-edge/protocol.json",
+        "sha256": "de1bca18427fb05b18c76321851af769f1e8634cfc85002f0c809e27dc0d47bb"
+      },
+      {
+        "path": "experiments/EXP-r133-common-edge/check.py",
+        "sha256": "9b505af4f23fa919516a6b3740bef639870ade2329fd2f0233c35f6ccc27f650"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-r133-marked-spinor/check.py",
+        "sha256": "652354780624b154d8c7a4c8f61aed9107255732df67ab57296919622d44e513"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "de1bca18427fb05b18c76321851af769f1e8634cfc85002f0c809e27dc0d47bb",
+    "config_path": "experiments/EXP-r133-common-edge/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-r133-common-edge/PROTOCOL.md",
+        "sha256": "9c5f8b65a64c55ce59ef36459aa373edc850e3c61d5cb06b179e3e66e204fab5"
+      },
+      {
+        "path": "experiments/EXP-r133-marked-spinor/PROTOCOL.md",
+        "sha256": "498fad251cb7a27802a5938cc0837f8209f1c5449eaa0449bcdc4978262f37f3"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-r133-common-edge/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T16:48:36.642603+00:00",
+    "finished_at_utc": "2026-11-30T16:48:36.738874+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "each_mark_is_present": true,
+        "early_mark_trace": true,
+        "late_mark_trace": true,
+        "cut_lies_on_new_edge_only_in_late_route": true,
+        "archival_interaction": true,
+        "physical_end_with_directed_edges": true,
+        "oriented_words_and_mark": true,
+        "different_segment_schedules": true,
+        "noncommuting_segments": true,
+        "relative_full_map_identity": true,
+        "both_raw_outputs_and_contact_blocks": true,
+        "both_final_connections": true,
+        "internal_and_external_frames": true,
+        "order_control": true,
+        "central_sign_control": true,
+        "active_search_controls": true,
+        "no_native_candidate_in_declared_one_step_family": true
+      },
+      "passive_stages": [
+        [
+          {
+            "mark": [
+              "atom",
+              1
+            ],
+            "ring": [
+              [
+                [
+                  "atom",
+                  0
+                ],
+                1,
+                "a"
+              ],
+              [
+                [
+                  "cut",
+                  "D"
+                ],
+                null,
+                "b"
+              ],
+              [
+                [
+                  "atom",
+                  1
+                ],
+                2,
+                "y"
+              ],
+              [
+                [
+                  "atom",
+                  2
+                ],
+                12,
+                "z"
+              ]
+            ]
+          },
+          {
+            "mark": [
+              "atom",
+              1
+            ],
+            "ring": [
+              [
+                [
+                  "atom",
+                  0
+                ],
+                1,
+                "a"
+              ],
+              [
+                [
+                  "cut",
+                  "D"
+                ],
+                null,
+                "b"
+              ],
+              [
+                [
+                  "atom",
+                  1
+                ],
+                2,
+                "y"
+              ],
+              [
+                [
+                  "l",
+                  [
+                    "atom",
+                    2
+                  ]
+                ],
+                8,
+                "h"
+              ],
+              [
+                [
+                  "r",
+                  [
+                    "atom",
+                    2
+                  ]
+                ],
+                4,
+                [
+                  "h_inv",
+                  "z"
+                ]
+              ]
+            ]
+          },
+          {
+            "mark": [
+              "atom",
+              1
+            ],
+            "ring": [
+              [
+                [
+                  "atom",
+                  0
+                ],
+                1,
+                [
+                  "a",
+                  "b"
+                ]
+              ],
+              [
+                [
+                  "atom",
+                  1
+                ],
+                2,
+                "y"
+              ],
+              [
+                [
+                  "l",
+                  [
+                    "atom",
+                    2
+                  ]
+                ],
+                8,
+                "h"
+              ],
+              [
+                [
+                  "r",
+                  [
+                    "atom",
+                    2
+                  ]
+                ],
+                4,
+                [
+                  "h_inv",
+                  "z"
+                ]
+              ]
+            ]
+          },
+          {
+            "mark": [
+              "v",
+              [
+                "atom",
+                0
+              ],
+              [
+                "atom",
+                1
+              ]
+            ],
+            "ring": [
+              [
+                [
+                  "v",
+                  [
+                    "atom",
+                    0
+                  ],
+                  [
+                    "atom",
+                    1
+                  ]
+                ],
+                3,
+                [
+                  [
+                    "a",
+                    "b"
+                  ],
+                  "y"
+                ]
+              ],
+              [
+                [
+                  "l",
+                  [
+                    "atom",
+                    2
+                  ]
+                ],
+                8,
+                "h"
+              ],
+              [
+                [
+                  "r",
+                  [
+                    "atom",
+                    2
+                  ]
+                ],
+                4,
+                [
+                  "h_inv",
+                  "z"
+                ]
+              ]
+            ]
+          },
+          {
+            "mark": [
+              "v",
+              [
+                "atom",
+                1
+              ],
+              [
+                "l",
+                [
+                  "l",
+                  [
+                    "atom",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            "ring": [
+              [
+                [
+                  "v",
+                  [
+                    "atom",
+                    1
+                  ],
+                  [
+                    "l",
+                    [
+                      "l",
+                      [
+                        "atom",
+                        2
+                      ]
+                    ]
+                  ]
+                ],
+                2,
+                [
+                  [
+                    "a",
+                    "b"
+                  ],
+                  "y"
+                ]
+              ],
+              [
+                [
+                  "v",
+                  [
+                    "r",
+                    [
+                      "l",
+                      [
+                        "atom",
+                        2
+                      ]
+                    ]
+                  ],
+                  [
+                    "l",
+                    [
+                      "r",
+                      [
+                        "atom",
+                        2
+                      ]
+                    ]
+                  ]
+                ],
+                12,
+                "h"
+              ],
+              [
+                [
+                  "v",
+                  [
+                    "r",
+                    [
+                      "r",
+                      [
+                        "atom",
+                        2
+                      ]
+                    ]
+                  ],
+                  [
+                    "atom",
+                    0
+                  ]
+                ],
+                1,
+                [
+                  "h_inv",
+                  "z"
+                ]
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "mark": [
+              "atom",
+              1
+            ],
+            "ring": [
+              [
+                [
+                  "atom",
+                  0
+                ],
+                1,
+                "a"
+              ],
+              [
+                [
+                  "cut",
+                  "D"
+                ],
+                null,
+                "b"
+              ],
+              [
+                [
+                  "atom",
+                  1
+                ],
+                2,
+                "y"
+              ],
+              [
+                [
+                  "atom",
+                  2
+                ],
+                12,
+                "z"
+              ]
+            ]
+          },
+          {
+            "mark": [
+              "atom",
+              1
+            ],
+            "ring": [
+              [
+                [
+                  "atom",
+                  0
+                ],
+                1,
+                "a"
+              ],
+              [
+                [
+                  "cut",
+                  "D"
+                ],
+                null,
+                "b"
+              ],
+              [
+                [
+                  "atom",
+                  1
+                ],
+                2,
+                "y"
+              ],
+              [
+                [
+                  "l",
+                  [
+                    "atom",
+                    2
+                  ]
+                ],
+                8,
+                "h"
+              ],
+              [
+                [
+                  "r",
+                  [
+                    "atom",
+                    2
+                  ]
+                ],
+                4,
+                [
+                  "h_inv",
+                  "z"
+                ]
+              ]
+            ]
+          },
+          {
+            "mark": [
+              "v",
+              [
+                "atom",
+                0
+              ],
+              [
+                "atom",
+                1
+              ]
+            ],
+            "ring": [
+              [
+                [
+                  "v",
+                  [
+                    "atom",
+                    0
+                  ],
+                  [
+                    "atom",
+                    1
+                  ]
+                ],
+                3,
+                "a"
+              ],
+              [
+                [
+                  "cut",
+                  "D"
+                ],
+                null,
+                [
+                  "b",
+                  "y"
+                ]
+              ],
+              [
+                [
+                  "l",
+                  [
+                    "atom",
+                    2
+                  ]
+                ],
+                8,
+                "h"
+              ],
+              [
+                [
+                  "r",
+                  [
+                    "atom",
+                    2
+                  ]
+                ],
+                4,
+                [
+                  "h_inv",
+                  "z"
+                ]
+              ]
+            ]
+          },
+          {
+            "mark": [
+              "v",
+              [
+                "atom",
+                0
+              ],
+              [
+                "atom",
+                1
+              ]
+            ],
+            "ring": [
+              [
+                [
+                  "v",
+                  [
+                    "atom",
+                    0
+                  ],
+                  [
+                    "atom",
+                    1
+                  ]
+                ],
+                3,
+                [
+                  "a",
+                  [
+                    "b",
+                    "y"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "l",
+                  [
+                    "atom",
+                    2
+                  ]
+                ],
+                8,
+                "h"
+              ],
+              [
+                [
+                  "r",
+                  [
+                    "atom",
+                    2
+                  ]
+                ],
+                4,
+                [
+                  "h_inv",
+                  "z"
+                ]
+              ]
+            ]
+          },
+          {
+            "mark": [
+              "v",
+              [
+                "atom",
+                1
+              ],
+              [
+                "l",
+                [
+                  "l",
+                  [
+                    "atom",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            "ring": [
+              [
+                [
+                  "v",
+                  [
+                    "atom",
+                    1
+                  ],
+                  [
+                    "l",
+                    [
+                      "l",
+                      [
+                        "atom",
+                        2
+                      ]
+                    ]
+                  ]
+                ],
+                2,
+                [
+                  "a",
+                  [
+                    "b",
+                    "y"
+                  ]
+                ]
+              ],
+              [
+                [
+                  "v",
+                  [
+                    "r",
+                    [
+                      "l",
+                      [
+                        "atom",
+                        2
+                      ]
+                    ]
+                  ],
+                  [
+                    "l",
+                    [
+                      "r",
+                      [
+                        "atom",
+                        2
+                      ]
+                    ]
+                  ]
+                ],
+                12,
+                "h"
+              ],
+              [
+                [
+                  "v",
+                  [
+                    "r",
+                    [
+                      "r",
+                      [
+                        "atom",
+                        2
+                      ]
+                    ]
+                  ],
+                  [
+                    "atom",
+                    0
+                  ]
+                ],
+                1,
+                [
+                  "h_inv",
+                  "z"
+                ]
+              ]
+            ]
+          }
+        ]
+      ],
+      "active_search": {
+        "input_labels": 16,
+        "fine_output_labels_each": 16,
+        "rotations_each": 4,
+        "rotation_check": true,
+        "one_step_input_matches": {
+          "coarse": 0,
+          "before_Q": 0,
+          "common_Q": 0,
+          "retained_on_final_edge": 0
+        },
+        "window_input_matches": {
+          "-8": [],
+          "-7": [],
+          "-6": [],
+          "-5": [],
+          "-4": [],
+          "-3": [],
+          "-2": [],
+          "-1": [],
+          "0": [],
+          "1": [],
+          "2": [],
+          "3": [],
+          "4": [],
+          "5": [],
+          "6": [],
+          "7": [],
+          "8": []
+        },
+        "unique_preimage_of_literal_target_is_ABC": true
+      },
+      "active_material_readout": null,
+      "material": {
+        "format": "matrix entries are exact [real, imaginary] pairs",
+        "relative_U2_dagger_U1": [
+          [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ],
+          [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "1",
+              "0"
+            ]
+          ]
+        ],
+        "projector_norm": "0",
+        "delta_m": [
+          "0",
+          "0"
+        ],
+        "routes": [
+          {
+            "U": [
+              [
+                [
+                  "3/5",
+                  "0"
+                ],
+                [
+                  "0",
+                  "4/5"
+                ]
+              ],
+              [
+                [
+                  "0",
+                  "4/5"
+                ],
+                [
+                  "3/5",
+                  "0"
+                ]
+              ]
+            ],
+            "P": [
+              [
+                [
+                  "9/25",
+                  "0"
+                ],
+                [
+                  "0",
+                  "-12/25"
+                ]
+              ],
+              [
+                [
+                  "0",
+                  "12/25"
+                ],
+                [
+                  "16/25",
+                  "0"
+                ]
+              ]
+            ],
+            "W": [
+              [
+                [
+                  "12/25",
+                  "-12/25"
+                ],
+                [
+                  "9/25",
+                  "16/25"
+                ]
+              ],
+              [
+                [
+                  "-9/25",
+                  "16/25"
+                ],
+                [
+                  "12/25",
+                  "12/25"
+                ]
+              ]
+            ],
+            "m": [
+              "12/25",
+              "-12/25"
+            ],
+            "links": [
+              [
+                [
+                  [
+                    "9/25",
+                    "12/25"
+                  ],
+                  [
+                    "16/25",
+                    "12/25"
+                  ]
+                ],
+                [
+                  [
+                    "-16/25",
+                    "12/25"
+                  ],
+                  [
+                    "9/25",
+                    "-12/25"
+                  ]
+                ]
+              ],
+              [
+                [
+                  [
+                    "4/5",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "3/5"
+                  ]
+                ],
+                [
+                  [
+                    "0",
+                    "3/5"
+                  ],
+                  [
+                    "4/5",
+                    "0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  [
+                    "12/25",
+                    "12/25"
+                  ],
+                  [
+                    "16/25",
+                    "-9/25"
+                  ]
+                ],
+                [
+                  [
+                    "-16/25",
+                    "-9/25"
+                  ],
+                  [
+                    "12/25",
+                    "-12/25"
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "U": [
+              [
+                [
+                  "3/5",
+                  "0"
+                ],
+                [
+                  "0",
+                  "4/5"
+                ]
+              ],
+              [
+                [
+                  "0",
+                  "4/5"
+                ],
+                [
+                  "3/5",
+                  "0"
+                ]
+              ]
+            ],
+            "P": [
+              [
+                [
+                  "9/25",
+                  "0"
+                ],
+                [
+                  "0",
+                  "-12/25"
+                ]
+              ],
+              [
+                [
+                  "0",
+                  "12/25"
+                ],
+                [
+                  "16/25",
+                  "0"
+                ]
+              ]
+            ],
+            "W": [
+              [
+                [
+                  "12/25",
+                  "-12/25"
+                ],
+                [
+                  "9/25",
+                  "16/25"
+                ]
+              ],
+              [
+                [
+                  "-9/25",
+                  "16/25"
+                ],
+                [
+                  "12/25",
+                  "12/25"
+                ]
+              ]
+            ],
+            "m": [
+              "12/25",
+              "-12/25"
+            ],
+            "links": [
+              [
+                [
+                  [
+                    "9/25",
+                    "12/25"
+                  ],
+                  [
+                    "16/25",
+                    "12/25"
+                  ]
+                ],
+                [
+                  [
+                    "-16/25",
+                    "12/25"
+                  ],
+                  [
+                    "9/25",
+                    "-12/25"
+                  ]
+                ]
+              ],
+              [
+                [
+                  [
+                    "4/5",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "3/5"
+                  ]
+                ],
+                [
+                  [
+                    "0",
+                    "3/5"
+                  ],
+                  [
+                    "4/5",
+                    "0"
+                  ]
+                ]
+              ],
+              [
+                [
+                  [
+                    "12/25",
+                    "12/25"
+                  ],
+                  [
+                    "16/25",
+                    "-9/25"
+                  ]
+                ],
+                [
+                  [
+                    "-16/25",
+                    "-9/25"
+                  ],
+                  [
+                    "12/25",
+                    "-12/25"
+                  ]
+                ]
+              ]
+            ]
+          }
+        ],
+        "defective_second": {
+          "reverse": {
+            "projector_norm": "96/125",
+            "m": [
+              "12/625",
+              "84/625"
+            ]
+          },
+          "minus": {
+            "projector_norm": "0",
+            "m": [
+              "-12/25",
+              "12/25"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "74ffe91eebe0d83fbf91968eed7a324c82159c3cbdadf250ce9b9a2818f8c423"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Две реализации в уточнённом представлении проходят проверку имён, следа отметки и слов, дают одинаковую полную матрицу и оба показания. Контроли чувствительности распознают ошибки. Допуск действующей вершины проверяется отдельно.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Пассивная внутренняя точка с собственным репером и отдельно оговорённое продолжение слияния. Ограничения поиска для активного атома и результаты двух классов данных фиксируются раздельно."
+    ],
+    "next_test": "Для иной активной кодировки найти сохраняющее имена отображение входа и выхода и доказать его совместимость с F."
+  }
+}

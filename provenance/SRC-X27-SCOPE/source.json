@@ -1,0 +1,28 @@
+{
+  "id": "SRC-X27-SCOPE",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "9f57d11a156bdccf9baeebb288989b3c75938ae1",
+  "path": "experiments/X27_PACKAGES_20261110/v051/SCOPE_LIMITATIONS_v051.md",
+  "pr": null,
+  "sha256": "16b547712865bd6e20e3f123af29ddba87860865a717aa9f582543e3d1dd3996",
+  "line_count": 47,
+  "excerpts": [
+    {
+      "lines": [
+        11,
+        25
+      ],
+      "file": "provenance/SRC-X27-SCOPE/11-25.txt",
+      "sha256": "1668004c2fd1e70de31fa9f4d458f8f478bc4acd5cb38a44bc9e7d9b76c3903f"
+    },
+    {
+      "lines": [
+        35,
+        47
+      ],
+      "file": "provenance/SRC-X27-SCOPE/35-47.txt",
+      "sha256": "a235686a3f08ac733b446d600b15f148bf9bcd933165fecaf93924283708f512"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}

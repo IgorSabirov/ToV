@@ -1,0 +1,616 @@
+{
+  "run_id": "RUN-20261130-80a4b90fc360",
+  "experiment_id": "EXP-x27-repair-or-rebuild",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "2127077195bd87f480bf7df1e85e940716789288",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-x27-repair-or-rebuild/protocol.json",
+        "sha256": "2342abfaf1a5bf21866b892d4a2e9a49a6731007dab25f1471e978c44ec423d1"
+      },
+      {
+        "path": "experiments/EXP-x27-repair-or-rebuild/check.py",
+        "sha256": "e9f853d58f69eb5042938545e3a8d9ddd18663ae033208add86c1a68f9b45afd"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-x27-repair-or-rebuild/recovery.py",
+        "sha256": "69924849ed4819cfbb6fcb2fa1afd503d19662057877051f43e0ae740cc4c88f"
+      },
+      {
+        "path": "experiments/EXP-x27-repair-or-rebuild/refusal.py",
+        "sha256": "377d893b18e11bf2f4aa6cf15b461e7e2d1c0999b0df556b6268e609714cf7b1"
+      },
+      {
+        "path": "experiments/EXP-x27-hq-g0/kernel.py",
+        "sha256": "c36160b9f47aa0d4cd90a054712533b7bc92ffc3498db4f34d5ea216ee5e0d50"
+      },
+      {
+        "path": "experiments/EXP-x27-hq-g0/quotient.py",
+        "sha256": "9c93818510ad94d8bff6ac252f8f356cd44762aa50fcb80c90069b6b01c0d4b6"
+      },
+      {
+        "path": "experiments/EXP-x27-hq-g0/reference_check.py",
+        "sha256": "08b612e29d038345cc40e1c3d34dc6067cb97a51aae10e917c573b02ef24f619"
+      },
+      {
+        "path": "experiments/EXP-x27-hq-g0/source_data.py",
+        "sha256": "7c80daa2e47b7c332df693379c5ebb94ccde25a56e4f9041161a9a83a8e9e545"
+      },
+      {
+        "path": "experiments/EXP-x27-successor-readiness/model.py",
+        "sha256": "7008cebbbff051e5a7303dea301117008a87da33fcbb1bc9f28967a50751d73a"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "2342abfaf1a5bf21866b892d4a2e9a49a6731007dab25f1471e978c44ec423d1",
+    "config_path": "experiments/EXP-x27-repair-or-rebuild/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-x27-repair-or-rebuild/PROTOCOL.md",
+        "sha256": "387224857967e441af604f665425c77f329f52cbfc2019a61d961bc68fd8dff4"
+      },
+      {
+        "path": "experiments/EXP-x27-repair-or-rebuild/FORECAST.json",
+        "sha256": "7dee7d8a359a3cd80178f52b3e66911f64720646b0f5f0a3614f84d2a1014b0f"
+      },
+      {
+        "path": "experiments/EXP-x27-hq-g0/source_data.json",
+        "sha256": "84060b4ce29236a3bc48078713bf7e975ba78f1673692c3a596dfd9bc19e9035"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 experiments/EXP-x27-repair-or-rebuild/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T17:01:00.321517+00:00",
+    "finished_at_utc": "2026-11-30T17:01:03.141055+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "artifact": {
+        "bytes": 64660,
+        "filename": "evidence.jsonl.xz",
+        "sha256": "c9fe12b5516dfd2a4d16b14306dc1bd9b4b1893fecd4142f65a5a2deca139f28"
+      },
+      "assertions": {
+        "all_edges_checked": true,
+        "balances_and_local_operators": true,
+        "load_sensitivity": true,
+        "schedule_conservation": true,
+        "timed_loss_controls": true,
+        "two_refinements_agree": true
+      },
+      "conditional_rating": {
+        "h1/load1": {
+          "omega_0": "SUCCESS",
+          "omega_delay": "SUCCESS",
+          "omega_loss_E": "SUCCESS",
+          "omega_loss_M": "SUCCESS"
+        },
+        "h1/load2": {
+          "omega_0": "APPARATUS_DEGRADED",
+          "omega_delay": "APPARATUS_DEGRADED",
+          "omega_loss_E": "APPARATUS_DEGRADED",
+          "omega_loss_M": "APPARATUS_DEGRADED"
+        },
+        "h2/load1": {
+          "omega_0": "SUCCESS",
+          "omega_delay": "SUCCESS",
+          "omega_loss_E": "SUCCESS",
+          "omega_loss_M": "SUCCESS"
+        },
+        "h2/load2": {
+          "omega_0": "SUCCESS",
+          "omega_delay": "SUCCESS",
+          "omega_loss_E": "SUCCESS",
+          "omega_loss_M": "SUCCESS"
+        }
+      },
+      "graph": {
+        "changed_edges": 288,
+        "contexts": {
+          "H-Q-R1": {
+            "merged": 0,
+            "new": 352,
+            "old": 330,
+            "split": 2
+          },
+          "H-Q-R2": {
+            "merged": 0,
+            "new": 676,
+            "old": 632,
+            "split": 4
+          },
+          "H-Q-control": {
+            "merged": 0,
+            "new": 1203,
+            "old": 1137,
+            "split": 6
+          },
+          "H-Q-task": {
+            "merged": 0,
+            "new": 735,
+            "old": 735,
+            "split": 0
+          }
+        },
+        "edges": 16480,
+        "paths": {
+          "completed": 1248,
+          "preserved": 18720
+        },
+        "roots": 168,
+        "rounds": [
+          7,
+          7
+        ],
+        "states": 8728
+      },
+      "paired_grid": {
+        "R0/causal=0/r0": {
+          "APPARATUS_DEGRADED": 32
+        },
+        "R_ext/causal=0/r0": {
+          "REPAIR_FAILED": 32
+        },
+        "R_int/causal=0/r0": {
+          "REPAIR_FAILED": 24,
+          "RESOURCE_EXHAUSTED": 8
+        },
+        "R_int/causal=1/r0": {
+          "REPAIR_FAILED": 24,
+          "RESOURCE_EXHAUSTED": 8
+        },
+        "R_int/causal=1/r1": {
+          "REPAIR_FAILED": 24,
+          "RESOURCE_EXHAUSTED": 8
+        }
+      },
+      "recovery": {
+        "example": {
+          "action_8": {
+            "balance": [
+              0,
+              6,
+              4,
+              3,
+              0,
+              0,
+              2,
+              0,
+              6,
+              2
+            ],
+            "id": "p:10",
+            "op": "action",
+            "operands": [
+              0,
+              1
+            ],
+            "out": 1,
+            "read": "p:9",
+            "record": "D.m1",
+            "t": 8,
+            "used": "C.1.W"
+          },
+          "loss_10": {
+            "balance": [
+              0,
+              5,
+              4,
+              4,
+              0,
+              0,
+              1,
+              2,
+              5,
+              3
+            ],
+            "before": [
+              0,
+              5,
+              4,
+              4,
+              0,
+              0,
+              1,
+              0,
+              7,
+              3
+            ],
+            "id": "p:12",
+            "op": "loss",
+            "removed": [
+              "C.1.W",
+              "C.1.R"
+            ],
+            "source_on": false,
+            "t": 10
+          },
+          "make_10": {
+            "balance": [
+              0,
+              4,
+              4,
+              5,
+              0,
+              0,
+              0,
+              2,
+              6,
+              4
+            ],
+            "born": "D.1.R",
+            "id": "p:13",
+            "inputs": [
+              "D.F",
+              "D.P"
+            ],
+            "op": "make",
+            "t": 10,
+            "tool": [
+              "D",
+              "R",
+              1,
+              "D",
+              2
+            ],
+            "trigger": "p:10",
+            "used": "D.1.W"
+          },
+          "make_9": {
+            "balance": [
+              0,
+              5,
+              4,
+              4,
+              0,
+              0,
+              1,
+              0,
+              7,
+              3
+            ],
+            "born": "D.1.W",
+            "id": "p:11",
+            "inputs": [
+              "D.F",
+              "D.P"
+            ],
+            "op": "make",
+            "t": 9,
+            "tool": [
+              "D",
+              "W",
+              1,
+              "D",
+              2
+            ],
+            "trigger": "p:10",
+            "used": "C.1.W"
+          },
+          "retire_13": {
+            "balance": [
+              0,
+              4,
+              4,
+              5,
+              0,
+              0,
+              0,
+              6,
+              2,
+              4
+            ],
+            "id": "p:14",
+            "op": "retire",
+            "retired": [
+              "root.C.W",
+              "root.C.R",
+              "root.C.port",
+              "root.D.port"
+            ],
+            "t": 13
+          },
+          "source_off_5": {
+            "balance": [
+              0,
+              8,
+              4,
+              1,
+              0,
+              0,
+              2,
+              0,
+              6,
+              2
+            ],
+            "id": "p:7",
+            "op": "source_off",
+            "pending": null,
+            "source_on": false,
+            "t": 5
+          }
+        },
+        "futures": 3072,
+        "preparations": 192,
+        "scores": [
+          {
+            "fuel": 9,
+            "mode": "stock",
+            "nominal": 8,
+            "precursors": 2,
+            "preparations": 8,
+            "robust": 8
+          },
+          {
+            "fuel": 8,
+            "mode": "stock",
+            "nominal": 8,
+            "precursors": 2,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 7,
+            "mode": "stock",
+            "nominal": 0,
+            "precursors": 2,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 9,
+            "mode": "stock",
+            "nominal": 0,
+            "precursors": 1,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 9,
+            "mode": "before_W",
+            "nominal": 0,
+            "precursors": 2,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 8,
+            "mode": "before_W",
+            "nominal": 0,
+            "precursors": 2,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 7,
+            "mode": "before_W",
+            "nominal": 0,
+            "precursors": 2,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 9,
+            "mode": "before_W",
+            "nominal": 0,
+            "precursors": 1,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 9,
+            "mode": "after_W",
+            "nominal": 8,
+            "precursors": 2,
+            "preparations": 8,
+            "robust": 8
+          },
+          {
+            "fuel": 8,
+            "mode": "after_W",
+            "nominal": 8,
+            "precursors": 2,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 7,
+            "mode": "after_W",
+            "nominal": 0,
+            "precursors": 2,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 9,
+            "mode": "after_W",
+            "nominal": 0,
+            "precursors": 1,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 9,
+            "mode": "after_W_disabled",
+            "nominal": 0,
+            "precursors": 2,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 8,
+            "mode": "after_W_disabled",
+            "nominal": 0,
+            "precursors": 2,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 7,
+            "mode": "after_W_disabled",
+            "nominal": 0,
+            "precursors": 2,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 9,
+            "mode": "after_W_disabled",
+            "nominal": 0,
+            "precursors": 1,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 9,
+            "mode": "after_W_removed",
+            "nominal": 0,
+            "precursors": 2,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 8,
+            "mode": "after_W_removed",
+            "nominal": 0,
+            "precursors": 2,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 7,
+            "mode": "after_W_removed",
+            "nominal": 0,
+            "precursors": 2,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 9,
+            "mode": "after_W_removed",
+            "nominal": 0,
+            "precursors": 1,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 9,
+            "mode": "before_W_import",
+            "nominal": 0,
+            "precursors": 2,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 8,
+            "mode": "before_W_import",
+            "nominal": 0,
+            "precursors": 2,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 7,
+            "mode": "before_W_import",
+            "nominal": 0,
+            "precursors": 2,
+            "preparations": 8,
+            "robust": 0
+          },
+          {
+            "fuel": 9,
+            "mode": "before_W_import",
+            "nominal": 0,
+            "precursors": 1,
+            "preparations": 8,
+            "robust": 0
+          }
+        ],
+        "verified_new_pairs_after_loss": 24
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "fd63fd3dc7c5663790f641bc6d30b31fec1440cf0e50905e72639ac673d160c8"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence.jsonl.xz",
+      "sha256": "c9fe12b5516dfd2a4d16b14306dc1bd9b4b1893fecd4142f65a5a2deca139f28"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Конечное расширение явным отказом определило 1248 ранее оборванных расписаний из 19 968. В U010 при удалении пары C сохранившийся рабочий D.1.W изготовил D.1.R. При ранней потере либо отключении сборщика изготовления R и готовности нет.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Два отдельных варианта с заданными правилами. XOR в U010 не задаёт класс нагрузки замены в X27."
+    ],
+    "next_test": "Задать для X27 носителя W и измеримый тест нагрузки замены до интеграции производства."
+  },
+  "resource_plan": {
+    "profile": "deep",
+    "local_cpu": 1,
+    "external_cost": 0,
+    "platform": "same local AI environment",
+    "pilot_wall_seconds": 0.579,
+    "pilot": {
+      "roots": 14,
+      "edges": 1296,
+      "schedules": 1464,
+      "preparations": 48,
+      "probes": 768
+    },
+    "planned": {
+      "roots": 168,
+      "edges": 16480,
+      "schedules": 19968,
+      "g0_pairs": 160,
+      "preparations": 192,
+      "probes": 3072,
+      "conditional_task2_cells": 16
+    },
+    "estimate_seconds": 6,
+    "interval_seconds": [
+      2,
+      20
+    ],
+    "method": "Scale the measured local pilot by the schedule and graph sizes (13x) and U010 cases (4x). Includes compression, excludes preparation and reporting."
+  },
+  "resource_actual": {
+    "wall_seconds": 2.819538,
+    "repeat_wall_seconds": 2.740785,
+    "repeat_run_id": "RUN-20261130-d4357ac7feee",
+    "repeat_stdout_and_evidence_byte_identical": true,
+    "additional_charge": 0
+  }
+}

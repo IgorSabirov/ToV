@@ -1,0 +1,298 @@
+{
+  "run_id": "RUN-20261130-48941a367a17",
+  "experiment_id": "EXP-x27-successor-readiness",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "1ecc2ed1dc674169dbe7db66d59e84ece6f44b75",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-x27-successor-readiness/protocol.json",
+        "sha256": "25a201267ba5a6243f4011456a42041c9447a759f0a8886555a5a7a413efaf80"
+      },
+      {
+        "path": "experiments/EXP-x27-successor-readiness/check.py",
+        "sha256": "c6671c1c62b4a89c724e3320b75a95288dbc81c8f4496929177a629ec5b3060e"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-x27-successor-readiness/model.py",
+        "sha256": "7008cebbbff051e5a7303dea301117008a87da33fcbb1bc9f28967a50751d73a"
+      },
+      {
+        "path": "experiments/EXP-x27-successor-readiness/audit.py",
+        "sha256": "7cf998d0f3bebae4d18dd2b8d0818b0e93e28de8d70147f5a3beebe8416bb204"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "25a201267ba5a6243f4011456a42041c9447a759f0a8886555a5a7a413efaf80",
+    "config_path": "experiments/EXP-x27-successor-readiness/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-x27-successor-readiness/PREREG.md",
+        "sha256": "39efa82bd0455809a5be050cdebf9ccb9d4fb2b628f584e09896a09ee4b6fddc"
+      },
+      {
+        "path": "experiments/EXP-x27-successor-readiness/FORECAST.json",
+        "sha256": "2f48db78f7cae110b99de4fc5005cd0ff1de9e1e84e130745f48316b72cf37b5"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-x27-successor-readiness/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T16:02:43.739771+00:00",
+    "finished_at_utc": "2026-11-30T16:02:44.147185+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "artifacts": {
+        "cases.csv": "677e84161f8ffada4b64aeb18f15f25725599a1e4d4611a5852762ef7f39735f",
+        "events.jsonl.gz": "8ee7acb1f39c3b232151d2f84b8fa833a07a83f2bb55ab3f14b2d0c9fc776688"
+      },
+      "assertions": {
+        "all_action_operands_traced": true,
+        "all_event_ledgers_and_ownership_replayed": true,
+        "independent_outcomes_match": true
+      },
+      "continuation_count": 3904,
+      "contrasts": {
+        "memory_changed": 96,
+        "memory_pairs": 96,
+        "residual_any_effect": 0,
+        "residual_triples": 64,
+        "restore_gain_at_other": 48,
+        "restore_gain_at_target": 48,
+        "restore_pairs": 96
+      },
+      "faults": {
+        "C_F3": {
+          "first_correct": 0,
+          "first_failures": {
+            "no_send_budget": 4
+          },
+          "n": 4,
+          "nominal": 0,
+          "robust": 0
+        },
+        "D_F7": {
+          "first_correct": 4,
+          "first_failures": {
+            "none_before_retire": 4
+          },
+          "n": 4,
+          "nominal": 0,
+          "robust": 0
+        },
+        "D_F8": {
+          "first_correct": 4,
+          "first_failures": {
+            "none_before_retire": 4
+          },
+          "n": 4,
+          "nominal": 4,
+          "robust": 0
+        },
+        "D_P1": {
+          "first_correct": 4,
+          "first_failures": {
+            "no_precursor": 4
+          },
+          "n": 4,
+          "nominal": 0,
+          "robust": 0
+        },
+        "erased": {
+          "first_correct": 0,
+          "first_failures": {
+            "no_local_record": 4
+          },
+          "n": 4,
+          "nominal": 0,
+          "robust": 0
+        },
+        "memory_parity": {
+          "first_correct": 0,
+          "first_failures": {
+            "bad_checksum": 4
+          },
+          "n": 4,
+          "nominal": 0,
+          "robust": 0
+        },
+        "no_contact": {
+          "first_correct": 0,
+          "first_failures": {
+            "no_contact": 4
+          },
+          "n": 4,
+          "nominal": 0,
+          "robust": 0
+        },
+        "production_off": {
+          "first_correct": 0,
+          "first_failures": {
+            "production_off": 4
+          },
+          "n": 4,
+          "nominal": 0,
+          "robust": 0
+        },
+        "read_off": {
+          "first_correct": 0,
+          "first_failures": {
+            "read_off": 4
+          },
+          "n": 4,
+          "nominal": 0,
+          "robust": 0
+        },
+        "reader_disabled": {
+          "first_correct": 0,
+          "first_failures": {
+            "no_reader": 4
+          },
+          "n": 4,
+          "nominal": 0,
+          "robust": 0
+        },
+        "timeout": {
+          "first_correct": 0,
+          "first_failures": {
+            "timeout": 4
+          },
+          "n": 4,
+          "nominal": 0,
+          "robust": 0
+        },
+        "wire_parity": {
+          "first_correct": 0,
+          "first_failures": {
+            "bad_wire_checksum": 4
+          },
+          "n": 4,
+          "nominal": 0,
+          "robust": 0
+        },
+        "write_off": {
+          "first_correct": 0,
+          "first_failures": {
+            "write_off": 4
+          },
+          "n": 4,
+          "nominal": 0,
+          "robust": 0
+        }
+      },
+      "h2_transferred_pair_used": 96,
+      "matrix": {
+        "flip/restore=0": {
+          "first_correct": 0,
+          "n": 48,
+          "ready": 0,
+          "ready_both": 0,
+          "ready_other": 0
+        },
+        "flip/restore=1": {
+          "first_correct": 0,
+          "n": 48,
+          "ready": 0,
+          "ready_both": 0,
+          "ready_other": 48
+        },
+        "original/restore=0": {
+          "first_correct": 48,
+          "n": 48,
+          "ready": 0,
+          "ready_both": 0,
+          "ready_other": 0
+        },
+        "original/restore=1": {
+          "first_correct": 48,
+          "n": 48,
+          "ready": 48,
+          "ready_both": 0,
+          "ready_other": 0
+        }
+      },
+      "next_task_correct": 784,
+      "preparation_count": 244,
+      "source_off_no_residual": {
+        "by_delay": {
+          "0": 16,
+          "2": 16
+        },
+        "cases": 32,
+        "original_record_faithful": 32
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "9281aba4a7b96d882439d20e6da6a319d9753dacba12708fa916132a06305692"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "cases.csv",
+      "sha256": "677e84161f8ffada4b64aeb18f15f25725599a1e4d4611a5852762ef7f39735f"
+    },
+    {
+      "path": "events.jsonl.gz",
+      "sha256": "8ee7acb1f39c3b232151d2f84b8fa833a07a83f2bb55ab3f14b2d0c9fc776688"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Полный профиль deep повторно дал те же 244 профиля, 3904 продолжения и 18684 события. SHA-256 двух сырых файлов, stdout и stderr совпали с RUN-20261130-1a48b66a8fff. Готовность на целевом адресе с исходной записью и включённой сборкой 48/48, после подмены бита 0/48 на целевом и 48/48 на противоположном адресе.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Конечный условный H1/H2. Правило сборки и адресации, запасы и начальные средства заданы. H3, H-Q/G0 и физическая реализация открыты."
+    ],
+    "next_test": "Независимо реализовать переходы по предварительной регистрации."
+  },
+  "resource_plan": {
+    "point_seconds": 0.284,
+    "range_seconds": [
+      0.179,
+      0.649
+    ],
+    "work": {
+      "preparations": 244,
+      "continuations": 3904,
+      "expect_raw_bytes": 253150
+    },
+    "environment": "Среда ИИ, один процесс, стандартная библиотека Python. Платных ресурсов нет."
+  },
+  "resource_actual": {
+    "elapsed_seconds": 0.407414,
+    "ratio_to_forecast": 1.4345563380281692,
+    "preparations": 244,
+    "continuations": 3904,
+    "trace_events": 18684,
+    "raw_artifact_bytes": 172019,
+    "additional_paid_resources": false
+  }
+}
