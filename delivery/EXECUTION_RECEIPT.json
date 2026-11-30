@@ -1,0 +1,45 @@
+{
+  "status": "COMPLETE_MATCH",
+  "source": "92a91041d291c75df8d91588383a14a66e6a94b3",
+  "github_run_id": "46508267343",
+  "forecast": {
+    "seconds_each": 5.17,
+    "two_run_interval_seconds": [
+      10,
+      120
+    ],
+    "calibration_seconds": 1.292146,
+    "calibration_histories": 8,
+    "calibration_id": "RUN-20261130-1bad1fed2770",
+    "compute_excludes_setup_queue_and_publication": true
+  },
+  "environment": {
+    "runner_os": "Linux",
+    "runner_arch": "X64",
+    "image": "ubuntu24",
+    "image_version": "20261122.23.1",
+    "kernel": "7.0.0-1018-aws",
+    "python": "3.12.3",
+    "cpu": "x86_64"
+  },
+  "commands": [
+    {
+      "phase": "primary",
+      "run_id": "RUN-20261130-b3f394efaca3",
+      "exit_code": 0,
+      "seconds": 4.452875,
+      "evidence_sha256": "879a86eb057c1604f7881c2a662c5b00abc7d4d6b5d05d27d96a9b9f0f80b3be",
+      "verified_in_separate_process": true
+    },
+    {
+      "phase": "repeat",
+      "run_id": "RUN-20261130-e4a88f3a19cc",
+      "exit_code": 0,
+      "seconds": 4.448677,
+      "evidence_sha256": "879a86eb057c1604f7881c2a662c5b00abc7d4d6b5d05d27d96a9b9f0f80b3be",
+      "verified_in_separate_process": true
+    }
+  ],
+  "code_wall_seconds": 8.901551999999999,
+  "stdout_stderr_and_raw_archives_identical": true
+}
