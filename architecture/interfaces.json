@@ -164,7 +164,7 @@
     "status": {
       "math": "CONDITIONAL",
       "physics": "NOT_ESTABLISHED",
-      "execution": "NOT_RUN",
+      "execution": "EXECUTION_PASS",
       "review": "UNREVIEWED",
       "admission": "SOURCE_ONLY"
     }
