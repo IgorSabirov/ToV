@@ -79,7 +79,7 @@
     "status": {
       "math": "ESTABLISHED_IN_SCOPE",
       "physics": "NOT_ESTABLISHED",
-      "execution": "NOT_RUN",
+      "execution": "EXECUTION_PASS",
       "review": "UNREVIEWED",
       "admission": "SOURCE_ONLY"
     }
@@ -215,6 +215,32 @@
     ],
     "status": {
       "math": "CONDITIONAL",
+      "physics": "NOT_ESTABLISHED",
+      "execution": "EXECUTION_PASS",
+      "review": "UNREVIEWED",
+      "admission": "SOURCE_ONLY"
+    }
+  },
+  {
+    "id": "IF-Q04-Q10-Sol",
+    "source": "Q-04",
+    "target": "Q10",
+    "kind": "MATHEMATICAL",
+    "object": "Реестр фона Sol и комплексное показание сдвига на одной орбите",
+    "statement": "Смена подъёма сохраняет обе квадратуры Cℓ. Эволюция состояния при постоянном b=1 даёт ненулевое изменение Im Cℓ при постоянных вероятностях энергии.",
+    "assumptions": "Ненулевая орбита k₀=(1,0), A=((2,1),(1,1)), согласованная нормировка объёма, TℓF(w)=F(w+ℓ), динамика exp(−it√L_b).",
+    "limit": "Численная амплитуда биения относится к указанной сетке. Метрическая обратная реакция, связь с прибором и карта ADD в срез открыты.",
+    "evidence": [
+      {
+        "source": "SRC-SOL",
+        "lines": [
+          79,
+          85
+        ]
+      }
+    ],
+    "status": {
+      "math": "ESTABLISHED_IN_SCOPE",
       "physics": "NOT_ESTABLISHED",
       "execution": "EXECUTION_PASS",
       "review": "UNREVIEWED",
