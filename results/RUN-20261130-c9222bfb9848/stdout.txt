@@ -1,0 +1,142 @@
+{
+  "profile": "fast",
+  "assertions": {
+    "source_orbit_rebuilt": true,
+    "relabeling_and_rotations": true,
+    "previous_pair_replayed": true,
+    "all_rows_scored": true,
+    "collision_witnesses_replayed": true,
+    "frozen_table_preserved": true
+  },
+  "period": [
+    0,
+    576
+  ],
+  "representations": 4,
+  "training_keys": 126,
+  "previous_pair": [
+    {
+      "h": 288,
+      "query": [
+        "v(1,2)/3/v(4,0)/5/v(1,2)",
+        1,
+        1
+      ],
+      "truth": true,
+      "prediction": true
+    },
+    {
+      "h": 7,
+      "query": [
+        "v(1,2)/3/v(4,0)/5/v(1,2)",
+        1,
+        -2
+      ],
+      "truth": false,
+      "prediction": null
+    }
+  ],
+  "transfer": {
+    "half_steps": {
+      "early": [
+        0,
+        12
+      ],
+      "late": [
+        13,
+        24
+      ]
+    },
+    "samples": {
+      "early": 14976,
+      "late": 13824
+    },
+    "scores": {
+      "early": {
+        "other_d2": {
+          "unknown": 2543,
+          "empty_correct": 4945
+        },
+        "other_d3": {
+          "unknown": 2426,
+          "empty_correct": 4702,
+          "correct": 308
+        },
+        "source": {
+          "correct": 20,
+          "empty_correct": 32
+        }
+      },
+      "late": {
+        "other_d2": {
+          "empty_correct": 5036,
+          "unknown": 1876
+        },
+        "other_d3": {
+          "empty_correct": 5514,
+          "unknown": 1304,
+          "correct": 46
+        },
+        "source": {
+          "empty_correct": 40,
+          "correct": 8
+        }
+      }
+    },
+    "occupied_transitions": {
+      "early": {
+        "other_d2": {
+          "unknown_to_unknown": 2543
+        },
+        "other_d3": {
+          "unknown_to_unknown": 2322,
+          "correct_to_unknown": 100,
+          "correct_to_correct": 308,
+          "false_yes_to_unknown": 4
+        },
+        "source": {
+          "correct_to_correct": 20
+        }
+      },
+      "late": {
+        "other_d2": {
+          "unknown_to_unknown": 1876
+        },
+        "other_d3": {
+          "unknown_to_unknown": 1276,
+          "correct_to_unknown": 24,
+          "correct_to_correct": 46,
+          "false_yes_to_unknown": 4
+        },
+        "source": {
+          "correct_to_correct": 8
+        }
+      }
+    },
+    "collisions": {
+      "classes": {
+        "reader": {
+          "total": 589,
+          "mixed": 0
+        },
+        "reader_with_phase": {
+          "total": 813,
+          "mixed": 0
+        },
+        "literal_names_both_j": {
+          "total": 1012,
+          "mixed": 0
+        },
+        "literal_material_ring": {
+          "total": 6612,
+          "mixed": 0
+        },
+        "literal_material_ring_phase": {
+          "total": 8704,
+          "mixed": 0
+        }
+      },
+      "examples": {}
+    }
+  }
+}
