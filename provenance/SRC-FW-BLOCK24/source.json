@@ -1,0 +1,36 @@
+{
+  "id": "SRC-FW-BLOCK24",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "27b931c71c9c17c3fc3657c5ac868d431ad883a4",
+  "path": "analysis/NONADDITIVITY_REVIEW_20261106/RESULT.md",
+  "pr": 235,
+  "sha256": "7e9c1e6a846ca238891779bf337af9ea804113b903279b7f70959ed092fa8c2a",
+  "line_count": 411,
+  "excerpts": [
+    {
+      "lines": [
+        273,
+        275
+      ],
+      "file": "provenance/SRC-FW-BLOCK24/273-275.txt",
+      "sha256": "8b50c3f3d84a51fc28a49e8ffd64685543c1b715137b3f1916824a5a48f40fe8"
+    },
+    {
+      "lines": [
+        284,
+        289
+      ],
+      "file": "provenance/SRC-FW-BLOCK24/284-289.txt",
+      "sha256": "4f4f130f11ad3b60fa44e7a794b0f879746673ca93b9c2e927126ed62fb579f0"
+    },
+    {
+      "lines": [
+        304,
+        316
+      ],
+      "file": "provenance/SRC-FW-BLOCK24/304-316.txt",
+      "sha256": "d8f31e93bcf1a1bdd60b8d27251b76cffe9b5ae13a53bd127cb66bd83a8440dd"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}
