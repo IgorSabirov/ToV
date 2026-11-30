@@ -1,0 +1,33 @@
+{
+  "id": "EXP-x27-successor-readiness",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-U010"
+  ],
+  "sources": [
+    "SRC-U010-PLAN",
+    "SRC-X27-SCOPE"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Профиль действий и ресурсов C→D, источники операндов, адрес и готовность D после списания.",
+  "criterion": "Проверить события, использование аппаратов, балансы и свежие задания на каждом адресе для 244 подготовок и 3904 продолжений. Результат каждого научного контраста указан в diagnostics.",
+  "argument": "Управление сборкой зависит от локально прочитанного ответа. Независимый конечный перебор предъявляет оба адреса, все слова и две потери топлива одному состоянию после списания.",
+  "limit": "Конечный условный H1/H2. Правило сборки и адресации, запасы и начальные средства заданы. H3, H-Q/G0 и физическая реализация открыты.",
+  "next_test": "Независимо реализовать переходы по предварительной регистрации.",
+  "code_paths": [
+    "experiments/EXP-x27-successor-readiness/model.py",
+    "experiments/EXP-x27-successor-readiness/audit.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-x27-successor-readiness/PREREG.md",
+    "experiments/EXP-x27-successor-readiness/FORECAST.json"
+  ]
+}

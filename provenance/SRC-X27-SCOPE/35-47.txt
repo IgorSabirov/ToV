@@ -1,0 +1,13 @@
+## 7. H-Q and G0 remain uncomputed for the complete model
+
+The finite intervention sequence families are generated and the generic partition-refinement algorithm is unit-tested. The v0.5.1-specific transition adapter and separate H-Q-task/control/R1/R2 partitions are not implemented/independently validated. Exact G0 closure for the complete v0.5.1 intervention kernel is also not reported. The historical v0.4.2 H-Q class counts do not transfer.
+
+## 8. Other explicit exclusions
+
+- H-MA is not evaluated in this v0.5.1 capability matrix because apparatus is held at A1; the separate A0/A1/A2 class contrast does not constitute an M×A factorial design.
+- H-A-token remains `NOT_CLAIMED`; the baseline does not make instance identity a dynamic transition variable.
+- C production and transfer remain trusted exogenous prehistory; the producer process is not simulated.
+- B-FULL recycling/resource reproduction, D2 repeated readiness, new-record generation/R063, and X28 remain out of scope.
+- No physical system, laboratory apparatus, biological system or independent external oracle was tested.
+
+The software smoke can pass while these hypotheses remain untested or unsupported. `G7_MAIN_RUN` remains unauthorized until full specification freeze and independent audit.

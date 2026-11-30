@@ -411,6 +411,110 @@
     "duplicates": []
   },
   {
+    "source": "SRC-U010-PLAN",
+    "targets": [
+      "Q-04",
+      "IF-C2-U010"
+    ],
+    "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
+    "state": "PARTIAL",
+    "duplicates": [],
+    "coverage": [
+      {
+        "lines": [
+          1,
+          7
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          8,
+          12
+        ],
+        "targets": [
+          "Q-04"
+        ]
+      },
+      {
+        "lines": [
+          13,
+          13
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          14,
+          37
+        ],
+        "targets": [
+          "Q-04",
+          "IF-C2-U010"
+        ]
+      },
+      {
+        "lines": [
+          38,
+          47
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          48,
+          56
+        ],
+        "targets": [
+          "Q-04"
+        ]
+      }
+    ]
+  },
+  {
+    "source": "SRC-X27-SCOPE",
+    "targets": [
+      "Q-04"
+    ],
+    "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
+    "state": "PARTIAL",
+    "duplicates": [],
+    "coverage": [
+      {
+        "lines": [
+          1,
+          10
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          11,
+          25
+        ],
+        "targets": [
+          "Q-04"
+        ]
+      },
+      {
+        "lines": [
+          26,
+          34
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          35,
+          47
+        ],
+        "targets": [
+          "Q-04"
+        ]
+      }
+    ]
+  },
+  {
     "source": "SRC-CCC-DRIFT",
     "targets": [
       "Q-04"

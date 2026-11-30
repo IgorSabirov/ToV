@@ -1,0 +1,36 @@
+{
+  "id": "SRC-U010-PLAN",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "27b931c71c9c17c3fc3657c5ac868d431ad883a4",
+  "path": "analysis/U010_PLANNING_20261110/PLAN.md",
+  "pr": 235,
+  "sha256": "ca7a81211f8199bb22038232edec532c9ef597659af49e07a5d0460a3535303d",
+  "line_count": 56,
+  "excerpts": [
+    {
+      "lines": [
+        8,
+        12
+      ],
+      "file": "provenance/SRC-U010-PLAN/8-12.txt",
+      "sha256": "d81cfc3186481cc5707fdc39ca10d1738f6b5a1bf5fafa8f4a73403558d60776"
+    },
+    {
+      "lines": [
+        14,
+        37
+      ],
+      "file": "provenance/SRC-U010-PLAN/14-37.txt",
+      "sha256": "ac1f6c414f20fcf841e1a5f208f15c81b540d0f1d4aa0d90f8ee4bcc63b55b73"
+    },
+    {
+      "lines": [
+        48,
+        56
+      ],
+      "file": "provenance/SRC-U010-PLAN/48-56.txt",
+      "sha256": "21cdf9995d2d5cc6338723b6e207fdbdd3393cdfde2823146e1f2345be8ec592"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}

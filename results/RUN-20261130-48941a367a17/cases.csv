@@ -1,0 +1,245 @@
+case,arm,word,memory,residual,restore,delay,fault,first_action,first_correct,target,read_record,reader,writer,write_tick,read_tick,read_bits,first_failure,D_fuel_t13,D_precursor_t13,waste_t13,ready_nominal,ready,ready_other,ready_both,second_correct,second_cases
+H1/00/original/original/0/0/none,H1,00,original,original,0,0,none,0,1,0,D.m1,root.D.R,root.D.W,4,7,00,,6,2,6,0,0,0,0,0,16
+H1/00/original/original/0/2/none,H1,00,original,original,0,2,none,0,1,0,D.m1,root.D.R,root.D.W,4,9,00,,6,2,6,0,0,0,0,0,16
+H1/00/original/original/1/0/none,H1,00,original,original,1,0,none,0,1,0,D.m1,root.D.R,root.D.W,4,7,00,,4,0,6,1,1,0,0,8,16
+H1/00/original/original/1/2/none,H1,00,original,original,1,2,none,0,1,0,D.m1,root.D.R,root.D.W,4,9,00,,4,0,6,1,1,0,0,8,16
+H1/00/original/flip/0/0/none,H1,00,original,flip,0,0,none,0,1,0,D.m1,root.D.R,root.D.W,4,7,00,,6,2,6,0,0,0,0,0,16
+H1/00/original/flip/0/2/none,H1,00,original,flip,0,2,none,0,1,0,D.m1,root.D.R,root.D.W,4,9,00,,6,2,6,0,0,0,0,0,16
+H1/00/original/flip/1/0/none,H1,00,original,flip,1,0,none,0,1,0,D.m1,root.D.R,root.D.W,4,7,00,,4,0,6,1,1,0,0,8,16
+H1/00/original/flip/1/2/none,H1,00,original,flip,1,2,none,0,1,0,D.m1,root.D.R,root.D.W,4,9,00,,4,0,6,1,1,0,0,8,16
+H1/00/original/absent/0/0/none,H1,00,original,absent,0,0,none,0,1,0,D.m1,root.D.R,root.D.W,4,7,00,,6,2,6,0,0,0,0,0,16
+H1/00/original/absent/0/2/none,H1,00,original,absent,0,2,none,0,1,0,D.m1,root.D.R,root.D.W,4,9,00,,6,2,6,0,0,0,0,0,16
+H1/00/original/absent/1/0/none,H1,00,original,absent,1,0,none,0,1,0,D.m1,root.D.R,root.D.W,4,7,00,,4,0,6,1,1,0,0,8,16
+H1/00/original/absent/1/2/none,H1,00,original,absent,1,2,none,0,1,0,D.m1,root.D.R,root.D.W,4,9,00,,4,0,6,1,1,0,0,8,16
+H1/00/flip/original/0/0/none,H1,00,flip,original,0,0,none,1,0,0,D.m2,root.D.R,root.D.W,4,7,10,,6,2,6,0,0,0,0,0,16
+H1/00/flip/original/0/2/none,H1,00,flip,original,0,2,none,1,0,0,D.m2,root.D.R,root.D.W,4,9,10,,6,2,6,0,0,0,0,0,16
+H1/00/flip/original/1/0/none,H1,00,flip,original,1,0,none,1,0,0,D.m2,root.D.R,root.D.W,4,7,10,,4,0,6,0,0,1,0,8,16
+H1/00/flip/original/1/2/none,H1,00,flip,original,1,2,none,1,0,0,D.m2,root.D.R,root.D.W,4,9,10,,4,0,6,0,0,1,0,8,16
+H1/00/flip/flip/0/0/none,H1,00,flip,flip,0,0,none,1,0,0,D.m2,root.D.R,root.D.W,4,7,10,,6,2,6,0,0,0,0,0,16
+H1/00/flip/flip/0/2/none,H1,00,flip,flip,0,2,none,1,0,0,D.m2,root.D.R,root.D.W,4,9,10,,6,2,6,0,0,0,0,0,16
+H1/00/flip/flip/1/0/none,H1,00,flip,flip,1,0,none,1,0,0,D.m2,root.D.R,root.D.W,4,7,10,,4,0,6,0,0,1,0,8,16
+H1/00/flip/flip/1/2/none,H1,00,flip,flip,1,2,none,1,0,0,D.m2,root.D.R,root.D.W,4,9,10,,4,0,6,0,0,1,0,8,16
+H1/00/flip/absent/0/0/none,H1,00,flip,absent,0,0,none,1,0,0,D.m2,root.D.R,root.D.W,4,7,10,,6,2,6,0,0,0,0,0,16
+H1/00/flip/absent/0/2/none,H1,00,flip,absent,0,2,none,1,0,0,D.m2,root.D.R,root.D.W,4,9,10,,6,2,6,0,0,0,0,0,16
+H1/00/flip/absent/1/0/none,H1,00,flip,absent,1,0,none,1,0,0,D.m2,root.D.R,root.D.W,4,7,10,,4,0,6,0,0,1,0,8,16
+H1/00/flip/absent/1/2/none,H1,00,flip,absent,1,2,none,1,0,0,D.m2,root.D.R,root.D.W,4,9,10,,4,0,6,0,0,1,0,8,16
+H1/01/original/original/0/0/none,H1,01,original,original,0,0,none,1,1,1,D.m1,root.D.R,root.D.W,4,7,01,,6,2,6,0,0,0,0,0,16
+H1/01/original/original/0/2/none,H1,01,original,original,0,2,none,1,1,1,D.m1,root.D.R,root.D.W,4,9,01,,6,2,6,0,0,0,0,0,16
+H1/01/original/original/1/0/none,H1,01,original,original,1,0,none,1,1,1,D.m1,root.D.R,root.D.W,4,7,01,,4,0,6,1,1,0,0,8,16
+H1/01/original/original/1/2/none,H1,01,original,original,1,2,none,1,1,1,D.m1,root.D.R,root.D.W,4,9,01,,4,0,6,1,1,0,0,8,16
+H1/01/original/flip/0/0/none,H1,01,original,flip,0,0,none,1,1,1,D.m1,root.D.R,root.D.W,4,7,01,,6,2,6,0,0,0,0,0,16
+H1/01/original/flip/0/2/none,H1,01,original,flip,0,2,none,1,1,1,D.m1,root.D.R,root.D.W,4,9,01,,6,2,6,0,0,0,0,0,16
+H1/01/original/flip/1/0/none,H1,01,original,flip,1,0,none,1,1,1,D.m1,root.D.R,root.D.W,4,7,01,,4,0,6,1,1,0,0,8,16
+H1/01/original/flip/1/2/none,H1,01,original,flip,1,2,none,1,1,1,D.m1,root.D.R,root.D.W,4,9,01,,4,0,6,1,1,0,0,8,16
+H1/01/original/absent/0/0/none,H1,01,original,absent,0,0,none,1,1,1,D.m1,root.D.R,root.D.W,4,7,01,,6,2,6,0,0,0,0,0,16
+H1/01/original/absent/0/2/none,H1,01,original,absent,0,2,none,1,1,1,D.m1,root.D.R,root.D.W,4,9,01,,6,2,6,0,0,0,0,0,16
+H1/01/original/absent/1/0/none,H1,01,original,absent,1,0,none,1,1,1,D.m1,root.D.R,root.D.W,4,7,01,,4,0,6,1,1,0,0,8,16
+H1/01/original/absent/1/2/none,H1,01,original,absent,1,2,none,1,1,1,D.m1,root.D.R,root.D.W,4,9,01,,4,0,6,1,1,0,0,8,16
+H1/01/flip/original/0/0/none,H1,01,flip,original,0,0,none,0,0,1,D.m2,root.D.R,root.D.W,4,7,11,,6,2,6,0,0,0,0,0,16
+H1/01/flip/original/0/2/none,H1,01,flip,original,0,2,none,0,0,1,D.m2,root.D.R,root.D.W,4,9,11,,6,2,6,0,0,0,0,0,16
+H1/01/flip/original/1/0/none,H1,01,flip,original,1,0,none,0,0,1,D.m2,root.D.R,root.D.W,4,7,11,,4,0,6,0,0,1,0,8,16
+H1/01/flip/original/1/2/none,H1,01,flip,original,1,2,none,0,0,1,D.m2,root.D.R,root.D.W,4,9,11,,4,0,6,0,0,1,0,8,16
+H1/01/flip/flip/0/0/none,H1,01,flip,flip,0,0,none,0,0,1,D.m2,root.D.R,root.D.W,4,7,11,,6,2,6,0,0,0,0,0,16
+H1/01/flip/flip/0/2/none,H1,01,flip,flip,0,2,none,0,0,1,D.m2,root.D.R,root.D.W,4,9,11,,6,2,6,0,0,0,0,0,16
+H1/01/flip/flip/1/0/none,H1,01,flip,flip,1,0,none,0,0,1,D.m2,root.D.R,root.D.W,4,7,11,,4,0,6,0,0,1,0,8,16
+H1/01/flip/flip/1/2/none,H1,01,flip,flip,1,2,none,0,0,1,D.m2,root.D.R,root.D.W,4,9,11,,4,0,6,0,0,1,0,8,16
+H1/01/flip/absent/0/0/none,H1,01,flip,absent,0,0,none,0,0,1,D.m2,root.D.R,root.D.W,4,7,11,,6,2,6,0,0,0,0,0,16
+H1/01/flip/absent/0/2/none,H1,01,flip,absent,0,2,none,0,0,1,D.m2,root.D.R,root.D.W,4,9,11,,6,2,6,0,0,0,0,0,16
+H1/01/flip/absent/1/0/none,H1,01,flip,absent,1,0,none,0,0,1,D.m2,root.D.R,root.D.W,4,7,11,,4,0,6,0,0,1,0,8,16
+H1/01/flip/absent/1/2/none,H1,01,flip,absent,1,2,none,0,0,1,D.m2,root.D.R,root.D.W,4,9,11,,4,0,6,0,0,1,0,8,16
+H1/10/original/original/0/0/none,H1,10,original,original,0,0,none,1,1,1,D.m1,root.D.R,root.D.W,4,7,10,,6,2,6,0,0,0,0,0,16
+H1/10/original/original/0/2/none,H1,10,original,original,0,2,none,1,1,1,D.m1,root.D.R,root.D.W,4,9,10,,6,2,6,0,0,0,0,0,16
+H1/10/original/original/1/0/none,H1,10,original,original,1,0,none,1,1,1,D.m1,root.D.R,root.D.W,4,7,10,,4,0,6,1,1,0,0,8,16
+H1/10/original/original/1/2/none,H1,10,original,original,1,2,none,1,1,1,D.m1,root.D.R,root.D.W,4,9,10,,4,0,6,1,1,0,0,8,16
+H1/10/original/flip/0/0/none,H1,10,original,flip,0,0,none,1,1,1,D.m1,root.D.R,root.D.W,4,7,10,,6,2,6,0,0,0,0,0,16
+H1/10/original/flip/0/2/none,H1,10,original,flip,0,2,none,1,1,1,D.m1,root.D.R,root.D.W,4,9,10,,6,2,6,0,0,0,0,0,16
+H1/10/original/flip/1/0/none,H1,10,original,flip,1,0,none,1,1,1,D.m1,root.D.R,root.D.W,4,7,10,,4,0,6,1,1,0,0,8,16
+H1/10/original/flip/1/2/none,H1,10,original,flip,1,2,none,1,1,1,D.m1,root.D.R,root.D.W,4,9,10,,4,0,6,1,1,0,0,8,16
+H1/10/original/absent/0/0/none,H1,10,original,absent,0,0,none,1,1,1,D.m1,root.D.R,root.D.W,4,7,10,,6,2,6,0,0,0,0,0,16
+H1/10/original/absent/0/2/none,H1,10,original,absent,0,2,none,1,1,1,D.m1,root.D.R,root.D.W,4,9,10,,6,2,6,0,0,0,0,0,16
+H1/10/original/absent/1/0/none,H1,10,original,absent,1,0,none,1,1,1,D.m1,root.D.R,root.D.W,4,7,10,,4,0,6,1,1,0,0,8,16
+H1/10/original/absent/1/2/none,H1,10,original,absent,1,2,none,1,1,1,D.m1,root.D.R,root.D.W,4,9,10,,4,0,6,1,1,0,0,8,16
+H1/10/flip/original/0/0/none,H1,10,flip,original,0,0,none,0,0,1,D.m2,root.D.R,root.D.W,4,7,00,,6,2,6,0,0,0,0,0,16
+H1/10/flip/original/0/2/none,H1,10,flip,original,0,2,none,0,0,1,D.m2,root.D.R,root.D.W,4,9,00,,6,2,6,0,0,0,0,0,16
+H1/10/flip/original/1/0/none,H1,10,flip,original,1,0,none,0,0,1,D.m2,root.D.R,root.D.W,4,7,00,,4,0,6,0,0,1,0,8,16
+H1/10/flip/original/1/2/none,H1,10,flip,original,1,2,none,0,0,1,D.m2,root.D.R,root.D.W,4,9,00,,4,0,6,0,0,1,0,8,16
+H1/10/flip/flip/0/0/none,H1,10,flip,flip,0,0,none,0,0,1,D.m2,root.D.R,root.D.W,4,7,00,,6,2,6,0,0,0,0,0,16
+H1/10/flip/flip/0/2/none,H1,10,flip,flip,0,2,none,0,0,1,D.m2,root.D.R,root.D.W,4,9,00,,6,2,6,0,0,0,0,0,16
+H1/10/flip/flip/1/0/none,H1,10,flip,flip,1,0,none,0,0,1,D.m2,root.D.R,root.D.W,4,7,00,,4,0,6,0,0,1,0,8,16
+H1/10/flip/flip/1/2/none,H1,10,flip,flip,1,2,none,0,0,1,D.m2,root.D.R,root.D.W,4,9,00,,4,0,6,0,0,1,0,8,16
+H1/10/flip/absent/0/0/none,H1,10,flip,absent,0,0,none,0,0,1,D.m2,root.D.R,root.D.W,4,7,00,,6,2,6,0,0,0,0,0,16
+H1/10/flip/absent/0/2/none,H1,10,flip,absent,0,2,none,0,0,1,D.m2,root.D.R,root.D.W,4,9,00,,6,2,6,0,0,0,0,0,16
+H1/10/flip/absent/1/0/none,H1,10,flip,absent,1,0,none,0,0,1,D.m2,root.D.R,root.D.W,4,7,00,,4,0,6,0,0,1,0,8,16
+H1/10/flip/absent/1/2/none,H1,10,flip,absent,1,2,none,0,0,1,D.m2,root.D.R,root.D.W,4,9,00,,4,0,6,0,0,1,0,8,16
+H1/11/original/original/0/0/none,H1,11,original,original,0,0,none,0,1,0,D.m1,root.D.R,root.D.W,4,7,11,,6,2,6,0,0,0,0,0,16
+H1/11/original/original/0/2/none,H1,11,original,original,0,2,none,0,1,0,D.m1,root.D.R,root.D.W,4,9,11,,6,2,6,0,0,0,0,0,16
+H1/11/original/original/1/0/none,H1,11,original,original,1,0,none,0,1,0,D.m1,root.D.R,root.D.W,4,7,11,,4,0,6,1,1,0,0,8,16
+H1/11/original/original/1/2/none,H1,11,original,original,1,2,none,0,1,0,D.m1,root.D.R,root.D.W,4,9,11,,4,0,6,1,1,0,0,8,16
+H1/11/original/flip/0/0/none,H1,11,original,flip,0,0,none,0,1,0,D.m1,root.D.R,root.D.W,4,7,11,,6,2,6,0,0,0,0,0,16
+H1/11/original/flip/0/2/none,H1,11,original,flip,0,2,none,0,1,0,D.m1,root.D.R,root.D.W,4,9,11,,6,2,6,0,0,0,0,0,16
+H1/11/original/flip/1/0/none,H1,11,original,flip,1,0,none,0,1,0,D.m1,root.D.R,root.D.W,4,7,11,,4,0,6,1,1,0,0,8,16
+H1/11/original/flip/1/2/none,H1,11,original,flip,1,2,none,0,1,0,D.m1,root.D.R,root.D.W,4,9,11,,4,0,6,1,1,0,0,8,16
+H1/11/original/absent/0/0/none,H1,11,original,absent,0,0,none,0,1,0,D.m1,root.D.R,root.D.W,4,7,11,,6,2,6,0,0,0,0,0,16
+H1/11/original/absent/0/2/none,H1,11,original,absent,0,2,none,0,1,0,D.m1,root.D.R,root.D.W,4,9,11,,6,2,6,0,0,0,0,0,16
+H1/11/original/absent/1/0/none,H1,11,original,absent,1,0,none,0,1,0,D.m1,root.D.R,root.D.W,4,7,11,,4,0,6,1,1,0,0,8,16
+H1/11/original/absent/1/2/none,H1,11,original,absent,1,2,none,0,1,0,D.m1,root.D.R,root.D.W,4,9,11,,4,0,6,1,1,0,0,8,16
+H1/11/flip/original/0/0/none,H1,11,flip,original,0,0,none,1,0,0,D.m2,root.D.R,root.D.W,4,7,01,,6,2,6,0,0,0,0,0,16
+H1/11/flip/original/0/2/none,H1,11,flip,original,0,2,none,1,0,0,D.m2,root.D.R,root.D.W,4,9,01,,6,2,6,0,0,0,0,0,16
+H1/11/flip/original/1/0/none,H1,11,flip,original,1,0,none,1,0,0,D.m2,root.D.R,root.D.W,4,7,01,,4,0,6,0,0,1,0,8,16
+H1/11/flip/original/1/2/none,H1,11,flip,original,1,2,none,1,0,0,D.m2,root.D.R,root.D.W,4,9,01,,4,0,6,0,0,1,0,8,16
+H1/11/flip/flip/0/0/none,H1,11,flip,flip,0,0,none,1,0,0,D.m2,root.D.R,root.D.W,4,7,01,,6,2,6,0,0,0,0,0,16
+H1/11/flip/flip/0/2/none,H1,11,flip,flip,0,2,none,1,0,0,D.m2,root.D.R,root.D.W,4,9,01,,6,2,6,0,0,0,0,0,16
+H1/11/flip/flip/1/0/none,H1,11,flip,flip,1,0,none,1,0,0,D.m2,root.D.R,root.D.W,4,7,01,,4,0,6,0,0,1,0,8,16
+H1/11/flip/flip/1/2/none,H1,11,flip,flip,1,2,none,1,0,0,D.m2,root.D.R,root.D.W,4,9,01,,4,0,6,0,0,1,0,8,16
+H1/11/flip/absent/0/0/none,H1,11,flip,absent,0,0,none,1,0,0,D.m2,root.D.R,root.D.W,4,7,01,,6,2,6,0,0,0,0,0,16
+H1/11/flip/absent/0/2/none,H1,11,flip,absent,0,2,none,1,0,0,D.m2,root.D.R,root.D.W,4,9,01,,6,2,6,0,0,0,0,0,16
+H1/11/flip/absent/1/0/none,H1,11,flip,absent,1,0,none,1,0,0,D.m2,root.D.R,root.D.W,4,7,01,,4,0,6,0,0,1,0,8,16
+H1/11/flip/absent/1/2/none,H1,11,flip,absent,1,2,none,1,0,0,D.m2,root.D.R,root.D.W,4,9,01,,4,0,6,0,0,1,0,8,16
+H2/00/original/original/0/0/none,H2,00,original,original,0,0,none,0,1,0,D.m1,C.1.R,C.1.W,4,7,00,,6,2,6,0,0,0,0,0,16
+H2/00/original/original/0/2/none,H2,00,original,original,0,2,none,0,1,0,D.m1,C.1.R,C.1.W,4,9,00,,6,2,6,0,0,0,0,0,16
+H2/00/original/original/1/0/none,H2,00,original,original,1,0,none,0,1,0,D.m1,C.1.R,C.1.W,4,7,00,,4,0,6,1,1,0,0,8,16
+H2/00/original/original/1/2/none,H2,00,original,original,1,2,none,0,1,0,D.m1,C.1.R,C.1.W,4,9,00,,4,0,6,1,1,0,0,8,16
+H2/00/original/flip/0/0/none,H2,00,original,flip,0,0,none,0,1,0,D.m1,C.1.R,C.1.W,4,7,00,,6,2,6,0,0,0,0,0,16
+H2/00/original/flip/0/2/none,H2,00,original,flip,0,2,none,0,1,0,D.m1,C.1.R,C.1.W,4,9,00,,6,2,6,0,0,0,0,0,16
+H2/00/original/flip/1/0/none,H2,00,original,flip,1,0,none,0,1,0,D.m1,C.1.R,C.1.W,4,7,00,,4,0,6,1,1,0,0,8,16
+H2/00/original/flip/1/2/none,H2,00,original,flip,1,2,none,0,1,0,D.m1,C.1.R,C.1.W,4,9,00,,4,0,6,1,1,0,0,8,16
+H2/00/original/absent/0/0/none,H2,00,original,absent,0,0,none,0,1,0,D.m1,C.1.R,C.1.W,4,7,00,,6,2,6,0,0,0,0,0,16
+H2/00/original/absent/0/2/none,H2,00,original,absent,0,2,none,0,1,0,D.m1,C.1.R,C.1.W,4,9,00,,6,2,6,0,0,0,0,0,16
+H2/00/original/absent/1/0/none,H2,00,original,absent,1,0,none,0,1,0,D.m1,C.1.R,C.1.W,4,7,00,,4,0,6,1,1,0,0,8,16
+H2/00/original/absent/1/2/none,H2,00,original,absent,1,2,none,0,1,0,D.m1,C.1.R,C.1.W,4,9,00,,4,0,6,1,1,0,0,8,16
+H2/00/flip/original/0/0/none,H2,00,flip,original,0,0,none,1,0,0,D.m2,C.1.R,C.1.W,4,7,10,,6,2,6,0,0,0,0,0,16
+H2/00/flip/original/0/2/none,H2,00,flip,original,0,2,none,1,0,0,D.m2,C.1.R,C.1.W,4,9,10,,6,2,6,0,0,0,0,0,16
+H2/00/flip/original/1/0/none,H2,00,flip,original,1,0,none,1,0,0,D.m2,C.1.R,C.1.W,4,7,10,,4,0,6,0,0,1,0,8,16
+H2/00/flip/original/1/2/none,H2,00,flip,original,1,2,none,1,0,0,D.m2,C.1.R,C.1.W,4,9,10,,4,0,6,0,0,1,0,8,16
+H2/00/flip/flip/0/0/none,H2,00,flip,flip,0,0,none,1,0,0,D.m2,C.1.R,C.1.W,4,7,10,,6,2,6,0,0,0,0,0,16
+H2/00/flip/flip/0/2/none,H2,00,flip,flip,0,2,none,1,0,0,D.m2,C.1.R,C.1.W,4,9,10,,6,2,6,0,0,0,0,0,16
+H2/00/flip/flip/1/0/none,H2,00,flip,flip,1,0,none,1,0,0,D.m2,C.1.R,C.1.W,4,7,10,,4,0,6,0,0,1,0,8,16
+H2/00/flip/flip/1/2/none,H2,00,flip,flip,1,2,none,1,0,0,D.m2,C.1.R,C.1.W,4,9,10,,4,0,6,0,0,1,0,8,16
+H2/00/flip/absent/0/0/none,H2,00,flip,absent,0,0,none,1,0,0,D.m2,C.1.R,C.1.W,4,7,10,,6,2,6,0,0,0,0,0,16
+H2/00/flip/absent/0/2/none,H2,00,flip,absent,0,2,none,1,0,0,D.m2,C.1.R,C.1.W,4,9,10,,6,2,6,0,0,0,0,0,16
+H2/00/flip/absent/1/0/none,H2,00,flip,absent,1,0,none,1,0,0,D.m2,C.1.R,C.1.W,4,7,10,,4,0,6,0,0,1,0,8,16
+H2/00/flip/absent/1/2/none,H2,00,flip,absent,1,2,none,1,0,0,D.m2,C.1.R,C.1.W,4,9,10,,4,0,6,0,0,1,0,8,16
+H2/01/original/original/0/0/none,H2,01,original,original,0,0,none,1,1,1,D.m1,C.1.R,C.1.W,4,7,01,,6,2,6,0,0,0,0,0,16
+H2/01/original/original/0/2/none,H2,01,original,original,0,2,none,1,1,1,D.m1,C.1.R,C.1.W,4,9,01,,6,2,6,0,0,0,0,0,16
+H2/01/original/original/1/0/none,H2,01,original,original,1,0,none,1,1,1,D.m1,C.1.R,C.1.W,4,7,01,,4,0,6,1,1,0,0,8,16
+H2/01/original/original/1/2/none,H2,01,original,original,1,2,none,1,1,1,D.m1,C.1.R,C.1.W,4,9,01,,4,0,6,1,1,0,0,8,16
+H2/01/original/flip/0/0/none,H2,01,original,flip,0,0,none,1,1,1,D.m1,C.1.R,C.1.W,4,7,01,,6,2,6,0,0,0,0,0,16
+H2/01/original/flip/0/2/none,H2,01,original,flip,0,2,none,1,1,1,D.m1,C.1.R,C.1.W,4,9,01,,6,2,6,0,0,0,0,0,16
+H2/01/original/flip/1/0/none,H2,01,original,flip,1,0,none,1,1,1,D.m1,C.1.R,C.1.W,4,7,01,,4,0,6,1,1,0,0,8,16
+H2/01/original/flip/1/2/none,H2,01,original,flip,1,2,none,1,1,1,D.m1,C.1.R,C.1.W,4,9,01,,4,0,6,1,1,0,0,8,16
+H2/01/original/absent/0/0/none,H2,01,original,absent,0,0,none,1,1,1,D.m1,C.1.R,C.1.W,4,7,01,,6,2,6,0,0,0,0,0,16
+H2/01/original/absent/0/2/none,H2,01,original,absent,0,2,none,1,1,1,D.m1,C.1.R,C.1.W,4,9,01,,6,2,6,0,0,0,0,0,16
+H2/01/original/absent/1/0/none,H2,01,original,absent,1,0,none,1,1,1,D.m1,C.1.R,C.1.W,4,7,01,,4,0,6,1,1,0,0,8,16
+H2/01/original/absent/1/2/none,H2,01,original,absent,1,2,none,1,1,1,D.m1,C.1.R,C.1.W,4,9,01,,4,0,6,1,1,0,0,8,16
+H2/01/flip/original/0/0/none,H2,01,flip,original,0,0,none,0,0,1,D.m2,C.1.R,C.1.W,4,7,11,,6,2,6,0,0,0,0,0,16
+H2/01/flip/original/0/2/none,H2,01,flip,original,0,2,none,0,0,1,D.m2,C.1.R,C.1.W,4,9,11,,6,2,6,0,0,0,0,0,16
+H2/01/flip/original/1/0/none,H2,01,flip,original,1,0,none,0,0,1,D.m2,C.1.R,C.1.W,4,7,11,,4,0,6,0,0,1,0,8,16
+H2/01/flip/original/1/2/none,H2,01,flip,original,1,2,none,0,0,1,D.m2,C.1.R,C.1.W,4,9,11,,4,0,6,0,0,1,0,8,16
+H2/01/flip/flip/0/0/none,H2,01,flip,flip,0,0,none,0,0,1,D.m2,C.1.R,C.1.W,4,7,11,,6,2,6,0,0,0,0,0,16
+H2/01/flip/flip/0/2/none,H2,01,flip,flip,0,2,none,0,0,1,D.m2,C.1.R,C.1.W,4,9,11,,6,2,6,0,0,0,0,0,16
+H2/01/flip/flip/1/0/none,H2,01,flip,flip,1,0,none,0,0,1,D.m2,C.1.R,C.1.W,4,7,11,,4,0,6,0,0,1,0,8,16
+H2/01/flip/flip/1/2/none,H2,01,flip,flip,1,2,none,0,0,1,D.m2,C.1.R,C.1.W,4,9,11,,4,0,6,0,0,1,0,8,16
+H2/01/flip/absent/0/0/none,H2,01,flip,absent,0,0,none,0,0,1,D.m2,C.1.R,C.1.W,4,7,11,,6,2,6,0,0,0,0,0,16
+H2/01/flip/absent/0/2/none,H2,01,flip,absent,0,2,none,0,0,1,D.m2,C.1.R,C.1.W,4,9,11,,6,2,6,0,0,0,0,0,16
+H2/01/flip/absent/1/0/none,H2,01,flip,absent,1,0,none,0,0,1,D.m2,C.1.R,C.1.W,4,7,11,,4,0,6,0,0,1,0,8,16
+H2/01/flip/absent/1/2/none,H2,01,flip,absent,1,2,none,0,0,1,D.m2,C.1.R,C.1.W,4,9,11,,4,0,6,0,0,1,0,8,16
+H2/10/original/original/0/0/none,H2,10,original,original,0,0,none,1,1,1,D.m1,C.1.R,C.1.W,4,7,10,,6,2,6,0,0,0,0,0,16
+H2/10/original/original/0/2/none,H2,10,original,original,0,2,none,1,1,1,D.m1,C.1.R,C.1.W,4,9,10,,6,2,6,0,0,0,0,0,16
+H2/10/original/original/1/0/none,H2,10,original,original,1,0,none,1,1,1,D.m1,C.1.R,C.1.W,4,7,10,,4,0,6,1,1,0,0,8,16
+H2/10/original/original/1/2/none,H2,10,original,original,1,2,none,1,1,1,D.m1,C.1.R,C.1.W,4,9,10,,4,0,6,1,1,0,0,8,16
+H2/10/original/flip/0/0/none,H2,10,original,flip,0,0,none,1,1,1,D.m1,C.1.R,C.1.W,4,7,10,,6,2,6,0,0,0,0,0,16
+H2/10/original/flip/0/2/none,H2,10,original,flip,0,2,none,1,1,1,D.m1,C.1.R,C.1.W,4,9,10,,6,2,6,0,0,0,0,0,16
+H2/10/original/flip/1/0/none,H2,10,original,flip,1,0,none,1,1,1,D.m1,C.1.R,C.1.W,4,7,10,,4,0,6,1,1,0,0,8,16
+H2/10/original/flip/1/2/none,H2,10,original,flip,1,2,none,1,1,1,D.m1,C.1.R,C.1.W,4,9,10,,4,0,6,1,1,0,0,8,16
+H2/10/original/absent/0/0/none,H2,10,original,absent,0,0,none,1,1,1,D.m1,C.1.R,C.1.W,4,7,10,,6,2,6,0,0,0,0,0,16
+H2/10/original/absent/0/2/none,H2,10,original,absent,0,2,none,1,1,1,D.m1,C.1.R,C.1.W,4,9,10,,6,2,6,0,0,0,0,0,16
+H2/10/original/absent/1/0/none,H2,10,original,absent,1,0,none,1,1,1,D.m1,C.1.R,C.1.W,4,7,10,,4,0,6,1,1,0,0,8,16
+H2/10/original/absent/1/2/none,H2,10,original,absent,1,2,none,1,1,1,D.m1,C.1.R,C.1.W,4,9,10,,4,0,6,1,1,0,0,8,16
+H2/10/flip/original/0/0/none,H2,10,flip,original,0,0,none,0,0,1,D.m2,C.1.R,C.1.W,4,7,00,,6,2,6,0,0,0,0,0,16
+H2/10/flip/original/0/2/none,H2,10,flip,original,0,2,none,0,0,1,D.m2,C.1.R,C.1.W,4,9,00,,6,2,6,0,0,0,0,0,16
+H2/10/flip/original/1/0/none,H2,10,flip,original,1,0,none,0,0,1,D.m2,C.1.R,C.1.W,4,7,00,,4,0,6,0,0,1,0,8,16
+H2/10/flip/original/1/2/none,H2,10,flip,original,1,2,none,0,0,1,D.m2,C.1.R,C.1.W,4,9,00,,4,0,6,0,0,1,0,8,16
+H2/10/flip/flip/0/0/none,H2,10,flip,flip,0,0,none,0,0,1,D.m2,C.1.R,C.1.W,4,7,00,,6,2,6,0,0,0,0,0,16
+H2/10/flip/flip/0/2/none,H2,10,flip,flip,0,2,none,0,0,1,D.m2,C.1.R,C.1.W,4,9,00,,6,2,6,0,0,0,0,0,16
+H2/10/flip/flip/1/0/none,H2,10,flip,flip,1,0,none,0,0,1,D.m2,C.1.R,C.1.W,4,7,00,,4,0,6,0,0,1,0,8,16
+H2/10/flip/flip/1/2/none,H2,10,flip,flip,1,2,none,0,0,1,D.m2,C.1.R,C.1.W,4,9,00,,4,0,6,0,0,1,0,8,16
+H2/10/flip/absent/0/0/none,H2,10,flip,absent,0,0,none,0,0,1,D.m2,C.1.R,C.1.W,4,7,00,,6,2,6,0,0,0,0,0,16
+H2/10/flip/absent/0/2/none,H2,10,flip,absent,0,2,none,0,0,1,D.m2,C.1.R,C.1.W,4,9,00,,6,2,6,0,0,0,0,0,16
+H2/10/flip/absent/1/0/none,H2,10,flip,absent,1,0,none,0,0,1,D.m2,C.1.R,C.1.W,4,7,00,,4,0,6,0,0,1,0,8,16
+H2/10/flip/absent/1/2/none,H2,10,flip,absent,1,2,none,0,0,1,D.m2,C.1.R,C.1.W,4,9,00,,4,0,6,0,0,1,0,8,16
+H2/11/original/original/0/0/none,H2,11,original,original,0,0,none,0,1,0,D.m1,C.1.R,C.1.W,4,7,11,,6,2,6,0,0,0,0,0,16
+H2/11/original/original/0/2/none,H2,11,original,original,0,2,none,0,1,0,D.m1,C.1.R,C.1.W,4,9,11,,6,2,6,0,0,0,0,0,16
+H2/11/original/original/1/0/none,H2,11,original,original,1,0,none,0,1,0,D.m1,C.1.R,C.1.W,4,7,11,,4,0,6,1,1,0,0,8,16
+H2/11/original/original/1/2/none,H2,11,original,original,1,2,none,0,1,0,D.m1,C.1.R,C.1.W,4,9,11,,4,0,6,1,1,0,0,8,16
+H2/11/original/flip/0/0/none,H2,11,original,flip,0,0,none,0,1,0,D.m1,C.1.R,C.1.W,4,7,11,,6,2,6,0,0,0,0,0,16
+H2/11/original/flip/0/2/none,H2,11,original,flip,0,2,none,0,1,0,D.m1,C.1.R,C.1.W,4,9,11,,6,2,6,0,0,0,0,0,16
+H2/11/original/flip/1/0/none,H2,11,original,flip,1,0,none,0,1,0,D.m1,C.1.R,C.1.W,4,7,11,,4,0,6,1,1,0,0,8,16
+H2/11/original/flip/1/2/none,H2,11,original,flip,1,2,none,0,1,0,D.m1,C.1.R,C.1.W,4,9,11,,4,0,6,1,1,0,0,8,16
+H2/11/original/absent/0/0/none,H2,11,original,absent,0,0,none,0,1,0,D.m1,C.1.R,C.1.W,4,7,11,,6,2,6,0,0,0,0,0,16
+H2/11/original/absent/0/2/none,H2,11,original,absent,0,2,none,0,1,0,D.m1,C.1.R,C.1.W,4,9,11,,6,2,6,0,0,0,0,0,16
+H2/11/original/absent/1/0/none,H2,11,original,absent,1,0,none,0,1,0,D.m1,C.1.R,C.1.W,4,7,11,,4,0,6,1,1,0,0,8,16
+H2/11/original/absent/1/2/none,H2,11,original,absent,1,2,none,0,1,0,D.m1,C.1.R,C.1.W,4,9,11,,4,0,6,1,1,0,0,8,16
+H2/11/flip/original/0/0/none,H2,11,flip,original,0,0,none,1,0,0,D.m2,C.1.R,C.1.W,4,7,01,,6,2,6,0,0,0,0,0,16
+H2/11/flip/original/0/2/none,H2,11,flip,original,0,2,none,1,0,0,D.m2,C.1.R,C.1.W,4,9,01,,6,2,6,0,0,0,0,0,16
+H2/11/flip/original/1/0/none,H2,11,flip,original,1,0,none,1,0,0,D.m2,C.1.R,C.1.W,4,7,01,,4,0,6,0,0,1,0,8,16
+H2/11/flip/original/1/2/none,H2,11,flip,original,1,2,none,1,0,0,D.m2,C.1.R,C.1.W,4,9,01,,4,0,6,0,0,1,0,8,16
+H2/11/flip/flip/0/0/none,H2,11,flip,flip,0,0,none,1,0,0,D.m2,C.1.R,C.1.W,4,7,01,,6,2,6,0,0,0,0,0,16
+H2/11/flip/flip/0/2/none,H2,11,flip,flip,0,2,none,1,0,0,D.m2,C.1.R,C.1.W,4,9,01,,6,2,6,0,0,0,0,0,16
+H2/11/flip/flip/1/0/none,H2,11,flip,flip,1,0,none,1,0,0,D.m2,C.1.R,C.1.W,4,7,01,,4,0,6,0,0,1,0,8,16
+H2/11/flip/flip/1/2/none,H2,11,flip,flip,1,2,none,1,0,0,D.m2,C.1.R,C.1.W,4,9,01,,4,0,6,0,0,1,0,8,16
+H2/11/flip/absent/0/0/none,H2,11,flip,absent,0,0,none,1,0,0,D.m2,C.1.R,C.1.W,4,7,01,,6,2,6,0,0,0,0,0,16
+H2/11/flip/absent/0/2/none,H2,11,flip,absent,0,2,none,1,0,0,D.m2,C.1.R,C.1.W,4,9,01,,6,2,6,0,0,0,0,0,16
+H2/11/flip/absent/1/0/none,H2,11,flip,absent,1,0,none,1,0,0,D.m2,C.1.R,C.1.W,4,7,01,,4,0,6,0,0,1,0,8,16
+H2/11/flip/absent/1/2/none,H2,11,flip,absent,1,2,none,1,0,0,D.m2,C.1.R,C.1.W,4,9,01,,4,0,6,0,0,1,0,8,16
+H2/00/original/original/1/0/write_off,H2,00,original,original,1,0,write_off,,,0,,,,,,,"['p:6', 'write_off']",9,2,6,0,0,0,0,0,16
+H2/01/original/original/1/0/write_off,H2,01,original,original,1,0,write_off,,,1,,,,,,,"['p:6', 'write_off']",9,2,6,0,0,0,0,0,16
+H2/10/original/original/1/0/write_off,H2,10,original,original,1,0,write_off,,,1,,,,,,,"['p:6', 'write_off']",9,2,6,0,0,0,0,0,16
+H2/11/original/original/1/0/write_off,H2,11,original,original,1,0,write_off,,,0,,,,,,,"['p:6', 'write_off']",9,2,6,0,0,0,0,0,16
+H2/00/original/original/1/0/read_off,H2,00,original,original,1,0,read_off,,,0,,,C.1.W,4,,,"['p:9', 'read_off']",8,2,6,0,0,0,0,0,16
+H2/01/original/original/1/0/read_off,H2,01,original,original,1,0,read_off,,,1,,,C.1.W,4,,,"['p:9', 'read_off']",8,2,6,0,0,0,0,0,16
+H2/10/original/original/1/0/read_off,H2,10,original,original,1,0,read_off,,,1,,,C.1.W,4,,,"['p:9', 'read_off']",8,2,6,0,0,0,0,0,16
+H2/11/original/original/1/0/read_off,H2,11,original,original,1,0,read_off,,,0,,,C.1.W,4,,,"['p:9', 'read_off']",8,2,6,0,0,0,0,0,16
+H2/00/original/original/1/0/reader_disabled,H2,00,original,original,1,0,reader_disabled,,,0,,,C.1.W,4,,,"['p:9', 'no_reader']",8,2,6,0,0,0,0,0,16
+H2/01/original/original/1/0/reader_disabled,H2,01,original,original,1,0,reader_disabled,,,1,,,C.1.W,4,,,"['p:9', 'no_reader']",8,2,6,0,0,0,0,0,16
+H2/10/original/original/1/0/reader_disabled,H2,10,original,original,1,0,reader_disabled,,,1,,,C.1.W,4,,,"['p:9', 'no_reader']",8,2,6,0,0,0,0,0,16
+H2/11/original/original/1/0/reader_disabled,H2,11,original,original,1,0,reader_disabled,,,0,,,C.1.W,4,,,"['p:9', 'no_reader']",8,2,6,0,0,0,0,0,16
+H2/00/original/original/1/0/erased,H2,00,original,original,1,0,erased,,,0,,,C.1.W,4,,,"['p:9', 'no_local_record']",8,2,6,0,0,0,0,0,16
+H2/01/original/original/1/0/erased,H2,01,original,original,1,0,erased,,,1,,,C.1.W,4,,,"['p:9', 'no_local_record']",8,2,6,0,0,0,0,0,16
+H2/10/original/original/1/0/erased,H2,10,original,original,1,0,erased,,,1,,,C.1.W,4,,,"['p:9', 'no_local_record']",8,2,6,0,0,0,0,0,16
+H2/11/original/original/1/0/erased,H2,11,original,original,1,0,erased,,,0,,,C.1.W,4,,,"['p:9', 'no_local_record']",8,2,6,0,0,0,0,0,16
+H2/00/original/original/1/0/wire_parity,H2,00,original,original,1,0,wire_parity,,,0,,,,,,,"['p:5', 'bad_wire_checksum']",9,2,6,0,0,0,0,0,16
+H2/01/original/original/1/0/wire_parity,H2,01,original,original,1,0,wire_parity,,,1,,,,,,,"['p:5', 'bad_wire_checksum']",9,2,6,0,0,0,0,0,16
+H2/10/original/original/1/0/wire_parity,H2,10,original,original,1,0,wire_parity,,,1,,,,,,,"['p:5', 'bad_wire_checksum']",9,2,6,0,0,0,0,0,16
+H2/11/original/original/1/0/wire_parity,H2,11,original,original,1,0,wire_parity,,,0,,,,,,,"['p:5', 'bad_wire_checksum']",9,2,6,0,0,0,0,0,16
+H2/00/original/original/1/0/memory_parity,H2,00,original,original,1,0,memory_parity,,,0,,,C.1.W,4,,,"['p:9', 'bad_checksum']",8,2,6,0,0,0,0,0,16
+H2/01/original/original/1/0/memory_parity,H2,01,original,original,1,0,memory_parity,,,1,,,C.1.W,4,,,"['p:9', 'bad_checksum']",8,2,6,0,0,0,0,0,16
+H2/10/original/original/1/0/memory_parity,H2,10,original,original,1,0,memory_parity,,,1,,,C.1.W,4,,,"['p:9', 'bad_checksum']",8,2,6,0,0,0,0,0,16
+H2/11/original/original/1/0/memory_parity,H2,11,original,original,1,0,memory_parity,,,0,,,C.1.W,4,,,"['p:9', 'bad_checksum']",8,2,6,0,0,0,0,0,16
+H2/00/original/original/1/0/no_contact,H2,00,original,original,1,0,no_contact,,,0,,,,,,,"['p:4', 'no_contact']",9,2,6,0,0,0,0,0,16
+H2/01/original/original/1/0/no_contact,H2,01,original,original,1,0,no_contact,,,1,,,,,,,"['p:4', 'no_contact']",9,2,6,0,0,0,0,0,16
+H2/10/original/original/1/0/no_contact,H2,10,original,original,1,0,no_contact,,,1,,,,,,,"['p:4', 'no_contact']",9,2,6,0,0,0,0,0,16
+H2/11/original/original/1/0/no_contact,H2,11,original,original,1,0,no_contact,,,0,,,,,,,"['p:4', 'no_contact']",9,2,6,0,0,0,0,0,16
+H2/00/original/original/1/0/C_F3,H2,00,original,original,1,0,C_F3,,,0,,,,,,,"['p:4', 'no_send_budget']",9,2,6,0,0,0,0,0,16
+H2/01/original/original/1/0/C_F3,H2,01,original,original,1,0,C_F3,,,1,,,,,,,"['p:4', 'no_send_budget']",9,2,6,0,0,0,0,0,16
+H2/10/original/original/1/0/C_F3,H2,10,original,original,1,0,C_F3,,,1,,,,,,,"['p:4', 'no_send_budget']",9,2,6,0,0,0,0,0,16
+H2/11/original/original/1/0/C_F3,H2,11,original,original,1,0,C_F3,,,0,,,,,,,"['p:4', 'no_send_budget']",9,2,6,0,0,0,0,0,16
+H2/00/original/original/1/0/production_off,H2,00,original,original,1,0,production_off,,,0,,,,,,,"['p:1', 'production_off']",9,2,4,0,0,0,0,0,16
+H2/01/original/original/1/0/production_off,H2,01,original,original,1,0,production_off,,,1,,,,,,,"['p:1', 'production_off']",9,2,4,0,0,0,0,0,16
+H2/10/original/original/1/0/production_off,H2,10,original,original,1,0,production_off,,,1,,,,,,,"['p:1', 'production_off']",9,2,4,0,0,0,0,0,16
+H2/11/original/original/1/0/production_off,H2,11,original,original,1,0,production_off,,,0,,,,,,,"['p:1', 'production_off']",9,2,4,0,0,0,0,0,16
+H2/00/original/original/1/0/D_F7,H2,00,original,original,1,0,D_F7,0,1,0,D.m1,C.1.R,C.1.W,4,7,00,,2,0,6,0,0,0,0,0,16
+H2/01/original/original/1/0/D_F7,H2,01,original,original,1,0,D_F7,1,1,1,D.m1,C.1.R,C.1.W,4,7,01,,2,0,6,0,0,0,0,0,16
+H2/10/original/original/1/0/D_F7,H2,10,original,original,1,0,D_F7,1,1,1,D.m1,C.1.R,C.1.W,4,7,10,,2,0,6,0,0,0,0,0,16
+H2/11/original/original/1/0/D_F7,H2,11,original,original,1,0,D_F7,0,1,0,D.m1,C.1.R,C.1.W,4,7,11,,2,0,6,0,0,0,0,0,16
+H2/00/original/original/1/0/D_F8,H2,00,original,original,1,0,D_F8,0,1,0,D.m1,C.1.R,C.1.W,4,7,00,,3,0,6,1,0,0,0,4,16
+H2/01/original/original/1/0/D_F8,H2,01,original,original,1,0,D_F8,1,1,1,D.m1,C.1.R,C.1.W,4,7,01,,3,0,6,1,0,0,0,4,16
+H2/10/original/original/1/0/D_F8,H2,10,original,original,1,0,D_F8,1,1,1,D.m1,C.1.R,C.1.W,4,7,10,,3,0,6,1,0,0,0,4,16
+H2/11/original/original/1/0/D_F8,H2,11,original,original,1,0,D_F8,0,1,0,D.m1,C.1.R,C.1.W,4,7,11,,3,0,6,1,0,0,0,4,16
+H2/00/original/original/1/0/D_P1,H2,00,original,original,1,0,D_P1,0,1,0,D.m1,C.1.R,C.1.W,4,7,00,"['p:12', 'no_precursor']",5,0,6,0,0,0,0,0,16
+H2/01/original/original/1/0/D_P1,H2,01,original,original,1,0,D_P1,1,1,1,D.m1,C.1.R,C.1.W,4,7,01,"['p:12', 'no_precursor']",5,0,6,0,0,0,0,0,16
+H2/10/original/original/1/0/D_P1,H2,10,original,original,1,0,D_P1,1,1,1,D.m1,C.1.R,C.1.W,4,7,10,"['p:12', 'no_precursor']",5,0,6,0,0,0,0,0,16
+H2/11/original/original/1/0/D_P1,H2,11,original,original,1,0,D_P1,0,1,0,D.m1,C.1.R,C.1.W,4,7,11,"['p:12', 'no_precursor']",5,0,6,0,0,0,0,0,16
+H2/00/original/original/1/6/timeout,H2,00,original,original,1,6,timeout,,,0,,,C.1.W,4,,,"['p:9', 'timeout']",8,2,6,0,0,0,0,0,16
+H2/01/original/original/1/6/timeout,H2,01,original,original,1,6,timeout,,,1,,,C.1.W,4,,,"['p:9', 'timeout']",8,2,6,0,0,0,0,0,16
+H2/10/original/original/1/6/timeout,H2,10,original,original,1,6,timeout,,,1,,,C.1.W,4,,,"['p:9', 'timeout']",8,2,6,0,0,0,0,0,16
+H2/11/original/original/1/6/timeout,H2,11,original,original,1,6,timeout,,,0,,,C.1.W,4,,,"['p:9', 'timeout']",8,2,6,0,0,0,0,0,16
