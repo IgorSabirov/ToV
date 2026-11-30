@@ -1,0 +1,300 @@
+{
+  "run_id": "RUN-20261130-c7b2046c439c",
+  "experiment_id": "EXP-port-null-projection",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "5c8f76412689fb34c2228dc710008ac705cfd6a2",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-port-null-projection/protocol.json",
+        "sha256": "81cea18916a0f0bc96ef061ea12f193dc8d9497cb370f3364a3f816b1fa88a17"
+      },
+      {
+        "path": "experiments/EXP-port-null-projection/check.py",
+        "sha256": "e59fbc7b2af67a6bbd6cd4e40b9c6cb0c304b48598eb348bbccebdbe015f13e0"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "a4c8c015dae3520b47d91456757524a46330b9ad1e3dbacf38872b8e6015fcfa"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-optical-readouts/check.py",
+        "sha256": "f22243151f116cf5c24fcb463a13b41ad4ef8aad3e4166caaa5652d8082f1dc6"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "81cea18916a0f0bc96ef061ea12f193dc8d9497cb370f3364a3f816b1fa88a17",
+    "config_path": "experiments/EXP-port-null-projection/protocol.json",
+    "data": []
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-port-null-projection/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T13:05:38.144527+00:00",
+    "finished_at_utc": "2026-11-30T13:05:38.580136+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "odd_exchange_requires_recoil": true,
+        "same_energy": true,
+        "radiation_momentum": true,
+        "forward_null_projection": true,
+        "landau_frame": true,
+        "relabel_and_cut": true,
+        "same_trace_screen_response": true,
+        "scale_ambiguity": true,
+        "calibration_control": true
+      },
+      "before": {
+        "word": [
+          1,
+          1,
+          13,
+          2,
+          13,
+          2
+        ],
+        "counts": [
+          2,
+          2
+        ],
+        "HX_over_h": 10,
+        "T00": 0.25,
+        "T0x": 0.0,
+        "Txx": 0.25,
+        "Tkk_plus": 0.5,
+        "Tkk_minus": 0.5,
+        "rest_density": 0.25,
+        "rest_frame": "timelike",
+        "rapidity": 0.0
+      },
+      "after": {
+        "first": {
+          "word": [
+            1,
+            1,
+            7,
+            11
+          ],
+          "counts": [
+            1,
+            1
+          ],
+          "HX_over_h": 10,
+          "T00": 0.125,
+          "T0x": 0.0,
+          "Txx": 0.125,
+          "Tkk_plus": 0.25,
+          "Tkk_minus": 0.25,
+          "rest_density": 0.125,
+          "rest_frame": "timelike",
+          "rapidity": 0.0
+        },
+        "middle": {
+          "word": [
+            1,
+            5,
+            7,
+            3
+          ],
+          "counts": [
+            2,
+            0
+          ],
+          "HX_over_h": 10,
+          "T00": 0.125,
+          "T0x": 0.125,
+          "Txx": 0.125,
+          "Tkk_plus": 0.0,
+          "Tkk_minus": 0.5,
+          "rest_density": null,
+          "rest_frame": "pure_null",
+          "rapidity": null
+        },
+        "last": {
+          "word": [
+            1,
+            5,
+            11,
+            3
+          ],
+          "counts": [
+            1,
+            1
+          ],
+          "HX_over_h": 10,
+          "T00": 0.125,
+          "T0x": 0.0,
+          "Txx": 0.125,
+          "Tkk_plus": 0.25,
+          "Tkk_minus": 0.25,
+          "rest_density": 0.125,
+          "rest_frame": "timelike",
+          "rapidity": 0.0
+        }
+      },
+      "cut_histories": {
+        "W0": [
+          {
+            "rho": 0.2,
+            "delta_u": 0.2003348423231196,
+            "u": 0.2003348423231196,
+            "Rkk": 0.5,
+            "p": 0.99498743710662,
+            "qbar_xx": 1.0,
+            "qbar_yy": 1.0
+          },
+          {
+            "rho": 0.45,
+            "delta_u": 0.254731884153103,
+            "u": 0.4550667264762226,
+            "Rkk": 0.75,
+            "p": 0.9638788824328501,
+            "qbar_xx": 1.0,
+            "qbar_yy": 1.0
+          },
+          {
+            "rho": 0.75,
+            "delta_u": 0.31849411049270027,
+            "u": 0.7735608369689229,
+            "Rkk": 0.5,
+            "p": 0.9160035480280629,
+            "qbar_xx": 1.0,
+            "qbar_yy": 1.0
+          },
+          {
+            "rho": 1.1,
+            "delta_u": 0.3911575185703041,
+            "u": 1.164718355539227,
+            "Rkk": 0.25,
+            "p": 0.8707037383633999,
+            "qbar_xx": 1.0,
+            "qbar_yy": 1.0
+          }
+        ],
+        "W055": [
+          {
+            "rho": 0.2,
+            "delta_u": 0.2003353874881863,
+            "u": 0.2003353874881863,
+            "Rkk": 0.5,
+            "p": 0.9949738704317576,
+            "qbar_xx": 0.9926641564986461,
+            "qbar_yy": 1.0073900557941258
+          },
+          {
+            "rho": 0.45,
+            "delta_u": 0.25476543447103195,
+            "u": 0.45510082195921825,
+            "Rkk": 0.75,
+            "p": 0.9635116822657922,
+            "qbar_xx": 0.9625736315605133,
+            "qbar_yy": 1.038881564186224
+          },
+          {
+            "rho": 0.75,
+            "delta_u": 0.31897378557003864,
+            "u": 0.7740746075292568,
+            "Rkk": 0.5,
+            "p": 0.9128641414772315,
+            "qbar_xx": 0.8946677544459141,
+            "qbar_yy": 1.1177333652975123
+          },
+          {
+            "rho": 1.1,
+            "delta_u": 0.39493271953040565,
+            "u": 1.1690073270596626,
+            "Rkk": 0.25,
+            "p": 0.8541455770864542,
+            "qbar_xx": 0.7734341888053285,
+            "qbar_yy": 1.29293482816506
+          }
+        ]
+      },
+      "heldout_ratio": {
+        "W0": 1.2503111322384515,
+        "W055": 1.2520292881658854
+      },
+      "changed_density_last_cut": {
+        "rho": 1.1,
+        "delta_u": 0.4520251210283256,
+        "u": 1.2537401730695423,
+        "Rkk": 0.5,
+        "p": 0.7185053931599961,
+        "qbar_xx": 1.0,
+        "qbar_yy": 1.0
+      },
+      "receiver": {
+        "scale_error": 3.242876189801791e-08,
+        "first_static": 0.5281872036580315,
+        "first_moving": 0.5281872036580315,
+        "second_static": 0.4105026692686303,
+        "second_moving": 0.45155293619549336,
+        "wrong_vacuum_relative": -0.008201996542231416,
+        "round_second": 0.405603102881715,
+        "round_after_matching_first": 0.4066063156495551,
+        "maximum_log_slope_error": 1.0813012318866555e-08
+      },
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "bea74ce801b81a39b15ae8ff0d1ebe38d5f684b28bbab8a2610be3cf567eb683"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "При общей энергии три правила дают Tkk(+x) = 1/4,0,1/4. Для одной истории с общим Rkk и заданными радиусами два поля Вейля различают отношение интервалов более чем на 0.1%. Мировые линии с общей первой задержкой различимы на второй.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Порты считаются безмассовыми и коллинеарными, энергия на объём, тетрада, радиусы, соответствие генераторов и бесследовая часть оптики заданы. Общий тензор тора или графа и физический секундный эталон отсутствуют."
+    ],
+    "next_test": "Independent implementation of named-state dynamics."
+  }
+}
