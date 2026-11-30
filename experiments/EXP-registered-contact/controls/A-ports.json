@@ -1,0 +1,21 @@
+{
+  "trial_id": "synthetic-A",
+  "sheet": "outgoing sheet from one vertex before a caustic",
+  "generator": "+x",
+  "named_seams": [
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "phase": "after Q",
+  "counts_right_left": [
+    0,
+    2
+  ],
+  "calibration_sha256": "235fa1a13446ec6850fef586fddc0ce1075aa2e03252fe7530bde508af1c4365"
+}

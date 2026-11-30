@@ -48,7 +48,8 @@
     "area_readout": "Jacobi area density per unit initial solid angle, in the common length unit squared",
     "screen": "round",
     "vertex_slope": 1,
-    "seam_to_cut": "Both simultaneous named joins fire on the same area signal. All angular tags of this round screen are transported by identity."
+    "seam_to_cut": "Both simultaneous named joins fire on the same area signal. All angular tags of this round screen are transported by identity.",
+    "switching_surface": "Simultaneous switching in the port tetrad, n_x=0. The first area signal marks the crossing on +x."
   },
   "port_register": {
     "phase": "after Q",
@@ -99,7 +100,7 @@
     "observable": "J = tau12 / (tau01 * sqrt(1+2*chi))",
     "sign": "sign(J_left-J_right) = sign(17/32-9/32) if s < final cut, else 0",
     "gravity_off": "Both predictions must equal the flat radius-increment ratio.",
-    "comparison": "For a separately acquired record of the same trial compare the predicted J to the reported interval for measured J with uncertainty fixed independently. Outside the interval rejects that branch. A later registration must not change the frozen cut or branch.",
+    "comparison": "Before the trial qualify and commit the receiver calibration. After the port-only forecast derive both branch verdicts from independent raw ticks, recoil bounds and measured area.",
     "absolute_solver_tolerance": 1e-10
   },
   "evidence": {
