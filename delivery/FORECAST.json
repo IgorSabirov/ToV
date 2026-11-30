@@ -1,0 +1,23 @@
+{
+  "source": "c02e199ac5f0f04b5008009f2875bee4f2af4298",
+  "forecast": {
+    "seconds_each": 6.4,
+    "two_run_interval_seconds": [
+      4,
+      60
+    ],
+    "calibration_seconds": 1.599552,
+    "calibration_histories": 10,
+    "calibration_id": "RUN-20261130-9da2037bf49e",
+    "compute_excludes_setup_queue_and_publication": true
+  },
+  "environment": {
+    "runner_os": "Linux",
+    "runner_arch": "X64",
+    "image": "ubuntu24",
+    "image_version": "20261122.23.1",
+    "kernel": "7.0.0-1020-azure",
+    "python": "3.12.3",
+    "cpu": "x86_64"
+  }
+}

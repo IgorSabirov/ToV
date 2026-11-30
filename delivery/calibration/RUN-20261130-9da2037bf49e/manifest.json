@@ -1,0 +1,188 @@
+{
+  "run_id": "RUN-20261130-9da2037bf49e",
+  "experiment_id": "EXP-x27-ingress-fence",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "c02e199ac5f0f04b5008009f2875bee4f2af4298",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-x27-ingress-fence/protocol.json",
+        "sha256": "560f15ac59fa5060a0cc301ddad6721e9474658e1fe2b026bba90bf811865908"
+      },
+      {
+        "path": "experiments/EXP-x27-ingress-fence/run_ingress.py",
+        "sha256": "854022d7a68a321ca8166b66324b070cb71bd6f10d79268eeb401365e036fbbf"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-x27-ingress-fence/inlet.py",
+        "sha256": "61abe3b4414b1ae92408eccd24c21d38137b1b9dead3d0d523ea697cde04d4f3"
+      },
+      {
+        "path": "experiments/EXP-x27-ingress-fence/verify_ingress.py",
+        "sha256": "209067822d6acc4b1d9881d1c6316fcb1b2a17e9a2fe50a788b9aaf41807bd9a"
+      },
+      {
+        "path": "experiments/EXP-x27-receiver-restart/station.py",
+        "sha256": "2a828fc4824393ca455fc257e06ac9d18753cd607c6890ded3809bda5c66e7bb"
+      },
+      {
+        "path": "experiments/EXP-x27-channel-drain/old_writer.py",
+        "sha256": "f85cf242e50500cd199c8392252044db9522a0331a458a7c7791e66c5dbaef1e"
+      },
+      {
+        "path": "experiments/EXP-x27-generation-wrap/run_wrap.py",
+        "sha256": "1c49299f6b1835b40a2d5ee8be4b07e6324b8563d93255aba6cf010b855a2202"
+      },
+      {
+        "path": "experiments/EXP-x27-generation-wrap/apparatus.py",
+        "sha256": "2c61856fb97e18839074386f29ed60f15724b000b2c44be00f808771d4915bc1"
+      },
+      {
+        "path": "experiments/EXP-x27-generation-wrap/verify_wrap.py",
+        "sha256": "a149accedd6522fb13a44d8c720238b9c685a048a5d1c08e6a59fbe867519e43"
+      },
+      {
+        "path": "experiments/EXP-x27-second-generation-output/verify_generation.py",
+        "sha256": "c4dec40f61108838e8fd7a33f2438dea23d640bbb5bbd7f714df9d63529578b6"
+      },
+      {
+        "path": "experiments/EXP-x27-addressed-output/run_address.py",
+        "sha256": "a25eb4c6042f0dca298cf286555e2ff90609b06d7516375a869ea33f2f061a6f"
+      },
+      {
+        "path": "experiments/EXP-x27-addressed-output/instruments.py",
+        "sha256": "afe8df9a8d1c4501a02c5ba38436a8ad1245827f63b2600bc20e9dbfe2b1cad9"
+      },
+      {
+        "path": "experiments/EXP-x27-addressed-output/verify_address.py",
+        "sha256": "073a6f9c14a96956be80f72b5eca7feaba3914025c7900794a2a34fa2c523d58"
+      },
+      {
+        "path": "experiments/EXP-x27-external-pulse/devices.py",
+        "sha256": "2028aa636be00e2d7ef78d8f7ad85ab2b09bcefa661a3e009ce2683a32379a0c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "560f15ac59fa5060a0cc301ddad6721e9474658e1fe2b026bba90bf811865908",
+    "config_path": "experiments/EXP-x27-ingress-fence/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-x27-ingress-fence/PREREG.md",
+        "sha256": "8b00281ad0d2b422c655fb4ac71163322894fb1394484f4486d52b7f358683a8"
+      },
+      {
+        "path": "results/RUN-20261130-f4f68ca2bd42/evidence.jsonl.xz",
+        "sha256": "38748e1f8bd3a484446c819c3b9c9779e25d6cb8395ea78c419aa4561b08b27f"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/usr/bin/python3 experiments/EXP-x27-ingress-fence/run_ingress.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:52:08.958341+00:00",
+    "finished_at_utc": "2026-11-30T20:52:10.557893+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "equal_coordinator_inputs": true,
+        "full_matrix": true,
+        "gate_rejects_late_packet": true,
+        "pending_wait": true,
+        "provenance_and_fuel": true,
+        "real_receiver_loss": true
+      },
+      "evidence_sha256": "bb1d072093445b46fb95cf28e67a1007de0fc73b052f6126dfe088f63b3c7548",
+      "histories": 10,
+      "matched_snapshots": 2,
+      "results": {
+        "fence/first": {
+          "external_11": 2,
+          "fenced_drops": 0,
+          "fresh_impulses": 4,
+          "histories": 2,
+          "old_impulses": 0,
+          "registered_waits": 2,
+          "strict": 2
+        },
+        "fence/local": {
+          "external_11": 2,
+          "fenced_drops": 0,
+          "fresh_impulses": 4,
+          "histories": 2,
+          "old_impulses": 0,
+          "registered_waits": 0,
+          "strict": 2
+        },
+        "fence/transit": {
+          "external_11": 2,
+          "fenced_drops": 2,
+          "fresh_impulses": 4,
+          "histories": 2,
+          "old_impulses": 0,
+          "registered_waits": 0,
+          "strict": 2
+        },
+        "snapshot/local": {
+          "external_11": 2,
+          "fenced_drops": 0,
+          "fresh_impulses": 4,
+          "histories": 2,
+          "old_impulses": 0,
+          "registered_waits": 0,
+          "strict": 2
+        },
+        "snapshot/transit": {
+          "external_11": 2,
+          "fenced_drops": 0,
+          "fresh_impulses": 2,
+          "histories": 2,
+          "old_impulses": 2,
+          "registered_waits": 0,
+          "strict": 0
+        }
+      },
+      "sigkills": 10
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "d86091aa9b0eceb94c37618f5261368ac991e981dd073b9de06a050f8d40b84d"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "В deep 40 SIGKILL, по 8 совпадающих пар снимков в каждом сравнении. 24/24 правильных продолжения с закрытием входа. Простое чтение снимка даёт 8/8 при утрате и 0/8 при задержке старых байтов.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Один именованный вход старого трафика, одна копия, неизменное назначение входа, пережившая SIGKILL служба устройства. Стоимость и безопасное удаление записи о закрытии открыты."
+    ],
+    "next_test": "Определить, когда можно удалить запись закрытого входа или повторно назначить его идентификатор при конечном числе доступных привязок."
+  }
+}
