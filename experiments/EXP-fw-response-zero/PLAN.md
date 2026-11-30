@@ -2,6 +2,9 @@
 id: EXP-fw-response-zero
 status: PROPOSED
 execution: NOT_RUN
+reconstruction_execution: COMPLETED
+reconstruction_verdict: INCOMPATIBLE
+archive_window_signs_reproduced_by_reconstruction: false
 question_ids: [Q-07]
 sources: [SRC-FW-BLOCK24]
 ---
@@ -16,7 +19,7 @@ sources: [SRC-FW-BLOCK24]
 
 ## Реконструкция по поручению владельца
 
-Заданы общий порт, независимый перенос резонанса, знаковый актуатор и критерий ветви. Протокол и исходный код опубликованы до подтверждающей серии. [Block 24R · план, поля и критерии](reconstruction/PROTOCOL.md).
+**Block 24R выполнен на GitHub.** При спектральном сдвиге FW на ±0,23126 крайний слева разрешённый нуль переместился на −0,08736 и +0,07840. Обе разности с FW выходят за заранее выбранный допуск 0,10. Внутри окна архивный положительный знак не разрешён, вне окна новая сила даёт положительный знак. Это результат реконструкции. Поле `execution` относится к строгой архивной версии R113. [Итог, неопределённости, рисунок и данные](reconstruction/RESULT.md). [Block 24R · план, поля и критерии](reconstruction/PROTOCOL.md).
 
 ## Различающее сравнение
 
