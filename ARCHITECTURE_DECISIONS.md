@@ -24,4 +24,4 @@
 - CI validates IDs, relations, schemas, paths, hashes and numerical invariants.
 
 ## Not decided
-No unified physical action is selected. LQG, CDT, IsingCauset, spectral geometry and ADD are not assumed equivalent. Gravity Q-10 is proposed, not ratified. The current claim/operator pilot is not exhaustive.
+No unified physical action is selected. LQG, CDT, IsingCauset, spectral geometry and ADD are not assumed equivalent. Q10 is a proposed closure test with a scoped NO_GO outcome. The current claim/operator pilot is not exhaustive.

@@ -22,8 +22,9 @@ A finite graph identity is not a continuum field theory. Wilson-loop covariance 
 ## Provenance
 Pin repository, commit/tag, path and licence. Recompute SHA-256 from actual bytes; a copied hash is not verification. Record command, environment, versions, seed, input hashes, raw output and diagnostics. Preserve failures.
 
-## Three scales
-For each `massless`, `massive`, `composite_massive` assignment, explain what physical object is classified and what mass means. Distinguish carrier, subsector, model limit, method-only and cross-scale bridge.
+## State classification
+
+Check kinematics, composition and range separately. Identify the observable, model and physical realization.
 
 ## Submit review
 Use `templates/GUEST_REVIEW.yaml`. One finding per item: class, severity, target ID, location, observed/expected, minimal reproduction, reasoning, proposed fix, scientific consequence and confidence. Separate demonstrated errors from conjecture. Do not edit generated HTML or overwrite raw runs.

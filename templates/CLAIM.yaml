@@ -5,7 +5,12 @@ operator_ids: [OP-example]
 title: "Atomic claim title"
 statement: "One precise, bounded statement."
 mathematical_form: "Optional exact equation"
-scientific_status: open # established_within_scope | conditional | proposed | open | refuted_within_scope
+status:
+  math: OPEN
+  physics: NOT_ESTABLISHED
+  execution: NOT_RUN
+  review: UNREVIEWED
+  admission: SOURCE_ONLY
 status_rationale: "Why this status is justified"
 scope:
   system: "Exact system"

@@ -1,0 +1,32 @@
+[
+  {
+    "source": "SRC-SOL",
+    "targets": [
+      "IF-C2-C4-J",
+      "IF-C4-Cobs",
+      "IF-C4-NO-M3"
+    ],
+    "unallocated": "Все строки вне выдержек; внутри 98–102 кандидаты на протокол вмешательства. Остальные 66 путей PR #235 не инвентаризованы здесь.",
+    "state": "PARTIAL",
+    "duplicates": "Сверять по repository/commit/path и SHA-256; решение о слиянии принимает исследователь."
+  },
+  {
+    "source": "SRC-CHARGE",
+    "targets": [
+      "IF-C2-F",
+      "IF-C2-CHARGE"
+    ],
+    "unallocated": "Открыт отдельный перенос сертификата полноты и проверок остальных разделов.",
+    "state": "PARTIAL",
+    "duplicates": "Сверять по repository/commit/path и SHA-256; решение о слиянии принимает исследователь."
+  },
+  {
+    "source": "SRC-R130",
+    "targets": [
+      "IF-C2-F"
+    ],
+    "unallocated": "Открыта отдельная проверка подготовок вне указанных именованных орбит.",
+    "state": "PARTIAL",
+    "duplicates": "Сверять по repository/commit/path и SHA-256; решение о слиянии принимает исследователь."
+  }
+]

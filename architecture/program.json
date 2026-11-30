@@ -1,0 +1,171 @@
+{
+  "clusters": [
+    {
+      "id": "C1",
+      "title": "Калибровка и решётка",
+      "objects": "Петли Вильсона и Полякова, мера Хаара, центр",
+      "scope": "Получить контроль фиксированного ансамбля",
+      "limit": "Алгоритм обновления не задаёт механизм конфайнмента.",
+      "status": {
+        "math": "OPEN",
+        "physics": "NOT_ESTABLISHED",
+        "execution": "NOT_RUN",
+        "review": "UNREVIEWED",
+        "admission": "SOURCE_ONLY"
+      }
+    },
+    {
+      "id": "C2",
+      "title": "Графы и дискретная геометрия",
+      "objects": "F, именованные состояния, порты, причинный порядок",
+      "scope": "Тихое трёхвершинное кольцо p=1 и растущая орбита p=2; в двухканальной подготовке T F T=F⁻¹",
+      "limit": "14 зарядов допускают разное продолжение.",
+      "status": {
+        "math": "OPEN",
+        "physics": "NOT_ESTABLISHED",
+        "execution": "NOT_RUN",
+        "review": "UNREVIEWED",
+        "admission": "SOURCE_ONLY"
+      }
+    },
+    {
+      "id": "C3",
+      "title": "Квантовая геометрия",
+      "objects": "Спиновые сети, площадь, объём, связи",
+      "scope": "Открыт выбор конкретного объекта и теста",
+      "limit": "Фиксированная Sol-метрика не заполняет эту позицию.",
+      "status": {
+        "math": "OPEN",
+        "physics": "NOT_ESTABLISHED",
+        "execution": "NOT_RUN",
+        "review": "UNREVIEWED",
+        "admission": "SOURCE_ONLY"
+      }
+    },
+    {
+      "id": "C4",
+      "title": "Спектр и операторы",
+      "objects": "L, Ω, детерминанты, редукции",
+      "scope": "Орбита k₀=(1,0), положительный оператор с потенциалом ν cosh(2w), сплетение J",
+      "limit": "Открыто происхождение геометрии.",
+      "status": {
+        "math": "OPEN",
+        "physics": "NOT_ESTABLISHED",
+        "execution": "NOT_RUN",
+        "review": "UNREVIEWED",
+        "admission": "SOURCE_ONLY"
+      }
+    },
+    {
+      "id": "C5",
+      "title": "Материя и топология",
+      "objects": "Индекс, киральность, солитоны, теорема Либа",
+      "scope": "Проверка партнёра R114 и его принадлежности физическому пространству остаётся ограничением",
+      "limit": "Нулевая мода сама по себе не задаёт частицу.",
+      "status": {
+        "math": "OPEN",
+        "physics": "NOT_ESTABLISHED",
+        "execution": "NOT_RUN",
+        "review": "UNREVIEWED",
+        "admission": "SOURCE_ONLY"
+      }
+    },
+    {
+      "id": "C6",
+      "title": "Материальные реализации",
+      "objects": "Фотонные, атомные, графеновые и ядерные подготовки",
+      "scope": "Honeycomb и SU(3) требуют отдельного паспорта реализации",
+      "limit": "Физическая реализация не установлена.",
+      "status": {
+        "math": "OPEN",
+        "physics": "NOT_ESTABLISHED",
+        "execution": "NOT_RUN",
+        "review": "UNREVIEWED",
+        "admission": "SOURCE_ONLY"
+      }
+    },
+    {
+      "id": "C7",
+      "title": "Тепло и космологические проверки",
+      "objects": "BH1, CCC, BBN, CMB",
+      "scope": "Раздельные подготовки, фон и наблюдаемые",
+      "limit": "Для сопоставления с Sol нужен собственный интерфейс.",
+      "status": {
+        "math": "OPEN",
+        "physics": "NOT_ESTABLISHED",
+        "execution": "NOT_RUN",
+        "review": "UNREVIEWED",
+        "admission": "SOURCE_ONLY"
+      }
+    },
+    {
+      "id": "C8",
+      "title": "Гравитационные наблюдаемые",
+      "objects": "Часы, возмущения, отклик детектора",
+      "scope": "ОТО 3+1 служит эталоном; спектральный расчёт Sol размещён в C4",
+      "limit": "Монодромия, пролёт, часы R151 и параметр потока Риччи различаются.",
+      "status": {
+        "math": "OPEN",
+        "physics": "NOT_ESTABLISHED",
+        "execution": "NOT_RUN",
+        "review": "UNREVIEWED",
+        "admission": "SOURCE_ONLY"
+      }
+    }
+  ],
+  "work_packages": {
+    "A": [
+      "Q-01",
+      "Q-02",
+      "Q-09"
+    ],
+    "B": [
+      "Q-03",
+      "Q-04"
+    ],
+    "C": [
+      "Q-05",
+      "Q-06",
+      "Q-08"
+    ],
+    "D": [
+      "Q-07"
+    ],
+    "E": [
+      "BH1",
+      "BBN",
+      "CMB"
+    ]
+  },
+  "dependencies": [],
+  "default_cell": "UNASSESSED",
+  "status_vocabulary": {
+    "math": [
+      "OPEN",
+      "CONDITIONAL",
+      "ESTABLISHED_IN_SCOPE",
+      "REFUTED_IN_SCOPE"
+    ],
+    "physics": [
+      "NOT_ESTABLISHED",
+      "CONDITIONAL",
+      "ESTABLISHED_IN_SCOPE"
+    ],
+    "execution": [
+      "NOT_RUN",
+      "EXECUTION_PASS",
+      "EXECUTION_FAIL"
+    ],
+    "review": [
+      "UNREVIEWED",
+      "REVIEWED",
+      "SUPERSEDED"
+    ],
+    "admission": [
+      "SOURCE_ONLY",
+      "ADMITTED_MATH",
+      "ADMITTED_CONDITIONAL",
+      "REJECTED"
+    ]
+  }
+}

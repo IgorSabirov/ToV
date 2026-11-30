@@ -8,13 +8,17 @@ legacy_lineage:
   paths: ["path/to/source"]
 summary: "What exists"
 kind: implemented_code # analytical_derivation | dataset | literature_donor | model_proposal | review
-scale_relations:
-  - scale: massless # massless | massive | composite_massive
-    role: method_only # physical_carrier | subsector | model_limit | method_only | cross_scale_bridge | observable_interface
-    physical_object: "Object classified"
-    mass_meaning: "Meaning of mass/zero mass"
-    justification: "Why relation is valid"
-    limitations: []
+classification:
+  kinematics: UNSPECIFIED
+  composition: UNSPECIFIED
+  range: UNSPECIFIED
+  reason: "State the missing dispersion, model or calibrated range"
+physical_dof_and_realization:
+  dof: "Identify degrees of freedom"
+  excitations: UNSPECIFIED
+  observables: "Identify the measurement"
+  realization: NOT_IDENTIFIED
+  missing_evidence: "Identify the required preparation"
 reproduced:
   status: not_run
   runs: []

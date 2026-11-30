@@ -1,33 +1,12 @@
-# ToV architecture
+# Контракт ToV
 
-## Design objective
-A new AI/researcher must recover the question, exact mathematical object, assumptions, evidence, limitations and reproduction path without prior conversation. Optimise retrieval and provenance, not the number of files or the size of a single HTML document.
+Научная запись движется от объекта и структуры к механизму, наблюдаемой и независимой проверке. Пропуск отмечается причиной и требуемым свидетельством. Девять вопросов могут развиваться параллельно. Для нового направления требуется установить, почему существующий Q или направленный интерфейс его не покрывают.
 
-Canonical relation:
-`Question → Claim ↔ Operator/Observable → Preparation → Experiment → Run/Result → Source`
+[Паспорта вопросов](catalog/questions.json) задают роль, выход, границу вывода, конкретную подготовку и следующий тест. [Кластеры, пакеты и словари](architecture/program.json), [интерфейсы](architecture/interfaces.json) и [Q10](closure/Q10.json) имеют разные типы записей. Статусы math, physics, execution, review и admission независимы. В Stage I термин ESTABLISHED_IN_SCOPE описывает ограниченное математическое утверждение, зафиксированное в источнике. Для NO_GO указывается опровергаемая импликация. Научный допуск оформляется решением по одному утверждению с отдельными математическим и физическим основаниями. Автоматические проверки записывают только технический результат.
 
-## Recommended layout
-```
-ToV/
-  README.md  START_HERE.md  ARCHITECTURE.md  GUEST_GUIDE.md  CONTRIBUTING.md
-  science/questions/Q-01.md ... Q-09.md
-  science/questions/Q-10_gravity_proposal.md
-  catalog/questions.json
-  catalog/preparations/PRP-*.yaml
-  catalog/operators/OP-*.yaml
-  catalog/claims/CLM-*.yaml
-  catalog/relations/scale-relations.yaml
-  experiments/EXP-*/PROTOCOL.md config.yaml src/ tests/
-  results/RUN-*/manifest.yaml stdout.txt stderr.txt diagnostics.json outputs/
-  sources/legacy/ sources/external/
-  templates/ schemas/ tools/ tests/ site/
-```
+Пустой интерфейс имеет состояние UNASSESSED. NO_INTERFACE_FOUND требует описания проведённого поиска. NO_GO требует условий и области. MATHEMATICAL, CONDITIONAL_PHYSICAL и PHYSICAL относятся к содержанию направленного перехода. Для физического утверждения предъявляются объект, структура, механизм, наблюдаемая, независимая проверка и решение рецензента. Гипотезы живут в H до появления собственного свидетельства.
 
-## Stable IDs
-Use immutable IDs: Q-01…Q-09; Q-10 only after ratification; PRP-, OP-, CLM-, EXP-, RUN-, SRC-. Titles may change; IDs do not. Legacy R/E/PR numbers are aliases with exact repository, commit and path.
-
-## Typed relations
-Prefer `implements`, `tests`, `uses_operator`, `supports`, `contradicts`, `derived_from`, `analogy_only`, `scale_role`, `supersedes`. Avoid vague `related_to`.
+Стабильные ID включают Q-01…Q-09, C1…C8, IF-, H-, SRC-, PRP-, OP-, CLM-, EXP-, RUN-. Для архивных R и PR указываются репозиторий, точный commit и путь. У повторного номера различают пути и подготовку.
 
 ## Atomic claims
 One claim contains one bounded statement, assumptions, domain, units, status rationale, supporting/contradicting evidence, non-conclusions and next discriminating test. A theorem, numerical check, paper, execution and physical interpretation are different evidence types.
@@ -42,11 +21,10 @@ A preparation describes reusable prior work. An experiment is a frozen discrimin
 
 Each run pins source commit, code/config/data hashes, environment, command, seed, resources, timestamps, exit status, stdout/stderr and diagnostics. Preserve failures; reruns receive new IDs.
 
-## Three-scale model
-Scales are cross-cutting classifications, not forced partitions. Each scale relation has label, role (`physical_carrier`, `subsector`, `model_limit`, `method_only`, `cross_scale_bridge`, `observable_interface`), object, mass meaning, justification and limits. A zero eigenvalue is not automatically a massless particle; a molecular internal zero mode is not zero molecular rest mass.
 
-## Gravity
-Legacy gravity material is a donor set, not a completed ToV theory. Keep Q-10 proposed until ratified. LQG, spin foams, IsingCauset, CDT, matter backreaction, semiclassical limits, gravitational waves and BH1 are distinct candidate tracks, not presumed equivalent.
+## Реализация и единицы
+
+Заполняются степени свободы, возбуждения, наблюдаемые и статус реализации. Субстрат появляется только при требовании модели. NOT_IDENTIFIED оставляет физическое толкование открытым. Независимые оси и условия их заполнения приведены в [классификаторе](catalog/scale-model.md).
 
 ## HTML and AI retrieval
 Markdown/YAML/JSON plus code and run artefacts are canonical. HTML is generated, never hand-edited. Build metadata must state commit, timestamp, manifest digest, record counts and truncation. AI packets must include question, linked records, evidence paths, limitations and an explicit truncation flag/continuation. Never silently truncate.

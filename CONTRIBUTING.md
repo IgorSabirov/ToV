@@ -1,15 +1,9 @@
-# Contributing
+# Как вести исследование
 
-Choose one PR type: science, experiment, result, source, review or infrastructure. Avoid mixing unrelated science and infrastructure changes.
+1. Выберите Q, кластер или гипотезу. Найдите существующий ID и выпишите вопрос, подготовку, область и критерий опровержения.
+2. Для поступления зафиксируйте repository, commit, path, SHA-256 исходных байтов и диапазоны. В карте разбора каждой выдержке назначьте запись или явно открытый остаток.
+3. Для направленной связи укажите оба конца, тип результата, предпосылки, доказательство и границы. Физическое продвижение требует отдельного решения с наблюдаемой и независимой проверкой.
+4. При вычислении зафиксируйте код, входы, среду, команду, seed, диагностику и ошибки. Повтор получает собственный RUN. Исправление ссылается на предыдущий результат через supersedes.
+5. В PR перечислите изменённые цели и открытые вопросы. Сверьте классификатор, происхождение и обратные ссылки. Отчёт проверки идёт на рассмотрение владельцу.
 
-1. Search for existing records before creating duplicates.
-2. Copy the closest template and use stable IDs.
-3. Link exact questions, scales, preparations, operators and claims.
-4. Pin source revisions and preserve legacy R/E/PR aliases.
-5. State assumptions and acceptance criteria before running.
-6. Record command, environment, seeds, input hashes and raw outputs.
-7. Run validators and relevant independent checks.
-8. Regenerate HTML; never hand-edit generated output.
-9. In the PR, state scientific scope, execution scope, limits and open work.
-
-Corrections never erase history. Create a superseding record/run and explain why. Review scientific validity, numerical reliability and provenance separately; CI cannot substitute for scientific review.
+[Шаблоны](templates/) · [Проверка стороннего расчёта](GUEST_GUIDE.md).

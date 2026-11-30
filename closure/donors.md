@@ -1,12 +1,6 @@
-# Q-10 — Gravity and dynamical geometry (proposal)
+# Донорские задачи по гравитации
 
-**Status: PROPOSED — pending owner ratification. This is part of the complete architecture draft, not an accepted scientific commitment.**
-
-## Proposed question
-How can a dynamical gravitational geometry be constructed consistently with graph structure, gauge fields and matter, and which testable limits connect it to general relativity, quantum gravity and cosmological observations?
-
-## Objective
-Investigate geometry as a dynamical degree of freedom, including matter backreaction and the subsequent influence of geometry on physical fields, clocks and carriers. Test recovery of established gravitational limits and identify new falsifiable consequences.
+Перечень подготовок из раннего проекта. Их роль определяется [паспортом Q10](README.md).
 
 ## Legacy preparation families
 LQG spin networks/intertwiners, canonical constraints and volume operators; covariant spin-foam amplitudes and sl2cfoam-next; IsingCauset joint measure of matter and causal order; 2D CDT ensembles; Serbian piecewise-flat geometry; ADD/R130 graph rewrites and R132/R133 transport; BH1/Hawking–Page thermodynamics and finite-SU(3) sphere integral; CCC+TL clocks and tensor transformations; Weinberg neutrino damping and GW response; BBN/CMB/FIRAS and PTA/LVK interfaces.
@@ -32,12 +26,6 @@ Geometry state space and measure; gauge and matter variables; action/constraints
 
 ## Non-conclusions
 No unified action is selected. LQG, CDT, IsingCauset, spectral geometry and ADD are not presumed equivalent. A spin-network donor is not a reproduced ToV result. BH1 equilibrium thermodynamics is not collapse or radiation. Isotropic energy density does not determine a tensor GW source. 2D CDT is not 4D spacetime.
-
-## Interfaces
-Q1/Q2 gauge coupling; Q3/Q4 continuum and background; Q5/Q6/Q8 matter and topology; Q7 spectra; Q9 lattice algorithms.
-
-## Acceptance output
-Versioned candidate model with explicit action/measure or constraints, reproducible small references, matter-backreaction test, continuum/semiclassical benchmark and bounded observational map. If these cannot be specified, record the missing physical law.
 
 ## Legacy anchors
 R130–R140; R135; R141/R143/R149/R150; issue #124; legacy GRAVITY_REVIEW and loop-gravity DONORS.

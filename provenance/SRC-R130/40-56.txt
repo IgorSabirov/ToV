@@ -1,0 +1,17 @@
+def named(w):
+    return tuple((('atom', i), s) for i, s in enumerate(w))
+
+
+def canonical(x):
+    return (frozenset(x), frozenset((x[i][0], x[(i+1) % len(x)][0])
+                                   for i in range(len(x))))
+
+
+def equal(x, y):
+    return canonical(x) == canonical(y)
+
+
+def word(x):
+    return tuple(s for u, s in x)
+
+
