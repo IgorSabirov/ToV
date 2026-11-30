@@ -1,0 +1,782 @@
+{
+  "run_id": "RUN-20261130-6db2ade5ae6a",
+  "experiment_id": "EXP-q04-receiver-position",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "100a9f243d4a94e913732f8bbccd8623bdb1ce83",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q04-receiver-position/protocol.json",
+        "sha256": "4e0d36f5aa99d5f84ecc2117375d5c2e9fb3681a219d2e7d8be45f36013071d6"
+      },
+      {
+        "path": "experiments/EXP-q04-receiver-position/check.py",
+        "sha256": "ed1b672a3e47c77f280b6160486a1ad44e4e7431460cfc08c5c1f6b4637d8c00"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q04-receiver-position/capture.py",
+        "sha256": "9e9cd171a10ee4887ef46b9fae581833e2f8ce6d5cd41668f4c6eb032a5c992f"
+      },
+      {
+        "path": "experiments/EXP-q04-receiver-position/read_positions.py",
+        "sha256": "3a9b24bb4403ecfb5893c4d9ec734eb5a6fa99926ea50892c3f5f60c9679ef97"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "4e0d36f5aa99d5f84ecc2117375d5c2e9fb3681a219d2e7d8be45f36013071d6",
+    "config_path": "experiments/EXP-q04-receiver-position/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q04-receiver-position/lock.json",
+        "sha256": "ab34a72f9cb17b83e0d569343d3d511362e687641aa1356744dbcbb6fb0233af"
+      },
+      {
+        "path": "experiments/EXP-q04-receiver-position/DESIGN.md",
+        "sha256": "81370c9930327731b3975063503c071efe12efcb1ff46a687cc677fee14afd7a"
+      },
+      {
+        "path": "results/RUN-20261130-121e3f1a1382/stdout.txt",
+        "sha256": "69be6ab262700797d825ced0f3440f12a16c9a1b584a5ee3241f292a09572289"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q04-receiver-position/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:49:38.457052+00:00",
+    "finished_at_utc": "2026-11-30T20:49:39.008122+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "q04_preparations": true,
+        "both_positions_and_differences_within_clock_resolution": true,
+        "ring_plus_target_energy_and_momentum": true,
+        "native_left_quanta": true,
+        "indistinguishable_primary_inputs": true,
+        "native_right_quanta": true,
+        "disabled_receiver": true,
+        "station_packets_blind": true,
+        "right_control_opposite_left": true
+      },
+      "q10_input": {
+        "receiver_displacement": {
+          "order": [
+            "A",
+            "B",
+            "C"
+          ],
+          "lab_strobes": [
+            2,
+            7
+          ],
+          "ticks_per_time_unit": 1024,
+          "positions": [
+            [
+              "-57/256",
+              "-199/256"
+            ],
+            [
+              "0",
+              "0"
+            ],
+            [
+              "-57/256",
+              "-199/256"
+            ]
+          ],
+          "observed_dx": [
+            "-71/128",
+            "0",
+            "-71/128"
+          ],
+          "right_control_dx": [
+            "71/128",
+            "71/128",
+            "71/128"
+          ],
+          "off_dx": [
+            "0",
+            "0",
+            "0"
+          ],
+          "tolerance": "1/1024",
+          "units": "model c times one lab time unit",
+          "physical_pressure": null
+        }
+      },
+      "max_balance_error": 1.7763568394002505e-15,
+      "trial_count": 9,
+      "primary": [
+        {
+          "channel": "b2",
+          "preparation": "A",
+          "origin": 0,
+          "hz": 1024,
+          "within_bound": true,
+          "prediction": "-5/9",
+          "error": "1/1152",
+          "events": [
+            [
+              "2",
+              "-57/256"
+            ],
+            [
+              "7",
+              "-199/256"
+            ]
+          ],
+          "dt": "5",
+          "dx": "-71/128",
+          "stamps": [
+            [
+              5916,
+              6372
+            ],
+            [
+              10468,
+              12060
+            ]
+          ],
+          "audit": {
+            "source": [
+              "atom",
+              3
+            ],
+            "destination": [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  3
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  4
+                ]
+              ]
+            ],
+            "absorbed": [
+              1,
+              -1
+            ],
+            "ring_after": [
+              9,
+              1
+            ],
+            "rest_energy_after": 8.944271909999157,
+            "total_residuals": [
+              0.0,
+              -1.7763568394002505e-15
+            ]
+          }
+        },
+        {
+          "channel": "b2",
+          "preparation": "B",
+          "origin": 0,
+          "hz": 1024,
+          "within_bound": true,
+          "prediction": "0",
+          "error": "0",
+          "events": [
+            [
+              "2",
+              "0"
+            ],
+            [
+              "7",
+              "0"
+            ]
+          ],
+          "dt": "5",
+          "dx": "0",
+          "stamps": [
+            [
+              6144,
+              6144
+            ],
+            [
+              11264,
+              11264
+            ]
+          ],
+          "audit": {
+            "source": [
+              "v",
+              [
+                "atom",
+                3
+              ],
+              [
+                "atom",
+                4
+              ]
+            ],
+            "destination": [
+              "v",
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ]
+            ],
+            "absorbed": [
+              0,
+              0
+            ],
+            "ring_after": [
+              10,
+              0
+            ],
+            "rest_energy_after": 8,
+            "total_residuals": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "channel": "b2",
+          "preparation": "C",
+          "origin": 0,
+          "hz": 1024,
+          "within_bound": true,
+          "prediction": "-5/9",
+          "error": "1/1152",
+          "events": [
+            [
+              "2",
+              "-57/256"
+            ],
+            [
+              "7",
+              "-199/256"
+            ]
+          ],
+          "dt": "5",
+          "dx": "-71/128",
+          "stamps": [
+            [
+              5916,
+              6372
+            ],
+            [
+              10468,
+              12060
+            ]
+          ],
+          "audit": {
+            "source": [
+              "atom",
+              3
+            ],
+            "destination": [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  3
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  4
+                ]
+              ]
+            ],
+            "absorbed": [
+              1,
+              -1
+            ],
+            "ring_after": [
+              9,
+              1
+            ],
+            "rest_energy_after": 8.944271909999157,
+            "total_residuals": [
+              0.0,
+              -1.7763568394002505e-15
+            ]
+          }
+        },
+        {
+          "channel": "off",
+          "preparation": "A",
+          "origin": 0,
+          "hz": 1024,
+          "within_bound": true,
+          "prediction": "0",
+          "error": "0",
+          "events": [
+            [
+              "2",
+              "0"
+            ],
+            [
+              "7",
+              "0"
+            ]
+          ],
+          "dt": "5",
+          "dx": "0",
+          "stamps": [
+            [
+              6144,
+              6144
+            ],
+            [
+              11264,
+              11264
+            ]
+          ],
+          "audit": {
+            "source": [
+              "atom",
+              3
+            ],
+            "destination": [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  3
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  4
+                ]
+              ]
+            ],
+            "absorbed": [
+              0,
+              0
+            ],
+            "ring_after": [
+              10,
+              0
+            ],
+            "rest_energy_after": 8,
+            "total_residuals": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "channel": "off",
+          "preparation": "B",
+          "origin": 0,
+          "hz": 1024,
+          "within_bound": true,
+          "prediction": "0",
+          "error": "0",
+          "events": [
+            [
+              "2",
+              "0"
+            ],
+            [
+              "7",
+              "0"
+            ]
+          ],
+          "dt": "5",
+          "dx": "0",
+          "stamps": [
+            [
+              6144,
+              6144
+            ],
+            [
+              11264,
+              11264
+            ]
+          ],
+          "audit": {
+            "source": [
+              "v",
+              [
+                "atom",
+                3
+              ],
+              [
+                "atom",
+                4
+              ]
+            ],
+            "destination": [
+              "v",
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ]
+            ],
+            "absorbed": [
+              0,
+              0
+            ],
+            "ring_after": [
+              10,
+              0
+            ],
+            "rest_energy_after": 8,
+            "total_residuals": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "channel": "off",
+          "preparation": "C",
+          "origin": 0,
+          "hz": 1024,
+          "within_bound": true,
+          "prediction": "0",
+          "error": "0",
+          "events": [
+            [
+              "2",
+              "0"
+            ],
+            [
+              "7",
+              "0"
+            ]
+          ],
+          "dt": "5",
+          "dx": "0",
+          "stamps": [
+            [
+              6144,
+              6144
+            ],
+            [
+              11264,
+              11264
+            ]
+          ],
+          "audit": {
+            "source": [
+              "atom",
+              3
+            ],
+            "destination": [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  3
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  4
+                ]
+              ]
+            ],
+            "absorbed": [
+              0,
+              0
+            ],
+            "ring_after": [
+              10,
+              0
+            ],
+            "rest_energy_after": 8,
+            "total_residuals": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "channel": "a2",
+          "preparation": "A",
+          "origin": 0,
+          "hz": 1024,
+          "within_bound": true,
+          "prediction": "5/9",
+          "error": "-1/1152",
+          "events": [
+            [
+              "2",
+              "57/256"
+            ],
+            [
+              "7",
+              "199/256"
+            ]
+          ],
+          "dt": "5",
+          "dx": "71/128",
+          "stamps": [
+            [
+              6372,
+              5916
+            ],
+            [
+              12060,
+              10468
+            ]
+          ],
+          "audit": {
+            "source": [
+              "atom",
+              3
+            ],
+            "destination": [
+              "v",
+              [
+                "atom",
+                2
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ],
+            "absorbed": [
+              1,
+              1
+            ],
+            "ring_after": [
+              9,
+              -1
+            ],
+            "rest_energy_after": 8.944271909999157,
+            "total_residuals": [
+              0.0,
+              1.7763568394002505e-15
+            ]
+          }
+        },
+        {
+          "channel": "a2",
+          "preparation": "B",
+          "origin": 0,
+          "hz": 1024,
+          "within_bound": true,
+          "prediction": "5/9",
+          "error": "-1/1152",
+          "events": [
+            [
+              "2",
+              "57/256"
+            ],
+            [
+              "7",
+              "199/256"
+            ]
+          ],
+          "dt": "5",
+          "dx": "71/128",
+          "stamps": [
+            [
+              6372,
+              5916
+            ],
+            [
+              12060,
+              10468
+            ]
+          ],
+          "audit": {
+            "source": [
+              "v",
+              [
+                "atom",
+                3
+              ],
+              [
+                "atom",
+                4
+              ]
+            ],
+            "destination": [
+              "v",
+              [
+                "atom",
+                2
+              ],
+              [
+                "atom",
+                3
+              ]
+            ],
+            "absorbed": [
+              1,
+              1
+            ],
+            "ring_after": [
+              9,
+              -1
+            ],
+            "rest_energy_after": 8.944271909999157,
+            "total_residuals": [
+              0.0,
+              1.7763568394002505e-15
+            ]
+          }
+        },
+        {
+          "channel": "a2",
+          "preparation": "C",
+          "origin": 0,
+          "hz": 1024,
+          "within_bound": true,
+          "prediction": "5/9",
+          "error": "-1/1152",
+          "events": [
+            [
+              "2",
+              "57/256"
+            ],
+            [
+              "7",
+              "199/256"
+            ]
+          ],
+          "dt": "5",
+          "dx": "71/128",
+          "stamps": [
+            [
+              6372,
+              5916
+            ],
+            [
+              12060,
+              10468
+            ]
+          ],
+          "audit": {
+            "source": [
+              "atom",
+              3
+            ],
+            "destination": [
+              "v",
+              [
+                "atom",
+                2
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ],
+            "absorbed": [
+              1,
+              1
+            ],
+            "ring_after": [
+              9,
+              -1
+            ],
+            "rest_energy_after": 8.944271909999157,
+            "total_residuals": [
+              0.0,
+              1.7763568394002505e-15
+            ]
+          }
+        }
+      ],
+      "refinement": [],
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "83ca2aa757e15057b2ab0a1df43e6c0b8704bce38c56260438235a6f87b23747"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "На стробах 2 и 7 поглощение b₂ даёт смещения в пределах одного такта от −5/9,0,−5/9 в A,B,C. При выключенном канале все три смещения нулевые, на a₂ все три имеют положительный знак. Проверяются баланс энергии-импульса и состав входа считывателя.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Плоская внешняя метрическая лаборатория, модельное поглощение, идеальные синхронизированные часы с округлением и пренебрежимо слабые отметки. Физическое давление кольца и его собственные длины и времена открыты."
+    ],
+    "next_test": "Получить собственный интервал и площадь материального датчика на отмеченном разрезе, затем сопоставить нормированный импульс с кандидатным напряжением."
+  }
+}

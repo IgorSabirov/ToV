@@ -1,0 +1,1974 @@
+{
+  "assertions": {
+    "q04_preparations": true,
+    "both_positions_and_differences_within_clock_resolution": true,
+    "ring_plus_target_energy_and_momentum": true,
+    "native_left_quanta": true,
+    "indistinguishable_primary_inputs": true,
+    "native_right_quanta": true,
+    "disabled_receiver": true,
+    "station_packets_blind": true,
+    "right_control_opposite_left": true
+  },
+  "q10_input": {
+    "receiver_displacement": {
+      "order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "lab_strobes": [
+        2,
+        7
+      ],
+      "ticks_per_time_unit": 1024,
+      "positions": [
+        [
+          "-57/256",
+          "-199/256"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "-57/256",
+          "-199/256"
+        ]
+      ],
+      "observed_dx": [
+        "-71/128",
+        "0",
+        "-71/128"
+      ],
+      "right_control_dx": [
+        "71/128",
+        "71/128",
+        "71/128"
+      ],
+      "off_dx": [
+        "0",
+        "0",
+        "0"
+      ],
+      "tolerance": "1/1024",
+      "units": "model c times one lab time unit",
+      "physical_pressure": null
+    }
+  },
+  "max_balance_error": 1.7763568394002505e-15,
+  "trial_count": 54,
+  "primary": [
+    {
+      "channel": "b2",
+      "preparation": "A",
+      "origin": 0,
+      "hz": 1024,
+      "within_bound": true,
+      "prediction": "-5/9",
+      "error": "1/1152",
+      "events": [
+        [
+          "2",
+          "-57/256"
+        ],
+        [
+          "7",
+          "-199/256"
+        ]
+      ],
+      "dt": "5",
+      "dx": "-71/128",
+      "stamps": [
+        [
+          5916,
+          6372
+        ],
+        [
+          10468,
+          12060
+        ]
+      ],
+      "audit": {
+        "source": [
+          "atom",
+          3
+        ],
+        "destination": [
+          "v",
+          [
+            "r",
+            [
+              "atom",
+              3
+            ]
+          ],
+          [
+            "l",
+            [
+              "atom",
+              4
+            ]
+          ]
+        ],
+        "absorbed": [
+          1,
+          -1
+        ],
+        "ring_after": [
+          9,
+          1
+        ],
+        "rest_energy_after": 8.944271909999157,
+        "total_residuals": [
+          0.0,
+          -1.7763568394002505e-15
+        ]
+      }
+    },
+    {
+      "channel": "b2",
+      "preparation": "B",
+      "origin": 0,
+      "hz": 1024,
+      "within_bound": true,
+      "prediction": "0",
+      "error": "0",
+      "events": [
+        [
+          "2",
+          "0"
+        ],
+        [
+          "7",
+          "0"
+        ]
+      ],
+      "dt": "5",
+      "dx": "0",
+      "stamps": [
+        [
+          6144,
+          6144
+        ],
+        [
+          11264,
+          11264
+        ]
+      ],
+      "audit": {
+        "source": [
+          "v",
+          [
+            "atom",
+            3
+          ],
+          [
+            "atom",
+            4
+          ]
+        ],
+        "destination": [
+          "v",
+          [
+            "atom",
+            4
+          ],
+          [
+            "atom",
+            5
+          ]
+        ],
+        "absorbed": [
+          0,
+          0
+        ],
+        "ring_after": [
+          10,
+          0
+        ],
+        "rest_energy_after": 8,
+        "total_residuals": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "channel": "b2",
+      "preparation": "C",
+      "origin": 0,
+      "hz": 1024,
+      "within_bound": true,
+      "prediction": "-5/9",
+      "error": "1/1152",
+      "events": [
+        [
+          "2",
+          "-57/256"
+        ],
+        [
+          "7",
+          "-199/256"
+        ]
+      ],
+      "dt": "5",
+      "dx": "-71/128",
+      "stamps": [
+        [
+          5916,
+          6372
+        ],
+        [
+          10468,
+          12060
+        ]
+      ],
+      "audit": {
+        "source": [
+          "atom",
+          3
+        ],
+        "destination": [
+          "v",
+          [
+            "r",
+            [
+              "atom",
+              3
+            ]
+          ],
+          [
+            "l",
+            [
+              "atom",
+              4
+            ]
+          ]
+        ],
+        "absorbed": [
+          1,
+          -1
+        ],
+        "ring_after": [
+          9,
+          1
+        ],
+        "rest_energy_after": 8.944271909999157,
+        "total_residuals": [
+          0.0,
+          -1.7763568394002505e-15
+        ]
+      }
+    },
+    {
+      "channel": "off",
+      "preparation": "A",
+      "origin": 0,
+      "hz": 1024,
+      "within_bound": true,
+      "prediction": "0",
+      "error": "0",
+      "events": [
+        [
+          "2",
+          "0"
+        ],
+        [
+          "7",
+          "0"
+        ]
+      ],
+      "dt": "5",
+      "dx": "0",
+      "stamps": [
+        [
+          6144,
+          6144
+        ],
+        [
+          11264,
+          11264
+        ]
+      ],
+      "audit": {
+        "source": [
+          "atom",
+          3
+        ],
+        "destination": [
+          "v",
+          [
+            "r",
+            [
+              "atom",
+              3
+            ]
+          ],
+          [
+            "l",
+            [
+              "atom",
+              4
+            ]
+          ]
+        ],
+        "absorbed": [
+          0,
+          0
+        ],
+        "ring_after": [
+          10,
+          0
+        ],
+        "rest_energy_after": 8,
+        "total_residuals": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "channel": "off",
+      "preparation": "B",
+      "origin": 0,
+      "hz": 1024,
+      "within_bound": true,
+      "prediction": "0",
+      "error": "0",
+      "events": [
+        [
+          "2",
+          "0"
+        ],
+        [
+          "7",
+          "0"
+        ]
+      ],
+      "dt": "5",
+      "dx": "0",
+      "stamps": [
+        [
+          6144,
+          6144
+        ],
+        [
+          11264,
+          11264
+        ]
+      ],
+      "audit": {
+        "source": [
+          "v",
+          [
+            "atom",
+            3
+          ],
+          [
+            "atom",
+            4
+          ]
+        ],
+        "destination": [
+          "v",
+          [
+            "atom",
+            4
+          ],
+          [
+            "atom",
+            5
+          ]
+        ],
+        "absorbed": [
+          0,
+          0
+        ],
+        "ring_after": [
+          10,
+          0
+        ],
+        "rest_energy_after": 8,
+        "total_residuals": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "channel": "off",
+      "preparation": "C",
+      "origin": 0,
+      "hz": 1024,
+      "within_bound": true,
+      "prediction": "0",
+      "error": "0",
+      "events": [
+        [
+          "2",
+          "0"
+        ],
+        [
+          "7",
+          "0"
+        ]
+      ],
+      "dt": "5",
+      "dx": "0",
+      "stamps": [
+        [
+          6144,
+          6144
+        ],
+        [
+          11264,
+          11264
+        ]
+      ],
+      "audit": {
+        "source": [
+          "atom",
+          3
+        ],
+        "destination": [
+          "v",
+          [
+            "r",
+            [
+              "atom",
+              3
+            ]
+          ],
+          [
+            "l",
+            [
+              "atom",
+              4
+            ]
+          ]
+        ],
+        "absorbed": [
+          0,
+          0
+        ],
+        "ring_after": [
+          10,
+          0
+        ],
+        "rest_energy_after": 8,
+        "total_residuals": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "channel": "a2",
+      "preparation": "A",
+      "origin": 0,
+      "hz": 1024,
+      "within_bound": true,
+      "prediction": "5/9",
+      "error": "-1/1152",
+      "events": [
+        [
+          "2",
+          "57/256"
+        ],
+        [
+          "7",
+          "199/256"
+        ]
+      ],
+      "dt": "5",
+      "dx": "71/128",
+      "stamps": [
+        [
+          6372,
+          5916
+        ],
+        [
+          12060,
+          10468
+        ]
+      ],
+      "audit": {
+        "source": [
+          "atom",
+          3
+        ],
+        "destination": [
+          "v",
+          [
+            "atom",
+            2
+          ],
+          [
+            "l",
+            [
+              "atom",
+              3
+            ]
+          ]
+        ],
+        "absorbed": [
+          1,
+          1
+        ],
+        "ring_after": [
+          9,
+          -1
+        ],
+        "rest_energy_after": 8.944271909999157,
+        "total_residuals": [
+          0.0,
+          1.7763568394002505e-15
+        ]
+      }
+    },
+    {
+      "channel": "a2",
+      "preparation": "B",
+      "origin": 0,
+      "hz": 1024,
+      "within_bound": true,
+      "prediction": "5/9",
+      "error": "-1/1152",
+      "events": [
+        [
+          "2",
+          "57/256"
+        ],
+        [
+          "7",
+          "199/256"
+        ]
+      ],
+      "dt": "5",
+      "dx": "71/128",
+      "stamps": [
+        [
+          6372,
+          5916
+        ],
+        [
+          12060,
+          10468
+        ]
+      ],
+      "audit": {
+        "source": [
+          "v",
+          [
+            "atom",
+            3
+          ],
+          [
+            "atom",
+            4
+          ]
+        ],
+        "destination": [
+          "v",
+          [
+            "atom",
+            2
+          ],
+          [
+            "atom",
+            3
+          ]
+        ],
+        "absorbed": [
+          1,
+          1
+        ],
+        "ring_after": [
+          9,
+          -1
+        ],
+        "rest_energy_after": 8.944271909999157,
+        "total_residuals": [
+          0.0,
+          1.7763568394002505e-15
+        ]
+      }
+    },
+    {
+      "channel": "a2",
+      "preparation": "C",
+      "origin": 0,
+      "hz": 1024,
+      "within_bound": true,
+      "prediction": "5/9",
+      "error": "-1/1152",
+      "events": [
+        [
+          "2",
+          "57/256"
+        ],
+        [
+          "7",
+          "199/256"
+        ]
+      ],
+      "dt": "5",
+      "dx": "71/128",
+      "stamps": [
+        [
+          6372,
+          5916
+        ],
+        [
+          12060,
+          10468
+        ]
+      ],
+      "audit": {
+        "source": [
+          "atom",
+          3
+        ],
+        "destination": [
+          "v",
+          [
+            "atom",
+            2
+          ],
+          [
+            "l",
+            [
+              "atom",
+              3
+            ]
+          ]
+        ],
+        "absorbed": [
+          1,
+          1
+        ],
+        "ring_after": [
+          9,
+          -1
+        ],
+        "rest_energy_after": 8.944271909999157,
+        "total_residuals": [
+          0.0,
+          1.7763568394002505e-15
+        ]
+      }
+    }
+  ],
+  "refinement": [
+    {
+      "channel": "b2",
+      "preparation": "A",
+      "origin": 0,
+      "hz": 256,
+      "stamps": [
+        [
+          1479,
+          1593
+        ],
+        [
+          2617,
+          3015
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "-57/256"
+        ],
+        [
+          "7",
+          "-199/256"
+        ]
+      ],
+      "dx": "-71/128",
+      "error": "1/1152",
+      "within_bound": true
+    },
+    {
+      "channel": "b2",
+      "preparation": "A",
+      "origin": 0,
+      "hz": 4096,
+      "stamps": [
+        [
+          23666,
+          25486
+        ],
+        [
+          41870,
+          48242
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "-455/2048"
+        ],
+        [
+          "7",
+          "-1593/2048"
+        ]
+      ],
+      "dx": "-569/1024",
+      "error": "-1/9216",
+      "within_bound": true
+    },
+    {
+      "channel": "b2",
+      "preparation": "A",
+      "origin": 0.75,
+      "hz": 256,
+      "stamps": [
+        [
+          1671,
+          1401
+        ],
+        [
+          2809,
+          2823
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "135/256"
+        ],
+        [
+          "7",
+          "-7/256"
+        ]
+      ],
+      "dx": "-71/128",
+      "error": "1/1152",
+      "within_bound": true
+    },
+    {
+      "channel": "b2",
+      "preparation": "A",
+      "origin": 0.75,
+      "hz": 1024,
+      "stamps": [
+        [
+          6684,
+          5604
+        ],
+        [
+          11236,
+          11292
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "135/256"
+        ],
+        [
+          "7",
+          "-7/256"
+        ]
+      ],
+      "dx": "-71/128",
+      "error": "1/1152",
+      "within_bound": true
+    },
+    {
+      "channel": "b2",
+      "preparation": "A",
+      "origin": 0.75,
+      "hz": 4096,
+      "stamps": [
+        [
+          26738,
+          22414
+        ],
+        [
+          44942,
+          45170
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "1081/2048"
+        ],
+        [
+          "7",
+          "-57/2048"
+        ]
+      ],
+      "dx": "-569/1024",
+      "error": "-1/9216",
+      "within_bound": true
+    },
+    {
+      "channel": "b2",
+      "preparation": "B",
+      "origin": 0,
+      "hz": 256,
+      "stamps": [
+        [
+          1536,
+          1536
+        ],
+        [
+          2816,
+          2816
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "0"
+        ],
+        [
+          "7",
+          "0"
+        ]
+      ],
+      "dx": "0",
+      "error": "0",
+      "within_bound": true
+    },
+    {
+      "channel": "b2",
+      "preparation": "B",
+      "origin": 0,
+      "hz": 4096,
+      "stamps": [
+        [
+          24576,
+          24576
+        ],
+        [
+          45056,
+          45056
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "0"
+        ],
+        [
+          "7",
+          "0"
+        ]
+      ],
+      "dx": "0",
+      "error": "0",
+      "within_bound": true
+    },
+    {
+      "channel": "b2",
+      "preparation": "B",
+      "origin": 0.75,
+      "hz": 256,
+      "stamps": [
+        [
+          1728,
+          1344
+        ],
+        [
+          3008,
+          2624
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "3/4"
+        ],
+        [
+          "7",
+          "3/4"
+        ]
+      ],
+      "dx": "0",
+      "error": "0",
+      "within_bound": true
+    },
+    {
+      "channel": "b2",
+      "preparation": "B",
+      "origin": 0.75,
+      "hz": 1024,
+      "stamps": [
+        [
+          6912,
+          5376
+        ],
+        [
+          12032,
+          10496
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "3/4"
+        ],
+        [
+          "7",
+          "3/4"
+        ]
+      ],
+      "dx": "0",
+      "error": "0",
+      "within_bound": true
+    },
+    {
+      "channel": "b2",
+      "preparation": "B",
+      "origin": 0.75,
+      "hz": 4096,
+      "stamps": [
+        [
+          27648,
+          21504
+        ],
+        [
+          48128,
+          41984
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "3/4"
+        ],
+        [
+          "7",
+          "3/4"
+        ]
+      ],
+      "dx": "0",
+      "error": "0",
+      "within_bound": true
+    },
+    {
+      "channel": "b2",
+      "preparation": "C",
+      "origin": 0,
+      "hz": 256,
+      "stamps": [
+        [
+          1479,
+          1593
+        ],
+        [
+          2617,
+          3015
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "-57/256"
+        ],
+        [
+          "7",
+          "-199/256"
+        ]
+      ],
+      "dx": "-71/128",
+      "error": "1/1152",
+      "within_bound": true
+    },
+    {
+      "channel": "b2",
+      "preparation": "C",
+      "origin": 0,
+      "hz": 4096,
+      "stamps": [
+        [
+          23666,
+          25486
+        ],
+        [
+          41870,
+          48242
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "-455/2048"
+        ],
+        [
+          "7",
+          "-1593/2048"
+        ]
+      ],
+      "dx": "-569/1024",
+      "error": "-1/9216",
+      "within_bound": true
+    },
+    {
+      "channel": "b2",
+      "preparation": "C",
+      "origin": 0.75,
+      "hz": 256,
+      "stamps": [
+        [
+          1671,
+          1401
+        ],
+        [
+          2809,
+          2823
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "135/256"
+        ],
+        [
+          "7",
+          "-7/256"
+        ]
+      ],
+      "dx": "-71/128",
+      "error": "1/1152",
+      "within_bound": true
+    },
+    {
+      "channel": "b2",
+      "preparation": "C",
+      "origin": 0.75,
+      "hz": 1024,
+      "stamps": [
+        [
+          6684,
+          5604
+        ],
+        [
+          11236,
+          11292
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "135/256"
+        ],
+        [
+          "7",
+          "-7/256"
+        ]
+      ],
+      "dx": "-71/128",
+      "error": "1/1152",
+      "within_bound": true
+    },
+    {
+      "channel": "b2",
+      "preparation": "C",
+      "origin": 0.75,
+      "hz": 4096,
+      "stamps": [
+        [
+          26738,
+          22414
+        ],
+        [
+          44942,
+          45170
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "1081/2048"
+        ],
+        [
+          "7",
+          "-57/2048"
+        ]
+      ],
+      "dx": "-569/1024",
+      "error": "-1/9216",
+      "within_bound": true
+    },
+    {
+      "channel": "off",
+      "preparation": "A",
+      "origin": 0,
+      "hz": 256,
+      "stamps": [
+        [
+          1536,
+          1536
+        ],
+        [
+          2816,
+          2816
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "0"
+        ],
+        [
+          "7",
+          "0"
+        ]
+      ],
+      "dx": "0",
+      "error": "0",
+      "within_bound": true
+    },
+    {
+      "channel": "off",
+      "preparation": "A",
+      "origin": 0,
+      "hz": 4096,
+      "stamps": [
+        [
+          24576,
+          24576
+        ],
+        [
+          45056,
+          45056
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "0"
+        ],
+        [
+          "7",
+          "0"
+        ]
+      ],
+      "dx": "0",
+      "error": "0",
+      "within_bound": true
+    },
+    {
+      "channel": "off",
+      "preparation": "A",
+      "origin": 0.75,
+      "hz": 256,
+      "stamps": [
+        [
+          1728,
+          1344
+        ],
+        [
+          3008,
+          2624
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "3/4"
+        ],
+        [
+          "7",
+          "3/4"
+        ]
+      ],
+      "dx": "0",
+      "error": "0",
+      "within_bound": true
+    },
+    {
+      "channel": "off",
+      "preparation": "A",
+      "origin": 0.75,
+      "hz": 1024,
+      "stamps": [
+        [
+          6912,
+          5376
+        ],
+        [
+          12032,
+          10496
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "3/4"
+        ],
+        [
+          "7",
+          "3/4"
+        ]
+      ],
+      "dx": "0",
+      "error": "0",
+      "within_bound": true
+    },
+    {
+      "channel": "off",
+      "preparation": "A",
+      "origin": 0.75,
+      "hz": 4096,
+      "stamps": [
+        [
+          27648,
+          21504
+        ],
+        [
+          48128,
+          41984
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "3/4"
+        ],
+        [
+          "7",
+          "3/4"
+        ]
+      ],
+      "dx": "0",
+      "error": "0",
+      "within_bound": true
+    },
+    {
+      "channel": "off",
+      "preparation": "B",
+      "origin": 0,
+      "hz": 256,
+      "stamps": [
+        [
+          1536,
+          1536
+        ],
+        [
+          2816,
+          2816
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "0"
+        ],
+        [
+          "7",
+          "0"
+        ]
+      ],
+      "dx": "0",
+      "error": "0",
+      "within_bound": true
+    },
+    {
+      "channel": "off",
+      "preparation": "B",
+      "origin": 0,
+      "hz": 4096,
+      "stamps": [
+        [
+          24576,
+          24576
+        ],
+        [
+          45056,
+          45056
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "0"
+        ],
+        [
+          "7",
+          "0"
+        ]
+      ],
+      "dx": "0",
+      "error": "0",
+      "within_bound": true
+    },
+    {
+      "channel": "off",
+      "preparation": "B",
+      "origin": 0.75,
+      "hz": 256,
+      "stamps": [
+        [
+          1728,
+          1344
+        ],
+        [
+          3008,
+          2624
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "3/4"
+        ],
+        [
+          "7",
+          "3/4"
+        ]
+      ],
+      "dx": "0",
+      "error": "0",
+      "within_bound": true
+    },
+    {
+      "channel": "off",
+      "preparation": "B",
+      "origin": 0.75,
+      "hz": 1024,
+      "stamps": [
+        [
+          6912,
+          5376
+        ],
+        [
+          12032,
+          10496
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "3/4"
+        ],
+        [
+          "7",
+          "3/4"
+        ]
+      ],
+      "dx": "0",
+      "error": "0",
+      "within_bound": true
+    },
+    {
+      "channel": "off",
+      "preparation": "B",
+      "origin": 0.75,
+      "hz": 4096,
+      "stamps": [
+        [
+          27648,
+          21504
+        ],
+        [
+          48128,
+          41984
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "3/4"
+        ],
+        [
+          "7",
+          "3/4"
+        ]
+      ],
+      "dx": "0",
+      "error": "0",
+      "within_bound": true
+    },
+    {
+      "channel": "off",
+      "preparation": "C",
+      "origin": 0,
+      "hz": 256,
+      "stamps": [
+        [
+          1536,
+          1536
+        ],
+        [
+          2816,
+          2816
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "0"
+        ],
+        [
+          "7",
+          "0"
+        ]
+      ],
+      "dx": "0",
+      "error": "0",
+      "within_bound": true
+    },
+    {
+      "channel": "off",
+      "preparation": "C",
+      "origin": 0,
+      "hz": 4096,
+      "stamps": [
+        [
+          24576,
+          24576
+        ],
+        [
+          45056,
+          45056
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "0"
+        ],
+        [
+          "7",
+          "0"
+        ]
+      ],
+      "dx": "0",
+      "error": "0",
+      "within_bound": true
+    },
+    {
+      "channel": "off",
+      "preparation": "C",
+      "origin": 0.75,
+      "hz": 256,
+      "stamps": [
+        [
+          1728,
+          1344
+        ],
+        [
+          3008,
+          2624
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "3/4"
+        ],
+        [
+          "7",
+          "3/4"
+        ]
+      ],
+      "dx": "0",
+      "error": "0",
+      "within_bound": true
+    },
+    {
+      "channel": "off",
+      "preparation": "C",
+      "origin": 0.75,
+      "hz": 1024,
+      "stamps": [
+        [
+          6912,
+          5376
+        ],
+        [
+          12032,
+          10496
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "3/4"
+        ],
+        [
+          "7",
+          "3/4"
+        ]
+      ],
+      "dx": "0",
+      "error": "0",
+      "within_bound": true
+    },
+    {
+      "channel": "off",
+      "preparation": "C",
+      "origin": 0.75,
+      "hz": 4096,
+      "stamps": [
+        [
+          27648,
+          21504
+        ],
+        [
+          48128,
+          41984
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "3/4"
+        ],
+        [
+          "7",
+          "3/4"
+        ]
+      ],
+      "dx": "0",
+      "error": "0",
+      "within_bound": true
+    },
+    {
+      "channel": "a2",
+      "preparation": "A",
+      "origin": 0,
+      "hz": 256,
+      "stamps": [
+        [
+          1593,
+          1479
+        ],
+        [
+          3015,
+          2617
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "57/256"
+        ],
+        [
+          "7",
+          "199/256"
+        ]
+      ],
+      "dx": "71/128",
+      "error": "-1/1152",
+      "within_bound": true
+    },
+    {
+      "channel": "a2",
+      "preparation": "A",
+      "origin": 0,
+      "hz": 4096,
+      "stamps": [
+        [
+          25486,
+          23666
+        ],
+        [
+          48242,
+          41870
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "455/2048"
+        ],
+        [
+          "7",
+          "1593/2048"
+        ]
+      ],
+      "dx": "569/1024",
+      "error": "1/9216",
+      "within_bound": true
+    },
+    {
+      "channel": "a2",
+      "preparation": "A",
+      "origin": 0.75,
+      "hz": 256,
+      "stamps": [
+        [
+          1785,
+          1287
+        ],
+        [
+          3207,
+          2425
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "249/256"
+        ],
+        [
+          "7",
+          "391/256"
+        ]
+      ],
+      "dx": "71/128",
+      "error": "-1/1152",
+      "within_bound": true
+    },
+    {
+      "channel": "a2",
+      "preparation": "A",
+      "origin": 0.75,
+      "hz": 1024,
+      "stamps": [
+        [
+          7140,
+          5148
+        ],
+        [
+          12828,
+          9700
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "249/256"
+        ],
+        [
+          "7",
+          "391/256"
+        ]
+      ],
+      "dx": "71/128",
+      "error": "-1/1152",
+      "within_bound": true
+    },
+    {
+      "channel": "a2",
+      "preparation": "A",
+      "origin": 0.75,
+      "hz": 4096,
+      "stamps": [
+        [
+          28558,
+          20594
+        ],
+        [
+          51314,
+          38798
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "1991/2048"
+        ],
+        [
+          "7",
+          "3129/2048"
+        ]
+      ],
+      "dx": "569/1024",
+      "error": "1/9216",
+      "within_bound": true
+    },
+    {
+      "channel": "a2",
+      "preparation": "B",
+      "origin": 0,
+      "hz": 256,
+      "stamps": [
+        [
+          1593,
+          1479
+        ],
+        [
+          3015,
+          2617
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "57/256"
+        ],
+        [
+          "7",
+          "199/256"
+        ]
+      ],
+      "dx": "71/128",
+      "error": "-1/1152",
+      "within_bound": true
+    },
+    {
+      "channel": "a2",
+      "preparation": "B",
+      "origin": 0,
+      "hz": 4096,
+      "stamps": [
+        [
+          25486,
+          23666
+        ],
+        [
+          48242,
+          41870
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "455/2048"
+        ],
+        [
+          "7",
+          "1593/2048"
+        ]
+      ],
+      "dx": "569/1024",
+      "error": "1/9216",
+      "within_bound": true
+    },
+    {
+      "channel": "a2",
+      "preparation": "B",
+      "origin": 0.75,
+      "hz": 256,
+      "stamps": [
+        [
+          1785,
+          1287
+        ],
+        [
+          3207,
+          2425
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "249/256"
+        ],
+        [
+          "7",
+          "391/256"
+        ]
+      ],
+      "dx": "71/128",
+      "error": "-1/1152",
+      "within_bound": true
+    },
+    {
+      "channel": "a2",
+      "preparation": "B",
+      "origin": 0.75,
+      "hz": 1024,
+      "stamps": [
+        [
+          7140,
+          5148
+        ],
+        [
+          12828,
+          9700
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "249/256"
+        ],
+        [
+          "7",
+          "391/256"
+        ]
+      ],
+      "dx": "71/128",
+      "error": "-1/1152",
+      "within_bound": true
+    },
+    {
+      "channel": "a2",
+      "preparation": "B",
+      "origin": 0.75,
+      "hz": 4096,
+      "stamps": [
+        [
+          28558,
+          20594
+        ],
+        [
+          51314,
+          38798
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "1991/2048"
+        ],
+        [
+          "7",
+          "3129/2048"
+        ]
+      ],
+      "dx": "569/1024",
+      "error": "1/9216",
+      "within_bound": true
+    },
+    {
+      "channel": "a2",
+      "preparation": "C",
+      "origin": 0,
+      "hz": 256,
+      "stamps": [
+        [
+          1593,
+          1479
+        ],
+        [
+          3015,
+          2617
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "57/256"
+        ],
+        [
+          "7",
+          "199/256"
+        ]
+      ],
+      "dx": "71/128",
+      "error": "-1/1152",
+      "within_bound": true
+    },
+    {
+      "channel": "a2",
+      "preparation": "C",
+      "origin": 0,
+      "hz": 4096,
+      "stamps": [
+        [
+          25486,
+          23666
+        ],
+        [
+          48242,
+          41870
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "455/2048"
+        ],
+        [
+          "7",
+          "1593/2048"
+        ]
+      ],
+      "dx": "569/1024",
+      "error": "1/9216",
+      "within_bound": true
+    },
+    {
+      "channel": "a2",
+      "preparation": "C",
+      "origin": 0.75,
+      "hz": 256,
+      "stamps": [
+        [
+          1785,
+          1287
+        ],
+        [
+          3207,
+          2425
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "249/256"
+        ],
+        [
+          "7",
+          "391/256"
+        ]
+      ],
+      "dx": "71/128",
+      "error": "-1/1152",
+      "within_bound": true
+    },
+    {
+      "channel": "a2",
+      "preparation": "C",
+      "origin": 0.75,
+      "hz": 1024,
+      "stamps": [
+        [
+          7140,
+          5148
+        ],
+        [
+          12828,
+          9700
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "249/256"
+        ],
+        [
+          "7",
+          "391/256"
+        ]
+      ],
+      "dx": "71/128",
+      "error": "-1/1152",
+      "within_bound": true
+    },
+    {
+      "channel": "a2",
+      "preparation": "C",
+      "origin": 0.75,
+      "hz": 4096,
+      "stamps": [
+        [
+          28558,
+          20594
+        ],
+        [
+          51314,
+          38798
+        ]
+      ],
+      "events": [
+        [
+          "2",
+          "1991/2048"
+        ],
+        [
+          "7",
+          "3129/2048"
+        ]
+      ],
+      "dx": "569/1024",
+      "error": "1/9216",
+      "within_bound": true
+    }
+  ],
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}
