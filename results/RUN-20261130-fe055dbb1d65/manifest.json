@@ -1,0 +1,4689 @@
+{
+  "run_id": "RUN-20261130-fe055dbb1d65",
+  "experiment_id": "EXP-q10-meeting-pulse",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "c2eb8ef4914248dbde045b45e706d92c28fad69d",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q10-meeting-pulse/protocol.json",
+        "sha256": "3a59e92e53ec42fc466670f1178f6923160fd96461c461c466a0737245eb6253"
+      },
+      {
+        "path": "experiments/EXP-q10-meeting-pulse/check.py",
+        "sha256": "e61c508c3e8fb44def9c4577e57bb13906ca6541c759b0f0f374f33b707fe52b"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q10-meeting-pulse/native.py",
+        "sha256": "3b8206a293d29d70db4bdb53c12e34a476b52296397922de64e02a63c7efabbb"
+      },
+      {
+        "path": "experiments/EXP-q10-meeting-pulse/optics.py",
+        "sha256": "95d8c345215274a8bb8d15f29e34f2d437ed7b52dd8a083ca99c5ffb47310b64"
+      },
+      {
+        "path": "experiments/EXP-q10-lorentz/axis.py",
+        "sha256": "202ef9b51c07569c2559587058d0d9bdb6c9b606fe9ac00004e70fc8fd4cf82e"
+      },
+      {
+        "path": "experiments/EXP-q10-local-arrival/arrival.py",
+        "sha256": "54dff70b5830919823759c4fc1d1a5c075ef3f075c3760de34df0b351722a15b"
+      },
+      {
+        "path": "experiments/EXP-q10-lorentz/seams.py",
+        "sha256": "39d942e722b6933550d5970a75d60ad20dc5e8b0ee0973b4b5b8425a4fc4d7b5"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/check.py",
+        "sha256": "f107c4897709a6d39418f0a213caa0fa950b9edc26bfced3eb5c6afb1cd09c96"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "3a59e92e53ec42fc466670f1178f6923160fd96461c461c466a0737245eb6253",
+    "config_path": "experiments/EXP-q10-meeting-pulse/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q10-meeting-pulse/PLAN.md",
+        "sha256": "83c1a51b22df07c7caea954fe569bbc03a3007a49e0dc04eddd79dd16926300b"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q10-meeting-pulse/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T19:25:27.359744+00:00",
+    "finished_at_utc": "2026-11-30T19:25:27.974512+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "native_reaction_and_shells": true,
+        "local_global_sum": true,
+        "one_quantum_control": true,
+        "duration_and_readout_history": true,
+        "same_onset_distinct_response": true,
+        "late_generator_control": true,
+        "exact_ODE_receiver_crosscheck": true
+      },
+      "max_error": 1.509903313490213e-13,
+      "profile": "deep",
+      "native": {
+        "2_A_native": {
+          "first": {
+            "hit": 1,
+            "end": 2,
+            "following_I": {
+              "shell": [
+                {
+                  "cost": -1,
+                  "parent_radiation_mask": 0,
+                  "child_mask": 1
+                }
+              ],
+              "parent": {
+                "name": [
+                  "v",
+                  [
+                    "atom",
+                    3
+                  ],
+                  [
+                    "atom",
+                    4
+                  ]
+                ],
+                "word": 3,
+                "right": 0,
+                "left": 0,
+                "carrier": [
+                  4,
+                  1
+                ],
+                "plus_kk": "9/64"
+              },
+              "post": [
+                {
+                  "name": [
+                    "atom",
+                    3
+                  ],
+                  "word": 5,
+                  "right": 1,
+                  "left": 0,
+                  "carrier": null,
+                  "plus_kk": "0"
+                },
+                {
+                  "name": [
+                    "atom",
+                    4
+                  ],
+                  "word": 2,
+                  "right": 0,
+                  "left": 0,
+                  "carrier": [
+                    3,
+                    0
+                  ],
+                  "plus_kk": "3/16"
+                }
+              ],
+              "action": "split"
+            }
+          },
+          "carrier_kk_at_hit": "9/64",
+          "trace": [
+            {
+              "h": 0,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 1,
+              "phase": "Q",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 2,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 3,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 4,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 5,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 6,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 7,
+              "phase": "Q",
+              "overlap": false,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 8,
+              "phase": "I",
+              "overlap": false,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 9,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 10,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 11,
+              "phase": "Q",
+              "overlap": true,
+              "word": 7,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 12,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/10"
+            },
+            {
+              "h": 13,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/10"
+            },
+            {
+              "h": 14,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "63/160"
+            },
+            {
+              "h": 15,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "63/160"
+            },
+            {
+              "h": 16,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 17,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 18,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 19,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 20,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 21,
+              "phase": "Q",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                2,
+                -1
+              ],
+              "local_kk": "9/32",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 22,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                2,
+                -1
+              ],
+              "local_kk": "9/32",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 23,
+              "phase": "Q",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                6,
+                3
+              ],
+              "local_kk": "3/32",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 24,
+              "phase": "I",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                6,
+                3
+              ],
+              "local_kk": "3/32",
+              "global_kk": "3/8"
+            }
+          ]
+        },
+        "2_A_cancel_j": {
+          "first": {
+            "hit": 1,
+            "end": 2,
+            "following_I": {
+              "shell": [
+                {
+                  "cost": -1,
+                  "parent_radiation_mask": 0,
+                  "child_mask": 1
+                }
+              ],
+              "parent": {
+                "name": [
+                  "v",
+                  [
+                    "atom",
+                    3
+                  ],
+                  [
+                    "atom",
+                    4
+                  ]
+                ],
+                "word": 3,
+                "right": 0,
+                "left": 0,
+                "carrier": [
+                  4,
+                  0
+                ],
+                "plus_kk": "1/4"
+              },
+              "post": [
+                {
+                  "name": [
+                    "atom",
+                    3
+                  ],
+                  "word": 5,
+                  "right": 1,
+                  "left": 0,
+                  "carrier": null,
+                  "plus_kk": "0"
+                },
+                {
+                  "name": [
+                    "atom",
+                    4
+                  ],
+                  "word": 2,
+                  "right": 0,
+                  "left": 0,
+                  "carrier": [
+                    3,
+                    -1
+                  ],
+                  "plus_kk": "1/3"
+                }
+              ],
+              "action": "split"
+            }
+          },
+          "carrier_kk_at_hit": "1/4",
+          "trace": [
+            {
+              "h": 0,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 1,
+              "phase": "Q",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                0
+              ],
+              "local_kk": "1/4",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 2,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 3,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 4,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "7/16"
+            },
+            {
+              "h": 5,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "7/16"
+            },
+            {
+              "h": 6,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "7/16"
+            },
+            {
+              "h": 7,
+              "phase": "Q",
+              "overlap": false,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "7/16"
+            },
+            {
+              "h": 8,
+              "phase": "I",
+              "overlap": false,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "7/16"
+            },
+            {
+              "h": 9,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "7/16"
+            },
+            {
+              "h": 10,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "7/16"
+            },
+            {
+              "h": 11,
+              "phase": "Q",
+              "overlap": true,
+              "word": 7,
+              "reader_carrier": [
+                4,
+                0
+              ],
+              "local_kk": "1/4",
+              "global_kk": "7/16"
+            },
+            {
+              "h": 12,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "31/80"
+            },
+            {
+              "h": 13,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "31/80"
+            },
+            {
+              "h": 14,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "77/160"
+            },
+            {
+              "h": 15,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "77/160"
+            },
+            {
+              "h": 16,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "43/96"
+            },
+            {
+              "h": 17,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "43/96"
+            },
+            {
+              "h": 18,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "43/96"
+            },
+            {
+              "h": 19,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "43/96"
+            },
+            {
+              "h": 20,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "43/96"
+            },
+            {
+              "h": 21,
+              "phase": "Q",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                2,
+                -1
+              ],
+              "local_kk": "9/32",
+              "global_kk": "43/96"
+            },
+            {
+              "h": 22,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                2,
+                -1
+              ],
+              "local_kk": "9/32",
+              "global_kk": "43/96"
+            },
+            {
+              "h": 23,
+              "phase": "Q",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                6,
+                2
+              ],
+              "local_kk": "1/6",
+              "global_kk": "43/96"
+            },
+            {
+              "h": 24,
+              "phase": "I",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                6,
+                2
+              ],
+              "local_kk": "1/6",
+              "global_kk": "43/96"
+            }
+          ]
+        },
+        "2_A_add_a2": {
+          "first": {
+            "hit": 1,
+            "end": 2,
+            "following_I": {
+              "shell": [
+                {
+                  "cost": -1,
+                  "parent_radiation_mask": 1,
+                  "child_mask": 3
+                }
+              ],
+              "parent": {
+                "name": [
+                  "v",
+                  [
+                    "atom",
+                    3
+                  ],
+                  [
+                    "atom",
+                    4
+                  ]
+                ],
+                "word": 7,
+                "right": 1,
+                "left": 0,
+                "carrier": [
+                  4,
+                  1
+                ],
+                "plus_kk": "9/64"
+              },
+              "post": [
+                {
+                  "name": [
+                    "atom",
+                    3
+                  ],
+                  "word": 13,
+                  "right": 1,
+                  "left": 1,
+                  "carrier": null,
+                  "plus_kk": "1/4"
+                },
+                {
+                  "name": [
+                    "atom",
+                    4
+                  ],
+                  "word": 2,
+                  "right": 0,
+                  "left": 0,
+                  "carrier": [
+                    3,
+                    2
+                  ],
+                  "plus_kk": "1/48"
+                }
+              ],
+              "action": "split"
+            }
+          },
+          "carrier_kk_at_hit": "9/64",
+          "trace": [
+            {
+              "h": 0,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 1,
+              "phase": "Q",
+              "overlap": true,
+              "word": 7,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 2,
+              "phase": "I",
+              "overlap": false,
+              "word": 13,
+              "reader_carrier": null,
+              "local_kk": "1/4",
+              "global_kk": "11/24"
+            },
+            {
+              "h": 3,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "11/24"
+            },
+            {
+              "h": 4,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "29/64"
+            },
+            {
+              "h": 5,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "29/64"
+            },
+            {
+              "h": 6,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "29/64"
+            },
+            {
+              "h": 7,
+              "phase": "Q",
+              "overlap": false,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "29/64"
+            },
+            {
+              "h": 8,
+              "phase": "I",
+              "overlap": false,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "29/64"
+            },
+            {
+              "h": 9,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "29/64"
+            },
+            {
+              "h": 10,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "29/64"
+            },
+            {
+              "h": 11,
+              "phase": "Q",
+              "overlap": true,
+              "word": 7,
+              "reader_carrier": [
+                4,
+                3
+              ],
+              "local_kk": "1/64",
+              "global_kk": "29/64"
+            },
+            {
+              "h": 12,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/20"
+            },
+            {
+              "h": 13,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/20"
+            },
+            {
+              "h": 14,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "87/160"
+            },
+            {
+              "h": 15,
+              "phase": "Q",
+              "overlap": false,
+              "word": 9,
+              "reader_carrier": null,
+              "local_kk": "1/4",
+              "global_kk": "87/160"
+            },
+            {
+              "h": 16,
+              "phase": "I",
+              "overlap": false,
+              "word": 9,
+              "reader_carrier": null,
+              "local_kk": "1/4",
+              "global_kk": "13/24"
+            },
+            {
+              "h": 17,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "13/24"
+            },
+            {
+              "h": 18,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "13/24"
+            },
+            {
+              "h": 19,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "13/24"
+            },
+            {
+              "h": 20,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "13/24"
+            },
+            {
+              "h": 21,
+              "phase": "Q",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                2,
+                -1
+              ],
+              "local_kk": "9/32",
+              "global_kk": "13/24"
+            },
+            {
+              "h": 22,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                2,
+                -1
+              ],
+              "local_kk": "9/32",
+              "global_kk": "13/24"
+            },
+            {
+              "h": 23,
+              "phase": "Q",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                6,
+                5
+              ],
+              "local_kk": "1/96",
+              "global_kk": "13/24"
+            },
+            {
+              "h": 24,
+              "phase": "I",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                6,
+                5
+              ],
+              "local_kk": "1/96",
+              "global_kk": "13/24"
+            }
+          ]
+        },
+        "2_B_native": {
+          "first": {
+            "hit": 1,
+            "end": 2,
+            "following_I": {
+              "shell": [
+                {
+                  "cost": -1,
+                  "parent_radiation_mask": 0,
+                  "child_mask": 1
+                }
+              ],
+              "parent": {
+                "name": [
+                  "v",
+                  [
+                    "atom",
+                    3
+                  ],
+                  [
+                    "atom",
+                    4
+                  ]
+                ],
+                "word": 3,
+                "right": 0,
+                "left": 0,
+                "carrier": [
+                  4,
+                  1
+                ],
+                "plus_kk": "9/64"
+              },
+              "post": [
+                {
+                  "name": [
+                    "atom",
+                    3
+                  ],
+                  "word": 5,
+                  "right": 1,
+                  "left": 0,
+                  "carrier": null,
+                  "plus_kk": "0"
+                },
+                {
+                  "name": [
+                    "atom",
+                    4
+                  ],
+                  "word": 2,
+                  "right": 0,
+                  "left": 0,
+                  "carrier": [
+                    3,
+                    0
+                  ],
+                  "plus_kk": "3/16"
+                }
+              ],
+              "action": "split"
+            }
+          },
+          "carrier_kk_at_hit": "9/64",
+          "trace": [
+            {
+              "h": 0,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 1,
+              "phase": "Q",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 2,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 3,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 4,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 5,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 6,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 7,
+              "phase": "Q",
+              "overlap": false,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 8,
+              "phase": "I",
+              "overlap": false,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 9,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 10,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 11,
+              "phase": "Q",
+              "overlap": true,
+              "word": 7,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 12,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/10"
+            },
+            {
+              "h": 13,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/10"
+            },
+            {
+              "h": 14,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "63/160"
+            },
+            {
+              "h": 15,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "63/160"
+            },
+            {
+              "h": 16,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 17,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 18,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 19,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 20,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 21,
+              "phase": "Q",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                2,
+                -1
+              ],
+              "local_kk": "9/32",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 22,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                2,
+                -1
+              ],
+              "local_kk": "9/32",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 23,
+              "phase": "Q",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                6,
+                3
+              ],
+              "local_kk": "3/32",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 24,
+              "phase": "I",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                6,
+                3
+              ],
+              "local_kk": "3/32",
+              "global_kk": "3/8"
+            }
+          ]
+        },
+        "2_B_cancel_j": {
+          "first": {
+            "hit": 1,
+            "end": 2,
+            "following_I": {
+              "shell": [
+                {
+                  "cost": -1,
+                  "parent_radiation_mask": 0,
+                  "child_mask": 1
+                }
+              ],
+              "parent": {
+                "name": [
+                  "v",
+                  [
+                    "atom",
+                    3
+                  ],
+                  [
+                    "atom",
+                    4
+                  ]
+                ],
+                "word": 3,
+                "right": 0,
+                "left": 0,
+                "carrier": [
+                  4,
+                  0
+                ],
+                "plus_kk": "1/4"
+              },
+              "post": [
+                {
+                  "name": [
+                    "atom",
+                    3
+                  ],
+                  "word": 5,
+                  "right": 1,
+                  "left": 0,
+                  "carrier": null,
+                  "plus_kk": "0"
+                },
+                {
+                  "name": [
+                    "atom",
+                    4
+                  ],
+                  "word": 2,
+                  "right": 0,
+                  "left": 0,
+                  "carrier": [
+                    3,
+                    -1
+                  ],
+                  "plus_kk": "1/3"
+                }
+              ],
+              "action": "split"
+            }
+          },
+          "carrier_kk_at_hit": "1/4",
+          "trace": [
+            {
+              "h": 0,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 1,
+              "phase": "Q",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                0
+              ],
+              "local_kk": "1/4",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 2,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 3,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 4,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "7/16"
+            },
+            {
+              "h": 5,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "7/16"
+            },
+            {
+              "h": 6,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "7/16"
+            },
+            {
+              "h": 7,
+              "phase": "Q",
+              "overlap": false,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "7/16"
+            },
+            {
+              "h": 8,
+              "phase": "I",
+              "overlap": false,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "7/16"
+            },
+            {
+              "h": 9,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "7/16"
+            },
+            {
+              "h": 10,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "7/16"
+            },
+            {
+              "h": 11,
+              "phase": "Q",
+              "overlap": true,
+              "word": 7,
+              "reader_carrier": [
+                4,
+                0
+              ],
+              "local_kk": "1/4",
+              "global_kk": "7/16"
+            },
+            {
+              "h": 12,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "31/80"
+            },
+            {
+              "h": 13,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "31/80"
+            },
+            {
+              "h": 14,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "77/160"
+            },
+            {
+              "h": 15,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "77/160"
+            },
+            {
+              "h": 16,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "43/96"
+            },
+            {
+              "h": 17,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "43/96"
+            },
+            {
+              "h": 18,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "43/96"
+            },
+            {
+              "h": 19,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "43/96"
+            },
+            {
+              "h": 20,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "43/96"
+            },
+            {
+              "h": 21,
+              "phase": "Q",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                2,
+                -1
+              ],
+              "local_kk": "9/32",
+              "global_kk": "43/96"
+            },
+            {
+              "h": 22,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                2,
+                -1
+              ],
+              "local_kk": "9/32",
+              "global_kk": "43/96"
+            },
+            {
+              "h": 23,
+              "phase": "Q",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                6,
+                2
+              ],
+              "local_kk": "1/6",
+              "global_kk": "43/96"
+            },
+            {
+              "h": 24,
+              "phase": "I",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                6,
+                2
+              ],
+              "local_kk": "1/6",
+              "global_kk": "43/96"
+            }
+          ]
+        },
+        "2_B_add_a2": {
+          "first": {
+            "hit": 1,
+            "end": 2,
+            "following_I": {
+              "shell": [
+                {
+                  "cost": -1,
+                  "parent_radiation_mask": 1,
+                  "child_mask": 5
+                }
+              ],
+              "parent": {
+                "name": [
+                  "v",
+                  [
+                    "atom",
+                    3
+                  ],
+                  [
+                    "atom",
+                    4
+                  ]
+                ],
+                "word": 7,
+                "right": 1,
+                "left": 0,
+                "carrier": [
+                  4,
+                  1
+                ],
+                "plus_kk": "9/64"
+              },
+              "post": [
+                {
+                  "name": [
+                    "atom",
+                    3
+                  ],
+                  "word": 5,
+                  "right": 1,
+                  "left": 0,
+                  "carrier": null,
+                  "plus_kk": "0"
+                },
+                {
+                  "name": [
+                    "atom",
+                    4
+                  ],
+                  "word": 6,
+                  "right": 1,
+                  "left": 0,
+                  "carrier": [
+                    3,
+                    0
+                  ],
+                  "plus_kk": "3/16"
+                }
+              ],
+              "action": "split"
+            }
+          },
+          "carrier_kk_at_hit": "9/64",
+          "trace": [
+            {
+              "h": 0,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 1,
+              "phase": "Q",
+              "overlap": true,
+              "word": 7,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 2,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 3,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 4,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 5,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 6,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 7,
+              "phase": "Q",
+              "overlap": false,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 8,
+              "phase": "I",
+              "overlap": false,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 9,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 10,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 11,
+              "phase": "Q",
+              "overlap": true,
+              "word": 7,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 12,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/10"
+            },
+            {
+              "h": 13,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/10"
+            },
+            {
+              "h": 14,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "63/160"
+            },
+            {
+              "h": 15,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "63/160"
+            },
+            {
+              "h": 16,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 17,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 18,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 19,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 20,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 21,
+              "phase": "Q",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                2,
+                -1
+              ],
+              "local_kk": "9/32",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 22,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                2,
+                -1
+              ],
+              "local_kk": "9/32",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 23,
+              "phase": "Q",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                6,
+                3
+              ],
+              "local_kk": "3/32",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 24,
+              "phase": "I",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                6,
+                3
+              ],
+              "local_kk": "3/32",
+              "global_kk": "3/8"
+            }
+          ]
+        },
+        "3_A_native": {
+          "first": {
+            "hit": 3,
+            "end": 5,
+            "following_I": {
+              "shell": [
+                {
+                  "cost": 1,
+                  "parent_radiation_mask": 0,
+                  "child_mask": null
+                }
+              ],
+              "parent": {
+                "name": [
+                  "v",
+                  [
+                    "r",
+                    [
+                      "l",
+                      [
+                        "atom",
+                        3
+                      ]
+                    ]
+                  ],
+                  [
+                    "r",
+                    [
+                      "atom",
+                      3
+                    ]
+                  ]
+                ],
+                "word": 3,
+                "right": 0,
+                "left": 0,
+                "carrier": [
+                  3,
+                  0
+                ],
+                "plus_kk": "3/16"
+              },
+              "post": [
+                {
+                  "name": [
+                    "v",
+                    [
+                      "r",
+                      [
+                        "l",
+                        [
+                          "atom",
+                          3
+                        ]
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "atom",
+                        3
+                      ]
+                    ]
+                  ],
+                  "word": 3,
+                  "right": 0,
+                  "left": 0,
+                  "carrier": [
+                    3,
+                    0
+                  ],
+                  "plus_kk": "3/16"
+                }
+              ],
+              "action": "same site"
+            }
+          },
+          "carrier_kk_at_hit": "3/16",
+          "trace": [
+            {
+              "h": 0,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 1,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 2,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 3,
+              "phase": "Q",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 4,
+              "phase": "I",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 5,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 6,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 7,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 8,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 9,
+              "phase": "Q",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 10,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 11,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 12,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 13,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 14,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 15,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 16,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 17,
+              "phase": "Q",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 18,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 19,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 20,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 21,
+              "phase": "Q",
+              "overlap": false,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 22,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 23,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 24,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            }
+          ]
+        },
+        "3_A_cancel_j": {
+          "first": {
+            "hit": 3,
+            "end": 5,
+            "following_I": {
+              "shell": [
+                {
+                  "cost": 1,
+                  "parent_radiation_mask": 0,
+                  "child_mask": null
+                }
+              ],
+              "parent": {
+                "name": [
+                  "v",
+                  [
+                    "r",
+                    [
+                      "l",
+                      [
+                        "atom",
+                        3
+                      ]
+                    ]
+                  ],
+                  [
+                    "r",
+                    [
+                      "atom",
+                      3
+                    ]
+                  ]
+                ],
+                "word": 3,
+                "right": 0,
+                "left": 0,
+                "carrier": [
+                  3,
+                  -1
+                ],
+                "plus_kk": "1/3"
+              },
+              "post": [
+                {
+                  "name": [
+                    "v",
+                    [
+                      "r",
+                      [
+                        "l",
+                        [
+                          "atom",
+                          3
+                        ]
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "atom",
+                        3
+                      ]
+                    ]
+                  ],
+                  "word": 3,
+                  "right": 0,
+                  "left": 0,
+                  "carrier": [
+                    3,
+                    -1
+                  ],
+                  "plus_kk": "1/3"
+                }
+              ],
+              "action": "same site"
+            }
+          },
+          "carrier_kk_at_hit": "1/3",
+          "trace": [
+            {
+              "h": 0,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 1,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 2,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 3,
+              "phase": "Q",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                3,
+                -1
+              ],
+              "local_kk": "1/3",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 4,
+              "phase": "I",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                3,
+                -1
+              ],
+              "local_kk": "1/3",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 5,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 6,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 7,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 8,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 9,
+              "phase": "Q",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 10,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 11,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 12,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 13,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 14,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 15,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 16,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 17,
+              "phase": "Q",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                0
+              ],
+              "local_kk": "1/4",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 18,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 19,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 20,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 21,
+              "phase": "Q",
+              "overlap": false,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 22,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 23,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 24,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            }
+          ]
+        },
+        "3_A_add_a2": {
+          "first": {
+            "hit": 3,
+            "end": 4,
+            "following_I": {
+              "shell": [
+                {
+                  "cost": 1,
+                  "parent_radiation_mask": 1,
+                  "child_mask": 0
+                }
+              ],
+              "parent": {
+                "name": [
+                  "v",
+                  [
+                    "r",
+                    [
+                      "l",
+                      [
+                        "atom",
+                        3
+                      ]
+                    ]
+                  ],
+                  [
+                    "r",
+                    [
+                      "atom",
+                      3
+                    ]
+                  ]
+                ],
+                "word": 7,
+                "right": 1,
+                "left": 0,
+                "carrier": [
+                  3,
+                  0
+                ],
+                "plus_kk": "3/16"
+              },
+              "post": [
+                {
+                  "name": [
+                    "r",
+                    [
+                      "l",
+                      [
+                        "atom",
+                        3
+                      ]
+                    ]
+                  ],
+                  "word": 1,
+                  "right": 0,
+                  "left": 0,
+                  "carrier": null,
+                  "plus_kk": "0"
+                },
+                {
+                  "name": [
+                    "r",
+                    [
+                      "atom",
+                      3
+                    ]
+                  ],
+                  "word": 2,
+                  "right": 0,
+                  "left": 0,
+                  "carrier": [
+                    4,
+                    1
+                  ],
+                  "plus_kk": "9/64"
+                }
+              ],
+              "action": "split"
+            }
+          },
+          "carrier_kk_at_hit": "3/16",
+          "trace": [
+            {
+              "h": 0,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 1,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 2,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 3,
+              "phase": "Q",
+              "overlap": true,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 4,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 5,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 6,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "81/320"
+            },
+            {
+              "h": 7,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "81/320"
+            },
+            {
+              "h": 8,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "81/320"
+            },
+            {
+              "h": 9,
+              "phase": "Q",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "81/320"
+            },
+            {
+              "h": 10,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "81/320"
+            },
+            {
+              "h": 11,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "81/320"
+            },
+            {
+              "h": 12,
+              "phase": "I",
+              "overlap": false,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "3/10"
+            },
+            {
+              "h": 13,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/10"
+            },
+            {
+              "h": 14,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 15,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 16,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "27/64"
+            },
+            {
+              "h": 17,
+              "phase": "Q",
+              "overlap": true,
+              "word": 7,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "27/64"
+            },
+            {
+              "h": 18,
+              "phase": "I",
+              "overlap": true,
+              "word": 7,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "27/64"
+            },
+            {
+              "h": 19,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "27/64"
+            },
+            {
+              "h": 20,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "63/160"
+            },
+            {
+              "h": 21,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "63/160"
+            },
+            {
+              "h": 22,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/10"
+            },
+            {
+              "h": 23,
+              "phase": "Q",
+              "overlap": false,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "3/10"
+            },
+            {
+              "h": 24,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "81/320"
+            }
+          ]
+        },
+        "3_B_native": {
+          "first": {
+            "hit": 3,
+            "end": 5,
+            "following_I": {
+              "shell": [
+                {
+                  "cost": 1,
+                  "parent_radiation_mask": 0,
+                  "child_mask": null
+                }
+              ],
+              "parent": {
+                "name": [
+                  "v",
+                  [
+                    "r",
+                    [
+                      "l",
+                      [
+                        "atom",
+                        3
+                      ]
+                    ]
+                  ],
+                  [
+                    "r",
+                    [
+                      "atom",
+                      3
+                    ]
+                  ]
+                ],
+                "word": 3,
+                "right": 0,
+                "left": 0,
+                "carrier": [
+                  3,
+                  0
+                ],
+                "plus_kk": "3/16"
+              },
+              "post": [
+                {
+                  "name": [
+                    "v",
+                    [
+                      "r",
+                      [
+                        "l",
+                        [
+                          "atom",
+                          3
+                        ]
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "atom",
+                        3
+                      ]
+                    ]
+                  ],
+                  "word": 3,
+                  "right": 0,
+                  "left": 0,
+                  "carrier": [
+                    3,
+                    0
+                  ],
+                  "plus_kk": "3/16"
+                }
+              ],
+              "action": "same site"
+            }
+          },
+          "carrier_kk_at_hit": "3/16",
+          "trace": [
+            {
+              "h": 0,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 1,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 2,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 3,
+              "phase": "Q",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 4,
+              "phase": "I",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 5,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 6,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 7,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 8,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 9,
+              "phase": "Q",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 10,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 11,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 12,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 13,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 14,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 15,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 16,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 17,
+              "phase": "Q",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 18,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 19,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 20,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 21,
+              "phase": "Q",
+              "overlap": false,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 22,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 23,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 24,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            }
+          ]
+        },
+        "3_B_cancel_j": {
+          "first": {
+            "hit": 3,
+            "end": 5,
+            "following_I": {
+              "shell": [
+                {
+                  "cost": 1,
+                  "parent_radiation_mask": 0,
+                  "child_mask": null
+                }
+              ],
+              "parent": {
+                "name": [
+                  "v",
+                  [
+                    "r",
+                    [
+                      "l",
+                      [
+                        "atom",
+                        3
+                      ]
+                    ]
+                  ],
+                  [
+                    "r",
+                    [
+                      "atom",
+                      3
+                    ]
+                  ]
+                ],
+                "word": 3,
+                "right": 0,
+                "left": 0,
+                "carrier": [
+                  3,
+                  -1
+                ],
+                "plus_kk": "1/3"
+              },
+              "post": [
+                {
+                  "name": [
+                    "v",
+                    [
+                      "r",
+                      [
+                        "l",
+                        [
+                          "atom",
+                          3
+                        ]
+                      ]
+                    ],
+                    [
+                      "r",
+                      [
+                        "atom",
+                        3
+                      ]
+                    ]
+                  ],
+                  "word": 3,
+                  "right": 0,
+                  "left": 0,
+                  "carrier": [
+                    3,
+                    -1
+                  ],
+                  "plus_kk": "1/3"
+                }
+              ],
+              "action": "same site"
+            }
+          },
+          "carrier_kk_at_hit": "1/3",
+          "trace": [
+            {
+              "h": 0,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 1,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 2,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 3,
+              "phase": "Q",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                3,
+                -1
+              ],
+              "local_kk": "1/3",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 4,
+              "phase": "I",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                3,
+                -1
+              ],
+              "local_kk": "1/3",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 5,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 6,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 7,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 8,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 9,
+              "phase": "Q",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 10,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 11,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 12,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 13,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 14,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 15,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 16,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 17,
+              "phase": "Q",
+              "overlap": true,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                0
+              ],
+              "local_kk": "1/4",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 18,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 19,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 20,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 21,
+              "phase": "Q",
+              "overlap": false,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "25/48"
+            },
+            {
+              "h": 22,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 23,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            },
+            {
+              "h": 24,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "25/64"
+            }
+          ]
+        },
+        "3_B_add_a2": {
+          "first": {
+            "hit": 3,
+            "end": 4,
+            "following_I": {
+              "shell": [
+                {
+                  "cost": 1,
+                  "parent_radiation_mask": 1,
+                  "child_mask": 0
+                }
+              ],
+              "parent": {
+                "name": [
+                  "v",
+                  [
+                    "r",
+                    [
+                      "l",
+                      [
+                        "atom",
+                        3
+                      ]
+                    ]
+                  ],
+                  [
+                    "r",
+                    [
+                      "atom",
+                      3
+                    ]
+                  ]
+                ],
+                "word": 7,
+                "right": 1,
+                "left": 0,
+                "carrier": [
+                  3,
+                  0
+                ],
+                "plus_kk": "3/16"
+              },
+              "post": [
+                {
+                  "name": [
+                    "r",
+                    [
+                      "l",
+                      [
+                        "atom",
+                        3
+                      ]
+                    ]
+                  ],
+                  "word": 1,
+                  "right": 0,
+                  "left": 0,
+                  "carrier": null,
+                  "plus_kk": "0"
+                },
+                {
+                  "name": [
+                    "r",
+                    [
+                      "atom",
+                      3
+                    ]
+                  ],
+                  "word": 2,
+                  "right": 0,
+                  "left": 0,
+                  "carrier": [
+                    4,
+                    1
+                  ],
+                  "plus_kk": "9/64"
+                }
+              ],
+              "action": "split"
+            }
+          },
+          "carrier_kk_at_hit": "3/16",
+          "trace": [
+            {
+              "h": 0,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 1,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "9/32"
+            },
+            {
+              "h": 2,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 3,
+              "phase": "Q",
+              "overlap": true,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "3/8"
+            },
+            {
+              "h": 4,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 5,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 6,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "81/320"
+            },
+            {
+              "h": 7,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "81/320"
+            },
+            {
+              "h": 8,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "81/320"
+            },
+            {
+              "h": 9,
+              "phase": "Q",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "81/320"
+            },
+            {
+              "h": 10,
+              "phase": "I",
+              "overlap": false,
+              "word": 3,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "81/320"
+            },
+            {
+              "h": 11,
+              "phase": "Q",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "81/320"
+            },
+            {
+              "h": 12,
+              "phase": "I",
+              "overlap": false,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "3/10"
+            },
+            {
+              "h": 13,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/10"
+            },
+            {
+              "h": 14,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 15,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "21/64"
+            },
+            {
+              "h": 16,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "27/64"
+            },
+            {
+              "h": 17,
+              "phase": "Q",
+              "overlap": true,
+              "word": 7,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "27/64"
+            },
+            {
+              "h": 18,
+              "phase": "I",
+              "overlap": true,
+              "word": 7,
+              "reader_carrier": [
+                4,
+                1
+              ],
+              "local_kk": "9/64",
+              "global_kk": "27/64"
+            },
+            {
+              "h": 19,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "27/64"
+            },
+            {
+              "h": 20,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "63/160"
+            },
+            {
+              "h": 21,
+              "phase": "Q",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "63/160"
+            },
+            {
+              "h": 22,
+              "phase": "I",
+              "overlap": false,
+              "word": 5,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "3/10"
+            },
+            {
+              "h": 23,
+              "phase": "Q",
+              "overlap": false,
+              "word": 7,
+              "reader_carrier": [
+                3,
+                0
+              ],
+              "local_kk": "3/16",
+              "global_kk": "3/10"
+            },
+            {
+              "h": 24,
+              "phase": "I",
+              "overlap": false,
+              "word": 1,
+              "reader_carrier": null,
+              "local_kk": "0",
+              "global_kk": "81/320"
+            }
+          ]
+        }
+      },
+      "optical": {
+        "d2_iq1.0": [
+          {
+            "i_over_q": 1.0,
+            "coupling": 0,
+            "readout_origin": "conditional_model",
+            "first_pulse": {
+              "on": {
+                "u": 0.5039910224660803,
+                "area": 0.2500000000000001,
+                "slope": 0.9762812094883317
+              },
+              "off": {
+                "u": 1.0079820449321606,
+                "area": 0.9531250000000003,
+                "slope": 0.9062499999999999
+              }
+            },
+            "receiver": {
+              "1.1": {
+                "radii": [
+                  0.2,
+                  0.45,
+                  0.75,
+                  1.1
+                ],
+                "cut_u": [
+                  0.20025084753607397,
+                  0.4528974399812597,
+                  0.7638516387100515,
+                  1.1465201979610802
+                ],
+                "proper_stamps": [
+                  0.28319746446222266,
+                  0.6404937019855522,
+                  1.1321554599733608,
+                  1.737207578057535
+                ],
+                "D_over_C": 1.69341866647747,
+                "D_over_M": 1.230626763733732
+              },
+              "1.6": {
+                "radii": [
+                  0.2,
+                  0.45,
+                  0.75,
+                  1.6
+                ],
+                "cut_u": [
+                  0.20025084753607397,
+                  0.4528974399812597,
+                  0.7638516387100515,
+                  1.76759901701675
+                ],
+                "proper_stamps": [
+                  0.28319746446222266,
+                  0.6404937019855522,
+                  1.1321554599733608,
+                  2.7192194154092864
+                ],
+                "D_over_C": 4.4418714466096185,
+                "D_over_M": 3.2279589161687032
+              }
+            },
+            "max_two_solver_difference": 5.1736392947532295e-14
+          },
+          {
+            "i_over_q": 1.0,
+            "coupling": 1,
+            "readout_origin": "conditional_model",
+            "first_pulse": {
+              "on": {
+                "u": 0.5039910224660803,
+                "area": 0.2500000000000001,
+                "slope": 0.9762812094883317
+              },
+              "off": {
+                "u": 1.0079820449321606,
+                "area": 0.9416797665653381,
+                "slope": 0.8802279876159208
+              }
+            },
+            "receiver": {
+              "1.1": {
+                "radii": [
+                  0.2,
+                  0.45,
+                  0.75,
+                  1.1
+                ],
+                "cut_u": [
+                  0.20025084753607397,
+                  0.4528974399812597,
+                  0.765333566835808,
+                  1.1576330782791058
+                ],
+                "proper_stamps": [
+                  0.28319746446222266,
+                  0.6404937019855522,
+                  1.1344985940763883,
+                  1.7547785846424433
+                ],
+                "D_over_C": 1.736038405737631,
+                "D_over_M": 1.2556150768887524
+              },
+              "1.6": {
+                "radii": [
+                  0.2,
+                  0.45,
+                  0.75,
+                  1.6
+                ],
+                "cut_u": [
+                  0.20025084753607397,
+                  0.4528974399812597,
+                  0.765333566835808,
+                  1.8036948439958513
+                ],
+                "proper_stamps": [
+                  0.28319746446222266,
+                  0.6404937019855522,
+                  1.1344985940763883,
+                  2.776291929049944
+                ],
+                "D_over_C": 4.595047925368527,
+                "D_over_M": 3.3234353773801657
+              }
+            },
+            "max_two_solver_difference": 1.509903313490213e-13
+          }
+        ],
+        "d2_iq0.125": [
+          {
+            "i_over_q": 0.125,
+            "coupling": 0,
+            "readout_origin": "conditional_model",
+            "first_pulse": {
+              "on": {
+                "u": 0.5039910224660803,
+                "area": 0.2500000000000001,
+                "slope": 0.9762812094883317
+              },
+              "off": {
+                "u": 0.5669899002743404,
+                "area": 0.3150699982765906,
+                "slope": 0.9700125645181814
+              }
+            },
+            "receiver": {
+              "1.1": {
+                "radii": [
+                  0.2,
+                  0.45,
+                  0.75,
+                  1.1
+                ],
+                "cut_u": [
+                  0.20025084753607397,
+                  0.4528974399812597,
+                  0.7638516387100515,
+                  1.1465201979610806
+                ],
+                "proper_stamps": [
+                  0.28319746446222266,
+                  0.6404937019855522,
+                  1.1321554599733608,
+                  1.7372075780575353
+                ],
+                "D_over_C": 1.6934186664774713,
+                "D_over_M": 1.230626763733733
+              },
+              "1.6": {
+                "radii": [
+                  0.2,
+                  0.45,
+                  0.75,
+                  1.6
+                ],
+                "cut_u": [
+                  0.20025084753607397,
+                  0.4528974399812597,
+                  0.7638516387100515,
+                  1.7675990170167506
+                ],
+                "proper_stamps": [
+                  0.28319746446222266,
+                  0.6404937019855522,
+                  1.1321554599733608,
+                  2.7192194154092872
+                ],
+                "D_over_C": 4.44187144660962,
+                "D_over_M": 3.227958916168705
+              }
+            },
+            "max_two_solver_difference": 2.3092638912203256e-14
+          },
+          {
+            "i_over_q": 0.125,
+            "coupling": 1,
+            "readout_origin": "conditional_model",
+            "first_pulse": {
+              "on": {
+                "u": 0.5039910224660803,
+                "area": 0.2500000000000001,
+                "slope": 0.9762812094883317
+              },
+              "off": {
+                "u": 0.5669899002743404,
+                "area": 0.3149884841910735,
+                "slope": 0.9676622119414857
+              }
+            },
+            "receiver": {
+              "1.1": {
+                "radii": [
+                  0.2,
+                  0.45,
+                  0.75,
+                  1.1
+                ],
+                "cut_u": [
+                  0.20025084753607397,
+                  0.4528974399812597,
+                  0.7644181808032059,
+                  1.1481375863128214
+                ],
+                "proper_stamps": [
+                  0.28319746446222266,
+                  0.6404937019855522,
+                  1.1330512416757244,
+                  1.7397648935837986
+                ],
+                "D_over_C": 1.698068964044042,
+                "D_over_M": 1.2317619831577615
+              },
+              "1.6": {
+                "radii": [
+                  0.2,
+                  0.45,
+                  0.75,
+                  1.6
+                ],
+                "cut_u": [
+                  0.20025084753607397,
+                  0.4528974399812597,
+                  0.7644181808032059,
+                  1.7714395589992646
+                ],
+                "proper_stamps": [
+                  0.28319746446222266,
+                  0.6404937019855522,
+                  1.1330512416757244,
+                  2.7252918454664092
+                ],
+                "D_over_C": 4.45635983974424,
+                "D_over_M": 3.2325981748086403
+              }
+            },
+            "max_two_solver_difference": 2.708944180085382e-14
+          }
+        ],
+        "d3_iq1.0": [
+          {
+            "i_over_q": 1.0,
+            "coupling": 0,
+            "readout_origin": "conditional_model",
+            "first_pulse": {
+              "on": {
+                "u": 1.511973067398241,
+                "area": 1.9775390625000007,
+                "slope": 0.7932284827092694
+              },
+              "off": {
+                "u": 2.5199551123304014,
+                "area": 4.197696685791017,
+                "slope": 0.4614454154222192
+              }
+            },
+            "receiver": {
+              "1.1": {
+                "radii": [
+                  0.2,
+                  0.45,
+                  0.75,
+                  1.1
+                ],
+                "cut_u": [
+                  0.20025084753607397,
+                  0.4528974399812597,
+                  0.7638516387100515,
+                  1.1465201979610802
+                ],
+                "proper_stamps": [
+                  0.28319746446222266,
+                  0.6404937019855522,
+                  1.1321554599733608,
+                  1.737207578057535
+                ],
+                "D_over_C": 1.69341866647747,
+                "D_over_M": 1.230626763733732
+              },
+              "1.6": {
+                "radii": [
+                  0.2,
+                  0.45,
+                  0.75,
+                  1.6
+                ],
+                "cut_u": [
+                  0.20025084753607397,
+                  0.4528974399812597,
+                  0.7638516387100515,
+                  1.76759901701675
+                ],
+                "proper_stamps": [
+                  0.28319746446222266,
+                  0.6404937019855522,
+                  1.1321554599733608,
+                  2.7192194154092864
+                ],
+                "D_over_C": 4.4418714466096185,
+                "D_over_M": 3.2279589161687032
+              }
+            },
+            "max_two_solver_difference": 5.240252676230739e-14
+          },
+          {
+            "i_over_q": 1.0,
+            "coupling": 1,
+            "readout_origin": "conditional_model",
+            "first_pulse": {
+              "on": {
+                "u": 1.511973067398241,
+                "area": 1.9775390625000007,
+                "slope": 0.7932284827092694
+              },
+              "off": {
+                "u": 2.5199551123304014,
+                "area": 3.8891239250002565,
+                "slope": 0.3026188744990187
+              }
+            },
+            "receiver": {
+              "1.1": {
+                "radii": [
+                  0.2,
+                  0.45,
+                  0.75,
+                  1.1
+                ],
+                "cut_u": [
+                  0.20025084753607397,
+                  0.4528974399812597,
+                  0.7638516387100515,
+                  1.1465201979610802
+                ],
+                "proper_stamps": [
+                  0.28319746446222266,
+                  0.6404937019855522,
+                  1.1321554599733608,
+                  1.737207578057535
+                ],
+                "D_over_C": 1.69341866647747,
+                "D_over_M": 1.230626763733732
+              },
+              "1.6": {
+                "radii": [
+                  0.2,
+                  0.45,
+                  0.75,
+                  1.6
+                ],
+                "cut_u": [
+                  0.20025084753607397,
+                  0.4528974399812597,
+                  0.7638516387100515,
+                  1.774185607667131
+                ],
+                "proper_stamps": [
+                  0.28319746446222266,
+                  0.6404937019855522,
+                  1.1321554599733608,
+                  2.7296337296444735
+                ],
+                "D_over_C": 4.471019008608525,
+                "D_over_M": 3.2491407837148167
+              }
+            },
+            "max_two_solver_difference": 1.1723955140041653e-13
+          }
+        ],
+        "d3_iq0.125": [
+          {
+            "i_over_q": 0.125,
+            "coupling": 0,
+            "readout_origin": "conditional_model",
+            "first_pulse": {
+              "on": {
+                "u": 1.0709809227404206,
+                "area": 1.067096497663457,
+                "slope": 0.8943821368341955
+              },
+              "off": {
+                "u": 1.637970823014761,
+                "area": 2.262175423120259,
+                "slope": 0.7588426109312466
+              }
+            },
+            "receiver": {
+              "1.1": {
+                "radii": [
+                  0.2,
+                  0.45,
+                  0.75,
+                  1.1
+                ],
+                "cut_u": [
+                  0.20025084753607397,
+                  0.4528974399812597,
+                  0.7638516387100515,
+                  1.1465201979610806
+                ],
+                "proper_stamps": [
+                  0.28319746446222266,
+                  0.6404937019855522,
+                  1.1321554599733608,
+                  1.7372075780575353
+                ],
+                "D_over_C": 1.6934186664774713,
+                "D_over_M": 1.230626763733733
+              },
+              "1.6": {
+                "radii": [
+                  0.2,
+                  0.45,
+                  0.75,
+                  1.6
+                ],
+                "cut_u": [
+                  0.20025084753607397,
+                  0.4528974399812597,
+                  0.7638516387100515,
+                  1.7675990170167506
+                ],
+                "proper_stamps": [
+                  0.28319746446222266,
+                  0.6404937019855522,
+                  1.1321554599733608,
+                  2.7192194154092872
+                ],
+                "D_over_C": 4.44187144660962,
+                "D_over_M": 3.227958916168705
+              }
+            },
+            "max_two_solver_difference": 3.597122599785507e-14
+          },
+          {
+            "i_over_q": 0.125,
+            "coupling": 1,
+            "readout_origin": "conditional_model",
+            "first_pulse": {
+              "on": {
+                "u": 1.0709809227404206,
+                "area": 1.067096497663457,
+                "slope": 0.8943821368341955
+              },
+              "off": {
+                "u": 1.637970823014761,
+                "area": 2.2086508559360842,
+                "slope": 0.6919951180636504
+              }
+            },
+            "receiver": {
+              "1.1": {
+                "radii": [
+                  0.2,
+                  0.45,
+                  0.75,
+                  1.1
+                ],
+                "cut_u": [
+                  0.20025084753607397,
+                  0.4528974399812597,
+                  0.7638516387100515,
+                  1.1468440189964204
+                ],
+                "proper_stamps": [
+                  0.28319746446222266,
+                  0.6404937019855522,
+                  1.1321554599733608,
+                  1.7377195840705093
+                ],
+                "D_over_C": 1.6948516678897532,
+                "D_over_M": 1.2316681422925808
+              },
+              "1.6": {
+                "radii": [
+                  0.2,
+                  0.45,
+                  0.75,
+                  1.6
+                ],
+                "cut_u": [
+                  0.20025084753607397,
+                  0.4528974399812597,
+                  0.7638516387100515,
+                  1.8084978583134497
+                ],
+                "proper_stamps": [
+                  0.28319746446222266,
+                  0.6404937019855522,
+                  1.1321554599733608,
+                  2.783886161488949
+                ],
+                "D_over_C": 4.622860607111036,
+                "D_over_M": 3.359485814547621
+              }
+            },
+            "max_two_solver_difference": 3.552713678800501e-14
+          }
+        ],
+        "cancel_d2": {
+          "i_over_q": 0.125,
+          "coupling": 1,
+          "readout_origin": "conditional_model",
+          "first_pulse": {
+            "on": {
+              "u": 0.5039910224660803,
+              "area": 0.2500000000000001,
+              "slope": 0.9762812094883317
+            },
+            "off": {
+              "u": 0.5669899002743404,
+              "area": 0.3149250942172774,
+              "slope": 0.965834306730249
+            }
+          },
+          "receiver": {
+            "1.1": {
+              "radii": [
+                0.2,
+                0.45,
+                0.75,
+                1.1
+              ],
+              "cut_u": [
+                0.20025084753607397,
+                0.4528974399812597,
+                0.7648607707781507,
+                1.1494016826474973
+              ],
+              "proper_stamps": [
+                0.28319746446222266,
+                0.6404937019855522,
+                1.1337510378709155,
+                1.7417636053835217
+              ],
+              "D_over_C": 1.7017043664583964,
+              "D_over_M": 1.2326477951336805
+            },
+            "1.6": {
+              "radii": [
+                0.2,
+                0.45,
+                0.75,
+                1.6
+              ],
+              "cut_u": [
+                0.20025084753607397,
+                0.4528974399812597,
+                0.7648607707781507,
+                1.7744456942023341
+              ],
+              "proper_stamps": [
+                0.28319746446222266,
+                0.6404937019855522,
+                1.1337510378709155,
+                2.730044962564465
+              ],
+              "D_over_C": 4.467704266237396,
+              "D_over_M": 3.236229465960827
+            }
+          },
+          "max_two_solver_difference": 2.5757174171303632e-14
+        },
+        "cancel_d3": {
+          "i_over_q": 0.125,
+          "coupling": 1,
+          "readout_origin": "conditional_model",
+          "first_pulse": {
+            "on": {
+              "u": 1.0709809227404206,
+              "area": 1.067096497663457,
+              "slope": 0.8943821368341955
+            },
+            "off": {
+              "u": 1.637970823014761,
+              "area": 2.1676369794949424,
+              "slope": 0.6404253685685141
+            }
+          },
+          "receiver": {
+            "1.1": {
+              "radii": [
+                0.2,
+                0.45,
+                0.75,
+                1.1
+              ],
+              "cut_u": [
+                0.20025084753607397,
+                0.4528974399812597,
+                0.7638516387100515,
+                1.1470998065579936
+              ],
+              "proper_stamps": [
+                0.28319746446222266,
+                0.6404937019855522,
+                1.1321554599733608,
+                1.7381240197163652
+              ],
+              "D_over_C": 1.695983601572177,
+              "D_over_M": 1.2324907314797307
+            },
+            "1.6": {
+              "radii": [
+                0.2,
+                0.45,
+                0.75,
+                1.6
+              ],
+              "cut_u": [
+                0.20025084753607397,
+                0.4528974399812597,
+                0.7638516387100515,
+                1.8470898833145888
+              ],
+              "proper_stamps": [
+                0.28319746446222266,
+                0.6404937019855522,
+                1.1321554599733608,
+                2.84490551074983
+              ],
+              "D_over_C": 4.793641440639675,
+              "D_over_M": 3.4835942046542883
+            }
+          },
+          "max_two_solver_difference": 3.2862601528904634e-14
+        }
+      },
+      "last_cut_clock_threshold": {
+        "1.1": 0.2748821841131974,
+        "1.6": 1.5072033790754942
+      },
+      "measurements": {
+        "physical_area": null,
+        "physical_ticks": null
+      },
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "f9cb02d9dbbddd746abe269d750ef577dc452f65d1948b2368802d3ae9e7abbc"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Вычислить нативные выходы для пустого и занятого a₂ и длительность совместного владения. Получить условные приёмы для λ=0,1; расхождение квадратуры гармонических участков и DOP853 с независимым расчётом задержки ниже 1e-9.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Заданы оптический фон, контакт света с отмеченной парой, константа связи и длительности полушагов. Единичное активное вмешательство не является пассивной регистрацией. Физическая площадь, секундная ширина и четыре независимых тика отсутствуют."
+    ],
+    "next_test": "Независимо определить длительности I и Q и связать локальный вклад носителя с измеряемой фокусировкой на +x. Проверить отличие четырёх отсчётов при включении и выключении контакта на видимом окне."
+  }
+}
