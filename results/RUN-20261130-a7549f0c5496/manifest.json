@@ -1,0 +1,574 @@
+{
+  "run_id": "RUN-20261130-a7549f0c5496",
+  "experiment_id": "EXP-x27-hq-g0",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "7d54043effd49ef882202652e92c4a5582f3d7ca",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-x27-hq-g0/protocol.json",
+        "sha256": "d9a553a4c3a2d67dddf55926ec191b7b6446e06977fd7e780f1ec923d1959895"
+      },
+      {
+        "path": "experiments/EXP-x27-hq-g0/check.py",
+        "sha256": "5108e88b2d827214abe14c606cd892fca41d229d0d0b7d8c6e3c2e77631af424"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-x27-hq-g0/kernel.py",
+        "sha256": "c36160b9f47aa0d4cd90a054712533b7bc92ffc3498db4f34d5ea216ee5e0d50"
+      },
+      {
+        "path": "experiments/EXP-x27-hq-g0/quotient.py",
+        "sha256": "9c93818510ad94d8bff6ac252f8f356cd44762aa50fcb80c90069b6b01c0d4b6"
+      },
+      {
+        "path": "experiments/EXP-x27-hq-g0/reference_check.py",
+        "sha256": "08b612e29d038345cc40e1c3d34dc6067cb97a51aae10e917c573b02ef24f619"
+      },
+      {
+        "path": "experiments/EXP-x27-hq-g0/source_data.py",
+        "sha256": "7c80daa2e47b7c332df693379c5ebb94ccde25a56e4f9041161a9a83a8e9e545"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "d9a553a4c3a2d67dddf55926ec191b7b6446e06977fd7e780f1ec923d1959895",
+    "config_path": "experiments/EXP-x27-hq-g0/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-x27-hq-g0/PREREG.md",
+        "sha256": "df84f422284873b763818d98022840e9810723e11770ea53e929798ed878bb2f"
+      },
+      {
+        "path": "experiments/EXP-x27-hq-g0/FORECAST.json",
+        "sha256": "69f86530d2c534ffa802f6809cfd4c10b7ed69069e39d4425a23b1534c3c5e95"
+      },
+      {
+        "path": "experiments/EXP-x27-hq-g0/source_data.json",
+        "sha256": "84060b4ce29236a3bc48078713bf7e975ba78f1673692c3a596dfd9bc19e9035"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-x27-hq-g0/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T16:45:51.465549+00:00",
+    "finished_at_utc": "2026-11-30T16:45:53.490540+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "artifact": {
+        "bytes": 53556,
+        "path": "classes.jsonl.xz",
+        "sha256": "cb1dd9844d66b6f9c83a95a7d0564aaf875c738a2590447cc0aa5d2611b1d1cb"
+      },
+      "assertions": {
+        "archive_schedule_sets": true,
+        "g0_counterexample_replayed": true,
+        "native_schedule_outputs_and_reads_matched": true,
+        "reachable_graph_refined_twice": true
+      },
+      "contexts": {
+        "H-Q-R1": {
+          "by_module": {
+            "A": {
+              "classes": 0,
+              "states": 0,
+              "total_classes": 0,
+              "total_states": 0
+            },
+            "R1": {
+              "classes": 330,
+              "states": 3408,
+              "total_classes": 232,
+              "total_states": 2736
+            },
+            "R2": {
+              "classes": 0,
+              "states": 0,
+              "total_classes": 0,
+              "total_states": 0
+            }
+          },
+          "classes": 330,
+          "decision_only": {
+            "classes": 240,
+            "states": 2320,
+            "total_classes": 168,
+            "total_states": 1936
+          },
+          "distinguishing": {
+            "coordinate": "energy",
+            "difference": [
+              "successor",
+              [
+                "terminal",
+                [
+                  0,
+                  1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                "RESOURCE_EXHAUSTED",
+                3,
+                [
+                  0,
+                  2,
+                  1,
+                  0
+                ],
+                1,
+                []
+              ],
+              [
+                4,
+                []
+              ]
+            ],
+            "left": 2208,
+            "right": 2268,
+            "word": [
+              "3:continue"
+            ]
+          },
+          "stages": {
+            "1": {
+              "classes": 96,
+              "states": 768,
+              "total_classes": 48,
+              "total_states": 528
+            },
+            "2": {
+              "classes": 52,
+              "states": 448,
+              "total_classes": 28,
+              "total_states": 304
+            },
+            "3": {
+              "classes": 90,
+              "states": 1088,
+              "total_classes": 64,
+              "total_states": 800
+            },
+            "5": {
+              "classes": 72,
+              "states": 720,
+              "total_classes": 72,
+              "total_states": 720
+            },
+            "6": {
+              "classes": 20,
+              "states": 384,
+              "total_classes": 20,
+              "total_states": 384
+            }
+          },
+          "states": 3408,
+          "total_classes": 232,
+          "total_states": 2736
+        },
+        "H-Q-R2": {
+          "by_module": {
+            "A": {
+              "classes": 0,
+              "states": 0,
+              "total_classes": 0,
+              "total_states": 0
+            },
+            "R1": {
+              "classes": 0,
+              "states": 0,
+              "total_classes": 0,
+              "total_states": 0
+            },
+            "R2": {
+              "classes": 632,
+              "states": 3408,
+              "total_classes": 436,
+              "total_states": 2736
+            }
+          },
+          "classes": 632,
+          "decision_only": {
+            "classes": 452,
+            "states": 2320,
+            "total_classes": 308,
+            "total_states": 1936
+          },
+          "distinguishing": {
+            "coordinate": "instruction",
+            "difference": [
+              "edge_emission",
+              [
+                "read",
+                "M_prod",
+                0
+              ],
+              [
+                "read",
+                "M_prod",
+                1
+              ]
+            ],
+            "left": 2848,
+            "right": 2928,
+            "word": [
+              "3:continue"
+            ]
+          },
+          "stages": {
+            "1": {
+              "classes": 176,
+              "states": 768,
+              "total_classes": 80,
+              "total_states": 528
+            },
+            "2": {
+              "classes": 100,
+              "states": 448,
+              "total_classes": 52,
+              "total_states": 304
+            },
+            "3": {
+              "classes": 180,
+              "states": 1088,
+              "total_classes": 128,
+              "total_states": 800
+            },
+            "5": {
+              "classes": 144,
+              "states": 720,
+              "total_classes": 144,
+              "total_states": 720
+            },
+            "6": {
+              "classes": 32,
+              "states": 384,
+              "total_classes": 32,
+              "total_states": 384
+            }
+          },
+          "states": 3408,
+          "total_classes": 436,
+          "total_states": 2736
+        },
+        "H-Q-control": {
+          "by_module": {
+            "A": {
+              "classes": 91,
+              "states": 920,
+              "total_classes": 91,
+              "total_states": 920
+            },
+            "R1": {
+              "classes": 370,
+              "states": 3664,
+              "total_classes": 248,
+              "total_states": 2848
+            },
+            "R2": {
+              "classes": 704,
+              "states": 3664,
+              "total_classes": 460,
+              "total_states": 2848
+            }
+          },
+          "classes": 1137,
+          "decision_only": {
+            "classes": 735,
+            "states": 5400,
+            "total_classes": 519,
+            "total_states": 4632
+          },
+          "distinguishing": {
+            "coordinate": "memory",
+            "difference": [
+              "edge_emission",
+              [
+                "read",
+                "M_task",
+                0
+              ],
+              [
+                "read",
+                "M_task",
+                1
+              ]
+            ],
+            "left": 0,
+            "right": 2,
+            "word": [
+              "0:continue",
+              "1:continue"
+            ]
+          },
+          "stages": {
+            "0": {
+              "classes": 132,
+              "states": 672,
+              "total_classes": 60,
+              "total_states": 384
+            },
+            "1": {
+              "classes": 312,
+              "states": 2016,
+              "total_classes": 168,
+              "total_states": 1536
+            },
+            "2": {
+              "classes": 155,
+              "states": 1176,
+              "total_classes": 83,
+              "total_states": 888
+            },
+            "3": {
+              "classes": 270,
+              "states": 2176,
+              "total_classes": 192,
+              "total_states": 1600
+            },
+            "5": {
+              "classes": 216,
+              "states": 1440,
+              "total_classes": 216,
+              "total_states": 1440
+            },
+            "6": {
+              "classes": 52,
+              "states": 768,
+              "total_classes": 52,
+              "total_states": 768
+            }
+          },
+          "states": 8248,
+          "total_classes": 771,
+          "total_states": 6616
+        },
+        "H-Q-task": {
+          "by_module": {
+            "A": {
+              "classes": 63,
+              "states": 760,
+              "total_classes": 63,
+              "total_states": 760
+            },
+            "R1": {
+              "classes": 240,
+              "states": 2320,
+              "total_classes": 168,
+              "total_states": 1936
+            },
+            "R2": {
+              "classes": 452,
+              "states": 2320,
+              "total_classes": 308,
+              "total_states": 1936
+            }
+          },
+          "classes": 735,
+          "decision_only": {
+            "classes": 735,
+            "states": 5400,
+            "total_classes": 519,
+            "total_states": 4632
+          },
+          "distinguishing": {
+            "coordinate": "memory",
+            "difference": [
+              "edge_emission",
+              [
+                "read",
+                "M_task",
+                0
+              ],
+              [
+                "read",
+                "M_task",
+                1
+              ]
+            ],
+            "left": 168,
+            "right": 176,
+            "word": [
+              "1:continue"
+            ]
+          },
+          "stages": {
+            "1": {
+              "classes": 312,
+              "states": 2016,
+              "total_classes": 168,
+              "total_states": 1536
+            },
+            "2": {
+              "classes": 155,
+              "states": 1176,
+              "total_classes": 83,
+              "total_states": 888
+            },
+            "5": {
+              "classes": 216,
+              "states": 1440,
+              "total_classes": 216,
+              "total_states": 1440
+            },
+            "6": {
+              "classes": 52,
+              "states": 768,
+              "total_classes": 52,
+              "total_states": 768
+            }
+          },
+          "states": 5400,
+          "total_classes": 519,
+          "total_states": 4632
+        }
+      },
+      "counts": {
+        "edges": 16480,
+        "gap_edges": 288,
+        "leaves": 76,
+        "nonterminal_vertices": 8728,
+        "refinement_rounds": 7,
+        "roots": 168
+      },
+      "g0_grid": {
+        "R0/causal=0/r0": {
+          "baseline_defined": 32,
+          "removed_defined": 32,
+          "removed_gap": 0
+        },
+        "R_ext/causal=0/r0": {
+          "baseline_defined": 32,
+          "removed_defined": 0,
+          "removed_gap": 32
+        },
+        "R_int/causal=0/r0": {
+          "baseline_defined": 32,
+          "removed_defined": 8,
+          "removed_gap": 24
+        },
+        "R_int/causal=1/r0": {
+          "baseline_defined": 32,
+          "removed_defined": 8,
+          "removed_gap": 24
+        },
+        "R_int/causal=1/r1": {
+          "baseline_defined": 32,
+          "removed_defined": 8,
+          "removed_gap": 24
+        }
+      },
+      "g0_witness": {
+        "actual": [
+          "UNDEFINED_ABSENT_APPARATUS_HEALTH"
+        ],
+        "arm": "R_int",
+        "baseline_result": [
+          0,
+          0,
+          "SUCCESS",
+          7,
+          [
+            0,
+            1,
+            3,
+            0
+          ],
+          0,
+          [
+            1,
+            0
+          ]
+        ],
+        "disturbance": "omega_0",
+        "dose": 3,
+        "exception": "ValueError: absent apparatus must have health=0 and be disconnected",
+        "load": 1,
+        "stage3_after_do": {
+          "first": 0,
+          "health": 0,
+          "kind": "absent",
+          "resources": [
+            2,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      "schedule_comparisons": {
+        "A": 3840,
+        "B": 16128,
+        "gap": 1248
+      },
+      "source": "9f57d11a156bdccf9baeebb288989b3c75938ae1"
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "e67aedfe3635fb67f677f0bdf976113b1427c9a85cf5350c00a728c401e4edb6"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "classes.jsonl.xz",
+      "sha256": "cb1dd9844d66b6f9c83a95a7d0564aaf875c738a2590447cc0aa5d2611b1d1cb"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "G0 нарушено достижимой заменой A0 перед ремонтом. В объявленной области точные количества классов частичных профилей task/control/R1/R2 равны 735/1137/330/632; полностью определённых 519/771/232/436.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Наблюдатель и область предварительно зафиксированы. Условная композиция A и частичные классы не определяют недостающий физический или релизный переход."
+    ],
+    "next_test": "Задать семантику восстановления при A0 для следующей версии модели и сравнить новые разбиения с частичными."
+  },
+  "resource_plan": {
+    "point_seconds": 6.4,
+    "interval_seconds": [
+      2,
+      20
+    ],
+    "cases": {
+      "A_preparations": 40,
+      "B_preparations": 128,
+      "schedules_A": 96,
+      "schedules_B": 126,
+      "paths": 19968,
+      "g0_paired": 160
+    }
+  },
+  "resource_actual": {
+    "elapsed_seconds": 2.024991,
+    "ratio_to_forecast": 0.31640484375,
+    "certificate_bytes": 53556,
+    "paid_resources": false
+  }
+}
