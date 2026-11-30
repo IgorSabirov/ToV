@@ -1,0 +1,160 @@
+{
+  "assertions": {
+    "independent_first_area_setting": true,
+    "named_event_and_raw_ports": true,
+    "missing_and_invalid_direction": true,
+    "same_first_interval": true,
+    "two_optical_solutions": true,
+    "signed_prediction": true,
+    "coupling_off": true,
+    "separate_readout_scoring": true
+  },
+  "registration_sha256": "fc488ca4411c9b8732f76b48bee5155367ad449a584c6ccb0895d7e5136f3f4d",
+  "radius": "1/2",
+  "area_density": "1/4",
+  "p_at_trigger": 0.9762812094883317,
+  "sheet": "outgoing sheet from one vertex before a caustic",
+  "generator_before_after": [
+    "+x",
+    "+x"
+  ],
+  "qbar_before_after": [
+    [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  ],
+  "receipts": {
+    "A": {
+      "named_input_seams": [
+        [
+          [
+            "atom",
+            2
+          ],
+          [
+            "atom",
+            3
+          ]
+        ],
+        [
+          [
+            "atom",
+            4
+          ],
+          [
+            "atom",
+            5
+          ]
+        ]
+      ],
+      "phase": "after Q",
+      "post_Q_word": [
+        1,
+        1,
+        11,
+        11
+      ],
+      "counts_right_left": [
+        0,
+        2
+      ],
+      "direction": "left"
+    },
+    "B": {
+      "named_input_seams": [
+        [
+          [
+            "atom",
+            2
+          ],
+          [
+            "atom",
+            3
+          ]
+        ],
+        [
+          [
+            "atom",
+            4
+          ],
+          [
+            "atom",
+            5
+          ]
+        ]
+      ],
+      "phase": "after Q",
+      "post_Q_word": [
+        1,
+        5,
+        7,
+        3
+      ],
+      "counts_right_left": [
+        2,
+        0
+      ],
+      "direction": "right"
+    }
+  },
+  "forecasts": {
+    "A": {
+      "J": 1.2373132968402467,
+      "detector_J": 1.2373132968402738,
+      "delta_tau01": 0.3572962375233015,
+      "corrected_tau12": 0.4420873855985817,
+      "max_u_error": 5.5289106626332796e-14,
+      "min_p": 0.9328007222875213
+    },
+    "B": {
+      "J": 1.2269532029380306,
+      "detector_J": 1.2269532029380281,
+      "delta_tau01": 0.3572962375233015,
+      "corrected_tau12": 0.4383857630269212,
+      "max_u_error": 6.23945339839338e-14,
+      "min_p": 0.9535091438995997
+    }
+  },
+  "gravity_off": {
+    "A": {
+      "J": 1.2,
+      "detector_J": 1.1999999999999997,
+      "delta_tau01": 0.35355339059327406,
+      "corrected_tau12": 0.4242640687119288,
+      "max_u_error": 3.3306690738754696e-16,
+      "min_p": 0.9999999999999998
+    },
+    "B": {
+      "J": 1.2,
+      "detector_J": 1.1999999999999997,
+      "delta_tau01": 0.35355339059327406,
+      "corrected_tau12": 0.4242640687119288,
+      "max_u_error": 3.3306690738754696e-16,
+      "min_p": 0.9999999999999998
+    }
+  },
+  "delta_J": 0.01036009390221615,
+  "relative_J": 0.008443756353060683,
+  "independent_measurement": null,
+  "physical_table": null,
+  "dependencies": {
+    "scipy": "1.17.0"
+  }
+}
