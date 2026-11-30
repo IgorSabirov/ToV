@@ -121,7 +121,14 @@ def analyze(table):
             status = "INCOMPATIBLE_WITH_TRACKING"
         stationary = all(-TOLERANCE <= row["root_shift"][0]
                          and row["root_shift"][1] <= TOLERANCE for row in sides)
-    return dict(interval_verdict=status, calibrated_spectrum=calibrated,
+    marker = "INCONCLUSIVE"
+    if calibrated and all(row["root_minus_fw"] is not None for row in results):
+        offsets = [row["root_minus_fw"] for row in results]
+        if all(-TOLERANCE <= lo and hi <= TOLERANCE for lo, hi in offsets):
+            marker = "WITHIN_TOLERANCE"
+        elif any(lo > TOLERANCE or hi < -TOLERANCE for lo, hi in offsets):
+            marker = "OUTSIDE_TOLERANCE"
+    return dict(interval_verdict=status, absolute_marker_verdict=marker, calibrated_spectrum=calibrated,
                 stationary_within_tolerance=stationary, tolerance_y=TOLERANCE, levels=results)
 
 

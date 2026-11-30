@@ -9,7 +9,7 @@ analysis = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(analysis)
 
 
-def fixture(fraction, stencil="central", h=0.2):
+def fixture(fraction, stencil="central", h=0.2, offset=0.):
     grid = [i / 100 for i in range(-50, 51)]
     levels = []
     for r in analysis.RATIOS:
@@ -17,7 +17,7 @@ def fixture(fraction, stencil="central", h=0.2):
         rows = []
         for y in grid:
             def action(u):
-                return (y - fraction * fw) * u + u**3 / 6
+                return (y - fraction * fw - offset) * u + u**3 / 6
             contrasts = []
             for s in (h, h / 2, h / 4):
                 if stencil == "central":
@@ -41,6 +41,14 @@ class OriginalFWTests(unittest.TestCase):
                 out = analysis.analyze(fixture(1, stencil))
                 self.assertEqual(out["interval_verdict"], "TRACKING_WITHIN_TOLERANCE")
                 self.assertFalse(out["stationary_within_tolerance"])
+
+    def test_absolute_marker_and_tracking_with_offset(self):
+        for offset, expected in ((0., "WITHIN_TOLERANCE"), (.12, "OUTSIDE_TOLERANCE"),
+                                 (.045, "INCONCLUSIVE")):
+            with self.subTest(offset=offset):
+                out = analysis.analyze(fixture(1, offset=offset))
+                self.assertEqual(out["interval_verdict"], "TRACKING_WITHIN_TOLERANCE")
+                self.assertEqual(out["absolute_marker_verdict"], expected)
 
     def test_stationary_partial_and_reversed(self):
         for fraction in (0, .4, -1):
