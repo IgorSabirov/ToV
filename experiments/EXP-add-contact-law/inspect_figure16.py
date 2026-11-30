@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import io
 import json
+from itertools import groupby
 from pathlib import Path
 import tarfile
 
@@ -30,13 +31,13 @@ def inspect(path):
         im.load()
         assert im.size == (1280,1280)
         columns = (80,90,95,100,105,110,120,820,830,835,840,845,850,860)
-        pixels = {str(x):im.getpixel((x,30)) for x in columns}
+        pixels = {str(x):list(im.getpixel((x,30))) for x in columns}
     return dict(archive_sha256=digest(Path(path).read_bytes()),archive_members=len(names),
                 member=name,figure_sha256=digest(figure),jpeg_sha256=digest(jpeg),
                 image_size=[1280,1280],row=30,RGB=pixels)
 
 
-def thesis_panel(path):
+def thesis_panel(path, include_rows=False):
     import fitz  # PyMuPDF, needed only for the independent lossless plate
     if digest(Path(path).read_bytes()) != 'e908d167a74f77bb05ca39904d07c2fe35bc9171525972dcefdeaa04f5ba20b8':
         raise ValueError('Unexpected thesis file')
@@ -44,6 +45,8 @@ def thesis_panel(path):
         page = document[96]
         refs = [row[0] for row in page.get_images() if row[2:4] == (1280,1280)]
         ref, = refs
+        mask = next(row[1] for row in page.get_images() if row[0] == ref)
+        opaque = set(fitz.Pixmap(document,mask).samples) == {255}
         pm = fitz.Pixmap(document,ref)
         image = Image.frombytes('RGB',(1280,1280),pm.samples)
     def boundaries(y):
@@ -51,8 +54,15 @@ def thesis_panel(path):
     uniform = set(range(10,1280,20))
     assert boundaries(10) == set(range(0,1280,20))
     assert boundaries(30)-uniform == {100,840} and uniform-boundaries(30) == {10}
-    return dict(rgb_sha256=digest(pm.samples),added_vs_midpoints=[100,840],absent_vs_midpoints=[10],
-                local_rgb={str(x):image.getpixel((x,30)) for x in (820,830,835,840,845,850,860)})
+    result = dict(opaque=opaque, rgb_sha256=digest(pm.samples),added_vs_midpoints=[100,840],absent_vs_midpoints=[10],
+                local_rgb={str(x):list(image.getpixel((x,30))) for x in (820,830,835,840,845,850,860)})
+
+    if include_rows:
+        result['scanlines'] = {
+            str(y): [[len(list(run)), bytes(rgb).hex()] for rgb, run in
+                     groupby(image.getpixel((x, y)) for x in range(image.width))]
+            for y in (10, 30)}
+    return result
 
 
 if __name__=='__main__':

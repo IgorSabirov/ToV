@@ -59,16 +59,27 @@ def main(profile):
     rad = fractions['0.0']
     half = fractions['0.5']
     photon = methods['zero']
-    checks = dict(partition_time=abs(rad['time_s']/photon['time_s']-1)<1e-5,
+    zero_fraction = -rad['D_H']/(photon['D_H']-rad['D_H'])
+    bracket = {name:tangent(data,0,tol,'Radau',photon_fraction=zero_fraction+offset)
+               for name,offset in [('below',-0.01),('at',0.),('above',0.01)]}
+    secant_error = max(abs(s[k]/delta[k]-1) for k in fields for s in secants.values())
+    tangent_error = {k:abs(photon[k]/delta[k]-1) for k in fields}
+    baryon_error = max(x['max_baryon_derivative'] for x in
+                       [fine,*methods.values(),*fractions.values(),*bracket.values()])
+    checks = dict(zero_bracket=bracket['below']['D_H']<0<bracket['above']['D_H'] and
+                  abs(bracket['at']['D_H']) < 1e-4*abs(photon['D_H']),
+        reported_linear_range=max(tangent_error.values())<2e-5,partition_time=abs(rad['time_s']/photon['time_s']-1)<1e-5,
         partition_response=all(abs(half[k]-(rad[k]+photon[k])/2)<0.001*abs(photon[k]) for k in ('Yp','D_H'))
                            and abs(rad['D_H']/photon['D_H']-1)>0.1,
-        sensitivity_conserves_baryons=max(x['max_baryon_derivative'] for x in [fine,*methods.values()])<1e-12,
-        solver_refinement=max(abs(fine[k]/delta[k]-1) for k in fields)<0.001,
+        sensitivity_conserves_baryons=baryon_error<1e-20,
+        solver_refinement=max(abs(fine[k]/delta[k]-1) for k in fields)<2e-5,
         homotopy_quadrature=max(abs(mid[k]/delta[k]-1) for k in fields)<0.0001,
-        amplified_secants=max(abs(s[k]/delta[k]-1) for k in fields for s in secants.values())<0.015,
+        amplified_secants=secant_error<2e-4,
         signs=delta['Yp']<0 and delta['D_H']>0 and delta['time_s']>0)
     print(json.dumps(dict(assertions={k:bool(v) for k,v in checks.items()},delta_g0_to_g1=delta,
-        tangent=methods,refined_Radau=fine,amplified_secants=secants,photon_fraction_tangent_at_zero=fractions,dependencies={'numpy':np.__version__,'scipy':scipy.__version__}),indent=2))
+        tangent=methods,refined_Radau=fine,zero_photon_fraction=zero_fraction,
+        radau_root_and_flanks=bracket,maximum_baryon_residual=baryon_error,
+        maximum_secant_relative_error=secant_error,tangent_vs_finite_relative=tangent_error,amplified_secants=secants,photon_fraction_tangent_at_zero=fractions,dependencies={'numpy':np.__version__,'scipy':scipy.__version__}),indent=2))
     return all(checks.values())
 
 

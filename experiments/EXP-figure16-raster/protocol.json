@@ -1,0 +1,36 @@
+{
+  "id": "EXP-figure16-raster",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-R130"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "requirements-ci.txt",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-contact-law/inspect_figure16.py",
+    "experiments/EXP-figure16-raster/requirements-deep.txt"
+  ],
+  "data_paths": [
+    "experiments/EXP-figure16-raster/samples.json"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Два ряда границ и локальные цвета в панели 16a и в диссертации Дюрбек, а также выход двух соглашений о свободном окружении I₃ на одной именованной подготовке.",
+  "criterion": "Две строки содержат 64 и 65 границ, новые границы 100 и 840, пропущенная 10. На подготовке длины равны 5 и 6. В профиле deep измерения заново извлекаются из обоих оригиналов с проверкой SHA-256.",
+  "argument": "Fast читает компактные выборки цветов. Deep получает закреплённые архив и PDF и сравнивает все извлечённые выборки. Идентификация фазы вывода является отдельным вопросом.",
+  "limit": "Растр и тест двух реконструкций не задают фазу строки, полный шестибитовый начальный вектор и генератор исходной картинки.",
+  "next_test": "Воспроизвести рендеринг из полного состояния либо установить фазу сохранения строки по авторскому симулятору."
+}
