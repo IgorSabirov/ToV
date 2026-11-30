@@ -158,6 +158,27 @@ def validate_run(p, spec, experiments):
     return m['run_id']
 
 
+def validate_received_inputs(q10, edges, experiments):
+    received = q10.get('received', {})
+    files = {p.stem for p in Path('closure/inputs').glob('*.json')}
+    require(files == set(received), 'Q10 received input inventory mismatch')
+    for key, run_id in received.items():
+        packet = read(local(f'closure/inputs/{key}.json'))
+        run_dir = Path('results') / run_id
+        run = read(local(str(run_dir / 'manifest.json')))
+        require(run['run_id'] == run_id and run['status'] == 'passed',
+                f'{key}: Q10 input needs a passed run')
+        output = read(local(str(run_dir / 'stdout.txt'))).get('outputs', {})
+        require(key in output and output[key] == packet, f'{key}: Q10 input differs from producer output')
+        edge = edges.get(packet['interface'])
+        producer = packet['producer']
+        spec = experiments[run['experiment_id']]
+        require(edge and (edge['source'], edge['target']) == (producer, 'Q10')
+                and packet['recipient'] == 'Q10' and edge['id'] in spec['interfaces']
+                and producer in spec['question_ids'] and key in q10['outputs'].get(producer, []),
+                f'{key}: Q10 input direction or producer mismatch')
+
+
 def audit(base=None, online=False):
     defs=read('schemas/program.schema.json')['$defs']
     def schema(name, data):
@@ -248,6 +269,7 @@ def audit(base=None, online=False):
         for file in spec.get('code_paths', []) + spec.get('data_paths', []):
             local(file)
         require(set(spec['question_ids'])<=qs.keys() and set(spec['sources'])<=sources.keys() and set(spec['interfaces'])<=edges.keys(),'Unresolved experiment inputs')
+    validate_received_inputs(q10,edges,specs)
     for folder,stype,field in [('operators','operator','operator_id'),('claims','claim','claim_id'),('reviews','guest-review','review_id')]:
         records=[]
         for p in Path('catalog',folder).glob('*'):

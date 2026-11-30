@@ -1,0 +1,33 @@
+{
+  "id": "EXP-q09-gauge-controls",
+  "version": 1,
+  "question_ids": [
+    "Q-09"
+  ],
+  "package": "A",
+  "interfaces": [
+    "IF-Q09-Q10-GAUGE"
+  ],
+  "sources": [
+    "SRC-R149-Q09-SEAM"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q09-gauge-controls/ring.py",
+    "experiments/EXP-q09-gauge-controls/sheets.py",
+    "requirements-ci.txt"
+  ],
+  "data_paths": [
+    "experiments/EXP-q09-gauge-controls/PROTOCOL.md",
+    "provenance/SRC-R149-Q09-SEAM/3-16.txt"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Среднее Re W, принятие и стоимость HMC на C6; три поперечные петли в нейтральном секторе Z3.",
+  "criterion": "Два представления меры согласуются с точным эталоном в допусках протокола. При плотности 2/9 двухклеточные петли дают 1/2 и 1/3; точный баланс всех ходов и сверка по характерам.",
+  "argument": "Полный детерминант и квадратура, два HMC; исчерпывающий перебор центральных полей и прямое чтение контура.",
+  "limit": "Фиксированные конечные геометрии и модельные меры. Физическое время, обратное действие и полномасштабный QCD открыты.",
+  "next_test": "На тех же парных приготовлениях до измерения задать закон связи с геометрией и независимо считать длину или площадь."
+}

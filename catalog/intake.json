@@ -726,5 +726,41 @@
     ],
     "unallocated": "Остальные сценарии сети, CLASS и оконные производные в подготовку не входят.",
     "duplicates": []
+  },
+  {
+    "source": "SRC-R149-Q09-SEAM",
+    "targets": [
+      "Q-09",
+      "IF-Q09-Q10-GAUGE"
+    ],
+    "state": "PARTIAL",
+    "coverage": [
+      {
+        "lines": [
+          1,
+          2
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          3,
+          16
+        ],
+        "targets": [
+          "Q-09",
+          "IF-Q09-Q10-GAUGE"
+        ]
+      },
+      {
+        "lines": [
+          17,
+          48
+        ],
+        "targets": []
+      }
+    ],
+    "unallocated": "Остальные опыты R149 со следовой нормой, масками и орбитами не входят в эти приготовления.",
+    "duplicates": []
   }
 ]
