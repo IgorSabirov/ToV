@@ -1,0 +1,19 @@
+{
+  "environment": "same local AI CPU",
+  "additional_cost": 0,
+  "processes_per_run": 1,
+  "pilot_seconds": 0.722,
+  "pilot_roots": 42,
+  "pilot_states": 4382,
+  "pilot_paths": 4992,
+  "pilot_g0_paths": 1280,
+  "deep_roots": 1064,
+  "deep_paths": 132864,
+  "deep_g0_paths": 5120,
+  "point_seconds": 14,
+  "interval_seconds": [
+    4,
+    40
+  ],
+  "method": "Local pilot includes compression, all workbench fixture challenges and two graph refinements. Full schedules scale by 26.6, grid by 4, cached workbench cases by 1. Interval includes graph construction and compression; GitHub time excluded."
+}
