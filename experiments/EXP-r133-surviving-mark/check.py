@@ -109,7 +109,7 @@ def quadratures(block, probe, port):
     return out
 
 
-def material(index, co1, fi1, co, fi, pred, probe_role):
+def material(index, co1, fi1, co, fi, pred, probe_role, *, field_encoder=encoded_fields):
     start=Matter(identity,e1,w)
     step=first["field_step"]
     coarse1=step(co1,{g.A:x,g.B:y,g.C:z},h,start)
@@ -128,7 +128,7 @@ def material(index, co1, fi1, co, fi, pred, probe_role):
     qf=quadratures(logical.w,probe,e1)
     assert qc==mc.data() and qf==mf.data()
     assert covariance(fine,fi.final,pred.path,logical,probe,pf,mf)
-    target=encoded_fields(co,pred,coarse)
+    target=field_encoder(co,pred,coarse)
     aligned=standardize(fine,pred.path,bridge)
     rel=mul(adj(coarse.matter.u),logical.u)
     d=gap(pc,pf)

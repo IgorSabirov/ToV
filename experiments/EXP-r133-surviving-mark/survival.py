@@ -100,14 +100,14 @@ def signature(graph):
     return {(u, s, graph[(i+1) % len(graph)][0]) for i, (u, s) in enumerate(graph)}
 
 
-def admission(co1, fi1, enc, tag):
+def admission(co1, fi1, enc, tag, *, predict_graph=predict):
     co = native_trace(co1.final, co1.mark)
     fi = native_trace(fi1.final, fi1.mark)
-    pred = predict(co, tag)
+    pred = predict_graph(co, tag)
     assert event(co.graph, co.initial_mark)[0] == "keep"
     assert same(native_q(pred.mid, 2), pred.end)
     for rot in g.rotations(co.graph):
-        p = predict(native_trace(rot, co.initial_mark), tag)
+        p = predict_graph(native_trace(rot, co.initial_mark), tag)
         assert same(p.mid, pred.mid) and same(p.end, pred.end) and p.path == pred.path
     for rot in g.rotations(fi.graph):
         other = native_trace(rot, fi.initial_mark)
