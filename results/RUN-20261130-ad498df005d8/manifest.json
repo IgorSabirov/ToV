@@ -1,0 +1,404 @@
+{
+  "run_id": "RUN-20261130-ad498df005d8",
+  "experiment_id": "EXP-source-jump-delay",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "474564a42327d1e1f41471e8844751eabacf7d1a",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-source-jump-delay/protocol.json",
+        "sha256": "6df647452405479c20e6b76a7c12a97e1c382795b3cb918eff13399fc52542d6"
+      },
+      {
+        "path": "experiments/EXP-source-jump-delay/jump.py",
+        "sha256": "ef5e1a5462b01804af1c109c056e3d4dddb526dc448062ab2124258dde5f04a4"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-port-null-projection/controls.py",
+        "sha256": "a4f0da091474d771c452b61a066189ee9059f6eb8b9efad6f4162cb815c38691"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      },
+      {
+        "path": "experiments/EXP-total-source-delay/check.py",
+        "sha256": "8f6eec5a60089db971d655111872004f4dc4d4f891efc844d454d78c80ab7d6d"
+      },
+      {
+        "path": "experiments/EXP-contact-shell-comparison/compare.py",
+        "sha256": "708a3956e1d3356467a2a2f4ca13ecf9f0427b20da7655e33746db8699535578"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/check.py",
+        "sha256": "f107c4897709a6d39418f0a213caa0fa950b9edc26bfced3eb5c6afb1cd09c96"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "6df647452405479c20e6b76a7c12a97e1c382795b3cb918eff13399fc52542d6",
+    "config_path": "experiments/EXP-source-jump-delay/protocol.json",
+    "data": [
+      {
+        "path": "results/RUN-20261130-ebfd50fe25a2/stdout.txt",
+        "sha256": "1d59c2e61be1343fb33305e8b66702511a98429e47c69127ed965210800d6830"
+      },
+      {
+        "path": "results/RUN-20261130-16f2b3d55a3b/stdout.txt",
+        "sha256": "4af2069718ebcc1d062e8f5119eb953d186922b32d832f6066a41e8fcd6b6b1d"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-source-jump-delay/jump.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T14:35:50.336945+00:00",
+    "finished_at_utc": "2026-11-30T14:35:50.879045+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "original_preparation": true,
+        "same_final_sources": true,
+        "mixed_tensor": true,
+        "same_three_cuts": true,
+        "analytic_vs_event_solver": true,
+        "common_prefix": true,
+        "receiver_correction": true,
+        "early_or_middle": true,
+        "terminal_step": true
+      },
+      "radii": [
+        0.2,
+        0.45,
+        0.75
+      ],
+      "Rkk": {
+        "before": "3/8",
+        "old": "17/32",
+        "absorption": "9/32"
+      },
+      "W": 0,
+      "chi": 0.125,
+      "reference_frozen_relative_J": 0.018121329878959536,
+      "steps": [
+        {
+          "switch": 0.2,
+          "old": {
+            "shell_Rkk": [
+              0.375,
+              0.53125,
+              0.53125
+            ],
+            "cut_u": [
+              0.20025084753605618,
+              0.4536223737846927,
+              0.7689978860815083
+            ],
+            "cut_p": [
+              0.9962429422586546,
+              0.9743387180545557,
+              0.9239647923493047
+            ],
+            "receiver": {
+              "du1": 0.25337152624863657,
+              "du2": 0.3153755122968156,
+              "tau1": 0.35832144873999244,
+              "tau2": 0.49865246855018897,
+              "corrected_second": 0.4460083267305194,
+              "J": 1.2447156828006545,
+              "affine_ratio": 1.2447156828006545,
+              "receiver_mass_ratio": 1.118033988749895
+            },
+            "analytic_J": 1.2447156828019705,
+            "max_u_error": 4.1722181265413383e-13,
+            "max_p_error": 5.91859894427671e-13
+          },
+          "absorption": {
+            "shell_Rkk": [
+              0.375,
+              0.28125,
+              0.28125
+            ],
+            "cut_u": [
+              0.20025084753605618,
+              0.45246678198496637,
+              0.7608655128085533
+            ],
+            "cut_p": [
+              0.9962429422586546,
+              0.9847072851869083,
+              0.9586571011056296
+            ],
+            "receiver": {
+              "du1": 0.2522159344489102,
+              "du2": 0.30839873082358693,
+              "tau1": 0.35668719514425234,
+              "tau2": 0.4876212084538551,
+              "corrected_second": 0.436141667749366,
+              "J": 1.2227567282671319,
+              "affine_ratio": 1.222756728267132,
+              "receiver_mass_ratio": 1.118033988749895
+            },
+            "analytic_J": 1.22275672826725,
+            "max_u_error": 9.703349235223868e-14,
+            "max_p_error": 1.3000711618360583e-13
+          },
+          "delta_J": 0.02195895453352259,
+          "relative_J": 0.017958563650385617,
+          "delta_corrected_second": 0.009866658981153353
+        },
+        {
+          "switch": 0.45,
+          "old": {
+            "shell_Rkk": [
+              0.375,
+              0.375,
+              0.53125
+            ],
+            "cut_u": [
+              0.20025084753605618,
+              0.452897439981222,
+              0.766082096242416
+            ],
+            "cut_p": [
+              0.9962429422586546,
+              0.9808319173029343,
+              0.9308094595571111
+            ],
+            "receiver": {
+              "du1": 0.25264659244516585,
+              "du2": 0.31318465626119396,
+              "tau1": 0.3572962375233015,
+              "tau2": 0.4951884210011434,
+              "corrected_second": 0.44290998841173645,
+              "J": 1.2396155959600654,
+              "affine_ratio": 1.2396155959600652,
+              "receiver_mass_ratio": 1.118033988749895
+            },
+            "analytic_J": 1.239615595961305,
+            "max_u_error": 3.7536640462576543e-13,
+            "max_p_error": 5.379030554308883e-13
+          },
+          "absorption": {
+            "shell_Rkk": [
+              0.375,
+              0.375,
+              0.28125
+            ],
+            "cut_u": [
+              0.20025084753605618,
+              0.452897439981222,
+              0.7625451955338458
+            ],
+            "cut_p": [
+              0.9962429422586546,
+              0.9808319173029343,
+              0.954675992156623
+            ],
+            "receiver": {
+              "du1": 0.25264659244516585,
+              "du2": 0.3096477555526238,
+              "tau1": 0.3572962375233015,
+              "tau2": 0.4895960899526707,
+              "corrected_second": 0.43790805546090933,
+              "J": 1.2256161959509877,
+              "affine_ratio": 1.2256161959509881,
+              "receiver_mass_ratio": 1.118033988749895
+            },
+            "analytic_J": 1.225616195951112,
+            "max_u_error": 9.314771176605063e-14,
+            "max_p_error": 1.2179146580137967e-13
+          },
+          "delta_J": 0.013999400009077734,
+          "relative_J": 0.01142233600969611,
+          "delta_corrected_second": 0.005001932950827126
+        },
+        {
+          "switch": 0.75,
+          "old": {
+            "shell_Rkk": [
+              0.375,
+              0.375,
+              0.375
+            ],
+            "cut_u": [
+              0.20025084753605618,
+              0.452897439981222,
+              0.7638516387098815
+            ],
+            "cut_p": [
+              0.9962429422586546,
+              0.9808319173029343,
+              0.9457966219015769
+            ],
+            "receiver": {
+              "du1": 0.25264659244516585,
+              "du2": 0.3109541987286595,
+              "tau1": 0.3572962375233015,
+              "tau2": 0.49166175798759926,
+              "corrected_second": 0.43975564511892884,
+              "J": 1.230787226216592,
+              "affine_ratio": 1.230787226216592,
+              "receiver_mass_ratio": 1.118033988749895
+            },
+            "analytic_J": 1.2307872262170203,
+            "max_u_error": 1.7008616737257398e-13,
+            "max_p_error": 2.2959412149248237e-13
+          },
+          "absorption": {
+            "shell_Rkk": [
+              0.375,
+              0.375,
+              0.375
+            ],
+            "cut_u": [
+              0.20025084753605618,
+              0.452897439981222,
+              0.7638516387098815
+            ],
+            "cut_p": [
+              0.9962429422586546,
+              0.9808319173029343,
+              0.9457966219015769
+            ],
+            "receiver": {
+              "du1": 0.25264659244516585,
+              "du2": 0.3109541987286595,
+              "tau1": 0.3572962375233015,
+              "tau2": 0.49166175798759926,
+              "corrected_second": 0.43975564511892884,
+              "J": 1.230787226216592,
+              "affine_ratio": 1.230787226216592,
+              "receiver_mass_ratio": 1.118033988749895
+            },
+            "analytic_J": 1.2307872262170203,
+            "max_u_error": 1.7008616737257398e-13,
+            "max_p_error": 2.2959412149248237e-13
+          },
+          "delta_J": 0.0,
+          "relative_J": 0.0,
+          "delta_corrected_second": 0.0
+        }
+      ],
+      "landau": {
+        "before": {
+          "trace": "-3/8",
+          "determinant_tx": "-3/32",
+          "discriminant": "33/64",
+          "density": 0.5465351654086268,
+          "pressure": 0.1715351654086268,
+          "beta": 0.31385933836549285,
+          "u": [
+            1.0532197281882554,
+            0.33056284704265004,
+            0.0,
+            0.0
+          ],
+          "norm": -1.0,
+          "eigen_error": 0.0,
+          "normalized_eigenvector_error": 0.0,
+          "null_projection_error": 0.0
+        },
+        "old": {
+          "trace": "-7/32",
+          "determinant_tx": "-49/256",
+          "discriminant": "833/1024",
+          "density": 0.5603396778019316,
+          "pressure": 0.3415896778019316,
+          "beta": 0.2586412887922735,
+          "u": [
+            1.0352251523978109,
+            0.26775196760634756,
+            0.0,
+            0.0
+          ],
+          "norm": -1.0000000000000002,
+          "eigen_error": 0.0,
+          "normalized_eigenvector_error": 0.0,
+          "null_projection_error": 1.1102230246251565e-16
+        },
+        "absorption": {
+          "trace": "-15/32",
+          "determinant_tx": "-9/256",
+          "discriminant": "369/1024",
+          "density": 0.5345214486296648,
+          "pressure": 0.06577144862966477,
+          "beta": 0.3619142054813409,
+          "u": [
+            1.0727180467714672,
+            0.3882318996027914,
+            0.0,
+            0.0
+          ],
+          "norm": -0.9999999999999997,
+          "eigen_error": 0.0,
+          "normalized_eigenvector_error": 1.1102230246251565e-16,
+          "null_projection_error": 1.1102230246251565e-16
+        }
+      },
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "671e8f52f88d2cc815f1a9bf1e44a397c1ee8bd04575fd13031234d4f4ead34d"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Сохраняются данные на общей части луча и калибровка приёмника. Численный перенос Якоби и аналитическая склейка согласуются лучше 1e-10. Отдельно проверяются знаки контраста для двух ранних положений и значение на правом конце измерения.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Положение скачка в радиусе выбирается извне. Постоянные значения по обе стороны, отсутствие импульсного слоя, круглый экран, тетрада и способ регистрации заданы. Вывод относится к этому семейству, концы ADD в геометрию не отображены."
+    ],
+    "next_test": "Независимо зафиксировать событие контакта на луче и профиль источника до сопоставления с задержкой."
+  }
+}
