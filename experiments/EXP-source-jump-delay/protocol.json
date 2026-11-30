@@ -1,0 +1,43 @@
+{
+  "id": "EXP-source-jump-delay",
+  "version": 1,
+  "question_ids": [
+    "Q-04",
+    "Q-07"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130",
+    "SRC-CONE-CLOCK"
+  ],
+  "entry": "jump.py",
+  "code_paths": [
+    "experiments/EXP-port-null-projection/controls.py",
+    "requirements-ci.txt",
+    "experiments/EXP-total-source-delay/check.py",
+    "experiments/EXP-contact-shell-comparison/compare.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py"
+  ],
+  "data_paths": [
+    "results/RUN-20261130-ebfd50fe25a2/stdout.txt",
+    "results/RUN-20261130-16f2b3d55a3b/stdout.txt"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Контраст J двух полных тензоров (5,5) при конечном скачке Rkk на одном из трёх прежних радиусов ADD.",
+  "criterion": "Сохраняются данные на общей части луча и калибровка приёмника. Численный перенос Якоби и аналитическая склейка согласуются лучше 1e-10. Отдельно проверяются знаки контраста для двух ранних положений и значение на правом конце измерения.",
+  "argument": "Три положения скачка на радиусах 0.20, 0.45, 0.75. Исходный тензор вычислен до контакта. Два конечных состояния и постоянный эталон получены из зарегистрированных запусков. Рациональные инварианты смешанного тензора сверяются с численным собственным разложением. Профили fast и deep идентичны.",
+  "limit": "Положение скачка в радиусе выбирается извне. Постоянные значения по обе стороны, отсутствие импульсного слоя, круглый экран, тетрада и способ регистрации заданы. Вывод относится к этому семейству, концы ADD в геометрию не отображены.",
+  "next_test": "Независимо зафиксировать событие контакта на луче и профиль источника до сопоставления с задержкой."
+}
