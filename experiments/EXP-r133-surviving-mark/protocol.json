@@ -1,0 +1,38 @@
+{
+  "id": "EXP-r133-surviving-mark",
+  "version": 1,
+  "package": "A",
+  "question_ids": [
+    "Q-02"
+  ],
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-R133-MARK",
+    "SRC-R133-SPINOR"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "code_paths": [
+    "experiments/EXP-r133-surviving-mark/survival.py",
+    "experiments/EXP-r133-two-output-vertices/check.py",
+    "experiments/EXP-r133-two-output-vertices/geometry.py",
+    "experiments/EXP-r133-marked-spinor/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-r133-surviving-mark/PROTOCOL.md",
+    "experiments/EXP-r133-two-output-vertices/PROTOCOL.md",
+    "experiments/EXP-r133-marked-spinor/PROTOCOL.md",
+    "results/RUN-20261130-7c6f1336a05f/stdout.txt"
+  ],
+  "observable": "Именованное продолжение, поля, полные карты, проекторы, две квадратуры контакта и роль прежнего правого соседа у 22 сохраняющихся отметок.",
+  "criterion": "Каждая из 22 строк имеет структурный исход. Матрицы и обе квадратуры зарегистрированы только при общем именованном конце и совпадении носителя и пути чтения, при отказе сохранён первый различающийся срез.",
+  "argument": "Прогноз заменяет потомков p и строку q на грубом срезе, затем вычисляет именованный выход из соседних половин. Независимый фактический тонкий F даёт проверку.",
+  "limit": "Два шага, два заданных канала и указанная подготовка. Смена формы, глобальное замыкание и независимая физическая фазовая опора требуют отдельной проверки.",
+  "next_test": "Исследовать механизмы на границе проверенного кода и сравнить перенос с независимо закреплённым пробником."
+}
