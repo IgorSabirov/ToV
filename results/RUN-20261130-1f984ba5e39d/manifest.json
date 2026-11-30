@@ -1,0 +1,122 @@
+{
+  "run_id": "RUN-20261130-1f984ba5e39d",
+  "experiment_id": "EXP-r133-left-merge",
+  "experiment_version": 1,
+  "status": "failed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "583d5076ad9dbba3fe59b9092e62104cfbdab483",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-r133-left-merge/protocol.json",
+        "sha256": "992cd8ca0d44db15d597ea21b43d0c1a76c159a02aa92d9980aed9542f1dd367"
+      },
+      {
+        "path": "experiments/EXP-r133-left-merge/check.py",
+        "sha256": "28b72b44757335c6f5b659c511118b26404ccf243280b987da3550250f1ae3b9"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-r133-surviving-mark/check.py",
+        "sha256": "d01d8e519ca466958981fe0d2e77a40ecf48db97987a8e386506e3f651e7113e"
+      },
+      {
+        "path": "experiments/EXP-r133-surviving-mark/survival.py",
+        "sha256": "cd9fe81ee9e53cb62cc356f0eeef06fa6e97a67cdc42c6f09d0da699e3087c97"
+      },
+      {
+        "path": "experiments/EXP-r133-two-output-vertices/check.py",
+        "sha256": "c7e0c646505a4c980f4be104a045f3c79397eca043d0965400ba15d853838c63"
+      },
+      {
+        "path": "experiments/EXP-r133-two-output-vertices/geometry.py",
+        "sha256": "3f7931ed8000fc4eb01d6f91c312f6b026cde0e2d873acb82c8dff766bf830ad"
+      },
+      {
+        "path": "experiments/EXP-r133-marked-spinor/check.py",
+        "sha256": "652354780624b154d8c7a4c8f61aed9107255732df67ab57296919622d44e513"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "992cd8ca0d44db15d597ea21b43d0c1a76c159a02aa92d9980aed9542f1dd367",
+    "config_path": "experiments/EXP-r133-left-merge/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-r133-left-merge/PROTOCOL.md",
+        "sha256": "f5f6a3b70347aa7d6cf9d2b0785f8155a7fd4dd7c22fb3e8e4bab8564309f5f5"
+      },
+      {
+        "path": "experiments/EXP-r133-two-output-vertices/PROTOCOL.md",
+        "sha256": "bcb970b28ae431ad7a9e655781be37b4f80e2a9de9b4b4a6e1ba70a26b954093"
+      },
+      {
+        "path": "results/RUN-20261130-7c6f1336a05f/stdout.txt",
+        "sha256": "9626e42a1caa7cd5891692c76925ce3247627d498f032b363cb810562743fa34"
+      },
+      {
+        "path": "results/RUN-20261130-fb8072672b8d/stdout.txt",
+        "sha256": "33a1e2240107c4c033199145a1b6d3a38b5bc5135486910e28d2f3516defd296"
+      },
+      {
+        "path": "results/RUN-20261130-9c4622f965e3/stdout.txt",
+        "sha256": "48dcf96129949814f62bccac4a366d1c83d13fa7807d287954428d34738e9282"
+      },
+      {
+        "path": "results/RUN-20261130-29c09869aea5/stdout.txt",
+        "sha256": "b36853c6d3b3ab32db9a611e279d849dd720c9aa451ee6379ac82f7ddd3676a9"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-r133-left-merge/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T18:03:48.526462+00:00",
+    "finished_at_utc": "2026-11-30T18:03:48.624592+00:00",
+    "exit_code": 1,
+    "outcome": "EXECUTION_FAIL"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_FAIL",
+    "details": {
+      "assertions": {}
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "45bdaa64efdabdc1ab0883e2f4d807ba2ca217fe02fd4e665e0d4a37615b2ab9"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Protocol failed. Inspect diagnostics and stderr.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Конечный набор из 32 двухшаговых приготовлений с указанными полем, фазой и правилами. Произвольная глубина и единственность физического переноса остаются открытыми."
+    ],
+    "next_test": "Проверить, как выбирать код следующего среза локально и можно ли продолжить его на третий F без повторной подготовки."
+  }
+}

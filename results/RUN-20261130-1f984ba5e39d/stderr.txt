@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/3cd1fa4d5f13/lmerge-run/experiments/EXP-r133-left-merge/check.py", line 217, in <module>
+    result=run()
+           ^^^^^
+  File "/workspace/scratch/3cd1fa4d5f13/lmerge-run/experiments/EXP-r133-left-merge/check.py", line 204, in run
+    mat=measure(co1,fi1,co,fi,nodes) if failed is None else None
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/3cd1fa4d5f13/lmerge-run/experiments/EXP-r133-left-merge/check.py", line 156, in measure
+    controls["central_material_sign"]=={"gap":"0","quadratures":(old["zero"]-old["read"](logical,e1,e1)[1]).data()} and
+                                                                 ~~~^^^^^^^^
+KeyError: 'zero'
