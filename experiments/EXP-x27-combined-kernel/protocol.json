@@ -1,0 +1,43 @@
+{
+  "id": "EXP-x27-combined-kernel",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-X27-HQ",
+    "IF-C2-U010"
+  ],
+  "sources": [
+    "SRC-X27-SCOPE",
+    "SRC-U010-PLAN"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Полные продолжения, причина отказа, счета X27 и U010, исполнитель свежих работ и четыре H-Q-разбиения.",
+  "criterion": "Перечислить все старые расписания на восьми подготовках B, проверить каждый переход, обе стороны сетки G0, нативные выходы и нагрузочные пробы.",
+  "argument": "Переход ремонта выбирается состоянием объекта, оператора и двумя конечными счетами. B без мастерской служит точной проекционной проверкой. Две независимые схемы уточнения классов.",
+  "limit": "Кандидат с явными правилами стыковки, цены подключения и серийной работы. Соответствие нагрузке 2 прежнего X27 экспериментом U010 не калибровано.",
+  "next_test": "Зафиксировать независимую реализацию нативной нагрузки X27 на изготовленной паре и измерить цену подключения.",
+  "code_paths": [
+    "experiments/EXP-x27-combined-kernel/audit.py",
+    "experiments/EXP-x27-combined-kernel/bench.py",
+    "experiments/EXP-x27-combined-kernel/combined.py",
+    "experiments/EXP-x27-hq-g0/kernel.py",
+    "experiments/EXP-x27-hq-g0/reference_check.py",
+    "experiments/EXP-x27-hq-g0/source_data.py",
+    "experiments/EXP-x27-hq-g0/quotient.py",
+    "experiments/EXP-x27-repair-or-rebuild/refusal.py",
+    "experiments/EXP-x27-repair-or-rebuild/recovery.py",
+    "experiments/EXP-x27-successor-readiness/model.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-x27-combined-kernel/PREREG.md",
+    "experiments/EXP-x27-combined-kernel/FORECAST.json",
+    "experiments/EXP-x27-hq-g0/source_data.json"
+  ]
+}
