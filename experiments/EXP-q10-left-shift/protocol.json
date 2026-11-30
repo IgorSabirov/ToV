@@ -1,0 +1,45 @@
+{
+  "id": "EXP-q10-left-shift",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-ADD-HX"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q10-veto-lineage/native.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt",
+    "experiments/EXP-q10-lorentz/seams.py",
+    "experiments/EXP-q10-veto-arrival/ordered.py",
+    "experiments/EXP-q10-local-arrival/arrival.py",
+    "experiments/EXP-q10-veto-lineage/journal.py",
+    "experiments/EXP-q10-native-writer/check.py",
+    "experiments/EXP-q10-delayed-reset/check.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-left-shift/PLAN.md",
+    "results/RUN-20261130-4f461f196ef1/trace.json.xz"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Размер кольца на I₄₅, первый внешний след j_R, первое местное чтение b₁(L) или материальный период.",
+  "criterion": "Проверить прогноз 8→7 вместо 8→6, установить границу влияния j_R для нового начального вето и сравнить два порядка.",
+  "argument": "Сменить только j_L=2 на 1 и проследить две правые ветви через свободные I и Q. Проверить точные полные состояния, встречные подмены и судьбу правого импульса.",
+  "limit": "Таблица A, (5,5), энергии (3,3), j_R=0/1. Период измеряется дискретными шагами.",
+  "next_test": "Проверить другие пары импульсов или другие энергии при тех же именованных портах."
+}
