@@ -113,13 +113,15 @@ def snapshot(state, markers, edge_unit):
                 ratios=[read_spectrum(state, markers[0], edge_unit, g) for g in CONTACTS])
 
 
-def continuum_ratios(length):
+def continuum_reference(length):
     # Change variable x=L*y and multiply the whole Hamiltonian by L².
-    limits = []
+    limits, corrections = [], []
     for g in CONTACTS:
-        active, nodes = Q03['continuum'](U*length**2, g*length, H*length**1.5)
+        parameters = (U*length**2, g*length, H*length**1.5)
+        active, nodes = Q03['continuum'](*parameters)
         limits.append(Q03['gap_ratio'](active, nodes))
-    return limits
+        corrections.append(Q03['ratio_coefficient'](active, nodes, *parameters)/length**2)
+    return np.array(limits), np.array(corrections)
 
 
 def experiment(profile):
@@ -136,7 +138,8 @@ def experiment(profile):
             max_archive_error = max(max_archive_error, abs(old['ratio']-ratio))
         original.append(dict(N=n, **joint))
     checks = {'same finite preparations as archived spectrum': max_archive_error < 1e-9}
-    for n in dynamical_sizes:
+    fresh = [54, 60] if profile == 'fast' else [54, 60, 120]
+    for n in dynamical_sizes + fresh:
         for placement in ('quiet', 'inside', 'outside'):
             state, marks = prepare(n, None if placement == 'quiet' else placement)
             before = snapshot(state, marks, 1/n)
@@ -152,22 +155,32 @@ def experiment(profile):
             if not same:
                 raise ValueError('Readout changed under cyclic presentation')
             trajectories.append(dict(N0=n, placement=placement, before=before, after=after))
-    control, positive, negative = 'quiet', 'inside', 'outside'
-    degeneracies, geometry_checks, same_initial, spectral_change = [], [], [], []
-    for n in dynamical_sizes:
+    before_limit, before_c = continuum_reference(1)
+    after_limit, after_c = continuum_reference(7/6)
+    delta, delta_c = after_limit-before_limit, after_c-before_c
+    degeneracies, geometry_checks, same_initial = [], [], []
+    original_cutoff_failures, predictions = [], []
+    for n in dynamical_sizes + fresh:
         rows = {t['placement']: t for t in trajectories if t['N0'] == n}
         for key, row in rows.items():
             before, after = row['before']['geometry'], row['after']['geometry']
-            expected = (n, n//3) if key == control else (7*n//6, n//2 if key == positive else n//3)
+            expected = (n, n//3) if key == 'quiet' else (7*n//6, n//2 if key == 'inside' else n//3)
             geometry_checks.append((before['lap'], before['shortest']) == (n, n//3)
                                    and (after['lap'], after['shortest']) == expected)
-            same_initial.append(np.allclose(row['before']['ratios'], rows[control]['before']['ratios'],
+            same_initial.append(np.allclose(row['before']['ratios'], rows['quiet']['before']['ratios'],
                                             rtol=0, atol=1e-9))
-        spectra = [np.array(rows[key]['after']['ratios']) for key in (control, positive, negative)]
+        spectra = [np.array(rows[key]['after']['ratios']) for key in ('quiet', 'inside', 'outside')]
         degeneracies.append(float(max(abs(spectra[1]-spectra[2]))))
-        spectral_change.append(bool(np.all(abs(spectra[1]-spectra[0]) > 1e-4)))
-    before_limit, after_limit = continuum_ratios(1), continuum_ratios(7/6)
-    rows = [r for r in trajectories if r['placement'] == 'inside']
+        observed = spectra[1]-spectra[0]
+        if n in dynamical_sizes:
+            original_cutoff_failures.extend([{'N0': n, 'g': g, 'delta': float(value)}
+                                             for g, value in zip(CONTACTS, observed, strict=True)
+                                             if abs(value) <= 1e-4])
+        else:
+            predicted = delta + delta_c/n**2
+            predictions.append(dict(N0=n, predicted=predicted.tolist(), measured=observed.tolist(),
+                                    residual=(observed-predicted).tolist()))
+    rows = [r for r in trajectories if r['placement'] == 'inside' and r['N0'] in dynamical_sizes]
     deviations = [np.abs(np.array(r['after']['ratios'])-after_limit) for r in rows]
     factors = [list(x/y) for x,y in zip(deviations, deviations[1:])]
     checks.update({
@@ -175,14 +188,18 @@ def experiment(profile):
             r['geometry']['lap'] == r['N'] and r['geometry']['shortest'] == r['N']//3 for r in original),
         'exact named arc predictions for all three placements': all(geometry_checks),
         'equal spectra with unequal named distances': max(degeneracies) < 1e-9,
-        'response at fixed microscopic coefficients for both contacts': all(spectral_change),
+        'new sizes match signed spectral shift': all(abs(err) < 1e-6 for row in predictions
+                                                      for err in row['residual']),
+        'g2 sign reversal on fresh grid pair': predictions[0]['measured'][1] < 0 < predictions[1]['measured'][1],
         'extended ring agrees with continuum at second order': all(
             3.7 < f < 4.3 for pair in factors for f in pair),
     })
     return dict(profile=profile, u=U, h=H, g_order=CONTACTS, original=original,
                 trajectories=trajectories, max_archive_error=max_archive_error,
                 max_ratio_difference_equal_circumference=max(degeneracies),
-                initial_continuum_ratios=before_limit, extended_continuum_ratios=after_limit,
+                initial_continuum_ratios=before_limit.tolist(), extended_continuum_ratios=after_limit.tolist(),
+                shift_limit=delta.tolist(), shift_coefficient=delta_c.tolist(), fresh_predictions=predictions,
+                original_cutoff_failures=original_cutoff_failures,
                 extended_error_reduction=factors, assertions=checks,
                 dependencies={'numpy': np.__version__, 'scipy': scipy.__version__})
 
