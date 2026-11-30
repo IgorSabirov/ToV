@@ -1,0 +1,249 @@
+{
+  "run_id": "RUN-20261130-802bff32775e",
+  "experiment_id": "EXP-add-contact-law",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "9d4a0c8c8c1f74bfc79e70e71ba762dc0db50b2f",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-add-contact-law/protocol.json",
+        "sha256": "9866e9b1fe081c9bda398328d01a219e674868ee312298f31017dc78710d82ef"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "a4c8c015dae3520b47d91456757524a46330b9ad1e3dbacf38872b8e6015fcfa"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "9866e9b1fe081c9bda398328d01a219e674868ee312298f31017dc78710d82ef",
+    "config_path": "experiments/EXP-add-contact-law/protocol.json",
+    "data": [
+      {
+        "path": "provenance/SRC-ADD-HX/123-153.txt",
+        "sha256": "890cea9ea02c26f63092d60ec090452f073c203e3e724c1d4a997f00bbbb78e8"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-add-contact-law/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T12:46:23.769934+00:00",
+    "finished_at_utc": "2026-11-30T12:46:29.335587+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "autonomous_inverse_and_energy": true,
+        "empty_refused": true,
+        "three_allocations": true,
+        "radiation_selects_contact": true,
+        "QD_clump_and_inverse": true,
+        "I3_gate": true,
+        "spectrum": true
+      },
+      "contact": {
+        "states": 70164,
+        "moved": 18634,
+        "violations": 0
+      },
+      "radiation_on_111212": {
+        "(0, 0)": {
+          "first": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            2
+          ],
+          "middle": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            2
+          ],
+          "last": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        "(1, 1)": {
+          "first": [
+            1,
+            1,
+            5,
+            2,
+            5,
+            2
+          ],
+          "middle": [
+            1,
+            1,
+            3,
+            3
+          ],
+          "last": [
+            1,
+            1,
+            5,
+            2,
+            5,
+            2
+          ]
+        },
+        "(3, 3)": {
+          "first": [
+            1,
+            1,
+            3,
+            15
+          ],
+          "middle": [
+            1,
+            1,
+            7,
+            7
+          ],
+          "last": [
+            1,
+            1,
+            15,
+            3
+          ]
+        }
+      },
+      "donor": {
+        "inputs": 69888,
+        "errors": 0,
+        "emission_or_absorption": 19296,
+        "QD_before": [
+          3,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "D": [
+          3,
+          9,
+          0,
+          0,
+          0,
+          0
+        ],
+        "QD_after": [
+          3,
+          8,
+          0,
+          0,
+          0,
+          1
+        ],
+        "HX_change": 1,
+        "I3_empty": [
+          16,
+          32,
+          0,
+          0,
+          0
+        ],
+        "I3_occupied": [
+          17,
+          0,
+          32,
+          0,
+          0,
+          0
+        ],
+        "I3_checks": 11648,
+        "I3_failures": 0,
+        "near_lengths": [
+          5,
+          6
+        ]
+      },
+      "spectrum": {
+        "0.5": {
+          "gap": 0.878357541852417,
+          "inverse_gap": 1.1384885452125162,
+          "stationary": 1.9404106516140784e-16,
+          "residual": 2.011508106555311e-15,
+          "symmetry_error": 1.6653345369377348e-16
+        },
+        "1.0": {
+          "gap": 0.7900294472648752,
+          "inverse_gap": 1.265775603000691,
+          "stationary": 8.382123350599449e-16,
+          "residual": 1.9458536333933767e-15,
+          "symmetry_error": 2.220446049250313e-16
+        }
+      },
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "8d0baa8260b69f0e0adeb8c1c7276556c5c5400e44d1a30462ae8397d5568868"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Обратимость и энергия на именованных входах, три выхода для одинаковых входов с разными правилами. Проверка QD по теореме 5 и двух границ для I₃. Щель при βJ=1 и её обратная согласуются с донором до округления 5e−7.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Новое правило и максимальный размер блока заданы. Заряды и частоты безразмерны. Граничные варианты I₃ оговорены в отчёте."
+    ],
+    "next_test": "Independent implementation of named-state dynamics."
+  }
+}

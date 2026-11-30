@@ -1,0 +1,168 @@
+{
+  "run_id": "RUN-20261130-6767ce789490",
+  "experiment_id": "EXP-bbn-binding-feedback",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "9d4a0c8c8c1f74bfc79e70e71ba762dc0db50b2f",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-bbn-binding-feedback/protocol.json",
+        "sha256": "85f6dfd70c3bb703926586e994e23b1d3193a4711ba5c6be4cecac7fa727bb71"
+      },
+      {
+        "path": "experiments/EXP-bbn-binding-feedback/check.py",
+        "sha256": "6b767a40a4a2f61bffe420135fd89af827bb7c70a16edb51966d5f221c834373"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "85f6dfd70c3bb703926586e994e23b1d3193a4711ba5c6be4cecac7fa727bb71",
+    "config_path": "experiments/EXP-bbn-binding-feedback/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-bbn-binding-feedback/baseline.zip",
+        "sha256": "479ac44b5e5c0092aa6ab6a2ccf53568ccbb7e8dbf3a418ac67cae3f464e4bbe"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-bbn-binding-feedback/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T12:46:23.770974+00:00",
+    "finished_at_utc": "2026-11-30T12:46:27.064100+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "paired_first_variation": true,
+        "archived_abundances_recovered_on_window": true,
+        "baryon_number": true,
+        "zero_coupling": true,
+        "rest_mass_and_heat": true,
+        "slower_expansion": true,
+        "step_control": true,
+        "coupling_control": true
+      },
+      "start_end_s": [
+        185.59207343921474,
+        1715.932342023439
+      ],
+      "results": {
+        "0": {
+          "Yp": 0.24724378711566677,
+          "D_H": 2.808522932553387e-05,
+          "delta_H_over_H": 0.0,
+          "delta_t_fixed_a_s": 0.0,
+          "delta_log_a_fixed_t_linear": -0.0,
+          "photon_heat_fraction": 0.0,
+          "binding_gain_MeV_per_baryon": 1.7425534115056351,
+          "dilution_integral_MeV": 1.0868959474678102,
+          "max_baryon_error": 7.711165039836487e-12
+        },
+        "1": {
+          "Yp": 0.2472437870335686,
+          "D_H": 2.8085229514202873e-05,
+          "delta_H_over_H": -2.6324796321321447e-09,
+          "delta_t_fixed_a_s": 2.2266762917108007e-06,
+          "delta_log_a_fixed_t_linear": -6.50596721854912e-10,
+          "photon_heat_fraction": 5.37238641905231e-09,
+          "binding_gain_MeV_per_baryon": 1.7425534109250949,
+          "dilution_integral_MeV": 1.0868959525082422,
+          "max_baryon_error": 7.712275262861112e-12
+        },
+        "1000": {
+          "Yp": 0.24724370509179694,
+          "D_H": 2.8085275558741772e-05,
+          "delta_H_over_H": -2.6324812926815148e-06,
+          "delta_t_fixed_a_s": 0.002226680423572664,
+          "delta_log_a_fixed_t_linear": -6.505979291142668e-07,
+          "photon_heat_fraction": 5.3723877632049364e-06,
+          "binding_gain_MeV_per_baryon": 1.742552831387632,
+          "dilution_integral_MeV": 1.0868952089275357,
+          "max_baryon_error": 7.710720950626637e-12
+        }
+      },
+      "refined": {
+        "Yp": 0.24724378699539024,
+        "D_H": 2.808523087709291e-05,
+        "delta_H_over_H": -2.632479634018993e-09,
+        "delta_t_fixed_a_s": 2.226675987592414e-06,
+        "delta_log_a_fixed_t_linear": -6.505966329967218e-10,
+        "photon_heat_fraction": 5.372386410480083e-09,
+        "binding_gain_MeV_per_baryon": 1.742553410657962,
+        "dilution_integral_MeV": 1.0868959532872824,
+        "max_baryon_error": 7.710942995231562e-12
+      },
+      "archived_window_end": {
+        "linx": {
+          "Yp": 0.24724426341796818,
+          "D_H": 2.8085251746821583e-05
+        },
+        "primat": {
+          "Yp": 0.24724378727892674,
+          "D_H": 2.808522639946989e-05
+        }
+      },
+      "first_variation": {
+        "linx": {
+          "delta_t_fixed_a_s": 2.226617423780261e-06,
+          "delta_H_over_H": -2.6324235616257747e-09
+        },
+        "primat": {
+          "delta_t_fixed_a_s": 2.2266130926351655e-06,
+          "delta_H_over_H": -2.632418465210903e-09
+        }
+      },
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "2f69a736cd7084eeeea1bc7e58493591774b61db2fb952e5342f1ee64453ad8d"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Сеть возвращает архивные обилия двух решателей в конце выбранного окна в пределах 5e−4. Нулевой, единичный и усиленный обмен различены. Изменения фона устойчивы при уточнении и совпадают с первой вариацией обеих архивных историй до 0.4%.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Начальная история, масса бариона и модель полной термализации энергии связи в фотонной поправке заданы. Слабое тепловыделение, обратная реакция нейтрино, полная плазменная термодинамика и наблюдательный фит за пределами расчёта."
+    ],
+    "next_test": "Independent implementation of named-state dynamics."
+  }
+}

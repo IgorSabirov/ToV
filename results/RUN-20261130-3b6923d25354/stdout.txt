@@ -1,0 +1,122 @@
+{
+  "assertions": {
+    "common_Ricci_distinct_shear": true,
+    "vacuum_Weyl": true,
+    "optical_slope": true,
+    "heldout_receiver": true,
+    "kinetic_and_metric": true,
+    "drift_switch": true
+  },
+  "beams": {
+    "material": {
+      "Rkk": 0.5,
+      "cuts_u": [
+        0.5054178437248038,
+        0.8789025971673579,
+        1.169171818302385
+      ],
+      "Xi": [
+        {
+          "shear": 0.004885222016463385,
+          "Ricci": 0.06770456523124958,
+          "log_slope": 0.07258977730926183
+        },
+        {
+          "shear": 0.012903759029238905,
+          "Ricci": 0.0825464078314717,
+          "log_slope": 0.09545015604769828
+        }
+      ],
+      "first_observed": 0.5281872036580315,
+      "fitted_scale": 1.4142135299443332,
+      "second_predicted": 0.41050266961896453,
+      "second_observed": 0.4105026692686303,
+      "second_error": 3.50334206089542e-10,
+      "second_vacuum_formula": 0.40713572779471224
+    },
+    "isotropic": {
+      "Rkk": 0.5,
+      "cuts_u": [
+        0.5053605102841572,
+        0.8779237712195214,
+        1.164728475737487
+      ],
+      "Xi": [
+        {
+          "shear": 0.0,
+          "Ricci": 0.0673374570141633,
+          "log_slope": 0.0673374516633009
+        },
+        {
+          "shear": 0.0,
+          "Ricci": 0.08051967497462965,
+          "log_slope": 0.08051967041122186
+        }
+      ],
+      "first_observed": 0.5268840164567383,
+      "fitted_scale": 1.4142135371517568,
+      "second_predicted": 0.40560310168098984,
+      "second_observed": 0.405603102881715,
+      "second_error": 1.2007251859458279e-09,
+      "second_vacuum_formula": 0.40256060491324247
+    },
+    "vacuum": {
+      "Rkk": 0.0,
+      "cuts_u": [
+        0.5000525469353021,
+        0.8507491991342668,
+        1.1027429032512468
+      ],
+      "Xi": [
+        {
+          "shear": 0.0038884432468964092,
+          "Ricci": 0.0,
+          "log_slope": 0.003888441310465299
+        },
+        {
+          "shear": 0.008109684663559266,
+          "Ricci": 0.0,
+          "log_slope": 0.008109683520235368
+        }
+      ],
+      "first_observed": 0.4959599618186163,
+      "fitted_scale": 1.4142135585023778,
+      "second_predicted": 0.3563729139388281,
+      "second_observed": 0.3563729139948659,
+      "second_error": 5.603784103414e-11,
+      "second_vacuum_formula": 0.3563729139388281
+    }
+  },
+  "CCC_beta_minus_0p8": [
+    {
+      "delta_t": 0.12637014608921096,
+      "metric": 0.15624999999999997,
+      "kinetic": 0.10229132569558101,
+      "metric_exact": 0.15625,
+      "kinetic_exact": 0.10229132569558101
+    },
+    {
+      "delta_t": 0.20158518449515286,
+      "metric": 0.21875000000000003,
+      "kinetic": 0.1861702127659575,
+      "metric_exact": 0.21875,
+      "kinetic_exact": 0.18617021276595744
+    }
+  ],
+  "CCC_zero": [
+    {
+      "delta_t": 0.15625,
+      "metric": 0.15625,
+      "kinetic": 0.15625,
+      "metric_exact": 0.15625,
+      "kinetic_exact": 0.15625
+    },
+    {
+      "delta_t": 0.21875,
+      "metric": 0.21875,
+      "kinetic": 0.21875,
+      "metric_exact": 0.21875,
+      "kinetic_exact": 0.21875
+    }
+  ]
+}
