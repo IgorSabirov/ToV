@@ -2,6 +2,7 @@
 from fractions import Fraction
 import json
 from pathlib import Path
+import runpy
 import unittest
 
 
@@ -186,3 +187,30 @@ class Q03Input(unittest.TestCase):
                 actual = [source['moving_boundary'][which[0],label]['G'][d]['eight']['direct']
                           for label in ('split','intact')]
                 self.assertEqual(ratios, [str(Fraction(a)/Fraction(b)) for a,b in zip(*actual,strict=True)])
+
+    def test_address_and_window_input_matches_exact_histories_and_selected_trace(self):
+        key = 'marked_circle_address_duration'
+        packet = read(f'closure/inputs/{key}.json')
+        self.assertIn(key, read('closure/Q10.json')['outputs']['Q-03'])
+        manifest = read(packet['source_manifest'])
+        self.assertEqual((manifest['status'],manifest['source']['commit']), ('passed',packet['design_commit']))
+        source = read(packet['source_stdout'])
+        self.assertEqual(source,manifest['diagnostics']['details'])
+        self.assertEqual(len(source['rows']),12)
+        self.assertEqual(len(packet['rows']),3)
+        for row in packet['rows']:
+            cases = [r for r in source['rows'] if r['placement']==row['placement']]
+            self.assertEqual(row['addresses'],[r['addresses'] for r in cases])
+            self.assertEqual(len({tuple(r['addresses']) for r in cases}),4)
+            self.assertTrue(row['all_address_series_identical'])
+            for case in cases:
+                for item,a,b in zip(row['periods'],case['paths']['intact'],case['paths']['split'],strict=True):
+                    self.assertEqual(item['end'],a['end'])
+                    self.assertEqual(item['histories_per_path'],4**(item['end']//4))
+                    self.assertEqual(item['zero_bias_means'],{'intact':a['means']['0'],'split':b['means']['0']})
+                    for d in a['G']:
+                        for window in ('block','cumulative'):
+                            self.assertEqual(item['ratio'][d][window],[
+                                str(Fraction(x)/Fraction(y)) for x,y in zip(b['G'][d][window],a['G'][d][window],strict=True)])
+                self.assertEqual(case['paths'],cases[0]['paths'])
+        self.assertEqual(packet['post_hoc_trace'],runpy.run_path(packet['post_hoc_trace_code'])['run']())
