@@ -1,0 +1,332 @@
+{
+  "run_id": "RUN-20261130-91bea25825b5",
+  "experiment_id": "EXP-q05-readout-window",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "68b49f392ab05f8afd5fd6047393c56efd73e4d1",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q05-readout-window/protocol.json",
+        "sha256": "ee4468a209857a6e2ae3473393b274c274fbb8110d2e91d803b005aea11c1c51"
+      },
+      {
+        "path": "experiments/EXP-q05-readout-window/check.py",
+        "sha256": "cfb7b8fcd1775fe2e997b9be5944c08aa2b7543cdb6963ca3324917834de6a57"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q05-detuning-window/check.py",
+        "sha256": "92d38c728c12d90ecafd50885e7cbda1c4c7e75738793057b95dce9bf3485653"
+      },
+      {
+        "path": "experiments/EXP-q05-weak-contact/check.py",
+        "sha256": "b57a9ea3fb10176e940c4962a8a5d1851b0d12a7d6b95c0cf1b8e04ffaaeb6a1"
+      },
+      {
+        "path": "experiments/EXP-q05-squared-contact/check.py",
+        "sha256": "94e2f47c2eeabb66af57f5d95f3556a17dbb53e7d2770e425a48f213aaccb00c"
+      },
+      {
+        "path": "experiments/EXP-q05-two-contact-switch/check.py",
+        "sha256": "f97ed62aa7092e144dbc10931a307708d33990a39371fe308a81d78ab1d03a77"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "ee4468a209857a6e2ae3473393b274c274fbb8110d2e91d803b005aea11c1c51",
+    "config_path": "experiments/EXP-q05-readout-window/protocol.json",
+    "data": [
+      {
+        "path": "closure/inputs/q05_chiral_sector.json",
+        "sha256": "5cd7ac15da766e7218804bb8747beb9d7e39b289c7a07a67563c416a67d21080"
+      },
+      {
+        "path": "closure/inputs/q05_sector_transport.json",
+        "sha256": "dbf2212d6036f96cc4fb34da8b29606ad5ab8de96ffd7d64776f230571b78af5"
+      },
+      {
+        "path": "closure/inputs/q05_squared_contact.json",
+        "sha256": "8a0bde83cfa9e8e03587ed82bc12ac4587593f222e29fbcb888975f7a6a0ea7f"
+      },
+      {
+        "path": "closure/inputs/q05_weak_contact.json",
+        "sha256": "716a0f2d48e926926b909657dbdca3b505c5cc58bbf2dd9ef5a175bda7626cec"
+      },
+      {
+        "path": "closure/inputs/q05_detuning_window.json",
+        "sha256": "ecd41c24bc3218dac783a61bf2f8af2e3aa9e52280623029f0092f3fbac0c2c0"
+      },
+      {
+        "path": "experiments/EXP-q05-readout-window/PROTOCOL.md",
+        "sha256": "10a064268b903b229990d8036bb94dc819b5cface6b3c6328ac7aee671c9d9ee"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q05-readout-window/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:39:32.424497+00:00",
+    "finished_at_utc": "2026-11-30T20:39:43.717953+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "negative_control": true,
+        "full_rectangles_certified": true,
+        "exterior_failures_certified": true,
+        "projected_pilot_signs_checked": true
+      },
+      "outputs": {
+        "q05_readout_window": {
+          "producer": "Q-05",
+          "recipient": "Q10",
+          "interface": "IF-Q05-Q10-CHIRAL",
+          "reference_input": "q05_detuning_window",
+          "threshold": "0.99",
+          "delta_band": [
+            "-0.00005",
+            "0.00005"
+          ],
+          "observable": "min joint probability of register 1 and new kernel over all complex old inputs",
+          "nominal_time": "s0=Theta/epsilon; s=t*tau/hbar",
+          "theta": [
+            "59.37489712627727",
+            "59.37489712627728"
+          ],
+          "offset_convention": "positive magnitudes; s0-early <= s <= s0+late",
+          "energy_symmetry": "f(s,-delta)=f(s,delta) at every readout time",
+          "time_edge_resolution_s": "0.001",
+          "common_allowed_percent_for_16_32_64": {
+            "early": "0.71546123961534",
+            "late": "0.09509069107087"
+          },
+          "row_results": [
+            {
+              "epsilon": "1/8",
+              "nominal_s": [
+                "474.99917701021818",
+                "474.99917701021819"
+              ],
+              "status": "empty_at_nominal_resonance",
+              "nominal_resonance": [
+                "0.98737650380924",
+                "0.98737650380925"
+              ]
+            },
+            {
+              "epsilon": "1/16",
+              "nominal_s": [
+                "949.99835402043636",
+                "949.99835402043637"
+              ],
+              "status": "certified",
+              "nominal_band_min": [
+                "0.99349473917415",
+                "0.99349473917557"
+              ],
+              "early": {
+                "offset_inner_outer": [
+                  "7.76866000000000",
+                  "7.76912000000000"
+                ],
+                "relative_percent_inner_outer": [
+                  "0.81775510106124",
+                  "0.81780352219778"
+                ],
+                "guaranteed_relative_percent": "0.81775510106124",
+                "exterior_detuning_witness": "0",
+                "exterior_witness_upper": "0.98999897683900",
+                "exterior_band_min": [
+                  "0.98999897683754",
+                  "0.98999897683900"
+                ],
+                "certified_time_cells": 14,
+                "rectangle_minimum_lower": "0.99000039319939"
+              },
+              "late": {
+                "offset_inner_outer": [
+                  "0.90336000000000",
+                  "0.90383000000000"
+                ],
+                "relative_percent_inner_outer": [
+                  "0.09509069107087",
+                  "0.09514016484081"
+                ],
+                "guaranteed_relative_percent": "0.09509069107087",
+                "exterior_detuning_witness": "1/20000",
+                "exterior_witness_upper": "0.98999909338309",
+                "exterior_band_min": [
+                  "0.98999909338167",
+                  "0.98999909338309"
+                ],
+                "certified_time_cells": 7,
+                "rectangle_minimum_lower": "0.99000074253836"
+              },
+              "guaranteed_readout_s": [
+                "942.22969402043637",
+                "950.90171402043636"
+              ]
+            },
+            {
+              "epsilon": "1/32",
+              "nominal_s": [
+                "1899.99670804087272",
+                "1899.99670804087273"
+              ],
+              "status": "certified",
+              "nominal_band_min": [
+                "0.99423960948464",
+                "0.99423960948606"
+              ],
+              "early": {
+                "offset_inner_outer": [
+                  "15.68858000000000",
+                  "15.68904000000000"
+                ],
+                "relative_percent_inner_outer": [
+                  "0.82571616748624",
+                  "0.82574037805452"
+                ],
+                "guaranteed_relative_percent": "0.82571616748624",
+                "exterior_detuning_witness": "0",
+                "exterior_witness_upper": "0.98999953620112",
+                "exterior_band_min": [
+                  "0.98999953619970",
+                  "0.98999953620112"
+                ],
+                "certified_time_cells": 14,
+                "rectangle_minimum_lower": "0.99000002970444"
+              },
+              "late": {
+                "offset_inner_outer": [
+                  "2.56431000000000",
+                  "2.56478000000000"
+                ],
+                "relative_percent_inner_outer": [
+                  "0.13496391805036",
+                  "0.13498865493534"
+                ],
+                "guaranteed_relative_percent": "0.13496391805036",
+                "exterior_detuning_witness": "1/20000",
+                "exterior_witness_upper": "0.98999953546750",
+                "exterior_band_min": [
+                  "0.98999953546608",
+                  "0.98999953546750"
+                ],
+                "certified_time_cells": 8,
+                "rectangle_minimum_lower": "0.99000031923231"
+              },
+              "guaranteed_readout_s": [
+                "1884.30812804087273",
+                "1902.56101804087272"
+              ]
+            },
+            {
+              "epsilon": "1/64",
+              "nominal_s": [
+                "3799.99341608174544",
+                "3799.99341608174545"
+              ],
+              "status": "certified",
+              "nominal_band_min": [
+                "0.99154623523520",
+                "0.99154623523662"
+              ],
+              "early": {
+                "offset_inner_outer": [
+                  "27.18748000000000",
+                  "27.18794000000000"
+                ],
+                "relative_percent_inner_outer": [
+                  "0.71546123961534",
+                  "0.71547334489948"
+                ],
+                "guaranteed_relative_percent": "0.71546123961534",
+                "exterior_detuning_witness": "1/20000",
+                "exterior_witness_upper": "0.98999998775641",
+                "exterior_band_min": [
+                  "0.98999998775499",
+                  "0.98999998775641"
+                ],
+                "certified_time_cells": 28,
+                "rectangle_minimum_lower": "0.99000001016080"
+              },
+              "late": {
+                "offset_inner_outer": [
+                  "5.40202000000000",
+                  "5.40248000000000"
+                ],
+                "relative_percent_inner_outer": [
+                  "0.14215866735816",
+                  "0.14217077264231"
+                ],
+                "guaranteed_relative_percent": "0.14215866735816",
+                "exterior_detuning_witness": "1/20000",
+                "exterior_witness_upper": "0.98999972541626",
+                "exterior_band_min": [
+                  "0.98999972541484",
+                  "0.98999972541626"
+                ],
+                "certified_time_cells": 8,
+                "rectangle_minimum_lower": "0.99000000323600"
+              },
+              "guaranteed_readout_s": [
+                "3772.80593608174545",
+                "3805.39543608174544"
+              ],
+              "projection_pass_fail_order_reproduced": true,
+              "joint_at_positive_band_edge_relative_lateness": {
+                "1/1000": [
+                  "0.99165338927561",
+                  "0.99165338927562"
+                ],
+                "1/500": [
+                  "0.98751704679084",
+                  "0.98751704679085"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "a0e92f94e7172c79063bc015e9b9cb381457455915c411295d4bd0c541ef5b07"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Два внутренних допуска по времени на всём прямоугольнике уровня 99% и две внешние точки с нарушением, точность края не хуже 0,001 по s; контроль 1/8.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Когерентная конечная модель и постоянная в ходе одного приготовления однородная расстройка."
+    ],
+    "next_test": "Испытать допуски при изменяющейся в ходе одного чтения расстройке с заранее заданным законом изменения."
+  }
+}

@@ -222,3 +222,72 @@ class RegisterSwitch(unittest.TestCase):
                     reduced = brentq(lambda x: projected(x)-q, 0, outer, xtol=1e-16)
                     self.assertAlmostEqual(reduced, 0.000059841197, delta=1e-12)
                     self.assertLess(reduced, inner)
+
+    def test_uniform_readout_windows(self):
+        from scipy.optimize import brentq
+
+        data = packet('q05_readout_window')
+        n, h, twice_h1, edge, second, _, _, v, w = self.model_basis()
+        e = np.zeros_like(h)
+        for site in edge+second:
+            e[site,site] = 1
+        theta = 7*np.pi/np.linalg.svd(w.T@e@v,compute_uv=False).sum()
+        D = float(data['delta_band'][1])
+        q = float(data['threshold'])
+        self.assertEqual(D, 5e-5)
+        for d, row in zip((8,16,32,64),data['row_results'],strict=True):
+            s0 = theta*d
+            self.assertEqual(row['epsilon'],f'1/{d}')
+            def at_delta(delta):
+                k = np.block([[h,e/d],[e/d,twice_h1/2+delta*np.eye(n)]])
+                ev,vec = np.linalg.eigh(k)
+                source,target = vec[:n].T@v,w.T@vec[n:]
+                return lambda s: np.linalg.svd((target*np.exp(-1j*ev*s))@source,compute_uv=False)[-1]**2
+            with self.subTest(d=d):
+                if d==8:
+                    self.assertLess(at_delta(0)(s0),q)
+                    self.assertAlmostEqual(at_delta(0)(s0),float(row['nominal_resonance'][0]),delta=2e-12)
+                    continue
+                left,right = map(float,row['guaranteed_readout_s'])
+                for delta in np.linspace(-D,D,17):
+                    joint = at_delta(delta)
+                    self.assertGreaterEqual(min(joint(s) for s in np.linspace(left,right,23)),q)
+                for name,sign in [('early',-1),('late',1)]:
+                    side = row[name]
+                    inner,outer = map(float,side['offset_inner_outer'])
+                    self.assertLessEqual(outer-inner,0.001)
+                    self.assertAlmostEqual(s0+sign*inner,left if sign<0 else right,delta=1e-10)
+                    self.assertGreaterEqual(float(side['rectangle_minimum_lower']),q)
+                    witness = float(Fraction(side['exterior_detuning_witness']))
+                    for delta in (witness,-witness):
+                        joint = at_delta(delta)
+                        p = joint(s0+sign*outer)
+                        self.assertLess(p,q)
+                        self.assertLessEqual(p,float(side['exterior_witness_upper'])+2e-12)
+                        root = brentq(lambda t:joint(s0+sign*t)-q,inner,outer,xtol=1e-10)
+                        self.assertLess(inner,root)
+                        self.assertLess(root,outer)
+                if d==64:
+                    p = at_delta(D)
+                    for eta,bracket in row['joint_at_positive_band_edge_relative_lateness'].items():
+                        self.assertAlmostEqual(p(s0*(1+float(Fraction(eta)))),float(bracket[0]),delta=2e-12)
+        for name in ('early','late'):
+            expected = min(Fraction(r[name]['guaranteed_relative_percent']) for r in data['row_results'][1:])
+            self.assertEqual(Fraction(data['common_allowed_percent_for_16_32_64'][name]),expected)
+
+    def test_bernstein_interior_energy_minimum(self):
+        import runpy
+
+        check = runpy.run_path('experiments/EXP-q05-readout-window/check.py')
+        grid,degree = check['GRID'],check['DEG']
+        # The worst point 1/3 lies between the producer's equispaced nodes.
+        forms = []
+        for j in range(degree+1):
+            x = Fraction(j,degree)
+            p = Fraction(3,4)+(x-Fraction(1,3))**2/4
+            forms.append((int(grid*p),0,0,grid))
+        lo,hi,x = check['energy_minimum'](forms,(1,1),check['inverse_collocation']())
+        self.assertLessEqual(lo,Fraction(3,4))
+        self.assertGreaterEqual(hi,Fraction(3,4))
+        self.assertLessEqual(hi-lo,Fraction(1,10**10))
+        self.assertLess(abs(x-Fraction(1,3)),Fraction(1,1000))

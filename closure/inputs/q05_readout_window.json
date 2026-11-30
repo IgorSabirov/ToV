@@ -1,0 +1,211 @@
+{
+  "producer": "Q-05",
+  "recipient": "Q10",
+  "interface": "IF-Q05-Q10-CHIRAL",
+  "reference_input": "q05_detuning_window",
+  "threshold": "0.99",
+  "delta_band": [
+    "-0.00005",
+    "0.00005"
+  ],
+  "observable": "min joint probability of register 1 and new kernel over all complex old inputs",
+  "nominal_time": "s0=Theta/epsilon; s=t*tau/hbar",
+  "theta": [
+    "59.37489712627727",
+    "59.37489712627728"
+  ],
+  "offset_convention": "positive magnitudes; s0-early <= s <= s0+late",
+  "energy_symmetry": "f(s,-delta)=f(s,delta) at every readout time",
+  "time_edge_resolution_s": "0.001",
+  "common_allowed_percent_for_16_32_64": {
+    "early": "0.71546123961534",
+    "late": "0.09509069107087"
+  },
+  "row_results": [
+    {
+      "epsilon": "1/8",
+      "nominal_s": [
+        "474.99917701021818",
+        "474.99917701021819"
+      ],
+      "status": "empty_at_nominal_resonance",
+      "nominal_resonance": [
+        "0.98737650380924",
+        "0.98737650380925"
+      ]
+    },
+    {
+      "epsilon": "1/16",
+      "nominal_s": [
+        "949.99835402043636",
+        "949.99835402043637"
+      ],
+      "status": "certified",
+      "nominal_band_min": [
+        "0.99349473917415",
+        "0.99349473917557"
+      ],
+      "early": {
+        "offset_inner_outer": [
+          "7.76866000000000",
+          "7.76912000000000"
+        ],
+        "relative_percent_inner_outer": [
+          "0.81775510106124",
+          "0.81780352219778"
+        ],
+        "guaranteed_relative_percent": "0.81775510106124",
+        "exterior_detuning_witness": "0",
+        "exterior_witness_upper": "0.98999897683900",
+        "exterior_band_min": [
+          "0.98999897683754",
+          "0.98999897683900"
+        ],
+        "certified_time_cells": 14,
+        "rectangle_minimum_lower": "0.99000039319939"
+      },
+      "late": {
+        "offset_inner_outer": [
+          "0.90336000000000",
+          "0.90383000000000"
+        ],
+        "relative_percent_inner_outer": [
+          "0.09509069107087",
+          "0.09514016484081"
+        ],
+        "guaranteed_relative_percent": "0.09509069107087",
+        "exterior_detuning_witness": "1/20000",
+        "exterior_witness_upper": "0.98999909338309",
+        "exterior_band_min": [
+          "0.98999909338167",
+          "0.98999909338309"
+        ],
+        "certified_time_cells": 7,
+        "rectangle_minimum_lower": "0.99000074253836"
+      },
+      "guaranteed_readout_s": [
+        "942.22969402043637",
+        "950.90171402043636"
+      ]
+    },
+    {
+      "epsilon": "1/32",
+      "nominal_s": [
+        "1899.99670804087272",
+        "1899.99670804087273"
+      ],
+      "status": "certified",
+      "nominal_band_min": [
+        "0.99423960948464",
+        "0.99423960948606"
+      ],
+      "early": {
+        "offset_inner_outer": [
+          "15.68858000000000",
+          "15.68904000000000"
+        ],
+        "relative_percent_inner_outer": [
+          "0.82571616748624",
+          "0.82574037805452"
+        ],
+        "guaranteed_relative_percent": "0.82571616748624",
+        "exterior_detuning_witness": "0",
+        "exterior_witness_upper": "0.98999953620112",
+        "exterior_band_min": [
+          "0.98999953619970",
+          "0.98999953620112"
+        ],
+        "certified_time_cells": 14,
+        "rectangle_minimum_lower": "0.99000002970444"
+      },
+      "late": {
+        "offset_inner_outer": [
+          "2.56431000000000",
+          "2.56478000000000"
+        ],
+        "relative_percent_inner_outer": [
+          "0.13496391805036",
+          "0.13498865493534"
+        ],
+        "guaranteed_relative_percent": "0.13496391805036",
+        "exterior_detuning_witness": "1/20000",
+        "exterior_witness_upper": "0.98999953546750",
+        "exterior_band_min": [
+          "0.98999953546608",
+          "0.98999953546750"
+        ],
+        "certified_time_cells": 8,
+        "rectangle_minimum_lower": "0.99000031923231"
+      },
+      "guaranteed_readout_s": [
+        "1884.30812804087273",
+        "1902.56101804087272"
+      ]
+    },
+    {
+      "epsilon": "1/64",
+      "nominal_s": [
+        "3799.99341608174544",
+        "3799.99341608174545"
+      ],
+      "status": "certified",
+      "nominal_band_min": [
+        "0.99154623523520",
+        "0.99154623523662"
+      ],
+      "early": {
+        "offset_inner_outer": [
+          "27.18748000000000",
+          "27.18794000000000"
+        ],
+        "relative_percent_inner_outer": [
+          "0.71546123961534",
+          "0.71547334489948"
+        ],
+        "guaranteed_relative_percent": "0.71546123961534",
+        "exterior_detuning_witness": "1/20000",
+        "exterior_witness_upper": "0.98999998775641",
+        "exterior_band_min": [
+          "0.98999998775499",
+          "0.98999998775641"
+        ],
+        "certified_time_cells": 28,
+        "rectangle_minimum_lower": "0.99000001016080"
+      },
+      "late": {
+        "offset_inner_outer": [
+          "5.40202000000000",
+          "5.40248000000000"
+        ],
+        "relative_percent_inner_outer": [
+          "0.14215866735816",
+          "0.14217077264231"
+        ],
+        "guaranteed_relative_percent": "0.14215866735816",
+        "exterior_detuning_witness": "1/20000",
+        "exterior_witness_upper": "0.98999972541626",
+        "exterior_band_min": [
+          "0.98999972541484",
+          "0.98999972541626"
+        ],
+        "certified_time_cells": 8,
+        "rectangle_minimum_lower": "0.99000000323600"
+      },
+      "guaranteed_readout_s": [
+        "3772.80593608174545",
+        "3805.39543608174544"
+      ],
+      "projection_pass_fail_order_reproduced": true,
+      "joint_at_positive_band_edge_relative_lateness": {
+        "1/1000": [
+          "0.99165338927561",
+          "0.99165338927562"
+        ],
+        "1/500": [
+          "0.98751704679084",
+          "0.98751704679085"
+        ]
+      }
+    }
+  ]
+}
