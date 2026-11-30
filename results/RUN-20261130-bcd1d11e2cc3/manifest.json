@@ -1,0 +1,302 @@
+{
+  "run_id": "RUN-20261130-bcd1d11e2cc3",
+  "experiment_id": "EXP-x27-once-boundary",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "bbca62e78e1cda93d506f91b4dcc19743f4d1e87",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-x27-once-boundary/protocol.json",
+        "sha256": "b2574e3ca1f71226bf20df72fe6b8f1e1583c9bddde9696c7e896428625883f7"
+      },
+      {
+        "path": "experiments/EXP-x27-once-boundary/check.py",
+        "sha256": "0ac365741f19c4a28d7880cdbb15e05f271ea407fb010a35feab04698c752006"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-x27-once-boundary/permit.py",
+        "sha256": "03550bf648d98dae3c67a1e6caadc9dfed34c4ae6447bfb10c5ade2c9232bd44"
+      },
+      {
+        "path": "experiments/EXP-x27-once-boundary/once.py",
+        "sha256": "0437b9b228526953b71537388884653033f6375953e8c40114461e4831c70c25"
+      },
+      {
+        "path": "experiments/EXP-x27-once-boundary/checks.py",
+        "sha256": "647d621b5212179b2018cedbe4e2cd70f4960cd33a0d0ad26d303a9896a2b283"
+      },
+      {
+        "path": "experiments/EXP-x27-once-boundary/graph_audit.py",
+        "sha256": "abc085bb0343faf9048b23f67a18d92703fc55a14021a5f5bb1d369b93f4437d"
+      },
+      {
+        "path": "experiments/EXP-x27-combined-kernel/bench.py",
+        "sha256": "55bf9c236befb82803825524ea4d30c3a8a62767019d703f0380f686155e2525"
+      },
+      {
+        "path": "experiments/EXP-x27-combined-kernel/combined.py",
+        "sha256": "4945ea9cd00e32a76734369b22bae781e02f6e4b972f968d405034777b8780a3"
+      },
+      {
+        "path": "experiments/EXP-x27-hq-g0/kernel.py",
+        "sha256": "c36160b9f47aa0d4cd90a054712533b7bc92ffc3498db4f34d5ea216ee5e0d50"
+      },
+      {
+        "path": "experiments/EXP-x27-hq-g0/quotient.py",
+        "sha256": "9c93818510ad94d8bff6ac252f8f356cd44762aa50fcb80c90069b6b01c0d4b6"
+      },
+      {
+        "path": "experiments/EXP-x27-hq-g0/reference_check.py",
+        "sha256": "08b612e29d038345cc40e1c3d34dc6067cb97a51aae10e917c573b02ef24f619"
+      },
+      {
+        "path": "experiments/EXP-x27-hq-g0/source_data.py",
+        "sha256": "7c80daa2e47b7c332df693379c5ebb94ccde25a56e4f9041161a9a83a8e9e545"
+      },
+      {
+        "path": "experiments/EXP-x27-repair-or-rebuild/refusal.py",
+        "sha256": "377d893b18e11bf2f4aa6cf15b461e7e2d1c0999b0df556b6268e609714cf7b1"
+      },
+      {
+        "path": "experiments/EXP-x27-repair-or-rebuild/recovery.py",
+        "sha256": "69924849ed4819cfbb6fcb2fa1afd503d19662057877051f43e0ae740cc4c88f"
+      },
+      {
+        "path": "experiments/EXP-x27-successor-readiness/model.py",
+        "sha256": "7008cebbbff051e5a7303dea301117008a87da33fcbb1bc9f28967a50751d73a"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "b2574e3ca1f71226bf20df72fe6b8f1e1583c9bddde9696c7e896428625883f7",
+    "config_path": "experiments/EXP-x27-once-boundary/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-x27-once-boundary/PREREG.md",
+        "sha256": "87325865c988e31fa4faadb9b1f85719f89dd996f81c350f793b4162ea4d3431"
+      },
+      {
+        "path": "experiments/EXP-x27-once-boundary/FORECAST.json",
+        "sha256": "ea0d9495231fecf0c55760bc8ed30d5f456057ff6cfe0706c6aaa53eb0d912b5"
+      },
+      {
+        "path": "experiments/EXP-x27-hq-g0/source_data.json",
+        "sha256": "84060b4ce29236a3bc48078713bf7e975ba78f1673692c3a596dfd9bc19e9035"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 experiments/EXP-x27-once-boundary/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T17:36:50.557904+00:00",
+    "finished_at_utc": "2026-11-30T17:36:56.613301+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "artifact": {
+        "bytes": 567200,
+        "name": "evidence.jsonl.xz",
+        "sha256": "6dcbecd08e39f6f3870ead3d22ee04cce10245092443eae23dc8a0537d83d576"
+      },
+      "assertions": {
+        "answer_commits_before_issuance": true,
+        "bare_projection": true,
+        "follow_oracle": true,
+        "full_graph_total": true,
+        "independent_refinement": true,
+        "native_grid": true,
+        "paired_futures": true,
+        "rich_native_replay": true
+      },
+      "boundary": {
+        "first_requests": 64,
+        "paired_histories": 32,
+        "paired_outcomes": {
+          "live/+0/REQUEST_REFUSED": 32,
+          "live/+4/REQUEST_REFUSED": 32,
+          "live5/+0/RESOURCE_EXHAUSTED": 32,
+          "live5/+4/SUCCESS": 32
+        },
+        "record_controls": 12,
+        "stock_cells": 160,
+        "stock_outcomes": {
+          "RESOURCE_EXHAUSTED/NOT_REACHED": 64,
+          "SUCCESS/ISSUED": 80,
+          "SUCCESS/ISSUE_FAILED": 16
+        }
+      },
+      "graph": {
+        "additional_paths": 39936,
+        "all_classes": 5343,
+        "boundary_edges": 9216,
+        "boundary_nodes": 576,
+        "edges": 148064,
+        "follow_status": {
+          "REQUEST_REFUSED": 13312,
+          "RESOURCE_EXHAUSTED": 23296,
+          "SUCCESS": 3328
+        },
+        "full": {
+          "H-Q-R1": {
+            "bare": 352,
+            "classes": 1560,
+            "original_eight": 1384,
+            "states": 31824
+          },
+          "H-Q-R2": {
+            "bare": 676,
+            "classes": 2924,
+            "original_eight": 2628,
+            "states": 31824
+          },
+          "H-Q-control": {
+            "bare": 1203,
+            "classes": 5115,
+            "original_eight": 4627,
+            "states": 69176
+          },
+          "H-Q-task": {
+            "bare": 735,
+            "classes": 2775,
+            "original_eight": 2503,
+            "states": 44824
+          }
+        },
+        "gap_edges": 0,
+        "issue": {
+          "ISSUED": 1664,
+          "ISSUE_FAILED": 832,
+          "NOT_REACHED": 1248
+        },
+        "leaves": 359,
+        "original_schedules": 148992,
+        "roots": 1192,
+        "rounds": 7,
+        "states": 74648,
+        "statuses": {
+          "ABSTAINED": 768,
+          "APPARATUS_DEGRADED": 37896,
+          "REPAIR_FAILED": 7488,
+          "RESOURCE_EXHAUSTED": 54888,
+          "SUCCESS": 47952
+        },
+        "stop_only": {
+          "H-Q-R1": {
+            "bare": 352,
+            "classes": 1560,
+            "original_eight": 1384,
+            "states": 31824
+          },
+          "H-Q-R2": {
+            "bare": 676,
+            "classes": 2924,
+            "original_eight": 2628,
+            "states": 31824
+          },
+          "H-Q-control": {
+            "bare": 1203,
+            "classes": 5115,
+            "original_eight": 4627,
+            "states": 69176
+          },
+          "H-Q-task": {
+            "bare": 735,
+            "classes": 2775,
+            "original_eight": 2503,
+            "states": 44824
+          }
+        }
+      },
+      "grid": {
+        "native_defined": 3888,
+        "native_gap_completed": 1872
+      },
+      "integrated_pairs": 16,
+      "rich_profiles": 1168
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "3c184c585f446eb3c1d9e06bf850956887c358ccddf6dc20a9069a70f3ac9142"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence.jsonl.xz",
+      "sha256": "6dcbecd08e39f6f3870ead3d22ee04cce10245092443eae23dc8a0537d83d576"
+    },
+    {
+      "path": "repeat.json",
+      "sha256": "d901d9475ce5743a510e4ddeef0be534b979034c15c13cacdc5796617fc22549"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Оба плеча сохраняют первый ответ. После общей подачи 4F из 32 подготовок новый запрос исполнили 0/32 в плече 4F и 32/32 в плече 5F. На 148 064 достижимых стрелках разрывов нет. Четыре разбиения 2775/5115/1560/2924.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Конечное расширение #36, одно внешнее продолжение и явная политика однократной выдачи. Физическое здоровье, метрическое время и внешнее переиздание записей не проверяются."
+    ],
+    "next_test": "Сравнить другие политики выдачи и восстановления незавершённой записи при тех же наблюдениях."
+  },
+  "resource_plan": {
+    "environment": "same local AI CPU",
+    "processes_per_run": 1,
+    "additional_cost": 0,
+    "calibration_seconds": [
+      0.921,
+      0.942
+    ],
+    "pilot": {
+      "roots": 46,
+      "states": 5002,
+      "edges": 8776,
+      "initial_schedules": 5496,
+      "follow_schedules": 2496,
+      "g0_runs": 1440
+    },
+    "deep": {
+      "roots": 1192,
+      "initial_schedules": 148992,
+      "g0_runs": 5760,
+      "paired_histories": 32,
+      "rich_replays": 1168
+    },
+    "point_seconds": 9,
+    "interval_seconds": [
+      3,
+      30
+    ],
+    "method": "Pilot includes all local series; graph and paths grow with the declared roots, G0 grid grows fourfold. Previous full graph took 3.6 s. Allow for a second graph, compression and the additional reachable follow-up transitions; exclude publication and independent certificate audit."
+  },
+  "resource_actual": {
+    "wall_seconds": 6.055397,
+    "repeat_seconds": 5.800438,
+    "external_charge": 0,
+    "repeat_run_id": "RUN-20261130-590b5433b9b5",
+    "stdout_and_certificate_byte_identical": true
+  }
+}

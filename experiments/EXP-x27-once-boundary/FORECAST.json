@@ -1,0 +1,30 @@
+{
+  "environment": "same local AI CPU",
+  "processes_per_run": 1,
+  "additional_cost": 0,
+  "calibration_seconds": [
+    0.921,
+    0.942
+  ],
+  "pilot": {
+    "roots": 46,
+    "states": 5002,
+    "edges": 8776,
+    "initial_schedules": 5496,
+    "follow_schedules": 2496,
+    "g0_runs": 1440
+  },
+  "deep": {
+    "roots": 1192,
+    "initial_schedules": 148992,
+    "g0_runs": 5760,
+    "paired_histories": 32,
+    "rich_replays": 1168
+  },
+  "point_seconds": 9,
+  "interval_seconds": [
+    3,
+    30
+  ],
+  "method": "Pilot includes all local series; graph and paths grow with the declared roots, G0 grid grows fourfold. Previous full graph took 3.6 s. Allow for a second graph, compression and the additional reachable follow-up transitions; exclude publication and independent certificate audit."
+}

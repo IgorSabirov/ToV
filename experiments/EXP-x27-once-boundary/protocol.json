@@ -1,0 +1,46 @@
+{
+  "id": "EXP-x27-once-boundary",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-X27-HQ",
+    "IF-C2-U010"
+  ],
+  "sources": [
+    "SRC-X27-SCOPE",
+    "SRC-U010-PLAN"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Первый реально выданный бит, отдельный исход выдачи D.once, два бюджета и ответ на независимое продолжение.",
+  "criterion": "Проверить порог 4F/5F, 32 парных сравнения, все разрешённые исходные пути и продолжения, сетку G0 и четыре разбиения H-Q.",
+  "argument": "Списание после реально совершённых операций и перенос полного локального состояния отличают успех работы от сохранения права. Продолжение из состояния без права не может прочесть D.once.",
+  "limit": "Конечное расширение #36, одно внешнее продолжение и явная политика однократной выдачи. Физическое здоровье, метрическое время и внешнее переиздание записей не проверяются.",
+  "next_test": "Сравнить другие политики выдачи и восстановления незавершённой записи при тех же наблюдениях.",
+  "code_paths": [
+    "experiments/EXP-x27-once-boundary/permit.py",
+    "experiments/EXP-x27-once-boundary/once.py",
+    "experiments/EXP-x27-once-boundary/checks.py",
+    "experiments/EXP-x27-once-boundary/graph_audit.py",
+    "experiments/EXP-x27-combined-kernel/bench.py",
+    "experiments/EXP-x27-combined-kernel/combined.py",
+    "experiments/EXP-x27-hq-g0/kernel.py",
+    "experiments/EXP-x27-hq-g0/quotient.py",
+    "experiments/EXP-x27-hq-g0/reference_check.py",
+    "experiments/EXP-x27-hq-g0/source_data.py",
+    "experiments/EXP-x27-repair-or-rebuild/refusal.py",
+    "experiments/EXP-x27-repair-or-rebuild/recovery.py",
+    "experiments/EXP-x27-successor-readiness/model.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-x27-once-boundary/PREREG.md",
+    "experiments/EXP-x27-once-boundary/FORECAST.json",
+    "experiments/EXP-x27-hq-g0/source_data.json"
+  ]
+}
