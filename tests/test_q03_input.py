@@ -54,3 +54,15 @@ class Q03Input(unittest.TestCase):
         self.assertEqual(data, manifest['diagnostics']['details'])
         self.assertEqual(packet['witness'], [r for r in data['rows'] if r['N0'] == packet['N0']])
         self.assertEqual(packet['max_fraction_error'], data['max_fraction_error'])
+
+    def test_split_conductance_delivers_both_laws_and_geometric_readout(self):
+        key = 'marked_circle_split_conductance'
+        packet = read(f'closure/inputs/{key}.json')
+        self.assertIn(key, read('closure/Q10.json')['outputs']['Q-03'])
+        source = read(packet['source_stdout'])
+        manifest = read(packet['source_manifest'])
+        self.assertEqual((manifest['experiment_id'], manifest['status']), (packet['experiment'], 'passed'))
+        self.assertEqual(manifest['source']['commit'], packet['forecast_commit'])
+        self.assertEqual(source, manifest['diagnostics']['details'])
+        self.assertEqual(packet['witness'], [r for r in source['rows'] if r['N0'] == 24])
+        self.assertEqual([p['placement'] for p in packet['witness']], ['reference', 'holdout'])
