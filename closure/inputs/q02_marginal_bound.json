@@ -1,0 +1,22 @@
+{
+  "producer": "Q-02",
+  "recipient": "Q10",
+  "interface": "IF-Q02-Q10-TRANSPORT",
+  "time": 2,
+  "port": "right daughter",
+  "observable": "unconditional energy B minus A",
+  "cells_per_time_unit": 384,
+  "upper": -0.0017142416819449,
+  "entrance_only_upper": -0.0006597582499992,
+  "two_marginal_upper": -0.0017142416819449,
+  "upper_numerator": -17142416819449,
+  "upper_denominator": 10000000000000000,
+  "strictly_negative": true,
+  "entrance_alone_suffices": true,
+  "rank_example_contrast": -0.002503841744745874,
+  "marginal_absolute_allowance": 5e-07,
+  "corner_absolute_allowance": 1e-05,
+  "regular_cell_interpolation": 0.00020684136284722222,
+  "early_entrance_upper_mass": 1.9e-06,
+  "scope": "One common one-entry/one-exit causal probability measure, fixed ring operators and A/B, t=2. No rank pairing required."
+}

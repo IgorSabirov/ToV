@@ -1,0 +1,45 @@
+{
+  "id": "EXP-q02-marginal-bound",
+  "version": 1,
+  "package": "A",
+  "question_ids": [
+    "Q-02"
+  ],
+  "interfaces": [
+    "IF-Q02-Q10-TRANSPORT"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-R133-MARK",
+    "SRC-R133-PORT-ENERGY"
+  ],
+  "entry": "bound.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "code_paths": [
+    "experiments/EXP-q02-marginal-bound/operators.py",
+    "experiments/EXP-q02-marginal-bound/marginals.py",
+    "experiments/EXP-q02-marginal-bound/certificate.py",
+    "experiments/EXP-q02-free-arrival/compare.py",
+    "experiments/EXP-q02-free-arrival/schedule.py",
+    "experiments/EXP-q02-bounded-seam/check.py",
+    "experiments/EXP-q02-bounded-seam/propagate.py",
+    "experiments/EXP-q02-seam-work/check.py",
+    "experiments/EXP-q02-receiver-rewrite/model.py",
+    "experiments/EXP-q02-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "data_paths": [
+    "closure/inputs/q02_paired_orientation.json",
+    "closure/inputs/q02_free_arrival.json",
+    "experiments/EXP-q02-marginal-bound/PROTOCOL.md"
+  ],
+  "observable": "Верхние границы безусловного B−A правой дочери для всех причинных сопряжений непрерывных времён входа и выхода.",
+  "criterion": "Определить знак рациональной верхней границы с поправками на ячейки, крайние истории, вычисление операторов и маргинальных масс.",
+  "argument": "Двойственная мажоранта проверяется по всем ячейкам в целых числах, а непрерывное изменение стоимости ограничено второй производной. Маргиналы считаются на прямой.",
+  "limit": "Две прежние подготовки, фиксированные операторы, общее причинное расписание с одним входом и выходом, t=2.",
+  "next_test": "Проверить, сохраняется ли знак на интервале времени около отсечки при всех допустимых связях."
+}
