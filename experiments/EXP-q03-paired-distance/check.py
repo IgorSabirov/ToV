@@ -83,7 +83,7 @@ def read_arcs(state, markers):
                 fraction=str(Fraction(distance[p], lap)))
 
 
-def read_spectrum(state, port, edge_unit, g):
+def scalar_matrix(state, port, edge_unit, g):
     # Build on the named cycle directly. The readout has no second marker or arc data.
     index = {v: j for j, (v, _) in enumerate(state)}
     n = len(index)
@@ -97,6 +97,12 @@ def read_spectrum(state, port, edge_unit, g):
     matrix[mark, mark] -= g/edge_unit
     matrix[-1, -1] = -U
     matrix[mark, -1] = matrix[-1, mark] = H/edge_unit**0.5
+    return matrix, index
+
+
+def read_spectrum(state, port, edge_unit, g):
+    matrix, index = scalar_matrix(state, port, edge_unit, g)
+    mark = index[port]
     energies, vectors = eigh(matrix, subset_by_index=(0, 6))
     weight = vectors[mark]**2 + vectors[-1]**2
     nodes = weight < 1e-12
