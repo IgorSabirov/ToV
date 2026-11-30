@@ -1,0 +1,291 @@
+{
+  "assertions": {
+    "short_coverage": true,
+    "full_schedules": true,
+    "balances": true,
+    "parent_replay": true,
+    "renaming": true
+  },
+  "profile": "deep",
+  "forecast_met": true,
+  "short_readings": {
+    "free": {
+      "impulse_yes": {
+        "owner": 30,
+        "word": 6,
+        "register": [
+          4,
+          3
+        ],
+        "answer": 0
+      },
+      "port_yes": {
+        "owner": 30,
+        "word": 2,
+        "register": [
+          4,
+          3
+        ],
+        "answer": 1
+      },
+      "common_no": {
+        "owner": 30,
+        "word": 6,
+        "register": [
+          4,
+          3
+        ],
+        "answer": 0
+      }
+    },
+    "I0": {
+      "impulse_yes": {
+        "owner": 30,
+        "word": 2,
+        "register": [
+          4,
+          3
+        ],
+        "answer": 1
+      },
+      "port_yes": {
+        "owner": 30,
+        "word": 2,
+        "register": [
+          4,
+          3
+        ],
+        "answer": 1
+      },
+      "common_no": {
+        "owner": 30,
+        "word": 2,
+        "register": [
+          4,
+          3
+        ],
+        "answer": 1
+      }
+    },
+    "Q0": {
+      "impulse_yes": {
+        "owner": 30,
+        "word": 6,
+        "register": [
+          4,
+          3
+        ],
+        "answer": 0
+      },
+      "port_yes": {
+        "owner": 30,
+        "word": 2,
+        "register": [
+          4,
+          3
+        ],
+        "answer": 1
+      },
+      "common_no": {
+        "owner": 30,
+        "word": 6,
+        "register": [
+          4,
+          3
+        ],
+        "answer": 0
+      }
+    }
+  },
+  "equal_after_reset": {
+    "I0": {
+      "port_yes": true,
+      "impulse_yes": true
+    },
+    "Q0": {
+      "port_yes": false,
+      "impulse_yes": true
+    }
+  },
+  "orbit": "material_cycle",
+  "cycle": {
+    "start": 0,
+    "period": 78,
+    "first_return": 78,
+    "same_named_input": false,
+    "start_cuts": [
+      [
+        0,
+        4,
+        0,
+        5,
+        3
+      ],
+      [
+        12,
+        4,
+        0,
+        5,
+        3
+      ]
+    ],
+    "return_cuts": [
+      [
+        216,
+        158,
+        139,
+        159,
+        161
+      ],
+      [
+        217,
+        158,
+        139,
+        159,
+        161
+      ]
+    ]
+  },
+  "verified_steps_per_order": 156,
+  "masked": [
+    {
+      "t": 0,
+      "right_candidates": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "left_LR": [
+        {
+          "side": "L",
+          "candidate": [
+            4,
+            5
+          ],
+          "eligible": false,
+          "used": false
+        },
+        {
+          "side": "L",
+          "candidate": [
+            4,
+            5
+          ],
+          "eligible": false,
+          "used": false
+        }
+      ]
+    },
+    {
+      "t": 46,
+      "right_candidates": [
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "left_LR": [
+        {
+          "side": "L",
+          "candidate": [
+            2,
+            3
+          ],
+          "eligible": false,
+          "used": false
+        },
+        {
+          "side": "L",
+          "candidate": [
+            2,
+            3
+          ],
+          "eligible": false,
+          "used": false
+        }
+      ]
+    }
+  ],
+  "intervention_budgets": {
+    "impulse_yes": {
+      "I0": [
+        [
+          10,
+          6
+        ],
+        [
+          9,
+          5
+        ]
+      ],
+      "Q0": [
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          6
+        ]
+      ]
+    },
+    "port_yes": {
+      "I0": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          5
+        ]
+      ],
+      "Q0": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          5
+        ]
+      ]
+    },
+    "common_no": {
+      "I0": [
+        [
+          10,
+          7
+        ],
+        [
+          9,
+          5
+        ]
+      ],
+      "Q0": [
+        [
+          10,
+          7
+        ],
+        [
+          10,
+          6
+        ]
+      ]
+    }
+  },
+  "trace_sha256": "788e0923dee16e5854ad22224080d0826a5f54b1eb4ca99307afa5767e5f0e18",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}
