@@ -1,0 +1,17 @@
+{
+  "id": "EXP-r133-second-step-pair",
+  "version": 1,
+  "package": "A",
+  "question_ids": ["Q-02"],
+  "interfaces": ["IF-C2-F"],
+  "sources": ["SRC-R133-MARK", "SRC-R133-SPINOR"],
+  "entry": "check.py",
+  "profiles": ["fast","deep"],
+  "code_paths": ["experiments/EXP-r133-second-step-pair/second_geometry.py","experiments/EXP-r133-two-output-vertices/check.py","experiments/EXP-r133-two-output-vertices/geometry.py","experiments/EXP-r133-marked-spinor/check.py","experiments/EXP-r130-crosscheck/r130_reference.py"],
+  "data_paths": ["experiments/EXP-r133-second-step-pair/PROTOCOL.md","experiments/EXP-r133-two-output-vertices/PROTOCOL.md","experiments/EXP-r133-marked-spinor/PROTOCOL.md","results/RUN-20261130-7c6f1336a05f/stdout.txt"],
+  "observable": "Домены второго локального правила, полный именованный конец и материальный перенос с продолженным пробником.",
+  "criterion": "У всех 32 продолжений зарегистрирован структурный исход. Для допущенных графов сверяются поля, полные спиновые карты, проекторы и комплексный контакт. Отказы не получают материального показания.",
+  "argument": "Имя K и его метка восстанавливают пару, из которой вычисляются p′ и J(m,q′); второй Q определяет место физического носителя и связь чтения.",
+  "limit": "Два шага и одна заранее названная форма второго взаимодействия. Для остальных локальных механизмов и последующих шагов замыкание открыто.",
+  "next_test": "Исследовать локальные отказы второго шага и условия продолжения на следующем шаге."
+}
