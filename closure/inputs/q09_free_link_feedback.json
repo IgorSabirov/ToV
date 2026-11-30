@@ -1,0 +1,73 @@
+{
+  "producer": "Q-09",
+  "recipient": "Q10",
+  "interface": "IF-Q09-Q10-GAUGE",
+  "initial_snapshot": "RUN-20261130-bccadedcc86a",
+  "uniform_proposals": "18 links times 2 signs",
+  "threshold": "one shared uniform u on [0,1]",
+  "read_time": 2,
+  "units": "squared initial lattice edge",
+  "physical_geometry_response": null,
+  "proposals": 36,
+  "changed_acceptance": 11,
+  "paired_disagreement": 0.014737877998138105,
+  "branches": {
+    "feedback": {
+      "acceptance": 0.2977621220018619,
+      "mean_Re_W_left": -0.3553386234938248,
+      "mean_area": 4.051456831134767
+    },
+    "fixed_measure": {
+      "acceptance": 0.3125,
+      "mean_Re_W_left": -0.3333333333333333,
+      "mean_area": 4.039734734429254
+    }
+  },
+  "mean_paired_area_contrast": 0.011722096705513588,
+  "joint_distributions": {
+    "feedback": [
+      {
+        "Re_W_left": "-1/2",
+        "area": "4219/1024",
+        "probability": 0.8862656557759159
+      },
+      {
+        "Re_W_left": "-1/2",
+        "area": "18985/4096",
+        "probability": 0.017293426553300652
+      },
+      {
+        "Re_W_left": "1",
+        "area": "51/16",
+        "probability": 0.07240125468857027
+      },
+      {
+        "Re_W_left": "1",
+        "area": "15165/4096",
+        "probability": 0.024039662982213203
+      }
+    ],
+    "fixed_measure": [
+      {
+        "Re_W_left": "-1/2",
+        "area": "4219/1024",
+        "probability": 0.8715277777777778
+      },
+      {
+        "Re_W_left": "-1/2",
+        "area": "18985/4096",
+        "probability": 0.017361111111111112
+      },
+      {
+        "Re_W_left": "1",
+        "area": "51/16",
+        "probability": 0.08333333333333333
+      },
+      {
+        "Re_W_left": "1",
+        "area": "15165/4096",
+        "probability": 0.027777777777777776
+      }
+    ]
+  }
+}
