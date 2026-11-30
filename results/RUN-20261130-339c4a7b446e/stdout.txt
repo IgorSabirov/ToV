@@ -1,0 +1,468 @@
+{
+  "assertions": {
+    "complete": true,
+    "closed_material": true,
+    "conserved_and_named_schedules": true,
+    "certified_pairs": true
+  },
+  "findings": [
+    {
+      "left": 1,
+      "periods": {
+        "-2": 50,
+        "-1": 50,
+        "0": 64,
+        "1": 64,
+        "2": 64
+      },
+      "pairs": [
+        {
+          "pair": [
+            -2,
+            -1
+          ],
+          "first": {
+            "external": null,
+            "owner": null,
+            "read": null
+          },
+          "confined_all_phases": true,
+          "joint_period": 50
+        },
+        {
+          "pair": [
+            -2,
+            0
+          ],
+          "first": {
+            "external": "I6",
+            "owner": "Q6",
+            "read": "Q6"
+          },
+          "confined_all_phases": false,
+          "joint_period": null
+        },
+        {
+          "pair": [
+            -2,
+            1
+          ],
+          "first": {
+            "external": "I6",
+            "owner": "Q6",
+            "read": "Q6"
+          },
+          "confined_all_phases": false,
+          "joint_period": null
+        },
+        {
+          "pair": [
+            -2,
+            2
+          ],
+          "first": {
+            "external": "I6",
+            "owner": "Q6",
+            "read": "Q6"
+          },
+          "confined_all_phases": false,
+          "joint_period": null
+        },
+        {
+          "pair": [
+            -1,
+            0
+          ],
+          "first": {
+            "external": "I6",
+            "owner": "Q6",
+            "read": "Q6"
+          },
+          "confined_all_phases": false,
+          "joint_period": null
+        },
+        {
+          "pair": [
+            -1,
+            1
+          ],
+          "first": {
+            "external": "I6",
+            "owner": "Q6",
+            "read": "Q6"
+          },
+          "confined_all_phases": false,
+          "joint_period": null
+        },
+        {
+          "pair": [
+            -1,
+            2
+          ],
+          "first": {
+            "external": "I6",
+            "owner": "Q6",
+            "read": "Q6"
+          },
+          "confined_all_phases": false,
+          "joint_period": null
+        },
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "first": {
+            "external": null,
+            "owner": null,
+            "read": null
+          },
+          "confined_all_phases": true,
+          "joint_period": 64
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "first": {
+            "external": null,
+            "owner": null,
+            "read": null
+          },
+          "confined_all_phases": true,
+          "joint_period": 64
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "first": {
+            "external": null,
+            "owner": null,
+            "read": null
+          },
+          "confined_all_phases": true,
+          "joint_period": 64
+        }
+      ],
+      "classes": [
+        [
+          -2,
+          -1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "counts": [
+        {
+          "impulses": [
+            -2,
+            -1
+          ],
+          "yes": 2,
+          "no": 0
+        },
+        {
+          "impulses": [
+            0,
+            1,
+            2
+          ],
+          "yes": 1,
+          "no": 2
+        }
+      ],
+      "Q6_bits": {
+        "-2": 0,
+        "-1": 0,
+        "0": 1,
+        "1": 1,
+        "2": 1
+      },
+      "masked": [
+        {
+          "t": 0,
+          "impulses": [
+            0,
+            1,
+            2
+          ],
+          "R": [
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "L": [
+            4,
+            4
+          ]
+        }
+      ],
+      "best_G0": 4,
+      "complemented_Q6": 4,
+      "best_exact_j": 2,
+      "Q6_sufficient": true
+    },
+    {
+      "left": 2,
+      "periods": {
+        "-2": 64,
+        "-1": 64,
+        "0": 78,
+        "1": 78,
+        "2": 78
+      },
+      "pairs": [
+        {
+          "pair": [
+            -2,
+            -1
+          ],
+          "first": {
+            "external": null,
+            "owner": null,
+            "read": null
+          },
+          "confined_all_phases": true,
+          "joint_period": 64
+        },
+        {
+          "pair": [
+            -2,
+            0
+          ],
+          "first": {
+            "external": "I6",
+            "owner": "Q6",
+            "read": "Q6"
+          },
+          "confined_all_phases": false,
+          "joint_period": null
+        },
+        {
+          "pair": [
+            -2,
+            1
+          ],
+          "first": {
+            "external": "I6",
+            "owner": "Q6",
+            "read": "Q6"
+          },
+          "confined_all_phases": false,
+          "joint_period": null
+        },
+        {
+          "pair": [
+            -2,
+            2
+          ],
+          "first": {
+            "external": "I6",
+            "owner": "Q6",
+            "read": "Q6"
+          },
+          "confined_all_phases": false,
+          "joint_period": null
+        },
+        {
+          "pair": [
+            -1,
+            0
+          ],
+          "first": {
+            "external": "I6",
+            "owner": "Q6",
+            "read": "Q6"
+          },
+          "confined_all_phases": false,
+          "joint_period": null
+        },
+        {
+          "pair": [
+            -1,
+            1
+          ],
+          "first": {
+            "external": "I6",
+            "owner": "Q6",
+            "read": "Q6"
+          },
+          "confined_all_phases": false,
+          "joint_period": null
+        },
+        {
+          "pair": [
+            -1,
+            2
+          ],
+          "first": {
+            "external": "I6",
+            "owner": "Q6",
+            "read": "Q6"
+          },
+          "confined_all_phases": false,
+          "joint_period": null
+        },
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "first": {
+            "external": null,
+            "owner": null,
+            "read": null
+          },
+          "confined_all_phases": true,
+          "joint_period": 78
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "first": {
+            "external": null,
+            "owner": null,
+            "read": null
+          },
+          "confined_all_phases": true,
+          "joint_period": 78
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "first": {
+            "external": null,
+            "owner": null,
+            "read": null
+          },
+          "confined_all_phases": true,
+          "joint_period": 78
+        }
+      ],
+      "classes": [
+        [
+          -2,
+          -1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "counts": [
+        {
+          "impulses": [
+            -2,
+            -1
+          ],
+          "yes": 2,
+          "no": 0
+        },
+        {
+          "impulses": [
+            0,
+            1,
+            2
+          ],
+          "yes": 1,
+          "no": 2
+        }
+      ],
+      "Q6_bits": {
+        "-2": 0,
+        "-1": 0,
+        "0": 1,
+        "1": 1,
+        "2": 1
+      },
+      "masked": [
+        {
+          "t": 0,
+          "impulses": [
+            0,
+            1,
+            2
+          ],
+          "R": [
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "L": [
+            4,
+            5
+          ]
+        },
+        {
+          "t": 46,
+          "impulses": [
+            0,
+            1,
+            2
+          ],
+          "R": [
+            [
+              6,
+              5
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "L": [
+            2,
+            3
+          ]
+        }
+      ],
+      "best_G0": 4,
+      "complemented_Q6": 4,
+      "best_exact_j": 2,
+      "Q6_sufficient": true
+    }
+  ],
+  "uniform_best_G0": 8,
+  "uniform_rule_Q6": 8,
+  "uniform_best_exact_j": 4,
+  "branch_steps": 2616,
+  "trace_sha256": "9d87a144b2417700d3d264534aa44f7154a837274436aeb32e76aa062c713c03",
+  "profile": "deep",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}
