@@ -1,0 +1,45 @@
+{
+  "id": "EXP-q10-left-classes",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-ADD-HX"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q10-veto-lineage/native.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt",
+    "experiments/EXP-q10-lorentz/seams.py",
+    "experiments/EXP-q10-veto-arrival/ordered.py",
+    "experiments/EXP-q10-local-arrival/arrival.py",
+    "experiments/EXP-q10-veto-lineage/journal.py",
+    "experiments/EXP-q10-native-writer/check.py",
+    "experiments/EXP-q10-delayed-reset/check.py",
+    "experiments/EXP-q10-left-shift/check.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-left-classes/PLAN.md"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Первый внешний след, имя и локальные чтения b₁(L) для всех пар правых импульсов; равенство бесконечных историй.",
+  "criterion": "Определить классы полных историй при двух левых вето, проверить достаточность Q₆ и оптимальные оценки для G₀ и j_R при равном весе.",
+  "argument": "Исполнить десять приготовлений при LR/RL до материального возврата; сравнить каждую пару на обоих полушагах и удостоверить продолжение по фазам.",
+  "limit": "Таблица A, маски (5,5), энергии (3,3), левый импульс известен и равен 1 или 2. Доступны только собственные штатные наблюдения исходного L.",
+  "next_test": "Изменить один параметр приготовления и проверить, сохраняются ли группы правых импульсов."
+}
