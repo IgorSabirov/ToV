@@ -1,0 +1,1088 @@
+{
+  "assertions": {
+    "same_first_named_cuts": true,
+    "first_marked_counter": true,
+    "affine_identity_at_every_first_cut": true,
+    "affine_identity_at_each_first_contact": true,
+    "all_initial_free_sums": true,
+    "kinetic_contrast": true,
+    "second_contact_impulses": true,
+    "second_output_sizes": true,
+    "second_free_sums": true,
+    "separates_contact_from_transport": true,
+    "rename_and_rotation": true
+  },
+  "tested_integer_p": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "histories": {
+    "A": [
+      {
+        "contacts": [
+          {
+            "owner": 3,
+            "action": "merge",
+            "sites_in": [
+              "2",
+              "3"
+            ],
+            "sites_out": [
+              "J(2,3)"
+            ],
+            "src": "3",
+            "dst": "J(2,3)",
+            "initial": [
+              3,
+              0
+            ],
+            "final": [
+              4,
+              -1
+            ],
+            "delta_j": -1,
+            "radiation_j_before_after": [
+              0,
+              1
+            ]
+          },
+          {
+            "owner": 5,
+            "action": "merge",
+            "sites_in": [
+              "4",
+              "5"
+            ],
+            "sites_out": [
+              "J(4,5)"
+            ],
+            "src": "5",
+            "dst": "J(4,5)",
+            "initial": [
+              3,
+              0
+            ],
+            "final": [
+              4,
+              -1
+            ],
+            "delta_j": -1,
+            "radiation_j_before_after": [
+              0,
+              1
+            ]
+          }
+        ],
+        "cuts": [
+          {
+            "src": "0",
+            "dst": "J(5,L(0))",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null
+            },
+            "oriented_j": 0
+          },
+          {
+            "src": "0",
+            "dst": "J(R(0),L(1))",
+            "side": "b",
+            "sign": -1,
+            "cargo": {},
+            "oriented_j": 0
+          },
+          {
+            "src": "1",
+            "dst": "J(R(0),L(1))",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null
+            },
+            "oriented_j": 0
+          },
+          {
+            "src": "1",
+            "dst": "J(R(1),2)",
+            "side": "b",
+            "sign": -1,
+            "cargo": {},
+            "oriented_j": 0
+          },
+          {
+            "src": "J(2,3)",
+            "dst": "J(3,4)",
+            "side": "b",
+            "sign": -1,
+            "cargo": {
+              "b1": {
+                "owner": 3,
+                "e": 4,
+                "j": -1
+              }
+            },
+            "oriented_j": 1
+          },
+          {
+            "src": "J(2,3)",
+            "dst": "J(R(1),2)",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null,
+              "a2": {
+                "e": 1,
+                "j": 1
+              }
+            },
+            "oriented_j": 1
+          },
+          {
+            "src": "J(4,5)",
+            "dst": "J(3,4)",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null,
+              "a2": {
+                "e": 1,
+                "j": 1
+              }
+            },
+            "oriented_j": 1
+          },
+          {
+            "src": "J(4,5)",
+            "dst": "J(5,L(0))",
+            "side": "b",
+            "sign": -1,
+            "cargo": {
+              "b1": {
+                "owner": 5,
+                "e": 4,
+                "j": -1
+              }
+            },
+            "oriented_j": 1
+          }
+        ],
+        "Q_sum": 4,
+        "kinetic": "5/2",
+        "sites": 4
+      },
+      {
+        "contacts": [
+          {
+            "owner": 3,
+            "action": "split",
+            "sites_in": [
+              "J(3,4)"
+            ],
+            "sites_out": [
+              "3",
+              "4"
+            ],
+            "src": "J(3,4)",
+            "dst": "4",
+            "initial": [
+              4,
+              -1
+            ],
+            "final": [
+              3,
+              0
+            ],
+            "delta_j": 1,
+            "radiation_j_before_after": [
+              1,
+              0
+            ]
+          },
+          {
+            "owner": 5,
+            "action": "split",
+            "sites_in": [
+              "J(5,L(0))"
+            ],
+            "sites_out": [
+              "5",
+              "L(0)"
+            ],
+            "src": "J(5,L(0))",
+            "dst": "L(0)",
+            "initial": [
+              4,
+              -1
+            ],
+            "final": [
+              3,
+              -2
+            ],
+            "delta_j": -1,
+            "radiation_j_before_after": [
+              0,
+              1
+            ]
+          }
+        ],
+        "cuts": [
+          {
+            "src": "3",
+            "dst": "J(2,L(3))",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null,
+              "a2": {
+                "e": 1,
+                "j": 1
+              }
+            },
+            "oriented_j": 1
+          },
+          {
+            "src": "3",
+            "dst": "J(R(3),L(4))",
+            "side": "b",
+            "sign": -1,
+            "cargo": {
+              "b2": {
+                "e": 1,
+                "j": -1
+              }
+            },
+            "oriented_j": 1
+          },
+          {
+            "src": "4",
+            "dst": "J(R(3),L(4))",
+            "side": "a",
+            "sign": 1,
+            "cargo": {},
+            "oriented_j": 0
+          },
+          {
+            "src": "4",
+            "dst": "J(R(4),L(5))",
+            "side": "b",
+            "sign": -1,
+            "cargo": {
+              "b1": {
+                "owner": 3,
+                "e": 3,
+                "j": 0
+              }
+            },
+            "oriented_j": 0
+          },
+          {
+            "src": "5",
+            "dst": "J(R(4),L(5))",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null,
+              "a2": {
+                "e": 1,
+                "j": 1
+              }
+            },
+            "oriented_j": 1
+          },
+          {
+            "src": "5",
+            "dst": "J(R(5),L(L(0)))",
+            "side": "b",
+            "sign": -1,
+            "cargo": {},
+            "oriented_j": 0
+          },
+          {
+            "src": "J(R(0),L(1))",
+            "dst": "1",
+            "side": "b",
+            "sign": -1,
+            "cargo": {},
+            "oriented_j": 0
+          },
+          {
+            "src": "J(R(0),L(1))",
+            "dst": "J(R(L(0)),R(0))",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null
+            },
+            "oriented_j": 0
+          },
+          {
+            "src": "J(R(1),2)",
+            "dst": "1",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null,
+              "a2": {
+                "e": 1,
+                "j": 1
+              }
+            },
+            "oriented_j": 1
+          },
+          {
+            "src": "J(R(1),2)",
+            "dst": "J(2,L(3))",
+            "side": "b",
+            "sign": -1,
+            "cargo": {},
+            "oriented_j": 0
+          },
+          {
+            "src": "L(0)",
+            "dst": "J(R(5),L(L(0)))",
+            "side": "a",
+            "sign": 1,
+            "cargo": {},
+            "oriented_j": 0
+          },
+          {
+            "src": "L(0)",
+            "dst": "J(R(L(0)),R(0))",
+            "side": "b",
+            "sign": -1,
+            "cargo": {
+              "b1": {
+                "owner": 5,
+                "e": 3,
+                "j": -2
+              }
+            },
+            "oriented_j": 2
+          }
+        ],
+        "Q_sum": 6,
+        "kinetic": "16/3",
+        "sites": 6
+      }
+    ],
+    "B": [
+      {
+        "contacts": [
+          {
+            "owner": 3,
+            "action": "merge",
+            "sites_in": [
+              "2",
+              "3"
+            ],
+            "sites_out": [
+              "J(2,3)"
+            ],
+            "src": "3",
+            "dst": "J(2,3)",
+            "initial": [
+              3,
+              2
+            ],
+            "final": [
+              4,
+              1
+            ],
+            "delta_j": -1,
+            "radiation_j_before_after": [
+              0,
+              1
+            ]
+          },
+          {
+            "owner": 5,
+            "action": "merge",
+            "sites_in": [
+              "4",
+              "5"
+            ],
+            "sites_out": [
+              "J(4,5)"
+            ],
+            "src": "5",
+            "dst": "J(4,5)",
+            "initial": [
+              3,
+              -2
+            ],
+            "final": [
+              4,
+              -3
+            ],
+            "delta_j": -1,
+            "radiation_j_before_after": [
+              0,
+              1
+            ]
+          }
+        ],
+        "cuts": [
+          {
+            "src": "0",
+            "dst": "J(5,L(0))",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null
+            },
+            "oriented_j": 0
+          },
+          {
+            "src": "0",
+            "dst": "J(R(0),L(1))",
+            "side": "b",
+            "sign": -1,
+            "cargo": {},
+            "oriented_j": 0
+          },
+          {
+            "src": "1",
+            "dst": "J(R(0),L(1))",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null
+            },
+            "oriented_j": 0
+          },
+          {
+            "src": "1",
+            "dst": "J(R(1),2)",
+            "side": "b",
+            "sign": -1,
+            "cargo": {},
+            "oriented_j": 0
+          },
+          {
+            "src": "J(2,3)",
+            "dst": "J(3,4)",
+            "side": "b",
+            "sign": -1,
+            "cargo": {
+              "b1": {
+                "owner": 3,
+                "e": 4,
+                "j": 1
+              }
+            },
+            "oriented_j": -1
+          },
+          {
+            "src": "J(2,3)",
+            "dst": "J(R(1),2)",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null,
+              "a2": {
+                "e": 1,
+                "j": 1
+              }
+            },
+            "oriented_j": 1
+          },
+          {
+            "src": "J(4,5)",
+            "dst": "J(3,4)",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null,
+              "a2": {
+                "e": 1,
+                "j": 1
+              }
+            },
+            "oriented_j": 1
+          },
+          {
+            "src": "J(4,5)",
+            "dst": "J(5,L(0))",
+            "side": "b",
+            "sign": -1,
+            "cargo": {
+              "b1": {
+                "owner": 5,
+                "e": 4,
+                "j": -3
+              }
+            },
+            "oriented_j": 3
+          }
+        ],
+        "Q_sum": 4,
+        "kinetic": "9/2",
+        "sites": 4
+      },
+      {
+        "contacts": [
+          {
+            "owner": 3,
+            "action": "held",
+            "sites_in": [
+              "J(3,4)"
+            ],
+            "sites_out": [
+              "J(3,4)"
+            ],
+            "src": "J(3,4)",
+            "dst": "J(3,4)",
+            "initial": [
+              4,
+              1
+            ],
+            "final": [
+              4,
+              1
+            ],
+            "delta_j": 0,
+            "radiation_j_before_after": [
+              1,
+              1
+            ]
+          },
+          {
+            "owner": 5,
+            "action": "held",
+            "sites_in": [
+              "J(5,L(0))"
+            ],
+            "sites_out": [
+              "J(5,L(0))"
+            ],
+            "src": "J(5,L(0))",
+            "dst": "J(5,L(0))",
+            "initial": [
+              4,
+              -3
+            ],
+            "final": [
+              4,
+              -3
+            ],
+            "delta_j": 0,
+            "radiation_j_before_after": [
+              0,
+              0
+            ]
+          }
+        ],
+        "cuts": [
+          {
+            "src": "J(3,4)",
+            "dst": "J(2,3)",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null,
+              "a2": {
+                "e": 1,
+                "j": 1
+              }
+            },
+            "oriented_j": 1
+          },
+          {
+            "src": "J(3,4)",
+            "dst": "J(4,5)",
+            "side": "b",
+            "sign": -1,
+            "cargo": {
+              "b1": {
+                "owner": 3,
+                "e": 4,
+                "j": 1
+              }
+            },
+            "oriented_j": -1
+          },
+          {
+            "src": "J(5,L(0))",
+            "dst": "0",
+            "side": "b",
+            "sign": -1,
+            "cargo": {
+              "b1": {
+                "owner": 5,
+                "e": 4,
+                "j": -3
+              }
+            },
+            "oriented_j": 3
+          },
+          {
+            "src": "J(5,L(0))",
+            "dst": "J(4,5)",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null
+            },
+            "oriented_j": 0
+          },
+          {
+            "src": "J(R(0),L(1))",
+            "dst": "0",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null
+            },
+            "oriented_j": 0
+          },
+          {
+            "src": "J(R(0),L(1))",
+            "dst": "1",
+            "side": "b",
+            "sign": -1,
+            "cargo": {},
+            "oriented_j": 0
+          },
+          {
+            "src": "J(R(1),2)",
+            "dst": "1",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null,
+              "a2": {
+                "e": 1,
+                "j": 1
+              }
+            },
+            "oriented_j": 1
+          },
+          {
+            "src": "J(R(1),2)",
+            "dst": "J(2,3)",
+            "side": "b",
+            "sign": -1,
+            "cargo": {},
+            "oriented_j": 0
+          }
+        ],
+        "Q_sum": 4,
+        "kinetic": "9/2",
+        "sites": 4
+      }
+    ],
+    "C": [
+      {
+        "contacts": [
+          {
+            "owner": 3,
+            "action": "merge",
+            "sites_in": [
+              "2",
+              "3"
+            ],
+            "sites_out": [
+              "J(2,3)"
+            ],
+            "src": "3",
+            "dst": "J(2,3)",
+            "initial": [
+              3,
+              -2
+            ],
+            "final": [
+              4,
+              -3
+            ],
+            "delta_j": -1,
+            "radiation_j_before_after": [
+              0,
+              1
+            ]
+          },
+          {
+            "owner": 5,
+            "action": "merge",
+            "sites_in": [
+              "4",
+              "5"
+            ],
+            "sites_out": [
+              "J(4,5)"
+            ],
+            "src": "5",
+            "dst": "J(4,5)",
+            "initial": [
+              3,
+              2
+            ],
+            "final": [
+              4,
+              1
+            ],
+            "delta_j": -1,
+            "radiation_j_before_after": [
+              0,
+              1
+            ]
+          }
+        ],
+        "cuts": [
+          {
+            "src": "0",
+            "dst": "J(5,L(0))",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null
+            },
+            "oriented_j": 0
+          },
+          {
+            "src": "0",
+            "dst": "J(R(0),L(1))",
+            "side": "b",
+            "sign": -1,
+            "cargo": {},
+            "oriented_j": 0
+          },
+          {
+            "src": "1",
+            "dst": "J(R(0),L(1))",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null
+            },
+            "oriented_j": 0
+          },
+          {
+            "src": "1",
+            "dst": "J(R(1),2)",
+            "side": "b",
+            "sign": -1,
+            "cargo": {},
+            "oriented_j": 0
+          },
+          {
+            "src": "J(2,3)",
+            "dst": "J(3,4)",
+            "side": "b",
+            "sign": -1,
+            "cargo": {
+              "b1": {
+                "owner": 3,
+                "e": 4,
+                "j": -3
+              }
+            },
+            "oriented_j": 3
+          },
+          {
+            "src": "J(2,3)",
+            "dst": "J(R(1),2)",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null,
+              "a2": {
+                "e": 1,
+                "j": 1
+              }
+            },
+            "oriented_j": 1
+          },
+          {
+            "src": "J(4,5)",
+            "dst": "J(3,4)",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null,
+              "a2": {
+                "e": 1,
+                "j": 1
+              }
+            },
+            "oriented_j": 1
+          },
+          {
+            "src": "J(4,5)",
+            "dst": "J(5,L(0))",
+            "side": "b",
+            "sign": -1,
+            "cargo": {
+              "b1": {
+                "owner": 5,
+                "e": 4,
+                "j": 1
+              }
+            },
+            "oriented_j": -1
+          }
+        ],
+        "Q_sum": 4,
+        "kinetic": "9/2",
+        "sites": 4
+      },
+      {
+        "contacts": [
+          {
+            "owner": 3,
+            "action": "split",
+            "sites_in": [
+              "J(3,4)"
+            ],
+            "sites_out": [
+              "3",
+              "4"
+            ],
+            "src": "J(3,4)",
+            "dst": "4",
+            "initial": [
+              4,
+              -3
+            ],
+            "final": [
+              3,
+              -2
+            ],
+            "delta_j": 1,
+            "radiation_j_before_after": [
+              1,
+              0
+            ]
+          },
+          {
+            "owner": 5,
+            "action": "split",
+            "sites_in": [
+              "J(5,L(0))"
+            ],
+            "sites_out": [
+              "5",
+              "L(0)"
+            ],
+            "src": "J(5,L(0))",
+            "dst": "L(0)",
+            "initial": [
+              4,
+              1
+            ],
+            "final": [
+              3,
+              0
+            ],
+            "delta_j": -1,
+            "radiation_j_before_after": [
+              0,
+              1
+            ]
+          }
+        ],
+        "cuts": [
+          {
+            "src": "3",
+            "dst": "J(2,L(3))",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null,
+              "a2": {
+                "e": 1,
+                "j": 1
+              }
+            },
+            "oriented_j": 1
+          },
+          {
+            "src": "3",
+            "dst": "J(R(3),L(4))",
+            "side": "b",
+            "sign": -1,
+            "cargo": {
+              "b2": {
+                "e": 1,
+                "j": -1
+              }
+            },
+            "oriented_j": 1
+          },
+          {
+            "src": "4",
+            "dst": "J(R(3),L(4))",
+            "side": "a",
+            "sign": 1,
+            "cargo": {},
+            "oriented_j": 0
+          },
+          {
+            "src": "4",
+            "dst": "J(R(4),L(5))",
+            "side": "b",
+            "sign": -1,
+            "cargo": {
+              "b1": {
+                "owner": 3,
+                "e": 3,
+                "j": -2
+              }
+            },
+            "oriented_j": 2
+          },
+          {
+            "src": "5",
+            "dst": "J(R(4),L(5))",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null,
+              "a2": {
+                "e": 1,
+                "j": 1
+              }
+            },
+            "oriented_j": 1
+          },
+          {
+            "src": "5",
+            "dst": "J(R(5),L(L(0)))",
+            "side": "b",
+            "sign": -1,
+            "cargo": {},
+            "oriented_j": 0
+          },
+          {
+            "src": "J(R(0),L(1))",
+            "dst": "1",
+            "side": "b",
+            "sign": -1,
+            "cargo": {},
+            "oriented_j": 0
+          },
+          {
+            "src": "J(R(0),L(1))",
+            "dst": "J(R(L(0)),R(0))",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null
+            },
+            "oriented_j": 0
+          },
+          {
+            "src": "J(R(1),2)",
+            "dst": "1",
+            "side": "a",
+            "sign": 1,
+            "cargo": {
+              "a1": null,
+              "a2": {
+                "e": 1,
+                "j": 1
+              }
+            },
+            "oriented_j": 1
+          },
+          {
+            "src": "J(R(1),2)",
+            "dst": "J(2,L(3))",
+            "side": "b",
+            "sign": -1,
+            "cargo": {},
+            "oriented_j": 0
+          },
+          {
+            "src": "L(0)",
+            "dst": "J(R(5),L(L(0)))",
+            "side": "a",
+            "sign": 1,
+            "cargo": {},
+            "oriented_j": 0
+          },
+          {
+            "src": "L(0)",
+            "dst": "J(R(L(0)),R(0))",
+            "side": "b",
+            "sign": -1,
+            "cargo": {
+              "b1": {
+                "owner": 5,
+                "e": 3,
+                "j": 0
+              }
+            },
+            "oriented_j": 0
+          }
+        ],
+        "Q_sum": 6,
+        "kinetic": "16/3",
+        "sites": 6
+      }
+    ]
+  },
+  "q10_input": {
+    "named_cut_momentum": {
+      "order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "first_cut": {
+        "src": "J(2,3)",
+        "dst": "J(3,4)",
+        "side": "b"
+      },
+      "oriented_j_first": [
+        1,
+        -1,
+        3
+      ],
+      "first_carried_j": [
+        -1,
+        1,
+        -3
+      ],
+      "first_Q_sum": [
+        4,
+        4,
+        4
+      ],
+      "first_kinetic": [
+        "5/2",
+        "9/2",
+        "9/2"
+      ],
+      "second_contact_delta_j": [
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "second_Q_sum": [
+        6,
+        4,
+        6
+      ],
+      "max_abs_B_plus_C_minus_2A_over_first_cuts": 0,
+      "kinetic_B_plus_C_minus_2A": "4",
+      "physical_axial_pressure": null
+    }
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}

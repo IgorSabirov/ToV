@@ -178,7 +178,8 @@
   {
     "source": "SRC-R130",
     "targets": [
-      "IF-C2-F"
+      "IF-C2-F",
+      "IF-Q04-Q10-MomentumCut"
     ],
     "unallocated": "Открыта отдельная проверка подготовок вне указанных именованных орбит.",
     "state": "PARTIAL",
@@ -213,7 +214,8 @@
           104
         ],
         "targets": [
-          "IF-C2-F"
+          "IF-C2-F",
+          "IF-Q04-Q10-MomentumCut"
         ]
       },
       {
