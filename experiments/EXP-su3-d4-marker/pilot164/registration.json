@@ -1,0 +1,73 @@
+{
+  "id": "R135-P3-SU3-164-L24-HB3-OR4-v1",
+  "frozen_utc": "2026-11-30T15:39:19.385279+00:00",
+  "source": "https://github.com/IgorSabirov/vm-lab/blob/c3bc771d1daa292d5d9fd3e1d17bf4d3d6d01c92/analysis/R135_PHYSICAL_SECTOR_X_20261120/full_run/software/r135/lattice.py",
+  "protocol": "https://github.com/IgorSabirov/ToV/pull/24",
+  "target": "first calibration stage, 4x24^3 only",
+  "beta": 5.69275,
+  "dimension_order": "t,x,y,z; directions t,x,y,z; periodic",
+  "geometry": [
+    4,
+    24,
+    24,
+    24
+  ],
+  "calibration_seeds": [
+    13501,
+    13502,
+    13503,
+    13504
+  ],
+  "starts": [
+    "cold",
+    "haar",
+    "cold",
+    "haar"
+  ],
+  "heldout_access": false,
+  "schedule": {
+    "target_cycles_per_chain": 2048,
+    "sample_every": 8,
+    "raw_preserve": "First saved configuration and every 128th cycle plus newest. Retain SHA-256 of every field and postcycle RNG state, independent replay of intermediate fields. Storage variant for calibration only.",
+    "observables": [
+      "plaquette",
+      "abs(mean(ell))",
+      "raw even alternations per accepted window"
+    ],
+    "cuts_rad": [
+      0,
+      0.10471975511965977
+    ],
+    "spatial_stride": 1,
+    "primary_grid_in_full_protocol": [
+      8,
+      48,
+      48,
+      48
+    ]
+  },
+  "algorithm": "Per cycle one three-SU2-subgroup heatbath sweep then four microcanonical three-subgroup sweeps; order mu=0..3 then lexicographic flat sites; subgroup pairs (0,1),(0,2),(1,2); normalized SU(2) projection and exp(k*q0) Haar heatbath. Double precision. No threads within each chain.",
+  "rng": "xoshiro256** seeded by NumPy SeedSequence(seed).spawn(2)[1]; starts use PCG64 with child [0]. No adaptation.",
+  "criteria": "Monitor tau in saved configurations on all three observables, check independent hot/cold starts, remove at least 20*tau as burn-in. No strata/length freeze on unstable records. At 2048 cycles re-evaluate need for extension. No D4 or graph-marker verdict in pilot.",
+  "environment": {
+    "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+    "flags": "-std=c++17 -O3 -mavx2 -ffp-contract=off -fcx-limited-range -fPIC -shared",
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "endianness": "little"
+  },
+  "files": {
+    "kernel.cpp": "23f9e576a4d14950d07dd3f7201c5126e2b3f51b3d72b9b2faa88273def28706",
+    "kernel.so": "97a31aa2de7b382c9c60a54add4ec205c69e67870c52fa562a4c5a5d11ef196e",
+    "driver.py": "848005af6681acff42a92a5ff4f6505464e1010303da1ed28556737ebcd5d7d1",
+    "../verify_pr24/full_run/software/r135/__init__.py": "a06d50a63914a50ddb538616046caab310cef595badbd5c128c0aa6f07230564",
+    "../verify_pr24/full_run/software/r135/common.py": "6d275d0fc494135051e0872c5d793edb438f6e43599f99c7b1ad72c5ba425fe5",
+    "../verify_pr24/full_run/software/r135/lattice.py": "5a0c21b8c49a070ec7dbe85ea6097f7f569d27bb1f1d9d612e75c9aa68cbe44b",
+    "../verify_pr24/full_run/software/r135/statistics.py": "7599ff3f901bc84163e0fb02831b17b3977f07fa2703e28d2e164cd0b9143ab9",
+    "../verify_pr24/full_run/software/tests/test_lattice.py": "c2aedc3951bb4a262f0b1badc9b9884c35a0ee77a06da0a1d6f15001ad863e63",
+    "../verify_pr24/full_run/software/tests/test_statistics.py": "172ac089402a6b2705b31268152e41491a9ca4652845c0e9ee966a1dbdc0f97d",
+    "../verify_pr24/run_design/cumulants.py": "8d1cfb0f7ebe9b93300e50113c6f41ff57ca40cef616ed5a29e6043d13cd75e7",
+    "../verify_pr24/run_design/measure_field.py": "9b807c66cc9c5a0c80edf39c2a258fecdab11955096bc2c71a32af64d53a9e4c"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "run_id": "RUN-20261130-377588e2c78c",
+  "experiment_id": "EXP-su3-d4-marker",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "2f4413525abd4ddc9f6c9f91477e1e596ebf88e8",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-su3-d4-marker/protocol.json",
+        "sha256": "5ab85f4f04e087177ae62b4cd1b337973b38dfe18ecba154dcab552c09a8e3c2"
+      },
+      {
+        "path": "experiments/EXP-su3-d4-marker/check.py",
+        "sha256": "58130cca77891c7dbdecbb3fb2b0d068926e5f90a94d7366b408f3a25fc314b0"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-su3-d4-marker/marker165/graph_test.py",
+        "sha256": "dd784ade2f3fc0a0682eba36a52b71b28aaece62d0e2d88f97226ed0316b51f9"
+      },
+      {
+        "path": "experiments/EXP-su3-d4-marker/marker165/markov_control.py",
+        "sha256": "710b62235392dd4de0e620eed798a3199ff182b0c9a637afba3c198d1c9af459"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "5ab85f4f04e087177ae62b4cd1b337973b38dfe18ecba154dcab552c09a8e3c2",
+    "config_path": "experiments/EXP-su3-d4-marker/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-su3-d4-marker/marker165/SU3-165-registration.json",
+        "sha256": "ceb989fb0255e1b4a3cc428ee635cd52f1767d0fabc6e8a7e343e18b3245e56d"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-su3-d4-marker/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T17:40:34.169913+00:00",
+    "finished_at_utc": "2026-11-30T17:40:34.355084+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "three_site_tables_at_576_offset_pairs": true,
+        "monochromatic_six_counts": true,
+        "adjacent_singleton_pairs": true,
+        "signed_cumulant_difference": true,
+        "symmetrized_cumulant_difference": true,
+        "family_size": true,
+        "independent_orderings": true,
+        "markov_counterexample": true
+      },
+      "results": {
+        "A": {
+          "h6_count": 4,
+          "adjacent_singleton_domain_pairs": 4,
+          "six_equal": "1/6",
+          "raw_alternating": "1/6",
+          "k4_one_line": "1/48",
+          "k4_after_averaging_colour_and_orientation": "-1/432"
+        },
+        "B": {
+          "h6_count": 0,
+          "adjacent_singleton_domain_pairs": 2,
+          "six_equal": "0",
+          "raw_alternating": "1/12",
+          "k4_one_line": "-1/16",
+          "k4_after_averaging_colour_and_orientation": "-37/432"
+        },
+        "family": {
+          "raw_words": 4096,
+          "dihedral_representatives": 102,
+          "distinct_three_decks": 96,
+          "matched_unordered_pairs_including_development": 6,
+          "independent_pairs": 5,
+          "pairs_excluding_development": {
+            "concordant": 1,
+            "h_tie_only": 2,
+            "same_both": 2
+          },
+          "examples": {
+            "concordant": {
+              "u": "111111212211222222121122",
+              "v": "111112112111222221221222",
+              "h6_counts": [
+                2,
+                0
+              ],
+              "alternation_counts": [
+                2,
+                0
+              ],
+              "delta_k4": "1/12"
+            },
+            "h_tie_only": {
+              "u": "111112121211222221212122",
+              "v": "111121211121222212122212",
+              "h6_counts": [
+                0,
+                0
+              ],
+              "alternation_counts": [
+                8,
+                6
+              ],
+              "delta_k4": "1/12"
+            },
+            "same_both": {
+              "u": "111121122111222212211222",
+              "v": "111122111211222211222122",
+              "h6_counts": [
+                0,
+                0
+              ],
+              "alternation_counts": [
+                0,
+                0
+              ],
+              "delta_k4": "0"
+            }
+          }
+        },
+        "markov": {
+          "1/3": {
+            "H6": "1/243",
+            "K4": "0"
+          },
+          "2/3": {
+            "H6": "32/243",
+            "K4": "-1/216"
+          }
+        }
+      },
+      "dependencies": {},
+      "scope": "Exact graph controls. No field inputs."
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "daff06c7967d200b88f2708f58442b638123c76e1ece2bd93ba8ea9ca8651aff"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "The named pair agrees through order three and has H6(A)-H6(B)=1/6 and K4(A)-K4(B)=1/12. The deep profile additionally tests the full antiperiodic family and a Markov counterexample.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "This execution covers exact discrete controls. Field D4 and transfer to independent Wilson ensembles remain open."
+    ],
+    "next_test": "Qualify #164 on 8x48^3 and test both frozen contrasts on independent fields."
+  }
+}
