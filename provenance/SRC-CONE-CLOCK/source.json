@@ -1,0 +1,44 @@
+{
+  "id": "SRC-CONE-CLOCK",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "27b931c71c9c17c3fc3657c5ac868d431ad883a4",
+  "path": "analysis/CAUSAL_DIAMOND_NOW_20261129/REPORT.md",
+  "pr": 235,
+  "sha256": "7add347c0e014fc5c4b3d7c1ef6c4963c6a2aed2721748e3d159c2e77ce6fe21",
+  "line_count": 171,
+  "excerpts": [
+    {
+      "lines": [
+        21,
+        28
+      ],
+      "file": "provenance/SRC-CONE-CLOCK/21-28.txt",
+      "sha256": "64804efeeff4c40030d478582e626730249bb9c2e74961afc1785218ef8b101e"
+    },
+    {
+      "lines": [
+        30,
+        39
+      ],
+      "file": "provenance/SRC-CONE-CLOCK/30-39.txt",
+      "sha256": "45935d2ab77ad7a868d0c94cbcbb53b70c3b2dac56d07208206577d11474afa7"
+    },
+    {
+      "lines": [
+        51,
+        51
+      ],
+      "file": "provenance/SRC-CONE-CLOCK/51-51.txt",
+      "sha256": "546fddc3d68443695182a7d10744b7ff1d865519ffb0916b94ecfa8a3fc830b2"
+    },
+    {
+      "lines": [
+        106,
+        112
+      ],
+      "file": "provenance/SRC-CONE-CLOCK/106-112.txt",
+      "sha256": "2959299a40cba549df913c2dd191177ceb4482e17c6c0e58db04b87ac376c086"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}
