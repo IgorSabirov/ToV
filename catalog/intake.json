@@ -4,21 +4,140 @@
     "targets": [
       "IF-C2-C4-J",
       "IF-C4-Cobs",
-      "IF-C4-NO-M3"
+      "IF-C4-NO-M3",
+      "Q-04",
+      "Q-07"
     ],
     "unallocated": "Все строки вне выдержек; внутри 98–102 кандидаты на протокол вмешательства. Остальные 66 путей PR #235 не инвентаризованы здесь.",
     "state": "PARTIAL",
-    "duplicates": "Сверять по repository/commit/path и SHA-256; решение о слиянии принимает исследователь."
+    "duplicates": "Сверять по repository/commit/path и SHA-256; решение о слиянии принимает исследователь.",
+    "coverage": [
+      {
+        "lines": [
+          1,
+          60
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          61,
+          63
+        ],
+        "targets": [
+          "IF-C2-C4-J",
+          "Q-07"
+        ]
+      },
+      {
+        "lines": [
+          64,
+          78
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          79,
+          87
+        ],
+        "targets": [
+          "IF-C4-Cobs",
+          "IF-C4-NO-M3",
+          "Q-04"
+        ]
+      },
+      {
+        "lines": [
+          88,
+          97
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          98,
+          102
+        ],
+        "targets": [
+          "IF-C4-NO-M3"
+        ]
+      },
+      {
+        "lines": [
+          103,
+          116
+        ],
+        "targets": []
+      }
+    ]
   },
   {
     "source": "SRC-CHARGE",
     "targets": [
-      "IF-C2-F",
-      "IF-C2-CHARGE"
+      "IF-C2-CHARGE",
+      "IF-C2-F"
     ],
     "unallocated": "Открыт отдельный перенос сертификата полноты и проверок остальных разделов.",
     "state": "PARTIAL",
-    "duplicates": "Сверять по repository/commit/path и SHA-256; решение о слиянии принимает исследователь."
+    "duplicates": "Сверять по repository/commit/path и SHA-256; решение о слиянии принимает исследователь.",
+    "coverage": [
+      {
+        "lines": [
+          1,
+          23
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          24,
+          37
+        ],
+        "targets": [
+          "IF-C2-CHARGE"
+        ]
+      },
+      {
+        "lines": [
+          38,
+          58
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          59,
+          63
+        ],
+        "targets": [
+          "IF-C2-CHARGE"
+        ]
+      },
+      {
+        "lines": [
+          64,
+          72
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          73,
+          79
+        ],
+        "targets": [
+          "IF-C2-F"
+        ]
+      },
+      {
+        "lines": [
+          80,
+          149
+        ],
+        "targets": []
+      }
+    ]
   },
   {
     "source": "SRC-R130",
@@ -27,6 +146,47 @@
     ],
     "unallocated": "Открыта отдельная проверка подготовок вне указанных именованных орбит.",
     "state": "PARTIAL",
-    "duplicates": "Сверять по repository/commit/path и SHA-256; решение о слиянии принимает исследователь."
+    "duplicates": "Сверять по repository/commit/path и SHA-256; решение о слиянии принимает исследователь.",
+    "coverage": [
+      {
+        "lines": [
+          1,
+          39
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          40,
+          56
+        ],
+        "targets": [
+          "IF-C2-F"
+        ]
+      },
+      {
+        "lines": [
+          57,
+          60
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          61,
+          104
+        ],
+        "targets": [
+          "IF-C2-F"
+        ]
+      },
+      {
+        "lines": [
+          105,
+          253
+        ],
+        "targets": []
+      }
+    ]
   }
 ]

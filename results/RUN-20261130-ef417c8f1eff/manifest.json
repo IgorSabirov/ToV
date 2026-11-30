@@ -1,0 +1,138 @@
+{
+  "run_id": "RUN-20261130-ef417c8f1eff",
+  "experiment_id": "EXP-charge-orbits",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/tov-math-13.5.2",
+    "commit": "05833408f3e9e2a40df0056e600fe5969b2aefe6",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-charge-orbits/protocol.json",
+        "sha256": "17ad78857bf63accbf91f22f5720f94796c9b7e3cd1941045b34e862763fea0a"
+      },
+      {
+        "path": "experiments/EXP-charge-orbits/check.py",
+        "sha256": "c04b2a93c373d340ec250f6b86edf8dfe5cdb36bd8c042f93c3b6405daa09bce"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "2135df7f176c9e6edb9f4b1ed82e435d260c143bdc495e992c592332454536e2"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "17ad78857bf63accbf91f22f5720f94796c9b7e3cd1941045b34e862763fea0a",
+    "config_path": "experiments/EXP-charge-orbits/protocol.json",
+    "data": []
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-charge-orbits/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T10:26:16.327822+00:00",
+    "finished_at_utc": "2026-11-30T10:26:16.380305+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "conserves": true,
+        "enters_family": true,
+        "grows": true,
+        "period_three": true,
+        "positive_pair_control": true,
+        "same_sector": true
+      },
+      "charges": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "control": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "max_k": 128,
+      "period": 3,
+      "periodic_words": [
+        [
+          3,
+          4,
+          8
+        ],
+        [
+          0,
+          6,
+          0,
+          9
+        ],
+        [
+          1,
+          8,
+          4,
+          2
+        ],
+        [
+          3,
+          4,
+          8
+        ]
+      ]
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "4c991e09041fd6a234f8d0148b7aa9f634b118f478f6e7b18a244cade1d28780"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Совпадают все 14 зарядов, период первого слова равен 3, второе за два шага входит в V₁. На заявленном диапазоне выполняются F V_k = V_{k+1} и сохранение зарядов. В третьей подготовке два парных счётчика равны единице.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Сравниваются циклические слова. Возврат полного именованного графа этим тестом не проверяется."
+    ],
+    "next_test": "Independent implementation of named-state dynamics."
+  }
+}

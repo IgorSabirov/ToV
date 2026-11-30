@@ -1,3 +1,3 @@
-# Schemas
+# Форматы
 
-JSON Schemas use Draft 2020-12. YAML templates are authoring forms; parse YAML to JSON and validate before merge. Bootstrap schemas cover claims, operators, run manifests and guest reviews. Preparation and experiment schemas remain to be added before bulk catalogue import. CI must check unique IDs, relation targets, local paths, hash recomputation when bytes are available, and run-state consistency. Templates are conventions, not validation.
+Draft 2020-12. Паспорта Stage I используют именованные определения в program.schema.json. Отдельные схемы описывают утверждение, оператор, завершённый запуск и внешний отзыв. Численный опыт регистрируется в experiments/EXP-*/protocol.json. YAML в templates служит формой для заполнения. Для опубликованной записи используйте schema и каталоги из tools/check.py. Происхождение, обратные ссылки, совместимость научных статусов и неизменяемость проверяются поверх схем.
