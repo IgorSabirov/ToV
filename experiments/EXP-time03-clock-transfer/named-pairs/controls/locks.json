@@ -1,0 +1,12 @@
+{
+  "optical": {
+    "sha256": "752fdad884cfd96dc015156b532bc6ba886738959f4c5d4c781d6e1227b5df3b",
+    "calibration": 1414,
+    "prediction": 928.7919087822256
+  },
+  "equal_step": {
+    "sha256": "5df5072b750a3faa3e9fa935073d39032e008f230637a329123a88649e9ffef8",
+    "calibration": 2450,
+    "prediction": 1609.2929112563315
+  }
+}
