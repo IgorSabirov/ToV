@@ -1,0 +1,83 @@
+name: X27 delayed command paired execution
+on:
+  push:
+    branches: [execution/x27-74-github]
+    paths: [.github/x27-74/**, .github/workflows/x27-74-paired.yml]
+permissions:
+  contents: read
+concurrency:
+  group: x27-74-paired-github
+  cancel-in-progress: false
+jobs:
+  paired:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          path: harness
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          path: source
+          ref: 6d32e3c166851013cc8db985b99c2b1d21df4510
+          persist-credentials: false
+      - name: Prepare the fixed task
+        id: prepare
+        env:
+          COPILOT_AVAILABLE: ${{ secrets.COPILOT_GITHUB_TOKEN != '' }}
+        run: |
+          cp -R harness/.github/x27-74 "$RUNNER_TEMP/x27-74"
+          echo "copilot=$COPILOT_AVAILABLE" >> "$GITHUB_OUTPUT"
+      - uses: github/gh-aw/actions/setup@399a445fe2d8926c616b54b1b82a16b5b2be4445
+        if: steps.prepare.outputs.copilot == 'true'
+        continue-on-error: true
+        id: setup
+        with:
+          destination: ${{ runner.temp }}/gh-aw/actions
+      - name: Install the pinned native Copilot CLI
+        if: steps.prepare.outputs.copilot == 'true' && steps.setup.outcome == 'success'
+        id: cli
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_HOST: github.com
+          GH_AW_COPILOT_MIN_VERSION: 1.0.35
+        run: bash "$RUNNER_TEMP/gh-aw/actions/install_copilot_cli.sh" 1.0.103 --checksums-sha256 26cd3e4b32cde498e4961fb4d48e7b85d7859fc69af1a645a19201fdd577bdb2 --cooldown-days 3
+      - name: Execute primary and repeat, verify both archives
+        env:
+          COPILOT_GITHUB_TOKEN: ${{ steps.cli.outcome == 'success' && secrets.COPILOT_GITHUB_TOKEN || '' }}
+        run: python3 "$RUNNER_TEMP/x27-74/launch.py"
+      - name: Inventory evidence
+        if: always()
+        working-directory: ${{ runner.temp }}/x27-74/results
+        run: |
+          find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS
+          cat EXECUTOR.json EXECUTION_RECEIPT.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: x27-paired-evidence
+          path: ${{ runner.temp }}/x27-74/results/
+          if-no-files-found: error
+  publish:
+    needs: paired
+    if: always()
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 6d32e3c166851013cc8db985b99c2b1d21df4510
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: x27-paired-evidence
+          path: delivery/
+      - name: Check the inventory and retain the original bytes
+        run: |
+          (cd delivery && sha256sum -c SHA256SUMS)
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add delivery/
+          git commit -m "Preserve both original X27 run receipts and channel traces ($GITHUB_RUN_ID)"
+          git push origin "HEAD:refs/heads/evidence/x27-74-$GITHUB_RUN_ID"
