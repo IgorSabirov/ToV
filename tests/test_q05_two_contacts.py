@@ -172,3 +172,53 @@ class RegisterSwitch(unittest.TestCase):
                                     ('abs_switch_error',previous[1],distance)]:
                         self.assertEqual(observed[key], 'decreases' if b<a else 'increases')
                 previous=(leak,distance)
+
+    def test_detuning_windows(self):
+        from scipy.optimize import brentq
+
+        data = packet('q05_detuning_window')
+        n, h, twice_h1, edge, second, _, _, v, w = self.model_basis()
+        e = np.zeros_like(h)
+        for site in edge + second:
+            e[site, site] = 1
+        sigma = np.linalg.svd(w.T @ e @ v, compute_uv=False)
+        theta = 7*np.pi/sigma.sum()
+        q = float(data['threshold'])
+        self.assertEqual([r['epsilon'] for r in data['row_results']], ['1/8','1/16','1/32','1/64'])
+        for row in data['row_results']:
+            eps = float(Fraction(row['epsilon']))
+            s = theta/eps
+
+            def joint(delta):
+                full = np.block([[h, eps*e], [eps*e, twice_h1/2 + delta*np.eye(n)]])
+                energy, eigen = np.linalg.eigh(full)
+                b = (w.T @ eigen[n:] * np.exp(-1j*s*energy)) @ (eigen[:n].T @ v)
+                return np.linalg.svd(b, compute_uv=False)[-1]**2
+
+            with self.subTest(epsilon=eps):
+                f0 = joint(0)
+                self.assertAlmostEqual(f0, float(row['resonance_min_joint'][0]), delta=1e-11)
+                self.assertAlmostEqual(s, float(row['s'][0]), delta=1e-10)
+                if eps == 1/8:
+                    self.assertIsNone(row['halfwidth_bracket'])
+                    self.assertLess(f0, q)
+                    continue
+                inner, outer = map(float, row['halfwidth_bracket'])
+                self.assertGreaterEqual(float(row['interior_probability_lower']), q)
+                self.assertLess(outer-inner, 1e-10)
+                for sign in (-1, 1):
+                    for x in np.linspace(0, inner, 9):
+                        self.assertGreater(joint(sign*x), q)
+                    for x, key in [(inner,'min_joint_at_inner'), (outer,'min_joint_at_outer')]:
+                        self.assertAlmostEqual(joint(sign*x), float(row[key][0]), delta=1e-11)
+                    self.assertLess(joint(sign*outer), q)
+                    root = brentq(lambda x: joint(sign*x)-q, 0, outer, xtol=1e-16)
+                    self.assertLess(inner, root)
+                    self.assertLess(root, outer)
+                if eps == 1/64:
+                    def projected(delta):
+                        omega2 = sigma**2 + (delta/(2*eps))**2
+                        return min(sigma**2/omega2 * np.sin(theta*np.sqrt(omega2))**2)
+                    reduced = brentq(lambda x: projected(x)-q, 0, outer, xtol=1e-16)
+                    self.assertAlmostEqual(reduced, 0.000059841197, delta=1e-12)
+                    self.assertLess(reduced, inner)

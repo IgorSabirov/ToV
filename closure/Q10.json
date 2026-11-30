@@ -35,7 +35,8 @@
       "q05_sector_transport",
       "q05_two_contact_switch",
       "q05_squared_contact",
-      "q05_weak_contact"
+      "q05_weak_contact",
+      "q05_detuning_window"
     ]
   },
   "residuals": [
@@ -87,6 +88,7 @@
     "q05_sector_transport": "RUN-20261130-36412c72129f",
     "q05_two_contact_switch": "RUN-20261130-907a243d4038",
     "q05_squared_contact": "RUN-20261130-3815ebde4f2b",
-    "q05_weak_contact": "RUN-20261130-3a4faa595b85"
+    "q05_weak_contact": "RUN-20261130-3a4faa595b85",
+    "q05_detuning_window": "RUN-20261130-7e389a4a7779"
   }
 }
