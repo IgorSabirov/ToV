@@ -1,0 +1,58 @@
+{
+  "method": "Fourier continuum kinetic energy, symmetric split step, periodic box",
+  "time": 2,
+  "labels": [
+    "left",
+    "right",
+    "merged:old1",
+    "merged:old2"
+  ],
+  "runs": [
+    {
+      "radius": 12,
+      "cells_per_unit": 96,
+      "steps_per_unit": 512,
+      "contrasts": [
+        0.0013978223741045407,
+        -0.0024817616677954603,
+        -0.0031898090705046803,
+        0.002356034373278977
+      ],
+      "end_energy_error": [
+        -6.661433999965993e-07,
+        -7.645156365754247e-07
+      ],
+      "norm_error": [
+        -2.7267077484793845e-13,
+        -2.651212582804874e-13
+      ],
+      "outer_unit_probability": [
+        4.0345202809606634e-09,
+        4.024389886920673e-09
+      ]
+    },
+    {
+      "radius": 16,
+      "cells_per_unit": 128,
+      "steps_per_unit": 1024,
+      "contrasts": [
+        0.0013977654305915542,
+        -0.0024817544358828967,
+        -0.003190342305704117,
+        0.0023557075253488706
+      ],
+      "end_energy_error": [
+        -2.3265379311965262e-07,
+        -2.60864215562151e-07
+      ],
+      "norm_error": [
+        4.212186155427844e-13,
+        4.1722181265413383e-13
+      ],
+      "outer_unit_probability": [
+        1.1863269692508515e-10,
+        1.1875701682276403e-10
+      ]
+    }
+  ]
+}

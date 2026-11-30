@@ -1,0 +1,38 @@
+{
+  "id": "EXP-q02-bounded-seam",
+  "version": 1,
+  "package": "A",
+  "question_ids": [
+    "Q-02"
+  ],
+  "interfaces": [
+    "IF-Q02-Q10-TRANSPORT"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-R133-MARK",
+    "SRC-R133-PORT-ENERGY"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "code_paths": [
+    "experiments/EXP-q02-bounded-seam/propagate.py",
+    "experiments/EXP-q02-seam-work/check.py",
+    "experiments/EXP-q02-receiver-rewrite/model.py",
+    "experiments/EXP-q02-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "data_paths": [
+    "closure/inputs/q02_paired_orientation.json",
+    "experiments/EXP-q02-bounded-seam/PROTOCOL.md"
+  ],
+  "observable": "Независимые энергии, портовые проекции полной нормы, прохождение и конечновременной поток рассеянной волны.",
+  "criterion": "Определить совместный исход проверки баланса, направлений фазового обмена и знаков трёх портов при массивном накопителе.",
+  "argument": "Унитарный шаг постоянного полного гамильтониана, независимое спектральное считывание, дискретная непрерывность на детекторе, сравнение разрешений и свободное решение.",
+  "limit": "Один именованный F, выбранные масса и контакт; конечное время наблюдения и заданная привязка рёбер к координате.",
+  "next_test": "Различить действие пространственного разброса времён и обратного движения на том же именованном кольце."
+}
