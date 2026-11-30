@@ -26,7 +26,7 @@ def fingerprint(records):
     return sha256(b'\n'.join(records)).hexdigest()
 
 
-def simulate(controller, missed, late, failed, until):
+def simulate(controller, missed, late, failed, until, *, probe=None):
     raw = WORDS[0]
     state = prepare(tuple(map(int,raw[20:]+raw[:20])),index=0,energy=6)
     start = state
@@ -52,6 +52,8 @@ def simulate(controller, missed, late, failed, until):
                     candidates[tick] = dict(origin=s.origin, direct=tick-s.offer_latency,
                                             choices=list(getattr(s,'last_choices',())))
         due = [i for i,s in seams.items() if s.contact_due() and s.granted]
+        if probe is not None:
+            probe(tick,state,seams,due)
         if due:
             gates={i:SimpleNamespace(granted=s.contact_due() and s.granted,q=s.q,is_payer=s.is_payer)
                    for i,s in seams.items()}
