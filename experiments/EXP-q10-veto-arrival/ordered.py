@@ -2,7 +2,7 @@
 from native import native, TABLES, owner, observe
 
 
-def ordered_step(state, side_names, order, hold):
+def ordered_step(state, side_names, order, hold, *, on_gate=None):
     reference = observe(state,'A',clamp=side_names['R'] if hold else None)
     carried = state.carriers.copy()
     log = []
@@ -31,6 +31,8 @@ def ordered_step(state, side_names, order, hold):
             if side in changes:
                 _,_,(e,j) = changes[side]
                 eligible = e > abs(j)
+                if on_gate is not None:
+                    on_gate(side, eligible)
                 used = eligible and not (hold and side=='R')
                 gates.append(dict(side=side,candidate=[e,j],eligible=eligible,used=used))
                 if not used:

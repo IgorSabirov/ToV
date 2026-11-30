@@ -1,0 +1,41 @@
+{
+  "id": "EXP-q10-gate-receipt",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-ADD-HX"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q10-veto-lineage/native.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt",
+    "experiments/EXP-q10-lorentz/seams.py",
+    "experiments/EXP-q10-veto-arrival/ordered.py",
+    "experiments/EXP-q10-local-arrival/arrival.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-gate-receipt/PLAN.md"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "a₂ первоначального левого носителя на Q₀ после записи вычисленного допуска и общей перезаписи правого источника.",
+  "criterion": "Для таблицы A проверить прогноз двух рядов из пяти битов, полные классы состояний после сброса, независимость порядка и раздельные балансы. Научный вердикт дан для всех 20 приготовлений.",
+  "argument": "Подключить запись к событию фактической проверки конуса. Обменять a₂ двух соседей R только при естественном отказе. До штатного переноса поставить a₂ и j источника в ноль. Сверить показание с историческим ответом.",
+  "limit": "Дополнительный условный обмен использует подготовленную пару и однократный строб. Исторический бит означает естественный допуск R. Фактический исход общего удержанного блока — отказ. Масштаба времени и реализации трёхузловой связи эксперимент не задаёт.",
+  "next_test": "Установить, можно ли реализовать запись результата только штатными локальными переходами и учесть повторную подготовку пары для следующего решения."
+}
