@@ -1,0 +1,86 @@
+{
+  "producer": "Q-02",
+  "recipient": "Q10",
+  "interface": "IF-Q02-Q10-TRANSPORT",
+  "base": [
+    "v",
+    [
+      "atom",
+      1
+    ],
+    [
+      "l",
+      [
+        "l",
+        [
+          "atom",
+          2
+        ]
+      ]
+    ]
+  ],
+  "bare_port_block": "e_p I_2",
+  "intrinsic_mode_gap": "0",
+  "conditional_eta_probabilities": {
+    "A": {
+      "bypass": "16/25",
+      "loop": "40912/390625"
+    },
+    "B": {
+      "bypass": "5968/15625",
+      "loop": "386512/390625"
+    }
+  },
+  "loop_B_minus_A_conditional_eta": "13824/15625",
+  "parameters": {
+    "node": 2.0,
+    "port": 0.5,
+    "odd_frame_increment": 1.5,
+    "exchange": 0.7,
+    "hbar": 1
+  },
+  "model_current": {
+    "fixed": {
+      "first_reversal": 1.5311185733866093,
+      "second_reversal": 3.0622371467732186,
+      "current_signs": [
+        1,
+        -1,
+        1
+      ],
+      "peak_population": 0.46555819477434646,
+      "peak_energies": [
+        1.0688836104513055,
+        0.23277909738717323,
+        0.0,
+        0.6983372921615196
+      ]
+    },
+    "dynamic": {
+      "first_reversal": 2.243994752564139,
+      "second_reversal": 4.487989505128278,
+      "current_signs": [
+        1,
+        -1,
+        1
+      ],
+      "peak_population": 0.9999999999999993,
+      "peak_energies": [
+        7.611065808184362e-30,
+        0.49999999999999967,
+        1.4999999999999991,
+        2.6878464168298544e-16
+      ]
+    }
+  },
+  "peak_energy_order": [
+    "node_bare",
+    "port_bare",
+    "frame",
+    "interaction"
+  ],
+  "B_minus_A_total_port_energy": "0",
+  "domain": "Closed scalar-spin Hamiltonian, empty port, same frame state and same contact for A and B.",
+  "photons_or_outgoing_energy_measured": null,
+  "physical_emission_fronts": null
+}
