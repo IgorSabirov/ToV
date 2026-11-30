@@ -1,0 +1,45 @@
+{
+  "id": "EXP-registered-contact",
+  "version": 1,
+  "question_ids": [
+    "Q-04",
+    "Q-07"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130",
+    "SRC-CONE-CLOCK"
+  ],
+  "entry": "predict.py",
+  "code_paths": [
+    "experiments/EXP-port-null-projection/controls.py",
+    "requirements-ci.txt",
+    "experiments/EXP-total-source-delay/check.py",
+    "experiments/EXP-contact-shell-comparison/compare.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "experiments/EXP-source-jump-delay/jump.py",
+    "experiments/EXP-optical-readouts/check.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-registered-contact/registration.json",
+    "results/RUN-20261130-ebfd50fe25a2/stdout.txt"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Предсказание J после двух предварительных регистраций: событие на первом сигнале площади независимого приёмника и направленные порты после Q.",
+  "criterion": "Склейка и независимый интегратор согласуются до 1e-10. Общий калибровочный интервал совпадает, контраст по двум архивным записям имеет предсказанный знак, при выключении связи исчезает.",
+  "argument": "Геометрический протокол и два сырых портовых слова зафиксированы до вычисления этих прогнозов. Режимы fast и deep выполняют одну и ту же парную проверку.",
+  "limit": "Внешнее правило синхронизации на круглом экране. Обе записи принадлежат симулятору. Отдельного физического показания и выбранной в природе таблицы в запуске нет.",
+  "next_test": "Сопоставить заранее выпущенный прогноз с независимым отношением показаний того же опыта при раздельной регистрации его направления."
+}
