@@ -1,0 +1,17 @@
+{
+  "id": "EXP-q07-window-bracket",
+  "version": 1,
+  "question_ids": ["Q-07"],
+  "package": "D",
+  "interfaces": ["IF-Q07-Q10-Sol"],
+  "sources": ["SRC-SOL"],
+  "entry": "measure.py",
+  "code_paths": ["experiments/EXP-q07-second-window/check.py", "experiments/EXP-q07-pair-readout/generate.py", "experiments/EXP-q07-expanding-phase/probe.py", "experiments/EXP-q07-expanding-phase/reader.py", "experiments/EXP-q10-sol-axial/photometer.py", "requirements-ci.txt"],
+  "data_paths": ["experiments/EXP-q07-window-bracket/DESIGN.md", "experiments/EXP-q07-window-bracket/prediction.json", "results/RUN-20261130-519e46296663/stdout.txt", "results/RUN-20261130-553384902059/stdout.txt"],
+  "profiles": ["fast", "deep"],
+  "observable": "Разность интегрального контраста щели и контраста фаз после удаления пары 1↔2 для двух перекрывающихся окон.",
+  "criterion": "Начало 0.120 проходит прежний порог 0.000020 рад, начало 0.130 его превышает. Прогнозы двух контрастов и разности для каждого окна сходятся до 2e-7 рад.",
+  "argument": "На каждой траектории один ход до 0.230 даёт общий ряд двух квадратур. Декодер читает два окна, интеграл щели берётся независимым разностным методом.",
+  "limit": "Два значения начала при одной длине окна и двух приготовлениях, условный закон переноса. Окна имеют общие отсчёты.",
+  "next_test": "Независимо уточнить положение пересечения внутри проверенного интервала при численной разрешающей способности, достаточной для новых границ."
+}
