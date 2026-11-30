@@ -1,0 +1,72 @@
+{
+  "assertions": {
+    "partition_time": true,
+    "partition_response": true,
+    "sensitivity_conserves_baryons": true,
+    "solver_refinement": true,
+    "homotopy_quadrature": true,
+    "amplified_secants": true,
+    "signs": true
+  },
+  "delta_g0_to_g1": {
+    "Yp": -8.195444475969902e-11,
+    "D_H": 4.607466863485925e-14,
+    "time_s": 2.226679497558256e-06
+  },
+  "tangent": {
+    "zero": {
+      "Yp": -8.195439694360229e-11,
+      "D_H": 4.607467222093723e-14,
+      "time_s": 2.226679690777948e-06,
+      "max_baryon_derivative": 1.887379141862766e-24
+    },
+    "half": {
+      "Yp": -8.195445429614528e-11,
+      "D_H": 4.607466800868451e-14,
+      "time_s": 2.2266794666971188e-06,
+      "max_baryon_derivative": 1.7208456881689926e-24
+    },
+    "one": {
+      "Yp": -8.195445443001065e-11,
+      "D_H": 4.607466755348026e-14,
+      "time_s": 2.2266794277831135e-06,
+      "max_baryon_derivative": 1.9984014443252817e-24
+    }
+  },
+  "refined_Radau": {
+    "Yp": -8.195445404117097e-11,
+    "D_H": 4.6074670153953575e-14,
+    "time_s": 2.2266759377430428e-06,
+    "max_baryon_derivative": 9.748061732817171e-25
+  },
+  "amplified_secants": {
+    "1000": {
+      "Yp": -8.195461491389278e-11,
+      "D_H": 4.607480351499142e-14,
+      "time_s": 2.2266762667636653e-06
+    },
+    "10000": {
+      "Yp": -8.195449518466624e-11,
+      "D_H": 4.6076192430490416e-14,
+      "time_s": 2.2266762677387578e-06
+    }
+  },
+  "photon_fraction_tangent_at_zero": {
+    "0.0": {
+      "Yp": -3.6431950577536004e-14,
+      "D_H": -3.6796717602813535e-14,
+      "time_s": 2.2266828564055842e-06,
+      "max_baryon_derivative": 1.951563910473908e-27
+    },
+    "0.5": {
+      "Yp": -4.0995404280653416e-11,
+      "D_H": 4.63896134925856e-15,
+      "time_s": 2.226679733257516e-06,
+      "max_baryon_derivative": 8.118505867571457e-25
+    }
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}
