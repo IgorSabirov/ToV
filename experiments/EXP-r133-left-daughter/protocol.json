@@ -1,0 +1,40 @@
+{
+  "id": "EXP-r133-left-daughter",
+  "version": 1,
+  "package": "A",
+  "question_ids": [
+    "Q-02"
+  ],
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-R133-MARK",
+    "SRC-R133-SPINOR"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "code_paths": [
+    "experiments/EXP-r133-left-daughter/split_geometry.py",
+    "experiments/EXP-r133-surviving-mark/check.py",
+    "experiments/EXP-r133-surviving-mark/survival.py",
+    "experiments/EXP-r133-two-output-vertices/check.py",
+    "experiments/EXP-r133-two-output-vertices/geometry.py",
+    "experiments/EXP-r133-marked-spinor/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-r133-left-daughter/PROTOCOL.md",
+    "experiments/EXP-r133-two-output-vertices/PROTOCOL.md",
+    "experiments/EXP-r133-marked-spinor/PROTOCOL.md",
+    "results/RUN-20261130-7c6f1336a05f/stdout.txt"
+  ],
+  "observable": "Владелец и заселённости двух дочерей, именованный выход, полный перенос, проекторы и обе квадратуры контакта после второго F.",
+  "criterion": "Выделить семь расщеплений из всех 32 первых выходов. Для допущенных именованных концов сверить поле и чтение левого кандидата, а также заселённости и чтение правого контроля.",
+  "argument": "Левая дочь наследует репер родителя. Пробник переносится через реальные звенья. Именованные проекторы различают распределение между дочерьми.",
+  "limit": "Семь подготовок, два шага, заданные поле и опора. Выбор владельца объявлен как испытываемое правило.",
+  "next_test": "Испытать оставшееся левое слияние на (8,4,0)."
+}
