@@ -1,0 +1,20 @@
+{
+  "id": "SRC-R133-SPINOR",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "27b931c71c9c17c3fc3657c5ac868d431ad883a4",
+  "path": "analysis/R150_R132_SPECTRAL_BRIDGE_20261126/dirac/report.md",
+  "pr": 235,
+  "sha256": "7e774b48fb36826401991c41d6c3ebc9a530a96e75e28a842a95c9d8b1ae2a67",
+  "line_count": 334,
+  "excerpts": [
+    {
+      "lines": [
+        146,
+        146
+      ],
+      "file": "provenance/SRC-R133-SPINOR/146-146.txt",
+      "sha256": "554b1353d9b33562a52dd12298f157baa1a06b07687de7a9d03de4ad9c52ef09"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}
