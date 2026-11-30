@@ -1,0 +1,91 @@
+{
+  "assertions": {
+    "cubic_ball_growth": true,
+    "equal_triples_different_future": true,
+    "finite_width_growth": true,
+    "longitudinal_cycle_growth": true,
+    "metric_agrees": true,
+    "named_inverse": true,
+    "one_new_empty_site": true,
+    "separation_matters": true
+  },
+  "ball_sizes": {
+    "cycle": [
+      1,
+      7,
+      13,
+      19,
+      25
+    ],
+    "cycle_order": 9261,
+    "ladder": [
+      1,
+      4,
+      8,
+      12,
+      16
+    ],
+    "ladder_longitudinal_size": 9261,
+    "torus": [
+      1,
+      7,
+      25,
+      63,
+      129
+    ],
+    "torus_side": 21
+  },
+  "counts": {
+    "motif_2121": [
+      2,
+      1
+    ],
+    "tested_counts": 4608,
+    "unequal": 0
+  },
+  "cycle_distances": {
+    "maximum_error": 0.0,
+    "pairs_from_origin": 12,
+    "sizes": [
+      3,
+      4,
+      8
+    ]
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "named_lengths": {
+    "1020": [
+      4,
+      4,
+      4
+    ],
+    "111111221212222222112121": [
+      24,
+      19,
+      23
+    ],
+    "111112111121222221222212": [
+      24,
+      19,
+      24
+    ],
+    "12-mask": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "1200": [
+      4,
+      3,
+      2
+    ]
+  },
+  "profile": "fast"
+}

@@ -1,0 +1,168 @@
+{
+  "run_id": "RUN-20261130-6aef80b4afc3",
+  "experiment_id": "EXP-space-geometry-controls",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "3ef953f9bb99a682b687496cdc9856488be1cf8b",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-space-geometry-controls/protocol.json",
+        "sha256": "13e422df675e71df685ae4dd8ffb34410fcaa4c43f96eed1ed6a46df104ca4ae"
+      },
+      {
+        "path": "experiments/EXP-space-geometry-controls/check.py",
+        "sha256": "8f3d608d66b6e534fa66d8cb3c77a314a2f75ee8b919723e23c66bbd0496ace7"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "13e422df675e71df685ae4dd8ffb34410fcaa4c43f96eed1ed6a46df104ca4ae",
+    "config_path": "experiments/EXP-space-geometry-controls/protocol.json",
+    "data": []
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-space-geometry-controls/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T18:48:35.578330+00:00",
+    "finished_at_utc": "2026-11-30T18:48:36.149150+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "cubic_ball_growth": true,
+        "equal_triples_different_future": true,
+        "finite_width_growth": true,
+        "longitudinal_cycle_growth": true,
+        "metric_agrees": true,
+        "named_inverse": true,
+        "one_new_empty_site": true,
+        "separation_matters": true
+      },
+      "ball_sizes": {
+        "cycle": [
+          1,
+          7,
+          13,
+          19,
+          25
+        ],
+        "cycle_order": 9261,
+        "ladder": [
+          1,
+          4,
+          8,
+          12,
+          16
+        ],
+        "ladder_longitudinal_size": 9261,
+        "torus": [
+          1,
+          7,
+          25,
+          63,
+          129
+        ],
+        "torus_side": 21
+      },
+      "counts": {
+        "motif_2121": [
+          2,
+          1
+        ],
+        "tested_counts": 4608,
+        "unequal": 0
+      },
+      "cycle_distances": {
+        "maximum_error": 0.0,
+        "pairs_from_origin": 12,
+        "sizes": [
+          3,
+          4,
+          8
+        ]
+      },
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      },
+      "named_lengths": {
+        "1020": [
+          4,
+          4,
+          4
+        ],
+        "111111221212222222112121": [
+          24,
+          19,
+          23
+        ],
+        "111112111121222221222212": [
+          24,
+          19,
+          24
+        ],
+        "12-mask": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "1200": [
+          4,
+          3,
+          2
+        ]
+      },
+      "profile": "fast"
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "37779408c5fe6f22c4015e799a8cf4dd1f43bc37c9b8b320dd5bbc7d97dda754"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Именованный обратный шаг восстанавливает входы. Пара длины 24 совпадает по 4608 трёхточечным счётчикам и расходится по четырёхточечному мотиву и длине через два шага. Метрика LP совпадает с короткой дугой. Обход трёх сетей воспроизводит формулы объёма шаров.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Синтетические сети заданы как контроли. Формула R132 относится к указанной тройке на цикле с единичными рёбрами. Физическое поперечное направление, единица длины и возникновение метрики Sol в R130 открыты."
+    ],
+    "next_test": "Проверить существование собственных поперечных переходов именованного пробника, затем оценить размерность и радарную дальность в независимой подготовке."
+  }
+}
