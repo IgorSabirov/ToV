@@ -1,0 +1,39 @@
+{
+  "id": "EXP-q09-second-free-link",
+  "version": 1,
+  "question_ids": [
+    "Q-09"
+  ],
+  "package": "A",
+  "interfaces": [
+    "IF-Q09-Q10-GAUGE"
+  ],
+  "sources": [
+    "SRC-R149-Q09-SEAM"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q09-second-free-link/geometry.py",
+    "experiments/EXP-q09-sheet-feedback/dynamics.py",
+    "experiments/EXP-q09-sheet-area/mesh.py",
+    "experiments/EXP-q09-sheet-area/meter.py",
+    "experiments/EXP-q09-gauge-controls/sheets.py",
+    "requirements-ci.txt"
+  ],
+  "data_paths": [
+    "experiments/EXP-q09-second-free-link/PROTOCOL.md",
+    "experiments/EXP-q09-second-free-link/forecast.json",
+    "closure/inputs/q09_free_link_feedback.json",
+    "closure/inputs/q09_sheet_feedback.json",
+    "results/RUN-20261130-bccadedcc86a/stdout.txt"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Средняя метрическая площадь при t=17/8 после двух свободных обновлений, первая потеря ориентации и её вероятность к t=3.",
+  "criterion": "На всех 1296 парах без потери массы воспроизводятся прогнозы при 17/8, границы первой потери ориентации и вероятностей к t=3.",
+  "argument": "Новые вероятности вычисляются на достигнутых полях и геометриях; интегрирование по двум общим порогам, геометрическое чтение по длинам и проверка ориентации во всём интервале.",
+  "limit": "Один исходный снимок, два решения, внешние механические импульсы. После первой потери ориентации полное среднее прежнего прибора не определено.",
+  "next_test": "До границы ориентации установить, какой диапазон длительностей сохраняет знак контраста, и проверить перенос результата на другое начальное приготовление."
+}
