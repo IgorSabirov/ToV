@@ -139,6 +139,8 @@ def measure(co1,fi1,co,fi,nodes):
         proj,quads=meter(state)
         controls[label]={"gap":old["gap"](pf,proj),"quadratures":quads}
     bad_loop=chain(closing_defect)
+    _, amplitude=first["read"](logical,e1,e1)
+    expected_sign=(first["zero"]-amplitude).data()
     controls["negate_closing_edge"]={"open_unchanged":chain(closing_defect[:2])==bridge,
         "loop":data(bad_loop),"loop_negated":bad_loop==mul(minus,loop),"loop_distinguished":bad_loop!=loop,
         "gap":old["gap"](pf,p_bad),"quadratures":q_bad}
@@ -153,7 +155,7 @@ def measure(co1,fi1,co,fi,nodes):
             "frame_covariance":all(cov.values()),
             "control_sensitivity":controls["omit_open_path"]["gap"]!="0" and
                 controls["omit_open_path"]["quadratures"]!=qf and
-                controls["central_material_sign"]=={"gap":"0","quadratures":(old["zero"]-old["read"](logical,e1,e1)[1]).data()} and
+                controls["central_material_sign"]=={"gap":"0","quadratures":expected_sign} and
                 bad_loop==mul(minus,loop) and bad_loop!=loop and p_bad==pf and q_bad==qf}
     trace=lambda mat:(mat[0][0]+mat[1][1]).data()
     return {"checks":checks,"a":data(a),"b":data(b),"H":data(H),
