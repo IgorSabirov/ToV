@@ -1,0 +1,153 @@
+{
+  "assertions": {
+    "four_charge_conservation": true,
+    "named_free_transport_and_inverse": true,
+    "matched_preparations": true,
+    "prediction_from_incoming_ports": true,
+    "four_exchange_prices": true,
+    "overlapping_contact_windows": true,
+    "optimal_guarded_marked_contact": true,
+    "glauber_support_conflict": true
+  },
+  "native": {
+    "states": 69904,
+    "port_charge_failures": 0,
+    "free_n4_failures": 0,
+    "inverse_failures": 0,
+    "flux_failures": 0
+  },
+  "matched_named_contacts": [
+    {
+      "before": "121011101",
+      "after": "30111011",
+      "length": 9,
+      "input_ports": [
+        6,
+        1,
+        0,
+        0
+      ],
+      "input_n4": 0,
+      "delta_length": -1,
+      "delta_n4": 0,
+      "delta_radiation": 0,
+      "required_radiation": 1,
+      "native_delta_energy_over_h": -1
+    },
+    {
+      "before": "121011011",
+      "after": "30110111",
+      "length": 9,
+      "input_ports": [
+        6,
+        1,
+        0,
+        0
+      ],
+      "input_n4": 0,
+      "delta_length": -1,
+      "delta_n4": 1,
+      "delta_radiation": 0,
+      "required_radiation": 0,
+      "native_delta_energy_over_h": 0
+    },
+    {
+      "before": "121101011",
+      "after": "31010111",
+      "length": 9,
+      "input_ports": [
+        6,
+        1,
+        0,
+        0
+      ],
+      "input_n4": 0,
+      "delta_length": -1,
+      "delta_n4": 2,
+      "delta_radiation": 0,
+      "required_radiation": -1,
+      "native_delta_energy_over_h": 1
+    },
+    {
+      "before": "121110011",
+      "after": "31100111",
+      "length": 9,
+      "input_ports": [
+        6,
+        1,
+        0,
+        0
+      ],
+      "input_n4": 0,
+      "delta_length": -1,
+      "delta_n4": 3,
+      "delta_radiation": 0,
+      "required_radiation": -2,
+      "native_delta_energy_over_h": 2
+    }
+  ],
+  "prediction_census": {
+    "preparations": 248,
+    "prediction_errors": 0
+  },
+  "simultaneous_contacts": {
+    "preparations": 6771,
+    "nonadditive": 844,
+    "errors": 0,
+    "witness_111212": {
+      "starts": [
+        2,
+        4
+      ],
+      "windows_by_seam_count": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "sum_isolated": 0,
+      "predicted_parallel": -2,
+      "observed_required": -2
+    }
+  },
+  "marked_contact_controls": [
+    {
+      "q": 1,
+      "accepted": 2,
+      "maximum": 2,
+      "incoming": 16,
+      "selected_rule_roundtrip_and_energy": true,
+      "expected_context": true
+    },
+    {
+      "q": 0,
+      "accepted": 4,
+      "maximum": 4,
+      "incoming": 16,
+      "selected_rule_roundtrip_and_energy": true,
+      "expected_context": true
+    },
+    {
+      "q": -1,
+      "accepted": 4,
+      "maximum": 4,
+      "incoming": 16,
+      "selected_rule_roundtrip_and_energy": true,
+      "expected_context": true
+    },
+    {
+      "q": -2,
+      "accepted": 4,
+      "maximum": 4,
+      "incoming": 16,
+      "selected_rule_roundtrip_and_energy": true,
+      "expected_context": true
+    }
+  ],
+  "kinetic_support": {
+    "states": 256,
+    "positive_charge_changing_edges": 2048,
+    "vacuum_exit_rate_over_Gamma0": 4.0,
+    "native_vacuum_exits": 0
+  }
+}
