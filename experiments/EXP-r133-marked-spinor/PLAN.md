@@ -44,6 +44,8 @@ $$P_{M\to S}=P_{S\to M}=\frac1{25}\begin{pmatrix}9&-12i\\12i&16\end{pmatrix}.$$
 
 Воспроизведение из корня: `python tools/reproduce.py EXP-r133-marked-spinor --profile deep`. Оба профиля выполняют один конечный набор точных проверок, случайные числа не используются. [Протокол до запуска](PROTOCOL.md) · [Паспорт запуска](../../results/RUN-20261130-85616a0aa48b/manifest.json) · [Обе матрицы, именованные концы и контроли](../../results/RUN-20261130-85616a0aa48b/stdout.txt).
 
+Продолжение проверяет общий разрез на самом ребре AB. [Два порядка свёртки, полные матрицы и проверка действующей вершины](../EXP-r133-common-edge/RESULT.md).
+
 ## Источники и направление ToV
 
 - [SRC-R133-MARK](../../provenance/SRC-R133-MARK/source.json) — [3–5](https://github.com/IgorSabirov/vm-lab/blob/27b931c71c9c17c3fc3657c5ac868d431ad883a4/analysis/R133_LOOP_CONNES_20261120/REPORT.md#L3-L5), [34–34](https://github.com/IgorSabirov/vm-lab/blob/27b931c71c9c17c3fc3657c5ac868d431ad883a4/analysis/R133_LOOP_CONNES_20261120/REPORT.md#L34-L34).
