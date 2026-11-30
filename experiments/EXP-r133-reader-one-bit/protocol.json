@@ -1,0 +1,38 @@
+{
+  "id": "EXP-r133-reader-one-bit",
+  "version": 1,
+  "package": "A",
+  "question_ids": [
+    "Q-02"
+  ],
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-R133-MARK",
+    "SRC-R133-SPINOR"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "code_paths": [
+    "experiments/EXP-r133-reader-one-bit/formula.py",
+    "experiments/EXP-r133-surviving-mark/check.py",
+    "experiments/EXP-r133-surviving-mark/survival.py",
+    "experiments/EXP-r133-two-output-vertices/check.py",
+    "experiments/EXP-r133-two-output-vertices/geometry.py",
+    "experiments/EXP-r133-marked-spinor/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-r133-reader-one-bit/PROTOCOL.md",
+    "results/RUN-20261130-8485ff977777/stdout.txt"
+  ],
+  "observable": "Буквальные имена читателя и владельца после третьего F.",
+  "criterion": "Проверить зафиксированную формулу по 32 переименованиям и на 512 новых четырёхвершинных приготовлениях с учётом допуска до третьего тонкого выхода.",
+  "argument": "Шаблоны связывают переменные с подтермами трёх грубых имён. Столкновение одинаковых полных аргументов с разными ответами ограничивает любую функцию этих аргументов.",
+  "limit": "Выбранные каналы, три шага, испытанные приготовления. Расширенный режим получает имя левого предка.",
+  "next_test": "Установить, какие дополнительные именованные данные разрешают столкновения на расширенном классе."
+}

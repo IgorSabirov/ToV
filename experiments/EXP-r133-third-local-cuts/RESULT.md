@@ -45,3 +45,5 @@ B_3=T_r B_2T_o^\dagger,\qquad H_3=T_r H_2T_r^\dagger,\qquad S=T_c T_r^\dagger.
 ## Воспроизведение
 
 Из корня ToV запустить `python tools/reproduce.py EXP-r133-third-local-cuts --profile deep`. Для отдельной проверки различимости — `python experiments/EXP-r133-third-local-cuts/reader_witness.py`. Профили fast и deep на чистой ревизии дали одинаковые stdout и пустые stderr. SHA-256 вывода — `98f07fc0be2e0464ed3059b8a59ee9b9bc2d9b4a641c707d6cb64694f60f2df6`. [Паспорт](../../results/RUN-20261130-8485ff977777/manifest.json) · [Q-02](../../questions/Q-02.md#r133)
+
+Проверка конструктивной формулы на новых кольцах и нижняя граница необходимой информации для изменяемых имён приведены в [следующем опыте](../EXP-r133-reader-one-bit/RESULT.md).
