@@ -288,3 +288,38 @@ class Q03Input(unittest.TestCase):
                 match = packet['matched_geometric_runs'][name][arm]
                 prior = earlier[name]['branches'][str(match['left_word'])][str(match['edges'])]
                 self.assertEqual((row['q4_digest'],row['final_digest']),(prior['start_digest'],prior['end_digest']))
+
+    def test_source23_handoff_retains_the_timing_counterexample(self):
+        key = 'marked_circle_source23'
+        self.assertIn(key, read('closure/Q10.json')['outputs']['Q-03'])
+        packet = read(f'closure/inputs/{key}.json')
+        data = read(packet['source_stdout'])
+        manifest = read(packet['source_manifest'])
+        self.assertEqual((manifest['status'],manifest['source']['commit']),('passed',packet['execution_commit']))
+        self.assertEqual(manifest['diagnostics']['details'],data)
+        self.assertEqual(packet['cases'],data['cases'])
+        self.assertEqual(packet['opposite_control_comparisons'],data['comparisons'])
+        self.assertTrue(all(data['assertions'].values()))
+        natural = data['cases']['near_right']['arms']['control']
+        self.assertEqual(natural['q3_parents'],{'a1':'23','b1':'19'})
+        self.assertEqual([natural['trace'][key]['23/1'] for key in ('Iprep','Q1','Q2','Q3')],
+                         ['l(23)','22','v(r(21),l(22))','21'])
+        for name,case in data['cases'].items():
+            for arm,row in case['arms'].items():
+                self.assertEqual(row['q3_parents']['b1'],'19')
+                self.assertEqual(sum(x['checks'] for x in row['flux_audit']),22)
+                if arm!='control':
+                    cmp = data['comparisons'][name][arm]
+                    delayed = (name,arm)==('reference','initial')
+                    self.assertEqual(all(cmp.values()),not delayed)
+                    if delayed:
+                        self.assertEqual({k for k,v in cmp.items() if not v},
+                                         {'named_arc','arc_words','absorbed','stock'})
+        early = data['cases']['reference']['arms']['initial']
+        late = data['cases']['reference']['arms']['after_initial_I']
+        self.assertTrue(early['initial_I']['joined_with_zero'])
+        self.assertFalse(late['initial_I']['joined_with_zero'])
+        for branch,times in [(early,[8,12]),(late,[6,10])]:
+            self.assertEqual((branch['q3_word'],branch['q4_edges'],branch['reads'][-1]['stock']),(3,2,0))
+            self.assertEqual([(r['tick'],r['absorbed']) for r in branch['reads'] if any(r['absorbed'])],
+                             [(times[0],[1,1]),(times[1],[0,1])])
