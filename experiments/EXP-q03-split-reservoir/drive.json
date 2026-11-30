@@ -1,0 +1,11 @@
+{
+  "window_lengths_F": [4, 8, 16, 32],
+  "delta": ["0", "1/8", "-1/8", "1/4", "-1/4"],
+  "p0": "1/4",
+  "predictions": {
+    "intact_exclusive_per_F": "delta/4 when all launched carriers are registered and the path survives",
+    "split_exclusive_per_F": "delta/4 under the same conditions",
+    "split_over_intact": {"unit_scalar_links": "1/2", "preserved_parent_response": "1"},
+    "independent": "Positive probability of simultaneous launch. Check named geometry on every F, including the first collision. Do not average only the surviving realizations."
+  }
+}
