@@ -1,0 +1,168 @@
+{
+  "run_id": "RUN-20261130-2e49c619912b",
+  "experiment_id": "EXP-x27-writer-swap",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "520fb54b122daec7fead2f083f14af86b59cb786",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-x27-writer-swap/protocol.json",
+        "sha256": "169b679d5a52369c503dea2f7c0ca1573834f8a0ed9fc3869ab0a19ab1818465"
+      },
+      {
+        "path": "experiments/EXP-x27-writer-swap/check.py",
+        "sha256": "b86614db97af3cc6124370ffe17d5c6480ae27ed66b2e99f6eab97156f740b96"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-x27-writer-swap/swap.py",
+        "sha256": "70ba7fe5d8de326635eccbbf2bd10103df2329b17c29764ef3c3ce270248d84f"
+      },
+      {
+        "path": "experiments/EXP-x27-writer-swap/verify.py",
+        "sha256": "46ac9f14b3b737675780853df441fa4b924a4c79c04558fac834ab0e7affa139"
+      },
+      {
+        "path": "experiments/EXP-x27-once-boundary/permit.py",
+        "sha256": "03550bf648d98dae3c67a1e6caadc9dfed34c4ae6447bfb10c5ade2c9232bd44"
+      },
+      {
+        "path": "experiments/EXP-x27-combined-kernel/bench.py",
+        "sha256": "55bf9c236befb82803825524ea4d30c3a8a62767019d703f0380f686155e2525"
+      },
+      {
+        "path": "experiments/EXP-x27-repair-or-rebuild/recovery.py",
+        "sha256": "69924849ed4819cfbb6fcb2fa1afd503d19662057877051f43e0ae740cc4c88f"
+      },
+      {
+        "path": "experiments/EXP-x27-successor-readiness/model.py",
+        "sha256": "7008cebbbff051e5a7303dea301117008a87da33fcbb1bc9f28967a50751d73a"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "169b679d5a52369c503dea2f7c0ca1573834f8a0ed9fc3869ab0a19ab1818465",
+    "config_path": "experiments/EXP-x27-writer-swap/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-x27-writer-swap/PREREG.md",
+        "sha256": "1162f7f24222f9cbabc6bce40e1eb6e66632be49fc6d9d95cb75f26b1cbd9ff3"
+      },
+      {
+        "path": "experiments/EXP-x27-writer-swap/FORECAST.json",
+        "sha256": "9ce3e793ae098e8ac8f465eff96b5929d676f4b378ae9ac49a492973437482d3"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 experiments/EXP-x27-writer-swap/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T17:59:05.376738+00:00",
+    "finished_at_utc": "2026-11-30T17:59:06.864818+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "artifact": {
+        "bytes": 26660,
+        "name": "evidence.jsonl.xz",
+        "sha256": "baf50f7671d49f0c0a74adc26ffa4c9d7f4cacde0a9f4c0d7eee94162c249ef9"
+      },
+      "assertions": {
+        "cartesian_coverage": true,
+        "donor_and_local_balances": true,
+        "fresh_action_and_budget": true,
+        "identity_within_history": true,
+        "native_lineage": true,
+        "same_failed_prefix": true
+      },
+      "cells": {
+        "clear/world/swap/5/absent/REQUEST_REFUSED": 64,
+        "disable/world/swap/5/no_writer/WAIT_PENDING": 64,
+        "main/cancel/handoff/1/absent/REQUEST_REFUSED": 64,
+        "main/cancel/handoff/4/absent/REQUEST_REFUSED": 64,
+        "main/cancel/handoff/5/absent/REQUEST_REFUSED": 64,
+        "main/cancel/return/1/absent/REQUEST_REFUSED": 64,
+        "main/cancel/return/4/absent/REQUEST_REFUSED": 64,
+        "main/cancel/return/5/absent/REQUEST_REFUSED": 64,
+        "main/cancel/same/1/absent/REQUEST_REFUSED": 64,
+        "main/cancel/same/4/absent/REQUEST_REFUSED": 64,
+        "main/cancel/same/5/absent/REQUEST_REFUSED": 64,
+        "main/cancel/swap/1/absent/REQUEST_REFUSED": 64,
+        "main/cancel/swap/4/absent/REQUEST_REFUSED": 64,
+        "main/cancel/swap/5/absent/REQUEST_REFUSED": 64,
+        "main/world/handoff/1/written/RESOURCE_EXHAUSTED": 64,
+        "main/world/handoff/4/written/RESOURCE_EXHAUSTED": 64,
+        "main/world/handoff/5/written/SUCCESS": 64,
+        "main/world/return/1/written/RESOURCE_EXHAUSTED": 64,
+        "main/world/return/4/written/RESOURCE_EXHAUSTED": 64,
+        "main/world/return/5/written/SUCCESS": 64,
+        "main/world/same/1/written/RESOURCE_EXHAUSTED": 64,
+        "main/world/same/4/written/RESOURCE_EXHAUSTED": 64,
+        "main/world/same/5/written/SUCCESS": 64,
+        "main/world/swap/1/written/RESOURCE_EXHAUSTED": 64,
+        "main/world/swap/4/written/RESOURCE_EXHAUSTED": 64,
+        "main/world/swap/5/written/SUCCESS": 64,
+        "main/writer/handoff/1/written/RESOURCE_EXHAUSTED": 64,
+        "main/writer/handoff/4/written/RESOURCE_EXHAUSTED": 64,
+        "main/writer/handoff/5/written/SUCCESS": 64,
+        "main/writer/return/1/written/RESOURCE_EXHAUSTED": 64,
+        "main/writer/return/4/written/RESOURCE_EXHAUSTED": 64,
+        "main/writer/return/5/written/SUCCESS": 64,
+        "main/writer/same/1/written/RESOURCE_EXHAUSTED": 64,
+        "main/writer/same/4/written/RESOURCE_EXHAUSTED": 64,
+        "main/writer/same/5/written/SUCCESS": 64,
+        "main/writer/swap/1/absent/REQUEST_REFUSED": 64,
+        "main/writer/swap/4/absent/REQUEST_REFUSED": 64,
+        "main/writer/swap/5/absent/REQUEST_REFUSED": 64,
+        "ready/cancel/same/4/absent/SUCCESS": 64,
+        "ready/cancel/swap/4/absent/SUCCESS": 64
+      },
+      "counts": {
+        "clear": 64,
+        "disable": 64,
+        "main": 2304,
+        "ready": 128
+      },
+      "prefix_groups": 16,
+      "rows": 2560
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "0c1eaee480369b66eb49f4d22f474e91f82ba0e660790b8a8a016fc81bebf02f"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Проверить 2304 основные истории и 256 контролей по фактической цепочке событий, равенству объекта при повторе и обеим книгам ресурсов.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Конечный опыт на локальной паре. Место хранения задаётся правилом, время паузы задаётся холостыми тактами. Результат относится к указанным вмешательствам."
+    ],
+    "next_test": "Установить, существует ли в конкретной реализации доступный после демонтажа W носитель незавершённой записи, и проследить путь чтения до входа запасного W."
+  }
+}
