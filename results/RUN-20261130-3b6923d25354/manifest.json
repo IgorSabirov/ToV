@@ -1,0 +1,197 @@
+{
+  "run_id": "RUN-20261130-3b6923d25354",
+  "experiment_id": "EXP-optical-readouts",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "9d4a0c8c8c1f74bfc79e70e71ba762dc0db50b2f",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-optical-readouts/protocol.json",
+        "sha256": "85049475991e4ed5ecf40102cb70f413fde11e44cf309632ec202b51173d40f3"
+      },
+      {
+        "path": "experiments/EXP-optical-readouts/check.py",
+        "sha256": "f22243151f116cf5c24fcb463a13b41ad4ef8aad3e4166caaa5652d8082f1dc6"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "85049475991e4ed5ecf40102cb70f413fde11e44cf309632ec202b51173d40f3",
+    "config_path": "experiments/EXP-optical-readouts/protocol.json",
+    "data": [
+      {
+        "path": "provenance/SRC-CCC-DRIFT/plan.json",
+        "sha256": "4156c53e81e478ed56d5231bf1d2b120640939831a9870b375b693fe30dec595"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-optical-readouts/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T12:46:23.763272+00:00",
+    "finished_at_utc": "2026-11-30T12:46:23.948909+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "common_Ricci_distinct_shear": true,
+        "vacuum_Weyl": true,
+        "optical_slope": true,
+        "heldout_receiver": true,
+        "kinetic_and_metric": true,
+        "drift_switch": true
+      },
+      "beams": {
+        "material": {
+          "Rkk": 0.5,
+          "cuts_u": [
+            0.5054178437248038,
+            0.8789025971673579,
+            1.169171818302385
+          ],
+          "Xi": [
+            {
+              "shear": 0.004885222016463385,
+              "Ricci": 0.06770456523124958,
+              "log_slope": 0.07258977730926183
+            },
+            {
+              "shear": 0.012903759029238905,
+              "Ricci": 0.0825464078314717,
+              "log_slope": 0.09545015604769828
+            }
+          ],
+          "first_observed": 0.5281872036580315,
+          "fitted_scale": 1.4142135299443332,
+          "second_predicted": 0.41050266961896453,
+          "second_observed": 0.4105026692686303,
+          "second_error": 3.50334206089542e-10,
+          "second_vacuum_formula": 0.40713572779471224
+        },
+        "isotropic": {
+          "Rkk": 0.5,
+          "cuts_u": [
+            0.5053605102841572,
+            0.8779237712195214,
+            1.164728475737487
+          ],
+          "Xi": [
+            {
+              "shear": 0.0,
+              "Ricci": 0.0673374570141633,
+              "log_slope": 0.0673374516633009
+            },
+            {
+              "shear": 0.0,
+              "Ricci": 0.08051967497462965,
+              "log_slope": 0.08051967041122186
+            }
+          ],
+          "first_observed": 0.5268840164567383,
+          "fitted_scale": 1.4142135371517568,
+          "second_predicted": 0.40560310168098984,
+          "second_observed": 0.405603102881715,
+          "second_error": 1.2007251859458279e-09,
+          "second_vacuum_formula": 0.40256060491324247
+        },
+        "vacuum": {
+          "Rkk": 0.0,
+          "cuts_u": [
+            0.5000525469353021,
+            0.8507491991342668,
+            1.1027429032512468
+          ],
+          "Xi": [
+            {
+              "shear": 0.0038884432468964092,
+              "Ricci": 0.0,
+              "log_slope": 0.003888441310465299
+            },
+            {
+              "shear": 0.008109684663559266,
+              "Ricci": 0.0,
+              "log_slope": 0.008109683520235368
+            }
+          ],
+          "first_observed": 0.4959599618186163,
+          "fitted_scale": 1.4142135585023778,
+          "second_predicted": 0.3563729139388281,
+          "second_observed": 0.3563729139948659,
+          "second_error": 5.603784103414e-11,
+          "second_vacuum_formula": 0.3563729139388281
+        }
+      },
+      "CCC_beta_minus_0p8": [
+        {
+          "delta_t": 0.12637014608921096,
+          "metric": 0.15624999999999997,
+          "kinetic": 0.10229132569558101,
+          "metric_exact": 0.15625,
+          "kinetic_exact": 0.10229132569558101
+        },
+        {
+          "delta_t": 0.20158518449515286,
+          "metric": 0.21875000000000003,
+          "kinetic": 0.1861702127659575,
+          "metric_exact": 0.21875,
+          "kinetic_exact": 0.18617021276595744
+        }
+      ],
+      "CCC_zero": [
+        {
+          "delta_t": 0.15625,
+          "metric": 0.15625,
+          "kinetic": 0.15625,
+          "metric_exact": 0.15625,
+          "kinetic_exact": 0.15625
+        },
+        {
+          "delta_t": 0.21875,
+          "metric": 0.21875,
+          "kinetic": 0.21875,
+          "metric_exact": 0.21875,
+          "kinetic_exact": 0.21875
+        }
+      ]
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "63afe2b37c2b3f075fbb70dcb61d2e53e4170296cbd600eb5a1864965b70eb98"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Один множитель предсказывает вторую задержку с ошибкой <3e−6. При общей кривизне Риччи анизотропный и изотропный экраны дают разный сдвиг. Проверяется также вакуум. Кинетическая и метрическая квадратуры CCC совпадают со своими эталонами до 1e−10.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Плоская волна и её нулевая пыль заданы. Измерения синтетические. Дрейф CCC задан, закон TL отсутствует."
+    ],
+    "next_test": "Independent implementation of named-state dynamics."
+  }
+}

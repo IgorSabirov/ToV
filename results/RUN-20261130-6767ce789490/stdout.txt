@@ -1,0 +1,86 @@
+{
+  "assertions": {
+    "paired_first_variation": true,
+    "archived_abundances_recovered_on_window": true,
+    "baryon_number": true,
+    "zero_coupling": true,
+    "rest_mass_and_heat": true,
+    "slower_expansion": true,
+    "step_control": true,
+    "coupling_control": true
+  },
+  "start_end_s": [
+    185.59207343921474,
+    1715.932342023439
+  ],
+  "results": {
+    "0": {
+      "Yp": 0.24724378711566677,
+      "D_H": 2.808522932553387e-05,
+      "delta_H_over_H": 0.0,
+      "delta_t_fixed_a_s": 0.0,
+      "delta_log_a_fixed_t_linear": -0.0,
+      "photon_heat_fraction": 0.0,
+      "binding_gain_MeV_per_baryon": 1.7425534115056351,
+      "dilution_integral_MeV": 1.0868959474678102,
+      "max_baryon_error": 7.711165039836487e-12
+    },
+    "1": {
+      "Yp": 0.2472437870335686,
+      "D_H": 2.8085229514202873e-05,
+      "delta_H_over_H": -2.6324796321321447e-09,
+      "delta_t_fixed_a_s": 2.2266762917108007e-06,
+      "delta_log_a_fixed_t_linear": -6.50596721854912e-10,
+      "photon_heat_fraction": 5.37238641905231e-09,
+      "binding_gain_MeV_per_baryon": 1.7425534109250949,
+      "dilution_integral_MeV": 1.0868959525082422,
+      "max_baryon_error": 7.712275262861112e-12
+    },
+    "1000": {
+      "Yp": 0.24724370509179694,
+      "D_H": 2.8085275558741772e-05,
+      "delta_H_over_H": -2.6324812926815148e-06,
+      "delta_t_fixed_a_s": 0.002226680423572664,
+      "delta_log_a_fixed_t_linear": -6.505979291142668e-07,
+      "photon_heat_fraction": 5.3723877632049364e-06,
+      "binding_gain_MeV_per_baryon": 1.742552831387632,
+      "dilution_integral_MeV": 1.0868952089275357,
+      "max_baryon_error": 7.710720950626637e-12
+    }
+  },
+  "refined": {
+    "Yp": 0.24724378699539024,
+    "D_H": 2.808523087709291e-05,
+    "delta_H_over_H": -2.632479634018993e-09,
+    "delta_t_fixed_a_s": 2.226675987592414e-06,
+    "delta_log_a_fixed_t_linear": -6.505966329967218e-10,
+    "photon_heat_fraction": 5.372386410480083e-09,
+    "binding_gain_MeV_per_baryon": 1.742553410657962,
+    "dilution_integral_MeV": 1.0868959532872824,
+    "max_baryon_error": 7.710942995231562e-12
+  },
+  "archived_window_end": {
+    "linx": {
+      "Yp": 0.24724426341796818,
+      "D_H": 2.8085251746821583e-05
+    },
+    "primat": {
+      "Yp": 0.24724378727892674,
+      "D_H": 2.808522639946989e-05
+    }
+  },
+  "first_variation": {
+    "linx": {
+      "delta_t_fixed_a_s": 2.226617423780261e-06,
+      "delta_H_over_H": -2.6324235616257747e-09
+    },
+    "primat": {
+      "delta_t_fixed_a_s": 2.2266130926351655e-06,
+      "delta_H_over_H": -2.632418465210903e-09
+    }
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}
