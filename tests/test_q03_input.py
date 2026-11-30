@@ -262,3 +262,29 @@ class Q03Input(unittest.TestCase):
                                      [2,2,3,3] if length=='1' else [0,0,0,0])
                     self.assertEqual([r['absorbed'] for r in branch['reads']],
                                      [[0,0]]*4 if length=='1' else [[1,1],[0,0],[0,1],[0,0]])
+
+    def test_before_i4_handoff_contains_both_material_interventions_and_native_outcomes(self):
+        key = 'marked_circle_before_i4'
+        self.assertIn(key, read('closure/Q10.json')['outputs']['Q-03'])
+        packet = read(f'closure/inputs/{key}.json')
+        data = read(packet['source_stdout'])
+        manifest = read(packet['source_manifest'])
+        self.assertEqual((manifest['status'], manifest['source']['commit']), ('passed',packet['design_commit']))
+        self.assertEqual(manifest['diagnostics']['details'],data)
+        self.assertEqual(packet['cases'],data['cases'])
+        self.assertEqual(packet['comparisons'],data['comparisons'])
+        self.assertTrue(packet['full_exchange'] and data['full_exchange'])
+        earlier = read(packet['geometric_comparison_stdout'])['cases']
+        for name,initial in [('reference',2),('near_right',3)]:
+            case = packet['cases'][name]
+            for arm,value in [('control',initial),('crossed',initial^1)]:
+                row = case['branches'][arm]
+                self.assertEqual(row['changes'], [] if arm=='control' else [['21',initial,value]])
+                self.assertEqual(row['q4_edges'],value-1)
+                self.assertEqual(row['i4'], {'21':2} if value==2 else {'l(21)':1,'r(21)':2})
+                self.assertEqual([r['absorbed'] for r in row['reads']],
+                                 [[0,0]]*4 if value==2 else [[1,1],[0,0],[0,1],[0,0]])
+                self.assertEqual([r['stock'] for r in row['reads']], [2,2,3,3] if value==2 else [0,0,0,0])
+                match = packet['matched_geometric_runs'][name][arm]
+                prior = earlier[name]['branches'][str(match['left_word'])][str(match['edges'])]
+                self.assertEqual((row['q4_digest'],row['final_digest']),(prior['start_digest'],prior['end_digest']))
