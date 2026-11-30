@@ -1,0 +1,20 @@
+{
+  "id": "SRC-SOL-EKG",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "27b931c71c9c17c3fc3657c5ac868d431ad883a4",
+  "path": "analysis/TIME_OBSERVER_AUDIT_20261128/GEOMETRY.md",
+  "pr": null,
+  "sha256": "7f3348ae6b93e4b97c638b65bd82e5793dc9864e1a8e948180b6af3264d341d2",
+  "line_count": 109,
+  "excerpts": [
+    {
+      "lines": [
+        48,
+        57
+      ],
+      "file": "provenance/SRC-SOL-EKG/48-57.txt",
+      "sha256": "8454c2b880c526324d053aa4df5cde55689b37e0e5b15e3908d7c3bf2312ccee"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}
