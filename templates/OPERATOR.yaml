@@ -1,0 +1,31 @@
+operator_id: OP-domain-shortslug
+name: "Unambiguous operator name"
+symbol: "A"
+question_ids: [Q-07]
+preparation_ids: [PRP-example]
+space:
+  state_space: "Hilbert/function space"
+  dimension: "Finite dimension or infinity"
+  domain: "Domain, especially for unbounded operators"
+  codomain: "Codomain"
+definition:
+  matrix_or_action: "Exact definition"
+  basis_order: []
+  sign_convention: "Convention"
+  boundary_conditions: "Boundary/twist conditions"
+  phase_convention: "Complex phase convention"
+  units: "Units"
+properties:
+  adjoint: "A† definition"
+  symmetry_or_self_adjointness: "Conditions"
+  unitarity: "If applicable"
+spectral_mapping:
+  spectral_variable: "z"
+  reported_observable: "lambda"
+  mapping: "lambda = 2 - z"
+  multiplicity_rule: "How degeneracies are counted"
+checks:
+  - "Direct matrix diagonalisation"
+  - "Characteristic polynomial residual"
+limitations: []
+sources: [SRC-example]

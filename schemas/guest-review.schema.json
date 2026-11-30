@@ -1,0 +1,12 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"ToV Guest Review","type":"object",
+ "required":["review_id","reviewer","review_date","review_scope","findings","summary"],
+ "properties":{
+  "review_id":{"type":"string","pattern":"^REVIEW-[A-Za-z0-9-]+$"},
+  "reviewer":{"type":"string"},"review_date":{"type":"string","format":"date"},
+  "review_scope":{"type":"object","required":["questions","records","source_commit"],"properties":{"questions":{"type":"array","items":{"type":"string"}},"records":{"type":"array","items":{"type":"string"}},"source_commit":{"type":"string"}}},
+  "findings":{"type":"array","items":{"type":"object","required":["finding_id","class","severity","target_record","location","observed","expected","reasoning","proposed_change","confidence"],"properties":{"finding_id":{"type":"string"},"class":{"enum":["scientific_error","missing_assumption","numerical_instability","provenance_gap","schema_or_navigation_bug","useful_extension"]},"severity":{"enum":["blocker","major","minor","suggestion"]},"target_record":{"type":"string"},"location":{"type":"string"},"observed":{"type":"string"},"expected":{"type":"string"},"reasoning":{"type":"string"},"proposed_change":{"type":"string"},"confidence":{"enum":["high","medium","low"]}}}},
+  "summary":{"type":"object","required":["confirmed_strengths","unresolved_questions","recommendation"],"properties":{"confirmed_strengths":{"type":"array","items":{"type":"string"}},"unresolved_questions":{"type":"array","items":{"type":"string"}},"recommendation":{"enum":["accept","accept_with_changes","major_revision","reject_scope"]}}}
+ },"additionalProperties":false
+}

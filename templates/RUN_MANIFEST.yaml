@@ -1,0 +1,46 @@
+run_id: RUN-YYYYMMDD-experiment-seed
+experiment_id: EXP-domain-shortslug
+experiment_version: 1
+status: not_run # not_run | prepared | running | passed | failed | blocked | not_applicable
+source:
+  repository: "owner/repo"
+  commit: "full immutable SHA"
+  dirty_worktree: false
+  code_files:
+    - path: "relative/path.py"
+      sha256: "64 hex chars"
+inputs:
+  config_sha256: "64 hex chars"
+  data:
+    - path: "relative/data.csv"
+      sha256: "64 hex chars"
+environment:
+  os: ""
+  python: ""
+  dependencies: {}
+execution:
+  command: ""
+  seeds: []
+  started_at_utc: ""
+  finished_at_utc: ""
+  exit_code: null
+  stdout: stdout.txt
+  stderr: stderr.txt
+outputs: []
+diagnostics:
+  assertions: []
+  residuals: {}
+  convergence: {}
+  conditioning: {}
+  autocorrelation: {}
+resource_plan:
+  wall_seconds: null
+  memory_bytes: null
+resource_actual:
+  wall_seconds: null
+  peak_memory_bytes: null
+conclusion:
+  bounded_result: ""
+  scientific_status_change: "none"
+  non_conclusions: []
+  next_test: ""

@@ -1,0 +1,274 @@
+{
+  "questions": [
+    {
+      "id": "Q-01",
+      "title": "Dynamic gauge fields, confinement and node thermodynamics",
+      "file": "questions/Q-01.md",
+      "primary_role": "физический механизм",
+      "scope": "Динамика на фиксированной решётке",
+      "produces": "Мера и динамика калибровочного поля на заданной геометрии",
+      "does_not_produce": "Закон эволюции самой геометрии",
+      "next_test": "Задать действие, меру и ансамбль.",
+      "status": {
+        "math": "OPEN",
+        "physics": "NOT_ESTABLISHED",
+        "execution": "NOT_RUN",
+        "review": "UNREVIEWED",
+        "admission": "SOURCE_ONLY"
+      },
+      "classification": {
+        "kinematics": "UNSPECIFIED",
+        "composition": "UNSPECIFIED",
+        "range": "UNSPECIFIED",
+        "reason": "Паспорт определяет вопрос. Для классификации нужен конкретный объект, дисперсия, модель состава и диапазон."
+      },
+      "physical_dof_and_realization": {
+        "dof": "Связи группы на рёбрах",
+        "excitations": "UNSPECIFIED",
+        "observables": "Петля Полякова, средняя энергия",
+        "realization": "NOT_IDENTIFIED",
+        "missing_evidence": "Требуется отдельная подготовка с определёнными возбуждениями и измерительной связью."
+      }
+    },
+    {
+      "id": "Q-02",
+      "title": "Gauge covariance of transport and Wilson loops",
+      "file": "questions/Q-02.md",
+      "primary_role": "структурное свойство",
+      "scope": "Замкнутый путь с выбранной базовой вершиной",
+      "produces": "Условие ковариантности голономии и инвариантности следа",
+      "does_not_produce": "Гравитационный предел",
+      "next_test": "Проверить базис и порядок некоммутирующих множителей.",
+      "status": {
+        "math": "OPEN",
+        "physics": "NOT_ESTABLISHED",
+        "execution": "NOT_RUN",
+        "review": "UNREVIEWED",
+        "admission": "SOURCE_ONLY"
+      },
+      "classification": {
+        "kinematics": "UNSPECIFIED",
+        "composition": "UNSPECIFIED",
+        "range": "UNSPECIFIED",
+        "reason": "Паспорт определяет вопрос. Для классификации нужен конкретный объект, дисперсия, модель состава и диапазон."
+      },
+      "physical_dof_and_realization": {
+        "dof": "Групповые элементы ориентированных рёбер",
+        "excitations": "UNSPECIFIED",
+        "observables": "След замкнутой голономии",
+        "realization": "NOT_IDENTIFIED",
+        "missing_evidence": "Требуется отдельная подготовка с определёнными возбуждениями и измерительной связью."
+      }
+    },
+    {
+      "id": "Q-03",
+      "title": "Continuum expansion and scaling",
+      "file": "questions/Q-03.md",
+      "primary_role": "метод представления",
+      "scope": "Семейство дискретизаций",
+      "produces": "Разложение при заданном семействе дискретизаций и оценка остатка",
+      "does_not_produce": "Независимость от фона",
+      "next_test": "Зафиксировать физический объём, норму и предел.",
+      "status": {
+        "math": "OPEN",
+        "physics": "NOT_ESTABLISHED",
+        "execution": "NOT_RUN",
+        "review": "UNREVIEWED",
+        "admission": "SOURCE_ONLY"
+      },
+      "classification": {
+        "kinematics": "UNSPECIFIED",
+        "composition": "UNSPECIFIED",
+        "range": "UNSPECIFIED",
+        "reason": "Паспорт определяет вопрос. Для классификации нужен конкретный объект, дисперсия, модель состава и диапазон."
+      },
+      "physical_dof_and_realization": {
+        "dof": "Дискретизированные поля выбранной модели",
+        "excitations": "UNSPECIFIED",
+        "observables": "Ошибка приближения указанной наблюдаемой",
+        "realization": "NOT_IDENTIFIED",
+        "missing_evidence": "Требуется отдельная подготовка с определёнными возбуждениями и измерительной связью."
+      }
+    },
+    {
+      "id": "Q-04",
+      "title": "Physical effects versus fixed-background artefacts",
+      "file": "questions/Q-04.md",
+      "primary_role": "поперечное ограничение",
+      "scope": "Фон g_b фиксирован, b>0. При переходе на другой подъём меняется индекс клетки.",
+      "produces": "Реестр фиксированных данных и тест инвариантности при смене представителя",
+      "does_not_produce": "Закон гравитации",
+      "next_test": "Сравнить одно и то же состояние на двух подъёмах, затем изменить состояние при том же фоне.",
+      "status": {
+        "math": "OPEN",
+        "physics": "NOT_ESTABLISHED",
+        "execution": "NOT_RUN",
+        "review": "UNREVIEWED",
+        "admission": "SOURCE_ONLY"
+      },
+      "classification": {
+        "kinematics": "UNSPECIFIED",
+        "composition": "UNSPECIFIED",
+        "range": "UNSPECIFIED",
+        "reason": "Паспорт определяет вопрос. Для классификации нужен конкретный объект, дисперсия, модель состава и диапазон."
+      },
+      "physical_dof_and_realization": {
+        "dof": "Состояние на выбранной орбите Sol",
+        "excitations": "UNSPECIFIED",
+        "observables": "Cℓ и его действительная и мнимая части",
+        "realization": "NOT_IDENTIFIED",
+        "missing_evidence": "Требуется отдельная подготовка с определёнными возбуждениями и измерительной связью."
+      }
+    },
+    {
+      "id": "Q-05",
+      "title": "Zero modes, index, chirality and topological protection",
+      "file": "questions/Q-05.md",
+      "primary_role": "структурное свойство",
+      "scope": "Киральная блочная модель",
+      "produces": "Индекс, ядро и границы защиты при заданных возмущениях",
+      "does_not_produce": "Безмассовую частицу из спектрального нуля",
+      "next_test": "Разделить сохраняющие и нарушающие киральность возмущения.",
+      "status": {
+        "math": "OPEN",
+        "physics": "NOT_ESTABLISHED",
+        "execution": "NOT_RUN",
+        "review": "UNREVIEWED",
+        "admission": "SOURCE_ONLY"
+      },
+      "classification": {
+        "kinematics": "UNSPECIFIED",
+        "composition": "UNSPECIFIED",
+        "range": "UNSPECIFIED",
+        "reason": "Паспорт определяет вопрос. Для классификации нужен конкретный объект, дисперсия, модель состава и диапазон."
+      },
+      "physical_dof_and_realization": {
+        "dof": "Две киральные подрешётки",
+        "excitations": "UNSPECIFIED",
+        "observables": "Размерности ядер Q и Q†, индекс",
+        "realization": "NOT_IDENTIFIED",
+        "missing_evidence": "Требуется отдельная подготовка с определёнными возбуждениями и измерительной связью."
+      }
+    },
+    {
+      "id": "Q-06",
+      "title": "Fermionization",
+      "file": "questions/Q-06.md",
+      "primary_role": "метод представления",
+      "scope": "Фоковское представление",
+      "produces": "Отображение статистики и условия его корректности",
+      "does_not_produce": "Материальную реализацию фермионов",
+      "next_test": "Сопоставить явный базис заполнений с произведением по модам.",
+      "status": {
+        "math": "OPEN",
+        "physics": "NOT_ESTABLISHED",
+        "execution": "NOT_RUN",
+        "review": "UNREVIEWED",
+        "admission": "SOURCE_ONLY"
+      },
+      "classification": {
+        "kinematics": "UNSPECIFIED",
+        "composition": "UNSPECIFIED",
+        "range": "UNSPECIFIED",
+        "reason": "Паспорт определяет вопрос. Для классификации нужен конкретный объект, дисперсия, модель состава и диапазон."
+      },
+      "physical_dof_and_realization": {
+        "dof": "Моды выбранной одночастичной задачи",
+        "excitations": "UNSPECIFIED",
+        "observables": "Знаки обмена, сумма по заполнениям",
+        "realization": "NOT_IDENTIFIED",
+        "missing_evidence": "Требуется отдельная подготовка с определёнными возбуждениями и измерительной связью."
+      }
+    },
+    {
+      "id": "Q-07",
+      "title": "Spectra and determinant formulae",
+      "file": "questions/Q-07.md",
+      "primary_role": "спектральный анализ",
+      "scope": "Положительная реализация L на L²(ℝ) при фиксированном b",
+      "produces": "Спектр и детерминант названного оператора на указанной области",
+      "does_not_produce": "Геометрию, массу покоя, измеренную длину",
+      "next_test": "Проверить область, переменную спектра, кратности и отрицательный контроль.",
+      "status": {
+        "math": "OPEN",
+        "physics": "NOT_ESTABLISHED",
+        "execution": "NOT_RUN",
+        "review": "UNREVIEWED",
+        "admission": "SOURCE_ONLY"
+      },
+      "classification": {
+        "kinematics": "UNSPECIFIED",
+        "composition": "UNSPECIFIED",
+        "range": "UNSPECIFIED",
+        "reason": "Паспорт определяет вопрос. Для классификации нужен конкретный объект, дисперсия, модель состава и диапазон."
+      },
+      "physical_dof_and_realization": {
+        "dof": "Амплитуда F(w) на одной ненулевой орбите",
+        "excitations": "UNSPECIFIED",
+        "observables": "Спектральная мера и Cℓ",
+        "realization": "NOT_IDENTIFIED",
+        "missing_evidence": "Требуется отдельная подготовка с определёнными возбуждениями и измерительной связью."
+      }
+    },
+    {
+      "id": "Q-08",
+      "title": "Solitons, electron fractionalization and Lieb's theorem",
+      "file": "questions/Q-08.md",
+      "primary_role": "физическое явление",
+      "scope": "Доменная стенка как подготовка",
+      "produces": "Кандидат связанного состояния или механизма фракционализации",
+      "does_not_produce": "Реализацию всей программы",
+      "next_test": "Разделить локализацию нулевой моды и измерение дробного заряда.",
+      "status": {
+        "math": "OPEN",
+        "physics": "NOT_ESTABLISHED",
+        "execution": "NOT_RUN",
+        "review": "UNREVIEWED",
+        "admission": "SOURCE_ONLY"
+      },
+      "classification": {
+        "kinematics": "UNSPECIFIED",
+        "composition": "UNSPECIFIED",
+        "range": "UNSPECIFIED",
+        "reason": "Паспорт определяет вопрос. Для классификации нужен конкретный объект, дисперсия, модель состава и диапазон."
+      },
+      "physical_dof_and_realization": {
+        "dof": "Поля цепочки SSH или иной явно заданной модели",
+        "excitations": "UNSPECIFIED",
+        "observables": "Локализованный заряд при указанном заполнении",
+        "realization": "NOT_IDENTIFIED",
+        "missing_evidence": "Требуется отдельная подготовка с определёнными возбуждениями и измерительной связью."
+      }
+    },
+    {
+      "id": "Q-09",
+      "title": "Mass preconditioning and centre-vortex dynamics",
+      "file": "questions/Q-09.md",
+      "primary_role": "вычислительный метод",
+      "scope": "Алгоритм при фиксированном целевом ансамбле",
+      "produces": "Предобусловливатель с областью применимости и контролем смещения",
+      "does_not_produce": "Физический механизм центрального вихря",
+      "next_test": "Сравнить ансамбли с предобусловливанием и без него.",
+      "status": {
+        "math": "OPEN",
+        "physics": "NOT_ESTABLISHED",
+        "execution": "NOT_RUN",
+        "review": "UNREVIEWED",
+        "admission": "SOURCE_ONLY"
+      },
+      "classification": {
+        "kinematics": "UNSPECIFIED",
+        "composition": "UNSPECIFIED",
+        "range": "UNSPECIFIED",
+        "reason": "Паспорт определяет вопрос. Для классификации нужен конкретный объект, дисперсия, модель состава и диапазон."
+      },
+      "physical_dof_and_realization": {
+        "dof": "Решёточные калибровочные переменные",
+        "excitations": "UNSPECIFIED",
+        "observables": "Невязка, автокорреляция и вихревая наблюдаемая",
+        "realization": "NOT_IDENTIFIED",
+        "missing_evidence": "Требуется отдельная подготовка с определёнными возбуждениями и измерительной связью."
+      }
+    }
+  ]
+}

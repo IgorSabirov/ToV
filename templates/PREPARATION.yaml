@@ -1,0 +1,31 @@
+preparation_id: PRP-domain-shortslug
+title: "Preparation title"
+legacy_lineage:
+  identifiers: ["R132", "PR #123"]
+  repository: "IgorSabirov/vm-lab"
+  branch: ""
+  commit: "full immutable SHA"
+  paths: ["path/to/source"]
+summary: "What exists"
+kind: implemented_code # analytical_derivation | dataset | literature_donor | model_proposal | review
+classification:
+  kinematics: UNSPECIFIED
+  composition: UNSPECIFIED
+  range: UNSPECIFIED
+  reason: "State the missing dispersion, model or calibrated range"
+physical_dof_and_realization:
+  dof: "Identify degrees of freedom"
+  excitations: UNSPECIFIED
+  observables: "Identify the measurement"
+  realization: NOT_IDENTIFIED
+  missing_evidence: "Identify the required preparation"
+reproduced:
+  status: not_run
+  runs: []
+  exact_scope: "What was or was not reproduced"
+known_results: []
+known_limitations: []
+licence:
+  expression: "SPDX or unknown"
+  source: "path or URL"
+next_tests: []

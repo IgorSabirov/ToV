@@ -1,0 +1,44 @@
+def transport(x, channels=1, inverse=False):
+    a_mask = sum(1 << (2*c) for c in range(channels))
+    b_mask = 2*a_mask
+    return tuple((join(right(u), left(x[(i+1) % len(x)][0])),
+                  ((s & a_mask) | (x[(i+1) % len(x)][1] & b_mask))
+                  if inverse else
+                  ((s & b_mask) | (x[(i+1) % len(x)][1] & a_mask)))
+                 for i, (u, s) in enumerate(x))
+
+
+def interact(x, eps=(1,)):
+    split = {3 << (2*c): ((1 << (2*c), 2 << (2*c)) if e == 1
+                         else (2 << (2*c), 1 << (2*c)))
+             for c, e in enumerate(eps)}
+    merge = {v: k for k, v in split.items()}
+    n = len(x)
+    starts = {i for i in range(n) if n > 1 and
+              (x[i][1], x[(i+1) % n][1]) in merge}
+    ends = {(i+1) % n for i in starts}
+    start = next(i for i in range(n) if i not in ends)
+    out, k = [], 0
+    while k < n:
+        i = (start+k) % n
+        u, s = x[i]
+        if i in starts:
+            v, t = x[(i+1) % n]
+            out.append((join(u, v), merge[s, t]))
+            k += 2
+        elif s in split:
+            a, b = split[s]
+            out.extend(((left(u), a), (right(u), b)))
+            k += 1
+        else:
+            out.append((u, s))
+            k += 1
+    return tuple(out)
+
+
+def forward(x, eps=(1,)):
+    return transport(interact(x, eps), len(eps))
+
+
+def backward(x, eps=(1,)):
+    return interact(transport(x, len(eps), True), eps)

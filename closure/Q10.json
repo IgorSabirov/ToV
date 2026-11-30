@@ -1,0 +1,60 @@
+{
+  "id": "Q10",
+  "role": "DYNAMIC_CLOSURE",
+  "status": "PROPOSED",
+  "outcomes": [
+    "CLOSURE_IN_SCOPE",
+    "NO_GO",
+    "OPEN"
+  ],
+  "blocks": [],
+  "inventory_scope": "Стартовый срез Q4/Q7 по Sol; другие панели дополняются при подключении подготовок.",
+  "inputs": {
+    "Q-04": [
+      "cell_index",
+      "joint_state_geometry"
+    ],
+    "Q-07": [
+      "metric_b",
+      "fourier_orbit"
+    ]
+  },
+  "outputs": {
+    "Q-04": [
+      "background_register"
+    ],
+    "Q-07": [
+      "orbit_spectrum"
+    ]
+  },
+  "residuals": [
+    {
+      "id": "cell_index",
+      "kind": "REPR",
+      "question": "Q-04",
+      "reason": "Индекс после склейки меняется с выбором подъёма.",
+      "test": "Проверить инвариантность Cℓ."
+    },
+    {
+      "id": "metric_b",
+      "kind": "EXTERNAL",
+      "question": "Q-07",
+      "reason": "b>0 задан при выборе метрики.",
+      "test": "Для изменения b потребуется отдельный закон."
+    },
+    {
+      "id": "fourier_orbit",
+      "kind": "EXTERNAL",
+      "question": "Q-07",
+      "reason": "Фиксированы A и k₀.",
+      "test": "Сравнивать внутри одной орбиты."
+    },
+    {
+      "id": "joint_state_geometry",
+      "kind": "PHYS",
+      "question": "Q-04",
+      "reason": "Гипотетическая совместная переменная состояния и геометрии отсутствует.",
+      "test": "Предъявить совместную динамику либо несовместимость в указанном классе."
+    }
+  ]
+}

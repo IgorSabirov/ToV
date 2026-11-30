@@ -1,0 +1,15 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"ToV Operator or Observable","type":"object",
+ "required":["operator_id","name","symbol","space","definition","spectral_mapping","limitations","sources"],
+ "properties":{
+  "operator_id":{"type":"string","pattern":"^OP-[a-z0-9][a-z0-9-]*$"},
+  "name":{"type":"string"},"symbol":{"type":"string"},
+  "question_ids":{"type":"array","items":{"type":"string","pattern":"^Q-0[1-9]$"}},
+  "space":{"type":"object","required":["state_space","dimension","domain","codomain"],"properties":{"state_space":{"type":"string"},"dimension":{},"domain":{"type":"string"},"codomain":{"type":"string"}},"additionalProperties":true},
+  "definition":{"type":"object","required":["matrix_or_action","sign_convention","boundary_conditions","units"],"properties":{"matrix_or_action":{"type":"string"},"basis_order":{"type":"array"},"sign_convention":{"type":"string"},"boundary_conditions":{"type":"string"},"phase_convention":{"type":"string"},"units":{"type":"string"}},"additionalProperties":true},
+  "spectral_mapping":{"type":"object","required":["spectral_variable","reported_observable","mapping","multiplicity_rule"],"properties":{"spectral_variable":{"type":"string"},"reported_observable":{"type":"string"},"mapping":{"type":"string"},"multiplicity_rule":{"type":"string"}},"additionalProperties":true},
+  "limitations":{"type":"array","items":{"type":"string"}},
+  "sources":{"type":"array","minItems":1,"items":{"type":"string"}}
+ },"additionalProperties":false
+}

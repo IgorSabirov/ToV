@@ -1,0 +1,28 @@
+{
+  "id": "SRC-R130",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "27b931c71c9c17c3fc3657c5ac868d431ad883a4",
+  "path": "analysis/R141_R148_MODEL/code/r130_reference.py",
+  "pr": null,
+  "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1",
+  "line_count": 253,
+  "excerpts": [
+    {
+      "lines": [
+        40,
+        56
+      ],
+      "file": "provenance/SRC-R130/40-56.txt",
+      "sha256": "63f656f6ebdc940cdba6f3a6ea5b209e4ecb89e501592f11697094defd7dabe4"
+    },
+    {
+      "lines": [
+        61,
+        104
+      ],
+      "file": "provenance/SRC-R130/61-104.txt",
+      "sha256": "a1a57ca39e8db46bcf3cbadad5944761d491038888050210829804d674fe3cad"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}

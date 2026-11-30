@@ -1,0 +1,36 @@
+{
+  "id": "SRC-CHARGE",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "3ae1d270f65dd353672dd15786add8394c419cb2",
+  "path": "analysis/ADD_NEIGHBOR_SYNTHESIS_20261117/bit_rule/review/REPORT.md",
+  "pr": null,
+  "sha256": "88445cf5beb8b21bb6c3aa81e259a1641f2f64b3c0c464b15e52b377344bab28",
+  "line_count": 149,
+  "excerpts": [
+    {
+      "lines": [
+        24,
+        37
+      ],
+      "file": "provenance/SRC-CHARGE/24-37.txt",
+      "sha256": "1150b32497cc6999174362af28135134592f6f86ab4cce4acff16d38af487945"
+    },
+    {
+      "lines": [
+        59,
+        63
+      ],
+      "file": "provenance/SRC-CHARGE/59-63.txt",
+      "sha256": "36bf7e39e9ef3a4d530b51f5d80251d37dcb30b8ecccdf6bdd304a525a32563f"
+    },
+    {
+      "lines": [
+        73,
+        79
+      ],
+      "file": "provenance/SRC-CHARGE/73-79.txt",
+      "sha256": "73974e9ddbb40db525b9eda14fb1a012143a6b847493e35db3e4f9631064ab9a"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}

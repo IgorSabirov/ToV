@@ -1,0 +1,36 @@
+{
+  "id": "SRC-SOL",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "27b931c71c9c17c3fc3657c5ac868d431ad883a4",
+  "path": "analysis/SOL_PORTS_CYCLES_20261130/REPORT.md",
+  "pr": 235,
+  "sha256": "7f035e05935befe38a7a18ac626209f191ec88c5f4f7e10feebd55e79e6dc858",
+  "line_count": 116,
+  "excerpts": [
+    {
+      "lines": [
+        61,
+        63
+      ],
+      "file": "provenance/SRC-SOL/61-63.txt",
+      "sha256": "601b3407566ac0e3182e7f232fcca85b857cf3c601a92bed1a02b611075e7fd9"
+    },
+    {
+      "lines": [
+        79,
+        87
+      ],
+      "file": "provenance/SRC-SOL/79-87.txt",
+      "sha256": "3c7e253c21b7c347f89ec52896d90c9dc88fff0e3cc1afe98117b9aa75ee837a"
+    },
+    {
+      "lines": [
+        98,
+        102
+      ],
+      "file": "provenance/SRC-SOL/98-102.txt",
+      "sha256": "08a6db96af22ab2d1722f4d35f05ccf287684431c8b4717ff3ce468c787e4798"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}

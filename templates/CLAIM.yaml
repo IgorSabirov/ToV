@@ -1,0 +1,29 @@
+claim_id: CLM-domain-shortslug
+question_ids: [Q-07]
+preparation_ids: [PRP-example]
+operator_ids: [OP-example]
+title: "Atomic claim title"
+statement: "One precise, bounded statement."
+mathematical_form: "Optional exact equation"
+status:
+  math: OPEN
+  physics: NOT_ESTABLISHED
+  execution: NOT_RUN
+  review: UNREVIEWED
+  admission: SOURCE_ONLY
+status_rationale: "Why this status is justified"
+scope:
+  system: "Exact system"
+  parameter_domain: "Parameter range"
+  boundary_conditions: "Boundary conditions"
+  assumptions: []
+  units: "Units or dimensionless convention"
+evidence:
+  supporting: []
+  contradicting: []
+non_conclusions:
+  - "What this claim does not establish"
+next_discriminating_test: "Test distinguishing this claim from an alternative"
+relations:
+  - type: derived_from
+    target: SRC-example
