@@ -1,0 +1,38 @@
+{
+  "id": "EXP-q01-permission",
+  "version": 1,
+  "question_ids": [
+    "Q-01"
+  ],
+  "package": "A",
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "data_paths": [
+    "experiments/EXP-q01-permission/PROTOCOL.md"
+  ],
+  "entry": "audit.py",
+  "code_paths": [
+    "experiments/EXP-q01-permission/permission.py",
+    "experiments/EXP-q01-signal/signal_trace.py",
+    "experiments/EXP-q01-exchange/exchange.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "observable": "Ближняя маска после первого F; запись 01110 в a1; моменты приёма у пяти исходных швов; именованный выход, радиация, отдача и остаток энергии при потере извещений.",
+  "criterion": "Штатная выходная маска декодирует начальный промежуток. При отложенном I цены 2,1,0,1 и полные выходы совпадают с эталоном. Контроли отличают единичный пропуск, общий отзыв и частичный контакт при потере последнего извещения.",
+  "argument": "Читать данные только с проходящей материи, записать и убрать разрешение перестановкой a1, сравнить местные действия с отдельным эталонным контактом и проверить отказы регистрации.",
+  "limit": "Синхронный контроллер ожидания и записи добавлен. Проверено семейство двоичных входов, пустые радиационные порты и заданная шкала h. Двойной отказ последнего чтения допускает частичный выход.",
+  "next_test": "Испытать подтверждение получения финального разрешения при отказе одного приёмника и найти штатную реализацию местного контроллера ожидания."
+}
