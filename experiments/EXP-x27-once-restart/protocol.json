@@ -1,0 +1,44 @@
+{
+  "id": "EXP-x27-once-restart",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-X27-HQ",
+    "IF-C2-U010"
+  ],
+  "sources": [
+    "SRC-X27-SCOPE",
+    "SRC-U010-PLAN"
+  ],
+  "entry": "run_once.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Число впервые доступных внешнему получателю выдач одного родителя, их номера, результат подтверждения, остаток счёта и фактические границы остановки.",
+  "criterion": "Проверить 320 историй двумя реализациями на трёх остановках и без остановки, при сохранении реального счёта через SIGKILL. Для совместной фиксации при 12F требуется одна выдача и подтверждение во всех 128 основных историях.",
+  "argument": "Независимый получатель считывает опубликованные записи до смерти W, после его остановки и по окончании повтора. Статус вызывающей стороны наблюдается отдельно.",
+  "limit": "Один последовательный повтор, один хост Linux и локальная транзакционная база SQLite при полных синхронных записях. Не исследуются потеря питания, конкуренция писателей и внешние действия вне базы.",
+  "next_test": "Проверить, где сохраняется однократность при самостоятельном необратимом действии получателя за пределами хранилища D.",
+  "code_paths": [
+    "experiments/EXP-x27-once-restart/attempt.py",
+    "experiments/EXP-x27-once-restart/recipient.py",
+    "experiments/EXP-x27-once-restart/store_once.py",
+    "experiments/EXP-x27-once-restart/verify_once.py",
+    "experiments/EXP-x27-d-ref/apparatus.py",
+    "experiments/EXP-x27-d-buffer/worker.py",
+    "experiments/EXP-x27-writer-swap/swap.py",
+    "experiments/EXP-x27-once-boundary/permit.py",
+    "experiments/EXP-x27-combined-kernel/bench.py",
+    "experiments/EXP-x27-repair-or-rebuild/recovery.py",
+    "experiments/EXP-x27-successor-readiness/model.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-x27-once-restart/PREREG.md",
+    "experiments/EXP-x27-once-restart/FORECAST.json",
+    "results/RUN-20261130-cfb17f1d5672/evidence.jsonl.xz"
+  ]
+}
