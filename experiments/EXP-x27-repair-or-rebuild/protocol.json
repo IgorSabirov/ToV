@@ -1,0 +1,40 @@
+{
+  "id": "EXP-x27-repair-or-rebuild",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-X27-HQ",
+    "IF-C2-U010"
+  ],
+  "sources": [
+    "SRC-X27-SCOPE",
+    "SRC-U010-PLAN"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Терминал и ресурсы X27, классы H-Q, происхождение W/R у D и независимые ответы на свежих входах.",
+  "criterion": "Сопоставить все 16 480 стрелок, 19 968 путей, 160 пар G0, 192 подготовки U010 и 3072 продолжения, с явными отказами и балансами.",
+  "argument": "Проверка каждого прежнего ребра локализует расширение. Время удаления W и его отключение проверяют причинную роль выжившего сборщика.",
+  "limit": "Два отдельных варианта с заданными правилами. XOR в U010 не задаёт класс нагрузки замены в X27.",
+  "next_test": "Задать для X27 носителя W и измеримый тест нагрузки замены до интеграции производства.",
+  "code_paths": [
+    "experiments/EXP-x27-repair-or-rebuild/recovery.py",
+    "experiments/EXP-x27-repair-or-rebuild/refusal.py",
+    "experiments/EXP-x27-hq-g0/kernel.py",
+    "experiments/EXP-x27-hq-g0/quotient.py",
+    "experiments/EXP-x27-hq-g0/reference_check.py",
+    "experiments/EXP-x27-hq-g0/source_data.py",
+    "experiments/EXP-x27-successor-readiness/model.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-x27-repair-or-rebuild/PROTOCOL.md",
+    "experiments/EXP-x27-repair-or-rebuild/FORECAST.json",
+    "experiments/EXP-x27-hq-g0/source_data.json"
+  ]
+}

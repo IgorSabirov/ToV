@@ -1,0 +1,29 @@
+{
+  "profile": "deep",
+  "local_cpu": 1,
+  "external_cost": 0,
+  "platform": "same local AI environment",
+  "pilot_wall_seconds": 0.579,
+  "pilot": {
+    "roots": 14,
+    "edges": 1296,
+    "schedules": 1464,
+    "preparations": 48,
+    "probes": 768
+  },
+  "planned": {
+    "roots": 168,
+    "edges": 16480,
+    "schedules": 19968,
+    "g0_pairs": 160,
+    "preparations": 192,
+    "probes": 3072,
+    "conditional_task2_cells": 16
+  },
+  "estimate_seconds": 6,
+  "interval_seconds": [
+    2,
+    20
+  ],
+  "method": "Scale the measured local pilot by the schedule and graph sizes (13x) and U010 cases (4x). Includes compression, excludes preparation and reporting."
+}
