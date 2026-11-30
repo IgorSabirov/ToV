@@ -82,7 +82,7 @@ def run(profile):
         cases[name] = dict(split_sites=prep['starts'],snapshot=M['digest'](frozen),native_edges=native_edges,
                            native_word=native_word,exterior_vertices=len(exterior),history=passive_history(free),branches={})
         for bit in ([native_word] if profile=='fast' else [0,1]):
-            source, _ = BIT['make_copy'](frozen,marks,bit)
+            source, word_edit = BIT['make_copy'](frozen,marks,bit)
             by_geometry = {}
             for bonds in (1,2):
                 prepared = transplant(source,marks,bonds)
@@ -92,7 +92,7 @@ def run(profile):
                 assert result['changed'] == []
                 if bonds == native_edges:
                     archived = OLD['witness'][name]['branches']['control' if bit == native_word else 'crossed']
-                    checks[f'{name}/{bit}/archive'] = result == archived
+                    checks[f'{name}/{bit}/archive'] = dict(result,changed=word_edit) == archived
                 result['ring_size'] = len(prepared)
                 by_geometry[str(bonds)] = result
             cases[name]['branches'][str(bit)] = by_geometry
