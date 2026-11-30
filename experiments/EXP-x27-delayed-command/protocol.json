@@ -1,0 +1,39 @@
+{
+  "id": "EXP-x27-delayed-command",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-X27-HQ",
+    "IF-C2-U010"
+  ],
+  "sources": [
+    "SRC-X27-SCOPE",
+    "SRC-U010-PLAN"
+  ],
+  "entry": "run_delayed.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Фактические байты каждой доставленной команды, одновременное приращение маркеров на X/Y, состояние очереди при потере процесса, решение восстановления и расходы.",
+  "criterion": "По 384 историй с копией на режим; защита даёт ноль импульсов от старого пакета и по одному от A₂/B₂. На обычном выходе 256 кажущихся успехов (1,1). 1024 истории и 1024 SIGKILL за прогон.",
+  "argument": "После смены поколения транспорт повторяет сохранившийся пакет; известны его исходные байты. Получатель может проверить один бит поколения до эффекта, состояния наблюдает отдельный процесс.",
+  "limit": "Два последовательных поколения, одна запоздалая неизменённая копия, сериализованная выдача, сохранный выход и остановка после доставки.",
+  "next_test": "Испытать оборот бита поколения при переходе к третьей паре и задержке в канале через две границы.",
+  "code_paths": [
+    "experiments/EXP-x27-delayed-command/apparatus.py",
+    "experiments/EXP-x27-delayed-command/verify_delayed.py",
+    "experiments/EXP-x27-second-generation-output/verify_generation.py",
+    "experiments/EXP-x27-addressed-output/run_address.py",
+    "experiments/EXP-x27-addressed-output/instruments.py",
+    "experiments/EXP-x27-addressed-output/verify_address.py",
+    "experiments/EXP-x27-external-pulse/devices.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-x27-delayed-command/PREREG.md",
+    "results/RUN-20261130-f4f68ca2bd42/evidence.jsonl.xz"
+  ]
+}
