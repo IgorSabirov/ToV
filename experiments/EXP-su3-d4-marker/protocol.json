@@ -1,0 +1,32 @@
+{
+  "id": "EXP-su3-d4-marker",
+  "version": 1,
+  "question_ids": [
+    "Q-01"
+  ],
+  "package": "A",
+  "interfaces": [
+    "IF-C2-C1-SU3-MARKER"
+  ],
+  "sources": [
+    "SRC-SU3-D4",
+    "SRC-SU3-MARKER"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Signed connected alternating cumulant and frequency of six equal labels on the registered rings.",
+  "criterion": "The named pair agrees through order three and has H6(A)-H6(B)=1/6 and K4(A)-K4(B)=1/12. The deep profile additionally tests the full antiperiodic family and a Markov counterexample.",
+  "argument": "Use rational cumulants, all cyclic origins and relative three-site offsets. Compare a graph ordering with a prospective SU(3) orientation.",
+  "limit": "This execution covers exact discrete controls. Field D4 and transfer to independent Wilson ensembles remain open.",
+  "code_paths": [
+    "experiments/EXP-su3-d4-marker/marker165/graph_test.py",
+    "experiments/EXP-su3-d4-marker/marker165/markov_control.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-su3-d4-marker/marker165/SU3-165-registration.json"
+  ],
+  "next_test": "Qualify #164 on 8x48^3 and test both frozen contrasts on independent fields."
+}

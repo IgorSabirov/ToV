@@ -75,7 +75,8 @@
   {
     "source": "SRC-SU3-D4",
     "targets": [
-      "Q-01"
+      "Q-01",
+      "IF-C2-C1-SU3-MARKER"
     ],
     "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
     "state": "PARTIAL",
@@ -94,7 +95,8 @@
           50
         ],
         "targets": [
-          "Q-01"
+          "Q-01",
+          "IF-C2-C1-SU3-MARKER"
         ]
       },
       {
@@ -109,7 +111,8 @@
   {
     "source": "SRC-SU3-MARKER",
     "targets": [
-      "Q-01"
+      "Q-01",
+      "IF-C2-C1-SU3-MARKER"
     ],
     "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
     "state": "PARTIAL",
@@ -128,7 +131,8 @@
           54
         ],
         "targets": [
-          "Q-01"
+          "Q-01",
+          "IF-C2-C1-SU3-MARKER"
         ]
       },
       {
