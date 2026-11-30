@@ -1,0 +1,18 @@
+{
+  "geometry_run": "RUN-20261130-519e46296663",
+  "coarse_bracket_run": "RUN-20261130-78748cc9f251",
+  "clock_ticks_per_unit": 1000000,
+  "width_ticks": 100000,
+  "final_tick": 230000,
+  "quadrature_decimals": 12,
+  "threshold_rad": 0.000020,
+  "resolution_target_rad": 3e-10,
+  "windows": [
+    {"start_tick": 123920, "residual_rad": 0.000019998138, "within_threshold": true},
+    {"start_tick": 123930, "residual_rad": 0.000020001661, "within_threshold": false}
+  ],
+  "refinements": {
+    "fast": {"sine_nodes": [63, 79], "maximum_step_ticks": [100, 50], "fd_intervals": [1024, 2048], "gauss_orders": [8, 12]},
+    "deep": {"sine_nodes": [79, 95], "maximum_step_ticks": [50, 25], "fd_intervals": [2048, 4096], "gauss_orders": [12, 16]}
+  }
+}
