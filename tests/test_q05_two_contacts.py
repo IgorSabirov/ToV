@@ -1,5 +1,6 @@
 """Independent spectral evolution and integer small-time check of the Q05 register."""
 import json
+from fractions import Fraction
 from pathlib import Path
 import unittest
 
@@ -19,10 +20,9 @@ class RegisterSwitch(unittest.TestCase):
         self.assertLessEqual(value, high+3e-14)
         self.assertLess(high-low, 2e-12)
 
-    def test_switch_and_target(self):
+    def model_basis(self):
         graph = packet('q05_chiral_sector')
         modes = packet('q05_sector_transport')['vectors_on_B']
-        published = packet('q05_two_contact_switch')
         x, y = np.asarray(graph['sites']).T
         n = len(x)
         h = ((x[:,None]-x)**2+3*(y[:,None]-y)**2 == 4).astype(int)
@@ -39,6 +39,11 @@ class RegisterSwitch(unittest.TestCase):
         v = raw_v / np.linalg.norm(raw_v,axis=0)
         np.testing.assert_allclose(h@v,0,atol=1e-14)
         self.assertEqual(w.shape, (22,2))
+        return n, h, int_h1, (a,b), (a2,b2), raw_v, raw_w, v, w
+
+    def test_switch_and_target(self):
+        published = packet('q05_two_contact_switch')
+        n, h, int_h1, (a,b), (a2,b2), raw_v, raw_w, v, w = self.model_basis()
         c = np.zeros_like(h)
         for key, edge, fourth in [('one_contact',(a,b),[[0,0],[0,21120]]),
                                   ('two_contacts',(a2,b2),[[128,-64],[-11008,22400]])]:
@@ -71,3 +76,50 @@ class RegisterSwitch(unittest.TestCase):
                 conditional=eigvalsh(g,s) if key=='two_contacts' else [g[1,1].real/s[1,1].real]*2
                 for z,span in zip(conditional,row['conditional_target_min_max_intervals']):
                     self.check_interval(z,span)
+
+    def test_squared_contact(self):
+        result = packet('q05_squared_contact')
+        row = result['control']
+        n, h, int_h1, edge, second, _, _, v, w = self.model_basis()
+        c = np.zeros_like(h)
+        for a,b in (edge,second):
+            c[a,b] = c[b,a] = 1
+        e = c @ c
+        np.testing.assert_array_equal(e @ e, e)
+        np.testing.assert_array_equal((e @ v).T @ (e @ v), (c @ v).T @ (c @ v))
+        u1 = e @ v
+        projected = w.T @ u1
+        for z,span in zip(eigvalsh(projected.T@projected, u1.T@u1),
+                          result['short_time']['conditional_min_max_intervals']):
+            self.check_interval(z,span)
+        pure_limit = np.sum(projected**2, axis=0) / np.sum(u1**2, axis=0)
+        np.testing.assert_allclose(pure_limit,[float(Fraction(p)) for p in result['short_time']['conditional_g_x']],
+                                   atol=2e-15,rtol=0)
+        # Diagonalize the physical symmetric matrix in unrotated coordinates.
+        energy, states = np.linalg.eigh(np.block([[h,e],[e,int_h1/2]]))
+        m = (states[n:]*np.exp(-1j*energy)) @ (states[:n].T@v)
+        target = w.T @ m
+        outside = m - w @ target
+        switch = m.conj().T @ m
+        good = target.conj().T @ target
+        for name, form in [('switch',switch),('switch_and_target',good),
+                           ('switch_outside_target',outside.conj().T@outside)]:
+            np.testing.assert_allclose(form[np.triu_indices(2)],row['normalized_effects_00_01_11'][name],
+                                       atol=3e-15,rtol=0)
+            for z,span in zip(np.linalg.eigvalsh(form),row['min_max_probability_intervals'][name]):
+                self.check_interval(z,span)
+            for z,span in zip(form.diagonal().real,row['g_and_x_probability_intervals'][name]):
+                self.check_interval(z,span)
+        for z,span in zip(np.linalg.svd(m,compute_uv=False)[::-1],row['singular_value_intervals']):
+            self.check_interval(z,span)
+        self.check_interval(np.linalg.norm(outside,ord=2),result['leakage_operator_norm_interval'])
+        conditional = eigvalsh(good,switch)
+        for z,span in zip(conditional,row['conditional_target_min_max_intervals']):
+            self.check_interval(z,span)
+        ref = packet('q05_two_contact_switch')['two_contacts']
+        previous_max = ref['conditional_target_min_max_intervals'][1]
+        self.assertEqual(result['reference_conditional_max_interval'],previous_max)
+        diff = conditional[0] - np.mean(np.asarray(previous_max,dtype=float))
+        self.check_interval(diff,[float(Fraction(s)) for s in result['conditional_probability_gap_interval']])
+        self.assertGreater(diff,0)
+        self.assertEqual(result['comparison'],'control_min_above_reference_max')

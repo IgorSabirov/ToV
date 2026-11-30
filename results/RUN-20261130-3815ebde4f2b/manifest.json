@@ -1,0 +1,268 @@
+{
+  "run_id": "RUN-20261130-3815ebde4f2b",
+  "experiment_id": "EXP-q05-squared-contact",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "ca20a13d22dae7aa725702e1c4994d676464a52d",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q05-squared-contact/protocol.json",
+        "sha256": "4b4c8e3b3d356d3e22a77fad05d28b8440fb5f2d3e476712c4b5d37c2aa01e6f"
+      },
+      {
+        "path": "experiments/EXP-q05-squared-contact/check.py",
+        "sha256": "94e2f47c2eeabb66af57f5d95f3556a17dbb53e7d2770e425a48f213aaccb00c"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q05-two-contact-switch/check.py",
+        "sha256": "f97ed62aa7092e144dbc10931a307708d33990a39371fe308a81d78ab1d03a77"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "4b4c8e3b3d356d3e22a77fad05d28b8440fb5f2d3e476712c4b5d37c2aa01e6f",
+    "config_path": "experiments/EXP-q05-squared-contact/protocol.json",
+    "data": [
+      {
+        "path": "closure/inputs/q05_chiral_sector.json",
+        "sha256": "5cd7ac15da766e7218804bb8747beb9d7e39b289c7a07a67563c416a67d21080"
+      },
+      {
+        "path": "closure/inputs/q05_sector_transport.json",
+        "sha256": "dbf2212d6036f96cc4fb34da8b29606ad5ab8de96ffd7d64776f230571b78af5"
+      },
+      {
+        "path": "closure/inputs/q05_two_contact_switch.json",
+        "sha256": "242f54b4a79a8349e9f36be9bff7ea89ba7c4e87e87c0ffad67861155402fb2e"
+      },
+      {
+        "path": "experiments/EXP-q05-squared-contact/PROTOCOL.md",
+        "sha256": "d2727203dfca86d4b49b7cf929ca394cf096112ac0291474e012998bc5e550d4"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q05-squared-contact/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T19:47:04.728285+00:00",
+    "finished_at_utc": "2026-11-30T19:47:04.851979+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "reference_reproduced": true,
+        "four_distinct_sites": true,
+        "short_time_target": true,
+        "first_order_both_directions": true
+      },
+      "outputs": {
+        "q05_squared_contact": {
+          "producer": "Q-05",
+          "recipient": "Q10",
+          "interface": "IF-Q05-Q10-CHIRAL",
+          "reference_input": "q05_two_contact_switch",
+          "reference_arm": "two_contacts",
+          "control_contact": "C^2 = sum of four endpoint site projectors",
+          "register_preparation": 0,
+          "time_t_tau_over_hbar": 1,
+          "detuning": 0,
+          "degree": 64,
+          "short_time": {
+            "target_on_b_bprime_00_01_11": [
+              "1056/9269",
+              "-1216/9269",
+              "1962/9269"
+            ],
+            "conditional_min_max_intervals": [
+              [
+                "0.02280308131794",
+                "0.02280308131795"
+              ],
+              [
+                "0.30279838593849",
+                "0.30279838593850"
+              ]
+            ],
+            "conditional_g_x": [
+              "1962/9269",
+              "2725/9269"
+            ]
+          },
+          "control": {
+            "contacts": [
+              [
+                0,
+                10
+              ],
+              [
+                1,
+                11
+              ]
+            ],
+            "exactly_dark_g": false,
+            "initial_coupling_rank_two": true,
+            "norm_bound": "4",
+            "amplitude_tail_bound": "147573952589676412928/840017398136219153364306819229703496530257111603427436983578399658203125",
+            "normalized_effects_00_01_11": {
+              "switch": [
+                0.038279627812566316,
+                -0.07098328413596927,
+                0.23085244667434907
+              ],
+              "switch_and_target": [
+                0.00957148941873671,
+                -0.026783691183571056,
+                0.0798015551715978
+              ],
+              "switch_outside_target": [
+                0.028708138393829612,
+                -0.04419959295239821,
+                0.15105089150275125
+              ]
+            },
+            "g_and_x_probability_intervals": {
+              "switch": [
+                [
+                  "0.03827962781256",
+                  "0.03827962781257"
+                ],
+                [
+                  "0.23085244667434",
+                  "0.23085244667435"
+                ]
+              ],
+              "switch_and_target": [
+                [
+                  "0.00957148941873",
+                  "0.00957148941874"
+                ],
+                [
+                  "0.07980155517159",
+                  "0.07980155517160"
+                ]
+              ],
+              "switch_outside_target": [
+                [
+                  "0.02870813839382",
+                  "0.02870813839383"
+                ],
+                [
+                  "0.15105089150275",
+                  "0.15105089150276"
+                ]
+              ]
+            },
+            "min_max_probability_intervals": {
+              "switch": [
+                [
+                  "0.01494288201078",
+                  "0.01494288201079"
+                ],
+                [
+                  "0.25418919247613",
+                  "0.25418919247614"
+                ]
+              ],
+              "switch_and_target": [
+                [
+                  "0.00052283079038",
+                  "0.00052283079039"
+                ],
+                [
+                  "0.08885021379995",
+                  "0.08885021379996"
+                ]
+              ],
+              "switch_outside_target": [
+                [
+                  "0.01441070465738",
+                  "0.01441070465739"
+                ],
+                [
+                  "0.16534832523920",
+                  "0.16534832523921"
+                ]
+              ]
+            },
+            "singular_value_intervals": [
+              [
+                "0.12224108151836",
+                "0.12224108151841"
+              ],
+              [
+                "0.50417178865554",
+                "0.50417178865556"
+              ]
+            ],
+            "conditional_target_min_max_intervals": [
+              [
+                "0.03494736153673",
+                "0.03494736153674"
+              ],
+              [
+                "0.34995628018706",
+                "0.34995628018707"
+              ]
+            ],
+            "switch_positive_for_every_input": true,
+            "switch_certain_for_every_input_ruled_out": true,
+            "exact_sector_transfer_ruled_out": true,
+            "positive_joint_leakage_for_every_input": true
+          },
+          "comparison": "control_min_above_reference_max",
+          "reference_conditional_max_interval": [
+            "0.00079463608759",
+            "0.00079463608760"
+          ],
+          "conditional_probability_gap_interval": [
+            "3415272544913/100000000000000",
+            "683054508983/20000000000000"
+          ],
+          "leakage_operator_norm_interval": [
+            "0.40663045291665",
+            "0.40663045291667"
+          ]
+        }
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "1ebc450930dc18e9216e8b9be144312672f80ad0d36704cc9418f172b7300078"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Сравнить нижнюю границу контрольного минимума с верхней границей прежнего максимума при одном времени и классифицировать доступность переключения и точный перенос.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Конечный граф Q05, одно когерентное считывание при t tau / hbar = 1. Операторы C и E предложены как модельные взаимодействия."
+    ],
+    "next_test": "Проверить, может ли локально заданное взаимодействие приблизить результативный переход к целевому ядру по всей исходной подготовке."
+  }
+}
