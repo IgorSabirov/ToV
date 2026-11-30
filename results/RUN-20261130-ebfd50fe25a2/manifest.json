@@ -1,0 +1,837 @@
+{
+  "run_id": "RUN-20261130-ebfd50fe25a2",
+  "experiment_id": "EXP-contact-shell-comparison",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "c2e69de55acf9facd81dd6d54332cd0bd0b2f0f3",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-contact-shell-comparison/protocol.json",
+        "sha256": "12e0fa71d102bb41d3ae3e0db194a9a6528ed6a029fd56786ed4a5291194566b"
+      },
+      {
+        "path": "experiments/EXP-contact-shell-comparison/compare.py",
+        "sha256": "708a3956e1d3356467a2a2f4ca13ecf9f0427b20da7655e33746db8699535578"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/check.py",
+        "sha256": "f107c4897709a6d39418f0a213caa0fa950b9edc26bfced3eb5c6afb1cd09c96"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "12e0fa71d102bb41d3ae3e0db194a9a6528ed6a029fd56786ed4a5291194566b",
+    "config_path": "experiments/EXP-contact-shell-comparison/protocol.json",
+    "data": [
+      {
+        "path": "results/RUN-20261130-2544f40d110a/stdout.txt",
+        "sha256": "9c98abbee1f4c859d4adb308e575829dbcd1e3f4af5887c8e6035a3e8e0460db"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-contact-shell-comparison/compare.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T14:11:26.241260+00:00",
+    "finished_at_utc": "2026-11-30T14:11:26.588842+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "same_shell_support": true,
+        "archived_count": true,
+        "original_veto": true,
+        "absorption_cone": true,
+        "fixed_mass_arithmetic": true,
+        "full_visible_words": true,
+        "mixed_local_readout": true,
+        "opposite_directions": true,
+        "rest_transfers": true,
+        "cone_boundary_on_full_step": true,
+        "conservation_and_named_inverse": true
+      },
+      "single_and_double_seam_counts": {
+        "old": {
+          "local": {
+            "timelike": 18,
+            "null": 1,
+            "spacelike": 1
+          },
+          "rejected_single_slots": [
+            [
+              5,
+              1,
+              "null"
+            ],
+            [
+              5,
+              2,
+              "spacelike"
+            ]
+          ],
+          "eligible_blocks": 400,
+          "passed_blocks": 324,
+          "null_only_blocks": 37,
+          "spacelike_blocks": 39
+        },
+        "absorption": {
+          "local": {
+            "timelike": 20
+          },
+          "rejected_single_slots": [],
+          "eligible_blocks": 400,
+          "passed_blocks": 400,
+          "null_only_blocks": 0,
+          "spacelike_blocks": 0
+        }
+      },
+      "squared_mass_change_coefficients": {
+        "old": {
+          "3": [
+            2,
+            2,
+            0
+          ],
+          "5": [
+            2,
+            -6,
+            -8
+          ]
+        },
+        "absorption": {
+          "3": [
+            2,
+            -2,
+            0
+          ],
+          "5": [
+            2,
+            -2,
+            0
+          ]
+        }
+      },
+      "required_sum_j_old55": "-2/3",
+      "full_steps": {
+        "old": {
+          "33": {
+            "masks": [
+              3,
+              3
+            ],
+            "initial_j": [
+              0,
+              0
+            ],
+            "word": [
+              1,
+              5,
+              7,
+              3
+            ],
+            "directions": [
+              2,
+              0
+            ],
+            "right_left_hit_positions": [
+              [
+                1,
+                2
+              ],
+              []
+            ],
+            "carriers": [
+              [
+                4,
+                -1
+              ],
+              [
+                4,
+                -1
+              ]
+            ],
+            "mass_squared": [
+              15,
+              15
+            ],
+            "transfer": [
+              2,
+              -2
+            ],
+            "transfer_norm": 0,
+            "totals": [
+              10,
+              0
+            ],
+            "local_balance": true,
+            "conserved": true,
+            "inverse": true
+          },
+          "55": {
+            "masks": [
+              5,
+              5
+            ],
+            "initial_j": [
+              0,
+              0
+            ],
+            "word": [
+              1,
+              1,
+              11,
+              11
+            ],
+            "directions": [
+              0,
+              2
+            ],
+            "right_left_hit_positions": [
+              [],
+              [
+                2,
+                3
+              ]
+            ],
+            "carriers": [
+              [
+                4,
+                3
+              ],
+              [
+                4,
+                3
+              ]
+            ],
+            "mass_squared": [
+              7,
+              7
+            ],
+            "transfer": [
+              2,
+              6
+            ],
+            "transfer_norm": -32,
+            "totals": [
+              10,
+              4
+            ],
+            "local_balance": true,
+            "conserved": true,
+            "inverse": true
+          },
+          "35": {
+            "masks": [
+              3,
+              5
+            ],
+            "initial_j": [
+              0,
+              0
+            ],
+            "word": [
+              1,
+              5,
+              3,
+              11
+            ],
+            "directions": [
+              1,
+              1
+            ],
+            "right_left_hit_positions": [
+              [
+                1
+              ],
+              [
+                3
+              ]
+            ],
+            "carriers": [
+              [
+                4,
+                -1
+              ],
+              [
+                4,
+                3
+              ]
+            ],
+            "mass_squared": [
+              15,
+              7
+            ],
+            "transfer": [
+              2,
+              2
+            ],
+            "transfer_norm": 0,
+            "totals": [
+              10,
+              2
+            ],
+            "local_balance": true,
+            "conserved": true,
+            "inverse": true
+          },
+          "53": {
+            "masks": [
+              5,
+              3
+            ],
+            "initial_j": [
+              0,
+              0
+            ],
+            "word": [
+              1,
+              1,
+              15,
+              3
+            ],
+            "directions": [
+              1,
+              1
+            ],
+            "right_left_hit_positions": [
+              [
+                2
+              ],
+              [
+                2
+              ]
+            ],
+            "carriers": [
+              [
+                4,
+                3
+              ],
+              [
+                4,
+                -1
+              ]
+            ],
+            "mass_squared": [
+              7,
+              15
+            ],
+            "transfer": [
+              2,
+              2
+            ],
+            "transfer_norm": 0,
+            "totals": [
+              10,
+              2
+            ],
+            "local_balance": true,
+            "conserved": true,
+            "inverse": true
+          },
+          "null": {
+            "masks": [
+              5,
+              5
+            ],
+            "initial_j": [
+              0,
+              1
+            ],
+            "word": [
+              1,
+              5,
+              4,
+              7,
+              4,
+              3
+            ],
+            "directions": [
+              4,
+              0
+            ],
+            "right_left_hit_positions": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              []
+            ],
+            "carriers": [
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "mass_squared": [
+              9,
+              8
+            ],
+            "transfer": [
+              0,
+              0
+            ],
+            "transfer_norm": 0,
+            "totals": [
+              10,
+              5
+            ],
+            "local_balance": true,
+            "conserved": true,
+            "inverse": true
+          },
+          "spacelike": {
+            "masks": [
+              5,
+              5
+            ],
+            "initial_j": [
+              0,
+              2
+            ],
+            "word": [
+              1,
+              5,
+              4,
+              7,
+              4,
+              3
+            ],
+            "directions": [
+              4,
+              0
+            ],
+            "right_left_hit_positions": [
+              [
+                1,
+                2,
+                3,
+                4
+              ],
+              []
+            ],
+            "carriers": [
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "mass_squared": [
+              9,
+              5
+            ],
+            "transfer": [
+              0,
+              0
+            ],
+            "transfer_norm": 0,
+            "totals": [
+              10,
+              6
+            ],
+            "local_balance": true,
+            "conserved": true,
+            "inverse": true
+          }
+        },
+        "absorption": {
+          "33": {
+            "masks": [
+              3,
+              3
+            ],
+            "initial_j": [
+              0,
+              0
+            ],
+            "word": [
+              1,
+              1,
+              11,
+              11
+            ],
+            "directions": [
+              0,
+              2
+            ],
+            "right_left_hit_positions": [
+              [],
+              [
+                2,
+                3
+              ]
+            ],
+            "carriers": [
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "mass_squared": [
+              15,
+              15
+            ],
+            "transfer": [
+              2,
+              2
+            ],
+            "transfer_norm": 0,
+            "totals": [
+              10,
+              0
+            ],
+            "local_balance": true,
+            "conserved": true,
+            "inverse": true
+          },
+          "55": {
+            "masks": [
+              5,
+              5
+            ],
+            "initial_j": [
+              0,
+              0
+            ],
+            "word": [
+              1,
+              5,
+              7,
+              3
+            ],
+            "directions": [
+              2,
+              0
+            ],
+            "right_left_hit_positions": [
+              [
+                1,
+                2
+              ],
+              []
+            ],
+            "carriers": [
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "mass_squared": [
+              15,
+              15
+            ],
+            "transfer": [
+              2,
+              2
+            ],
+            "transfer_norm": 0,
+            "totals": [
+              10,
+              4
+            ],
+            "local_balance": true,
+            "conserved": true,
+            "inverse": true
+          },
+          "35": {
+            "masks": [
+              3,
+              5
+            ],
+            "initial_j": [
+              0,
+              0
+            ],
+            "word": [
+              1,
+              1,
+              15,
+              3
+            ],
+            "directions": [
+              1,
+              1
+            ],
+            "right_left_hit_positions": [
+              [
+                2
+              ],
+              [
+                2
+              ]
+            ],
+            "carriers": [
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "mass_squared": [
+              15,
+              15
+            ],
+            "transfer": [
+              2,
+              2
+            ],
+            "transfer_norm": 0,
+            "totals": [
+              10,
+              2
+            ],
+            "local_balance": true,
+            "conserved": true,
+            "inverse": true
+          },
+          "53": {
+            "masks": [
+              5,
+              3
+            ],
+            "initial_j": [
+              0,
+              0
+            ],
+            "word": [
+              1,
+              5,
+              3,
+              11
+            ],
+            "directions": [
+              1,
+              1
+            ],
+            "right_left_hit_positions": [
+              [
+                1
+              ],
+              [
+                3
+              ]
+            ],
+            "carriers": [
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "mass_squared": [
+              15,
+              15
+            ],
+            "transfer": [
+              2,
+              2
+            ],
+            "transfer_norm": 0,
+            "totals": [
+              10,
+              2
+            ],
+            "local_balance": true,
+            "conserved": true,
+            "inverse": true
+          },
+          "null": {
+            "masks": [
+              5,
+              5
+            ],
+            "initial_j": [
+              0,
+              1
+            ],
+            "word": [
+              1,
+              5,
+              7,
+              3
+            ],
+            "directions": [
+              2,
+              0
+            ],
+            "right_left_hit_positions": [
+              [
+                1,
+                2
+              ],
+              []
+            ],
+            "carriers": [
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            "mass_squared": [
+              15,
+              12
+            ],
+            "transfer": [
+              2,
+              2
+            ],
+            "transfer_norm": 0,
+            "totals": [
+              10,
+              5
+            ],
+            "local_balance": true,
+            "conserved": true,
+            "inverse": true
+          },
+          "spacelike": {
+            "masks": [
+              5,
+              5
+            ],
+            "initial_j": [
+              0,
+              2
+            ],
+            "word": [
+              1,
+              5,
+              7,
+              3
+            ],
+            "directions": [
+              2,
+              0
+            ],
+            "right_left_hit_positions": [
+              [
+                1,
+                2
+              ],
+              []
+            ],
+            "carriers": [
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                3
+              ]
+            ],
+            "mass_squared": [
+              15,
+              7
+            ],
+            "transfer": [
+              2,
+              2
+            ],
+            "transfer_norm": 0,
+            "totals": [
+              10,
+              6
+            ],
+            "local_balance": true,
+            "conserved": true,
+            "inverse": true
+          }
+        }
+      },
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "1d59c2e61be1343fb33305e8b66702511a98429e47c69127ed965210800d6830"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Прежняя таблица даёт 324/400 по факторизации; 37 блоков содержат только нулевую границу среди отказов, 39 содержат пространственноподобный конец. Для сохранения обеих масс на (5,5) требуется сумма j = −2/3. Чистое поглощение сохраняет допустимость 400/400 и меняет выходное направление на (3,3) и (5,5); проверяются полная энергия, импульс и точный именованный возврат.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Ориентированный двухпоточный словарь, b₁ и целочисленный сектор J=h зафиксированы. Сопоставление предсказаний выполнено в модели. Независимая подготовка и физическое считывание направления открыты."
+    ],
+    "next_test": "Задать вне проверяемых таблиц подготовку импульсов и операцию считывания направления, затем сопоставить зарегистрированный выход с двумя прогнозами."
+  }
+}
