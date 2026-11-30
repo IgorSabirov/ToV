@@ -36,7 +36,8 @@
       "marked_circle_two_point",
       "marked_circle_split_conductance",
       "marked_circle_split_pulse",
-      "marked_circle_split_reservoir"
+      "marked_circle_split_reservoir",
+      "marked_circle_collision_flux"
     ]
   },
   "residuals": [

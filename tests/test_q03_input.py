@@ -153,3 +153,36 @@ class Q03Input(unittest.TestCase):
                             self.assertEqual(coeff.pop('after_both_right'), -a)
                             self.assertEqual(coeff.pop('measured'), baseline-reference_D*a)
                             self.assertTrue(all(v == 0 for v in coeff.values()))
+
+    def test_collision_flux_preserves_port_residuals_and_balanced_boundary_currents(self):
+        key = 'marked_circle_collision_flux'
+        packet = read(f'closure/inputs/{key}.json')
+        self.assertIn(key, read('closure/Q10.json')['outputs']['Q-03'])
+        source = {}
+        for kind, paths in packet['sources'].items():
+            manifest = read(paths['manifest'])
+            raw = read(paths['stdout'])
+            self.assertEqual(manifest['status'], 'passed')
+            self.assertEqual(raw, manifest['diagnostics']['details'])
+            source[kind] = {(r['placement'],r['path']): r for r in raw['rows']}
+        self.assertEqual(len(packet['witness']), 4)
+        for case in packet['witness']:
+            which = case['placement'],case['path']
+            port, flux = (source[k][which] for k in ('port','moving_boundary'))
+            self.assertEqual(case['fork_digest'], port['collision_state_after_4F'])
+            self.assertEqual(case['port_residuals'], port['local_residual_counts'])
+            self.assertEqual(case['port_D'], port['D'])
+            self.assertEqual(case['D'], flux['D'])
+            self.assertEqual(case['J'], flux['J'])
+            self.assertEqual(case['G'], flux['G'])
+            self.assertEqual(len(flux['histories']), 16)
+            for shot, counts in case['second_period'].items():
+                self.assertEqual(counts['full_Q'], flux['after_collision'][shot]['reads'][-1]['Q'])
+                self.assertEqual(counts['stock8'], flux['after_collision'][shot]['reads'][-1]['stock'])
+            for h in flux['histories']:
+                accumulated = [l+r for l,r in zip(h['Q1'],h['Q2'],strict=True)]
+                self.assertEqual(accumulated[0]-accumulated[1], h['stock8'])
+            for d, ratios in packet['eight_step_ratios_split_over_intact'][which[0]].items():
+                actual = [source['moving_boundary'][which[0],label]['G'][d]['eight']['direct']
+                          for label in ('split','intact')]
+                self.assertEqual(ratios, [str(Fraction(a)/Fraction(b)) for a,b in zip(*actual,strict=True)])
