@@ -377,7 +377,8 @@
   {
     "source": "SRC-R133-MARK",
     "targets": [
-      "Q-02"
+      "Q-02",
+      "IF-Q02-Q10-TRANSPORT"
     ],
     "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
     "state": "PARTIAL",
@@ -412,7 +413,8 @@
           34
         ],
         "targets": [
-          "Q-02"
+          "Q-02",
+          "IF-Q02-Q10-TRANSPORT"
         ]
       },
       {
@@ -427,7 +429,8 @@
   {
     "source": "SRC-R133-SPINOR",
     "targets": [
-      "Q-02"
+      "Q-02",
+      "IF-Q02-Q10-TRANSPORT"
     ],
     "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
     "state": "PARTIAL",
@@ -446,7 +449,8 @@
           146
         ],
         "targets": [
-          "Q-02"
+          "Q-02",
+          "IF-Q02-Q10-TRANSPORT"
         ]
       },
       {
