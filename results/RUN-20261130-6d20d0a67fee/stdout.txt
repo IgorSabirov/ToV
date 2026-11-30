@@ -1,0 +1,347 @@
+{
+  "profile": "deep",
+  "assertions": {
+    "all_placements": true,
+    "matched_trajectories_per_condition": true,
+    "forecast_A": true,
+    "old_control_A": true,
+    "blackout_600_to_744": true,
+    "last_restore_before_contact": true,
+    "frozen_time_bounds": true
+  },
+  "placements": 1360,
+  "contact": 768,
+  "matched_pairs_by_scenario": {
+    "old": 1360,
+    "two_laps": 1360,
+    "lose_early": 1360,
+    "lose_late": 1360,
+    "lose_both": 1360
+  },
+  "partial_residuals_h": {
+    "-1": 776,
+    "0": 256,
+    "1": 224,
+    "2": 64,
+    "3": 32,
+    "4": 8
+  },
+  "first_repeat_range": [
+    722,
+    757
+  ],
+  "restore_range": [
+    744,
+    762
+  ],
+  "example_A": {
+    "old": {
+      "differences": [],
+      "bits_at_repeat": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "events": [
+        [
+          705,
+          15,
+          "relay_no"
+        ],
+        [
+          729,
+          15,
+          "restore_relay"
+        ]
+      ],
+      "exact_hold": false,
+      "healthy_matches": true,
+      "executions": [
+        1,
+        5
+      ],
+      "vertices": [
+        23,
+        19
+      ],
+      "photons": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "residual_h": [
+        1,
+        0
+      ]
+    },
+    "two_laps": {
+      "differences": [
+        744,
+        745
+      ],
+      "bits_at_repeat": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "events": [
+        [
+          705,
+          15,
+          "relay_no"
+        ],
+        [
+          753,
+          15,
+          "restore_relay"
+        ]
+      ],
+      "exact_hold": true,
+      "healthy_matches": true,
+      "executions": [
+        0,
+        5
+      ],
+      "vertices": [
+        24,
+        19
+      ],
+      "photons": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "residual_h": [
+        0,
+        0
+      ]
+    },
+    "lose_early": {
+      "differences": [
+        745
+      ],
+      "bits_at_repeat": [
+        [
+          null,
+          0
+        ],
+        [
+          null,
+          1
+        ]
+      ],
+      "events": [
+        [
+          705,
+          15,
+          "relay_no"
+        ],
+        [
+          753,
+          15,
+          "restore_relay"
+        ]
+      ],
+      "exact_hold": true,
+      "healthy_matches": true,
+      "executions": [
+        0,
+        5
+      ],
+      "vertices": [
+        24,
+        19
+      ],
+      "photons": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "residual_h": [
+        0,
+        0
+      ]
+    },
+    "lose_late": {
+      "differences": [
+        744
+      ],
+      "bits_at_repeat": [
+        [
+          1,
+          null
+        ],
+        [
+          0,
+          null
+        ]
+      ],
+      "events": [
+        [
+          705,
+          15,
+          "relay_no"
+        ],
+        [
+          753,
+          15,
+          "restore_relay"
+        ]
+      ],
+      "exact_hold": true,
+      "healthy_matches": true,
+      "executions": [
+        0,
+        5
+      ],
+      "vertices": [
+        24,
+        19
+      ],
+      "photons": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "residual_h": [
+        0,
+        0
+      ]
+    },
+    "lose_both": {
+      "differences": [],
+      "bits_at_repeat": [
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "events": [
+        [
+          705,
+          15,
+          "relay_no"
+        ],
+        [
+          753,
+          15,
+          "restore_relay"
+        ]
+      ],
+      "exact_hold": false,
+      "healthy_matches": true,
+      "executions": [
+        1,
+        5
+      ],
+      "vertices": [
+        23,
+        19
+      ],
+      "photons": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "residual_h": [
+        1,
+        0
+      ]
+    }
+  },
+  "continuous_blackout_A": {
+    "differences": [
+      744,
+      745
+    ],
+    "bits_at_repeat": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "events": [
+      [
+        705,
+        15,
+        "relay_no"
+      ],
+      [
+        753,
+        15,
+        "restore_relay"
+      ]
+    ],
+    "exact_hold": true,
+    "healthy_matches": true,
+    "executions": [
+      0,
+      5
+    ],
+    "vertices": [
+      24,
+      19
+    ],
+    "photons": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "residual_h": [
+      0,
+      0
+    ]
+  },
+  "placements_csv_sha256": "02cd9b0e732747f011f0545db25e9352461f10c7e1ffb79d7c9183e2834887ba",
+  "dependencies": {
+    "python": "3.12.14"
+  }
+}
