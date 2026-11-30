@@ -1,0 +1,65 @@
+Traceback (most recent call last):
+  File "/home/runner/work/ToV/ToV/source/experiments/EXP-x27-receiver-restart/station.py", line 34, in worker
+    yield child
+  File "/home/runner/work/ToV/ToV/source/experiments/EXP-x27-ingress-fence/run_ingress.py", line 55, in trial
+    assert exchange(plant, ["open", str(root)]) == "ready"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ToV/ToV/source/experiments/EXP-x27-addressed-output/run_address.py", line 54, in exchange
+    return read(p)
+           ^^^^^^^
+  File "/home/runner/work/ToV/ToV/source/experiments/EXP-x27-addressed-output/run_address.py", line 43, in read
+    raise RuntimeError("instrument stopped: "+p.stderr.read())
+RuntimeError: instrument stopped: Traceback (most recent call last):
+  File "/home/runner/work/ToV/ToV/source/experiments/EXP-x27-generation-wrap/run_wrap.py", line 25, in process
+    yield child
+  File "/home/runner/work/ToV/ToV/source/experiments/EXP-x27-ingress-fence/inlet.py", line 60, in inlet
+    result = exchange(core, [op, *args])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ToV/ToV/source/experiments/EXP-x27-addressed-output/run_address.py", line 54, in exchange
+    return read(p)
+           ^^^^^^^
+  File "/home/runner/work/ToV/ToV/source/experiments/EXP-x27-addressed-output/run_address.py", line 43, in read
+    raise RuntimeError("instrument stopped: "+p.stderr.read())
+RuntimeError: instrument stopped: Traceback (most recent call last):
+  File "/home/runner/work/ToV/ToV/source/experiments/EXP-x27-generation-wrap/apparatus.py", line 122, in <module>
+    device()
+  File "/home/runner/work/ToV/ToV/source/experiments/EXP-x27-generation-wrap/apparatus.py", line 18, in device
+    directory, modulus = args
+    ^^^^^^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/ToV/ToV/source/experiments/EXP-x27-ingress-fence/inlet.py", line 79, in <module>
+    inlet(int(args[0]))
+  File "/home/runner/work/ToV/ToV/source/experiments/EXP-x27-ingress-fence/inlet.py", line 30, in inlet
+    with process(".", "device") as core:
+  File "/usr/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/home/runner/work/ToV/ToV/source/experiments/EXP-x27-generation-wrap/run_wrap.py", line 31, in process
+    raise RuntimeError(child.stderr.read())
+RuntimeError
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/ToV/ToV/source/experiments/EXP-x27-ingress-fence/run_ingress.py", line 129, in <module>
+    run(parser.parse_args().profile)
+  File "/home/runner/work/ToV/ToV/source/experiments/EXP-x27-ingress-fence/run_ingress.py", line 122, in run
+    stream.write(wire(trial(Path(root), spec, gate, meter)) + "\n")
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ToV/ToV/source/experiments/EXP-x27-ingress-fence/run_ingress.py", line 29, in trial
+    with ExitStack() as stack:
+  File "/usr/lib/python3.12/contextlib.py", line 610, in __exit__
+    raise exc_details[1]
+  File "/usr/lib/python3.12/contextlib.py", line 595, in __exit__
+    if cb(*exc_details):
+       ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/home/runner/work/ToV/ToV/source/experiments/EXP-x27-receiver-restart/station.py", line 43, in worker
+    raise RuntimeError(child.stderr.read())
+RuntimeError
