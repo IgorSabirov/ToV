@@ -1,0 +1,36 @@
+{
+  "id": "SRC-SCALE09-LAB",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "27b931c71c9c17c3fc3657c5ac868d431ad883a4",
+  "path": "analysis/R150_R132_SPECTRAL_BRIDGE_20261126/scale_closure/SCALE09_LAB_PLAN.md",
+  "pr": 235,
+  "sha256": "11aaa988f10244a09421b6c253810bdee25169b430843a87c92a06ced1ea0e50",
+  "line_count": 53,
+  "excerpts": [
+    {
+      "lines": [
+        3,
+        15
+      ],
+      "file": "provenance/SRC-SCALE09-LAB/3-15.txt",
+      "sha256": "aec8606cbf8a0661a44df2814303197bf6cae5d9ea5c7b0c0b87622a5a95f969"
+    },
+    {
+      "lines": [
+        17,
+        38
+      ],
+      "file": "provenance/SRC-SCALE09-LAB/17-38.txt",
+      "sha256": "3a98d7ebca2835691e111db7aa3e97a203406f9dbdfc172947a56abd53059961"
+    },
+    {
+      "lines": [
+        48,
+        52
+      ],
+      "file": "provenance/SRC-SCALE09-LAB/48-52.txt",
+      "sha256": "80c6fff8b7186836fcfee2a455606e176acab42487be2297bcb0f537d6c94c56"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}
