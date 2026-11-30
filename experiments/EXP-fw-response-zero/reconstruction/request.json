@@ -1,0 +1,14 @@
+{
+  "phase": "precision",
+  "seed": 290073,
+  "blocks": 256,
+  "paths_per_block": 64,
+  "response_path_steps": 4816896000,
+  "source_main_run": 46470586052,
+  "forecast_centre": 156.74645633400024,
+  "forecast_seconds": [
+    101.38806508350018,
+    261.5026925246996
+  ],
+  "replication": "Independent response-only confirmation. Same model, grid, tolerances, branch and analysis. Primary 32-block result stands separately; no pooling or further sequential looks."
+}

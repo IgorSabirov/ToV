@@ -635,6 +635,72 @@
     "duplicates": []
   },
   {
+    "source": "SRC-FW-BLOCK24",
+    "targets": [
+      "Q-07"
+    ],
+    "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
+    "state": "PARTIAL",
+    "duplicates": [],
+    "coverage": [
+      {
+        "lines": [
+          1,
+          272
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          273,
+          275
+        ],
+        "targets": [
+          "Q-07"
+        ]
+      },
+      {
+        "lines": [
+          276,
+          283
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          284,
+          289
+        ],
+        "targets": [
+          "Q-07"
+        ]
+      },
+      {
+        "lines": [
+          290,
+          303
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          304,
+          316
+        ],
+        "targets": [
+          "Q-07"
+        ]
+      },
+      {
+        "lines": [
+          317,
+          411
+        ],
+        "targets": []
+      }
+    ]
+  },
+  {
     "source": "SRC-ADD-HX",
     "targets": [
       "Q-04"

@@ -1,0 +1,65 @@
+{
+  "phase": "calibration",
+  "seed": 290071,
+  "n_blocks": 2,
+  "paths_per_block": 64,
+  "shapes": [
+    2,
+    3,
+    49,
+    8
+  ],
+  "steps": 250,
+  "spectral": [
+    {
+      "x": -0.23126064149738157,
+      "half_width_error": 1e-10,
+      "port_weight": 5.429431209416698e-32,
+      "eigen_residual": 1.615268934423949e-16
+    },
+    {
+      "x": 0.0,
+      "half_width_error": 1e-10,
+      "port_weight": 4.991277701064826e-32,
+      "eigen_residual": 1.8100262995947715e-16
+    },
+    {
+      "x": 0.2312606414973818,
+      "half_width_error": 1e-10,
+      "port_weight": 7.038910044474052e-32,
+      "eigen_residual": 2.704076084718845e-16
+    }
+  ],
+  "scalar_error": 0.0,
+  "grid_shape": [
+    321,
+    136
+  ],
+  "block_seconds": [
+    0.593761586000003,
+    0.5963289590000009
+  ],
+  "reach_seconds": 0.42725770999999924,
+  "archive_dynamics_recovered": false,
+  "environment": {
+    "system": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "machine": "x86_64",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "python": "3.14.4",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "compiler": "cc (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+  },
+  "execution": {
+    "sha": "400c11747440ed6afc72549852d5279b8fdd692a",
+    "run_id": "46470350666",
+    "command": "python run.py calibration OUTPUT"
+  },
+  "raw_sha256": "1b55511d146285512edeb033fc78c70b6feb41fa7bd0bd938c58e9316a23a687",
+  "seconds": 1.8739424579999984,
+  "forecast": [
+    12.794744732250058,
+    32.61452469165004
+  ],
+  "forecast_centre": 19.725300633000057
+}
