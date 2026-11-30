@@ -1,0 +1,1226 @@
+{
+  "assertions": {
+    "schedules": true,
+    "conservation": true,
+    "marked_owners": true,
+    "coverage": true
+  },
+  "profile": "deep",
+  "periods": 32,
+  "trajectories": 320,
+  "summary": {
+    "free": {
+      "jL0": {
+        "n": 20,
+        "positive": 16,
+        "joined": 16,
+        "dual_pre_reset": 0,
+        "dual_at_I0": 0,
+        "dual_at_Q0": 0,
+        "max_dual": 16,
+        "first_max": 4,
+        "first_full": null,
+        "occupancy_on_I0": 20,
+        "left_a2_on_Q0": 0,
+        "first_unambiguous_history": "I0_pre_reset",
+        "dual_counts": [
+          0,
+          0,
+          0,
+          0,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          8,
+          16,
+          16,
+          16,
+          16,
+          8,
+          8,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          0,
+          0,
+          0,
+          0,
+          4,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          6,
+          6
+        ],
+        "opposite_pairs_same_marked_state": 0,
+        "witness": null
+      },
+      "all": {
+        "n": 40,
+        "positive": 32,
+        "joined": 24,
+        "dual_pre_reset": 8,
+        "dual_at_I0": 8,
+        "dual_at_Q0": 8,
+        "max_dual": 28,
+        "first_max": 30,
+        "first_full": null,
+        "occupancy_on_I0": 32,
+        "left_a2_on_Q0": 8,
+        "first_unambiguous_history": null,
+        "dual_counts": [
+          8,
+          8,
+          0,
+          0,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          4,
+          4,
+          0,
+          0,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          12,
+          12,
+          24,
+          24,
+          28,
+          28,
+          20,
+          20,
+          16,
+          16,
+          16,
+          16,
+          12,
+          12,
+          4,
+          4,
+          0,
+          0,
+          4,
+          4,
+          16,
+          16,
+          8,
+          8,
+          8,
+          8,
+          6,
+          6,
+          2,
+          2,
+          14,
+          14,
+          12,
+          12,
+          16,
+          16,
+          16,
+          16
+        ],
+        "opposite_pairs_same_marked_state": 0,
+        "witness": null
+      }
+    },
+    "free_reset": {
+      "jL0": {
+        "n": 20,
+        "positive": 16,
+        "joined": 16,
+        "dual_pre_reset": 0,
+        "dual_at_I0": 0,
+        "dual_at_Q0": 0,
+        "max_dual": 10,
+        "first_max": 4,
+        "first_full": null,
+        "occupancy_on_I0": 20,
+        "left_a2_on_Q0": 0,
+        "first_unambiguous_history": "I0_pre_reset",
+        "dual_counts": [
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          0,
+          0,
+          0,
+          0,
+          5,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          5
+        ],
+        "opposite_pairs_same_marked_state": 0,
+        "witness": null
+      },
+      "all": {
+        "n": 40,
+        "positive": 32,
+        "joined": 24,
+        "dual_pre_reset": 8,
+        "dual_at_I0": 8,
+        "dual_at_Q0": 8,
+        "max_dual": 23,
+        "first_max": 30,
+        "first_full": null,
+        "occupancy_on_I0": 32,
+        "left_a2_on_Q0": 8,
+        "first_unambiguous_history": null,
+        "dual_counts": [
+          8,
+          8,
+          0,
+          0,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          8,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          15,
+          15,
+          23,
+          23,
+          23,
+          23,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          5,
+          5,
+          0,
+          0,
+          8,
+          8,
+          18,
+          18,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          8,
+          13,
+          13
+        ],
+        "opposite_pairs_same_marked_state": 16,
+        "witness": {
+          "cases": [
+            [
+              5,
+              5,
+              2,
+              0
+            ],
+            [
+              5,
+              5,
+              2,
+              1
+            ]
+          ],
+          "common_cut": [
+            2130,
+            4,
+            0,
+            5,
+            3
+          ]
+        }
+      }
+    },
+    "held": {
+      "jL0": {
+        "n": 20,
+        "positive": 16,
+        "joined": 0,
+        "dual_pre_reset": 16,
+        "dual_at_I0": 16,
+        "dual_at_Q0": 16,
+        "max_dual": 16,
+        "first_max": 0,
+        "first_full": null,
+        "occupancy_on_I0": 4,
+        "left_a2_on_Q0": 16,
+        "first_unambiguous_history": null,
+        "dual_counts": [
+          16,
+          16,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          8,
+          0,
+          0,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          0,
+          0,
+          0,
+          0,
+          8,
+          8,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          4,
+          4,
+          4,
+          4,
+          8,
+          8,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          14,
+          14,
+          6,
+          6,
+          6,
+          6,
+          2,
+          2,
+          6,
+          6,
+          6,
+          6
+        ],
+        "opposite_pairs_same_marked_state": 0,
+        "witness": null
+      },
+      "all": {
+        "n": 40,
+        "positive": 32,
+        "joined": 0,
+        "dual_pre_reset": 32,
+        "dual_at_I0": 32,
+        "dual_at_Q0": 32,
+        "max_dual": 32,
+        "first_max": 0,
+        "first_full": null,
+        "occupancy_on_I0": 8,
+        "left_a2_on_Q0": 32,
+        "first_unambiguous_history": null,
+        "dual_counts": [
+          32,
+          32,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          16,
+          16,
+          0,
+          0,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          0,
+          0,
+          0,
+          0,
+          16,
+          16,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          8,
+          8,
+          8,
+          8,
+          16,
+          16,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          28,
+          28,
+          12,
+          12,
+          12,
+          12,
+          4,
+          4,
+          12,
+          12,
+          14,
+          14
+        ],
+        "opposite_pairs_same_marked_state": 0,
+        "witness": null
+      }
+    },
+    "held_reset": {
+      "jL0": {
+        "n": 20,
+        "positive": 16,
+        "joined": 0,
+        "dual_pre_reset": 16,
+        "dual_at_I0": 16,
+        "dual_at_Q0": 16,
+        "max_dual": 16,
+        "first_max": 0,
+        "first_full": null,
+        "occupancy_on_I0": 4,
+        "left_a2_on_Q0": 16,
+        "first_unambiguous_history": null,
+        "dual_counts": [
+          16,
+          16,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          16,
+          16,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          0,
+          0,
+          0,
+          0,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          8,
+          8,
+          8
+        ],
+        "opposite_pairs_same_marked_state": 32,
+        "witness": {
+          "cases": [
+            [
+              5,
+              5,
+              0,
+              0
+            ],
+            [
+              5,
+              5,
+              0,
+              1
+            ]
+          ],
+          "common_cut": [
+            1773,
+            4,
+            0,
+            5,
+            3
+          ]
+        }
+      },
+      "all": {
+        "n": 40,
+        "positive": 32,
+        "joined": 0,
+        "dual_pre_reset": 32,
+        "dual_at_I0": 32,
+        "dual_at_Q0": 32,
+        "max_dual": 32,
+        "first_max": 0,
+        "first_full": null,
+        "occupancy_on_I0": 8,
+        "left_a2_on_Q0": 32,
+        "first_unambiguous_history": null,
+        "dual_counts": [
+          32,
+          32,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          32,
+          32,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          0,
+          0,
+          0,
+          0,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          16,
+          16,
+          16,
+          16
+        ],
+        "opposite_pairs_same_marked_state": 64,
+        "witness": {
+          "cases": [
+            [
+              5,
+              5,
+              0,
+              0
+            ],
+            [
+              5,
+              5,
+              0,
+              1
+            ]
+          ],
+          "common_cut": [
+            1773,
+            4,
+            0,
+            5,
+            3
+          ]
+        }
+      }
+    }
+  },
+  "skipped_right_gate": {
+    "free": {
+      "LR": 10,
+      "RL": 0
+    },
+    "free_reset": {
+      "LR": 10,
+      "RL": 0
+    },
+    "held": {
+      "LR": 10,
+      "RL": 0
+    },
+    "held_reset": {
+      "LR": 10,
+      "RL": 0
+    }
+  },
+  "validation_trajectories": 240,
+  "decision_scores": {
+    "free_LR_first40": {
+      "trials": 40,
+      "same_execution": 40,
+      "same_right_gate": 32,
+      "admitted_left": 30,
+      "matches_right_if_left_admits": 30,
+      "mistaken_cases": [
+        [
+          5,
+          1,
+          2,
+          -2
+        ],
+        [
+          5,
+          1,
+          2,
+          -1
+        ],
+        [
+          5,
+          1,
+          2,
+          0
+        ],
+        [
+          5,
+          1,
+          2,
+          1
+        ],
+        [
+          5,
+          1,
+          2,
+          2
+        ],
+        [
+          5,
+          5,
+          2,
+          -2
+        ],
+        [
+          5,
+          5,
+          2,
+          -1
+        ],
+        [
+          5,
+          5,
+          2,
+          0
+        ]
+      ]
+    },
+    "free_LR_next60": {
+      "trials": 60,
+      "same_execution": 60,
+      "same_right_gate": 52,
+      "admitted_left": 50,
+      "matches_right_if_left_admits": 50,
+      "mistaken_cases": [
+        [
+          5,
+          1,
+          1,
+          -2
+        ],
+        [
+          5,
+          1,
+          1,
+          -1
+        ],
+        [
+          5,
+          1,
+          1,
+          0
+        ],
+        [
+          5,
+          1,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1,
+          2
+        ],
+        [
+          5,
+          5,
+          1,
+          -2
+        ],
+        [
+          5,
+          5,
+          1,
+          -1
+        ],
+        [
+          5,
+          5,
+          1,
+          0
+        ]
+      ]
+    },
+    "free_RL_first40": {
+      "trials": 40,
+      "same_execution": 40,
+      "same_right_gate": 32,
+      "admitted_left": 30,
+      "matches_right_if_left_admits": 30,
+      "mistaken_cases": [
+        [
+          5,
+          1,
+          2,
+          -2
+        ],
+        [
+          5,
+          1,
+          2,
+          -1
+        ],
+        [
+          5,
+          1,
+          2,
+          0
+        ],
+        [
+          5,
+          1,
+          2,
+          1
+        ],
+        [
+          5,
+          1,
+          2,
+          2
+        ],
+        [
+          5,
+          5,
+          2,
+          -2
+        ],
+        [
+          5,
+          5,
+          2,
+          -1
+        ],
+        [
+          5,
+          5,
+          2,
+          0
+        ]
+      ]
+    },
+    "free_RL_next60": {
+      "trials": 60,
+      "same_execution": 60,
+      "same_right_gate": 52,
+      "admitted_left": 50,
+      "matches_right_if_left_admits": 50,
+      "mistaken_cases": [
+        [
+          5,
+          1,
+          1,
+          -2
+        ],
+        [
+          5,
+          1,
+          1,
+          -1
+        ],
+        [
+          5,
+          1,
+          1,
+          0
+        ],
+        [
+          5,
+          1,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1,
+          2
+        ],
+        [
+          5,
+          5,
+          1,
+          -2
+        ],
+        [
+          5,
+          5,
+          1,
+          -1
+        ],
+        [
+          5,
+          5,
+          1,
+          0
+        ]
+      ]
+    },
+    "free_reset_LR_first40": {
+      "trials": 40,
+      "same_execution": 40,
+      "same_right_gate": 32,
+      "admitted_left": 30,
+      "matches_right_if_left_admits": 30,
+      "mistaken_cases": [
+        [
+          5,
+          1,
+          2,
+          -2
+        ],
+        [
+          5,
+          1,
+          2,
+          -1
+        ],
+        [
+          5,
+          1,
+          2,
+          0
+        ],
+        [
+          5,
+          1,
+          2,
+          1
+        ],
+        [
+          5,
+          1,
+          2,
+          2
+        ],
+        [
+          5,
+          5,
+          2,
+          -2
+        ],
+        [
+          5,
+          5,
+          2,
+          -1
+        ],
+        [
+          5,
+          5,
+          2,
+          0
+        ]
+      ]
+    },
+    "free_reset_LR_next60": {
+      "trials": 60,
+      "same_execution": 60,
+      "same_right_gate": 52,
+      "admitted_left": 50,
+      "matches_right_if_left_admits": 50,
+      "mistaken_cases": [
+        [
+          5,
+          1,
+          1,
+          -2
+        ],
+        [
+          5,
+          1,
+          1,
+          -1
+        ],
+        [
+          5,
+          1,
+          1,
+          0
+        ],
+        [
+          5,
+          1,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1,
+          2
+        ],
+        [
+          5,
+          5,
+          1,
+          -2
+        ],
+        [
+          5,
+          5,
+          1,
+          -1
+        ],
+        [
+          5,
+          5,
+          1,
+          0
+        ]
+      ]
+    },
+    "free_reset_RL_first40": {
+      "trials": 40,
+      "same_execution": 40,
+      "same_right_gate": 32,
+      "admitted_left": 30,
+      "matches_right_if_left_admits": 30,
+      "mistaken_cases": [
+        [
+          5,
+          1,
+          2,
+          -2
+        ],
+        [
+          5,
+          1,
+          2,
+          -1
+        ],
+        [
+          5,
+          1,
+          2,
+          0
+        ],
+        [
+          5,
+          1,
+          2,
+          1
+        ],
+        [
+          5,
+          1,
+          2,
+          2
+        ],
+        [
+          5,
+          5,
+          2,
+          -2
+        ],
+        [
+          5,
+          5,
+          2,
+          -1
+        ],
+        [
+          5,
+          5,
+          2,
+          0
+        ]
+      ]
+    },
+    "free_reset_RL_next60": {
+      "trials": 60,
+      "same_execution": 60,
+      "same_right_gate": 52,
+      "admitted_left": 50,
+      "matches_right_if_left_admits": 50,
+      "mistaken_cases": [
+        [
+          5,
+          1,
+          1,
+          -2
+        ],
+        [
+          5,
+          1,
+          1,
+          -1
+        ],
+        [
+          5,
+          1,
+          1,
+          0
+        ],
+        [
+          5,
+          1,
+          1,
+          1
+        ],
+        [
+          5,
+          1,
+          1,
+          2
+        ],
+        [
+          5,
+          5,
+          1,
+          -2
+        ],
+        [
+          5,
+          5,
+          1,
+          -1
+        ],
+        [
+          5,
+          5,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "forecast_met": true,
+  "trace_sha256": "1dc31346efaf01acbdff10bee895b217787e85eb0d0aa0762246c28880f7b2cf",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}
