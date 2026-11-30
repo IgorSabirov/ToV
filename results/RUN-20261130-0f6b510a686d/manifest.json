@@ -1,0 +1,173 @@
+{
+  "run_id": "RUN-20261130-0f6b510a686d",
+  "experiment_id": "EXP-x27-external-pulse",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "4eaf77766a711cdbb36795d0cb055793cd14f6b0",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-x27-external-pulse/protocol.json",
+        "sha256": "2db57c25fb2b414d665e4282fdd25afd179abc49d0763a7c59da45ca64d224ee"
+      },
+      {
+        "path": "experiments/EXP-x27-external-pulse/run_pulse.py",
+        "sha256": "bff55a2ea82f54eec163f00b1cc1e553a4b4a5df905417c398ecccde51a2af0f"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-x27-external-pulse/devices.py",
+        "sha256": "2028aa636be00e2d7ef78d8f7ad85ab2b09bcefa661a3e009ce2683a32379a0c"
+      },
+      {
+        "path": "experiments/EXP-x27-external-pulse/verify_pulse.py",
+        "sha256": "bd605ecb3b8bcb936885f62cad99adf2180b6cbda3e670074f38cafdbfab61b1"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "2db57c25fb2b414d665e4282fdd25afd179abc49d0763a7c59da45ca64d224ee",
+    "config_path": "experiments/EXP-x27-external-pulse/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-x27-external-pulse/PREREG.md",
+        "sha256": "c237372115a20e97ab79bab0ac300bdd20560c3b098438b295b489db89867c21"
+      },
+      {
+        "path": "experiments/EXP-x27-external-pulse/FORECAST.json",
+        "sha256": "31f6d781e6fc872d7d9d6ddac539030e23bbc9f60882b5d5a40b2938b5664aa9"
+      },
+      {
+        "path": "results/RUN-20261130-1f7e4dfd38d6/evidence.jsonl.xz",
+        "sha256": "0567723d26ac60e540937e31764ffc01d1ae8a12f396d1e0cd3b79ae7c8c37c8"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "sqlite": "3.53.1"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 experiments/EXP-x27-external-pulse/run_pulse.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T19:02:20.095354+00:00",
+    "finished_at_utc": "2026-11-30T19:02:59.295183+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "actuator_sigkills": 320,
+      "artifact": {
+        "bytes": 7024,
+        "name": "evidence.jsonl.xz",
+        "sha256": "7b26db2fc3cded13b06ed0a300c5889f314a6758e4219bd7219db296ff8bf4db"
+      },
+      "assertions": {
+        "fuel_accounting": true,
+        "full_grid": true,
+        "identical_sender_state": true,
+        "independent_parents": true,
+        "measured_pulses": true,
+        "prior_receipts": true,
+        "reset_and_replay": true
+      },
+      "counts": {
+        "normal/keyed/normal/none/1": 32,
+        "normal/plain/normal/none/1": 32,
+        "paired/keyed/after/retry/1": 32,
+        "paired/keyed/after/stop/1": 32,
+        "paired/keyed/before/retry/1": 32,
+        "paired/keyed/before/stop/0": 32,
+        "paired/plain/after/retry/2": 32,
+        "paired/plain/after/stop/1": 32,
+        "paired/plain/before/retry/1": 32,
+        "paired/plain/before/stop/0": 32,
+        "two/keyed/after/retry/2": 32,
+        "two/plain/after/retry/4": 32
+      },
+      "dependencies": {
+        "sqlite": "3.53.1"
+      },
+      "histories": 384,
+      "identical_D_pairs": 128,
+      "parents": 32,
+      "sender_sigkills": 384
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "628d51e6fe7202257abf94f090941f8a1a274c7be0fbcbe44c4b58b4ba2c2902"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "evidence.jsonl.xz",
+      "sha256": "7b26db2fc3cded13b06ed0a300c5889f314a6758e4219bd7219db296ff8bf4db"
+    },
+    {
+      "path": "repeat.json",
+      "sha256": "77c6b545dd9e4bead0793f29f5bdc3174bc7e3d4a7f43bb1932c3b0de2512b5b"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "У 32 исходных родителей и в 128 согласованных парах состояния D совпадали побайтно. При повторе обычная команда дала один или два внешних импульса в зависимости от места потери. Совместная запись ID и приращения дала 1/1 в обоих плечах и подтверждение во всех 64 случаях. В 32 контролях A,B,A,B механизм дал два импульса для разных родителей с одинаковыми битами и вернул показания 1,2,1,2. Всего 384 истории.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Импульс — изменение цифрового регистра самого исполнителя. Сохранение ID и приращение могут использовать одну локальную транзакцию. Один последовательный исполнитель, один повтор на родителя; физический выход вне хранилища не измеряется."
+    ],
+    "next_test": "Проверить действительно раздельные физическое воздействие и запись ID, если предполагаемый исполнитель не может фиксировать их совместно."
+  },
+  "resource_plan": {
+    "platform": "same local AI CPU, Linux",
+    "external_charge": 0,
+    "preregistration": "e4a1653027eea54b80be6677ee62cf24859775fc",
+    "calibration": {
+      "seconds": [
+        2.656,
+        2.517
+      ],
+      "histories": 24,
+      "identical_D_pairs": 8,
+      "sender_sigkills": 24,
+      "actuator_sigkills": 20,
+      "stdout_and_archives_identical": true
+    },
+    "deep": {
+      "parents": 32,
+      "histories": 384,
+      "identical_D_pairs": 128,
+      "point_seconds": 42,
+      "range_seconds": [
+        24,
+        80
+      ]
+    },
+    "method": "Матрица deep в 16 раз больше калибровочной, структура и относительные частоты сценариев одинаковы. Оценка включает перезапуски процессов, синхронные записи, опрос независимого регистра, сжатие и проверку архива; публикация и CI учитываются отдельно."
+  },
+  "resource_actual": {
+    "wall_seconds": 39.199829,
+    "repeat_seconds": 39.300123,
+    "external_charge": 0,
+    "repeat_run_id": "RUN-20261130-5841553e2f51",
+    "stdout_and_certificate_byte_identical": true
+  }
+}
