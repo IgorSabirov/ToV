@@ -1,4 +1,5 @@
 """The Q10 input must contain values from the successful Q03 calculation."""
+from fractions import Fraction
 import json
 from pathlib import Path
 import unittest
@@ -81,3 +82,35 @@ class Q03Input(unittest.TestCase):
                 t2, t4 = shot['detected_at_2F_4F']
                 self.assertEqual(t2, shot['launched_toward'] and shot['path'] == 'intact')
                 self.assertEqual(t4, shot['launched_toward'] and shot['path'] == 'split')
+
+    def test_reservoir_flux_and_unread_collision_are_handed_off_together(self):
+        key = 'marked_circle_split_reservoir'
+        packet = read(f'closure/inputs/{key}.json')
+        self.assertIn(key, read('closure/Q10.json')['outputs']['Q-03'])
+        manifest = read(packet['source_manifest'])
+        self.assertEqual((manifest['status'], manifest['source']['commit']), ('passed', packet['experiment_commit']))
+        source = read(packet['source_stdout'])
+        self.assertEqual(source, manifest['diagnostics']['details'])
+        self.assertEqual(len(packet['witness']), 2)
+        for item, actual in zip(packet['witness'], source['rows'], strict=True):
+            self.assertEqual(item['placement'], actual['placement'])
+            self.assertEqual(item['ratio_split_over_intact'], actual['ratio_split_over_intact'])
+            for name, evidence in item['paths'].items():
+                measured = actual['path'][name]
+                self.assertEqual(evidence['contact'], measured['contact'])
+                first = measured['blocks_from_free_snapshot'][0]
+                self.assertEqual(evidence['first_period_outcomes'], first)
+                self.assertEqual(first['both']['reason'], 'drive_changed_named_edges')
+                self.assertEqual(first['both']['stop'], 1 if name == 'intact' else 3)
+                self.assertEqual(evidence['contact']['independent']['windows'], {})
+                for d_text, reported in evidence['independent_first_period_odd_G_for_any_common_completion'].items():
+                    d = Fraction(d_text)
+                    p, q = Fraction(1,4)+d/2, Fraction(1,4)-d/2
+                    self.assertEqual(Fraction(evidence['contact']['independent']['first_refusal']
+                                              ['mass_at_first_tick'][d_text]), p*q)
+                    # The unread (both) and empty trajectories have equal weights at +/-d.
+                    signed_single = p*(1-q) - q*(1-p)
+                    g = [signed_single*(l-r)/(2*d*4) for l,r in
+                         zip(first['left']['counts'][-1][:2], first['right']['counts'][-1][:2], strict=True)]
+                    self.assertEqual([str(x) for x in g], reported)
+                    self.assertEqual(g, [Fraction(1,4)]*2)
