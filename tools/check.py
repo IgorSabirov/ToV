@@ -12,6 +12,7 @@ from jsonschema import Draft202012Validator, ValidationError
 import yaml
 
 from intake import digest, download, valid_path
+from navigation import INDEX, build_index
 
 
 def require(condition, message):
@@ -262,6 +263,7 @@ def audit(base=None, online=False):
     require({p.parent for p in Path('results').glob('RUN-*/*')}=={p.parent for p in manifests},'Orphan result files')
     rv=Draft202012Validator(read('schemas/run-manifest.schema.json'))
     for p in manifests:validate_run(p,rv,specs)
+    require(read(INDEX) == build_index(), 'Navigation index is stale: run python tools/navigation.py')
     check_links()
     changes=git_changes(base)
     if base:
