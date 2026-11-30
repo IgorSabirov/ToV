@@ -1,0 +1,151 @@
+{
+  "run_id": "RUN-20261130-c32abc2cad7a",
+  "experiment_id": "EXP-event-clock",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/tov-math-13.5.2",
+    "commit": "fb1827082cce260bdb17fcac6dd6c4d6642f49b4",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-event-clock/protocol.json",
+        "sha256": "a03de1939b4c0ad60edf12991bd9be8295ba4cb1530c05f4bbabd2beb67d066c"
+      },
+      {
+        "path": "experiments/EXP-event-clock/check.py",
+        "sha256": "95cdf6d9ccf5edf2fa9aafb33c1700afea41a4bd0d62677b7430aca2eb552580"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "6ae787a3d6c8b126cedc0dcd979c88394a6b84fb3dadc6289de2b8502a9380ba"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-charge-orbits/check.py",
+        "sha256": "c04b2a93c373d340ec250f6b86edf8dfe5cdb36bd8c042f93c3b6405daa09bce"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "a03de1939b4c0ad60edf12991bd9be8295ba4cb1530c05f4bbabd2beb67d066c",
+    "config_path": "experiments/EXP-event-clock/protocol.json",
+    "data": []
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/workspace/scratch/0f9bc5da8884/clock-study/../tov/.venv/bin/python experiments/EXP-event-clock/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T11:16:20.103820+00:00",
+    "finished_at_utc": "2026-11-30T11:16:20.169989+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "ADD_growing_lengths": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "ADD_word_lengths": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "assertions": {
+        "ADD_size_counterexample": true,
+        "affine_gauge": true,
+        "bounds_and_refinement": true,
+        "endpoint_shapes_insufficient": true,
+        "exact_example": true,
+        "naive_local_sum_fails": true,
+        "named_period": true,
+        "spectral_scale_and_alias": true,
+        "transport_and_composition": true
+      },
+      "brackets": [
+        [
+          1.3125,
+          2.4375
+        ],
+        [
+          1.59375,
+          2.15625
+        ],
+        [
+          1.734375,
+          2.015625
+        ],
+        [
+          1.8046875,
+          1.9453125
+        ]
+      ],
+      "bump_expansion_ratio": 6.363323636467604,
+      "equal_endpoint_profiles": [
+        1.0,
+        2.7569590327736377
+      ],
+      "expansion_ratios": [
+        1.9999999999999938,
+        1.9999999999999938,
+        4.0
+      ],
+      "naive": 1.1250000000000158,
+      "named_period": 6,
+      "segments": [
+        0.3750000000000053,
+        0.7500000000000105
+      ],
+      "spectral_matrix_errors": [
+        1.0564126094237391e-15,
+        1.0564126094237391e-15,
+        1.224646799147353e-15
+      ],
+      "steps": 1024,
+      "transported": 1.8750000000007212
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "e1c081cb711a83e001847ce6bc6c8f69da6a91717e11cd820621cd6db6d4f8eb"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "На явном геометрическом профиле D=15/8, сохраняются аффинная нормировка и правило склейки, сходятся двусторонние границы. Две формы с одинаковыми концами дают разные чтения. На именованном шеститакте две длительности и разные ветви логарифма воспроизводят одну матрицу.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Геометрия на одном генераторе задана. Карта ADD в срезы конуса, материальный детектор и секунда на шаг остаются открыты."
+    ],
+    "next_test": "На второй подготовке проверить оптические границы по независимым радиусам и расширениям и сопоставить с показанием одного физически заданного прибора."
+  }
+}

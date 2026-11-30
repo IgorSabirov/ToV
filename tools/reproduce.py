@@ -66,7 +66,7 @@ def run_experiment(experiment, profile, out):
                        outcome='EXECUTION_PASS' if report.returncode == 0 else 'EXECUTION_FAIL'),
         diagnostics=dict(numerical='NUMERICAL_VALIDATION_PASS' if valid else 'NUMERICAL_VALIDATION_FAIL',details=diagnostics),
         outputs=outputs, conclusion=dict(bounded_result=spec['criterion'] if passed else 'Protocol failed. Inspect diagnostics and stderr.',
-            scientific_status_change='none',non_conclusions=[spec['limit']],next_test='Independent implementation of named-state dynamics.'))
+            scientific_status_change='none',non_conclusions=[spec['limit']],next_test=spec.get('next_test', 'Independent implementation of named-state dynamics.')))
     (folder/'manifest.json').write_text(json.dumps(manifest,indent=2,ensure_ascii=False)+'\n')
     print(folder)
     return passed

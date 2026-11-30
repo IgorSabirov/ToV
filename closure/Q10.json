@@ -8,23 +8,27 @@
     "OPEN"
   ],
   "blocks": [],
-  "inventory_scope": "Стартовый срез Q4/Q7 по Sol; другие панели дополняются при подключении подготовок.",
+  "inventory_scope": "Подготовки Q4/Q7 по Sol, именованной динамике R130 и часам на одном генераторе вакуумного конуса.",
   "inputs": {
     "Q-04": [
       "cell_index",
-      "joint_state_geometry"
+      "joint_state_geometry",
+      "event_to_cut"
     ],
     "Q-07": [
       "metric_b",
-      "fourier_orbit"
+      "fourier_orbit",
+      "clock_standard"
     ]
   },
   "outputs": {
     "Q-04": [
-      "background_register"
+      "background_register",
+      "bounded_null_interval"
     ],
     "Q-07": [
-      "orbit_spectrum"
+      "orbit_spectrum",
+      "six_cycle_phase_ambiguity"
     ]
   },
   "residuals": [
@@ -55,6 +59,20 @@
       "question": "Q-04",
       "reason": "Гипотетическая совместная переменная состояния и геометрии отсутствует.",
       "test": "Предъявить совместную динамику либо несовместимость в указанном классе."
+    },
+    {
+      "id": "event_to_cut",
+      "kind": "PHYS",
+      "question": "Q-04",
+      "reason": "Срезы, их локальные площади и изменение формы заданы на конусе. Соответствие событиям ADD и закон получения данных открыты.",
+      "test": "Зафиксировать карту до сравнения, проверить переименование и другую подготовку."
+    },
+    {
+      "id": "clock_standard",
+      "kind": "EXTERNAL",
+      "question": "Q-07",
+      "reason": "Нужны независимо измеренная частота или единица радиуса и калибровка протокола прибора.",
+      "test": "По первому интервалу задать один множитель и предсказать показание на втором."
     }
   ]
 }
