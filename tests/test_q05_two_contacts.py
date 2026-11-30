@@ -371,3 +371,78 @@ class RegisterSwitch(unittest.TestCase):
         for key in ('early','late'):
             expected = min(Fraction(r[key]['guaranteed_relative_percent']) for r in packet_data['row_results'][1:])
             self.assertEqual(Fraction(packet_data['common_allowed_percent_for_16_32_64'][key]),expected)
+
+    def test_switch_time_band(self):
+        from scipy.linalg import expm
+        from scipy.optimize import brentq
+
+        data = packet('q05_reversal_time')
+        n,h,twice_h1,edge,second,_,_,v,w = self.model_basis()
+        e = np.zeros_like(h)
+        for site in edge+second:
+            e[site,site] = 1
+        sigma = np.linalg.svd(w.T@e@v,compute_uv=False)
+        s0 = 64*7*np.pi/sigma.sum()
+        T = float(Fraction(data['fixed_readout_over_nominal']))
+        D = float(data['amplitude_range'][1])
+        self.assertEqual((data['epsilon'],T,D),('1/64',.992,5e-5))
+        q = float(data['threshold'])
+        def sequence(a):
+            def diagonal(delta):
+                return np.linalg.eigh(np.block([[h,e/64],[e/64,twice_h1/2+delta*np.eye(n)]]))
+            ep,vp = diagonal(a)
+            em,vm = diagonal(-a)
+            start = vp[:n].T@v
+            transition = vm.T@vp
+            def switched(r):
+                first = transition@(np.exp(-1j*r*s0*ep)[:,None]*start)
+                return (vm[n:]*np.exp(-1j*(T-r)*s0*em))@first
+            return switched
+        def joint(sw):
+            return np.linalg.svd(w.T@sw,compute_uv=False)[-1]**2
+        def enclosed(z,interval):
+            lo,hi = map(float,interval)
+            self.assertLessEqual(lo-3e-12,z)
+            self.assertLessEqual(z,hi+3e-12)
+
+        controls = data['controls_at_max_amplitude']
+        for name,row in controls.items():
+            r = float(Fraction(name))
+            sw = sequence(D)(r)
+            enclosed(joint(sw),row['joint_min'])
+            enclosed(np.linalg.norm(sw-w@(w.T@sw),2)**2,row['switched_leak_max'])
+            forecast = []
+            for sv in sigma:
+                def projected(a):
+                    return np.array([[0,sv/64],[sv/64,a]])
+                u = expm(-1j*(T-r)*s0*projected(-D))@expm(-1j*r*s0*projected(D))
+                forecast.append(abs(u[1,0])**2)
+            self.assertAlmostEqual(100*min(forecast),float(row['projected_joint_percent_forecast']),delta=.0000051)
+        self.assertLess(float(controls['1/20']['joint_min'][1]),q)
+        self.assertGreater(float(controls['1/10']['joint_min'][0]),q)
+        left,right = map(float,data['guaranteed_switch_fraction'])
+        for a in np.linspace(-D,D,17):
+            series = sequence(a)
+            self.assertGreater(min(joint(series(r)) for r in np.linspace(left,right,65)),q)
+        for name,inner,opposite in [('left_edge',left,right),('right_edge',right,left)]:
+            row = data[name]
+            outer = float(row['outer_r'])
+            self.assertEqual(float(row['inner_r']),inner)
+            self.assertLess((outer-inner)*(opposite-inner),0)
+            self.assertLessEqual(abs(outer-inner),.00001)
+            self.assertGreaterEqual(float(row['interior_probability_lower']),q)
+            aw = float(Fraction(row['exterior_amplitude']))
+            self.assertLessEqual(abs(aw),D)
+            for a in (aw,-aw):
+                series = sequence(a)
+                fail = joint(series(outer))
+                self.assertLess(fail,q)
+                self.assertLessEqual(fail,float(row['exterior_witness_upper'])+3e-12)
+                low,high = sorted((inner,outer))
+                root = brentq(lambda r:joint(series(r))-q,low,high,xtol=1e-13)
+                self.assertLess(low,root)
+                self.assertLess(root,high)
+        self.assertLessEqual(left,.4686)
+        self.assertGreaterEqual(right,.5314)
+        self.assertAlmostEqual(float(data['allowed_fraction_before_after_midpoint'][0]),.5-left)
+        self.assertAlmostEqual(float(data['allowed_fraction_before_after_midpoint'][1]),right-.5)

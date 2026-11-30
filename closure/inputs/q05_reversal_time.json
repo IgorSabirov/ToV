@@ -1,0 +1,80 @@
+{
+  "producer": "Q-05",
+  "recipient": "Q10",
+  "interface": "IF-Q05-Q10-CHIRAL",
+  "reference_input": "q05_detuning_reversal",
+  "epsilon": "1/64",
+  "amplitude_range": [
+    "0",
+    "0.00005"
+  ],
+  "threshold": "0.99",
+  "nominal_s": [
+    "3799.99341608174544",
+    "3799.99341608174545"
+  ],
+  "fixed_readout_over_nominal": "124/125",
+  "history": "one change +a to -a at r*s0, full state retained",
+  "controls_at_max_amplitude": {
+    "1/20": {
+      "joint_min": [
+        "0.98988990641790",
+        "0.98988990641791"
+      ],
+      "switched_leak_max": [
+        "0.00004591530783",
+        "0.00004591530784"
+      ],
+      "projected_joint_percent_forecast": "98.98803"
+    },
+    "1/10": {
+      "joint_min": [
+        "0.99014070123020",
+        "0.99014070123021"
+      ],
+      "switched_leak_max": [
+        "0.00004592487944",
+        "0.00004592487945"
+      ],
+      "projected_joint_percent_forecast": "99.01311"
+    }
+  },
+  "forecast_order_reproduced": true,
+  "band_minimum_at_midpoint": [
+    "0.99116089618960",
+    "0.99116089619116"
+  ],
+  "conservative_midpoint_radius_r": "0.0314",
+  "guaranteed_switch_fraction": [
+    "0.0757171",
+    "0.9162825"
+  ],
+  "allowed_fraction_before_after_midpoint": [
+    "0.4242829",
+    "0.4162825"
+  ],
+  "left_edge": {
+    "exterior_amplitude": "1/20000",
+    "exterior_witness_upper": "0.98999999187421",
+    "exterior_band_min": [
+      "0.98999999187279",
+      "0.98999999187421"
+    ],
+    "interior_probability_lower": "0.99000000284776",
+    "certified_cells": 60,
+    "inner_r": "0.0757171",
+    "outer_r": "0.0757142"
+  },
+  "right_edge": {
+    "exterior_amplitude": "1/20000",
+    "exterior_witness_upper": "0.98999999236097",
+    "exterior_band_min": [
+      "0.98999999235955",
+      "0.98999999236097"
+    ],
+    "interior_probability_lower": "0.99000000342165",
+    "certified_cells": 59,
+    "inner_r": "0.9162825",
+    "outer_r": "0.9162854"
+  }
+}

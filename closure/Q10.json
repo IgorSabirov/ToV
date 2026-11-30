@@ -38,7 +38,8 @@
       "q05_weak_contact",
       "q05_detuning_window",
       "q05_readout_window",
-      "q05_detuning_reversal"
+      "q05_detuning_reversal",
+      "q05_reversal_time"
     ]
   },
   "residuals": [
@@ -93,6 +94,7 @@
     "q05_weak_contact": "RUN-20261130-3a4faa595b85",
     "q05_detuning_window": "RUN-20261130-7e389a4a7779",
     "q05_readout_window": "RUN-20261130-91bea25825b5",
-    "q05_detuning_reversal": "RUN-20261130-5e145e1c606a"
+    "q05_detuning_reversal": "RUN-20261130-5e145e1c606a",
+    "q05_reversal_time": "RUN-20261130-5561eb0cc902"
   }
 }
