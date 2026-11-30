@@ -1,0 +1,20 @@
+{
+  "id": "SRC-R151-RING",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "f5afe7aaaf12f8569cd6b99eaf16d5c8797cef87",
+  "path": "analysis/R151_TIME_REGISTRATION/EXPERIMENTS.md",
+  "pr": 225,
+  "sha256": "d043d52f82e4e0da05597740fbb88be5964803ce1811f335d9db6eaab3fabb2c",
+  "line_count": 72,
+  "excerpts": [
+    {
+      "lines": [
+        10,
+        26
+      ],
+      "file": "provenance/SRC-R151-RING/10-26.txt",
+      "sha256": "1eeae0a9fa064b24d7b0cec69094071862fe2c75f0fad0092712bef5f9f0250a"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}
