@@ -1,0 +1,89 @@
+{
+  "run_id": "RUN-20261130-10d508b98846",
+  "experiment_id": "EXP-space-ring-gram",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "140923841b15507abc535f515102d70909d48d96",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-space-ring-gram/protocol.json",
+        "sha256": "11a26790a69fc2b1112e00cad32a7f8762e86e27f65c3ab75326d0eab387b6cf"
+      },
+      {
+        "path": "experiments/EXP-space-ring-gram/check.py",
+        "sha256": "a5d0df199a05bb893d93df9e5bc87f2c9659f97e06fc7b410c9ee130af0169f2"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "11a26790a69fc2b1112e00cad32a7f8762e86e27f65c3ab75326d0eab387b6cf",
+    "config_path": "experiments/EXP-space-ring-gram/protocol.json",
+    "data": []
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-space-ring-gram/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T19:23:31.507005+00:00",
+    "finished_at_utc": "2026-11-30T19:23:31.672414+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "max_ring": 8,
+      "quadruples": 126,
+      "inertia_positive_negative_zero": {
+        "(1, 0, 2)": 45,
+        "(2, 1, 0)": 81
+      },
+      "assertions": {
+        "all_unordered_quadruples": true,
+        "no_positive_definite_cycle_tetrahedron": true,
+        "exact_matches_eigensolver": true,
+        "regular_unit_tetrahedron_positive": true
+      },
+      "dependencies": {
+        "numpy": "2.3.5"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "ed89e71f4f7746dc58bee410ccd28ac5cd0ff2cf2602f912b642b86a7b3e81d8"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Для всех неупорядоченных четвёрок на кольцах выбранного диапазона целочисленные миноры и численные собственные значения дают одну инерцию. Положительно определённых матриц среди них нет. Правильный тетраэдр даёт (3,0,0).",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Расстояние равно длине короткой дуги R132. Численный диапазон от 4 до 8 или 16 мест. Утверждение не охватывает длины хорд из другой метрики, изменение связей, поля на новом графе или пространственный срез с иной физической процедурой измерения."
+    ],
+    "next_test": "При собственном поперечном переходе или ином независимом показании длины повторить реконструкцию и проверить общую грань."
+  }
+}
