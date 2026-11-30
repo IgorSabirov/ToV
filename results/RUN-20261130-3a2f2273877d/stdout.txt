@@ -1,0 +1,512 @@
+{
+  "outputs": {
+    "q06_native_radius_exchange": {
+      "producer": "Q-06",
+      "recipient": "Q10",
+      "interface": "IF-Q06-Q10-FOCK",
+      "models": [
+        "neighbour",
+        "fock",
+        "uniform_0",
+        "bond_12"
+      ],
+      "phase_settings": 65,
+      "preparations": 4,
+      "pair_readouts": 1040,
+      "forecast_sha256": "76800c86f3b5b224f5b47927f1b5411776ff0686fdc3b54b4bfaa246cf21eca2",
+      "readings_sha256": "72a62757caf861bd68e5283779726ce68665398aecc222b469d730755561fc51",
+      "max_errors": {
+        "native_prediction": 1.8299577474745983e-14,
+        "control_probability": 6.439293542825908e-15,
+        "carrier_class": 2.388930103407436e-14,
+        "named_sweep": 1.1102230246251565e-15
+      },
+      "summaries": {
+        "C4_exchange": {
+          "native": {
+            "steps": 4,
+            "pair_endpoints": [
+              2,
+              0
+            ],
+            "center_hits": 8,
+            "site_times": 16,
+            "nonfactorizing_site_times": 8,
+            "first_witness": {
+              "step": 1,
+              "list_index": 1,
+              "patterns": [
+                [
+                  1,
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1
+                ]
+              ]
+            }
+          },
+          "carrier_hits_by_bond": [
+            0,
+            1,
+            0
+          ],
+          "mean_eta": {
+            "neighbour": [
+              -1.0,
+              -0.0
+            ],
+            "fock": [
+              -1.0,
+              0.0
+            ],
+            "uniform_0": [
+              -1.0,
+              0.0
+            ],
+            "bond_12": [
+              -1.0,
+              0.0
+            ]
+          },
+          "matching_forecasts": {
+            "neighbour": {
+              "fock": 65,
+              "neighbour": 65
+            },
+            "fock": {
+              "fock": 65,
+              "neighbour": 65
+            },
+            "uniform_0": {
+              "fock": 65,
+              "neighbour": 65
+            },
+            "bond_12": {
+              "fock": 65,
+              "neighbour": 65
+            }
+          }
+        },
+        "C6_exchange": {
+          "native": {
+            "steps": 6,
+            "pair_endpoints": [
+              3,
+              0
+            ],
+            "center_hits": 0,
+            "site_times": 36,
+            "nonfactorizing_site_times": 0,
+            "first_witness": null
+          },
+          "carrier_hits_by_bond": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "mean_eta": {
+            "neighbour": [
+              1.0,
+              -0.0
+            ],
+            "fock": [
+              -1.0,
+              0.0
+            ],
+            "uniform_0": [
+              -1.0,
+              0.0
+            ],
+            "bond_12": [
+              1.0,
+              -0.0
+            ]
+          },
+          "matching_forecasts": {
+            "neighbour": {
+              "fock": 0,
+              "neighbour": 65
+            },
+            "fock": {
+              "fock": 65,
+              "neighbour": 0
+            },
+            "uniform_0": {
+              "fock": 65,
+              "neighbour": 0
+            },
+            "bond_12": {
+              "fock": 0,
+              "neighbour": 65
+            }
+          }
+        },
+        "C6_double": {
+          "native": {
+            "steps": 12,
+            "pair_endpoints": [
+              0,
+              3
+            ],
+            "center_hits": 0,
+            "site_times": 72,
+            "nonfactorizing_site_times": 0,
+            "first_witness": null
+          },
+          "carrier_hits_by_bond": [
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "mean_eta": {
+            "neighbour": [
+              1.0,
+              0.0
+            ],
+            "fock": [
+              1.0,
+              0.0
+            ],
+            "uniform_0": [
+              1.0,
+              -0.0
+            ],
+            "bond_12": [
+              1.0,
+              -0.0
+            ]
+          },
+          "matching_forecasts": {
+            "neighbour": {
+              "fock": 65,
+              "neighbour": 65
+            },
+            "fock": {
+              "fock": 65,
+              "neighbour": 65
+            },
+            "uniform_0": {
+              "fock": 65,
+              "neighbour": 65
+            },
+            "bond_12": {
+              "fock": 65,
+              "neighbour": 65
+            }
+          }
+        },
+        "C6_near": {
+          "native": {
+            "steps": 12,
+            "pair_endpoints": [
+              0,
+              2
+            ],
+            "center_hits": 12,
+            "site_times": 72,
+            "nonfactorizing_site_times": 12,
+            "first_witness": {
+              "step": 1,
+              "list_index": 1,
+              "patterns": [
+                [
+                  1,
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1
+                ]
+              ]
+            }
+          },
+          "carrier_hits_by_bond": [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "mean_eta": {
+            "neighbour": [
+              0.0,
+              -1.0
+            ],
+            "fock": [
+              1.0,
+              0.0
+            ],
+            "uniform_0": [
+              1.0,
+              -0.0
+            ],
+            "bond_12": [
+              -1.0,
+              0.0
+            ]
+          },
+          "matching_forecasts": {
+            "neighbour": {
+              "fock": 0,
+              "neighbour": 65
+            },
+            "fock": {
+              "fock": 65,
+              "neighbour": 0
+            },
+            "uniform_0": {
+              "fock": 65,
+              "neighbour": 0
+            },
+            "bond_12": {
+              "fock": 0,
+              "neighbour": 0
+            }
+          }
+        }
+      },
+      "off_grid": {
+        "C4_exchange": {
+          "calibration": {
+            "prep": "C4_exchange",
+            "case": "off_grid",
+            "controls": {
+              "vac": [
+                0.8,
+                0.9
+              ],
+              "X": [
+                0.45220920947565,
+                0.05066542454086
+              ],
+              "Y": [
+                0.47736225712004,
+                0.28715730636146
+              ]
+            },
+            "baseline": [
+              -0.41830622054518,
+              0.90830606397468
+            ],
+            "fock": [
+              0.41830622054518,
+              -0.90830606397468
+            ],
+            "neighbour": [
+              0.41830622054518,
+              -0.90830606397468
+            ]
+          },
+          "pair_probabilities": {
+            "neighbour": [
+              0.7091531102725893,
+              0.045846968012650945
+            ],
+            "fock": [
+              0.7091531102725891,
+              0.04584696801265092
+            ],
+            "uniform_0": [
+              0.7091531102725893,
+              0.045846968012650764
+            ],
+            "bond_12": [
+              0.7091531102725893,
+              0.045846968012650764
+            ]
+          }
+        },
+        "C6_exchange": {
+          "calibration": {
+            "prep": "C6_exchange",
+            "case": "off_grid",
+            "controls": {
+              "vac": [
+                0.8,
+                0.9
+              ],
+              "X": [
+                0.91896146800482,
+                0.66928322034164
+              ],
+              "Y": [
+                0.69845543221281,
+                0.58018678858288
+              ]
+            },
+            "baseline": [
+              0.98733825903703,
+              -0.15862900819751
+            ],
+            "fock": [
+              -0.98733825903703,
+              0.15862900819751
+            ],
+            "neighbour": [
+              0.98733825903703,
+              -0.15862900819751
+            ]
+          },
+          "pair_probabilities": {
+            "neighbour": [
+              0.993669129518514,
+              0.4206854959012395
+            ],
+            "fock": [
+              0.006330870481485629,
+              0.5793145040987606
+            ],
+            "uniform_0": [
+              0.006330870481485761,
+              0.5793145040987622
+            ],
+            "bond_12": [
+              0.993669129518516,
+              0.42068549590123977
+            ]
+          }
+        },
+        "C6_double": {
+          "calibration": {
+            "prep": "C6_double",
+            "case": "off_grid",
+            "controls": {
+              "vac": [
+                0.8,
+                0.9
+              ],
+              "first": [
+                0.99366912951851,
+                0.42068549590124
+              ],
+              "second": [
+                0.99366912951851,
+                0.42068549590124
+              ]
+            },
+            "baseline": [
+              0.3192114232515,
+              -0.94768352695703
+            ],
+            "fock": [
+              0.3192114232515,
+              -0.94768352695703
+            ],
+            "neighbour": [
+              0.3192114232515,
+              -0.94768352695703
+            ]
+          },
+          "pair_probabilities": {
+            "neighbour": [
+              0.6596057116257537,
+              0.0261582365214768
+            ],
+            "fock": [
+              0.6596057116257537,
+              0.026158236521476787
+            ],
+            "uniform_0": [
+              0.6596057116257549,
+              0.02615823652147643
+            ],
+            "bond_12": [
+              0.6596057116257551,
+              0.026158236521476513
+            ]
+          }
+        },
+        "C6_near": {
+          "calibration": {
+            "prep": "C6_near",
+            "case": "off_grid",
+            "controls": {
+              "vac": [
+                0.8,
+                0.9
+              ],
+              "first": [
+                0.99366912951851,
+                0.42068549590124
+              ],
+              "second": [
+                0.99366912951851,
+                0.42068549590124
+              ]
+            },
+            "baseline": [
+              0.3192114232515,
+              -0.94768352695703
+            ],
+            "fock": [
+              0.3192114232515,
+              -0.94768352695703
+            ],
+            "neighbour": [
+              -0.94768352695703,
+              -0.3192114232515
+            ]
+          },
+          "pair_probabilities": {
+            "neighbour": [
+              0.026158236521476835,
+              0.3403942883742461
+            ],
+            "fock": [
+              0.6596057116257537,
+              0.026158236521476787
+            ],
+            "uniform_0": [
+              0.6596057116257545,
+              0.026158236521476384
+            ],
+            "bond_12": [
+              0.34039428837424873,
+              0.9738417634785269
+            ]
+          }
+        }
+      },
+      "kappa": 0.39269908169872414,
+      "scope": "Native product of instantaneous scalar radius-one phases relative to unsigned occupancy routing; same named geometry, phases and reference across sectors; no memory.",
+      "physical_pair_quadratures": null,
+      "native_phase_law_selected": null
+    }
+  },
+  "assertions": {
+    "all_forecasts": true,
+    "complex_amplitudes": true,
+    "local_factorization": true,
+    "native_exchange": true
+  }
+}
