@@ -1,0 +1,36 @@
+{
+  "id": "EXP-q06-coherent-port-memory",
+  "version": 1,
+  "question_ids": [
+    "Q-06"
+  ],
+  "package": "C",
+  "interfaces": [
+    "IF-Q06-Q10-FOCK"
+  ],
+  "sources": [
+    "SRC-R130"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "code_paths": [
+    "experiments/EXP-q06-coherent-port-memory/prepare.py",
+    "experiments/EXP-q06-coherent-port-memory/register.py",
+    "experiments/EXP-q06-native-radius/freeze.py",
+    "experiments/EXP-q06-native-radius/native.py",
+    "experiments/EXP-q06-calibrated-exchange/calibrate.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q06-coherent-port-memory/PROTOCOL.md",
+    "experiments/EXP-q06-coherent-port-memory/forecasts.jsonl"
+  ],
+  "observable": "Имена и порты регистра на каждом слое, калиброванная амплитуда пары, видность при оставленной записи, чистота редуцированного состояния и перенос на C8.",
+  "criterion": "Именованные маршруты и полный базис логической карты подтверждают обратимое снятие записи. Все предварительные прогнозы калибровки, фаз и нулевой видности контроля совпадают в пределах 1e−11.",
+  "argument": "В тихом секторе первый F переносит b₂ с начала ребра, смена b₂ на a₂ возвращает его на исходное имя при следующем F. Три слоя обратимых операций снимают запись по текущей материи.",
+  "limit": "Конечная когерентная модель с дополнительными воротами и общей опорой. Собственный источник этих ворот в R130 и физическое измерение остаются открытыми.",
+  "next_test": "Проверить внутренний источник смены направления регистра и фазового чтения либо независимую реализацию переноса с замыканием регистра и двумя квадратурами на C8."
+}
