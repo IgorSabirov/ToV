@@ -45,6 +45,9 @@ def field_step(trace, incoming, split_link, matter, *, marked_daughter=None):
             if mark == v:
                 matter = matter.moved(incoming[u])
                 mark = dest
+            elif mark == u:
+                # The merged vertex inherits the left participant's frame.
+                mark = dest
         elif s in g.SPLITS:
             fields[g.left(u)] = split_link
             fields[g.right(u)] = mul(adj(split_link), incoming[u])

@@ -1,0 +1,41 @@
+{
+  "id": "EXP-r133-left-merge",
+  "version": 1,
+  "package": "A",
+  "question_ids": [
+    "Q-02"
+  ],
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-R133-MARK",
+    "SRC-R133-SPINOR"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "code_paths": [
+    "experiments/EXP-r133-surviving-mark/check.py",
+    "experiments/EXP-r133-surviving-mark/survival.py",
+    "experiments/EXP-r133-two-output-vertices/check.py",
+    "experiments/EXP-r133-two-output-vertices/geometry.py",
+    "experiments/EXP-r133-marked-spinor/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-r133-left-merge/PROTOCOL.md",
+    "experiments/EXP-r133-two-output-vertices/PROTOCOL.md",
+    "results/RUN-20261130-7c6f1336a05f/stdout.txt",
+    "results/RUN-20261130-fb8072672b8d/stdout.txt",
+    "results/RUN-20261130-9c4622f965e3/stdout.txt",
+    "results/RUN-20261130-29c09869aea5/stdout.txt"
+  ],
+  "observable": "Именованный носитель, четыре открытые связи, полный обход, спиновые карты, два проектора и фазочувствительный контакт при левом слиянии.",
+  "criterion": "Проверить избранный по роли q вход (8,4,0) и сопоставить его с тремя непересекающимися классами второго шага. На общем конце зарегистрировать поля, матрицы, квадратуры и контроли.",
+  "argument": "Одновершинное имя восстанавливает грубый вход слияния. Старая карта и связь первого шага задают реперы, в которых петля кодируется четырьмя ориентированными звеньями.",
+  "limit": "Конечный набор из 32 двухшаговых приготовлений с указанными полем, фазой и правилами. Произвольная глубина и единственность физического переноса остаются открытыми.",
+  "next_test": "Проверить, как выбирать код следующего среза локально и можно ли продолжить его на третий F без повторной подготовки."
+}
