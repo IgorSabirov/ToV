@@ -1,0 +1,45 @@
+{
+  "id": "EXP-q10-i6-read",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-ADD-HX"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q10-veto-lineage/native.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt",
+    "experiments/EXP-q10-lorentz/seams.py",
+    "experiments/EXP-q10-veto-arrival/ordered.py",
+    "experiments/EXP-q10-local-arrival/arrival.py",
+    "experiments/EXP-q10-veto-lineage/journal.py",
+    "experiments/EXP-q10-native-writer/check.py",
+    "experiments/EXP-q10-delayed-reset/check.py",
+    "experiments/EXP-q10-left-shift/check.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-i6-read/PLAN.md"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Штатное собственное чтение a₂ исходного b₁(L) на Q₆, правая склейка на I₆ и индивидуальный исходный допуск G₀.",
+  "criterion": "Сравнить заранее заданные слова 3/7, размеры 8/7 и оба допуска на десяти приготовлениях. Проверить встречный обмен полных выходов при смене только j_R.",
+  "argument": "Свободная таблица A для двух левых вето и всех пяти правых импульсов. Проверка полных состояний, причинного ребра и местных показаний в LR и RL.",
+  "limit": "Маски (5,5), энергии (3,3), j_L=1,2 и j_R от −2 до 2; правое исполнение проверено на I₆, исходное местное чтение — на Q₆.",
+  "next_test": "Проверить, при каких других приготовлениях и именованных контактах тот же перенос порта позволяет исходному прибору зарегистрировать исполнение."
+}
