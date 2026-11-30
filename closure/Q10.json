@@ -32,7 +32,8 @@
     ],
     "Q-08": [
       "ssh_wall_number_and_bond_energy",
-      "ssh_marked_bond_force"
+      "ssh_marked_bond_force",
+      "ssh_marked_bond_release"
     ]
   },
   "residuals": [
