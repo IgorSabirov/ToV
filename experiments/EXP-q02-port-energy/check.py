@@ -4,6 +4,7 @@ from fractions import Fraction
 import json
 from math import pi, sqrt
 from pathlib import Path
+import runpy
 import numpy as np
 import scipy
 from scipy.linalg import block_diag
@@ -42,6 +43,25 @@ def port_calibration(full):
     return dict(probe_readings=[a,b,c,d], gap=float(np.ptp(eigenvalues)),
                 eigenvalues=eigenvalues.tolist(), eta_eigen_residual=float(abs(rebuilt[1,0])),
                 reconstruction_error=float(np.max(abs(rebuilt-block))))
+
+
+def exact_port_readings(packet, contact_block):
+    ring = runpy.run_path(str(ROOT / "experiments/EXP-r133-marked-spinor/check.py"))
+    def exact(raw):
+        return tuple(tuple(ring["Gaussian"](Fraction(a), Fraction(b)) for a,b in row) for row in raw)
+    multiply = ring["mul"]
+    dual = ring["adj"](exact(contact_block))
+    readings = {}
+    for event in packet["realizations"]:
+        if (event["order"],event["frame"]) != ("MS","original"):
+            continue
+        spinor = exact(event["spinor"])
+        traveler = spinor
+        for row in reversed(event["rows"]):
+            traveler = multiply(exact(row["link"]),traveler)
+        readings[event["case"]] = {key:multiply(dual,state)[0][0].norm2()
+                                   for key,state in (("bypass",spinor),("loop",traveler))}
+    return readings
 
 
 def returned_states(event):
@@ -147,6 +167,8 @@ def run(profile):
         four_probes_reconstruct_all=max(c["reconstruction_error"] for c in calibrations.values())<TOL)
     times=np.linspace(0,8,65 if profile=="fast" else 257)
     targets={"A":{"loop":40912/390625,"bypass":16/25}, "B":{"loop":386512/390625,"bypass":5968/15625}}
+    exact = exact_port_readings(packet,history["contact_block"])
+    checks["rational_mode_readings"] = all(float(x)==targets[k][j] for k,z in exact.items() for j,x in z.items())
     records={}
     port_traces={}
     errors={}
@@ -190,8 +212,13 @@ def run(profile):
     checks["zero_A_B_bare_energy_contrast"]=max(contrasts)<TOL
     out=dict(producer="Q-02", recipient="Q10", interface="IF-Q02-Q10-TRANSPORT",
         base=packet["base"], bare_port_block="e_p I_2", intrinsic_mode_gap="0",
-        conditional_eta_counts={k:{j:str(Fraction(v).limit_denominator(390625)) for j,v in z.items()} for k,z in targets.items()},
-        loop_B_minus_A_conditional_eta="13824/15625", B_minus_A_total_port_energy="0",
+        conditional_eta_probabilities={k:{j:str(v) for j,v in z.items()} for k,z in exact.items()},
+        loop_B_minus_A_conditional_eta=str(exact["B"]["loop"]-exact["A"]["loop"]),
+        parameters=dict(node=EC,port=EP,odd_frame_increment=GAP,exchange=HOP,hbar=1),
+        model_current={mode:{key:records["A/loop/"+mode][key] for key in
+            ("first_reversal","second_reversal","current_signs","peak_population","peak_energies")}
+            for mode in ("fixed","dynamic")},
+        peak_energy_order=["node_bare","port_bare","frame","interaction"], B_minus_A_total_port_energy="0",
         domain="Closed scalar-spin Hamiltonian, empty port, same frame state and same contact for A and B.",
         photons_or_outgoing_energy_measured=None, physical_emission_fronts=None)
     checks = {key:bool(value) for key,value in checks.items()}

@@ -1,8 +1,8 @@
 {
-  "id": "EXP-q02-port-energy", "version": 1, "package": "A", "question_ids": ["Q-02"],
+  "id": "EXP-q02-port-energy", "version": 2, "package": "A", "question_ids": ["Q-02"],
   "interfaces": ["IF-Q02-Q10-TRANSPORT"], "sources": ["SRC-R133-PORT-ENERGY","SRC-R133-SPINOR"],
   "entry": "check.py", "profiles": ["fast","deep"],
-  "code_paths": ["requirements-ci.txt"],
+  "code_paths": ["requirements-ci.txt","experiments/EXP-r133-marked-spinor/check.py","experiments/EXP-r130-crosscheck/r130_reference.py"],
   "data_paths": ["closure/inputs/q02_paired_orientation.json","results/RUN-20261130-85616a0aa48b/stdout.txt","experiments/EXP-q02-port-energy/PROTOCOL.md","provenance/SRC-R133-PORT-ENERGY/45-50.txt"],
   "observable": "Энергия двух портовых мод, заселённости после именованного возврата, энергии узла, порта, рамки и взаимодействия и ток во времени.",
   "criterion": "В архивной спиновой копии зазор нуль. При двух различных поляризациях полная энергия порта одинакова для A и B. Для фиксированной и подвижной рамки баланс и положительный, обратный и повторный ток сверены с аналитикой.",
