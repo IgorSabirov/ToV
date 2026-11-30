@@ -1,0 +1,14 @@
+{
+  "base_size": 24,
+  "sizes": {"fast": [24, 48], "deep": [24, 48, 72, 96]},
+  "g_values": [1, 2],
+  "placements": [
+    {"name": "reference", "starts": [3, 13, 19], "geometry_fraction": "1/3", "unit_link_fraction": "1/3", "preserved_response_fraction": "1/3"},
+    {"name": "holdout", "starts": [3, 6, 19], "geometry_fraction": "10/27", "unit_link_fraction": "10/27", "preserved_response_fraction": "1/3"}
+  ],
+  "coarse_coefficients_in_units_of_initial_bond": {
+    "unit_link": {"intact": 1, "split": 0.5},
+    "preserved_response": {"intact": 1, "split": 1}
+  },
+  "tolerance": 1e-9
+}
