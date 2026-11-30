@@ -1,0 +1,2156 @@
+{
+  "run_id": "RUN-20261130-177e6998144e",
+  "experiment_id": "EXP-q01-signal",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "59a10ae54bd535ad3ae8c7167094543a9c478d54",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q01-signal/protocol.json",
+        "sha256": "b9b2412eafc38f03a2cc93ebfd3c5f2de01372e0d5c52ac3faa48c85373e9754"
+      },
+      {
+        "path": "experiments/EXP-q01-signal/audit.py",
+        "sha256": "96606de5e7bb91005da7e3bdb78ea18b411431155282d23d99909293d796ba3a"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q01-signal/signal_trace.py",
+        "sha256": "f3b6dadfec584f3dbb6a14727aea549a1764f352dfb9a6815fb2d4f313923029"
+      },
+      {
+        "path": "experiments/EXP-q01-exchange/exchange.py",
+        "sha256": "51c7ad6cd13b3ca6fea374e1fc823bbace5e09a6ec9200a9dd309ab4132a39a9"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "b9b2412eafc38f03a2cc93ebfd3c5f2de01372e0d5c52ac3faa48c85373e9754",
+    "config_path": "experiments/EXP-q01-signal/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q01-signal/PROTOCOL.md",
+        "sha256": "6293f28933bc9591b38b216a8fd23083b4eb2f5ad16915a269e390e35f1b3704"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "python": "3.12.14"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q01-signal/audit.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T19:31:12.042824+00:00",
+    "finished_at_utc": "2026-11-30T19:31:12.816661+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "profile": "fast",
+      "assertions": {
+        "first_step_oracles": true,
+        "computed_without_oracles": true,
+        "charged_counts_named_links_and_one_cycle": true,
+        "gap_first_distinguishes_at_14": true,
+        "signal_delayed_at_fixed_edge_crossing": true,
+        "native_bit_history": true,
+        "delayed_complete_decision": true,
+        "eleven_symbols_ambiguous": true,
+        "independent_words": true
+      },
+      "reference_q": {
+        "A": 2,
+        "A'": 1,
+        "B": 0,
+        "B'": 1
+      },
+      "horizon": 120,
+      "differences": {
+        "A": {
+          "native": {
+            "occupancy": null,
+            "gap": 14,
+            "tagged_origin": 16,
+            "vertex_name": 32
+          },
+          "tick14": {
+            "occupancy": null,
+            "gap": 15,
+            "tagged_origin": 16,
+            "vertex_name": 32
+          },
+          "last": {
+            "occupancy": null,
+            "gap": 14,
+            "tagged_origin": 16,
+            "vertex_name": 32
+          }
+        },
+        "B": {
+          "native": {
+            "occupancy": 14,
+            "gap": 14,
+            "tagged_origin": 14,
+            "vertex_name": 15
+          },
+          "tick14": {
+            "occupancy": 15,
+            "gap": 15,
+            "tagged_origin": 15,
+            "vertex_name": 15
+          },
+          "last": {
+            "occupancy": 14,
+            "gap": 14,
+            "tagged_origin": 14,
+            "vertex_name": 15
+          }
+        }
+      },
+      "trials": 342,
+      "reports": {
+        "A": {
+          "native": {
+            "receipts": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                0,
+                3
+              ],
+              [
+                4,
+                0,
+                4
+              ],
+              [
+                6,
+                0,
+                5
+              ],
+              [
+                8,
+                0,
+                6
+              ],
+              [
+                10,
+                0,
+                7
+              ],
+              [
+                12,
+                0,
+                8
+              ],
+              [
+                14,
+                2,
+                9
+              ],
+              [
+                16,
+                1,
+                12
+              ],
+              [
+                20,
+                2,
+                14
+              ],
+              [
+                31,
+                0,
+                22
+              ],
+              [
+                43,
+                1,
+                23
+              ]
+            ],
+            "decision": {
+              "t": 43,
+              "q": 2
+            },
+            "initial_word": "212111111122121222222211",
+            "delay_started": null,
+            "possible_after_eleven": [
+              1,
+              2,
+              4
+            ],
+            "named_events": [
+              {
+                "t": 14,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  9,
+                  2
+                ],
+                "incoming": [
+                  9,
+                  2
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "7f3d4a29ad4e70aa1574d558ea0bf300abdf1a7f667fe192b24e5664a187f860",
+                  "9a1404ad6d7c33f2a53dd275d839de0044aec40c19e7d18c42ec60b2def7f1fe"
+                ],
+                "holder_name": "1fc956f74857cfbd83f19ccf4ccdbc05b0a1f178ebb3a7a5d5e0c714785e89af"
+              },
+              {
+                "t": 15,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "b8970c25269ebc030b9df768051231c2c616d6c039bb14a227f90f29e60b6dac",
+                  "8f5dcf0566640dcd6732944cb14b061877c58a02c3045065937db8a5f8081985"
+                ],
+                "holder_name": "4e4bd0ecac6eaff451b0d3840d4c16021ed4416c98f4b386345b69d48dfd26d9"
+              },
+              {
+                "t": 16,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  12,
+                  1
+                ],
+                "incoming": [
+                  12,
+                  1
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "24d8d48bf9cac4be7c26a5da5d20d08f7a9d099d9f792b72395235f179dfb30a",
+                  "4e4bd0ecac6eaff451b0d3840d4c16021ed4416c98f4b386345b69d48dfd26d9"
+                ],
+                "holder_name": "b8970c25269ebc030b9df768051231c2c616d6c039bb14a227f90f29e60b6dac"
+              },
+              {
+                "t": 42,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "ca20530b9c3892a583cae3e2445663ba637f66a08e286f4354f00f112488e4bc",
+                  "8acc4a652fa27feda70ea81aa589256c77a86d27559849082e40ee95eb1daece"
+                ],
+                "holder_name": "fe2b0d6f6521fcc8a3b1ddd865cfa95e27d6a51d8f0d8654fb4349915efcb1e2"
+              },
+              {
+                "t": 43,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  23,
+                  1
+                ],
+                "incoming": [
+                  23,
+                  1
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "0f20465b858dcee0471c870928d3b73e6fa8c2316df7a2d4daf004b0842f0cae",
+                  "fe2b0d6f6521fcc8a3b1ddd865cfa95e27d6a51d8f0d8654fb4349915efcb1e2"
+                ],
+                "holder_name": "ca20530b9c3892a583cae3e2445663ba637f66a08e286f4354f00f112488e4bc"
+              }
+            ],
+            "local_bit_history": "110101010101010100010000000000100000000000100000000000100000000000010000000000000100000000000001000000000000010000000000"
+          },
+          "tick14": {
+            "receipts": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                0,
+                3
+              ],
+              [
+                4,
+                0,
+                4
+              ],
+              [
+                6,
+                0,
+                5
+              ],
+              [
+                8,
+                0,
+                6
+              ],
+              [
+                10,
+                0,
+                7
+              ],
+              [
+                12,
+                0,
+                8
+              ],
+              [
+                15,
+                2,
+                9
+              ],
+              [
+                16,
+                1,
+                12
+              ],
+              [
+                20,
+                2,
+                14
+              ],
+              [
+                31,
+                0,
+                22
+              ],
+              [
+                43,
+                1,
+                23
+              ]
+            ],
+            "decision": {
+              "t": 43,
+              "q": 2
+            },
+            "initial_word": "212111111122121222222211",
+            "delay_started": 14,
+            "possible_after_eleven": [
+              1,
+              2,
+              4
+            ],
+            "named_events": [
+              {
+                "t": 14,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": [
+                  9,
+                  2
+                ],
+                "buffer": [
+                  9,
+                  2
+                ],
+                "gated": true,
+                "edge": [
+                  "7f3d4a29ad4e70aa1574d558ea0bf300abdf1a7f667fe192b24e5664a187f860",
+                  "9a1404ad6d7c33f2a53dd275d839de0044aec40c19e7d18c42ec60b2def7f1fe"
+                ],
+                "holder_name": "1fc956f74857cfbd83f19ccf4ccdbc05b0a1f178ebb3a7a5d5e0c714785e89af"
+              },
+              {
+                "t": 15,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  9,
+                  2
+                ],
+                "incoming": null,
+                "buffer": null,
+                "gated": true,
+                "edge": [
+                  "b8970c25269ebc030b9df768051231c2c616d6c039bb14a227f90f29e60b6dac",
+                  "1fc956f74857cfbd83f19ccf4ccdbc05b0a1f178ebb3a7a5d5e0c714785e89af"
+                ],
+                "holder_name": "7f3d4a29ad4e70aa1574d558ea0bf300abdf1a7f667fe192b24e5664a187f860"
+              },
+              {
+                "t": 16,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  12,
+                  1
+                ],
+                "incoming": [
+                  12,
+                  1
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "24d8d48bf9cac4be7c26a5da5d20d08f7a9d099d9f792b72395235f179dfb30a",
+                  "527f0a5da2f2c16ebdb5f6bf04e088935f8dfabaea74921e277281346d3db939"
+                ],
+                "holder_name": "d58fa5a2631aeef4570d4e0ac973598b13b4052eab3d8127e74767da140b9672"
+              },
+              {
+                "t": 42,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "ca20530b9c3892a583cae3e2445663ba637f66a08e286f4354f00f112488e4bc",
+                  "8acc4a652fa27feda70ea81aa589256c77a86d27559849082e40ee95eb1daece"
+                ],
+                "holder_name": "fe2b0d6f6521fcc8a3b1ddd865cfa95e27d6a51d8f0d8654fb4349915efcb1e2"
+              },
+              {
+                "t": 43,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  23,
+                  1
+                ],
+                "incoming": [
+                  23,
+                  1
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "0f20465b858dcee0471c870928d3b73e6fa8c2316df7a2d4daf004b0842f0cae",
+                  "fe2b0d6f6521fcc8a3b1ddd865cfa95e27d6a51d8f0d8654fb4349915efcb1e2"
+                ],
+                "holder_name": "ca20530b9c3892a583cae3e2445663ba637f66a08e286f4354f00f112488e4bc"
+              }
+            ],
+            "local_bit_history": "110101010101001100010000000000100000000000100000000000100000000000010000000000000100000000000001000000000000010000000000"
+          },
+          "last": {
+            "receipts": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                0,
+                3
+              ],
+              [
+                4,
+                0,
+                4
+              ],
+              [
+                6,
+                0,
+                5
+              ],
+              [
+                8,
+                0,
+                6
+              ],
+              [
+                10,
+                0,
+                7
+              ],
+              [
+                12,
+                0,
+                8
+              ],
+              [
+                14,
+                2,
+                9
+              ],
+              [
+                16,
+                1,
+                12
+              ],
+              [
+                20,
+                2,
+                14
+              ],
+              [
+                31,
+                0,
+                22
+              ],
+              [
+                44,
+                1,
+                23
+              ]
+            ],
+            "decision": {
+              "t": 44,
+              "q": 2
+            },
+            "initial_word": "212111111122121222222211",
+            "delay_started": 43,
+            "possible_after_eleven": [
+              1,
+              2,
+              4
+            ],
+            "named_events": [
+              {
+                "t": 14,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  9,
+                  2
+                ],
+                "incoming": [
+                  9,
+                  2
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "7f3d4a29ad4e70aa1574d558ea0bf300abdf1a7f667fe192b24e5664a187f860",
+                  "9a1404ad6d7c33f2a53dd275d839de0044aec40c19e7d18c42ec60b2def7f1fe"
+                ],
+                "holder_name": "1fc956f74857cfbd83f19ccf4ccdbc05b0a1f178ebb3a7a5d5e0c714785e89af"
+              },
+              {
+                "t": 15,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "b8970c25269ebc030b9df768051231c2c616d6c039bb14a227f90f29e60b6dac",
+                  "8f5dcf0566640dcd6732944cb14b061877c58a02c3045065937db8a5f8081985"
+                ],
+                "holder_name": "4e4bd0ecac6eaff451b0d3840d4c16021ed4416c98f4b386345b69d48dfd26d9"
+              },
+              {
+                "t": 16,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  12,
+                  1
+                ],
+                "incoming": [
+                  12,
+                  1
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "24d8d48bf9cac4be7c26a5da5d20d08f7a9d099d9f792b72395235f179dfb30a",
+                  "4e4bd0ecac6eaff451b0d3840d4c16021ed4416c98f4b386345b69d48dfd26d9"
+                ],
+                "holder_name": "b8970c25269ebc030b9df768051231c2c616d6c039bb14a227f90f29e60b6dac"
+              },
+              {
+                "t": 43,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": [
+                  23,
+                  1
+                ],
+                "buffer": [
+                  23,
+                  1
+                ],
+                "gated": true,
+                "edge": [
+                  "0f20465b858dcee0471c870928d3b73e6fa8c2316df7a2d4daf004b0842f0cae",
+                  "fe2b0d6f6521fcc8a3b1ddd865cfa95e27d6a51d8f0d8654fb4349915efcb1e2"
+                ],
+                "holder_name": "ca20530b9c3892a583cae3e2445663ba637f66a08e286f4354f00f112488e4bc"
+              },
+              {
+                "t": 44,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  23,
+                  1
+                ],
+                "incoming": null,
+                "buffer": null,
+                "gated": true,
+                "edge": [
+                  "f7ba4fdb50b6ff82b74f84f9fe48ae65751e12eb894665b27011e59edf42c5bd",
+                  "ca20530b9c3892a583cae3e2445663ba637f66a08e286f4354f00f112488e4bc"
+                ],
+                "holder_name": "0f20465b858dcee0471c870928d3b73e6fa8c2316df7a2d4daf004b0842f0cae"
+              }
+            ],
+            "local_bit_history": "110101010101010100010000000000100000000000010000000000100000000000010000000000000100000000000001000000000000010000000000"
+          }
+        },
+        "A'": {
+          "native": {
+            "receipts": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                0,
+                3
+              ],
+              [
+                4,
+                0,
+                4
+              ],
+              [
+                6,
+                0,
+                5
+              ],
+              [
+                8,
+                0,
+                6
+              ],
+              [
+                10,
+                0,
+                7
+              ],
+              [
+                12,
+                0,
+                8
+              ],
+              [
+                14,
+                1,
+                9
+              ],
+              [
+                16,
+                2,
+                11
+              ],
+              [
+                20,
+                2,
+                14
+              ],
+              [
+                31,
+                0,
+                22
+              ],
+              [
+                43,
+                1,
+                23
+              ]
+            ],
+            "decision": {
+              "t": 43,
+              "q": 1
+            },
+            "initial_word": "212111111121221222222211",
+            "delay_started": null,
+            "possible_after_eleven": [
+              0,
+              1,
+              3
+            ],
+            "named_events": [
+              {
+                "t": 14,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  9,
+                  1
+                ],
+                "incoming": [
+                  9,
+                  1
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "7f3d4a29ad4e70aa1574d558ea0bf300abdf1a7f667fe192b24e5664a187f860",
+                  "9a1404ad6d7c33f2a53dd275d839de0044aec40c19e7d18c42ec60b2def7f1fe"
+                ],
+                "holder_name": "1fc956f74857cfbd83f19ccf4ccdbc05b0a1f178ebb3a7a5d5e0c714785e89af"
+              },
+              {
+                "t": 15,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "b8970c25269ebc030b9df768051231c2c616d6c039bb14a227f90f29e60b6dac",
+                  "8f5dcf0566640dcd6732944cb14b061877c58a02c3045065937db8a5f8081985"
+                ],
+                "holder_name": "4e4bd0ecac6eaff451b0d3840d4c16021ed4416c98f4b386345b69d48dfd26d9"
+              },
+              {
+                "t": 16,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  11,
+                  2
+                ],
+                "incoming": [
+                  11,
+                  2
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "24d8d48bf9cac4be7c26a5da5d20d08f7a9d099d9f792b72395235f179dfb30a",
+                  "4e4bd0ecac6eaff451b0d3840d4c16021ed4416c98f4b386345b69d48dfd26d9"
+                ],
+                "holder_name": "b8970c25269ebc030b9df768051231c2c616d6c039bb14a227f90f29e60b6dac"
+              },
+              {
+                "t": 42,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "cca3be03ed061a84702d4233d815afbea924b88215f17ed72b84e0cfd6f623cf",
+                  "3ee331187233e30b108f1ba8db70456e9e10aaa1c31a33353173071bd7f76cf4"
+                ],
+                "holder_name": "5abc24ba96e22525d351e65292e019aee02b3a94be1b47812875b8ad013866d8"
+              },
+              {
+                "t": 43,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  23,
+                  1
+                ],
+                "incoming": [
+                  23,
+                  1
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "e648243944c33365e84ad04ba69c02fecd76f97c1e5d817a3cfefb20b8e8f4ca",
+                  "5abc24ba96e22525d351e65292e019aee02b3a94be1b47812875b8ad013866d8"
+                ],
+                "holder_name": "cca3be03ed061a84702d4233d815afbea924b88215f17ed72b84e0cfd6f623cf"
+              }
+            ],
+            "local_bit_history": "110101010101010100010000000000100000000000100000000000100000000000010000000000000100000000000001000000000000010000000000"
+          },
+          "tick14": {
+            "receipts": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                0,
+                3
+              ],
+              [
+                4,
+                0,
+                4
+              ],
+              [
+                6,
+                0,
+                5
+              ],
+              [
+                8,
+                0,
+                6
+              ],
+              [
+                10,
+                0,
+                7
+              ],
+              [
+                12,
+                0,
+                8
+              ],
+              [
+                15,
+                1,
+                9
+              ],
+              [
+                16,
+                2,
+                11
+              ],
+              [
+                20,
+                2,
+                14
+              ],
+              [
+                31,
+                0,
+                22
+              ],
+              [
+                43,
+                1,
+                23
+              ]
+            ],
+            "decision": {
+              "t": 43,
+              "q": 1
+            },
+            "initial_word": "212111111121221222222211",
+            "delay_started": 14,
+            "possible_after_eleven": [
+              0,
+              1,
+              3
+            ],
+            "named_events": [
+              {
+                "t": 14,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": [
+                  9,
+                  1
+                ],
+                "buffer": [
+                  9,
+                  1
+                ],
+                "gated": true,
+                "edge": [
+                  "7f3d4a29ad4e70aa1574d558ea0bf300abdf1a7f667fe192b24e5664a187f860",
+                  "9a1404ad6d7c33f2a53dd275d839de0044aec40c19e7d18c42ec60b2def7f1fe"
+                ],
+                "holder_name": "1fc956f74857cfbd83f19ccf4ccdbc05b0a1f178ebb3a7a5d5e0c714785e89af"
+              },
+              {
+                "t": 15,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  9,
+                  1
+                ],
+                "incoming": null,
+                "buffer": null,
+                "gated": true,
+                "edge": [
+                  "b8970c25269ebc030b9df768051231c2c616d6c039bb14a227f90f29e60b6dac",
+                  "1fc956f74857cfbd83f19ccf4ccdbc05b0a1f178ebb3a7a5d5e0c714785e89af"
+                ],
+                "holder_name": "7f3d4a29ad4e70aa1574d558ea0bf300abdf1a7f667fe192b24e5664a187f860"
+              },
+              {
+                "t": 16,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  11,
+                  2
+                ],
+                "incoming": [
+                  11,
+                  2
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "24d8d48bf9cac4be7c26a5da5d20d08f7a9d099d9f792b72395235f179dfb30a",
+                  "527f0a5da2f2c16ebdb5f6bf04e088935f8dfabaea74921e277281346d3db939"
+                ],
+                "holder_name": "d58fa5a2631aeef4570d4e0ac973598b13b4052eab3d8127e74767da140b9672"
+              },
+              {
+                "t": 42,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "cca3be03ed061a84702d4233d815afbea924b88215f17ed72b84e0cfd6f623cf",
+                  "3ee331187233e30b108f1ba8db70456e9e10aaa1c31a33353173071bd7f76cf4"
+                ],
+                "holder_name": "5abc24ba96e22525d351e65292e019aee02b3a94be1b47812875b8ad013866d8"
+              },
+              {
+                "t": 43,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  23,
+                  1
+                ],
+                "incoming": [
+                  23,
+                  1
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "e648243944c33365e84ad04ba69c02fecd76f97c1e5d817a3cfefb20b8e8f4ca",
+                  "5abc24ba96e22525d351e65292e019aee02b3a94be1b47812875b8ad013866d8"
+                ],
+                "holder_name": "cca3be03ed061a84702d4233d815afbea924b88215f17ed72b84e0cfd6f623cf"
+              }
+            ],
+            "local_bit_history": "110101010101001100010000000000100000000000100000000000100000000000010000000000000100000000000001000000000000010000000000"
+          },
+          "last": {
+            "receipts": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                0,
+                3
+              ],
+              [
+                4,
+                0,
+                4
+              ],
+              [
+                6,
+                0,
+                5
+              ],
+              [
+                8,
+                0,
+                6
+              ],
+              [
+                10,
+                0,
+                7
+              ],
+              [
+                12,
+                0,
+                8
+              ],
+              [
+                14,
+                1,
+                9
+              ],
+              [
+                16,
+                2,
+                11
+              ],
+              [
+                20,
+                2,
+                14
+              ],
+              [
+                31,
+                0,
+                22
+              ],
+              [
+                44,
+                1,
+                23
+              ]
+            ],
+            "decision": {
+              "t": 44,
+              "q": 1
+            },
+            "initial_word": "212111111121221222222211",
+            "delay_started": 43,
+            "possible_after_eleven": [
+              0,
+              1,
+              3
+            ],
+            "named_events": [
+              {
+                "t": 14,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  9,
+                  1
+                ],
+                "incoming": [
+                  9,
+                  1
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "7f3d4a29ad4e70aa1574d558ea0bf300abdf1a7f667fe192b24e5664a187f860",
+                  "9a1404ad6d7c33f2a53dd275d839de0044aec40c19e7d18c42ec60b2def7f1fe"
+                ],
+                "holder_name": "1fc956f74857cfbd83f19ccf4ccdbc05b0a1f178ebb3a7a5d5e0c714785e89af"
+              },
+              {
+                "t": 15,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "b8970c25269ebc030b9df768051231c2c616d6c039bb14a227f90f29e60b6dac",
+                  "8f5dcf0566640dcd6732944cb14b061877c58a02c3045065937db8a5f8081985"
+                ],
+                "holder_name": "4e4bd0ecac6eaff451b0d3840d4c16021ed4416c98f4b386345b69d48dfd26d9"
+              },
+              {
+                "t": 16,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  11,
+                  2
+                ],
+                "incoming": [
+                  11,
+                  2
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "24d8d48bf9cac4be7c26a5da5d20d08f7a9d099d9f792b72395235f179dfb30a",
+                  "4e4bd0ecac6eaff451b0d3840d4c16021ed4416c98f4b386345b69d48dfd26d9"
+                ],
+                "holder_name": "b8970c25269ebc030b9df768051231c2c616d6c039bb14a227f90f29e60b6dac"
+              },
+              {
+                "t": 43,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": [
+                  23,
+                  1
+                ],
+                "buffer": [
+                  23,
+                  1
+                ],
+                "gated": true,
+                "edge": [
+                  "e648243944c33365e84ad04ba69c02fecd76f97c1e5d817a3cfefb20b8e8f4ca",
+                  "5abc24ba96e22525d351e65292e019aee02b3a94be1b47812875b8ad013866d8"
+                ],
+                "holder_name": "cca3be03ed061a84702d4233d815afbea924b88215f17ed72b84e0cfd6f623cf"
+              },
+              {
+                "t": 44,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  23,
+                  1
+                ],
+                "incoming": null,
+                "buffer": null,
+                "gated": true,
+                "edge": [
+                  "4f6422cd0e1728b4805f8fde2993adc86e902c0f455e218b1d1c7c4c50a467ad",
+                  "cca3be03ed061a84702d4233d815afbea924b88215f17ed72b84e0cfd6f623cf"
+                ],
+                "holder_name": "e648243944c33365e84ad04ba69c02fecd76f97c1e5d817a3cfefb20b8e8f4ca"
+              }
+            ],
+            "local_bit_history": "110101010101010100010000000000100000000000010000000000100000000000010000000000000100000000000001000000000000010000000000"
+          }
+        },
+        "B": {
+          "native": {
+            "receipts": [
+              [
+                1,
+                2,
+                1
+              ],
+              [
+                6,
+                2,
+                7
+              ],
+              [
+                15,
+                1,
+                12
+              ],
+              [
+                25,
+                0,
+                14
+              ],
+              [
+                36,
+                0,
+                15
+              ],
+              [
+                47,
+                0,
+                16
+              ],
+              [
+                58,
+                0,
+                17
+              ],
+              [
+                69,
+                1,
+                18
+              ],
+              [
+                80,
+                0,
+                20
+              ],
+              [
+                92,
+                0,
+                21
+              ],
+              [
+                104,
+                0,
+                22
+              ],
+              [
+                116,
+                1,
+                23
+              ]
+            ],
+            "decision": {
+              "t": 116,
+              "q": 0
+            },
+            "initial_word": "212222212222121111121111",
+            "delay_started": null,
+            "possible_after_eleven": [
+              0,
+              1
+            ],
+            "named_events": [
+              {
+                "t": 14,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "0cdcc242efb483f6ac057779d91b02dc04909457b0ef9f4bed7b8f3946762158",
+                  "e8ee76dad422c7218f00f1c4fbaf75e3bd43e110594943865c42449f8496cf7b"
+                ],
+                "holder_name": "29144deffcc829be9ebb6530eb2252bb150d1d3faa9cf31a75781066ad30d8af"
+              },
+              {
+                "t": 15,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  12,
+                  1
+                ],
+                "incoming": [
+                  12,
+                  1
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "801d62693f91d65cf00a172b398ef7368c174f21ce624621f7655e23e3e1d056",
+                  "29144deffcc829be9ebb6530eb2252bb150d1d3faa9cf31a75781066ad30d8af"
+                ],
+                "holder_name": "0cdcc242efb483f6ac057779d91b02dc04909457b0ef9f4bed7b8f3946762158"
+              },
+              {
+                "t": 16,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "6c12afab7a3a3264a0cbb97d9911b5f1c388f1211bb2bc1b80fdc0ded5b37ae7",
+                  "95954c2a86a28042ccd5cf5412ed1450f1432a44872f611d66086ebc46bca82b"
+                ],
+                "holder_name": "4a8d2e435223f38f6978eeb23eb26fa825c843a61915897e14f21fd864651a6d"
+              },
+              {
+                "t": 115,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "ad25bf51fb8f7e550f3a59be6512ec9e3687b2f6aeb05989450634630ada7999",
+                  "30ae1e4addb7138f75508ed343feb35d10a8e24e183f8785bfe0aeb88b2fd2ef"
+                ],
+                "holder_name": "38e428b96ad56386ab2538153fe9ce0613f1aa3f3d557ceb8b514cc48acc41ec"
+              },
+              {
+                "t": 116,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  23,
+                  1
+                ],
+                "incoming": [
+                  23,
+                  1
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "b15560e9e8c71b32447dda2e31cbd87af547a3348770d2471959c217363b3eb2",
+                  "38e428b96ad56386ab2538153fe9ce0613f1aa3f3d557ceb8b514cc48acc41ec"
+                ],
+                "holder_name": "ad25bf51fb8f7e550f3a59be6512ec9e3687b2f6aeb05989450634630ada7999"
+              }
+            ],
+            "local_bit_history": "100001000000001000000000100000000001000000000010000000000100000000001000000000010000000000010000000000010000000000010000"
+          },
+          "tick14": {
+            "receipts": [
+              [
+                1,
+                2,
+                1
+              ],
+              [
+                6,
+                2,
+                7
+              ],
+              [
+                16,
+                1,
+                12
+              ],
+              [
+                25,
+                0,
+                14
+              ],
+              [
+                36,
+                0,
+                15
+              ],
+              [
+                47,
+                0,
+                16
+              ],
+              [
+                58,
+                0,
+                17
+              ],
+              [
+                69,
+                1,
+                18
+              ],
+              [
+                80,
+                0,
+                20
+              ],
+              [
+                92,
+                0,
+                21
+              ],
+              [
+                104,
+                0,
+                22
+              ],
+              [
+                116,
+                1,
+                23
+              ]
+            ],
+            "decision": {
+              "t": 116,
+              "q": 0
+            },
+            "initial_word": "212222212222121111121111",
+            "delay_started": 14,
+            "possible_after_eleven": [
+              0,
+              1
+            ],
+            "named_events": [
+              {
+                "t": 14,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": true,
+                "edge": [
+                  "0cdcc242efb483f6ac057779d91b02dc04909457b0ef9f4bed7b8f3946762158",
+                  "e8ee76dad422c7218f00f1c4fbaf75e3bd43e110594943865c42449f8496cf7b"
+                ],
+                "holder_name": "29144deffcc829be9ebb6530eb2252bb150d1d3faa9cf31a75781066ad30d8af"
+              },
+              {
+                "t": 15,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": [
+                  12,
+                  1
+                ],
+                "buffer": [
+                  12,
+                  1
+                ],
+                "gated": true,
+                "edge": [
+                  "801d62693f91d65cf00a172b398ef7368c174f21ce624621f7655e23e3e1d056",
+                  "29144deffcc829be9ebb6530eb2252bb150d1d3faa9cf31a75781066ad30d8af"
+                ],
+                "holder_name": "0cdcc242efb483f6ac057779d91b02dc04909457b0ef9f4bed7b8f3946762158"
+              },
+              {
+                "t": 16,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  12,
+                  1
+                ],
+                "incoming": null,
+                "buffer": null,
+                "gated": true,
+                "edge": [
+                  "6c12afab7a3a3264a0cbb97d9911b5f1c388f1211bb2bc1b80fdc0ded5b37ae7",
+                  "0cdcc242efb483f6ac057779d91b02dc04909457b0ef9f4bed7b8f3946762158"
+                ],
+                "holder_name": "801d62693f91d65cf00a172b398ef7368c174f21ce624621f7655e23e3e1d056"
+              },
+              {
+                "t": 115,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "ad25bf51fb8f7e550f3a59be6512ec9e3687b2f6aeb05989450634630ada7999",
+                  "30ae1e4addb7138f75508ed343feb35d10a8e24e183f8785bfe0aeb88b2fd2ef"
+                ],
+                "holder_name": "38e428b96ad56386ab2538153fe9ce0613f1aa3f3d557ceb8b514cc48acc41ec"
+              },
+              {
+                "t": 116,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  23,
+                  1
+                ],
+                "incoming": [
+                  23,
+                  1
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "b15560e9e8c71b32447dda2e31cbd87af547a3348770d2471959c217363b3eb2",
+                  "38e428b96ad56386ab2538153fe9ce0613f1aa3f3d557ceb8b514cc48acc41ec"
+                ],
+                "holder_name": "ad25bf51fb8f7e550f3a59be6512ec9e3687b2f6aeb05989450634630ada7999"
+              }
+            ],
+            "local_bit_history": "100001000000000100000000100000000001000000000010000000000100000000001000000000010000000000010000000000010000000000010000"
+          },
+          "last": {
+            "receipts": [
+              [
+                1,
+                2,
+                1
+              ],
+              [
+                6,
+                2,
+                7
+              ],
+              [
+                15,
+                1,
+                12
+              ],
+              [
+                25,
+                0,
+                14
+              ],
+              [
+                36,
+                0,
+                15
+              ],
+              [
+                47,
+                0,
+                16
+              ],
+              [
+                58,
+                0,
+                17
+              ],
+              [
+                69,
+                1,
+                18
+              ],
+              [
+                80,
+                0,
+                20
+              ],
+              [
+                92,
+                0,
+                21
+              ],
+              [
+                104,
+                0,
+                22
+              ],
+              [
+                117,
+                1,
+                23
+              ]
+            ],
+            "decision": {
+              "t": 117,
+              "q": 0
+            },
+            "initial_word": "212222212222121111121111",
+            "delay_started": 116,
+            "possible_after_eleven": [
+              0,
+              1
+            ],
+            "named_events": [
+              {
+                "t": 14,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "0cdcc242efb483f6ac057779d91b02dc04909457b0ef9f4bed7b8f3946762158",
+                  "e8ee76dad422c7218f00f1c4fbaf75e3bd43e110594943865c42449f8496cf7b"
+                ],
+                "holder_name": "29144deffcc829be9ebb6530eb2252bb150d1d3faa9cf31a75781066ad30d8af"
+              },
+              {
+                "t": 15,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  12,
+                  1
+                ],
+                "incoming": [
+                  12,
+                  1
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "801d62693f91d65cf00a172b398ef7368c174f21ce624621f7655e23e3e1d056",
+                  "29144deffcc829be9ebb6530eb2252bb150d1d3faa9cf31a75781066ad30d8af"
+                ],
+                "holder_name": "0cdcc242efb483f6ac057779d91b02dc04909457b0ef9f4bed7b8f3946762158"
+              },
+              {
+                "t": 16,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "6c12afab7a3a3264a0cbb97d9911b5f1c388f1211bb2bc1b80fdc0ded5b37ae7",
+                  "95954c2a86a28042ccd5cf5412ed1450f1432a44872f611d66086ebc46bca82b"
+                ],
+                "holder_name": "4a8d2e435223f38f6978eeb23eb26fa825c843a61915897e14f21fd864651a6d"
+              },
+              {
+                "t": 116,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": [
+                  23,
+                  1
+                ],
+                "buffer": [
+                  23,
+                  1
+                ],
+                "gated": true,
+                "edge": [
+                  "b15560e9e8c71b32447dda2e31cbd87af547a3348770d2471959c217363b3eb2",
+                  "38e428b96ad56386ab2538153fe9ce0613f1aa3f3d557ceb8b514cc48acc41ec"
+                ],
+                "holder_name": "ad25bf51fb8f7e550f3a59be6512ec9e3687b2f6aeb05989450634630ada7999"
+              },
+              {
+                "t": 117,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  23,
+                  1
+                ],
+                "incoming": null,
+                "buffer": null,
+                "gated": true,
+                "edge": [
+                  "988000c1457d88de4ff19ee90487c360d45e563769fdf7dabcf45fc07ab0f6fb",
+                  "ad25bf51fb8f7e550f3a59be6512ec9e3687b2f6aeb05989450634630ada7999"
+                ],
+                "holder_name": "b15560e9e8c71b32447dda2e31cbd87af547a3348770d2471959c217363b3eb2"
+              }
+            ],
+            "local_bit_history": "100001000000001000000000100000000001000000000010000000000100000000001000000000010000000000010000000000010000000000001000"
+          }
+        },
+        "B'": {
+          "native": {
+            "receipts": [
+              [
+                1,
+                2,
+                1
+              ],
+              [
+                6,
+                2,
+                7
+              ],
+              [
+                14,
+                2,
+                11
+              ],
+              [
+                24,
+                0,
+                14
+              ],
+              [
+                35,
+                0,
+                15
+              ],
+              [
+                46,
+                0,
+                16
+              ],
+              [
+                57,
+                0,
+                17
+              ],
+              [
+                68,
+                1,
+                18
+              ],
+              [
+                79,
+                0,
+                20
+              ],
+              [
+                91,
+                0,
+                21
+              ],
+              [
+                103,
+                0,
+                22
+              ],
+              [
+                115,
+                1,
+                23
+              ]
+            ],
+            "decision": {
+              "t": 115,
+              "q": 1
+            },
+            "initial_word": "212222212221221111121111",
+            "delay_started": null,
+            "possible_after_eleven": [
+              1,
+              2
+            ],
+            "named_events": [
+              {
+                "t": 14,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  11,
+                  2
+                ],
+                "incoming": [
+                  11,
+                  2
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "75a007e4813c39ff7a3bf94352963df6b48b446021106c8846205a8f55cec00e",
+                  "e8ee76dad422c7218f00f1c4fbaf75e3bd43e110594943865c42449f8496cf7b"
+                ],
+                "holder_name": "29144deffcc829be9ebb6530eb2252bb150d1d3faa9cf31a75781066ad30d8af"
+              },
+              {
+                "t": 15,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "95954c2a86a28042ccd5cf5412ed1450f1432a44872f611d66086ebc46bca82b",
+                  "ba1899f419ee88ce3456d4e4820936d5390be0249f68fa33f4a5feb1a9202c8d"
+                ],
+                "holder_name": "71e651d0813c0bb8b8f03ff0521c9b4038663b474e82833f1fd9efb82d5c6b8e"
+              },
+              {
+                "t": 16,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "4a8d2e435223f38f6978eeb23eb26fa825c843a61915897e14f21fd864651a6d",
+                  "71e651d0813c0bb8b8f03ff0521c9b4038663b474e82833f1fd9efb82d5c6b8e"
+                ],
+                "holder_name": "95954c2a86a28042ccd5cf5412ed1450f1432a44872f611d66086ebc46bca82b"
+              },
+              {
+                "t": 114,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "031ec95d35dd300a3bf2e9c56a170cace878e5e83175037ce1531de7c90d649e",
+                  "0525f1c16f2e7ca8ce610658c6e6bdad6768417ef1b7564ac0dc9bf13b67ddb9"
+                ],
+                "holder_name": "811c07a676dfb45690b1485db35e05ede046153eea4802a4f8a5f71a36b77940"
+              },
+              {
+                "t": 115,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  23,
+                  1
+                ],
+                "incoming": [
+                  23,
+                  1
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "69bff31046239aa774323abe7171186f1049014e274f4264d9103becfc9380b3",
+                  "811c07a676dfb45690b1485db35e05ede046153eea4802a4f8a5f71a36b77940"
+                ],
+                "holder_name": "031ec95d35dd300a3bf2e9c56a170cace878e5e83175037ce1531de7c90d649e"
+              }
+            ],
+            "local_bit_history": "100001000000010000000001000000000010000000000100000000001000000000010000000000100000000000100000000000100000000000100000"
+          },
+          "tick14": {
+            "receipts": [
+              [
+                1,
+                2,
+                1
+              ],
+              [
+                6,
+                2,
+                7
+              ],
+              [
+                15,
+                2,
+                11
+              ],
+              [
+                24,
+                0,
+                14
+              ],
+              [
+                35,
+                0,
+                15
+              ],
+              [
+                46,
+                0,
+                16
+              ],
+              [
+                57,
+                0,
+                17
+              ],
+              [
+                68,
+                1,
+                18
+              ],
+              [
+                79,
+                0,
+                20
+              ],
+              [
+                91,
+                0,
+                21
+              ],
+              [
+                103,
+                0,
+                22
+              ],
+              [
+                115,
+                1,
+                23
+              ]
+            ],
+            "decision": {
+              "t": 115,
+              "q": 1
+            },
+            "initial_word": "212222212221221111121111",
+            "delay_started": 14,
+            "possible_after_eleven": [
+              1,
+              2
+            ],
+            "named_events": [
+              {
+                "t": 14,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": [
+                  11,
+                  2
+                ],
+                "buffer": [
+                  11,
+                  2
+                ],
+                "gated": true,
+                "edge": [
+                  "75a007e4813c39ff7a3bf94352963df6b48b446021106c8846205a8f55cec00e",
+                  "e8ee76dad422c7218f00f1c4fbaf75e3bd43e110594943865c42449f8496cf7b"
+                ],
+                "holder_name": "29144deffcc829be9ebb6530eb2252bb150d1d3faa9cf31a75781066ad30d8af"
+              },
+              {
+                "t": 15,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  11,
+                  2
+                ],
+                "incoming": null,
+                "buffer": null,
+                "gated": true,
+                "edge": [
+                  "95954c2a86a28042ccd5cf5412ed1450f1432a44872f611d66086ebc46bca82b",
+                  "29144deffcc829be9ebb6530eb2252bb150d1d3faa9cf31a75781066ad30d8af"
+                ],
+                "holder_name": "75a007e4813c39ff7a3bf94352963df6b48b446021106c8846205a8f55cec00e"
+              },
+              {
+                "t": 16,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "4a8d2e435223f38f6978eeb23eb26fa825c843a61915897e14f21fd864651a6d",
+                  "97418728c774146a8a39972ba33eb3549a96c2f716d924683c1022afa4c7e1be"
+                ],
+                "holder_name": "d4afc20ecde96dc44991981f78fb94fb84b436bf82b8ea9b5632742f0fe4fd8d"
+              },
+              {
+                "t": 114,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "031ec95d35dd300a3bf2e9c56a170cace878e5e83175037ce1531de7c90d649e",
+                  "0525f1c16f2e7ca8ce610658c6e6bdad6768417ef1b7564ac0dc9bf13b67ddb9"
+                ],
+                "holder_name": "811c07a676dfb45690b1485db35e05ede046153eea4802a4f8a5f71a36b77940"
+              },
+              {
+                "t": 115,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  23,
+                  1
+                ],
+                "incoming": [
+                  23,
+                  1
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "69bff31046239aa774323abe7171186f1049014e274f4264d9103becfc9380b3",
+                  "811c07a676dfb45690b1485db35e05ede046153eea4802a4f8a5f71a36b77940"
+                ],
+                "holder_name": "031ec95d35dd300a3bf2e9c56a170cace878e5e83175037ce1531de7c90d649e"
+              }
+            ],
+            "local_bit_history": "100001000000001000000001000000000010000000000100000000001000000000010000000000100000000000100000000000100000000000100000"
+          },
+          "last": {
+            "receipts": [
+              [
+                1,
+                2,
+                1
+              ],
+              [
+                6,
+                2,
+                7
+              ],
+              [
+                14,
+                2,
+                11
+              ],
+              [
+                24,
+                0,
+                14
+              ],
+              [
+                35,
+                0,
+                15
+              ],
+              [
+                46,
+                0,
+                16
+              ],
+              [
+                57,
+                0,
+                17
+              ],
+              [
+                68,
+                1,
+                18
+              ],
+              [
+                79,
+                0,
+                20
+              ],
+              [
+                91,
+                0,
+                21
+              ],
+              [
+                103,
+                0,
+                22
+              ],
+              [
+                116,
+                1,
+                23
+              ]
+            ],
+            "decision": {
+              "t": 116,
+              "q": 1
+            },
+            "initial_word": "212222212221221111121111",
+            "delay_started": 115,
+            "possible_after_eleven": [
+              1,
+              2
+            ],
+            "named_events": [
+              {
+                "t": 14,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  11,
+                  2
+                ],
+                "incoming": [
+                  11,
+                  2
+                ],
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "75a007e4813c39ff7a3bf94352963df6b48b446021106c8846205a8f55cec00e",
+                  "e8ee76dad422c7218f00f1c4fbaf75e3bd43e110594943865c42449f8496cf7b"
+                ],
+                "holder_name": "29144deffcc829be9ebb6530eb2252bb150d1d3faa9cf31a75781066ad30d8af"
+              },
+              {
+                "t": 15,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "95954c2a86a28042ccd5cf5412ed1450f1432a44872f611d66086ebc46bca82b",
+                  "ba1899f419ee88ce3456d4e4820936d5390be0249f68fa33f4a5feb1a9202c8d"
+                ],
+                "holder_name": "71e651d0813c0bb8b8f03ff0521c9b4038663b474e82833f1fd9efb82d5c6b8e"
+              },
+              {
+                "t": 16,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": null,
+                "buffer": null,
+                "gated": false,
+                "edge": [
+                  "4a8d2e435223f38f6978eeb23eb26fa825c843a61915897e14f21fd864651a6d",
+                  "71e651d0813c0bb8b8f03ff0521c9b4038663b474e82833f1fd9efb82d5c6b8e"
+                ],
+                "holder_name": "95954c2a86a28042ccd5cf5412ed1450f1432a44872f611d66086ebc46bca82b"
+              },
+              {
+                "t": 115,
+                "after_I": 2,
+                "after_Q": 2,
+                "arrival": null,
+                "incoming": [
+                  23,
+                  1
+                ],
+                "buffer": [
+                  23,
+                  1
+                ],
+                "gated": true,
+                "edge": [
+                  "69bff31046239aa774323abe7171186f1049014e274f4264d9103becfc9380b3",
+                  "811c07a676dfb45690b1485db35e05ede046153eea4802a4f8a5f71a36b77940"
+                ],
+                "holder_name": "031ec95d35dd300a3bf2e9c56a170cace878e5e83175037ce1531de7c90d649e"
+              },
+              {
+                "t": 116,
+                "after_I": 2,
+                "after_Q": 3,
+                "arrival": [
+                  23,
+                  1
+                ],
+                "incoming": null,
+                "buffer": null,
+                "gated": true,
+                "edge": [
+                  "49b7cf5961349a95886dea31e70127f4154d71f1344b4561b3b18a95df57c013",
+                  "031ec95d35dd300a3bf2e9c56a170cace878e5e83175037ce1531de7c90d649e"
+                ],
+                "holder_name": "69bff31046239aa774323abe7171186f1049014e274f4264d9103becfc9380b3"
+              }
+            ],
+            "local_bit_history": "100001000000010000000001000000000010000000000100000000001000000000010000000000100000000000100000000000100000000000010000"
+          }
+        }
+      },
+      "dependencies": {
+        "python": "3.12.14"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "94479eff88a9d5a910c6d34c79cb063f7c1c9de357966bb1df3f45c74d007071"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Одна формула по прибывшим знакам даёт 2, 1, 0, 1 на четырёх приготовлениях. Задержка последнего пакета сдвигает регистрацию на один ход во всех четырёх случаях.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Пассивная трёхзначная метка и память добавлены. Зарегистрирована цена прошлого шага. Энергетическое разрешение первого хода и физическая калибровка h открыты."
+    ],
+    "next_test": "Закодировать знак в доступной штатной степени свободы и испытать отложенный контакт с возвратом разрешения пяти швам."
+  }
+}
