@@ -1,5 +1,71 @@
 [
   {
+    "source": "SRC-SCALE09-LAB",
+    "targets": [
+      "Q-07"
+    ],
+    "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
+    "state": "PARTIAL",
+    "duplicates": [],
+    "coverage": [
+      {
+        "lines": [
+          1,
+          2
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          3,
+          15
+        ],
+        "targets": [
+          "Q-07"
+        ]
+      },
+      {
+        "lines": [
+          16,
+          16
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          17,
+          38
+        ],
+        "targets": [
+          "Q-07"
+        ]
+      },
+      {
+        "lines": [
+          39,
+          47
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          48,
+          52
+        ],
+        "targets": [
+          "Q-07"
+        ]
+      },
+      {
+        "lines": [
+          53,
+          53
+        ],
+        "targets": []
+      }
+    ]
+  },
+  {
     "source": "SRC-SOL",
     "targets": [
       "IF-C2-C4-J",
