@@ -29,8 +29,8 @@ class Output:
     matter: Matter
 
 
-def field_step(trace, incoming, split_link, matter):
-    """Carry actual link matrices and the right-hand marked state through native I,Q."""
+def field_step(trace, incoming, split_link, matter, *, marked_daughter=None):
+    """Carry links and matter through I,Q, with an explicit owner on a marked split."""
     rows = trace.graph
     fields = {}
     mark = trace.initial_mark
@@ -48,6 +48,14 @@ def field_step(trace, incoming, split_link, matter):
         elif s in g.SPLITS:
             fields[g.left(u)] = split_link
             fields[g.right(u)] = mul(adj(split_link), incoming[u])
+            if mark == u:
+                if marked_daughter == "left":
+                    mark = g.left(u)
+                elif marked_daughter == "right":
+                    mark = g.right(u)
+                    matter = matter.moved(adj(split_link))
+                else:
+                    raise ValueError("Marked split requires a declared daughter")
         else:
             fields[u] = incoming[u]
     if mark != trace.between_mark or set(fields) != {name for name, _ in trace.between}:
