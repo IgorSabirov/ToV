@@ -123,3 +123,52 @@ class RegisterSwitch(unittest.TestCase):
         self.check_interval(diff,[float(Fraction(s)) for s in result['conditional_probability_gap_interval']])
         self.assertGreater(diff,0)
         self.assertEqual(result['comparison'],'control_min_above_reference_max')
+
+    def test_weak_contact_series(self):
+        data = packet('q05_weak_contact')
+        n, h, int_h1, edge, second, _, _, v, w = self.model_basis()
+        e = np.zeros_like(h)
+        for site in (*edge,*second):
+            e[site,site] = 1
+        small, large = np.linalg.svd(w.T @ e @ v,compute_uv=False)[::-1]
+        theta = 7*np.pi/(small+large)
+        forecast = np.sin(theta*small)**2
+        self.check_interval(small,data['sigma_min'])
+        self.check_interval(large,data['sigma_max'])
+        self.assertAlmostEqual(theta, float(data['theta'][0]),delta=1e-12)
+        self.check_interval(forecast,data['projected_switch_probability'])
+        self.assertEqual([r['epsilon'] for r in data['row_results']],['1/8','1/16','1/32','1/64'])
+        previous = None
+        for idx,row in enumerate(data['row_results']):
+            eps = float(Fraction(row['epsilon']))
+            duration = theta/eps
+            with self.subTest(epsilon=eps):
+                self.assertAlmostEqual(duration, float(row['s'][0]),delta=1e-10)
+                full = np.block([[h,eps*e],[eps*e,int_h1/2]])
+                energy, basis = np.linalg.eigh(full)
+                m = (basis[n:]*np.exp(-1j*duration*energy)) @ (basis[:n].T@v)
+                target = w.T @ m
+                outside = m-w@target
+                switch = m.conj().T@m
+                good = target.conj().T@target
+                leak = np.linalg.svd(outside,compute_uv=False)[0]**2
+                pmin = np.linalg.eigvalsh(switch)[0]
+                distance = abs(pmin-forecast)
+                values = {'p_min_switch':pmin, 'max_joint_leakage':leak, 'abs_switch_error':distance,
+                          'min_joint_target':np.linalg.eigvalsh(good)[0],
+                          'min_conditional_target':eigvalsh(good,switch)[0]}
+                # Large phases amplify eigensolver error; the producer computes rational bounds separately.
+                for key,value in values.items():
+                    lo,hi = map(float,row[key])
+                    self.assertLessEqual(hi-lo,5e-14)
+                    self.assertLessEqual(lo-1e-11,value)
+                    self.assertLessEqual(value,hi+1e-11)
+                ratio = leak/eps**2
+                self.assertAlmostEqual(ratio,float(row['leakage_over_epsilon_squared'][0]),delta=1e-8)
+                if previous is not None:
+                    observed = data['adjacent_changes'][idx-1]
+                    self.assertEqual(observed['pair'],[data['row_results'][idx-1]['epsilon'],row['epsilon']])
+                    for key,a,b in [('max_joint_leakage',previous[0],leak),
+                                    ('abs_switch_error',previous[1],distance)]:
+                        self.assertEqual(observed[key], 'decreases' if b<a else 'increases')
+                previous=(leak,distance)
