@@ -1,0 +1,519 @@
+{
+  "producer": "Q-06",
+  "recipient": "Q10",
+  "interface": "IF-Q06-Q10-FOCK",
+  "thermal": {
+    "graph": "C6",
+    "H": "dGamma(|D|)",
+    "mu": 0,
+    "full_fock_dimension": 4096,
+    "N2_dimension": 66,
+    "rows": [
+      {
+        "beta": 0,
+        "Z": 4096.0,
+        "entropy_nats": 8.317766166719343,
+        "Z_N2": 66.0
+      },
+      {
+        "beta": 0.25,
+        "Z": 763.4105290444191,
+        "entropy_nats": 8.134561282877199,
+        "Z_N2": 36.383085575150645
+      },
+      {
+        "beta": 1,
+        "Z": 34.63291946647499,
+        "entropy_nats": 6.1388672798523,
+        "Z_N2": 8.54909712230655
+      },
+      {
+        "beta": 4,
+        "Z": 4.3209790377719015,
+        "entropy_nats": 1.7837522878854133,
+        "Z_N2": 1.158062588897251
+      }
+    ]
+  },
+  "port_model": "R130 eps=(+1,-1), a1 and b1 active, channel 2 empty",
+  "named_rewrites": {
+    "vacuum": {
+      "seed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "length": 6,
+      "particles": 0
+    },
+    "a0": {
+      "seed": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "length": 6,
+      "particles": 1
+    },
+    "b0": {
+      "seed": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "length": 6,
+      "particles": 1
+    },
+    "b1": {
+      "seed": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "length": 6,
+      "particles": 1
+    },
+    "merge": {
+      "seed": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": [
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      "length": 5,
+      "particles": 2
+    },
+    "split": {
+      "seed": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "length": 7,
+      "particles": 2
+    }
+  },
+  "named_exchange": [
+    {
+      "L": 2,
+      "port": "a1",
+      "occupied_sites": [
+        0,
+        1
+      ],
+      "returns": [
+        {
+          "steps": 2,
+          "target_from_source": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "CAR_amplitude": -1,
+          "unsigned_amplitude": 1,
+          "P_plus_CAR": 0.0,
+          "P_plus_unsigned": 1
+        },
+        {
+          "steps": 4,
+          "target_from_source": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "CAR_amplitude": 1,
+          "unsigned_amplitude": 1,
+          "P_plus_CAR": 1.0,
+          "P_plus_unsigned": 1
+        }
+      ]
+    },
+    {
+      "L": 2,
+      "port": "b1",
+      "occupied_sites": [
+        0,
+        1
+      ],
+      "returns": [
+        {
+          "steps": 2,
+          "target_from_source": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "CAR_amplitude": -1,
+          "unsigned_amplitude": 1,
+          "P_plus_CAR": 0.0,
+          "P_plus_unsigned": 1
+        },
+        {
+          "steps": 4,
+          "target_from_source": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "CAR_amplitude": 1,
+          "unsigned_amplitude": 1,
+          "P_plus_CAR": 1.0,
+          "P_plus_unsigned": 1
+        }
+      ]
+    },
+    {
+      "L": 4,
+      "port": "a1",
+      "occupied_sites": [
+        0,
+        2
+      ],
+      "returns": [
+        {
+          "steps": 4,
+          "target_from_source": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "CAR_amplitude": -1,
+          "unsigned_amplitude": 1,
+          "P_plus_CAR": 0.0,
+          "P_plus_unsigned": 1
+        },
+        {
+          "steps": 8,
+          "target_from_source": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "CAR_amplitude": 1,
+          "unsigned_amplitude": 1,
+          "P_plus_CAR": 1.0,
+          "P_plus_unsigned": 1
+        }
+      ]
+    },
+    {
+      "L": 4,
+      "port": "b1",
+      "occupied_sites": [
+        0,
+        2
+      ],
+      "returns": [
+        {
+          "steps": 4,
+          "target_from_source": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "CAR_amplitude": -1,
+          "unsigned_amplitude": 1,
+          "P_plus_CAR": 0.0,
+          "P_plus_unsigned": 1
+        },
+        {
+          "steps": 8,
+          "target_from_source": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "CAR_amplitude": 1,
+          "unsigned_amplitude": 1,
+          "P_plus_CAR": 1.0,
+          "P_plus_unsigned": 1
+        }
+      ]
+    },
+    {
+      "L": 6,
+      "port": "a1",
+      "occupied_sites": [
+        0,
+        3
+      ],
+      "returns": [
+        {
+          "steps": 6,
+          "target_from_source": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "CAR_amplitude": -1,
+          "unsigned_amplitude": 1,
+          "P_plus_CAR": 0.0,
+          "P_plus_unsigned": 1
+        },
+        {
+          "steps": 12,
+          "target_from_source": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "CAR_amplitude": 1,
+          "unsigned_amplitude": 1,
+          "P_plus_CAR": 1.0,
+          "P_plus_unsigned": 1
+        }
+      ]
+    },
+    {
+      "L": 6,
+      "port": "b1",
+      "occupied_sites": [
+        0,
+        3
+      ],
+      "returns": [
+        {
+          "steps": 6,
+          "target_from_source": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "CAR_amplitude": -1,
+          "unsigned_amplitude": 1,
+          "P_plus_CAR": 0.0,
+          "P_plus_unsigned": 1
+        },
+        {
+          "steps": 12,
+          "target_from_source": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "CAR_amplitude": 1,
+          "unsigned_amplitude": 1,
+          "P_plus_CAR": 1.0,
+          "P_plus_unsigned": 1
+        }
+      ]
+    },
+    {
+      "L": 8,
+      "port": "a1",
+      "occupied_sites": [
+        0,
+        4
+      ],
+      "returns": [
+        {
+          "steps": 8,
+          "target_from_source": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "CAR_amplitude": -1,
+          "unsigned_amplitude": 1,
+          "P_plus_CAR": 0.0,
+          "P_plus_unsigned": 1
+        },
+        {
+          "steps": 16,
+          "target_from_source": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "CAR_amplitude": 1,
+          "unsigned_amplitude": 1,
+          "P_plus_CAR": 1.0,
+          "P_plus_unsigned": 1
+        }
+      ]
+    },
+    {
+      "L": 8,
+      "port": "b1",
+      "occupied_sites": [
+        0,
+        4
+      ],
+      "returns": [
+        {
+          "steps": 8,
+          "target_from_source": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "CAR_amplitude": -1,
+          "unsigned_amplitude": 1,
+          "P_plus_CAR": 0.0,
+          "P_plus_unsigned": 1
+        },
+        {
+          "steps": 16,
+          "target_from_source": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "CAR_amplitude": 1,
+          "unsigned_amplitude": 1,
+          "P_plus_CAR": 1.0,
+          "P_plus_unsigned": 1
+        }
+      ]
+    }
+  ],
+  "phase_convention": "Unit one-particle routing amplitudes; identity arm phase +1.",
+  "readout": "Balanced coherent control against identity, zero relative arm phase. Conditional probabilities.",
+  "physical_exchange_amplitude": null,
+  "physical_geometry_response": null
+}
