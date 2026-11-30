@@ -1,0 +1,26 @@
+{
+  "input_order": ["00", "10", "01", "11"],
+  "steps_to_follow": 32,
+  "main_angle": "pi/2",
+  "C6": {
+    "sites": [0, 3],
+    "first_94": [null, 1, 10, 1],
+    "first_overlap": [11, 1, 10, 1],
+    "read_steps": [9, 10, 11],
+    "K_94": [[1,0], [0,-1], [0,-1]],
+    "K_first_overlap": [[1,0], [0,-1], [1,0]]
+  },
+  "C8": {
+    "sites": [0, 4],
+    "first_94": [null, 1, 19, 1],
+    "first_overlap": [22, 1, 19, 1],
+    "read_steps": [18, 19, 21, 22],
+    "K_94": [[1,0], [0,-1], [0,-1], [0,-1]],
+    "K_first_overlap": [[1,0], [0,-1], [0,-1], [1,0]]
+  },
+  "individual_forecast": "A_xy = g p^x q^y exp(i theta h), h=1 if the chosen event has occurred by readout, otherwise 0",
+  "vacuum_at_distinguishing_readout_unit_plates": {
+    "edge_94": [1, 0.5],
+    "first_overlap": [0.5, 1]
+  }
+}
