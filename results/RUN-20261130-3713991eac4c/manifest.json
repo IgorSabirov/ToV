@@ -1,0 +1,360 @@
+{
+  "run_id": "RUN-20261130-3713991eac4c",
+  "experiment_id": "EXP-r151-ring-readout",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "e1d3b41ca99178827d1bafa40ad9100d3a509cbf",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-r151-ring-readout/protocol.json",
+        "sha256": "be3258962b27836243b28d02ec3384d9507a74bcee5f5ce50da127c0913574d2"
+      },
+      {
+        "path": "experiments/EXP-r151-ring-readout/check.py",
+        "sha256": "2bfb1bfe11625280119185302afbb2980d304ac362527b8aeb9de71e71800bd4"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "be3258962b27836243b28d02ec3384d9507a74bcee5f5ce50da127c0913574d2",
+    "config_path": "experiments/EXP-r151-ring-readout/protocol.json",
+    "data": []
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-r151-ring-readout/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T15:39:15.945114+00:00",
+    "finished_at_utc": "2026-11-30T15:39:20.986123+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "graph": true,
+        "50/6.6/1.0 order": true,
+        "50/6.6/1.0 threshold control": true,
+        "50/6.6/1.0 period": true,
+        "50/6.6/1.0 refinement": true,
+        "50/6.6/3.0 order": true,
+        "50/6.6/3.0 threshold control": true,
+        "50/6.6/3.0 period": true,
+        "50/6.6/3.0 refinement": true,
+        "50/6.6/0.3 order": true,
+        "50/6.6/0.3 threshold control": true,
+        "50/6.6/0.3 period": true,
+        "50/6.6/0.3 refinement": true,
+        "100/3.3/1.0 order": true,
+        "100/3.3/1.0 threshold control": true,
+        "100/3.3/1.0 period": true,
+        "100/3.3/1.0 refinement": true,
+        "100/3.3/3.0 order": true,
+        "100/3.3/3.0 threshold control": true,
+        "100/3.3/3.0 period": true,
+        "100/3.3/3.0 refinement": true,
+        "100/3.3/0.3 order": true,
+        "100/3.3/0.3 threshold control": true,
+        "100/3.3/0.3 period": true,
+        "100/3.3/0.3 refinement": true,
+        "counts": true
+      },
+      "graph": {
+        "states": 8,
+        "edges": 12,
+        "identical": true
+      },
+      "totals": {
+        "crossings": 143,
+        "gaps": 137,
+        "event_pairs": 137,
+        "phase_pairs": 131
+      },
+      "cases": [
+        {
+          "alpha": 50,
+          "n": 6.6,
+          "beta1": 1.0,
+          "h": 1.6657602174347192,
+          "readout": {
+            "crossings": 22,
+            "gaps": 21,
+            "event_pairs": 21,
+            "phase_pairs": 20,
+            "off_orbit": 0,
+            "bad_events": 0,
+            "bad_phases": 0,
+            "words": [
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110"
+            ],
+            "period": 10.788256851318812
+          },
+          "control_z1": {
+            "crossings": 23,
+            "gaps": 22,
+            "event_pairs": 22,
+            "phase_pairs": 21,
+            "off_orbit": 11,
+            "bad_events": 22,
+            "bad_phases": 21,
+            "words": [
+              "011",
+              "101",
+              "110",
+              "111"
+            ],
+            "period": 10.788256851318813
+          }
+        },
+        {
+          "alpha": 50,
+          "n": 6.6,
+          "beta1": 3.0,
+          "h": 1.6657602174347192,
+          "readout": {
+            "crossings": 30,
+            "gaps": 29,
+            "event_pairs": 29,
+            "phase_pairs": 28,
+            "off_orbit": 0,
+            "bad_events": 0,
+            "bad_phases": 0,
+            "words": [
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110"
+            ],
+            "period": 7.820642104007472
+          },
+          "control_z1": {
+            "crossings": 30,
+            "gaps": 29,
+            "event_pairs": 29,
+            "phase_pairs": 28,
+            "off_orbit": 15,
+            "bad_events": 29,
+            "bad_phases": 28,
+            "words": [
+              "011",
+              "101",
+              "110",
+              "111"
+            ],
+            "period": 7.820642104007469
+          }
+        },
+        {
+          "alpha": 50,
+          "n": 6.6,
+          "beta1": 0.3,
+          "h": 1.6657602174347192,
+          "readout": {
+            "crossings": 16,
+            "gaps": 15,
+            "event_pairs": 15,
+            "phase_pairs": 14,
+            "off_orbit": 0,
+            "bad_events": 0,
+            "bad_phases": 0,
+            "words": [
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110"
+            ],
+            "period": 17.260495416897623
+          },
+          "control_z1": {
+            "crossings": 16,
+            "gaps": 15,
+            "event_pairs": 15,
+            "phase_pairs": 14,
+            "off_orbit": 8,
+            "bad_events": 15,
+            "bad_phases": 14,
+            "words": [
+              "011",
+              "101",
+              "110",
+              "111"
+            ],
+            "period": 17.260495416897914
+          }
+        },
+        {
+          "alpha": 100,
+          "n": 3.3,
+          "beta1": 1.0,
+          "h": 2.898316160520069,
+          "readout": {
+            "crossings": 22,
+            "gaps": 21,
+            "event_pairs": 21,
+            "phase_pairs": 20,
+            "off_orbit": 0,
+            "bad_events": 0,
+            "bad_phases": 0,
+            "words": [
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110"
+            ],
+            "period": 10.66236421023004
+          },
+          "control_z1": {
+            "crossings": 22,
+            "gaps": 21,
+            "event_pairs": 21,
+            "phase_pairs": 20,
+            "off_orbit": 11,
+            "bad_events": 21,
+            "bad_phases": 20,
+            "words": [
+              "011",
+              "101",
+              "110",
+              "111"
+            ],
+            "period": 10.662364210230919
+          }
+        },
+        {
+          "alpha": 100,
+          "n": 3.3,
+          "beta1": 3.0,
+          "h": 2.898316160520069,
+          "readout": {
+            "crossings": 35,
+            "gaps": 34,
+            "event_pairs": 34,
+            "phase_pairs": 33,
+            "off_orbit": 0,
+            "bad_events": 0,
+            "bad_phases": 0,
+            "words": [
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110"
+            ],
+            "period": 6.8938223338993625
+          },
+          "control_z1": {
+            "crossings": 35,
+            "gaps": 34,
+            "event_pairs": 34,
+            "phase_pairs": 33,
+            "off_orbit": 17,
+            "bad_events": 34,
+            "bad_phases": 33,
+            "words": [
+              "011",
+              "101",
+              "110",
+              "111"
+            ],
+            "period": 6.8938223338991325
+          }
+        },
+        {
+          "alpha": 100,
+          "n": 3.3,
+          "beta1": 0.3,
+          "h": 2.898316160520069,
+          "readout": {
+            "crossings": 18,
+            "gaps": 17,
+            "event_pairs": 17,
+            "phase_pairs": 16,
+            "off_orbit": 0,
+            "bad_events": 0,
+            "bad_phases": 0,
+            "words": [
+              "001",
+              "010",
+              "011",
+              "100",
+              "101",
+              "110"
+            ],
+            "period": 14.265896383572155
+          },
+          "control_z1": {
+            "crossings": 11,
+            "gaps": 10,
+            "event_pairs": 10,
+            "phase_pairs": 9,
+            "off_orbit": 5,
+            "bad_events": 8,
+            "bad_phases": 9,
+            "words": [
+              "101",
+              "110",
+              "111"
+            ],
+            "period": null
+          }
+        }
+      ],
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      },
+      "evidence": "model_equation_only"
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "d0af40883688ef442a00955fa369c26db0c47ecd583da4bbfabee5439499436b"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Совпадение графов на 8 состояниях и 12 рёбрах. Шесть режимов при h=g(h) дают зарегистрированные числа фронтов, допустимые слова и порядок. При z=1 возникает 111. Шесть периодов воспроизводятся до 0,001 R_C C_0.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Проверяются уравнение донора и порядок R151. Напряжения опубликованного устройства не оцифровывались. Масштаб ADD и физический выбор ветви (5,5) открыты."
+    ],
+    "next_test": "До чтения трёх измеренных напряжений определить пороги по статическим характеристикам и проверить порядок фронтов с учётом разрешения прибора."
+  }
+}
