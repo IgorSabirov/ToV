@@ -1,0 +1,20 @@
+{
+  "id": "SRC-CCC-FLRW",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "9f57d11a156bdccf9baeebb288989b3c75938ae1",
+  "path": "analysis/CCC_TL_REVIEW_20261112/REPORT.md",
+  "pr": null,
+  "sha256": "01fabff1d23853fe5b1f4df9b666405d8a468d8eb6d3e564a49a2599f741dd9d",
+  "line_count": 115,
+  "excerpts": [
+    {
+      "lines": [
+        35,
+        64
+      ],
+      "file": "provenance/SRC-CCC-FLRW/35-64.txt",
+      "sha256": "e6e1584c704b84f366fe51ee3cd7a126459cf5a7a8b49dc20d683350b39a3abf"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}

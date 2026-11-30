@@ -339,5 +339,75 @@
         "targets": []
       }
     ]
+  },
+  {
+    "source": "SRC-CCC-FLRW",
+    "targets": [
+      "IF-C7-C8-FLRW",
+      "Q-04"
+    ],
+    "state": "PARTIAL",
+    "coverage": [
+      {
+        "lines": [
+          1,
+          34
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          35,
+          64
+        ],
+        "targets": [
+          "IF-C7-C8-FLRW",
+          "Q-04"
+        ]
+      },
+      {
+        "lines": [
+          65,
+          115
+        ],
+        "targets": []
+      }
+    ],
+    "unallocated": "Остальные вопросы и подготовки отчёта за пределами проверки луча.",
+    "duplicates": []
+  },
+  {
+    "source": "SRC-CCC-DRIFT",
+    "targets": [
+      "Q-04"
+    ],
+    "state": "PARTIAL",
+    "coverage": [
+      {
+        "lines": [
+          1,
+          1
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          2,
+          13
+        ],
+        "targets": [
+          "Q-04"
+        ]
+      },
+      {
+        "lines": [
+          14,
+          24
+        ],
+        "targets": []
+      }
+    ],
+    "unallocated": "Используются параметры закона дрейфа. Кинетические сетки и проверки BBN имеют самостоятельную область.",
+    "duplicates": []
   }
 ]

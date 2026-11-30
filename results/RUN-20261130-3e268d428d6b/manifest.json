@@ -1,0 +1,422 @@
+{
+  "run_id": "RUN-20261130-3e268d428d6b",
+  "experiment_id": "EXP-ccc-null-optics",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "28909fb532bebc8e5618c44a4738c1e47ecf58ac",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-ccc-null-optics/protocol.json",
+        "sha256": "0cb8c7dd6424a15d449a8761fc7b4183639e5ee2421a39551240020565901b96"
+      },
+      {
+        "path": "experiments/EXP-ccc-null-optics/check.py",
+        "sha256": "81c9a8c818cb90d6836a5624fa402e99ab76286c565c777a1d0d5653149a44f3"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "81c9274a4db321e7bdd0bec6b39ee01c8caa437965bbe72899c196dab14b47f2"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "0cb8c7dd6424a15d449a8761fc7b4183639e5ee2421a39551240020565901b96",
+    "config_path": "experiments/EXP-ccc-null-optics/protocol.json",
+    "data": [
+      {
+        "path": "provenance/SRC-CCC-DRIFT/plan.json",
+        "sha256": "4156c53e81e478ed56d5231bf1d2b120640939831a9870b375b693fe30dec595"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 experiments/EXP-ccc-null-optics/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T12:11:30.159747+00:00",
+    "finished_at_utc": "2026-11-30T12:11:30.238403+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "Hc_per_second": 1.9282636772193974e-18,
+      "alpha_per_second": -1.542610941775518e-18,
+      "assertions": {
+        "both_solutions_match_metric_quadratures_and_Ricci": true,
+        "connections_agree_at_five_matched_cuts": true,
+        "drift_cancels_at_fixed_metric_cuts": true,
+        "fourth_order_refinement": true,
+        "omitting_the_lapse_changes_the_ray_integral": true,
+        "radiation_sachs_focusing": true,
+        "vacuum_energy_has_no_null_focusing": true
+      },
+      "cases": {
+        "dust": {
+          "beta": -0.8,
+          "cuts": [
+            {
+              "A": 0.5,
+              "Rkk_geometry": 24.000000000000007,
+              "Rkk_t": 24.000000000000004,
+              "Rkk_tau": 24.0,
+              "f": 1.3447715250169205,
+              "lambda_t": 0.0,
+              "lambda_tau": 0.0,
+              "radius_Sachs": 0.0,
+              "radius_metric": 0.0,
+              "slope": 1.0,
+              "t": -0.37028016093548183,
+              "tau": -0.4309644062711508
+            },
+            {
+              "A": 0.625,
+              "Rkk_geometry": 7.864319999999999,
+              "Rkk_t": 7.864320000223727,
+              "Rkk_tau": 7.864320000124455,
+              "f": 1.2698101949859684,
+              "lambda_t": 0.10563158596359795,
+              "lambda_tau": 0.10563158596365899,
+              "radius_Sachs": 0.10432829231977588,
+              "radius_metric": 0.1043282923193247,
+              "slope": 0.9689164944011267,
+              "t": -0.2985842956679603,
+              "tau": -0.3372627437324605
+            },
+            {
+              "A": 0.75,
+              "Rkk_geometry": 3.160493827160494,
+              "Rkk_t": 3.16049382726813,
+              "Rkk_tau": 3.1604938272161505,
+              "f": 1.1869231718195579,
+              "lambda_t": 0.24829007546559054,
+              "lambda_tau": 0.24829007546587506,
+              "radius_Sachs": 0.2383779338970849,
+              "radius_metric": 0.23837793389662948,
+              "slope": 0.9113378920972386,
+              "t": -0.21420548608149811,
+              "tau": -0.2336539647744473
+            },
+            {
+              "A": 0.875,
+              "Rkk_geometry": 1.462247872910097,
+              "Rkk_t": 1.4622478729591821,
+              "Rkk_tau": 1.46224787293381,
+              "f": 1.0968066382097068,
+              "lambda_t": 0.4315199311117144,
+              "lambda_tau": 0.43151993111230325,
+              "radius_Sachs": 0.39953823963710616,
+              "radius_metric": 0.3995382396369734,
+              "slope": 0.850366918836436,
+              "t": -0.11550362698820635,
+              "tau": -0.1210082977621335
+            },
+            {
+              "A": 1.0,
+              "Rkk_geometry": 0.75,
+              "Rkk_t": 0.7500000000236487,
+              "Rkk_tau": 0.7500000000106721,
+              "f": 1.0,
+              "lambda_t": 0.658578643761189,
+              "lambda_tau": 0.6585786437621086,
+              "radius_Sachs": 0.5857864376264577,
+              "radius_metric": 0.5857864376269022,
+              "slope": 0.7928932188133317,
+              "t": -0.0,
+              "tau": -0.0
+            }
+          ],
+          "delta_t": 0.37028016093548183,
+          "delta_tau": 0.4309644062711508,
+          "lambda_without_lapse": 0.5748720935074623,
+          "max_chart_difference": 9.9271701969883e-11,
+          "max_reference_error": 2.2372770303036305e-10,
+          "w": 0.0
+        },
+        "radiation": {
+          "beta": -0.8,
+          "cuts": [
+            {
+              "A": 0.5,
+              "Rkk_geometry": 64.0,
+              "Rkk_t": 64.0,
+              "Rkk_tau": 64.0,
+              "f": 1.3,
+              "lambda_t": 0.0,
+              "lambda_tau": 0.0,
+              "radius_Sachs": 0.0,
+              "radius_metric": 0.0,
+              "slope": 1.0,
+              "t": -0.3279553305843638,
+              "tau": -0.375
+            },
+            {
+              "A": 0.625,
+              "Rkk_geometry": 16.777216000000003,
+              "Rkk_t": 16.777216001451404,
+              "Rkk_tau": 16.777216001018502,
+              "f": 1.2437500000000001,
+              "lambda_t": 0.07942708333344016,
+              "lambda_tau": 0.07942708333355727,
+              "radius_Sachs": 0.0781250000003987,
+              "radius_metric": 0.07812499999968446,
+              "slope": 0.9600000000040295,
+              "t": -0.2726637618633319,
+              "tau": -0.3046875000000001
+            },
+            {
+              "A": 0.75,
+              "Rkk_geometry": 5.618655692729766,
+              "Rkk_t": 5.618655693271098,
+              "Rkk_tau": 5.618655693086611,
+              "f": 1.175,
+              "lambda_t": 0.1979166666658014,
+              "lambda_tau": 0.19791666666625443,
+              "radius_Sachs": 0.18750000000004322,
+              "radius_metric": 0.18749999999950798,
+              "slope": 0.8888888888922047,
+              "t": -0.20158518449515278,
+              "tau": -0.21874999999999992
+            },
+            {
+              "A": 0.875,
+              "Rkk_geometry": 2.228187234910623,
+              "Rkk_t": 2.2281872351098504,
+              "Rkk_tau": 2.2281872350338507,
+              "f": 1.09375,
+              "lambda_t": 0.36328124999762246,
+              "lambda_tau": 0.3632812499985293,
+              "radius_Sachs": 0.3281249999992913,
+              "radius_metric": 0.3281249999997397,
+              "slope": 0.81632653061349,
+              "t": -0.11201519836210888,
+              "tau": -0.11718749999999996
+            },
+            {
+              "A": 1.0,
+              "Rkk_geometry": 1.0,
+              "Rkk_t": 1.000000000079879,
+              "Rkk_tau": 1.000000000046078,
+              "f": 1.0,
+              "lambda_t": 0.5833333333292076,
+              "lambda_tau": 0.5833333333306063,
+              "radius_Sachs": 0.49999999999816797,
+              "radius_metric": 0.500000000000323,
+              "slope": 0.749999999999303,
+              "t": -0.0,
+              "tau": -0.0
+            }
+          ],
+          "delta_t": 0.3279553305843638,
+          "delta_tau": 0.375,
+          "lambda_without_lapse": 0.5171163958460318,
+          "max_chart_difference": 4.3290171447551984e-10,
+          "max_reference_error": 1.451400777341405e-09,
+          "w": 0.3333333333333333
+        },
+        "radiation_zero_drift": {
+          "beta": 0.0,
+          "cuts": [
+            {
+              "A": 0.5,
+              "Rkk_geometry": 64.0,
+              "Rkk_t": 64.0,
+              "Rkk_tau": 64.0,
+              "f": 1.0,
+              "lambda_t": 0.0,
+              "lambda_tau": 0.0,
+              "radius_Sachs": 0.0,
+              "radius_metric": 0.0,
+              "slope": 1.0,
+              "t": -0.375,
+              "tau": -0.375
+            },
+            {
+              "A": 0.625,
+              "Rkk_geometry": 16.777216000000003,
+              "Rkk_t": 16.777216001018502,
+              "Rkk_tau": 16.777216001018502,
+              "f": 1.0,
+              "lambda_t": 0.07942708333355727,
+              "lambda_tau": 0.07942708333355727,
+              "radius_Sachs": 0.0781250000003987,
+              "radius_metric": 0.07812499999968446,
+              "slope": 0.9600000000040295,
+              "t": -0.3046875000000001,
+              "tau": -0.3046875000000001
+            },
+            {
+              "A": 0.75,
+              "Rkk_geometry": 5.618655692729766,
+              "Rkk_t": 5.618655693086611,
+              "Rkk_tau": 5.618655693086611,
+              "f": 1.0,
+              "lambda_t": 0.19791666666625443,
+              "lambda_tau": 0.19791666666625443,
+              "radius_Sachs": 0.18750000000004322,
+              "radius_metric": 0.18749999999950798,
+              "slope": 0.8888888888922047,
+              "t": -0.21874999999999992,
+              "tau": -0.21874999999999992
+            },
+            {
+              "A": 0.875,
+              "Rkk_geometry": 2.228187234910623,
+              "Rkk_t": 2.2281872350338507,
+              "Rkk_tau": 2.2281872350338507,
+              "f": 1.0,
+              "lambda_t": 0.3632812499985293,
+              "lambda_tau": 0.3632812499985293,
+              "radius_Sachs": 0.3281249999992913,
+              "radius_metric": 0.3281249999997397,
+              "slope": 0.81632653061349,
+              "t": -0.11718749999999996,
+              "tau": -0.11718749999999996
+            },
+            {
+              "A": 1.0,
+              "Rkk_geometry": 1.0,
+              "Rkk_t": 1.000000000046078,
+              "Rkk_tau": 1.000000000046078,
+              "f": 1.0,
+              "lambda_t": 0.5833333333306063,
+              "lambda_tau": 0.5833333333306063,
+              "radius_Sachs": 0.49999999999816797,
+              "radius_metric": 0.500000000000323,
+              "slope": 0.749999999999303,
+              "t": -0.0,
+              "tau": -0.0
+            }
+          ],
+          "delta_t": 0.375,
+          "delta_tau": 0.375,
+          "lambda_without_lapse": 0.5833333333274249,
+          "max_chart_difference": 0.0,
+          "max_reference_error": 1.0184990628658852e-09,
+          "w": 0.3333333333333333
+        },
+        "vacuum_energy": {
+          "beta": -0.8,
+          "cuts": [
+            {
+              "A": 0.5,
+              "Rkk_geometry": 0.0,
+              "Rkk_t": 0.0,
+              "Rkk_tau": 0.0,
+              "f": 1.5545177444479563,
+              "lambda_t": 0.0,
+              "lambda_tau": 0.0,
+              "radius_Sachs": 0.0,
+              "radius_metric": 0.0,
+              "slope": 1.0,
+              "t": -0.5514567066780696,
+              "tau": -0.6931471805599453
+            },
+            {
+              "A": 0.625,
+              "Rkk_geometry": 0.0,
+              "Rkk_t": 0.0,
+              "Rkk_tau": 0.0,
+              "f": 1.3760029033965886,
+              "lambda_t": 0.25000000000005135,
+              "lambda_tau": 0.2500000000000747,
+              "radius_Sachs": 0.2500000000000747,
+              "radius_metric": 0.2500000000000744,
+              "slope": 1.0,
+              "t": -0.3989785619193954,
+              "tau": -0.47000362924573563
+            },
+            {
+              "A": 0.75,
+              "Rkk_geometry": 0.0,
+              "Rkk_t": 0.0,
+              "Rkk_tau": 0.0,
+              "f": 1.2301456579614247,
+              "lambda_t": 0.5000000000000764,
+              "lambda_tau": 0.5000000000001042,
+              "radius_Sachs": 0.5000000000001042,
+              "radius_metric": 0.5000000000001144,
+              "slope": 1.0,
+              "t": -0.2589157293499371,
+              "tau": -0.28768207245178085
+            },
+            {
+              "A": 0.875,
+              "Rkk_geometry": 0.0,
+              "Rkk_t": 0.0,
+              "Rkk_tau": 0.0,
+              "f": 1.1068251140996181,
+              "lambda_t": 0.7500000000000889,
+              "lambda_tau": 0.7500000000001158,
+              "radius_Sachs": 0.7500000000001158,
+              "radius_metric": 0.7500000000001438,
+              "slope": 1.0,
+              "t": -0.12686957425361314,
+              "tau": -0.13353139262452257
+            },
+            {
+              "A": 1.0,
+              "Rkk_geometry": 0.0,
+              "Rkk_t": 0.0,
+              "Rkk_tau": 0.0,
+              "f": 1.0,
+              "lambda_t": 1.000000000000097,
+              "lambda_tau": 1.0000000000001186,
+              "radius_Sachs": 1.0000000000001186,
+              "radius_metric": 1.0000000000001692,
+              "slope": 1.0,
+              "t": -0.0,
+              "tau": -0.0
+            }
+          ],
+          "delta_t": 0.5514567066780696,
+          "delta_tau": 0.6931471805599453,
+          "lambda_without_lapse": 0.8158362727537347,
+          "max_chart_difference": 1.077804512306102e-12,
+          "max_reference_error": 1.2725376308253544e-12,
+          "w": -1.0
+        }
+      },
+      "coarse_errors": {
+        "dust": 3.601784648310513e-09,
+        "radiation": 2.3408258442714214e-08,
+        "radiation_zero_drift": 1.6415881987086323e-08,
+        "vacuum_energy": 2.0300650049875912e-11
+      },
+      "steps_per_bin": 128,
+      "tolerance": 2e-07
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "bda16c3ff9582e041da9963ab0d42e160441d6a5819e0724556350ff8acd2394"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Два интегрирования в t и τ совпадают с точной FLRW-квадратурой для пыли, излучения и w=−1. Для излучения Hc Δλ=7/12, Hc ρ=1/2 и конечный наклон 3/4. Оптический сдвиг круглого пучка равен нулю по симметрии.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Частное решение фоновой алгебры. Секунда ADD, угловой сдвиг, микрофизика пыли, оператор TL и обратная связь обилий на метрику не вычисляются."
+    ],
+    "next_test": "Для физического источника нужны независимые E,P,U и правило сопоставления событий. Для проверки ненулевого сдвига требуется заданный анизотропный оптический источник или начальный сдвиг."
+  }
+}
