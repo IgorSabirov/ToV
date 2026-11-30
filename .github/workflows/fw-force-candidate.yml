@@ -1,0 +1,28 @@
+name: FW force generator pilot
+on:
+  pull_request:
+    paths:
+      - 'experiments/EXP-fw-response-zero/force_candidate/**'
+      - '.github/workflows/fw-force-candidate.yml'
+      - 'requirements-ci.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - run: |
+          python3 -m venv .venv
+          .venv/bin/pip install -r requirements-ci.txt
+      - name: Recompute all force, spectrum and paired path diagnostics
+        run: |
+          dir=experiments/EXP-fw-response-zero/force_candidate
+          .venv/bin/python "$dir/pilot.py" --verify "$dir/pilot.json"
