@@ -24,11 +24,14 @@ jobs:
           persist-credentials: false
       - name: Install dependencies for numerical experiments
         if: >-
-          contains(fromJSON('["EXP-add-contact-law","EXP-bbn-binding-feedback","EXP-bbn-binding-response","EXP-port-null-projection"]'), inputs.experiment)
+          contains(fromJSON('["EXP-add-contact-law","EXP-bbn-binding-feedback","EXP-bbn-binding-response","EXP-port-null-projection","EXP-figure16-raster"]'), inputs.experiment)
         run: |
           python3 -m venv "$RUNNER_TEMP/tov-numerics"
           "$RUNNER_TEMP/tov-numerics/bin/pip" install -r requirements-ci.txt
           echo "$RUNNER_TEMP/tov-numerics/bin" >> "$GITHUB_PATH"
+      - name: Install readers for the original figure files
+        if: inputs.experiment == 'EXP-figure16-raster' && inputs.profile == 'deep'
+        run: python3 -m pip install -r experiments/EXP-figure16-raster/requirements-deep.txt
       - env:
           EXP: ${{ inputs.experiment }}
           PROFILE: ${{ inputs.profile }}

@@ -96,6 +96,10 @@ def main(profile):
     different_scale=history(x,'middle',0.,2*PER_QUANTUM)
     heldout_ratio=tidal[2]['delta_u']/tidal[1]['delta_u']
     other_ratio=isotropic[2]['delta_u']/isotropic[1]['delta_u']
+    controls_lib = runpy.run_path(str(EXP/'EXP-port-null-projection'/'controls.py'))
+    screen, screen_checks = controls_lib['screen_test'](history, x)
+    arrivals = [optics['crossing'](0.8,-0.3,r) for r in (0.5,0.85,1.10)]
+    recoil, recoil_checks = controls_lib['recoil_test'](arrivals)
     det=receiver(512 if profile=='deep' else 128)
     # Equal energy changes (including emitted/absorbed graph energy) do not fix radiation momentum.
     controls = ((a,b,c,d) for a in range(5) for b in range(5)
@@ -114,7 +118,9 @@ def main(profile):
             abs(different_scale[-1]['u']-isotropic[-1]['u'])>0.01,
         calibration_control=det['scale_error']<3e-6 and abs(det['first_static']-det['first_moving'])<1e-12 and
             abs(det['second_moving']/det['second_static']-1.1)<1e-12 and -0.009<det['wrong_vacuum_relative']<-0.008)
-    print(json.dumps(dict(assertions=checks,before=before,after=policies,cut_histories={'W0':isotropic,'W055':tidal},
+    checks.update(screen_checks, **recoil_checks)
+    checks['local_port_difference'] = R['cyclic'](policies['first']['word']) != R['cyclic'](policies['last']['word'])
+    print(json.dumps(dict(assertions={k:bool(v) for k,v in checks.items()},screen_scan=screen,absorbing_receiver=recoil,before=before,after=policies,cut_histories={'W0':isotropic,'W055':tidal},
                           heldout_ratio={'W0':other_ratio,'W055':heldout_ratio},
                           changed_density_last_cut=different_scale[-1],receiver=det,
                           dependencies={'numpy':add['np'].__version__, 'scipy':add['scipy'].__version__}),indent=2))
