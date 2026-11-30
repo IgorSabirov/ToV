@@ -1,0 +1,15 @@
+## 2. Readout and score are separate
+
+A policy can correctly read and faithfully transfer a source value yet produce an oracle-incorrect action when the source content is misaligned with the task case. Mechanical execution success is also independent from oracle correctness. Do not collapse `readout_fidelity`, `Y_action`, `Y_correct`, and `Y_status` into one success flag.
+
+## 3. R1 does not currently demonstrate a functional repair benefit
+
+After Task 1, apparatus health is 1. The fixed R1 repair protocol `r0` sets health to 1 again, so its health gain is zero. Task 2 at ordinary load 1 can already execute without repair. Paying the repair energy cost can reduce robust resource readiness compared with R0. The smoke output intentionally reports:
+
+`R1_FUNCTIONAL_BENEFIT=NOT_DEMONSTRATED_FOR_r0_UNDER_D3_RULES`.
+
+This is a genuine design limitation, not a reason to weaken the PASS criterion. Before freeze, the owner must decide whether to (a) retain this negative result, (b) define a predeclared wear/repair task in which r0 restores an actually lost capability, or (c) narrow the claim to the R2 high-load distinction. The existing R1 PASS must not be advertised as functional restoration.
+
+## 4. R2 is a model-internal high-load contrast
+
+The implementation predicts `TV_func(ell=1)=0` and `TV_func(ell=2)=1` with a causal `M_prod` read→repair-action trace. The health levels, repair map and load rule are model assumptions. This is not evidence that real repair processes behave this way. `TV_state_profile(ell=1)=1` arises from the stipulated final-health decrement and is diagnostic only, not the R2 criterion.
