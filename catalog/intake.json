@@ -190,6 +190,72 @@
     ]
   },
   {
+    "source": "SRC-TIME03",
+    "targets": [
+      "Q-04"
+    ],
+    "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
+    "state": "PARTIAL",
+    "duplicates": [],
+    "coverage": [
+      {
+        "lines": [
+          1,
+          6
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          7,
+          8
+        ],
+        "targets": [
+          "Q-04"
+        ]
+      },
+      {
+        "lines": [
+          9,
+          10
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          11,
+          11
+        ],
+        "targets": [
+          "Q-04"
+        ]
+      },
+      {
+        "lines": [
+          12,
+          40
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          41,
+          41
+        ],
+        "targets": [
+          "Q-04"
+        ]
+      },
+      {
+        "lines": [
+          42,
+          46
+        ],
+        "targets": []
+      }
+    ]
+  },
+  {
     "source": "SRC-CONE-CLOCK",
     "targets": [
       "Q-04",
