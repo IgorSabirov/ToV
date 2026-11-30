@@ -1,0 +1,876 @@
+{
+  "assertions": {
+    "mask_5_paired_inputs_controls_orders_and_port_invariants": true,
+    "mask_5_receiver_at_first_distinction": true,
+    "mask_3_paired_inputs_controls_orders_and_port_invariants": true,
+    "mask_3_receiver_at_first_distinction": true,
+    "natural_veto_population": true
+  },
+  "horizon_last_h": 127,
+  "results": {
+    "5,5": {
+      "moves": [
+        {
+          "move": [
+            0,
+            0
+          ],
+          "actual_j": [
+            2,
+            2
+          ],
+          "gate": {
+            "side": "R",
+            "candidate": [
+              4,
+              3
+            ],
+            "eligible": true,
+            "used": false
+          },
+          "local_h": 5,
+          "meeting_h": 5,
+          "local_bit": 1,
+          "sender_present": true,
+          "node": 14,
+          "local": [
+            7,
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "move": [
+            1,
+            1
+          ],
+          "actual_j": [
+            3,
+            3
+          ],
+          "gate": {
+            "side": "R",
+            "candidate": [
+              4,
+              4
+            ],
+            "eligible": false,
+            "used": false
+          },
+          "local_h": 5,
+          "meeting_h": 5,
+          "local_bit": 0,
+          "sender_present": true,
+          "node": 14,
+          "local": [
+            7,
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "move": [
+            0,
+            1
+          ],
+          "actual_j": [
+            2,
+            3
+          ],
+          "gate": {
+            "side": "R",
+            "candidate": [
+              4,
+              4
+            ],
+            "eligible": false,
+            "used": false
+          },
+          "local_h": 5,
+          "meeting_h": 5,
+          "local_bit": 0,
+          "sender_present": true,
+          "node": 14,
+          "local": [
+            7,
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "move": [
+            1,
+            0
+          ],
+          "actual_j": [
+            3,
+            2
+          ],
+          "gate": {
+            "side": "R",
+            "candidate": [
+              4,
+              3
+            ],
+            "eligible": true,
+            "used": false
+          },
+          "local_h": 5,
+          "meeting_h": 5,
+          "local_bit": 1,
+          "sender_present": true,
+          "node": 14,
+          "local": [
+            7,
+            [
+              3,
+              0
+            ]
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "source": 0,
+          "a": {
+            "h": 5,
+            "owners": [
+              14,
+              14
+            ],
+            "values": [
+              [
+                7,
+                [
+                  3,
+                  0
+                ]
+              ],
+              [
+                7,
+                [
+                  3,
+                  1
+                ]
+              ]
+            ]
+          },
+          "b_named": null,
+          "b_word": null
+        },
+        {
+          "source": 1,
+          "a": {
+            "h": 5,
+            "owners": [
+              14,
+              14
+            ],
+            "values": [
+              [
+                7,
+                [
+                  3,
+                  0
+                ]
+              ],
+              [
+                7,
+                [
+                  3,
+                  1
+                ]
+              ]
+            ]
+          },
+          "b_named": null,
+          "b_word": null
+        }
+      ],
+      "natural_controls": [
+        {
+          "local_h": 5,
+          "meeting_h": 5,
+          "local_bit": 1,
+          "sender_present": true,
+          "node": 14,
+          "local": [
+            3,
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "local_h": 5,
+          "meeting_h": 5,
+          "local_bit": 0,
+          "sender_present": true,
+          "node": 14,
+          "local": [
+            7,
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      ],
+      "correct": 4,
+      "on_meeting": 4
+    },
+    "3,5": {
+      "moves": [
+        {
+          "move": [
+            0,
+            0
+          ],
+          "actual_j": [
+            1,
+            1
+          ],
+          "gate": {
+            "side": "R",
+            "candidate": [
+              4,
+              3
+            ],
+            "eligible": true,
+            "used": false
+          },
+          "local_h": 5,
+          "meeting_h": 5,
+          "local_bit": 1,
+          "sender_present": true,
+          "node": 14,
+          "local": [
+            7,
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "move": [
+            1,
+            1
+          ],
+          "actual_j": [
+            2,
+            2
+          ],
+          "gate": {
+            "side": "R",
+            "candidate": [
+              4,
+              4
+            ],
+            "eligible": false,
+            "used": false
+          },
+          "local_h": 5,
+          "meeting_h": 5,
+          "local_bit": 0,
+          "sender_present": true,
+          "node": 14,
+          "local": [
+            7,
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "move": [
+            0,
+            1
+          ],
+          "actual_j": [
+            1,
+            2
+          ],
+          "gate": {
+            "side": "R",
+            "candidate": [
+              4,
+              4
+            ],
+            "eligible": false,
+            "used": false
+          },
+          "local_h": 5,
+          "meeting_h": 5,
+          "local_bit": 0,
+          "sender_present": true,
+          "node": 14,
+          "local": [
+            7,
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "move": [
+            1,
+            0
+          ],
+          "actual_j": [
+            2,
+            1
+          ],
+          "gate": {
+            "side": "R",
+            "candidate": [
+              4,
+              3
+            ],
+            "eligible": true,
+            "used": false
+          },
+          "local_h": 5,
+          "meeting_h": 5,
+          "local_bit": 1,
+          "sender_present": true,
+          "node": 14,
+          "local": [
+            7,
+            [
+              3,
+              0
+            ]
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "source": 0,
+          "a": {
+            "h": 5,
+            "owners": [
+              14,
+              14
+            ],
+            "values": [
+              [
+                7,
+                [
+                  3,
+                  0
+                ]
+              ],
+              [
+                7,
+                [
+                  3,
+                  1
+                ]
+              ]
+            ]
+          },
+          "b_named": {
+            "h": 105,
+            "owners": [
+              285,
+              285
+            ],
+            "values": [
+              [
+                285,
+                {
+                  "tile": [
+                    [
+                      285,
+                      6
+                    ]
+                  ],
+                  "active": false,
+                  "ej": [
+                    4,
+                    -1
+                  ]
+                }
+              ],
+              [
+                285,
+                {
+                  "tile": [
+                    [
+                      285,
+                      2
+                    ]
+                  ],
+                  "active": false,
+                  "ej": [
+                    4,
+                    -1
+                  ]
+                }
+              ]
+            ]
+          },
+          "b_word": {
+            "h": 105,
+            "owners": [
+              285,
+              285
+            ],
+            "values": [
+              [
+                [
+                  6
+                ],
+                false,
+                [
+                  4,
+                  -1
+                ]
+              ],
+              [
+                [
+                  2
+                ],
+                false,
+                [
+                  4,
+                  -1
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "source": 1,
+          "a": {
+            "h": 5,
+            "owners": [
+              14,
+              14
+            ],
+            "values": [
+              [
+                7,
+                [
+                  3,
+                  0
+                ]
+              ],
+              [
+                7,
+                [
+                  3,
+                  1
+                ]
+              ]
+            ]
+          },
+          "b_named": {
+            "h": 105,
+            "owners": [
+              285,
+              285
+            ],
+            "values": [
+              [
+                285,
+                {
+                  "tile": [
+                    [
+                      285,
+                      6
+                    ]
+                  ],
+                  "active": false,
+                  "ej": [
+                    4,
+                    -1
+                  ]
+                }
+              ],
+              [
+                285,
+                {
+                  "tile": [
+                    [
+                      285,
+                      2
+                    ]
+                  ],
+                  "active": false,
+                  "ej": [
+                    4,
+                    -1
+                  ]
+                }
+              ]
+            ]
+          },
+          "b_word": {
+            "h": 105,
+            "owners": [
+              285,
+              285
+            ],
+            "values": [
+              [
+                [
+                  6
+                ],
+                false,
+                [
+                  4,
+                  -1
+                ]
+              ],
+              [
+                [
+                  2
+                ],
+                false,
+                [
+                  4,
+                  -1
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "natural_controls": [
+        {
+          "local_h": 5,
+          "meeting_h": 5,
+          "local_bit": 1,
+          "sender_present": true,
+          "node": 14,
+          "local": [
+            7,
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "local_h": 5,
+          "meeting_h": 5,
+          "local_bit": 0,
+          "sender_present": true,
+          "node": 14,
+          "local": [
+            7,
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      ],
+      "correct": 4,
+      "on_meeting": 4
+    }
+  },
+  "additional": {
+    "mask35": {
+      "I48": [
+        [
+          {
+            "block": [
+              "R"
+            ],
+            "gates": [
+              {
+                "side": "R",
+                "candidate": [
+                  4,
+                  3
+                ],
+                "eligible": true,
+                "used": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "block": [
+              "R"
+            ],
+            "gates": [
+              {
+                "side": "R",
+                "candidate": [
+                  4,
+                  4
+                ],
+                "eligible": false,
+                "used": false
+              }
+            ]
+          }
+        ]
+      ],
+      "with_second_hold": [
+        {
+          "block": [
+            "R"
+          ],
+          "gates": [
+            {
+              "side": "R",
+              "candidate": [
+                4,
+                3
+              ],
+              "eligible": true,
+              "used": false
+            }
+          ]
+        }
+      ],
+      "Q52_inputs_outputs": [
+        {
+          "incoming_b": [
+            251,
+            2
+          ],
+          "incoming_a": [
+            252,
+            4
+          ],
+          "after": {
+            "tile": [
+              [
+                285,
+                6
+              ]
+            ],
+            "active": false,
+            "ej": [
+              4,
+              -1
+            ]
+          },
+          "owner_after": 285
+        },
+        {
+          "incoming_b": [
+            251,
+            2
+          ],
+          "incoming_a": [
+            252,
+            0
+          ],
+          "after": {
+            "tile": [
+              [
+                285,
+                2
+              ]
+            ],
+            "active": false,
+            "ej": [
+              4,
+              -1
+            ]
+          },
+          "owner_after": 285
+        },
+        {
+          "incoming_b": [
+            251,
+            2
+          ],
+          "incoming_a": [
+            252,
+            0
+          ],
+          "after": {
+            "tile": [
+              [
+                285,
+                2
+              ]
+            ],
+            "active": false,
+            "ej": [
+              4,
+              -1
+            ]
+          },
+          "owner_after": 285
+        }
+      ]
+    },
+    "mask55": {
+      "status": "difference",
+      "first": {
+        "h": 128,
+        "owners": [
+          439,
+          139
+        ],
+        "values": [
+          [
+            439,
+            {
+              "tile": [
+                [
+                  439,
+                  11
+                ]
+              ],
+              "active": true,
+              "ej": [
+                4,
+                3
+              ]
+            }
+          ],
+          [
+            139,
+            {
+              "tile": [
+                [
+                  138,
+                  5
+                ],
+                [
+                  139,
+                  6
+                ]
+              ],
+              "active": true,
+              "ej": [
+                3,
+                0
+              ]
+            }
+          ]
+        ]
+      },
+      "first_ring_h": 128,
+      "word": {
+        "h": 128,
+        "owners": [
+          439,
+          139
+        ],
+        "values": [
+          [
+            [
+              11
+            ],
+            true,
+            [
+              4,
+              3
+            ]
+          ],
+          [
+            [
+              5,
+              6
+            ],
+            true,
+            [
+              3,
+              0
+            ]
+          ]
+        ]
+      },
+      "last_h": 128,
+      "last_interaction_LR": [
+        [
+          {
+            "block": [
+              "L",
+              "R"
+            ],
+            "gates": [
+              {
+                "side": "L",
+                "candidate": [
+                  4,
+                  3
+                ],
+                "eligible": true,
+                "used": true
+              },
+              {
+                "side": "R",
+                "candidate": [
+                  4,
+                  3
+                ],
+                "eligible": true,
+                "used": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "block": [
+              "L",
+              "R"
+            ],
+            "gates": [
+              {
+                "side": "L",
+                "candidate": [
+                  4,
+                  3
+                ],
+                "eligible": true,
+                "used": true
+              },
+              {
+                "side": "R",
+                "candidate": [
+                  4,
+                  4
+                ],
+                "eligible": false,
+                "used": false
+              }
+            ]
+          }
+        ]
+      ]
+    }
+  },
+  "directed_vetoes": 304,
+  "veto_groups": {
+    "d2_LR": {
+      "on_time: 1/1": 76
+    },
+    "d2_RL": {
+      "on_time: 5/5": 76
+    },
+    "d3_LR": {
+      "on_time: 3/3": 76
+    },
+    "d3_RL": {
+      "on_time: 3/3": 76
+    }
+  },
+  "trace_sha256": "74fd35c733df58f7fbcf95b28073b5c95f217a37d6f7bc7176d0ed82c6b8401f",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}

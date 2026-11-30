@@ -1,0 +1,43 @@
+{
+  "id": "EXP-q10-veto-arrival",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-ADD-HX"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q10-veto-lineage/native.py",
+    "experiments/EXP-q10-veto-lineage/journal.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt",
+    "experiments/EXP-q10-lorentz/seams.py",
+    "experiments/EXP-q10-veto-arrival/ordered.py",
+    "experiments/EXP-q10-local-arrival/arrival.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-veto-arrival/PLAN.md",
+    "experiments/EXP-q10-veto-arrival/FOLLOWUP.md"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Три именованных события после удержания I₀, бит на первом занятом Q, 304 естественных вето исходного перебора.",
+  "criterion": "Измерить сроки первого различия, встречи и срабатывания фиксированного декодера в четырёх ходах на каждой маске. Согласие двух вычислений именованных состояний и независимая сверка с нативным шагом. Время и ошибки читателя регистрируются независимо от их значений.",
+  "argument": "Восстановить четыре вмешательства, освободить контакт после I₀, перенести все три порта и сравнить парные журналы до Q₆₃. Повторить правило первого срабатывания для исключённых в #60 приготовлений.",
+  "limit": "Бит кодирует арифметический допуск двух заданных входов, искусственное удержание задаётся извне. Первое различие исходного прибора условно на эту пару траекторий. Сигнальная скорость и физические часы не измерялись.",
+  "next_test": "Проверить механизм изменения местной записи первоначального прибора при отдельном вмешательстве на встречном порту."
+}
