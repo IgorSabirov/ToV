@@ -1,0 +1,114 @@
+{
+  "uniform": {
+    "impulse": "1/4",
+    "read_time": 1,
+    "calibration_empty": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "calibration_single": [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "base_area": "2",
+    "one_area": "163/64",
+    "delta": "35/64",
+    "scalar_double": "99/32",
+    "scalar_variance_contrast": "1225/36864",
+    "vertex_double": "99/32",
+    "vertex_double_rim": [
+      [
+        "-1/8",
+        "-1/8"
+      ],
+      [
+        "1",
+        "-1/4"
+      ],
+      [
+        "17/8",
+        "-1/8"
+      ],
+      [
+        "17/8",
+        "9/8"
+      ],
+      [
+        "1",
+        "5/4"
+      ],
+      [
+        "-1/8",
+        "9/8"
+      ]
+    ]
+  },
+  "anisotropic": {
+    "impulse": "1/4",
+    "read_time": 1,
+    "calibration_empty": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "calibration_single": [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "base_area": "2",
+    "one_area": "651/256",
+    "delta": "139/256",
+    "scalar_double": "395/128",
+    "scalar_variance_contrast": "19321/589824",
+    "vertex_double": "99/32",
+    "vertex_double_rim": [
+      [
+        "-1/8",
+        "-1/8"
+      ],
+      [
+        "1",
+        "-1/4"
+      ],
+      [
+        "17/8",
+        "-1/8"
+      ],
+      [
+        "17/8",
+        "9/8"
+      ],
+      [
+        "1",
+        "5/4"
+      ],
+      [
+        "-1/8",
+        "9/8"
+      ]
+    ]
+  }
+}
