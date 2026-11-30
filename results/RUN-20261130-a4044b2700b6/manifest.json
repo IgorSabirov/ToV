@@ -1,0 +1,157 @@
+{
+  "run_id": "RUN-20261130-a4044b2700b6",
+  "experiment_id": "EXP-figure16-raster",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "fa11c3455f5e736a112e747fb0ab6b62b147d57c",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-figure16-raster/protocol.json",
+        "sha256": "c56811fb99141f59f204ccdeb2290861d1f5a702b60d3d14927df7828c071b01"
+      },
+      {
+        "path": "experiments/EXP-figure16-raster/check.py",
+        "sha256": "f4fe6d5604f0abfdc37012b0ef26066196a0f7f57c582964e2995d5a90f2df79"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "a4c8c015dae3520b47d91456757524a46330b9ad1e3dbacf38872b8e6015fcfa"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/inspect_figure16.py",
+        "sha256": "d9407580cc75e204fdd8e020d5134902491ed8346b16102e2f2018163bf86f4c"
+      },
+      {
+        "path": "experiments/EXP-figure16-raster/requirements-deep.txt",
+        "sha256": "587bdbd8df2d7a23e7ab684f7b46b0a40c4c97faea531e206e44dcd1ec5c2ce6"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "c56811fb99141f59f204ccdeb2290861d1f5a702b60d3d14927df7828c071b01",
+    "config_path": "experiments/EXP-figure16-raster/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-figure16-raster/samples.json",
+        "sha256": "17ae078985746beed667d5ba7b5db5a81ded13f29da64b5cb472ef79c65c515b"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "Pillow": "13.0.0",
+      "PyMuPDF": "1.26.6"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-figure16-raster/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T13:21:11.022170+00:00",
+    "finished_at_utc": "2026-11-30T13:21:11.689837+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "fresh_extraction_matches_pinned_samples": true,
+        "opaque_source": true,
+        "boundaries": true,
+        "local_pattern": true,
+        "jpeg_and_lossless": true,
+        "guard_control": true
+      },
+      "profile": "deep",
+      "original_files_read": true,
+      "source_files": [
+        {
+          "url": "https://arxiv.org/src/2306.07121v2",
+          "sha256": "457f4b52068ae674461d4255d40fb5714faea3b46446538cad5bdd06eb309ecc"
+        },
+        {
+          "url": "https://theses.fr/2022AIXM0459.pdf",
+          "sha256": "e908d167a74f77bb05ca39904d07c2fe35bc9171525972dcefdeaa04f5ba20b8"
+        }
+      ],
+      "arxiv_panel_sha256": "4ab37dde967cc4f30a2dd1fe523e88325c5fd26c1b4cf601d6d0fc23cfeefc70",
+      "thesis_rgb_sha256": "c9bd8f195a7359eff18ff8c87a070df36b1e5374c4ee9f983064d95ec234b5a4",
+      "row_boundaries": {
+        "10": 64,
+        "30": 65
+      },
+      "added": [
+        100,
+        840
+      ],
+      "lost": [
+        10
+      ],
+      "local_rgb": [
+        "505050",
+        "000000",
+        "00dd82",
+        "000000",
+        "0082dd",
+        "000000",
+        "505050"
+      ],
+      "max_local_jpeg_channel_distance": 39,
+      "guard_lengths": [
+        5,
+        6
+      ],
+      "phase_identified": false,
+      "guard_identified": false,
+      "dependencies": {
+        "Pillow": "13.0.0",
+        "PyMuPDF": "1.26.6"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "701e5ac0aff978d7cad79e6e87af12c0612aab52be0745d81cc92d489339f0ea"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Две строки содержат 64 и 65 границ, новые границы 100 и 840, пропущенная 10. На подготовке длины равны 5 и 6. В профиле deep измерения заново извлекаются из обоих оригиналов с проверкой SHA-256.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Растр и тест двух реконструкций не задают фазу строки, полный шестибитовый начальный вектор и генератор исходной картинки."
+    ],
+    "next_test": "Воспроизвести рендеринг из полного состояния либо установить фазу сохранения строки по авторскому симулятору."
+  }
+}

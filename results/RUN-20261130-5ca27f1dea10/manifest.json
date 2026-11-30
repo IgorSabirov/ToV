@@ -1,0 +1,188 @@
+{
+  "run_id": "RUN-20261130-5ca27f1dea10",
+  "experiment_id": "EXP-bbn-binding-response",
+  "experiment_version": 2,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "fa11c3455f5e736a112e747fb0ab6b62b147d57c",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-bbn-binding-response/protocol.json",
+        "sha256": "7a3cbd7375e420771e83a92cb628a32200b6a744d79aad9c57add75c8b23d91b"
+      },
+      {
+        "path": "experiments/EXP-bbn-binding-response/check.py",
+        "sha256": "1b343e5bd2124598b412eb9580483c98fe42d686e3124e1f5781e28ee87001c3"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-bbn-binding-feedback/check.py",
+        "sha256": "c7aa4b6eaf28cc6893cbc832e519be247f3985445b0ea5535778c86d9e2b6021"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "7a3cbd7375e420771e83a92cb628a32200b6a744d79aad9c57add75c8b23d91b",
+    "config_path": "experiments/EXP-bbn-binding-response/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-bbn-binding-feedback/baseline.zip",
+        "sha256": "479ac44b5e5c0092aa6ab6a2ccf53568ccbb7e8dbf3a418ac67cae3f464e4bbe"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-bbn-binding-response/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T13:21:11.019224+00:00",
+    "finished_at_utc": "2026-11-30T13:21:27.828544+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "zero_bracket": true,
+        "reported_linear_range": true,
+        "partition_time": true,
+        "partition_response": true,
+        "sensitivity_conserves_baryons": true,
+        "solver_refinement": true,
+        "homotopy_quadrature": true,
+        "amplified_secants": true,
+        "signs": true
+      },
+      "delta_g0_to_g1": {
+        "Yp": -8.195444475969902e-11,
+        "D_H": 4.607466863485925e-14,
+        "time_s": 2.226679497558256e-06
+      },
+      "tangent": {
+        "zero": {
+          "Yp": -8.195439694360229e-11,
+          "D_H": 4.607467222093723e-14,
+          "time_s": 2.226679690777948e-06,
+          "max_baryon_derivative": 1.887379141862766e-24
+        },
+        "half": {
+          "Yp": -8.195445429614528e-11,
+          "D_H": 4.607466800868451e-14,
+          "time_s": 2.2266794666971188e-06,
+          "max_baryon_derivative": 1.7208456881689926e-24
+        },
+        "one": {
+          "Yp": -8.195445443001065e-11,
+          "D_H": 4.607466755348026e-14,
+          "time_s": 2.2266794277831135e-06,
+          "max_baryon_derivative": 1.9984014443252817e-24
+        }
+      },
+      "refined_Radau": {
+        "Yp": -8.195445404117097e-11,
+        "D_H": 4.6074670153953575e-14,
+        "time_s": 2.2266759377430428e-06,
+        "max_baryon_derivative": 9.748061732817171e-25
+      },
+      "zero_photon_fraction": 0.4440219680286775,
+      "radau_root_and_flanks": {
+        "below": {
+          "Yp": -3.559064325265999e-11,
+          "D_H": -8.287212458778982e-16,
+          "time_s": 2.22667593358893e-06,
+          "max_baryon_derivative": 6.661338147750939e-25
+        },
+        "at": {
+          "Yp": -3.640982320565857e-11,
+          "D_H": -7.199156978070399e-21,
+          "time_s": 2.2266759335857348e-06,
+          "max_baryon_derivative": 1.2113248772094298e-24
+        },
+        "above": {
+          "Yp": -3.722900315705164e-11,
+          "D_H": 8.287068705020351e-16,
+          "time_s": 2.226675933585791e-06,
+          "max_baryon_derivative": 1.4512926992983622e-24
+        }
+      },
+      "maximum_baryon_residual": 1.9984014443252817e-24,
+      "maximum_secant_relative_error": 3.307230797999772e-05,
+      "tangent_vs_finite_relative": {
+        "Yp": 5.834472659449474e-07,
+        "D_H": 7.783187783161338e-08,
+        "time_s": 8.677481089236494e-08
+      },
+      "amplified_secants": {
+        "1000": {
+          "Yp": -8.195461491389278e-11,
+          "D_H": 4.607480351499142e-14,
+          "time_s": 2.2266762667636653e-06
+        },
+        "10000": {
+          "Yp": -8.195449518466624e-11,
+          "D_H": 4.6076192430490416e-14,
+          "time_s": 2.2266762677387578e-06
+        }
+      },
+      "photon_fraction_tangent_at_zero": {
+        "0.0": {
+          "Yp": -3.6431950577536004e-14,
+          "D_H": -3.6796717602813535e-14,
+          "time_s": 2.2266828564055842e-06,
+          "max_baryon_derivative": 1.951563910473908e-27
+        },
+        "0.5": {
+          "Yp": -4.0995404280653416e-11,
+          "D_H": 4.63896134925856e-15,
+          "time_s": 2.226679733257516e-06,
+          "max_baryon_derivative": 8.118505867571457e-25
+        }
+      },
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "91e91f6ab250f68a77d8fc43ffa258a5f18c1f833bfe7e5d0e7d865e717714ea"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Относительные расхождения с Radau меньше 2e-5, с секущими при ±1000 и ±10000 меньше 2e-4, вариация барионного числа ниже 1e-20. Две прямые проверки на расстоянии 0.01 по обе стороны вычисленного нуля производной D/H имеют противоположные знаки.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Результат относится к полному набору реакций малой сети на выбранном окне и заданному замыканию теплового канала. Свободная компонента с p=e/3 — вариант расчёта, её микрофизическая идентификация не проведена."
+    ],
+    "next_test": "Independent implementation of named-state dynamics."
+  }
+}

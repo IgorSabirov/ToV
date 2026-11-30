@@ -1,0 +1,55 @@
+{
+  "assertions": {
+    "fresh_extraction_matches_pinned_samples": true,
+    "opaque_source": true,
+    "boundaries": true,
+    "local_pattern": true,
+    "jpeg_and_lossless": true,
+    "guard_control": true
+  },
+  "profile": "deep",
+  "original_files_read": true,
+  "source_files": [
+    {
+      "url": "https://arxiv.org/src/2306.07121v2",
+      "sha256": "457f4b52068ae674461d4255d40fb5714faea3b46446538cad5bdd06eb309ecc"
+    },
+    {
+      "url": "https://theses.fr/2022AIXM0459.pdf",
+      "sha256": "e908d167a74f77bb05ca39904d07c2fe35bc9171525972dcefdeaa04f5ba20b8"
+    }
+  ],
+  "arxiv_panel_sha256": "4ab37dde967cc4f30a2dd1fe523e88325c5fd26c1b4cf601d6d0fc23cfeefc70",
+  "thesis_rgb_sha256": "c9bd8f195a7359eff18ff8c87a070df36b1e5374c4ee9f983064d95ec234b5a4",
+  "row_boundaries": {
+    "10": 64,
+    "30": 65
+  },
+  "added": [
+    100,
+    840
+  ],
+  "lost": [
+    10
+  ],
+  "local_rgb": [
+    "505050",
+    "000000",
+    "00dd82",
+    "000000",
+    "0082dd",
+    "000000",
+    "505050"
+  ],
+  "max_local_jpeg_channel_distance": 39,
+  "guard_lengths": [
+    5,
+    6
+  ],
+  "phase_identified": false,
+  "guard_identified": false,
+  "dependencies": {
+    "Pillow": "13.0.0",
+    "PyMuPDF": "1.26.6"
+  }
+}
