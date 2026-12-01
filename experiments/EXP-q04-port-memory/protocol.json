@@ -1,0 +1,50 @@
+{
+  "id": "EXP-q04-port-memory",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-ADD-HX"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q04-port-memory/six-cell/carriers.py",
+    "experiments/EXP-q04-port-memory/six-cell/check_split_cuts.py",
+    "experiments/EXP-q04-port-memory/six-cell/experiment.py",
+    "experiments/EXP-q04-port-memory/six-cell/memory.py",
+    "experiments/EXP-q04-port-memory/six-cell/native_search.py",
+    "experiments/EXP-q04-port-memory/six-cell/prepare.py",
+    "experiments/EXP-q04-port-memory/six-cell/stress.py",
+    "experiments/EXP-q04-port-memory/six-cell/survey.py",
+    "experiments/EXP-q04-port-memory/two-cells/contact.py",
+    "experiments/EXP-q04-port-memory/two-cells/crosscheck.py",
+    "experiments/EXP-q04-port-memory/two-cells/guards.cpp",
+    "experiments/EXP-q04-port-memory/two-cells/kernel_check.cpp",
+    "experiments/EXP-q04-port-memory/two-cells/model.py",
+    "experiments/EXP-q04-port-memory/two-cells/rank.py",
+    "experiments/EXP-q04-port-memory/two-cells/return_search.py",
+    "experiments/EXP-q04-port-memory/two-cells/scatter.hpp",
+    "experiments/EXP-q04-port-memory/two-cells/search.cpp",
+    "experiments/EXP-q04-port-memory/two-cells/verify.py",
+    "experiments/EXP-q04-port-memory/two-cells/witness.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q04-port-memory/observations.json"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Присутствие каждого исходного a₁ на заданном b-полуребре A или B, контроль местных свидетелей, время первого ошибочного чтения и фаза исполнительного расщепления.",
+  "criterion": "На открытой линии при g≥3 входы 00, 10, 01, 11 приводят соответственно к пустой памяти, A, A, A+B. Разрывы связей 32→31 и 33→32 дают разные исходы. На кольце из 96 мест двойная запись впервые нарушается на срезе 97, с четырьмя дополнительными b₁ — на 183.",
+  "argument": "Два меченых носителя, независимые выключения и пустое разделяющее место на открытой линии. Сравнение g=1…41, конечной области зависимости для произвольной задержки и возврата на кольце.",
+  "limit": "Фиксированная топология QD и приготовленная пара на месте 31. Шестиместная модель дополнительно задаёт захват. Отождествление исполненного расщепления с радиальным срезом и собственное время на обеих ветвях BH1 открыты.",
+  "next_test": "Получить третью последовательную запись с сохранением первых двух из того же материального правила."
+}
