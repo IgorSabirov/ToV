@@ -1,0 +1,410 @@
+{
+  "run_id": "RUN-20261130-10a77109a152",
+  "experiment_id": "EXP-q01-pair-read",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "09b67906a5a88b7d98ccfd1035fa5cce6f61c787",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q01-pair-read/protocol.json",
+        "sha256": "4d60ca1dd5c8f8ca3febfd4fd43accf2bd1bf2fa1d3a4d65b91f3e2852f3ecc6"
+      },
+      {
+        "path": "experiments/EXP-q01-pair-read/audit.py",
+        "sha256": "df19531e37e7558bcc7c3122e03802292524b252162f4679bfcbd40319778d6d"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q01-confirm/confirm.py",
+        "sha256": "4c1587bd5dd16c0432e67a51c50e74ead32a425ba9e946228e9f8cde1ab09190"
+      },
+      {
+        "path": "experiments/EXP-q01-permission/permission.py",
+        "sha256": "7749aba2b09c00f2f2e3b86b166d0cb48fdc23ef0003f516989c75adf90dcad7"
+      },
+      {
+        "path": "experiments/EXP-q01-signal/signal_trace.py",
+        "sha256": "f3b6dadfec584f3dbb6a14727aea549a1764f352dfb9a6815fb2d4f313923029"
+      },
+      {
+        "path": "experiments/EXP-q01-exchange/exchange.py",
+        "sha256": "51c7ad6cd13b3ca6fea374e1fc823bbace5e09a6ec9200a9dd309ab4132a39a9"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "4d60ca1dd5c8f8ca3febfd4fd43accf2bd1bf2fa1d3a4d65b91f3e2852f3ecc6",
+    "config_path": "experiments/EXP-q01-pair-read/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q01-pair-read/PROTOCOL.md",
+        "sha256": "2a1b71f5fa1d4dd64f1dcd896c85d6390fe8ca6b32c80c2609e13f1a572c564d"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "python": "3.12.14"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q01-pair-read/audit.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:05:08.497470+00:00",
+    "finished_at_utc": "2026-11-30T20:05:13.773899+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "profile": "fast",
+      "assertions": {
+        "old_pairs": true,
+        "raw_histories": true,
+        "all_fault_masks": true
+      },
+      "cases": [
+        {
+          "case": "A",
+          "totals": {
+            "old_partial_fixed_with_retry": 20,
+            "indistinguishable_full_slots": 20
+          },
+          "counts_by_erased": {
+            "0": {
+              "0": 20
+            },
+            "1": {
+              "0": 80
+            },
+            "2": {
+              "0": 120
+            },
+            "3": {
+              "0": 80
+            },
+            "4": {
+              "1": 20
+            }
+          },
+          "example": {
+            "sender": 13,
+            "reader": 0,
+            "rank": 4,
+            "lost_final": [
+              131,
+              155
+            ],
+            "lost_reply": [
+              624,
+              648
+            ],
+            "local": [
+              [
+                624,
+                null,
+                "ERASURE"
+              ],
+              [
+                625,
+                1,
+                "NO"
+              ],
+              [
+                648,
+                null,
+                "ERASURE"
+              ],
+              [
+                649,
+                1,
+                "NO"
+              ]
+            ],
+            "old_merges": 1,
+            "new_merges": 0,
+            "repeated_contact_photons": [
+              1,
+              1
+            ],
+            "all_erased_merges": 1,
+            "erased_interval": [
+              600,
+              696
+            ],
+            "equal_raw_samples": 720
+          }
+        },
+        {
+          "case": "A′",
+          "totals": {
+            "old_partial_fixed_with_retry": 20,
+            "indistinguishable_full_slots": 20
+          },
+          "counts_by_erased": {
+            "0": {
+              "0": 20
+            },
+            "1": {
+              "0": 80
+            },
+            "2": {
+              "0": 120
+            },
+            "3": {
+              "0": 80
+            },
+            "4": {
+              "1": 20
+            }
+          },
+          "example": {
+            "sender": 0,
+            "reader": 2,
+            "rank": 1,
+            "lost_final": [
+              144,
+              168
+            ],
+            "lost_reply": [
+              358,
+              382
+            ],
+            "local": [
+              [
+                358,
+                null,
+                "ERASURE"
+              ],
+              [
+                359,
+                1,
+                "NO"
+              ],
+              [
+                382,
+                null,
+                "ERASURE"
+              ],
+              [
+                383,
+                1,
+                "NO"
+              ]
+            ],
+            "old_merges": 1,
+            "new_merges": 0,
+            "repeated_contact_photons": [
+              0,
+              1
+            ],
+            "all_erased_merges": 1,
+            "erased_interval": [
+              312,
+              408
+            ],
+            "equal_raw_samples": 720
+          }
+        },
+        {
+          "case": "B",
+          "totals": {
+            "old_partial_fixed_with_retry": 20,
+            "indistinguishable_full_slots": 20
+          },
+          "counts_by_erased": {
+            "0": {
+              "0": 20
+            },
+            "1": {
+              "0": 80
+            },
+            "2": {
+              "0": 120
+            },
+            "3": {
+              "0": 80
+            },
+            "4": {
+              "1": 20
+            }
+          },
+          "example": {
+            "sender": 0,
+            "reader": 2,
+            "rank": 4,
+            "lost_final": [
+              139,
+              163
+            ],
+            "lost_reply": [
+              641,
+              665
+            ],
+            "local": [
+              [
+                641,
+                null,
+                "ERASURE"
+              ],
+              [
+                642,
+                1,
+                "NO"
+              ],
+              [
+                665,
+                null,
+                "ERASURE"
+              ],
+              [
+                666,
+                1,
+                "NO"
+              ]
+            ],
+            "old_merges": 1,
+            "new_merges": 0,
+            "repeated_contact_photons": [
+              0,
+              0
+            ],
+            "all_erased_merges": 1,
+            "erased_interval": [
+              600,
+              696
+            ],
+            "equal_raw_samples": 720
+          }
+        },
+        {
+          "case": "B′",
+          "totals": {
+            "old_partial_fixed_with_retry": 20,
+            "indistinguishable_full_slots": 20
+          },
+          "counts_by_erased": {
+            "0": {
+              "0": 20
+            },
+            "1": {
+              "0": 80
+            },
+            "2": {
+              "0": 120
+            },
+            "3": {
+              "0": 80
+            },
+            "4": {
+              "1": 20
+            }
+          },
+          "example": {
+            "sender": 0,
+            "reader": 2,
+            "rank": 4,
+            "lost_final": [
+              139,
+              163
+            ],
+            "lost_reply": [
+              641,
+              665
+            ],
+            "local": [
+              [
+                641,
+                null,
+                "ERASURE"
+              ],
+              [
+                642,
+                1,
+                "NO"
+              ],
+              [
+                665,
+                null,
+                "ERASURE"
+              ],
+              [
+                666,
+                1,
+                "NO"
+              ]
+            ],
+            "old_merges": 1,
+            "new_merges": 0,
+            "repeated_contact_photons": [
+              0,
+              1
+            ],
+            "all_erased_merges": 1,
+            "erased_interval": [
+              600,
+              696
+            ],
+            "equal_raw_samples": 720
+          }
+        }
+      ],
+      "dependencies": {
+        "python": "3.12.14"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "42101230be73878f4c32edee5b2418f2230d723c47b75a66113dc1fb9bddfd44"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Достаточно любого одного из четырёх отсчётов отрицательного ответа. Все 80 прежних отказов дают общий останов и успешный повтор. При потере полного слота сохраняется контрпример.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Проверена потеря разрешения одним швом и чтений его ответа другим при исправных переносе, подготовке и записи. Длительность в секундах и энергия h не откалиброваны."
+    ],
+    "next_test": "Передать фактически прочитанный отказ через третий шов вне потерянного слота и повторно сравнить местные истории. Буфер и цена передачи должны быть явными."
+  }
+}

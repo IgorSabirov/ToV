@@ -1,0 +1,46 @@
+{
+  "id": "EXP-q01-return-choice",
+  "version": 1,
+  "question_ids": [
+    "Q-01"
+  ],
+  "package": "A",
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "data_paths": [
+    "experiments/EXP-q01-return-choice/PROTOCOL.md"
+  ],
+  "entry": "audit_choice.py",
+  "code_paths": [
+    "experiments/EXP-q01-return-choice/choice.py",
+    "experiments/EXP-q01-offer-erasure/check.py",
+    "experiments/EXP-q01-offer-erasure/listener.py",
+    "experiments/EXP-q01-material-restart/audit.py",
+    "experiments/EXP-q01-material-restart/restart.py",
+    "experiments/EXP-q01-missing-receipt/missing.py",
+    "experiments/EXP-q01-local-witness/witness.py",
+    "experiments/EXP-q01-confirm/confirm.py",
+    "experiments/EXP-q01-permission/permission.py",
+    "experiments/EXP-q01-signal/signal_trace.py",
+    "experiments/EXP-q01-exchange/exchange.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "observable": "Время двух местных чтений возврата, фактически зарегистрированные разрешения обеих версий, действительный выбор, именованная квитанция и конечный контакт.",
+  "criterion": "После двух пропусков полный местный возврат выбирает 816 либо 864 до ответного слота шва 15. С разрешением контакт даёт пять слияний и 2h, без обоих ранних разрешений все пять ждут при верном выборе начала.",
+  "argument": "Сравнить положительные возвраты исходной пары, сохранить две раздельные истории разрешений и удалить у читателя только два окончательных отсчёта.",
+  "limit": "Кольцо A, один порт 15, два допустимых начала, калиброванная длительность записи и исправное исполнение обратной перестановки. Физическая калибровка h открыта.",
+  "next_test": "Проверить, различимы ли для шва 15 своевременный поздний возврат и задержанный на 48 тактов ранний возврат при двух пропущенных проходах предложения."
+}

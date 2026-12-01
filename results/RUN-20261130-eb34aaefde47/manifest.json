@@ -1,0 +1,465 @@
+{
+  "run_id": "RUN-20261130-eb34aaefde47",
+  "experiment_id": "EXP-q01-second-lap",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "837689be39c6aa5d1530e633555716c6544b9244",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q01-second-lap/protocol.json",
+        "sha256": "2b996c95b42495ed7bdfd33de12f800f617f57c7d5cbdb1372c8bdd92faed38b"
+      },
+      {
+        "path": "experiments/EXP-q01-second-lap/audit.py",
+        "sha256": "4e6c07d0c81a17b35e934801451d8b6dcc69aa915c3443a258b917798f782b83"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q01-local-witness/witness.py",
+        "sha256": "a365465849d4e3d64bc967459705acc87c59f15d414be74263bdffa805d6d1e1"
+      },
+      {
+        "path": "experiments/EXP-q01-confirm/confirm.py",
+        "sha256": "33bbfa74faf2f280be6da7432c305b1d2bfec2604e7f029173e69aa9c136cccd"
+      },
+      {
+        "path": "experiments/EXP-q01-permission/permission.py",
+        "sha256": "7749aba2b09c00f2f2e3b86b166d0cb48fdc23ef0003f516989c75adf90dcad7"
+      },
+      {
+        "path": "experiments/EXP-q01-signal/signal_trace.py",
+        "sha256": "f3b6dadfec584f3dbb6a14727aea549a1764f352dfb9a6815fb2d4f313923029"
+      },
+      {
+        "path": "experiments/EXP-q01-exchange/exchange.py",
+        "sha256": "51c7ad6cd13b3ca6fea374e1fc823bbace5e09a6ec9200a9dd309ab4132a39a9"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "2b996c95b42495ed7bdfd33de12f800f617f57c7d5cbdb1372c8bdd92faed38b",
+    "config_path": "experiments/EXP-q01-second-lap/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q01-second-lap/PROTOCOL.md",
+        "sha256": "b047d988a7cf0b9a5eab7df3db4cfdc265b207b2b8c7c41d86133bc1f0b75625"
+      },
+      {
+        "path": "experiments/EXP-q01-local-witness/placements.csv",
+        "sha256": "a077eea3b490862aea8d369bf9fc2734019e1e9da652e11e582831479bd150b4"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "python": "3.12.14"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q01-second-lap/audit.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:30:25.578679+00:00",
+    "finished_at_utc": "2026-11-30T20:30:29.438505+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "profile": "fast",
+      "assertions": {
+        "all_placements": true,
+        "matched_trajectories_per_condition": true,
+        "forecast_A": true,
+        "old_control_A": true,
+        "blackout_600_to_744": true,
+        "last_restore_before_contact": true
+      },
+      "placements": 80,
+      "contact": 768,
+      "matched_pairs_by_scenario": {
+        "old": 80,
+        "two_laps": 80,
+        "lose_early": 80,
+        "lose_late": 80,
+        "lose_both": 80
+      },
+      "partial_residuals_h": {
+        "-1": 40,
+        "0": 24,
+        "1": 8,
+        "2": 8
+      },
+      "first_repeat_range": [
+        726,
+        753
+      ],
+      "restore_range": [
+        744,
+        756
+      ],
+      "example_A": {
+        "old": {
+          "differences": [],
+          "bits_at_repeat": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "events": [
+            [
+              705,
+              15,
+              "relay_no"
+            ],
+            [
+              729,
+              15,
+              "restore_relay"
+            ]
+          ],
+          "exact_hold": false,
+          "healthy_matches": true,
+          "executions": [
+            1,
+            5
+          ],
+          "vertices": [
+            23,
+            19
+          ],
+          "photons": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "residual_h": [
+            1,
+            0
+          ]
+        },
+        "two_laps": {
+          "differences": [
+            744,
+            745
+          ],
+          "bits_at_repeat": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "events": [
+            [
+              705,
+              15,
+              "relay_no"
+            ],
+            [
+              753,
+              15,
+              "restore_relay"
+            ]
+          ],
+          "exact_hold": true,
+          "healthy_matches": true,
+          "executions": [
+            0,
+            5
+          ],
+          "vertices": [
+            24,
+            19
+          ],
+          "photons": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "residual_h": [
+            0,
+            0
+          ]
+        },
+        "lose_early": {
+          "differences": [
+            745
+          ],
+          "bits_at_repeat": [
+            [
+              null,
+              0
+            ],
+            [
+              null,
+              1
+            ]
+          ],
+          "events": [
+            [
+              705,
+              15,
+              "relay_no"
+            ],
+            [
+              753,
+              15,
+              "restore_relay"
+            ]
+          ],
+          "exact_hold": true,
+          "healthy_matches": true,
+          "executions": [
+            0,
+            5
+          ],
+          "vertices": [
+            24,
+            19
+          ],
+          "photons": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "residual_h": [
+            0,
+            0
+          ]
+        },
+        "lose_late": {
+          "differences": [
+            744
+          ],
+          "bits_at_repeat": [
+            [
+              1,
+              null
+            ],
+            [
+              0,
+              null
+            ]
+          ],
+          "events": [
+            [
+              705,
+              15,
+              "relay_no"
+            ],
+            [
+              753,
+              15,
+              "restore_relay"
+            ]
+          ],
+          "exact_hold": true,
+          "healthy_matches": true,
+          "executions": [
+            0,
+            5
+          ],
+          "vertices": [
+            24,
+            19
+          ],
+          "photons": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "residual_h": [
+            0,
+            0
+          ]
+        },
+        "lose_both": {
+          "differences": [],
+          "bits_at_repeat": [
+            [
+              null,
+              null
+            ],
+            [
+              null,
+              null
+            ]
+          ],
+          "events": [
+            [
+              705,
+              15,
+              "relay_no"
+            ],
+            [
+              753,
+              15,
+              "restore_relay"
+            ]
+          ],
+          "exact_hold": false,
+          "healthy_matches": true,
+          "executions": [
+            1,
+            5
+          ],
+          "vertices": [
+            23,
+            19
+          ],
+          "photons": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "residual_h": [
+            1,
+            0
+          ]
+        }
+      },
+      "continuous_blackout_A": {
+        "differences": [
+          744,
+          745
+        ],
+        "bits_at_repeat": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "events": [
+          [
+            705,
+            15,
+            "relay_no"
+          ],
+          [
+            753,
+            15,
+            "restore_relay"
+          ]
+        ],
+        "exact_hold": true,
+        "healthy_matches": true,
+        "executions": [
+          0,
+          5
+        ],
+        "vertices": [
+          24,
+          19
+        ],
+        "photons": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "residual_h": [
+          0,
+          0
+        ]
+      },
+      "placements_csv_sha256": "dbc927c75d311f2cc42fed323fffeca4a57b48e225910906e1009f33d3a5aa58",
+      "dependencies": {
+        "python": "3.12.14"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "3dada651d36bcd08c1acb37743ba06bd0f1509def315bc58723f175d5f216375"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Во всех размещениях при утрате первого прохода достаточно одного из двух отсчётов второго для общего ожидания. В исправном контроле все пять слияний сохраняют именованный эталон.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Пять адресуемых швов, известный период 24, сохранная нейтральная пара, общий срок контакта 768 и хотя бы одно доставленное чтение из второго прохода после полного стирания первого. Физическая калибровка h открыта."
+    ],
+    "next_test": "Для шва с полностью стёртыми обоими проходами сравнить безопасное ожидание и возможность исправного контакта при тех же местных наблюдениях."
+  }
+}

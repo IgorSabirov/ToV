@@ -1,0 +1,34 @@
+{
+  "id": "EXP-q01-electric-ring",
+  "version": 1,
+  "question_ids": [
+    "Q-01"
+  ],
+  "package": "A",
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "data_paths": [
+    "experiments/EXP-q01-electric-ring/PROTOCOL.md"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q01-electric-ring/model.py",
+    "experiments/EXP-q01-electric-ring/controls.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "observable": "Энергия статической пары, локальный тепловой отклик и доступность цветового возбуждения при штатном ходе A и B.",
+  "criterion": "Формула двух дуг совпадает с перебором представлений, две схемы Z согласуются и штатный шаг A высвобождает 2h ниже первой ненулевой цветовой энергии в исследованном режиме.",
+  "argument": "Физический след по представлениям SU(3), полный перебор узловых битов, матрица переноса, проверка Вейля и именованный F.",
+  "limit": "Электрическое SU(3) в одном пространственном измерении при выбранной связи поля с четвёркой. Размерный масштаб h и реализация не измерены.",
+  "next_test": "Проверить материальные и радиационные носители на A и B."
+}

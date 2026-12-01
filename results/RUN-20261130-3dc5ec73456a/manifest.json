@@ -1,0 +1,732 @@
+{
+  "run_id": "RUN-20261130-3dc5ec73456a",
+  "experiment_id": "EXP-q01-missing-receipt",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "e8bf4fca5d5dd5a84358705d7fc028ed12c291f7",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q01-missing-receipt/protocol.json",
+        "sha256": "43390084419fd65b1838d4318fdd0f8c43753a73c31b4fb22a73a7c4412d4751"
+      },
+      {
+        "path": "experiments/EXP-q01-missing-receipt/audit.py",
+        "sha256": "5d5db934521ac3483aa0c9659f47afcabfb9c3f9a3cd25c94512f9e5b1ff3332"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q01-missing-receipt/missing.py",
+        "sha256": "e89847344d445fb9a46db3089cd02e36bff2abf1e2cbcec8bd2d0a75994bbb8d"
+      },
+      {
+        "path": "experiments/EXP-q01-local-witness/witness.py",
+        "sha256": "533dab7ae524dd75685c95e179e138f5fc8fc1a6702b94f44cd2cb604a543374"
+      },
+      {
+        "path": "experiments/EXP-q01-confirm/confirm.py",
+        "sha256": "33bbfa74faf2f280be6da7432c305b1d2bfec2604e7f029173e69aa9c136cccd"
+      },
+      {
+        "path": "experiments/EXP-q01-permission/permission.py",
+        "sha256": "7749aba2b09c00f2f2e3b86b166d0cb48fdc23ef0003f516989c75adf90dcad7"
+      },
+      {
+        "path": "experiments/EXP-q01-signal/signal_trace.py",
+        "sha256": "f3b6dadfec584f3dbb6a14727aea549a1764f352dfb9a6815fb2d4f313923029"
+      },
+      {
+        "path": "experiments/EXP-q01-exchange/exchange.py",
+        "sha256": "51c7ad6cd13b3ca6fea374e1fc823bbace5e09a6ec9200a9dd309ab4132a39a9"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "43390084419fd65b1838d4318fdd0f8c43753a73c31b4fb22a73a7c4412d4751",
+    "config_path": "experiments/EXP-q01-missing-receipt/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q01-missing-receipt/PROTOCOL.md",
+        "sha256": "152275eade52f361cd7140158ce56160118c9adb88dd0d3a6793621ee80d948f"
+      },
+      {
+        "path": "experiments/EXP-q01-local-witness/placements.csv",
+        "sha256": "a077eea3b490862aea8d369bf9fc2734019e1e9da652e11e582831479bd150b4"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "python": "3.12.14"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q01-missing-receipt/audit.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:39:23.628250+00:00",
+    "finished_at_utc": "2026-11-30T20:39:25.015666+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "profile": "deep",
+      "assertions": {
+        "placements": true,
+        "recovered_contacts": true,
+        "write_cut_four": true,
+        "arrival_705": true,
+        "inverse_while_input_erased": true,
+        "receipt_masks": true,
+        "after_two_holds": true
+      },
+      "placements": 20,
+      "contact_tick": 768,
+      "example_A": {
+        "outcomes": {
+          "refusal": {
+            "contact": {
+              "merging": [],
+              "vertices": 24,
+              "photons": [
+                0,
+                0
+              ],
+              "residual_h": 0,
+              "exact_hold": true,
+              "exact_contact": false
+            },
+            "retry": {
+              "merging": [
+                0,
+                2,
+                10,
+                13,
+                15
+              ],
+              "vertices": 19,
+              "photons": [
+                1,
+                1
+              ],
+              "residual_h": 0,
+              "exact_hold": false,
+              "exact_contact": true
+            },
+            "edits": [
+              {
+                "tick": 696,
+                "action": "relay_no",
+                "pair": [
+                  0,
+                  1
+                ],
+                "raw": 0,
+                "pair_read_available": true
+              },
+              {
+                "tick": 744,
+                "action": "restore_relay",
+                "pair": [
+                  1,
+                  0
+                ],
+                "raw": null,
+                "pair_read_available": false
+              }
+            ],
+            "revoked": {
+              "0": [
+                [
+                  695,
+                  null
+                ]
+              ],
+              "2": [
+                [
+                  646,
+                  0
+                ]
+              ],
+              "10": [
+                [
+                  638,
+                  0
+                ]
+              ],
+              "13": [],
+              "15": [
+                [
+                  633,
+                  0
+                ]
+              ]
+            },
+            "reads_15": [
+              1,
+              0
+            ],
+            "missing_receipt": [
+              [
+                624,
+                null,
+                "ERASURE"
+              ],
+              [
+                625,
+                null,
+                "ERASURE"
+              ],
+              [
+                648,
+                null,
+                "ERASURE"
+              ],
+              [
+                649,
+                null,
+                "ERASURE"
+              ]
+            ],
+            "source_grants": []
+          },
+          "healthy": {
+            "contact": {
+              "merging": [],
+              "vertices": 24,
+              "photons": [
+                0,
+                0
+              ],
+              "residual_h": 0,
+              "exact_hold": true,
+              "exact_contact": false
+            },
+            "retry": {
+              "merging": [
+                0,
+                2,
+                10,
+                13,
+                15
+              ],
+              "vertices": 19,
+              "photons": [
+                1,
+                1
+              ],
+              "residual_h": 0,
+              "exact_hold": false,
+              "exact_contact": true
+            },
+            "edits": [
+              {
+                "tick": 696,
+                "action": "relay_no",
+                "pair": [
+                  0,
+                  1
+                ],
+                "raw": 0,
+                "pair_read_available": true
+              },
+              {
+                "tick": 744,
+                "action": "restore_relay",
+                "pair": [
+                  1,
+                  0
+                ],
+                "raw": null,
+                "pair_read_available": false
+              }
+            ],
+            "revoked": {
+              "0": [
+                [
+                  695,
+                  null
+                ]
+              ],
+              "2": [
+                [
+                  718,
+                  1
+                ]
+              ],
+              "10": [
+                [
+                  710,
+                  1
+                ]
+              ],
+              "13": [
+                [
+                  707,
+                  1
+                ]
+              ],
+              "15": [
+                [
+                  705,
+                  1
+                ]
+              ]
+            },
+            "reads_15": [
+              1,
+              0
+            ],
+            "missing_receipt": [
+              [
+                624,
+                null,
+                "ERASURE"
+              ],
+              [
+                625,
+                null,
+                "ERASURE"
+              ],
+              [
+                648,
+                null,
+                "ERASURE"
+              ],
+              [
+                649,
+                null,
+                "ERASURE"
+              ]
+            ],
+            "source_grants": [
+              131,
+              155
+            ]
+          }
+        },
+        "cut": {
+          "merging": [
+            2,
+            10,
+            13,
+            15
+          ],
+          "vertices": 20,
+          "photons": [
+            0,
+            0
+          ],
+          "residual_h": -3,
+          "exact_hold": false,
+          "exact_contact": false
+        },
+        "cut_reads_15": [
+          0,
+          1
+        ],
+        "changed_at_15": [
+          705,
+          706,
+          729,
+          730
+        ],
+        "actuator": {
+          "working": [],
+          "blocked_inverse": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ]
+          ]
+        },
+        "after_two_holds": {
+          "merging": [
+            0,
+            2,
+            10,
+            13,
+            15
+          ],
+          "vertices": 19,
+          "photons": [
+            1,
+            1
+          ],
+          "residual_h": 0,
+          "exact_hold": false,
+          "exact_contact": true
+        },
+        "masks": {
+          "receipt_ticks": [
+            624,
+            625,
+            648,
+            649
+          ],
+          "counts_by_mask": {
+            "healthy": [
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              0
+            ],
+            "refusal": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "pairs": [
+        {
+          "source": 0,
+          "reader": 2,
+          "writer_refusal_healthy": [
+            15,
+            2
+          ],
+          "retry_merges": [
+            5,
+            5
+          ],
+          "cut_merges": 4
+        },
+        {
+          "source": 0,
+          "reader": 10,
+          "writer_refusal_healthy": [
+            15,
+            10
+          ],
+          "retry_merges": [
+            5,
+            5
+          ],
+          "cut_merges": 4
+        },
+        {
+          "source": 0,
+          "reader": 13,
+          "writer_refusal_healthy": [
+            15,
+            13
+          ],
+          "retry_merges": [
+            5,
+            5
+          ],
+          "cut_merges": 4
+        },
+        {
+          "source": 0,
+          "reader": 15,
+          "writer_refusal_healthy": [
+            15,
+            15
+          ],
+          "retry_merges": [
+            5,
+            5
+          ],
+          "cut_merges": 4
+        },
+        {
+          "source": 2,
+          "reader": 0,
+          "writer_refusal_healthy": [
+            0,
+            0
+          ],
+          "retry_merges": [
+            5,
+            5
+          ],
+          "cut_merges": 4
+        },
+        {
+          "source": 2,
+          "reader": 10,
+          "writer_refusal_healthy": [
+            0,
+            10
+          ],
+          "retry_merges": [
+            5,
+            5
+          ],
+          "cut_merges": 4
+        },
+        {
+          "source": 2,
+          "reader": 13,
+          "writer_refusal_healthy": [
+            0,
+            13
+          ],
+          "retry_merges": [
+            5,
+            5
+          ],
+          "cut_merges": 4
+        },
+        {
+          "source": 2,
+          "reader": 15,
+          "writer_refusal_healthy": [
+            0,
+            15
+          ],
+          "retry_merges": [
+            5,
+            5
+          ],
+          "cut_merges": 4
+        },
+        {
+          "source": 10,
+          "reader": 0,
+          "writer_refusal_healthy": [
+            0,
+            0
+          ],
+          "retry_merges": [
+            5,
+            5
+          ],
+          "cut_merges": 4
+        },
+        {
+          "source": 10,
+          "reader": 2,
+          "writer_refusal_healthy": [
+            0,
+            2
+          ],
+          "retry_merges": [
+            5,
+            5
+          ],
+          "cut_merges": 4
+        },
+        {
+          "source": 10,
+          "reader": 13,
+          "writer_refusal_healthy": [
+            0,
+            13
+          ],
+          "retry_merges": [
+            5,
+            5
+          ],
+          "cut_merges": 4
+        },
+        {
+          "source": 10,
+          "reader": 15,
+          "writer_refusal_healthy": [
+            0,
+            15
+          ],
+          "retry_merges": [
+            5,
+            5
+          ],
+          "cut_merges": 4
+        },
+        {
+          "source": 13,
+          "reader": 0,
+          "writer_refusal_healthy": [
+            0,
+            0
+          ],
+          "retry_merges": [
+            5,
+            5
+          ],
+          "cut_merges": 4
+        },
+        {
+          "source": 13,
+          "reader": 2,
+          "writer_refusal_healthy": [
+            0,
+            2
+          ],
+          "retry_merges": [
+            5,
+            5
+          ],
+          "cut_merges": 4
+        },
+        {
+          "source": 13,
+          "reader": 10,
+          "writer_refusal_healthy": [
+            0,
+            10
+          ],
+          "retry_merges": [
+            5,
+            5
+          ],
+          "cut_merges": 4
+        },
+        {
+          "source": 13,
+          "reader": 15,
+          "writer_refusal_healthy": [
+            0,
+            15
+          ],
+          "retry_merges": [
+            5,
+            5
+          ],
+          "cut_merges": 4
+        },
+        {
+          "source": 15,
+          "reader": 0,
+          "writer_refusal_healthy": [
+            0,
+            0
+          ],
+          "retry_merges": [
+            5,
+            5
+          ],
+          "cut_merges": 4
+        },
+        {
+          "source": 15,
+          "reader": 2,
+          "writer_refusal_healthy": [
+            0,
+            2
+          ],
+          "retry_merges": [
+            5,
+            5
+          ],
+          "cut_merges": 4
+        },
+        {
+          "source": 15,
+          "reader": 10,
+          "writer_refusal_healthy": [
+            0,
+            10
+          ],
+          "retry_merges": [
+            5,
+            5
+          ],
+          "cut_merges": 4
+        },
+        {
+          "source": 15,
+          "reader": 13,
+          "writer_refusal_healthy": [
+            0,
+            13
+          ],
+          "retry_merges": [
+            5,
+            5
+          ],
+          "cut_merges": 4
+        }
+      ],
+      "dependencies": {
+        "python": "3.12.14"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "64e514a4f664154f55adbd1b20df8b48964be672152f552be371913555d264cb"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "При полном стирании квитанции на A обе ветви согласованно ждут и после восстановления связи дают пять слияний и обмен 2h на той же материи. Выключение исходящей записи в исправном контроле оставляет четыре слияния.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Кольцо A, пять калиброванных швов, синхронные слоты, сохранный исполнитель перестановок, восстановленное чтение и новая эпоха контроллеров для повтора. Физическая калибровка h открыта."
+    ],
+    "next_test": "Проверить, каким локальным материальным событием запускается новая попытка и очищается память предшествующей эпохи после общего ожидания."
+  }
+}
