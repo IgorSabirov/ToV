@@ -1,0 +1,12 @@
+{
+  "start_tick_unit": 0.001,
+  "window_width_ticks": 100,
+  "threshold_rad": 0.000020,
+  "prediction_comparison_tolerance_rad": 0.0000002,
+  "windows": [
+    {"start_tick": 120, "omit_12_contrast_rad": 0.003762286821, "gap_contrast_rad": 0.003780936133, "signed_gap_minus_probe_rad": 0.000018649312, "within_threshold": true},
+    {"start_tick": 130, "omit_12_contrast_rad": 0.003971226836, "gap_contrast_rad": 0.003993445733, "signed_gap_minus_probe_rad": 0.000022218897, "within_threshold": false}
+  ],
+  "source_geometry": "RUN-20261130-519e46296663",
+  "source_two_windows": "RUN-20261130-553384902059"
+}

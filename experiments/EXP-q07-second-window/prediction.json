@@ -1,0 +1,14 @@
+{
+  "first_window": [0.0, 0.10],
+  "second_window": [0.10, 0.20],
+  "absolute_tolerance_rad": 0.000020,
+  "predicted_second_window_A_minus_B_rad": {
+    "full": 0.002825733,
+    "omit_12": 0.003336571,
+    "omit_03": 0.002820448,
+    "instantaneous_gap": 0.003349286,
+    "fresh_full": 0.003122440
+  },
+  "initial_geometry_run": "RUN-20261130-519e46296663",
+  "first_window_signal_run": "RUN-20261130-5e2632b7776e"
+}

@@ -1,0 +1,18 @@
+{
+  "observable": "line frequency divided by the frequency on the common initial slice",
+  "reference": {"a": 1.0, "c": 1.0},
+  "time_A": 0.15,
+  "time_bracket_B": [0.12, 0.15],
+  "optical_stations": [512, 1024],
+  "clock_length_tolerance": 1e-8,
+  "ratios": {"A": 0.8700654, "B": 0.8697133},
+  "A_minus_B": 0.0003521,
+  "tolerance_in_units_of_f0": 0.0001,
+  "common_transverse_control_max_contrast": 1e-7,
+  "signal_duration": 48.0,
+  "sample_interval": 0.125,
+  "clock_gain": 1.37,
+  "clock_origin": 0.8,
+  "signal_decimal_places": 9,
+  "minimum_rising_crossings": 5
+}
