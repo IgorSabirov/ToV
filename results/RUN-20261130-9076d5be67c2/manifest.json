@@ -1,0 +1,542 @@
+{
+  "run_id": "RUN-20261130-9076d5be67c2",
+  "experiment_id": "EXP-q10-causal-seam",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "50fde5787adf09460354dec55db42cf480f665d5",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q10-causal-seam/protocol.json",
+        "sha256": "fcf1262b6964d41fbecea331c1cbcc3e4394e21d09e6e1a223ba774b8321184f"
+      },
+      {
+        "path": "experiments/EXP-q10-causal-seam/check.py",
+        "sha256": "0a804b5b177724675a1350375209e69e70915a49500459760830b0dba48feac5"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q10-causal-seam/causal.py",
+        "sha256": "47d9cae2f85de8bed0ade30e6998c8172b274dd276dbe194c51f7a25b98c699f"
+      },
+      {
+        "path": "experiments/EXP-q10-causal-seam/contact.py",
+        "sha256": "83b39b42812cc3bc830210e9ede0ea993f4be56cd9d5f5b2103235e4ca62f9d5"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/check.py",
+        "sha256": "f107c4897709a6d39418f0a213caa0fa950b9edc26bfced3eb5c6afb1cd09c96"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "fcf1262b6964d41fbecea331c1cbcc3e4394e21d09e6e1a223ba774b8321184f",
+    "config_path": "experiments/EXP-q10-causal-seam/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q10-causal-seam/PROTOCOL.md",
+        "sha256": "ae6ad1d275ee97df3b53a0aa828807fe4491178a6be0a56ebeb8928a22f27288"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q10-causal-seam/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T18:50:30.550507+00:00",
+    "finished_at_utc": "2026-11-30T18:50:31.084308+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "native_named_states": true,
+        "original_event": true,
+        "local_information": true,
+        "all_causal_cuts": true,
+        "boosted_prefixes": true,
+        "earliest_signal": true,
+        "coordinate_leak": true,
+        "global_momentum_leak": true,
+        "revocation": true,
+        "mirrored_veto": true,
+        "transfer": true,
+        "table_control": true
+      },
+      "profile": "deep",
+      "seam_distance": "1/4",
+      "speeds": [
+        "-9/10",
+        "-17/20",
+        "-4/5",
+        "-3/4",
+        "-7/10",
+        "-13/20",
+        "-3/5",
+        "-11/20",
+        "-1/2",
+        "-9/20",
+        "-2/5",
+        "-7/20",
+        "-3/10",
+        "-1/4",
+        "-1/5",
+        "-3/20",
+        "-1/10",
+        "-1/20",
+        "0",
+        "1/20",
+        "1/10",
+        "3/20",
+        "1/5",
+        "1/4",
+        "3/10",
+        "7/20",
+        "2/5",
+        "9/20",
+        "1/2",
+        "11/20",
+        "3/5",
+        "13/20",
+        "7/10",
+        "3/4",
+        "4/5",
+        "17/20",
+        "9/10"
+      ],
+      "primary": [
+        {
+          "j": [
+            0,
+            0
+          ],
+          "lead_over_d": "0",
+          "at_L": "wait",
+          "at_R": "wait",
+          "reference": "join",
+          "history_at_L": [
+            [
+              "0",
+              "prepare/send",
+              0,
+              true
+            ]
+          ],
+          "delivery_t": "1/4",
+          "decision_t": "1/4",
+          "Q_read_t": "3/8",
+          "native_QI": true,
+          "paths": 4,
+          "prefix_visits": 17,
+          "disagreements": 0,
+          "cuts": 8,
+          "slice_prefixes": 370,
+          "slice_errors": 0
+        },
+        {
+          "j": [
+            0,
+            1
+          ],
+          "lead_over_d": "0",
+          "at_L": "wait",
+          "at_R": "veto",
+          "reference": "veto",
+          "history_at_L": [
+            [
+              "0",
+              "prepare/send",
+              0,
+              true
+            ]
+          ],
+          "delivery_t": "1/4",
+          "decision_t": "1/4",
+          "Q_read_t": "3/8",
+          "native_QI": true,
+          "paths": 4,
+          "prefix_visits": 17,
+          "disagreements": 0,
+          "cuts": 8,
+          "slice_prefixes": 370,
+          "slice_errors": 0
+        },
+        {
+          "j": [
+            0,
+            0
+          ],
+          "lead_over_d": "1/2",
+          "at_L": "wait",
+          "at_R": "wait",
+          "reference": "join",
+          "history_at_L": [
+            [
+              "-1/8",
+              "prepare/send",
+              0,
+              true
+            ]
+          ],
+          "delivery_t": "1/8",
+          "decision_t": "1/8",
+          "Q_read_t": "1/4",
+          "native_QI": true,
+          "paths": 18,
+          "prefix_visits": 79,
+          "disagreements": 0,
+          "cuts": 15,
+          "slice_prefixes": 518,
+          "slice_errors": 0
+        },
+        {
+          "j": [
+            0,
+            1
+          ],
+          "lead_over_d": "1/2",
+          "at_L": "wait",
+          "at_R": "veto",
+          "reference": "veto",
+          "history_at_L": [
+            [
+              "-1/8",
+              "prepare/send",
+              0,
+              true
+            ]
+          ],
+          "delivery_t": "1/8",
+          "decision_t": "1/8",
+          "Q_read_t": "1/4",
+          "native_QI": true,
+          "paths": 18,
+          "prefix_visits": 79,
+          "disagreements": 0,
+          "cuts": 15,
+          "slice_prefixes": 518,
+          "slice_errors": 0
+        },
+        {
+          "j": [
+            0,
+            0
+          ],
+          "lead_over_d": "1",
+          "at_L": "join",
+          "at_R": "join",
+          "reference": "join",
+          "history_at_L": [
+            [
+              "-1/4",
+              "prepare/send",
+              0,
+              true
+            ],
+            [
+              "0",
+              "receive/final",
+              true
+            ]
+          ],
+          "delivery_t": "0",
+          "decision_t": "0",
+          "Q_read_t": "1/8",
+          "native_QI": true,
+          "paths": 4,
+          "prefix_visits": 17,
+          "disagreements": 0,
+          "cuts": 8,
+          "slice_prefixes": 370,
+          "slice_errors": 0
+        },
+        {
+          "j": [
+            0,
+            1
+          ],
+          "lead_over_d": "1",
+          "at_L": "veto",
+          "at_R": "veto",
+          "reference": "veto",
+          "history_at_L": [
+            [
+              "-1/4",
+              "prepare/send",
+              0,
+              true
+            ],
+            [
+              "0",
+              "receive/final",
+              false
+            ]
+          ],
+          "delivery_t": "0",
+          "decision_t": "0",
+          "Q_read_t": "1/8",
+          "native_QI": true,
+          "paths": 4,
+          "prefix_visits": 17,
+          "disagreements": 0,
+          "cuts": 8,
+          "slice_prefixes": 370,
+          "slice_errors": 0
+        },
+        {
+          "j": [
+            0,
+            0
+          ],
+          "lead_over_d": "3/2",
+          "at_L": "join",
+          "at_R": "join",
+          "reference": "join",
+          "history_at_L": [
+            [
+              "-3/8",
+              "prepare/send",
+              0,
+              true
+            ],
+            [
+              "-1/8",
+              "receive/final",
+              true
+            ]
+          ],
+          "delivery_t": "-1/8",
+          "decision_t": "0",
+          "Q_read_t": "1/8",
+          "native_QI": true,
+          "paths": 12,
+          "prefix_visits": 53,
+          "disagreements": 0,
+          "cuts": 13,
+          "slice_prefixes": 518,
+          "slice_errors": 0
+        },
+        {
+          "j": [
+            0,
+            1
+          ],
+          "lead_over_d": "3/2",
+          "at_L": "veto",
+          "at_R": "veto",
+          "reference": "veto",
+          "history_at_L": [
+            [
+              "-3/8",
+              "prepare/send",
+              0,
+              true
+            ],
+            [
+              "-1/8",
+              "receive/final",
+              false
+            ]
+          ],
+          "delivery_t": "-1/8",
+          "decision_t": "0",
+          "Q_read_t": "1/8",
+          "native_QI": true,
+          "paths": 12,
+          "prefix_visits": 53,
+          "disagreements": 0,
+          "cuts": 13,
+          "slice_prefixes": 518,
+          "slice_errors": 0
+        }
+      ],
+      "stale": [
+        {
+          "j": [
+            0,
+            0
+          ],
+          "current": "wait",
+          "using_prior": "join",
+          "required": "join",
+          "corrected_in_D": true,
+          "history_at_L": [
+            [
+              "0",
+              "prepare/send",
+              0,
+              true
+            ],
+            [
+              "0",
+              "receive/prior",
+              true
+            ]
+          ],
+          "paths": 4,
+          "prefix_visits": 18,
+          "disagreements": 0,
+          "cuts": 9
+        },
+        {
+          "j": [
+            0,
+            1
+          ],
+          "current": "wait",
+          "using_prior": "join",
+          "required": "veto",
+          "corrected_in_D": true,
+          "history_at_L": [
+            [
+              "0",
+              "prepare/send",
+              0,
+              true
+            ],
+            [
+              "0",
+              "receive/prior",
+              true
+            ]
+          ],
+          "paths": 4,
+          "prefix_visits": 18,
+          "disagreements": 0,
+          "cuts": 9
+        }
+      ],
+      "coordinate_past_sees_remote": {
+        "-1/2": false,
+        "0": false,
+        "1/2": true
+      },
+      "global_energy_momentum": [
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          5
+        ]
+      ],
+      "transfer": {
+        "A": [
+          {
+            "lead": "0",
+            "native": {
+              "join": 9,
+              "veto": 16
+            },
+            "original_L": {
+              "wait": 15,
+              "veto": 10
+            },
+            "comparisons": 25,
+            "errors": 0
+          },
+          {
+            "lead": "1/4",
+            "native": {
+              "join": 9,
+              "veto": 16
+            },
+            "original_L": {
+              "join": 9,
+              "veto": 16
+            },
+            "comparisons": 25,
+            "errors": 0
+          }
+        ],
+        "B": [
+          {
+            "lead": "0",
+            "native": {
+              "join": 25
+            },
+            "original_L": {
+              "wait": 25
+            },
+            "comparisons": 25,
+            "errors": 0
+          },
+          {
+            "lead": "1/4",
+            "native": {
+              "join": 25
+            },
+            "original_L": {
+              "join": 25
+            },
+            "comparisons": 25,
+            "errors": 0
+          }
+        ]
+      },
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "68557eda8abf3794f74ccbcdfdf57b81acbf57488969b0a7ade076ab45ff6a03"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "На двух основных приготовлениях при h<d истории в I_L совпадают при различных требуемых исходах. При h≥d одно окончательное разрешение различает их вовремя. После доставки на обоих концах результаты совпадают с нативным шагом, включая проверку переноса. Доступ к правой записи только по координатному времени и использование устаревшего разрешения различимы.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Приготовленное четырёхплиточное окружение, заданная геометрия расстояния, идеальные каналы, неподвижные порты и окончательность зафиксированных входов. У позднего решения события другие. Физическое время на шаг и внутренний механизм передачи ADD открыты."
+    ],
+    "next_test": "Предъявить носитель разрешения внутри микродинамики ADD и измерить доступность его бита на левой мировой линии до исходного контакта."
+  }
+}

@@ -1,0 +1,432 @@
+{
+  "assertions": {
+    "native_named_states": true,
+    "original_event": true,
+    "local_information": true,
+    "all_causal_cuts": true,
+    "boosted_prefixes": true,
+    "earliest_signal": true,
+    "coordinate_leak": true,
+    "global_momentum_leak": true,
+    "revocation": true,
+    "mirrored_veto": true,
+    "transfer": true,
+    "table_control": true
+  },
+  "profile": "deep",
+  "seam_distance": "1/4",
+  "speeds": [
+    "-9/10",
+    "-17/20",
+    "-4/5",
+    "-3/4",
+    "-7/10",
+    "-13/20",
+    "-3/5",
+    "-11/20",
+    "-1/2",
+    "-9/20",
+    "-2/5",
+    "-7/20",
+    "-3/10",
+    "-1/4",
+    "-1/5",
+    "-3/20",
+    "-1/10",
+    "-1/20",
+    "0",
+    "1/20",
+    "1/10",
+    "3/20",
+    "1/5",
+    "1/4",
+    "3/10",
+    "7/20",
+    "2/5",
+    "9/20",
+    "1/2",
+    "11/20",
+    "3/5",
+    "13/20",
+    "7/10",
+    "3/4",
+    "4/5",
+    "17/20",
+    "9/10"
+  ],
+  "primary": [
+    {
+      "j": [
+        0,
+        0
+      ],
+      "lead_over_d": "0",
+      "at_L": "wait",
+      "at_R": "wait",
+      "reference": "join",
+      "history_at_L": [
+        [
+          "0",
+          "prepare/send",
+          0,
+          true
+        ]
+      ],
+      "delivery_t": "1/4",
+      "decision_t": "1/4",
+      "Q_read_t": "3/8",
+      "native_QI": true,
+      "paths": 4,
+      "prefix_visits": 17,
+      "disagreements": 0,
+      "cuts": 8,
+      "slice_prefixes": 370,
+      "slice_errors": 0
+    },
+    {
+      "j": [
+        0,
+        1
+      ],
+      "lead_over_d": "0",
+      "at_L": "wait",
+      "at_R": "veto",
+      "reference": "veto",
+      "history_at_L": [
+        [
+          "0",
+          "prepare/send",
+          0,
+          true
+        ]
+      ],
+      "delivery_t": "1/4",
+      "decision_t": "1/4",
+      "Q_read_t": "3/8",
+      "native_QI": true,
+      "paths": 4,
+      "prefix_visits": 17,
+      "disagreements": 0,
+      "cuts": 8,
+      "slice_prefixes": 370,
+      "slice_errors": 0
+    },
+    {
+      "j": [
+        0,
+        0
+      ],
+      "lead_over_d": "1/2",
+      "at_L": "wait",
+      "at_R": "wait",
+      "reference": "join",
+      "history_at_L": [
+        [
+          "-1/8",
+          "prepare/send",
+          0,
+          true
+        ]
+      ],
+      "delivery_t": "1/8",
+      "decision_t": "1/8",
+      "Q_read_t": "1/4",
+      "native_QI": true,
+      "paths": 18,
+      "prefix_visits": 79,
+      "disagreements": 0,
+      "cuts": 15,
+      "slice_prefixes": 518,
+      "slice_errors": 0
+    },
+    {
+      "j": [
+        0,
+        1
+      ],
+      "lead_over_d": "1/2",
+      "at_L": "wait",
+      "at_R": "veto",
+      "reference": "veto",
+      "history_at_L": [
+        [
+          "-1/8",
+          "prepare/send",
+          0,
+          true
+        ]
+      ],
+      "delivery_t": "1/8",
+      "decision_t": "1/8",
+      "Q_read_t": "1/4",
+      "native_QI": true,
+      "paths": 18,
+      "prefix_visits": 79,
+      "disagreements": 0,
+      "cuts": 15,
+      "slice_prefixes": 518,
+      "slice_errors": 0
+    },
+    {
+      "j": [
+        0,
+        0
+      ],
+      "lead_over_d": "1",
+      "at_L": "join",
+      "at_R": "join",
+      "reference": "join",
+      "history_at_L": [
+        [
+          "-1/4",
+          "prepare/send",
+          0,
+          true
+        ],
+        [
+          "0",
+          "receive/final",
+          true
+        ]
+      ],
+      "delivery_t": "0",
+      "decision_t": "0",
+      "Q_read_t": "1/8",
+      "native_QI": true,
+      "paths": 4,
+      "prefix_visits": 17,
+      "disagreements": 0,
+      "cuts": 8,
+      "slice_prefixes": 370,
+      "slice_errors": 0
+    },
+    {
+      "j": [
+        0,
+        1
+      ],
+      "lead_over_d": "1",
+      "at_L": "veto",
+      "at_R": "veto",
+      "reference": "veto",
+      "history_at_L": [
+        [
+          "-1/4",
+          "prepare/send",
+          0,
+          true
+        ],
+        [
+          "0",
+          "receive/final",
+          false
+        ]
+      ],
+      "delivery_t": "0",
+      "decision_t": "0",
+      "Q_read_t": "1/8",
+      "native_QI": true,
+      "paths": 4,
+      "prefix_visits": 17,
+      "disagreements": 0,
+      "cuts": 8,
+      "slice_prefixes": 370,
+      "slice_errors": 0
+    },
+    {
+      "j": [
+        0,
+        0
+      ],
+      "lead_over_d": "3/2",
+      "at_L": "join",
+      "at_R": "join",
+      "reference": "join",
+      "history_at_L": [
+        [
+          "-3/8",
+          "prepare/send",
+          0,
+          true
+        ],
+        [
+          "-1/8",
+          "receive/final",
+          true
+        ]
+      ],
+      "delivery_t": "-1/8",
+      "decision_t": "0",
+      "Q_read_t": "1/8",
+      "native_QI": true,
+      "paths": 12,
+      "prefix_visits": 53,
+      "disagreements": 0,
+      "cuts": 13,
+      "slice_prefixes": 518,
+      "slice_errors": 0
+    },
+    {
+      "j": [
+        0,
+        1
+      ],
+      "lead_over_d": "3/2",
+      "at_L": "veto",
+      "at_R": "veto",
+      "reference": "veto",
+      "history_at_L": [
+        [
+          "-3/8",
+          "prepare/send",
+          0,
+          true
+        ],
+        [
+          "-1/8",
+          "receive/final",
+          false
+        ]
+      ],
+      "delivery_t": "-1/8",
+      "decision_t": "0",
+      "Q_read_t": "1/8",
+      "native_QI": true,
+      "paths": 12,
+      "prefix_visits": 53,
+      "disagreements": 0,
+      "cuts": 13,
+      "slice_prefixes": 518,
+      "slice_errors": 0
+    }
+  ],
+  "stale": [
+    {
+      "j": [
+        0,
+        0
+      ],
+      "current": "wait",
+      "using_prior": "join",
+      "required": "join",
+      "corrected_in_D": true,
+      "history_at_L": [
+        [
+          "0",
+          "prepare/send",
+          0,
+          true
+        ],
+        [
+          "0",
+          "receive/prior",
+          true
+        ]
+      ],
+      "paths": 4,
+      "prefix_visits": 18,
+      "disagreements": 0,
+      "cuts": 9
+    },
+    {
+      "j": [
+        0,
+        1
+      ],
+      "current": "wait",
+      "using_prior": "join",
+      "required": "veto",
+      "corrected_in_D": true,
+      "history_at_L": [
+        [
+          "0",
+          "prepare/send",
+          0,
+          true
+        ],
+        [
+          "0",
+          "receive/prior",
+          true
+        ]
+      ],
+      "paths": 4,
+      "prefix_visits": 18,
+      "disagreements": 0,
+      "cuts": 9
+    }
+  ],
+  "coordinate_past_sees_remote": {
+    "-1/2": false,
+    "0": false,
+    "1/2": true
+  },
+  "global_energy_momentum": [
+    [
+      10,
+      4
+    ],
+    [
+      10,
+      5
+    ]
+  ],
+  "transfer": {
+    "A": [
+      {
+        "lead": "0",
+        "native": {
+          "join": 9,
+          "veto": 16
+        },
+        "original_L": {
+          "wait": 15,
+          "veto": 10
+        },
+        "comparisons": 25,
+        "errors": 0
+      },
+      {
+        "lead": "1/4",
+        "native": {
+          "join": 9,
+          "veto": 16
+        },
+        "original_L": {
+          "join": 9,
+          "veto": 16
+        },
+        "comparisons": 25,
+        "errors": 0
+      }
+    ],
+    "B": [
+      {
+        "lead": "0",
+        "native": {
+          "join": 25
+        },
+        "original_L": {
+          "wait": 25
+        },
+        "comparisons": 25,
+        "errors": 0
+      },
+      {
+        "lead": "1/4",
+        "native": {
+          "join": 25
+        },
+        "original_L": {
+          "join": 25
+        },
+        "comparisons": 25,
+        "errors": 0
+      }
+    ]
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}
