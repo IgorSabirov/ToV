@@ -57,3 +57,4 @@ ID,Collection,Repository,Branch_or_ref,README_path,Status,Git_blob_SHA
 "S02","01_SPATIAL_S.md","milc-qcd/milc_qcd","develop","README_CMAKE.md","FETCHED_ROOT_VARIANT","faefa580f8a085d892576f8df231a9843af9394a"
 "S02","01_SPATIAL_S.md","milc-qcd/milc_qcd","develop","README_RELEASE_NOTES","FETCHED_ROOT_VARIANT","aeb8125d4b415b6abcf64f90d9de26746e89d2b0"
 "S02","01_SPATIAL_S.md","milc-qcd/milc_qcd","develop","README_UNPACK","FETCHED_ROOT_VARIANT","1249388cb82cf1e3ba1bb9110124eae8270afad7"
+"S02","01_SPATIAL_S.md","milc-qcd/milc_qcd","551dc47950876bda2ff784dde86eff0d861b6997","smooth_inst/README.smooth_inst.04oct01","FETCHED_NESTED","2f109390a48cd4e2c3fdd5bb1d35f57727f39eb1"
