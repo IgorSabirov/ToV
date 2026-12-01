@@ -1,0 +1,267 @@
+{
+  "source": {
+    "bins": 1536,
+    "width": 0.0625,
+    "half_window": 48.0,
+    "projected_continuum_fidelity": 0.9999703667220032,
+    "emitted_norm": 0.9999999999999994,
+    "residual_emitter_population": 5.992334961896373e-43,
+    "discrete_fidelity": 0.9999999999999991,
+    "max_excitation_balance_error": 2.886579864025407e-15
+  },
+  "branches": {
+    "large": {
+      "horizon": 1.0,
+      "source_peak": 0.999999999999999,
+      "absorbed_charge": 22.869149992226017,
+      "flux_error": 1.1626255513874639e-10,
+      "boundary_extraction_error": 1.8102427453685302e-10,
+      "ray": {
+        "initial_B": 2275.6944820973154,
+        "initial_radial": -160.6571427048433,
+        "endpoint": 0.1,
+        "status": "cutoff",
+        "readings": [
+          {
+            "r": 0.4,
+            "v": 0.0,
+            "tau": 0.0,
+            "modulus": 0.6891263210419518,
+            "radial": -160.6571427048433,
+            "B": 2275.6944820973154
+          },
+          {
+            "r": 0.2,
+            "v": 0.009874855847632927,
+            "tau": 11.38515937470387,
+            "modulus": 0.22820732087319565,
+            "radial": -11720.00813856533,
+            "B": 2805526.682539608
+          },
+          {
+            "r": 0.1,
+            "v": 0.01105756371948427,
+            "tau": 56.67192968774324,
+            "modulus": 0.1757817706981805,
+            "radial": -158026.30090618413,
+            "B": 125495310.18508573
+          }
+        ],
+        "phase_clock_error": 3.208569410162454e-09,
+        "largest_phase_step": 0.3063909131868954,
+        "min_B": 2272.2351849419856,
+        "max_radial": -160.6571427048433,
+        "min_modulus": 0.11535216661440587
+      },
+      "intervals": [
+        11.38515937470387,
+        45.28677031303937
+      ],
+      "adjacent_ratio": 3.9777019207706337
+    },
+    "small": {
+      "horizon": 0.5,
+      "source_peak": 0.999999999999999,
+      "absorbed_charge": 3.2088823125263963,
+      "flux_error": 5.956801718554061e-11,
+      "boundary_extraction_error": 3.7147233311576944e-10,
+      "ray": {
+        "initial_B": 57.89672428567459,
+        "initial_radial": -7.110699131424793,
+        "endpoint": 0.1,
+        "status": "cutoff",
+        "readings": [
+          {
+            "r": 0.4,
+            "v": 0.0,
+            "tau": 0.0,
+            "modulus": 1.1752750768985631,
+            "radial": -7.110699131424793,
+            "B": 57.89672428567459
+          },
+          {
+            "r": 0.2,
+            "v": 0.08894779348694454,
+            "tau": 5.439785494976314,
+            "modulus": 0.4209343058368874,
+            "radial": -443.32782181913797,
+            "B": 29019.561581499624
+          },
+          {
+            "r": 0.1,
+            "v": 0.09711871791672531,
+            "tau": 23.721682579421486,
+            "modulus": 0.17990546002823113,
+            "radial": -19415.780162627,
+            "B": 12466022.310577974
+          }
+        ],
+        "phase_clock_error": 1.291518003654346e-10,
+        "largest_phase_step": 0.10905289399003948,
+        "min_B": 57.89672428567459,
+        "max_radial": -7.110699131424793,
+        "min_modulus": 0.1778022749996587
+      },
+      "intervals": [
+        5.439785494976314,
+        18.281897084445173
+      ],
+      "adjacent_ratio": 3.360775365375832
+    }
+  },
+  "emitted_branches": {
+    "large": {
+      "horizon": 1.0,
+      "source_peak": 0.999983131502272,
+      "absorbed_charge": 22.868297716409728,
+      "flux_error": 1.1778156228103853e-10,
+      "boundary_extraction_error": 7.56037563924875e-11,
+      "ray": {
+        "initial_B": 2275.697970850987,
+        "initial_radial": -160.6572658639277,
+        "endpoint": 0.1,
+        "status": "cutoff",
+        "readings": [
+          {
+            "r": 0.4,
+            "v": 0.0,
+            "tau": 0.0,
+            "modulus": 0.6891148719279636,
+            "radial": -160.6572658639277,
+            "B": 2275.697970850987
+          },
+          {
+            "r": 0.2,
+            "v": 0.009874855805381475,
+            "tau": 11.385159281351845,
+            "modulus": 0.22820369559049847,
+            "radial": -11720.000056736313,
+            "B": 2805522.8132963413
+          },
+          {
+            "r": 0.1,
+            "v": 0.011057563677080804,
+            "tau": 56.6719297843747,
+            "modulus": 0.17577884792056886,
+            "radial": -158026.42625728497,
+            "B": 125495509.27829272
+          }
+        ],
+        "phase_clock_error": 3.2034535024649813e-09,
+        "largest_phase_step": 0.30639069067058244,
+        "min_B": 2272.2387155319784,
+        "max_radial": -160.6572658639277,
+        "min_modulus": 0.1153503400102244
+      },
+      "transmitted_norm": 0.9999703882707718,
+      "intervals": [
+        11.385159281351845,
+        45.28677050302285
+      ],
+      "adjacent_ratio": 3.977701970072536,
+      "max_interval_refinement": 2.3045562613788206e-07,
+      "band_norm_refinement": 1.0387368742925673e-10
+    },
+    "small": {
+      "horizon": 0.5,
+      "source_peak": 0.999983131502272,
+      "absorbed_charge": 3.208720223653066,
+      "flux_error": 5.687805781917632e-11,
+      "boundary_extraction_error": 3.2305697811278713e-10,
+      "ray": {
+        "initial_B": 57.89691433442227,
+        "initial_radial": -7.110711268882238,
+        "endpoint": 0.1,
+        "status": "cutoff",
+        "readings": [
+          {
+            "r": 0.4,
+            "v": 0.0,
+            "tau": 0.0,
+            "modulus": 1.1752568458375199,
+            "radial": -7.110711268882238,
+            "B": 57.89691433442227
+          },
+          {
+            "r": 0.2,
+            "v": 0.08894777592064683,
+            "tau": 5.439784469749154,
+            "modulus": 0.42092806138693634,
+            "radial": -443.3279620949139,
+            "B": 29019.579943066783
+          },
+          {
+            "r": 0.1,
+            "v": 0.09711870031815505,
+            "tau": 23.72168185821178,
+            "modulus": 0.1799029338670131,
+            "radial": -19415.755506319038,
+            "B": 12465990.649125334
+          }
+        ],
+        "phase_clock_error": 1.2717649156002153e-10,
+        "largest_phase_step": 0.10905273035799823,
+        "min_B": 57.89691433442227,
+        "max_radial": -7.110711268882238,
+        "min_modulus": 0.17779980303807627
+      },
+      "transmitted_norm": 0.9999703882707718,
+      "intervals": [
+        5.439784469749154,
+        18.281897388462628
+      ],
+      "adjacent_ratio": 3.360776054663369,
+      "max_interval_refinement": 9.825420477227453e-10,
+      "band_norm_refinement": 1.0387368742925673e-10
+    }
+  },
+  "refinement": {
+    "large": {
+      "charge_rel": 4.880882453761615e-08,
+      "max_clock_abs": 2.325457373331119e-07,
+      "max_B_rel": 2.3676478555501035e-09
+    },
+    "small": {
+      "charge_rel": 4.275604315040482e-10,
+      "max_clock_abs": 1.2342162847289728e-09,
+      "max_B_rel": 2.5362676403517526e-09
+    }
+  },
+  "native": {
+    "cuts": 65,
+    "stations": 6,
+    "reunions": 64,
+    "patterns": {
+      "([4, 8], [12])": 65
+    },
+    "tested": 975,
+    "positive": 0,
+    "inertia": {
+      "(1, 0, 2)": 390,
+      "(2, 1, 0)": 585
+    },
+    "unit_tetrahedron_pass": true
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "assertions": {
+    "one_emitted_quantum": true,
+    "source_shape_verified": true,
+    "source_excitation_conserved": true,
+    "common_source_peak": true,
+    "boundary_coefficient_converged": true,
+    "conserved_mono_flux": true,
+    "numerical_refinement": true,
+    "inward_timelike_nodeless_samples": true,
+    "phase_agrees_with_clock": true,
+    "emitted_port_passband": true,
+    "emitted_clock_convergence": true,
+    "equal_emitted_boundary": true,
+    "source_absorption_differs": true,
+    "native_events": true,
+    "all_native_quadruples": true,
+    "native_volume_unresolved": true
+  }
+}
