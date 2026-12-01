@@ -11,7 +11,8 @@ class Packet:
         self.coupling = coupling
         nodes, weights = leggauss(frequencies)
         self.omega = w = 2 + nodes
-        self.weights = weights*(15/16)*(1-nodes**2)**2
+        self.quadrature = weights
+        self.set_spectrum((15/16)*(1-nodes**2)**2)
         self.tolerance = tolerance
 
         # The regular horizon series on both sides uses the same complex value.
@@ -41,6 +42,10 @@ class Packet:
             outer/radii/6, scaled.T, 5)[0]
         self.low_order = np.polynomial.polynomial.polyfit(
             outer/radii[:5]/6, scaled[:, :5].T, 4)[0]
+
+    def set_spectrum(self, spectrum):
+        self.spectrum = spectrum
+        self.weights = self.quadrature*spectrum
 
     def f(self, r):
         h = self.horizon
@@ -129,10 +134,9 @@ class Packet:
     def report(self):
         # Integrated inward KG current per unit solid angle, for Fourier
         # convention J(v)=integral a(w)exp(-iwv)dw. Parseval supplies 2*pi.
-        spectrum = (15/16)*(1-(self.omega-2)**2)**2
         charge = 2*np.pi*self.horizon**3*np.sum(
-            self.weights*spectrum*self.omega/abs(self.boundary)**2)
-        return dict(horizon=self.horizon, source_peak=float(sum(self.weights)),
+            self.quadrature*abs(self.spectrum)**2*self.omega/abs(self.boundary)**2)
+        return dict(horizon=self.horizon, source_peak=float(abs(sum(self.weights))),
                     absorbed_charge=charge, flux_error=self.check_flux(),
                     boundary_extraction_error=max(abs(self.low_order/self.boundary-1)),
                     ray=self.track())

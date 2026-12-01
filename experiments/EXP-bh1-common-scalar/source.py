@@ -31,9 +31,17 @@ def prepare(half_window, width):
         excitation *= np.cos(angle)
         total += emitted[i]**2
         balance_error = max(balance_error,abs(total+excitation**2-1))
-    return dict(bins=len(mid), width=width, half_window=half_window,
+    report = dict(bins=len(mid), width=width, half_window=half_window,
                 projected_continuum_fidelity=captured,
                 emitted_norm=float(emitted @ emitted),
                 residual_emitter_population=excitation**2,
                 discrete_fidelity=float((target @ emitted)**2),
                 max_excitation_balance_error=balance_error)
+
+    def emitted_spectrum(omega):
+        detuning = omega-2
+        phases = np.exp(1j*detuning[:,None]*mid)
+        return (np.sqrt(width/(2*np.pi))*np.sinc(width*detuning/(2*np.pi))
+                * np.sum(phases*emitted,axis=1))
+
+    return report, emitted_spectrum
