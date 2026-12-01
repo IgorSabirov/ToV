@@ -1,0 +1,77 @@
+name: SU3 164 checkpoint transport
+on:
+  pull_request:
+    types: [synchronize, opened, reopened]
+    paths:
+      - '.github/workflows/164-checkpoint-transport.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  send:
+    if: github.event.number == 24 && github.event.pull_request.head.repo.full_name == github.repository && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    outputs:
+      manifest: ${{ steps.sample.outputs.manifest }}
+      boot: ${{ steps.sample.outputs.boot }}
+    steps:
+      - name: Check included storage and headroom
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          limit=$(gh api "repos/$GITHUB_REPOSITORY/actions/cache/storage-limit" --jq .max_cache_size_gb)
+          used=$(gh api "repos/$GITHUB_REPOSITORY/actions/cache/usage" --jq .active_caches_size_in_bytes)
+          [[ "$limit" =~ ^[0-9]+$ && "$used" =~ ^[0-9]+$ ]]
+          (( limit > 0 && limit <= 10 && used + 2300000000 <= limit * 1073741824 ))
+      - name: Generate four nonscientific checkpoint-sized files
+        id: sample
+        run: |
+          set -euo pipefail
+          mkdir -p probe
+          for s in 13501 13502 13503 13504; do
+            head -c 509608064 /dev/urandom > "probe/$s.bin"
+          done
+          (cd probe && sha256sum *.bin > SHA256SUMS)
+          echo "manifest=$(sha256sum probe/SHA256SUMS | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          echo "boot=$(cat /proc/sys/kernel/random/boot_id)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/save@0400d5f644dc74513175e3cd8d07132dd4860809
+        with:
+          path: probe
+          key: su3-164-probe-${{ github.run_id }}-${{ github.run_attempt }}
+  receive:
+    needs: send
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/cache/restore@0400d5f644dc74513175e3cd8d07132dd4860809
+        with:
+          path: probe
+          key: su3-164-probe-${{ github.run_id }}-${{ github.run_attempt }}
+          fail-on-cache-miss: true
+      - name: Verify all bytes on a distinct host
+        env:
+          MANIFEST: ${{ needs.send.outputs.manifest }}
+          PREVIOUS_BOOT: ${{ needs.send.outputs.boot }}
+        run: |
+          set -euo pipefail
+          test "$(cat /proc/sys/kernel/random/boot_id)" != "$PREVIOUS_BOOT"
+          cd probe
+          echo "$MANIFEST  SHA256SUMS" | sha256sum -c -
+          for s in 13501 13502 13503 13504; do test "$(stat -c %s "$s.bin")" = 509608064; done
+          sha256sum -c SHA256SUMS
+          echo 'Two distinct runners verified 2,038,432,256 synthetic bytes. No lattice measurements.' >> "$GITHUB_STEP_SUMMARY"
+  clean:
+    needs: [send, receive]
+    if: always() && needs.send.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    permissions:
+      actions: write
+    steps:
+      - name: Remove only the probe produced by this attempt
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CACHE_KEY: su3-164-probe-${{ github.run_id }}-${{ github.run_attempt }}
+        run: gh api --method DELETE "repos/$GITHUB_REPOSITORY/actions/caches" -f key="$CACHE_KEY" -f ref="$GITHUB_REF"
