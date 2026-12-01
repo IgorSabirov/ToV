@@ -98,5 +98,10 @@
     "autonomous release upon the sixth distinct face response while keeping the cargo isolated from filling waves",
     "formation of the six material inputs from six distinct shell faces",
     "areal radius and proper clock on both BH1 branches"
-  ]
+  ],
+  "source_commit": "68eb8641374f8482f1eb137aff2469a04ca01bcd",
+  "runs": {
+    "deep": "RUN-20261201-432b4d08b3cd",
+    "fast": "RUN-20261201-b7d752b8d3fb"
+  }
 }
