@@ -1,0 +1,606 @@
+{
+  "run_id": "RUN-20261130-4aabb7165206",
+  "experiment_id": "EXP-q10-natural-switch",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "b80215a9a6f8f8a30cbb275bd8a880766728ee8b",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q10-natural-switch/protocol.json",
+        "sha256": "1a2d1b08c5eff5f39d3e326525fa6113b4c8d9ca978789661f8a117d60ae4657"
+      },
+      {
+        "path": "experiments/EXP-q10-natural-switch/check.py",
+        "sha256": "1ed84eb5396380cf84d8580425e508a67686357d04d82e6d5789e88dcfb382e6"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q10-natural-switch/receiver.py",
+        "sha256": "7782e19cd69766f0e273d9a874b5f4b78d00815c738d3229c476091da79d126b"
+      },
+      {
+        "path": "experiments/EXP-q10-lorentz/axis.py",
+        "sha256": "202ef9b51c07569c2559587058d0d9bdb6c9b606fe9ac00004e70fc8fd4cf82e"
+      },
+      {
+        "path": "experiments/EXP-q10-lorentz/seams.py",
+        "sha256": "39d942e722b6933550d5970a75d60ad20dc5e8b0ee0973b4b5b8425a4fc4d7b5"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/check.py",
+        "sha256": "f107c4897709a6d39418f0a213caa0fa950b9edc26bfced3eb5c6afb1cd09c96"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "1a2d1b08c5eff5f39d3e326525fa6113b4c8d9ca978789661f8a117d60ae4657",
+    "config_path": "experiments/EXP-q10-natural-switch/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q10-natural-switch/registration.json",
+        "sha256": "73dc4b5eb13b970cbf936820f5cbb18b97318e4fcf2c82085e1207ddee17bb66"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q10-natural-switch/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T19:07:08.263078+00:00",
+    "finished_at_utc": "2026-11-30T19:07:08.967507+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "named_gaps_and_renaming": true,
+        "matched_full_outputs_11": true,
+        "source_jump_at_I_and_Q_transport": true,
+        "matched_55_tensors": true,
+        "receiver_analytic_ode_agreement": true,
+        "flat_control": true,
+        "raw_record_controls": true,
+        "area_conditioned_ratio_grid": true
+      },
+      "cases": [
+        {
+          "word": [
+            1,
+            1,
+            5,
+            6,
+            5,
+            6
+          ],
+          "gap": 2,
+          "named_seams": [
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "table": "A",
+          "after_Q_word": [
+            1,
+            1,
+            11,
+            11
+          ],
+          "source_tensors": [
+            [
+              "5/8",
+              "1/4",
+              "1/4"
+            ],
+            [
+              "5/8",
+              "1/4",
+              "13/32"
+            ],
+            [
+              "5/8",
+              "1/4",
+              "13/32"
+            ]
+          ],
+          "kk_before_I_after_I_after_Q": [
+            "3/8",
+            "17/32",
+            "17/32"
+          ],
+          "forecasts": {
+            "radius": {
+              "radius": 0.5,
+              "area_density": 0.25,
+              "J": 1.2373132968402452,
+              "K": 1.5614184824142476,
+              "raw_D_over_C": 1.745718934001409,
+              "raw_D_over_M": 1.2619426998818142,
+              "raw_intervals": [
+                0.3572962375233296,
+                0.49426872309682257,
+                0.6237388068919413
+              ]
+            },
+            "affine": {
+              "radius": 0.5000000000000001,
+              "area_density": 0.2500000000000001,
+              "J": 1.2373132968402452,
+              "K": 1.5614184824142476,
+              "raw_D_over_C": 1.745718934001409,
+              "raw_D_over_M": 1.2619426998818142,
+              "raw_intervals": [
+                0.3572962375233296,
+                0.49426872309682257,
+                0.6237388068919413
+              ]
+            }
+          }
+        },
+        {
+          "word": [
+            1,
+            1,
+            5,
+            6,
+            5,
+            6
+          ],
+          "gap": 2,
+          "named_seams": [
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "table": "B",
+          "after_Q_word": [
+            1,
+            5,
+            7,
+            3
+          ],
+          "source_tensors": [
+            [
+              "5/8",
+              "1/4",
+              "1/4"
+            ],
+            [
+              "5/8",
+              "1/4",
+              "5/32"
+            ],
+            [
+              "5/8",
+              "1/4",
+              "5/32"
+            ]
+          ],
+          "kk_before_I_after_I_after_Q": [
+            "3/8",
+            "9/32",
+            "9/32"
+          ],
+          "forecasts": {
+            "radius": {
+              "radius": 0.5,
+              "area_density": 0.25,
+              "J": 1.2269532029380297,
+              "K": 1.488727850515047,
+              "raw_D_over_C": 1.6644483368743952,
+              "raw_D_over_M": 1.2133534082230508,
+              "raw_intervals": [
+                0.3572962375233296,
+                0.4901301832481942,
+                0.5947011283171849
+              ]
+            },
+            "affine": {
+              "radius": 0.5000000000000001,
+              "area_density": 0.2500000000000001,
+              "J": 1.2269532029380297,
+              "K": 1.488727850515047,
+              "raw_D_over_C": 1.6644483368743952,
+              "raw_D_over_M": 1.2133534082230508,
+              "raw_intervals": [
+                0.3572962375233296,
+                0.4901301832481942,
+                0.5947011283171849
+              ]
+            }
+          }
+        },
+        {
+          "word": [
+            1,
+            5,
+            6,
+            1,
+            5,
+            6
+          ],
+          "gap": 3,
+          "named_seams": [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "table": "A",
+          "after_Q_word": [
+            1,
+            11,
+            1,
+            11
+          ],
+          "source_tensors": [
+            [
+              "5/8",
+              "1/4",
+              "1/4"
+            ],
+            [
+              "5/8",
+              "1/4",
+              "13/32"
+            ],
+            [
+              "5/8",
+              "1/4",
+              "13/32"
+            ]
+          ],
+          "kk_before_I_after_I_after_Q": [
+            "3/8",
+            "17/32",
+            "17/32"
+          ],
+          "forecasts": {
+            "radius": {
+              "radius": 0.75,
+              "area_density": 0.5625,
+              "J": 1.230787226217019,
+              "K": 1.5376857741518437,
+              "raw_D_over_C": 1.719184959518956,
+              "raw_D_over_M": 1.249351424354733,
+              "raw_intervals": [
+                0.3572962375233296,
+                0.4916617579878086,
+                0.6142583176428207
+              ]
+            },
+            "affine": {
+              "radius": 0.7425568751114499,
+              "area_density": 0.5513907127752813,
+              "J": 1.230794764054765,
+              "K": 1.538510919666941,
+              "raw_D_over_C": 1.7201075002504993,
+              "raw_D_over_M": 1.2500141896918926,
+              "raw_intervals": [
+                0.3572962375233296,
+                0.4916647691228599,
+                0.6145879379751632
+              ]
+            }
+          }
+        },
+        {
+          "word": [
+            1,
+            5,
+            6,
+            1,
+            5,
+            6
+          ],
+          "gap": 3,
+          "named_seams": [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "table": "B",
+          "after_Q_word": [
+            5,
+            3,
+            5,
+            3
+          ],
+          "source_tensors": [
+            [
+              "5/8",
+              "1/4",
+              "1/4"
+            ],
+            [
+              "5/8",
+              "1/4",
+              "5/32"
+            ],
+            [
+              "5/8",
+              "1/4",
+              "5/32"
+            ]
+          ],
+          "kk_before_I_after_I_after_Q": [
+            "3/8",
+            "9/32",
+            "9/32"
+          ],
+          "forecasts": {
+            "radius": {
+              "radius": 0.75,
+              "area_density": 0.5625,
+              "J": 1.230787226217019,
+              "K": 1.5014911653750962,
+              "raw_D_over_C": 1.6787181566970468,
+              "raw_D_over_M": 1.2199437347023174,
+              "raw_intervals": [
+                0.3572962375233296,
+                0.4916617579878086,
+                0.5997996812499541
+              ]
+            },
+            "affine": {
+              "radius": 0.7425568751114499,
+              "area_density": 0.5513907127752813,
+              "J": 1.2307827070200872,
+              "K": 1.5010317869372678,
+              "raw_D_over_C": 1.678204555989856,
+              "raw_D_over_M": 1.2195749732066798,
+              "raw_intervals": [
+                0.3572962375233296,
+                0.49165995270720364,
+                0.5996161736496854
+              ]
+            }
+          }
+        },
+        {
+          "word": [
+            1,
+            5,
+            2,
+            1,
+            5,
+            2
+          ],
+          "gap": 3,
+          "named_seams": [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "table": "A",
+          "after_Q_word": [
+            1,
+            3,
+            1,
+            3
+          ],
+          "source_tensors": [
+            [
+              "1/2",
+              "1/8",
+              "1/8"
+            ],
+            [
+              "1/2",
+              "1/8",
+              "1/32"
+            ],
+            [
+              "1/2",
+              "1/8",
+              "1/32"
+            ]
+          ],
+          "kk_before_I_after_I_after_Q": [
+            "3/8",
+            "9/32",
+            "9/32"
+          ],
+          "forecasts": {
+            "radius": {
+              "radius": 0.75,
+              "area_density": 0.5625,
+              "J": 1.230787226217019,
+              "K": 1.5014911653750962,
+              "raw_D_over_C": 1.6787181566970468,
+              "raw_D_over_M": 1.2199437347023174,
+              "raw_intervals": [
+                0.3572962375233296,
+                0.4916617579878086,
+                0.5997996812499541
+              ]
+            },
+            "affine": {
+              "radius": 0.7425568751114499,
+              "area_density": 0.5513907127752813,
+              "J": 1.2307827070200872,
+              "K": 1.5010317869372678,
+              "raw_D_over_C": 1.678204555989856,
+              "raw_D_over_M": 1.2195749732066798,
+              "raw_intervals": [
+                0.3572962375233296,
+                0.49165995270720364,
+                0.5996161736496854
+              ]
+            }
+          }
+        },
+        {
+          "word": [
+            1,
+            5,
+            2,
+            1,
+            5,
+            2
+          ],
+          "gap": 3,
+          "named_seams": [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "table": "B",
+          "after_Q_word": [
+            1,
+            3,
+            1,
+            3
+          ],
+          "source_tensors": [
+            [
+              "1/2",
+              "1/8",
+              "1/8"
+            ],
+            [
+              "1/2",
+              "1/8",
+              "1/32"
+            ],
+            [
+              "1/2",
+              "1/8",
+              "1/32"
+            ]
+          ],
+          "kk_before_I_after_I_after_Q": [
+            "3/8",
+            "9/32",
+            "9/32"
+          ],
+          "forecasts": {
+            "radius": {
+              "radius": 0.75,
+              "area_density": 0.5625,
+              "J": 1.230787226217019,
+              "K": 1.5014911653750962,
+              "raw_D_over_C": 1.6787181566970468,
+              "raw_D_over_M": 1.2199437347023174,
+              "raw_intervals": [
+                0.3572962375233296,
+                0.4916617579878086,
+                0.5997996812499541
+              ]
+            },
+            "affine": {
+              "radius": 0.7425568751114499,
+              "area_density": 0.5513907127752813,
+              "J": 1.2307827070200872,
+              "K": 1.5010317869372678,
+              "raw_D_over_C": 1.678204555989856,
+              "raw_D_over_M": 1.2195749732066798,
+              "raw_intervals": [
+                0.3572962375233296,
+                0.49165995270720364,
+                0.5996161736496854
+              ]
+            }
+          }
+        }
+      ],
+      "receiver_solutions": 36,
+      "max_raw_error": 4.981570711493077e-13,
+      "max_flat_error": 1.1102230246251565e-15,
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      },
+      "scorer_solutions": 16,
+      "max_score_error": 1.2350120925930241e-12,
+      "physical_observations_processed": 0
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "b395f308351361397a381f1b69ed8b41a98085fc6c7124c340afbc23314b5a65"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Совпадение полных выходов двух таблиц при (1,1), нативный скачок на I и устойчивость двух условных прогнозов при независимом оптическом расчёте с допуском 1e-10.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Кинетическая нормировка, круглый экран, продвижение источника на луч и две привязки условны. Физической регистрации площади и четырёх отсчётов нет."
+    ],
+    "next_test": "Зарегистрировать приход изменения источника на +x, синхронную плотность площади и четыре отметки одного зонда без переключения по заданному радиусу."
+  }
+}
