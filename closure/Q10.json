@@ -13,7 +13,8 @@
     "Q-04": [
       "cell_index",
       "joint_state_geometry",
-      "event_to_cut"
+      "event_to_cut",
+      "schwarzschild_shell_clock"
     ],
     "Q-07": [
       "metric_b",
@@ -24,7 +25,8 @@
   "outputs": {
     "Q-04": [
       "background_register",
-      "bounded_null_interval"
+      "bounded_null_interval",
+      "schwarzschild_shell_clock"
     ],
     "Q-07": [
       "orbit_spectrum",
