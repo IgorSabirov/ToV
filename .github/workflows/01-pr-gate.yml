@@ -33,6 +33,13 @@ jobs:
         env:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: .venv/bin/python tools/affected.py
+      - name: Preserve affected experiment runs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: research-runs-${{ github.run_id }}-${{ github.run_attempt }}
+          path: build/runs/
+          if-no-files-found: warn
   research-integrity-gate:
     if: always()
     needs: [integrity]

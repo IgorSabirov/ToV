@@ -254,6 +254,7 @@ def controls(triangulene_rows, gauge, q04_journal):
         contrast_is_over_reference=(
             abs(spectrum['optical_length_A'] - PUBLISHED_LENGTH) < 1e-9
             and abs(spectrum['optical_length_B'] - PUBLISHED_LENGTH) < 1e-9
+            and spectrum['max_constraint'] < 1e-8
             and abs(spectrum['transverse_a']['A'] - spectrum['transverse_a']['B']) > 1e-3
             and abs(spectrum['contrast_over_reference'] - PUBLISHED_CONTRAST_OVER_F0) < 1e-12
             and abs(spectrum['raw_frequency_difference'] - PUBLISHED_CONTRAST_OVER_F0) > 1e-4
