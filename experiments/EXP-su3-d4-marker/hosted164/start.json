@@ -1,0 +1,14 @@
+{
+  "request": "calibration-164-resume-72",
+  "start": 72,
+  "target": 2048,
+  "seeds": [
+    13501,
+    13502,
+    13503,
+    13504
+  ],
+  "cache": "temporary public ToV Actions cache authorized by user",
+  "anchor": "exact raw field, RNG digest, all count-table digests at 36 archived records before extension",
+  "prior_unreachable_run": "excluded; do not combine samples"
+}

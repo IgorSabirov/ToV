@@ -1,0 +1,143 @@
+name: SU3 164 primary calibration
+on:
+  pull_request:
+    types: [synchronize]
+    paths: ['experiments/EXP-su3-d4-marker/hosted164/start.json']
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: su3-164-primary
+  cancel-in-progress: false
+jobs:
+  qualify:
+    if: github.event.number == 24 && github.event.pull_request.head.repo.full_name == github.repository && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      launch: ${{ steps.check.outputs.launch }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          files=$(gh api "repos/$GITHUB_REPOSITORY/commits/$HEAD" --jq '.files[].filename')
+          if ! grep -Fxq 'experiments/EXP-su3-d4-marker/hosted164/start.json' <<< "$files"; then exit 0; fi
+          for id in 142375482291 142375677052; do
+            test "$(gh api "repos/$GITHUB_REPOSITORY/actions/jobs/$id" --jq .conclusion)" = success
+          done
+          old=su3-164-probe-46569112768-1
+          ids=$(gh api "repos/$GITHUB_REPOSITORY/actions/caches?key=$old&ref=refs/pull/24/merge" --jq '.actions_caches[].id')
+          for id in $ids; do
+            key=$(gh api "repos/$GITHUB_REPOSITORY/actions/caches?key=$old&ref=refs/pull/24/merge" --jq ".actions_caches[]|select(.id==$id)|.key")
+            if [[ "$key" == "$old" ]]; then gh api --method DELETE "repos/$GITHUB_REPOSITORY/actions/caches/$id"; fi
+          done
+          echo 'launch=yes' >> "$GITHUB_OUTPUT"
+  stage01:
+    needs: qualify
+    if: needs.qualify.outputs.launch == 'yes'
+    uses: ./.github/workflows/164-stage.yml
+    with:
+      segment: 1
+  stage02:
+    needs: stage01
+    if: needs.stage01.outputs.outcome == 'continue'
+    uses: ./.github/workflows/164-stage.yml
+    with:
+      segment: 2
+  stage03:
+    needs: stage02
+    if: needs.stage02.outputs.outcome == 'continue'
+    uses: ./.github/workflows/164-stage.yml
+    with:
+      segment: 3
+  stage04:
+    needs: stage03
+    if: needs.stage03.outputs.outcome == 'continue'
+    uses: ./.github/workflows/164-stage.yml
+    with:
+      segment: 4
+  stage05:
+    needs: stage04
+    if: needs.stage04.outputs.outcome == 'continue'
+    uses: ./.github/workflows/164-stage.yml
+    with:
+      segment: 5
+  stage06:
+    needs: stage05
+    if: needs.stage05.outputs.outcome == 'continue'
+    uses: ./.github/workflows/164-stage.yml
+    with:
+      segment: 6
+  stage07:
+    needs: stage06
+    if: needs.stage06.outputs.outcome == 'continue'
+    uses: ./.github/workflows/164-stage.yml
+    with:
+      segment: 7
+  stage08:
+    needs: stage07
+    if: needs.stage07.outputs.outcome == 'continue'
+    uses: ./.github/workflows/164-stage.yml
+    with:
+      segment: 8
+  stage09:
+    needs: stage08
+    if: needs.stage08.outputs.outcome == 'continue'
+    uses: ./.github/workflows/164-stage.yml
+    with:
+      segment: 9
+  stage10:
+    needs: stage09
+    if: needs.stage09.outputs.outcome == 'continue'
+    uses: ./.github/workflows/164-stage.yml
+    with:
+      segment: 10
+  stage11:
+    needs: stage10
+    if: needs.stage10.outputs.outcome == 'continue'
+    uses: ./.github/workflows/164-stage.yml
+    with:
+      segment: 11
+  stage12:
+    needs: stage11
+    if: needs.stage11.outputs.outcome == 'continue'
+    uses: ./.github/workflows/164-stage.yml
+    with:
+      segment: 12
+  stage13:
+    needs: stage12
+    if: needs.stage12.outputs.outcome == 'continue'
+    uses: ./.github/workflows/164-stage.yml
+    with:
+      segment: 13
+  stage14:
+    needs: stage13
+    if: needs.stage13.outputs.outcome == 'continue'
+    uses: ./.github/workflows/164-stage.yml
+    with:
+      segment: 14
+  stage15:
+    needs: stage14
+    if: needs.stage14.outputs.outcome == 'continue'
+    uses: ./.github/workflows/164-stage.yml
+    with:
+      segment: 15
+  stage16:
+    needs: stage15
+    if: needs.stage15.outputs.outcome == 'continue'
+    uses: ./.github/workflows/164-stage.yml
+    with:
+      segment: 16
+  require-target:
+    if: always() && needs.qualify.outputs.launch == 'yes'
+    needs: [qualify, stage01, stage02, stage03, stage04, stage05, stage06, stage07, stage08, stage09, stage10, stage11, stage12, stage13, stage14, stage15, stage16]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Require a segment with all four verified endpoints
+        env:
+          DEPS: ${{ toJSON(needs) }}
+        run: jq -e 'any(.[]; .result == "success" and .outputs.outcome == "complete")' <<< "$DEPS"
