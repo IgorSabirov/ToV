@@ -1,0 +1,443 @@
+{
+  "run_id": "RUN-20261201-175cb2189dac",
+  "experiment_id": "EXP-bh1-two-energy-clock",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "f2390aa9337235b54c5f44d5beb10d922556c94a",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-bh1-two-energy-clock/protocol.json",
+        "sha256": "6a87670e0b753174507d3ead8b94cc5df73bd19258146aea8d700d2d34bb80aa"
+      },
+      {
+        "path": "experiments/EXP-bh1-two-energy-clock/check.py",
+        "sha256": "72b640169ee68fabdeb644678ce1afe3de6439d3c7e9c9e035b32fc7675b94c5"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-bh1-two-energy-clock/predict.py",
+        "sha256": "c41e62b0745a340ef24fc08c0ea0640924edf49fd1bd7884fe6c2f8dbc1807b5"
+      },
+      {
+        "path": "experiments/EXP-bh1-two-energy-clock/receiver.py",
+        "sha256": "570511e4f70d7a7772f51881aabac9dfb8a6f453ecac5e2e4b83452a2a4a784c"
+      },
+      {
+        "path": "experiments/EXP-bh1-two-energy-clock/calibrate.py",
+        "sha256": "0222071ab378bd346ac498733a6926a0e9117d6d63d6d6179e6f062ebbc0651e"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "6a87670e0b753174507d3ead8b94cc5df73bd19258146aea8d700d2d34bb80aa",
+    "config_path": "experiments/EXP-bh1-two-energy-clock/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-bh1-two-energy-clock/setup.json",
+        "sha256": "2b6bed90a2e51870cdbda481133d9e8cd60feff123f354598ffa1e008e055a11"
+      },
+      {
+        "path": "experiments/EXP-bh1-two-energy-clock/forecast.json",
+        "sha256": "7edba41cc3ac659d9ca68545f85b643320654ea1dd01622dd6223ee00da99bf2"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 experiments/EXP-bh1-two-energy-clock/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-12-01T01:54:58.652077+00:00",
+    "finished_at_utc": "2026-12-01T01:54:59.928339+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "profile": "fast",
+      "dependencies": {},
+      "assertions": {
+        "locked_forecast_reproduced_from_one_large_interval": true,
+        "calibration_replayed": true,
+        "boundary_and_horizon_preparations_agree": true,
+        "all_intervals_in_finite_forecast_bands": true,
+        "timelike_first_integral_conserved": true,
+        "three_common_background_volumes": true,
+        "deepest_internal_ratios_near_four": true,
+        "deepest_absolute_ratio_near_mass_prediction": true,
+        "wrong_mass_packet_rejected": true,
+        "horizon_normalized_spheres_reverse_contrast": true,
+        "switching_off_coupling_reverses_contrast": true,
+        "origin_independence": true
+      },
+      "packets": [
+        {
+          "branch": "large",
+          "control": "common",
+          "outer": 0.046875,
+          "stamps": [
+            481230982,
+            7354925872,
+            34844461645
+          ],
+          "surface_volumes": [
+            0.002033075857768346,
+            0.00025413448222104325,
+            3.1766810277630406e-05
+          ],
+          "steps": 22163,
+          "max_relative_constraint_error": 7.802708479331955e-10,
+          "intervals": [
+            6873694890,
+            27489535773
+          ],
+          "D": 3.9992371225252334,
+          "observed_minus_expected_ticks": [
+            0,
+            1
+          ],
+          "in_bands": true
+        },
+        {
+          "branch": "small",
+          "control": "common",
+          "outer": 0.046875,
+          "stamps": [
+            190970778,
+            2911777447,
+            13781698142
+          ],
+          "surface_volumes": [
+            0.002033075857768346,
+            0.00025413448222104325,
+            3.1766810277630406e-05
+          ],
+          "steps": 22093,
+          "max_relative_constraint_error": 6.973341903915298e-10,
+          "intervals": [
+            2720806669,
+            10869920695
+          ],
+          "D": 3.995109545580138,
+          "observed_minus_expected_ticks": [
+            0,
+            -1
+          ],
+          "in_bands": true
+        },
+        {
+          "branch": "large",
+          "control": "common",
+          "outer": 0.01171875,
+          "stamps": [
+            7692533148,
+            117645440466,
+            557451836037
+          ],
+          "surface_volumes": [
+            3.1766810277630406e-05,
+            3.970851284703801e-06,
+            4.963564105879751e-07
+          ],
+          "steps": 22176,
+          "max_relative_constraint_error": 7.286796721572841e-10,
+          "intervals": [
+            109952907318,
+            439806395571
+          ],
+          "D": 3.9999524005219356,
+          "observed_minus_expected_ticks": [
+            -10,
+            15
+          ],
+          "in_bands": true
+        },
+        {
+          "branch": "small",
+          "control": "common",
+          "outer": 0.01171875,
+          "stamps": [
+            3041482646,
+            46507909907,
+            220360376012
+          ],
+          "surface_volumes": [
+            3.1766810277630406e-05,
+            3.970851284703801e-06,
+            4.963564105879751e-07
+          ],
+          "steps": 22171,
+          "max_relative_constraint_error": 6.930945817273937e-10,
+          "intervals": [
+            43466427261,
+            173852466105
+          ],
+          "D": 3.9996953294799114,
+          "observed_minus_expected_ticks": [
+            -4,
+            5
+          ],
+          "in_bands": true
+        },
+        {
+          "branch": "large",
+          "control": "common",
+          "outer": 0.0029296875,
+          "stamps": [
+            123073382918,
+            1882293731736,
+            8919169894702
+          ],
+          "surface_volumes": [
+            4.963564105879751e-07,
+            6.204455132349689e-08,
+            7.755568915437111e-09
+          ],
+          "steps": 22176,
+          "max_relative_constraint_error": 7.14851178251763e-10,
+          "intervals": [
+            1759220348818,
+            7036876162966
+          ],
+          "D": 3.9999970257813335,
+          "observed_minus_expected_ticks": [
+            -154,
+            204
+          ],
+          "in_bands": true
+        },
+        {
+          "branch": "small",
+          "control": "common",
+          "outer": 0.0029296875,
+          "stamps": [
+            48649767754,
+            744046392272,
+            3525619651615
+          ],
+          "surface_volumes": [
+            4.963564105879751e-07,
+            6.204455132349689e-08,
+            7.755568915437111e-09
+          ],
+          "steps": 22176,
+          "max_relative_constraint_error": 6.717071343587122e-10,
+          "intervals": [
+            695396624518,
+            2781573259343
+          ],
+          "D": 3.9999809623335327,
+          "observed_minus_expected_ticks": [
+            -62,
+            62
+          ],
+          "in_bands": true
+        },
+        {
+          "branch": "large",
+          "control": "common",
+          "outer": 0.0009765625,
+          "stamps": [
+            1107656634783,
+            16940625819152,
+            80272497331391
+          ],
+          "surface_volumes": [
+            1.8383570762517598e-08,
+            2.2979463453146997e-09,
+            2.8724329316433746e-10
+          ],
+          "steps": 22176,
+          "max_relative_constraint_error": 7.589741057856259e-10,
+          "intervals": [
+            15832969184369,
+            63331871512239
+          ],
+          "D": 3.9999996699774414,
+          "observed_minus_expected_ticks": [
+            -1387,
+            2305
+          ],
+          "in_bands": true
+        },
+        {
+          "branch": "small",
+          "control": "common",
+          "outer": 0.0009765625,
+          "stamps": [
+            437840470477,
+            6696374787122,
+            31730498817760
+          ],
+          "surface_volumes": [
+            1.8383570762517598e-08,
+            2.2979463453146997e-09,
+            2.8724329316433746e-10
+          ],
+          "steps": 22176,
+          "max_relative_constraint_error": 6.997640245032244e-10,
+          "intervals": [
+            6258534316645,
+            25034124030638
+          ],
+          "D": 3.9999978851371054,
+          "observed_minus_expected_ticks": [
+            -550,
+            665
+          ],
+          "in_bands": true
+        },
+        {
+          "branch": "small",
+          "control": "by_horizon",
+          "outer": 0.0234375,
+          "stamps": [
+            761069559,
+            11630990254,
+            55097417520
+          ],
+          "surface_volumes": [
+            0.00025413448222104325,
+            3.1766810277630406e-05,
+            3.970851284703801e-06
+          ],
+          "steps": 22156,
+          "max_relative_constraint_error": 7.376963484517773e-10,
+          "intervals": [
+            10869920695,
+            43466427266
+          ],
+          "D": 3.998780532593389,
+          "observed_minus_expected_ticks": [
+            -1,
+            1
+          ],
+          "in_bands": true
+        },
+        {
+          "branch": "large",
+          "control": "coupling_off",
+          "outer": 0.046875,
+          "stamps": [
+            181747,
+            186630,
+            187851
+          ],
+          "surface_volumes": [
+            0.002033075857768346,
+            0.00025413448222104325,
+            3.1766810277630406e-05
+          ],
+          "steps": 1097,
+          "max_relative_constraint_error": 1.0427936292245477e-09,
+          "intervals": [
+            4883,
+            1221
+          ],
+          "D": 0.2500511980339955,
+          "observed_minus_expected_ticks": [
+            1,
+            -1
+          ],
+          "in_bands": true
+        },
+        {
+          "branch": "small",
+          "control": "coupling_off",
+          "outer": 0.046875,
+          "stamps": [
+            184347,
+            196631,
+            199717
+          ],
+          "surface_volumes": [
+            0.002033075857768346,
+            0.00025413448222104325,
+            3.1766810277630406e-05
+          ],
+          "steps": 1102,
+          "max_relative_constraint_error": 9.45538092267384e-10,
+          "intervals": [
+            12284,
+            3086
+          ],
+          "D": 0.25122110061869096,
+          "observed_minus_expected_ticks": [
+            0,
+            0
+          ],
+          "in_bands": true
+        }
+      ],
+      "calibration_large_first_ticks": 6873694890,
+      "primary_B": [
+        2720806669,
+        10869920695
+      ],
+      "primary_D_B": 3.995109545580138,
+      "comparisons": [
+        {
+          "outer": 0.046875,
+          "D_large": 3.9992371225252334,
+          "D_small": 3.995109545580138,
+          "first_large_over_small": 2.5263444728788262
+        },
+        {
+          "outer": 0.01171875,
+          "D_large": 3.9999524005219356,
+          "D_small": 3.9996953294799114,
+          "first_large_over_small": 2.5296053585856737
+        },
+        {
+          "outer": 0.0029296875,
+          "D_large": 3.9999970257813335,
+          "D_small": 3.9999809623335327,
+          "first_large_over_small": 2.529808582314255
+        },
+        {
+          "outer": 0.0009765625,
+          "D_large": 3.9999996699774414,
+          "D_small": 3.9999978851371054,
+          "first_large_over_small": 2.5298206230586824
+        }
+      ],
+      "by_horizon_first_ratio": 0.6323592492410544,
+      "coupling_off_first_ratio": 0.3975089547378704,
+      "max_relative_constraint_error": 1.0427936292245477e-09
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "1ad6b7fe89c2531a08f9e6c1b3f37e675838cdfcfb68aaacbfd25ca6f42c38ea"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Оба интервала всех 11 пакетов в своих зафиксированных полосах. На r/L=1/1024 внутренние отношения равны 4, межветвевое равно sqrt(32/5) с абсолютным допуском 2e-5. Смена способа выбора сфер или отключение связи обращает знак контраста.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Две заданные геометрии AdS5, массивный радиальный зонд e=2 и выбранная положительная связь. Физическая калибровка поля, чтение из граничной теории и собственный закон ToV для этих сфер открыты."
+    ],
+    "next_test": "Задать одно граничное приготовление поля и независимо извлечь объёмную моду на обеих ветвях до считывания часов."
+  }
+}

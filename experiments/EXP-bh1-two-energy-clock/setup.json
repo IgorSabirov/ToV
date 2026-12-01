@@ -1,0 +1,15 @@
+{
+  "dimension": 5,
+  "units": "AdS radius L=1, c=1; thermodynamic energy in N^2/L",
+  "archive_revision": "9f57d11a156bdccf9baeebb288989b3c75938ae1",
+  "archive_path": "analysis/CCC_BBN_NETWORK_20261114/s3_standard/bh_bridge_20261115/REPORT.md",
+  "energies": {"large": 1.5, "small": 0.234375},
+  "horizon_radii": {"large": 1.0, "small": 0.5},
+  "probe_energy": 2.0,
+  "coupling": 0.01,
+  "primary_outer": 0.046875,
+  "common_outer": [0.046875, 0.01171875, 0.0029296875, 0.0009765625],
+  "absolute_tolerance_rule": "ceil(2 + 2*abs(T/T_cal) + 3e-8*expected_ticks)",
+  "deepest_D_tolerance": 0.00002,
+  "deepest_absolute_ratio_tolerance": 0.00002
+}

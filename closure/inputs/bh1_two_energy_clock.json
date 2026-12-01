@@ -1,0 +1,66 @@
+{
+  "id": "bh1_two_energy_clock",
+  "producer": "Q-04",
+  "consumer": "Q10",
+  "scope": "Сильносвязный AdS5, два седла BH1, заданные e=2 и Ω²=1+0.01 L⁴ K.",
+  "prior_clock_input": "schwarzschild_shell_clock",
+  "prior_named_readout": "named_tidal_clock",
+  "archive_commit": "9f57d11a156bdccf9baeebb288989b3c75938ae1",
+  "forecast_commit": "f2390aa9337235b54c5f44d5beb10d922556c94a",
+  "forecast": "experiments/EXP-bh1-two-energy-clock/forecast.json",
+  "calibration_large_first_ticks": 6873694890,
+  "primary_small_forecast_ticks": [
+    2720806669,
+    10869920696
+  ],
+  "primary_small_observed_ticks": [
+    2720806669,
+    10869920694
+  ],
+  "primary_small_forecast_bands": [
+    [
+      2720806584,
+      2720806754
+    ],
+    [
+      10869920364,
+      10869921028
+    ]
+  ],
+  "primary_small_ratio": 3.9951095452126,
+  "common_sphere_readings": [
+    {
+      "outer": 0.046875,
+      "D_large": 3.9992371219433047,
+      "D_small": 3.9951095452126,
+      "first_large_over_small": 2.5263444728788262
+    },
+    {
+      "outer": 0.01171875,
+      "D_large": 3.9999524000762903,
+      "D_small": 3.999695329019786,
+      "first_large_over_small": 2.5296053585856737
+    },
+    {
+      "outer": 0.0029296875,
+      "D_large": 3.9999970253618296,
+      "D_small": 3.999980961923695,
+      "first_large_over_small": 2.529808582313579
+    },
+    {
+      "outer": 0.0009765625,
+      "D_large": 3.9999996694657245,
+      "D_small": 3.9999978846830055,
+      "first_large_over_small": 2.5298206230578564
+    }
+  ],
+  "horizon_normalized_first_ratio": 0.6323592492410544,
+  "coupling_off_first_ratio": 0.3975089547378704,
+  "records": [
+    "results/RUN-20261201-6b654636f2d7/stdout.txt",
+    "results/RUN-20261201-175cb2189dac/stdout.txt"
+  ],
+  "physical_boundary_operator": null,
+  "physical_probe_state": null,
+  "native_ToV_to_AdS5_sphere_map": null
+}
