@@ -1,0 +1,638 @@
+{
+  "run_id": "RUN-20261201-590e65b5e2d8",
+  "experiment_id": "EXP-q04-tidal-clock",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "8cc45b05d1b4a2678dffc42c69f1f3f6e0f54c0c",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q04-tidal-clock/protocol.json",
+        "sha256": "a44d2c70cb63fd767ade77f2f53eb2a3ebb210466062f48cc13128b5bc1267c2"
+      },
+      {
+        "path": "experiments/EXP-q04-tidal-clock/check.py",
+        "sha256": "1f0be0af01fb4b8792bf2f8e93f64680827f23bba0f5004e263f224e6e7f9200"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-q04-tidal-clock/geometry.py",
+        "sha256": "9fe52dcdfbf1275d543e6ce539c547ecf928390ebb72925547fa5870001a3c35"
+      },
+      {
+        "path": "experiments/EXP-q04-tidal-clock/receiver.py",
+        "sha256": "8aef3fec3441de53b4e03babd59712cd9b49ff67ca477d5cbcf3aa5e6841c298"
+      },
+      {
+        "path": "experiments/EXP-q04-tidal-clock/forecast.py",
+        "sha256": "718fa91130be5ae75f0b6b32202dd810e7f53d392956a63c332610979974d810"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "a44d2c70cb63fd767ade77f2f53eb2a3ebb210466062f48cc13128b5bc1267c2",
+    "config_path": "experiments/EXP-q04-tidal-clock/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q04-tidal-clock/forecast.json",
+        "sha256": "3028f97f2f9bfe928da7795467e56294208b629eea236583f184a532c78e982c"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q04-tidal-clock/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-12-01T01:49:13.237829+00:00",
+    "finished_at_utc": "2026-12-01T01:49:13.685597+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "registered_forecast_replays_from_A_only": true,
+        "named_cuts_equal_survey_in_A_and_B": true,
+        "same_ordered_distances": true,
+        "curvature_A_and_B": true,
+        "B_both_intervals_absolute_marks_and_ratio": true,
+        "flat_and_off": true,
+        "switch_preserves_all_B_addresses": true,
+        "shifted_last_latch_rejected": true,
+        "flagged_lost_pulse_rejected": true,
+        "no_losses_in_primary_packets": true
+      },
+      "A": {
+        "events": [
+          {
+            "r": 4,
+            "name": [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  3
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  4
+                ]
+              ]
+            ],
+            "tick": 0
+          },
+          {
+            "r": 2,
+            "name": [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  4
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  5
+                ]
+              ]
+            ],
+            "tick": 106538
+          },
+          {
+            "r": 1,
+            "name": [
+              "atom",
+              5
+            ],
+            "tick": 166895
+          }
+        ],
+        "trace": [
+          {
+            "departure": [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  3
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  4
+                ]
+              ]
+            ],
+            "r": 4,
+            "E": "0",
+            "dwell": 1.5707962643774118
+          },
+          {
+            "departure": [
+              "atom",
+              4
+            ],
+            "r": 3,
+            "E": "-24/95",
+            "dwell": 1.6805158711943313
+          },
+          {
+            "departure": [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  4
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  5
+                ]
+              ]
+            ],
+            "r": 2,
+            "E": "-6/11",
+            "dwell": 1.8419219084471457
+          }
+        ],
+        "lost_ticks": 0,
+        "latched": [
+          0,
+          106538,
+          166895
+        ]
+      },
+      "B": {
+        "events": [
+          {
+            "r": 4,
+            "name": [
+              "v",
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ]
+            ],
+            "tick": 0
+          },
+          {
+            "r": 2,
+            "name": [
+              "atom",
+              0
+            ],
+            "tick": 85374
+          },
+          {
+            "r": 1,
+            "name": [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  0
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  1
+                ]
+              ]
+            ],
+            "tick": 128438
+          }
+        ],
+        "trace": [
+          {
+            "departure": [
+              "v",
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ]
+            ],
+            "r": 4,
+            "E": "6/7",
+            "dwell": 1.3142224218311482
+          },
+          {
+            "departure": [
+              "v",
+              [
+                "atom",
+                5
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            "r": 3,
+            "E": "24/25",
+            "dwell": 1.2911865510272538
+          },
+          {
+            "departure": [
+              "atom",
+              0
+            ],
+            "r": 2,
+            "E": "6/7",
+            "dwell": 1.3142224218311482
+          }
+        ],
+        "lost_ticks": 0,
+        "latched": [
+          0,
+          85374,
+          128438
+        ]
+      },
+      "B_ratio": 0.5044158643146626,
+      "B_uncoupled": {
+        "events": [
+          {
+            "r": 4,
+            "name": [
+              "v",
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ]
+            ],
+            "tick": 0
+          },
+          {
+            "r": 2,
+            "name": [
+              "atom",
+              0
+            ],
+            "tick": 102943
+          },
+          {
+            "r": 1,
+            "name": [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  0
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  1
+                ]
+              ]
+            ],
+            "tick": 154415
+          }
+        ],
+        "trace": [
+          {
+            "departure": [
+              "v",
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ]
+            ],
+            "r": 4,
+            "E": "6/7",
+            "dwell": 1.5707962643774118
+          },
+          {
+            "departure": [
+              "v",
+              [
+                "atom",
+                5
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            "r": 3,
+            "E": "24/25",
+            "dwell": 1.5707962643774118
+          },
+          {
+            "departure": [
+              "atom",
+              0
+            ],
+            "r": 2,
+            "E": "6/7",
+            "dwell": 1.5707962643774118
+          }
+        ],
+        "lost_ticks": 0,
+        "latched": [
+          0,
+          102943,
+          154415
+        ]
+      },
+      "B_flat": {
+        "events": [
+          {
+            "r": 4,
+            "name": [
+              "v",
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ]
+            ],
+            "tick": 0
+          },
+          {
+            "r": 2,
+            "name": [
+              "atom",
+              0
+            ],
+            "tick": 102943
+          },
+          {
+            "r": 1,
+            "name": [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  0
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  1
+                ]
+              ]
+            ],
+            "tick": 154415
+          }
+        ],
+        "trace": [
+          {
+            "departure": [
+              "v",
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ]
+            ],
+            "r": 4,
+            "E": "0",
+            "dwell": 1.5707962643774118
+          },
+          {
+            "departure": [
+              "v",
+              [
+                "atom",
+                5
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            "r": 3,
+            "E": "0",
+            "dwell": 1.5707962643774118
+          },
+          {
+            "departure": [
+              "atom",
+              0
+            ],
+            "r": 2,
+            "E": "0",
+            "dwell": 1.5707962643774118
+          }
+        ],
+        "lost_ticks": 0,
+        "latched": [
+          0,
+          102943,
+          154415
+        ]
+      },
+      "flagged_loss": {
+        "events": [
+          {
+            "r": 4,
+            "name": [
+              "v",
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ]
+            ],
+            "tick": 0
+          },
+          {
+            "r": 2,
+            "name": [
+              "atom",
+              0
+            ],
+            "tick": 85373
+          },
+          {
+            "r": 1,
+            "name": [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  0
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  1
+                ]
+              ]
+            ],
+            "tick": 128437
+          }
+        ],
+        "trace": [
+          {
+            "departure": [
+              "v",
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ]
+            ],
+            "r": 4,
+            "E": "6/7",
+            "dwell": 1.3142224218311482
+          },
+          {
+            "departure": [
+              "v",
+              [
+                "atom",
+                5
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            "r": 3,
+            "E": "24/25",
+            "dwell": 1.2911865510272538
+          },
+          {
+            "departure": [
+              "atom",
+              0
+            ],
+            "r": 2,
+            "E": "6/7",
+            "dwell": 1.3142224218311482
+          }
+        ],
+        "lost_ticks": 1,
+        "latched": [
+          0,
+          85373,
+          128437
+        ]
+      },
+      "variants": []
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "b345e6f04a056703e630f4e23d9e023468d8b481d5f22a94a259089ed2f37d4c"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Обе разности, накопленные отметки и отношение B попадают в предварительные интервалы. Отключение связи и плоская метрика дают отдельное показание, испорченный пакет отвергается.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Метрический закон, размер ребра, удержание, детектор и его эталон заданы. Опыт относится к трём сечениям конечного кольца. Геометрическая интерпретация и часы требуют независимого физического измерения."
+    ],
+    "next_test": "На этих же именованных станциях измерить локальное приливное поле независимой парой пробных масс и сопоставить с полем, вычисленным из портов, до считывания интервалов."
+  }
+}

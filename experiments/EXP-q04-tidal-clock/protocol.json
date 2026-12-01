@@ -1,0 +1,39 @@
+{
+  "id": "EXP-q04-tidal-clock",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-ADD-HX",
+    "SRC-CONE-CLOCK"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "requirements-ci.txt",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-q04-tidal-clock/geometry.py",
+    "experiments/EXP-q04-tidal-clock/receiver.py",
+    "experiments/EXP-q04-tidal-clock/forecast.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q04-tidal-clock/forecast.json"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Две разности трёх отметок одного счётчика при достижении трёх именованных срезов и их отношение на удержанном кольце B.",
+  "criterion": "Обе разности, накопленные отметки и отношение B попадают в предварительные интервалы. Отключение связи и плоская метрика дают отдельное показание, испорченный пакет отвергается.",
+  "argument": "Три станции регистрирует независимый обход инцидентности. Одна калибровка по A задаёт диапазон коэффициента. Прогноз использует приливное поле локального сплайна, а отдельная модель прибора интегрирует движение пружины и переносит именованный маркер штатным Q.",
+  "limit": "Метрический закон, размер ребра, удержание, детектор и его эталон заданы. Опыт относится к трём сечениям конечного кольца. Геометрическая интерпретация и часы требуют независимого физического измерения.",
+  "next_test": "На этих же именованных станциях измерить локальное приливное поле независимой парой пробных масс и сопоставить с полем, вычисленным из портов, до считывания интервалов."
+}

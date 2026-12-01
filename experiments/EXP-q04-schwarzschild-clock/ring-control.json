@@ -1,0 +1,53 @@
+{
+  "source_repository": "IgorSabirov/ToV",
+  "source_commit": "8516cab3c3c9f03a81a799704b2a6e48260308dc",
+  "source_path": "results/RUN-20261130-33019a697f36/stdout.txt",
+  "source_sha256": "b4f625357f5b5354198a7eaa7cf179e9cc64af187058717e777ebac3e48571a6",
+  "selection": "raw_clock_packets[A|B].launches: direction=b, phase=0",
+  "calibration": [
+    0,
+    1536
+  ],
+  "packets": {
+    "A": {
+      "direction": "b",
+      "phase": 0,
+      "before": [
+        0,
+        1536
+      ],
+      "after_relay": [
+        0,
+        2560
+      ],
+      "vacuum_equal_edge": [
+        0,
+        2304
+      ],
+      "vacuum_inherited": [
+        0,
+        1536
+      ]
+    },
+    "B": {
+      "direction": "b",
+      "phase": 0,
+      "before": [
+        0,
+        1536
+      ],
+      "after_relay": [
+        0,
+        1536
+      ],
+      "vacuum_equal_edge": [
+        0,
+        1536
+      ],
+      "vacuum_inherited": [
+        0,
+        1536
+      ]
+    }
+  }
+}

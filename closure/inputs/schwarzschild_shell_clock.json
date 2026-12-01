@@ -1,0 +1,38 @@
+{
+  "id": "schwarzschild_shell_clock",
+  "producer": "Q-04",
+  "consumer": "Q10",
+  "scope": "Радиальный массивный тестовый зонд на заданном фоне Шварцшильда с точно степенным конформным множителем на измеряемых участках.",
+  "source": "https://arxiv.org/html/2605.13508v3",
+  "equations": [
+    29,
+    36,
+    49,
+    51
+  ],
+  "experiment": "EXP-q04-schwarzschild-clock",
+  "protocol": "experiments/EXP-q04-schwarzschild-clock/protocol.json",
+  "forecast": "experiments/EXP-q04-schwarzschild-clock/lock.json",
+  "registered_runs": [
+    "RUN-20261201-98aa09e1db72",
+    "RUN-20261201-b3d5ebd92f7e"
+  ],
+  "measurements": "results/RUN-20261201-b3d5ebd92f7e/stdout.txt",
+  "outer_radius_over_rs": 6.103515625e-05,
+  "E": 1,
+  "C": 1,
+  "ratios_by_n": {
+    "0": 0.3535576612421387,
+    "3": 0.9999889927871383,
+    "6": 2.828397792517931
+  },
+  "matched_deep_packets": 45,
+  "total_deep_packets": 45,
+  "finite_continuation_matches_observations": true,
+  "native_radius_readout": null,
+  "native_tidal_coupling": null,
+  "native_clock_packets": null,
+  "native_held_out_ratio": null,
+  "named_ring_followup": "closure/inputs/named_tidal_clock.json",
+  "native_field_scope": "Original four nulls concern a verified physical identification with Schwarzschild shells. The followup supplies conditional ring cuts, local curvature, a synthetic clock packet and a held-out ratio."
+}

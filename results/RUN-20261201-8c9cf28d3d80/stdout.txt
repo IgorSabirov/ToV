@@ -1,0 +1,656 @@
+{
+  "assertions": {
+    "registered_forecast_replays_from_A_only": true,
+    "named_cuts_equal_survey_in_A_and_B": true,
+    "same_ordered_distances": true,
+    "curvature_A_and_B": true,
+    "B_both_intervals_absolute_marks_and_ratio": true,
+    "flat_and_off": true,
+    "switch_preserves_all_B_addresses": true,
+    "shifted_last_latch_rejected": true,
+    "flagged_lost_pulse_rejected": true,
+    "no_losses_in_primary_packets": true,
+    "step_halving_same_latches": true,
+    "whole_mesh_tide_0": true,
+    "whole_mesh_tide_2": true,
+    "rotations_renamings_counter_offset": true
+  },
+  "A": {
+    "events": [
+      {
+        "r": 4,
+        "name": [
+          "v",
+          [
+            "r",
+            [
+              "atom",
+              3
+            ]
+          ],
+          [
+            "l",
+            [
+              "atom",
+              4
+            ]
+          ]
+        ],
+        "tick": 0
+      },
+      {
+        "r": 2,
+        "name": [
+          "v",
+          [
+            "r",
+            [
+              "atom",
+              4
+            ]
+          ],
+          [
+            "l",
+            [
+              "atom",
+              5
+            ]
+          ]
+        ],
+        "tick": 106538
+      },
+      {
+        "r": 1,
+        "name": [
+          "atom",
+          5
+        ],
+        "tick": 166895
+      }
+    ],
+    "trace": [
+      {
+        "departure": [
+          "v",
+          [
+            "r",
+            [
+              "atom",
+              3
+            ]
+          ],
+          [
+            "l",
+            [
+              "atom",
+              4
+            ]
+          ]
+        ],
+        "r": 4,
+        "E": "0",
+        "dwell": 1.5707962643774118
+      },
+      {
+        "departure": [
+          "atom",
+          4
+        ],
+        "r": 3,
+        "E": "-24/95",
+        "dwell": 1.6805158711943313
+      },
+      {
+        "departure": [
+          "v",
+          [
+            "r",
+            [
+              "atom",
+              4
+            ]
+          ],
+          [
+            "l",
+            [
+              "atom",
+              5
+            ]
+          ]
+        ],
+        "r": 2,
+        "E": "-6/11",
+        "dwell": 1.8419219084471457
+      }
+    ],
+    "lost_ticks": 0,
+    "latched": [
+      0,
+      106538,
+      166895
+    ]
+  },
+  "B": {
+    "events": [
+      {
+        "r": 4,
+        "name": [
+          "v",
+          [
+            "atom",
+            4
+          ],
+          [
+            "atom",
+            5
+          ]
+        ],
+        "tick": 0
+      },
+      {
+        "r": 2,
+        "name": [
+          "atom",
+          0
+        ],
+        "tick": 85374
+      },
+      {
+        "r": 1,
+        "name": [
+          "v",
+          [
+            "r",
+            [
+              "atom",
+              0
+            ]
+          ],
+          [
+            "l",
+            [
+              "atom",
+              1
+            ]
+          ]
+        ],
+        "tick": 128438
+      }
+    ],
+    "trace": [
+      {
+        "departure": [
+          "v",
+          [
+            "atom",
+            4
+          ],
+          [
+            "atom",
+            5
+          ]
+        ],
+        "r": 4,
+        "E": "6/7",
+        "dwell": 1.3142224218311482
+      },
+      {
+        "departure": [
+          "v",
+          [
+            "atom",
+            5
+          ],
+          [
+            "l",
+            [
+              "atom",
+              0
+            ]
+          ]
+        ],
+        "r": 3,
+        "E": "24/25",
+        "dwell": 1.2911865510272538
+      },
+      {
+        "departure": [
+          "atom",
+          0
+        ],
+        "r": 2,
+        "E": "6/7",
+        "dwell": 1.3142224218311482
+      }
+    ],
+    "lost_ticks": 0,
+    "latched": [
+      0,
+      85374,
+      128438
+    ]
+  },
+  "B_ratio": 0.5044158643146626,
+  "B_uncoupled": {
+    "events": [
+      {
+        "r": 4,
+        "name": [
+          "v",
+          [
+            "atom",
+            4
+          ],
+          [
+            "atom",
+            5
+          ]
+        ],
+        "tick": 0
+      },
+      {
+        "r": 2,
+        "name": [
+          "atom",
+          0
+        ],
+        "tick": 102943
+      },
+      {
+        "r": 1,
+        "name": [
+          "v",
+          [
+            "r",
+            [
+              "atom",
+              0
+            ]
+          ],
+          [
+            "l",
+            [
+              "atom",
+              1
+            ]
+          ]
+        ],
+        "tick": 154415
+      }
+    ],
+    "trace": [
+      {
+        "departure": [
+          "v",
+          [
+            "atom",
+            4
+          ],
+          [
+            "atom",
+            5
+          ]
+        ],
+        "r": 4,
+        "E": "6/7",
+        "dwell": 1.5707962643774118
+      },
+      {
+        "departure": [
+          "v",
+          [
+            "atom",
+            5
+          ],
+          [
+            "l",
+            [
+              "atom",
+              0
+            ]
+          ]
+        ],
+        "r": 3,
+        "E": "24/25",
+        "dwell": 1.5707962643774118
+      },
+      {
+        "departure": [
+          "atom",
+          0
+        ],
+        "r": 2,
+        "E": "6/7",
+        "dwell": 1.5707962643774118
+      }
+    ],
+    "lost_ticks": 0,
+    "latched": [
+      0,
+      102943,
+      154415
+    ]
+  },
+  "B_flat": {
+    "events": [
+      {
+        "r": 4,
+        "name": [
+          "v",
+          [
+            "atom",
+            4
+          ],
+          [
+            "atom",
+            5
+          ]
+        ],
+        "tick": 0
+      },
+      {
+        "r": 2,
+        "name": [
+          "atom",
+          0
+        ],
+        "tick": 102943
+      },
+      {
+        "r": 1,
+        "name": [
+          "v",
+          [
+            "r",
+            [
+              "atom",
+              0
+            ]
+          ],
+          [
+            "l",
+            [
+              "atom",
+              1
+            ]
+          ]
+        ],
+        "tick": 154415
+      }
+    ],
+    "trace": [
+      {
+        "departure": [
+          "v",
+          [
+            "atom",
+            4
+          ],
+          [
+            "atom",
+            5
+          ]
+        ],
+        "r": 4,
+        "E": "0",
+        "dwell": 1.5707962643774118
+      },
+      {
+        "departure": [
+          "v",
+          [
+            "atom",
+            5
+          ],
+          [
+            "l",
+            [
+              "atom",
+              0
+            ]
+          ]
+        ],
+        "r": 3,
+        "E": "0",
+        "dwell": 1.5707962643774118
+      },
+      {
+        "departure": [
+          "atom",
+          0
+        ],
+        "r": 2,
+        "E": "0",
+        "dwell": 1.5707962643774118
+      }
+    ],
+    "lost_ticks": 0,
+    "latched": [
+      0,
+      102943,
+      154415
+    ]
+  },
+  "flagged_loss": {
+    "events": [
+      {
+        "r": 4,
+        "name": [
+          "v",
+          [
+            "atom",
+            4
+          ],
+          [
+            "atom",
+            5
+          ]
+        ],
+        "tick": 0
+      },
+      {
+        "r": 2,
+        "name": [
+          "atom",
+          0
+        ],
+        "tick": 85373
+      },
+      {
+        "r": 1,
+        "name": [
+          "v",
+          [
+            "r",
+            [
+              "atom",
+              0
+            ]
+          ],
+          [
+            "l",
+            [
+              "atom",
+              1
+            ]
+          ]
+        ],
+        "tick": 128437
+      }
+    ],
+    "trace": [
+      {
+        "departure": [
+          "v",
+          [
+            "atom",
+            4
+          ],
+          [
+            "atom",
+            5
+          ]
+        ],
+        "r": 4,
+        "E": "6/7",
+        "dwell": 1.3142224218311482
+      },
+      {
+        "departure": [
+          "v",
+          [
+            "atom",
+            5
+          ],
+          [
+            "l",
+            [
+              "atom",
+              0
+            ]
+          ]
+        ],
+        "r": 3,
+        "E": "24/25",
+        "dwell": 1.2911865510272538
+      },
+      {
+        "departure": [
+          "atom",
+          0
+        ],
+        "r": 2,
+        "E": "6/7",
+        "dwell": 1.3142224218311482
+      }
+    ],
+    "lost_ticks": 1,
+    "latched": [
+      0,
+      85373,
+      128437
+    ]
+  },
+  "variants": [
+    {
+      "momentum": 0,
+      "rotation": 0,
+      "marks_from_launch": [
+        0,
+        106538,
+        166895
+      ],
+      "same": true
+    },
+    {
+      "momentum": 0,
+      "rotation": 1,
+      "marks_from_launch": [
+        0,
+        106538,
+        166895
+      ],
+      "same": true
+    },
+    {
+      "momentum": 0,
+      "rotation": 2,
+      "marks_from_launch": [
+        0,
+        106538,
+        166895
+      ],
+      "same": true
+    },
+    {
+      "momentum": 0,
+      "rotation": 3,
+      "marks_from_launch": [
+        0,
+        106538,
+        166895
+      ],
+      "same": true
+    },
+    {
+      "momentum": 0,
+      "rotation": 4,
+      "marks_from_launch": [
+        0,
+        106538,
+        166895
+      ],
+      "same": true
+    },
+    {
+      "momentum": 0,
+      "rotation": 5,
+      "marks_from_launch": [
+        0,
+        106538,
+        166895
+      ],
+      "same": true
+    },
+    {
+      "momentum": 2,
+      "rotation": 0,
+      "marks_from_launch": [
+        0,
+        85374,
+        128438
+      ],
+      "same": true
+    },
+    {
+      "momentum": 2,
+      "rotation": 1,
+      "marks_from_launch": [
+        0,
+        85374,
+        128438
+      ],
+      "same": true
+    },
+    {
+      "momentum": 2,
+      "rotation": 2,
+      "marks_from_launch": [
+        0,
+        85374,
+        128438
+      ],
+      "same": true
+    },
+    {
+      "momentum": 2,
+      "rotation": 3,
+      "marks_from_launch": [
+        0,
+        85374,
+        128438
+      ],
+      "same": true
+    },
+    {
+      "momentum": 2,
+      "rotation": 4,
+      "marks_from_launch": [
+        0,
+        85374,
+        128438
+      ],
+      "same": true
+    },
+    {
+      "momentum": 2,
+      "rotation": 5,
+      "marks_from_launch": [
+        0,
+        85374,
+        128438
+      ],
+      "same": true
+    }
+  ]
+}

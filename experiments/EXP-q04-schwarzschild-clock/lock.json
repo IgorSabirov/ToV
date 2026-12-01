@@ -1,0 +1,11 @@
+{
+  "reference_length": "Schwarzschild radius; c=1",
+  "paper": "https://arxiv.org/html/2605.13508v3",
+  "equations": [29, 35, 36, 39, 46, 48, 49, 51],
+  "clock_ticks_per_unit": 1099511627776,
+  "targets": {"0": 0.3535533905932738, "3": 1.0, "6": 2.8284271247461903},
+  "classification_absolute_tolerance": 0.015,
+  "integrator_relative_tolerance": 2e-8,
+  "fast": {"outer_denominators": [64, 256, 1024], "energy_and_C": [[1, 1]], "panels": 128},
+  "deep": {"outer_denominators": [64, 256, 1024, 4096, 16384], "energy_and_C": [[1, 1], [0.75, 2], [1.5, 0.5]], "panels": 512}
+}
