@@ -1,0 +1,735 @@
+{
+  "run_id": "RUN-20261201-c96d272d480e",
+  "experiment_id": "EXP-bh1-material-transfer",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "ba7b7c38caf98f5e0cfd33af07070269ae221f2d",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-bh1-material-transfer/protocol.json",
+        "sha256": "b431b815ccaf27e32eb013e841e72f36cb5b9a02bca5c593e9137bacc1315164"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/check.py",
+        "sha256": "6f35794bd6a6db9228ae2a6c9e14169a64b5085dbc463f0cf0f68b144ceacd53"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/clock-99/BH1-99-check.py",
+        "sha256": "7f6f071e7b60a1b6d894c869bdda344a811c8b44470b65443278cf938f156efe"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/clock-99/upstream/verify_resolution.py",
+        "sha256": "1ffc26c64bea06297734219550fbb7116adc32f03e03281d2c887624bbf2c84a"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/donors/q04-hz-sixth-return/donor/apparatus.py",
+        "sha256": "e2d1f793ee8f05b3c2df8ff4008cd9e98e7ecfe941356201082159112fe86c57"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/donors/q04-hz-sixth-return/donor/carriers.py",
+        "sha256": "0d8daa7d8fbcd67dab25e4650cf93188196112ffa0d67034cdf1c5acf7743343"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/donors/q04-hz-sixth-return/donor/experiment.py",
+        "sha256": "a00fc0d6a88306b21692498ffdeff1e55ae1836cd6498cfb5c8b249f09602019"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/donors/q04-hz-sixth-return/donor/memory.py",
+        "sha256": "7d82e3d3706a054911d38e413076f93824d55cd2809c1b378057967cf25d09e8"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/donors/q04-hz-sixth-return/donor/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/donors/q04-hz-sixth-return/donor/shell_geometry.py",
+        "sha256": "74f9efa70ddf1e83db5319d20b32da081ba7b113edf9862ecb4c3f85f426e7ca"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/donors/q04-hz-sixth-return/run.py",
+        "sha256": "be825f0ee3ea28552dfcf4b4e6b807f834de44aac4942ca24ec182679047bdaf"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/donors/q04-hz-sixth-return/wave.py",
+        "sha256": "f37407b5cb1d8fe440baf46824cdd704648a29657b2016b9c2e8f18d15ef7e6b"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/native-search/check.py",
+        "sha256": "aa2e7557ead881e29f5ff8e2b5d74e9ea5b1d1c8b75d3df7b9972d3fc87171eb"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/a2-edge-control/check.py",
+        "sha256": "093f4360ae5e5adc36ca91bc962dfbf1c6583306ba0c75a362560fac9fc5acbc"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/a2-edge-control/upstream/q03_counters.py",
+        "sha256": "f108d130e51c512922b0cd414fcbc272262825b12d2553f453bd81b4cfb7a41b"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/a2-edge-control/upstream/q10_port_write.py",
+        "sha256": "a0397dac27cfc4cb65e071485ebcc6215af3a18a8f8dbbc2a90e28ece5b08f1d"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/a2-edge-control/upstream/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/a2-transverse-path/check.py",
+        "sha256": "996abda8b858a415d7494e26b2ab51d19dadd4a7f08c4a81496509de7498eab3"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/a2-transverse-path/upstream/apparatus.py",
+        "sha256": "e2d1f793ee8f05b3c2df8ff4008cd9e98e7ecfe941356201082159112fe86c57"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/a2-transverse-path/upstream/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/a2-transverse-path/upstream/replay.py",
+        "sha256": "b59025f1f51d031a846d7a9f4f81756d70a168371d8b9c0095368c254168378b"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/a2-transverse-path/upstream/response_checks.py",
+        "sha256": "744ab084900a26d25ea5fc9a9aac774a4a1495eaac457bce147c1921dab47bd6"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/apparatus.py",
+        "sha256": "cfcac3321f0bbc6b8a8a62481b02cf98d6c22e2e19315dbff75f3d335ed7445c"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/engine/donor/add3.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/engine/donor/memory.py",
+        "sha256": "7d82e3d3706a054911d38e413076f93824d55cd2809c1b378057967cf25d09e8"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/engine/donor/phase.py",
+        "sha256": "4608daf8942648e42b609d089d7ed1e3b7482cc5bc44ffd4b01a04e1f24f0497"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/engine/donor/port_energy.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/engine/donor/q03.py",
+        "sha256": "f108d130e51c512922b0cd414fcbc272262825b12d2553f453bd81b4cfb7a41b"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/engine/donor/r130.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/engine/donor/register.py",
+        "sha256": "5ef7d17d54e7a25621ccd82c6f1c5095ac31f92472dbbb7fabb52b0865ff27ce"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/engine/reference.py",
+        "sha256": "4be2c2b56e986f91032f607e5474dca36710f079150d406b88b849cf7870267a"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/judge.py",
+        "sha256": "43bd1b8f466c3336bc807365d7f4a268c8b231e616eb9282ce80fdae62276e99"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/tamper_test.py",
+        "sha256": "ba59581257889639d089d8312901cdd24ec7be894e24de7b1078d475b2abcb30"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/trial.py",
+        "sha256": "78442cb4aa8ace3a36c662e1896bd2e8a67ea5e680b199b8e137d8e01992711c"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/channel-input-and-continuation/donor/check.py",
+        "sha256": "e27240053a2d4152450fb5481f47086eff2620f891a82f22fc98ab32661374ce"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/channel-input-and-continuation/donor/memory.py",
+        "sha256": "7d82e3d3706a054911d38e413076f93824d55cd2809c1b378057967cf25d09e8"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/channel-input-and-continuation/donor/upstream/add3.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/channel-input-and-continuation/donor/upstream/cell.py",
+        "sha256": "9052170e6a5ce04b1ca6c320c26e3fa05db12f4e639d91d162bacbb8f2c97131"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/channel-input-and-continuation/donor/upstream/phase.py",
+        "sha256": "4608daf8942648e42b609d089d7ed1e3b7482cc5bc44ffd4b01a04e1f24f0497"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/channel-input-and-continuation/donor/upstream/q03.py",
+        "sha256": "f108d130e51c512922b0cd414fcbc272262825b12d2553f453bd81b4cfb7a41b"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/channel-input-and-continuation/donor/upstream/r130.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/channel-input-and-continuation/donor/upstream/register.py",
+        "sha256": "5ef7d17d54e7a25621ccd82c6f1c5095ac31f92472dbbb7fabb52b0865ff27ce"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/channel-input-and-continuation/donor/upstream/trigger.py",
+        "sha256": "38daef487f3ff7b55603f16065b3595da3d062abb0683932b185ff89f5f635c2"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/channel-input-and-continuation/verify.py",
+        "sha256": "e7945c88ef23d8d7fecdb71d914c2686ee3f47eb19dd25c686043653cea73881"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/common-seam-routing/check.py",
+        "sha256": "4be2c2b56e986f91032f607e5474dca36710f079150d406b88b849cf7870267a"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/common-seam-routing/donor/add3.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/common-seam-routing/donor/memory.py",
+        "sha256": "7d82e3d3706a054911d38e413076f93824d55cd2809c1b378057967cf25d09e8"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/common-seam-routing/donor/phase.py",
+        "sha256": "4608daf8942648e42b609d089d7ed1e3b7482cc5bc44ffd4b01a04e1f24f0497"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/common-seam-routing/donor/q03.py",
+        "sha256": "f108d130e51c512922b0cd414fcbc272262825b12d2553f453bd81b4cfb7a41b"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/common-seam-routing/donor/r130.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/common-seam-routing/donor/register.py",
+        "sha256": "5ef7d17d54e7a25621ccd82c6f1c5095ac31f92472dbbb7fabb52b0865ff27ce"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/hc-operation-search/check.py",
+        "sha256": "e27240053a2d4152450fb5481f47086eff2620f891a82f22fc98ab32661374ce"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/hc-operation-search/upstream/add3.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/hc-operation-search/upstream/cell.py",
+        "sha256": "9052170e6a5ce04b1ca6c320c26e3fa05db12f4e639d91d162bacbb8f2c97131"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/hc-operation-search/upstream/phase.py",
+        "sha256": "4608daf8942648e42b609d089d7ed1e3b7482cc5bc44ffd4b01a04e1f24f0497"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/hc-operation-search/upstream/q03.py",
+        "sha256": "f108d130e51c512922b0cd414fcbc272262825b12d2553f453bd81b4cfb7a41b"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/hc-operation-search/upstream/r130.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/hc-operation-search/upstream/register.py",
+        "sha256": "5ef7d17d54e7a25621ccd82c6f1c5095ac31f92472dbbb7fabb52b0865ff27ce"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/hc-operation-search/upstream/trigger.py",
+        "sha256": "38daef487f3ff7b55603f16065b3595da3d062abb0683932b185ff89f5f635c2"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/hc-port-test/check.py",
+        "sha256": "8a85622bd521bec7bb019857359712530c79fefa90cda8214beca9758fe57f1d"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/hc-port-test/upstream/experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/hc-port-test/upstream/experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/hc-port-test/upstream/experiments/EXP-q02-port-energy/check.py",
+        "sha256": "4d088f019c4bbd32aa14aa094b0c9c80bea1acef18ae20f035e7f7ff67c44d5b"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/hc-port-test/upstream/experiments/EXP-q02-receiver-rewrite/model.py",
+        "sha256": "26d770a5d2232c754ecbb43f4fe3e6157472d96e0e9e0e17cdc10ac689e6c469"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/hc-port-test/upstream/experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/independent-receiver-check/verify.mjs",
+        "sha256": "ba04f4c9a0f531caf8cd363bf7ec2039037300725b4978508fa26be1863b6d12"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/native-seam-and-add-receiver/base/check.py",
+        "sha256": "4be2c2b56e986f91032f607e5474dca36710f079150d406b88b849cf7870267a"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/native-seam-and-add-receiver/base/donor/add3.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/native-seam-and-add-receiver/base/donor/memory.py",
+        "sha256": "7d82e3d3706a054911d38e413076f93824d55cd2809c1b378057967cf25d09e8"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/native-seam-and-add-receiver/base/donor/phase.py",
+        "sha256": "4608daf8942648e42b609d089d7ed1e3b7482cc5bc44ffd4b01a04e1f24f0497"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/native-seam-and-add-receiver/base/donor/port_energy.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/native-seam-and-add-receiver/base/donor/q03.py",
+        "sha256": "f108d130e51c512922b0cd414fcbc272262825b12d2553f453bd81b4cfb7a41b"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/native-seam-and-add-receiver/base/donor/r130.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/native-seam-and-add-receiver/base/donor/register.py",
+        "sha256": "5ef7d17d54e7a25621ccd82c6f1c5095ac31f92472dbbb7fabb52b0865ff27ce"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/native-seam-and-add-receiver/experiment.py",
+        "sha256": "d2a26022e8c7e5d1517dd1bc63199944686d84100d04a04bcc55fc466f62be81"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/base/apparatus.py",
+        "sha256": "cfcac3321f0bbc6b8a8a62481b02cf98d6c22e2e19315dbff75f3d335ed7445c"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/base/engine/donor/add3.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/base/engine/donor/memory.py",
+        "sha256": "7d82e3d3706a054911d38e413076f93824d55cd2809c1b378057967cf25d09e8"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/base/engine/donor/phase.py",
+        "sha256": "4608daf8942648e42b609d089d7ed1e3b7482cc5bc44ffd4b01a04e1f24f0497"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/base/engine/donor/port_energy.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/base/engine/donor/q03.py",
+        "sha256": "f108d130e51c512922b0cd414fcbc272262825b12d2553f453bd81b4cfb7a41b"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/base/engine/donor/r130.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/base/engine/donor/register.py",
+        "sha256": "5ef7d17d54e7a25621ccd82c6f1c5095ac31f92472dbbb7fabb52b0865ff27ce"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/base/engine/reference.py",
+        "sha256": "4be2c2b56e986f91032f607e5474dca36710f079150d406b88b849cf7870267a"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/experiment.py",
+        "sha256": "f74ce34fabea2e60801de2ce3a91774b2c377386d4e6b7e5f886c0fa3c7d16c1"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/independent.py",
+        "sha256": "1a6492f50f8a818cec3c6c7f6ddfdb6330fe2c2cc65b767ff385e3d89bb40169"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/independent_preserved.py",
+        "sha256": "7ba5f510d937234772f855d61da9004bc435eeee2ed09932e2d7d5c4a41dbf2c"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/local_release.py",
+        "sha256": "8755fb9b7de575bd2597d5a8f87c6d0decd8a07c3ac25d88a2d6bf4e945fef84"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/neighbour_control.py",
+        "sha256": "f2fe082d4866a44b61015e6b5d806812b7861998e7acf2d5f518c92538e2de74"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/nonabsorbing.py",
+        "sha256": "f2784d36b5585e47af6022645291081734c9b1564ae234c1ed7a1fca1cee6247"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/verify_all.py",
+        "sha256": "75a60b999205e0955ecd9be07e1de82edfd9cfc52033afecdf3f30fda866e257"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/requirements-deep.txt",
+        "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "b431b815ccaf27e32eb013e841e72f36cb5b9a02bca5c593e9137bacc1315164",
+    "config_path": "experiments/EXP-bh1-material-transfer/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-bh1-material-transfer/clock-99/BH1-99-report.md",
+        "sha256": "6223883144c64da745ad15f92c040f0025f2fcb93efd04448dfcdfcb5529ecb7"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/clock-99/MANIFEST.sha256",
+        "sha256": "67760ccc207b0a1c86c86023ac677355f3500f4f90db80c9aa3e6c88ca4a1437"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/clock-99/bh1-repeat.json",
+        "sha256": "b6a1d572e80a2e2e62b49938e40544539884c9c1dd5171badac891f6bf45b5bb"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/clock-99/downloaded-results.json",
+        "sha256": "d73a6ea31d982c0e838b26c6e95b9a1556c9dc752435e830cf6572c31a9c915b"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/clock-99/full-results.json",
+        "sha256": "d73a6ea31d982c0e838b26c6e95b9a1556c9dc752435e830cf6572c31a9c915b"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/clock-99/new-results.json",
+        "sha256": "b70fa57692a0dff5021f62e32e311bcb888159fbd1f5d02f08cba9515f5c66b6"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/clock-99/output_background.tsv",
+        "sha256": "b8ad6f56e718df65306dec8327859c4df93df315526d9ee0bef2a3a6a79b0527"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/clock-99/replayed99.json",
+        "sha256": "880765a2150264c94ca0aa477462c6f8a4e8321cc9786b80d2585cc4559a64f8"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/clock-99/upstream/CHECKS.json",
+        "sha256": "b6a1d572e80a2e2e62b49938e40544539884c9c1dd5171badac891f6bf45b5bb"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/donors/q04-hz-sixth-return/PROTOCOL.md",
+        "sha256": "b59c61d3021d1a94e23d09d831f2da109ec7abda6f88d57b7750d546a22d5b72"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/donors/q04-hz-sixth-return/README.md",
+        "sha256": "494240fe45039d14a52cdc29318d69be87d76a604eaf0b3c3c5654f4ebbe833e"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/donors/q04-hz-sixth-return/SHA256SUMS",
+        "sha256": "2d4754f7200882f86ceee7b54e4e89946879dc44f52bfb5ec8054ba7d68c96fb"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/donors/q04-hz-sixth-return/WAVE-PROTOCOL.md",
+        "sha256": "cc7ed162ea8368f91ef0071ef8ee70e9659bfd49841ffa2079431f8c593b29ef"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/donors/q04-hz-sixth-return/donor/reference.json",
+        "sha256": "21f80fbf6ba68a8988c3cc7250d7c67808bda2353d9ee26ad524f09dcf4b40f9"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/donors/q04-hz-sixth-return/recorded/cases.json",
+        "sha256": "cadfa309f2f380b2d9b1243ea2d4218bde62c6026531bde626c7822086991786"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/donors/q04-hz-sixth-return/recorded/summary.json",
+        "sha256": "a825d72566a9107b4f7aec70f687a157fb5e02d748f2d9460419819af201af52"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/donors/q04-hz-sixth-return/recorded/traces.json",
+        "sha256": "4b68aabde262fbb48a1faeef13ecfa3589de79564ba509087c4177eb01d773ff"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/donors/q04-hz-sixth-return/recorded/wave.json",
+        "sha256": "8979f2ac51d37bbeeba8dda26ddc2a4127a3e18046acc2251d11b55ac51da788"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/literature/BH1-conditional-transfer-literature.md",
+        "sha256": "df704372c6142c24c80c863c7bcfad20f66f6e5c78b3311f654ecfbb49e556c2"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/literature/BH1-transverse-literature.md",
+        "sha256": "9d34d9c1a729651140cb15b104e0e53828d0e4024bd0b0eaea4a6accf0374164"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/native-search/BH1-native-receiver-search.md",
+        "sha256": "6fec9a2569f9e7353f7165d439a51c3695d2d35b9512cf727a04874d35cf6926"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/native-search/result.json",
+        "sha256": "3765ee49e0d335377888bc73efd458c5d430f9dc46ea140653f97f765995be6e"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/sources.json",
+        "sha256": "8b9ca925c9a3c71ac917ed9f124e96959d3027308c5b30215e93763d2c114532"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/a2-edge-control/RESULT.md",
+        "sha256": "4d993ae654b8d536d7bf6e283e1f59bea8de24368e476278eb2fb09bec8aea2f"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/a2-edge-control/result.json",
+        "sha256": "c25d7a5014157c1cb3bf9fbcc754931437c56873ebf69fbdf260e0e0f8a87e2c"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/a2-transverse-path/RESULT.md",
+        "sha256": "1dc3708638f4c311aa17b2ded40f3ff912a9a0a8721eeb8c1280b9b56de978b7"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/a2-transverse-path/result.json",
+        "sha256": "18e35d273d8f770dbc659d3d84a66aebdbb833522837576f7b841740f7c8ace4"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/a2-transverse-path/upstream/previous_result.json",
+        "sha256": "c25d7a5014157c1cb3bf9fbcc754931437c56873ebf69fbdf260e0e0f8a87e2c"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/README.md",
+        "sha256": "637136424427557d7a3fa4ce411ae254490362ea5d8bcac87f5664b7781dc58f"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/evidence/01-commit.json",
+        "sha256": "a2554f95dcd4a299a0f7a8a40eaf05d4ffa470dc37f260110e09c47a84f2c4ae"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/evidence/02-acquisition.json",
+        "sha256": "a15bf9707d2ddb73650b84e4f6cc4e34d2a988c640712a509b3eda1fbb4125c1"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/evidence/03-verdict.json",
+        "sha256": "fdf07d0792287ff5b239e859ed7487b6655924c5ae217c282c636e34da3ce708"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/evidence/04-reveal.json",
+        "sha256": "cfb510cee713f8ff7818b9a6ce8a451cef4642d1e317b8de81e0842ed1943506"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/evidence/locked-verdict.json",
+        "sha256": "686660b7e5b67fd6e8845afe71bca86ff41073187927b8b08ad4b24db13555be"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/evidence/private.json",
+        "sha256": "a7bc08dd7ef2c5cf0983323f32b75d631a2b40fdac2b094b54a4935b4edae9f3"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/evidence/public.json",
+        "sha256": "7fc020519628b84c0fee31d4b21d57f36b32ad85311f16c9251755a7345e4b4b"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/blind-material-port-readout/evidence/readings.json",
+        "sha256": "1d7e3ff9ee2d7227fb6b32aa87cbb264a5c5d65d69c94195e540e81f5fcecba2"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/channel-input-and-continuation/RESULT.md",
+        "sha256": "7519b43b19683e7f185800f4abac54ff190bd08c13ab1a427508470c65d17ed0"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/channel-input-and-continuation/result.json",
+        "sha256": "e36c7ff840e488978710f93120f31cba7a6ee205a1b2cd7cbaa2b23f67de820d"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/common-seam-routing/RESULT.md",
+        "sha256": "c1b27894fc90a7a784e19d411b7039b9a455962d62da3aad14c48d9aaa257976"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/common-seam-routing/result.json",
+        "sha256": "bc71e4ae434b73fd080b3e89e1a071502ce60bb8bdff8e28ae699eb47f5838fb"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/hc-operation-search/RESULT.md",
+        "sha256": "4c07515745b42cf5026cfa2705658aa18a9ec8b05ab76cccbba5abfbb55101a8"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/hc-operation-search/result.json",
+        "sha256": "e198e7ffcb6425acbc628ed6f6288da855af58a9715891a8a47183f718af71ae"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/hc-port-test/RESULT.md",
+        "sha256": "397a0cb605db64cbbdf6413dc0bc1f7cb82638dfb56c8a04ba7d40f8cfe3c7a3"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/hc-port-test/result.json",
+        "sha256": "85267eeb37268cdbe61a63c7bfcfbeb5792b64cb03e98892a03d19ae07d308d5"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/hc-port-test/sources.json",
+        "sha256": "4442de6e18d070095324fe7c25ba6fab673b434f4b34760da8c6b94cc69d8079"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/hc-port-test/upstream/closure/inputs/q02_paired_orientation.json",
+        "sha256": "bce08153acc4e135eb7cd1df5b1c58f38be2b0492d885ce05f31d7ad558e83da"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/independent-receiver-check/README.md",
+        "sha256": "5ae68510cc78540dcf45a4bae34d399e8a5caabde5d2b1e4e618b2fcba5de756"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/independent-receiver-check/observations-original.json",
+        "sha256": "6863b641339535e215a1515602da33e1111e432a7d201fac5b717f213fa2616f"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/independent-receiver-check/verified.json",
+        "sha256": "63e99bdaf2db6f6d80ae4139618a173431bb7cc266e72945d15a5a6f1aedc05c"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/native-seam-and-add-receiver/RESULT.md",
+        "sha256": "8986141b36a49b32d098957e49f6f76966ac94225e671623704e6fdeb8628cba"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/native-seam-and-add-receiver/result.json",
+        "sha256": "6863b641339535e215a1515602da33e1111e432a7d201fac5b717f213fa2616f"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/RESULT.md",
+        "sha256": "a5ea3169d1f835cb083ff9cb5e18421a3b7b425ad4e33126639be2b4eea3c5ac"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/independent-preserved-results.json",
+        "sha256": "d2a43a35ebe049e7f69700bc2c0fa897db56c1593d33e8887d7fa25dbfbd9c12"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/independent-results.json",
+        "sha256": "447b3e507fea087d5e39d23c5d0afc45058878d3a8efdb397cc51da661781ff7"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/local-release-results.json",
+        "sha256": "2411a70a7ccd4546d393fc376525317eab5b2a3261012d51c35ec6d3506644d5"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/neighbour-control-results.json",
+        "sha256": "aa3bc4f1e47182ffbcf61dfe8fdc1c5b632d0340c1370b2bd8804858d40c316e"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/nonabsorbing-results.json",
+        "sha256": "d2b38d3f095c244c295c0c01beb915484063c86a85eb213a329f144d6ba49da3"
+      },
+      {
+        "path": "experiments/EXP-bh1-material-transfer/stages/source-delivery-preserved-companion/results.json",
+        "sha256": "77fc37a7a6223e728225786ef7469f280fa5af12df33a2dbdf6ab31edc22a598"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "python": "3.12.14"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-bh1-material-transfer/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-12-01T05:40:30.037947+00:00",
+    "finished_at_utc": "2026-12-01T05:40:38.851679+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "profile": "deep",
+      "assertions": {
+        "source_files_match_manifest": true,
+        "six_source_and_companion_journals_reproduced": true,
+        "hc-port-test": true,
+        "a2-edge-control": true,
+        "a2-transverse-path": true,
+        "hc-operation-search": true,
+        "channel-input-and-continuation": true,
+        "common-seam-routing": true,
+        "native-seam-and-add-receiver": true,
+        "independent_javascript_receiver": true,
+        "blind_evidence_and_tamper_controls": true,
+        "clock_99_and_archived_background": true
+      },
+      "source_members": 136,
+      "compared_runs": 132,
+      "compared_cuts": 1254,
+      "simultaneous_readouts_n8": {
+        "on": {
+          "companion_before": true,
+          "companion_after": true,
+          "permission_after": true,
+          "source_after": false,
+          "O1": 1,
+          "separate_owners": true
+        },
+        "at_hit_source_off": {
+          "companion_before": true,
+          "companion_after": true,
+          "permission_after": true,
+          "source_after": false,
+          "O1": 0,
+          "separate_owners": true
+        },
+        "at_hit_signal_off": {
+          "companion_before": true,
+          "companion_after": true,
+          "permission_after": false,
+          "source_after": true,
+          "O1": 0,
+          "separate_owners": true
+        },
+        "new_inlet_off": {
+          "companion_before": true,
+          "companion_after": true,
+          "permission_after": true,
+          "source_after": true,
+          "O1": 0,
+          "separate_owners": true
+        }
+      },
+      "dependencies": {
+        "python": "3.12.14"
+      },
+      "range_checked": [
+        5,
+        64
+      ],
+      "native_transverse_geometry_established": false
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "5822b38841ce8db416284218c2742e093bdad4d6ff357e68bdfade74b934feb6"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "На n=5…64 в полном режиме O′₁=1 на Qₙ₋₂, при изъятии зонда или разрешения, а также при размыкании устья O′₁=0. Продольное показание в этих четырёх случаях равно 1. На n=5…16 132 именованных прогона совпадают с независимой реализацией на 1 254 срезах.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Однородный обратимый затвор и второй регистр введены как компоненты модели. Самоприготовление затвора, самостоятельная поперечная связь, метрический трёхобъём и физический вывод о центре остаются открытыми."
+    ],
+    "next_test": "Предъявить источник временного a₁ в K из штатной материальной динамики; после возврата вспомогательных запасов повторить четыре вмешательства с прежним продольным постом."
+  }
+}

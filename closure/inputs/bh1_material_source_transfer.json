@@ -1,0 +1,76 @@
+{
+  "id": "bh1_material_source_transfer",
+  "producer": "Q-04",
+  "consumer": "Q10",
+  "experiment": "EXP-bh1-material-transfer",
+  "source_commit": "ba7b7c38caf98f5e0cfd33af07070269ae221f2d",
+  "runs": [
+    "RUN-20261201-80ba822ee304",
+    "RUN-20261201-c96d272d480e"
+  ],
+  "predecessor": "bh1_transverse_ranging",
+  "preparation": {
+    "size_n": ">=5",
+    "words": "(1,2,0,1,0,...,12); n=5: (1,2,0,1,12)"
+  },
+  "material_record": {
+    "observed_sizes": [
+      5,
+      64
+    ],
+    "compared_two_implementations_sizes": [
+      5,
+      16
+    ],
+    "compared_runs": 132,
+    "compared_cuts": 1254,
+    "arrival": "Q_(n-2)",
+    "old_inlet_carrier": "auxiliary a1",
+    "new_inlet_carrier": "original a2(S)",
+    "native_companion": "original b2(C)",
+    "permission": "second b2 from ADD",
+    "four_interventions_n8": {
+      "on": {
+        "companion_before": true,
+        "companion_after": true,
+        "permission_after": true,
+        "source_after": false,
+        "O1": 1,
+        "separate_owners": true
+      },
+      "at_hit_source_off": {
+        "companion_before": true,
+        "companion_after": true,
+        "permission_after": true,
+        "source_after": false,
+        "O1": 0,
+        "separate_owners": true
+      },
+      "at_hit_signal_off": {
+        "companion_before": true,
+        "companion_after": true,
+        "permission_after": false,
+        "source_after": true,
+        "O1": 0,
+        "separate_owners": true
+      },
+      "new_inlet_off": {
+        "companion_before": true,
+        "companion_after": true,
+        "permission_after": true,
+        "source_after": true,
+        "O1": 0,
+        "separate_owners": true
+      }
+    }
+  },
+  "stipulated_components": [
+    "homogeneous reversible G before and after I",
+    "W plus a second Q04 register"
+  ],
+  "control": "Conservative nearest-neighbour a1 borrowing preserves arrival and loses the original longitudinal reading on n=5..64.",
+  "native_source_of_temporary_a1": null,
+  "independent_transverse_line": null,
+  "material_three_volume": null,
+  "proper_time_to_zero": null
+}

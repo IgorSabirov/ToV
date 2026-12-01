@@ -1,0 +1,62 @@
+{
+  "profile": "deep",
+  "assertions": {
+    "source_files_match_manifest": true,
+    "six_source_and_companion_journals_reproduced": true,
+    "hc-port-test": true,
+    "a2-edge-control": true,
+    "a2-transverse-path": true,
+    "hc-operation-search": true,
+    "channel-input-and-continuation": true,
+    "common-seam-routing": true,
+    "native-seam-and-add-receiver": true,
+    "independent_javascript_receiver": true,
+    "blind_evidence_and_tamper_controls": true,
+    "clock_99_and_archived_background": true
+  },
+  "source_members": 136,
+  "compared_runs": 132,
+  "compared_cuts": 1254,
+  "simultaneous_readouts_n8": {
+    "on": {
+      "companion_before": true,
+      "companion_after": true,
+      "permission_after": true,
+      "source_after": false,
+      "O1": 1,
+      "separate_owners": true
+    },
+    "at_hit_source_off": {
+      "companion_before": true,
+      "companion_after": true,
+      "permission_after": true,
+      "source_after": false,
+      "O1": 0,
+      "separate_owners": true
+    },
+    "at_hit_signal_off": {
+      "companion_before": true,
+      "companion_after": true,
+      "permission_after": false,
+      "source_after": true,
+      "O1": 0,
+      "separate_owners": true
+    },
+    "new_inlet_off": {
+      "companion_before": true,
+      "companion_after": true,
+      "permission_after": true,
+      "source_after": true,
+      "O1": 0,
+      "separate_owners": true
+    }
+  },
+  "dependencies": {
+    "python": "3.12.14"
+  },
+  "range_checked": [
+    5,
+    64
+  ],
+  "native_transverse_geometry_established": false
+}
