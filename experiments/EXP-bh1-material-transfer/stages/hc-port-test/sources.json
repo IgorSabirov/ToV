@@ -1,0 +1,12 @@
+{
+  "repository": "IgorSabirov/ToV",
+  "commit": "551dc974c35fc785419e173fbdf48f15f2e0afec",
+  "sha256": {
+    "experiments/EXP-r130-crosscheck/r130_reference.py": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1",
+    "experiments/EXP-add-contact-law/check.py": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724",
+    "experiments/EXP-q02-receiver-rewrite/model.py": "26d770a5d2232c754ecbb43f4fe3e6157472d96e0e9e0e17cdc10ac689e6c469",
+    "closure/inputs/q02_paired_orientation.json": "bce08153acc4e135eb7cd1df5b1c58f38be2b0492d885ce05f31d7ad558e83da",
+    "experiments/EXP-add-port-energy/check.py": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b",
+    "experiments/EXP-q02-port-energy/check.py": "4d088f019c4bbd32aa14aa094b0c9c80bea1acef18ae20f035e7f7ff67c44d5b"
+  }
+}

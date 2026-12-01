@@ -1,0 +1,1341 @@
+{
+  "nativeShots": 1064,
+  "receiverShots": 1764,
+  "baseBySize": {
+    "3": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        1,
+        6,
+        6
+      ]
+    ],
+    "4": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        1,
+        6,
+        6
+      ]
+    ],
+    "5": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        1,
+        6,
+        6
+      ]
+    ],
+    "6": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        1,
+        6,
+        6
+      ]
+    ],
+    "7": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        1,
+        6,
+        6
+      ]
+    ],
+    "8": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        1,
+        6,
+        6
+      ]
+    ],
+    "9": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        1,
+        6,
+        6
+      ]
+    ],
+    "10": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        1,
+        6,
+        6
+      ]
+    ],
+    "11": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        1,
+        6,
+        6
+      ]
+    ],
+    "12": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        1,
+        6,
+        6
+      ]
+    ],
+    "13": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        1,
+        6,
+        6
+      ]
+    ],
+    "14": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        1,
+        6,
+        6
+      ]
+    ],
+    "15": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        1,
+        6,
+        6
+      ]
+    ],
+    "16": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        4,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        1,
+        6,
+        6
+      ]
+    ]
+  },
+  "auxResults": {
+    "on": {
+      "cuts": [
+        {
+          "U_before": 1,
+          "U_after_D": 1,
+          "O0": 0,
+          "O1": 0
+        },
+        {
+          "U_before": 1,
+          "U_after_D": 9,
+          "O0": 1,
+          "O1": 1
+        }
+      ],
+      "word_K": 12,
+      "last_stored": 1
+    },
+    "source_off": {
+      "cuts": [
+        {
+          "U_before": 1,
+          "U_after_D": 1,
+          "O0": 0,
+          "O1": 0
+        },
+        {
+          "U_before": 1,
+          "U_after_D": 9,
+          "O0": 1,
+          "O1": 1
+        }
+      ],
+      "word_K": 8,
+      "last_stored": 1
+    },
+    "reader_off": {
+      "cuts": [
+        {
+          "U_before": 1,
+          "U_after_D": 1,
+          "O0": 0,
+          "O1": 0
+        },
+        {
+          "U_before": 1,
+          "U_after_D": 1,
+          "O0": 0,
+          "O1": 0
+        }
+      ],
+      "word_K": 12,
+      "last_stored": 0
+    },
+    "a1_M_off": {
+      "cuts": [
+        {
+          "U_before": 1,
+          "U_after_D": 1,
+          "O0": 0,
+          "O1": 0
+        },
+        {
+          "U_before": 1,
+          "U_after_D": 1,
+          "O0": 0,
+          "O1": 0
+        }
+      ],
+      "word_K": 12,
+      "last_stored": 0
+    },
+    "no_auxiliary": {
+      "cuts": [
+        {
+          "U_before": 0,
+          "U_after_D": 0,
+          "O0": 0,
+          "O1": 0
+        },
+        {
+          "U_before": 0,
+          "U_after_D": 0,
+          "O0": 0,
+          "O1": 0
+        }
+      ],
+      "word_K": 12,
+      "last_stored": 0
+    },
+    "D_off": {
+      "cuts": [
+        {
+          "U_before": 1,
+          "U_after_D": 1,
+          "O0": 0,
+          "O1": 0
+        },
+        {
+          "U_before": 1,
+          "U_after_D": 1,
+          "O0": 0,
+          "O1": 0
+        }
+      ],
+      "word_K": 12,
+      "last_stored": 0
+    },
+    "inlet_off": {
+      "cuts": [
+        {
+          "U_before": 1,
+          "U_after_D": 1,
+          "O0": 0,
+          "O1": 0
+        },
+        {
+          "U_before": 1,
+          "U_after_D": 9,
+          "O0": 0,
+          "O1": 0
+        }
+      ],
+      "word_K": 12,
+      "last_stored": 0
+    }
+  },
+  "factorial_cases": 64,
+  "factorial": [
+    {
+      "cfg": {
+        "src": false,
+        "aux": false,
+        "e": false,
+        "c": false,
+        "D": false,
+        "inlet": false
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": false,
+        "e": false,
+        "c": false,
+        "D": false,
+        "inlet": false
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": true,
+        "e": false,
+        "c": false,
+        "D": false,
+        "inlet": false
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": true,
+        "e": false,
+        "c": false,
+        "D": false,
+        "inlet": false
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": false,
+        "e": true,
+        "c": false,
+        "D": false,
+        "inlet": false
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": false,
+        "e": true,
+        "c": false,
+        "D": false,
+        "inlet": false
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": true,
+        "e": true,
+        "c": false,
+        "D": false,
+        "inlet": false
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": true,
+        "e": true,
+        "c": false,
+        "D": false,
+        "inlet": false
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": false,
+        "e": false,
+        "c": true,
+        "D": false,
+        "inlet": false
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": false,
+        "e": false,
+        "c": true,
+        "D": false,
+        "inlet": false
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": true,
+        "e": false,
+        "c": true,
+        "D": false,
+        "inlet": false
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": true,
+        "e": false,
+        "c": true,
+        "D": false,
+        "inlet": false
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": false,
+        "e": true,
+        "c": true,
+        "D": false,
+        "inlet": false
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": false,
+        "e": true,
+        "c": true,
+        "D": false,
+        "inlet": false
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": true,
+        "e": true,
+        "c": true,
+        "D": false,
+        "inlet": false
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": true,
+        "e": true,
+        "c": true,
+        "D": false,
+        "inlet": false
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": false,
+        "e": false,
+        "c": false,
+        "D": true,
+        "inlet": false
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": false,
+        "e": false,
+        "c": false,
+        "D": true,
+        "inlet": false
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": true,
+        "e": false,
+        "c": false,
+        "D": true,
+        "inlet": false
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": true,
+        "e": false,
+        "c": false,
+        "D": true,
+        "inlet": false
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": false,
+        "e": true,
+        "c": false,
+        "D": true,
+        "inlet": false
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": false,
+        "e": true,
+        "c": false,
+        "D": true,
+        "inlet": false
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": true,
+        "e": true,
+        "c": false,
+        "D": true,
+        "inlet": false
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": true,
+        "e": true,
+        "c": false,
+        "D": true,
+        "inlet": false
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": false,
+        "e": false,
+        "c": true,
+        "D": true,
+        "inlet": false
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": false,
+        "e": false,
+        "c": true,
+        "D": true,
+        "inlet": false
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": true,
+        "e": false,
+        "c": true,
+        "D": true,
+        "inlet": false
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": true,
+        "e": false,
+        "c": true,
+        "D": true,
+        "inlet": false
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": false,
+        "e": true,
+        "c": true,
+        "D": true,
+        "inlet": false
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": false,
+        "e": true,
+        "c": true,
+        "D": true,
+        "inlet": false
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": true,
+        "e": true,
+        "c": true,
+        "D": true,
+        "inlet": false
+      },
+      "U_after_D": 9,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": true,
+        "e": true,
+        "c": true,
+        "D": true,
+        "inlet": false
+      },
+      "U_after_D": 9,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": false,
+        "e": false,
+        "c": false,
+        "D": false,
+        "inlet": true
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": false,
+        "e": false,
+        "c": false,
+        "D": false,
+        "inlet": true
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": true,
+        "e": false,
+        "c": false,
+        "D": false,
+        "inlet": true
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": true,
+        "e": false,
+        "c": false,
+        "D": false,
+        "inlet": true
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": false,
+        "e": true,
+        "c": false,
+        "D": false,
+        "inlet": true
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": false,
+        "e": true,
+        "c": false,
+        "D": false,
+        "inlet": true
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": true,
+        "e": true,
+        "c": false,
+        "D": false,
+        "inlet": true
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": true,
+        "e": true,
+        "c": false,
+        "D": false,
+        "inlet": true
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": false,
+        "e": false,
+        "c": true,
+        "D": false,
+        "inlet": true
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": false,
+        "e": false,
+        "c": true,
+        "D": false,
+        "inlet": true
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": true,
+        "e": false,
+        "c": true,
+        "D": false,
+        "inlet": true
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": true,
+        "e": false,
+        "c": true,
+        "D": false,
+        "inlet": true
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": false,
+        "e": true,
+        "c": true,
+        "D": false,
+        "inlet": true
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": false,
+        "e": true,
+        "c": true,
+        "D": false,
+        "inlet": true
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": true,
+        "e": true,
+        "c": true,
+        "D": false,
+        "inlet": true
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": true,
+        "e": true,
+        "c": true,
+        "D": false,
+        "inlet": true
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": false,
+        "e": false,
+        "c": false,
+        "D": true,
+        "inlet": true
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": false,
+        "e": false,
+        "c": false,
+        "D": true,
+        "inlet": true
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": true,
+        "e": false,
+        "c": false,
+        "D": true,
+        "inlet": true
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": true,
+        "e": false,
+        "c": false,
+        "D": true,
+        "inlet": true
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": false,
+        "e": true,
+        "c": false,
+        "D": true,
+        "inlet": true
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": false,
+        "e": true,
+        "c": false,
+        "D": true,
+        "inlet": true
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": true,
+        "e": true,
+        "c": false,
+        "D": true,
+        "inlet": true
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": true,
+        "e": true,
+        "c": false,
+        "D": true,
+        "inlet": true
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": false,
+        "e": false,
+        "c": true,
+        "D": true,
+        "inlet": true
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": false,
+        "e": false,
+        "c": true,
+        "D": true,
+        "inlet": true
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": true,
+        "e": false,
+        "c": true,
+        "D": true,
+        "inlet": true
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": true,
+        "e": false,
+        "c": true,
+        "D": true,
+        "inlet": true
+      },
+      "U_after_D": 1,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": false,
+        "e": true,
+        "c": true,
+        "D": true,
+        "inlet": true
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": false,
+        "e": true,
+        "c": true,
+        "D": true,
+        "inlet": true
+      },
+      "U_after_D": 0,
+      "O1": 0,
+      "word_K": 12
+    },
+    {
+      "cfg": {
+        "src": false,
+        "aux": true,
+        "e": true,
+        "c": true,
+        "D": true,
+        "inlet": true
+      },
+      "U_after_D": 9,
+      "O1": 1,
+      "word_K": 8
+    },
+    {
+      "cfg": {
+        "src": true,
+        "aux": true,
+        "e": true,
+        "c": true,
+        "D": true,
+        "inlet": true
+      },
+      "U_after_D": 9,
+      "O1": 1,
+      "word_K": 12
+    }
+  ],
+  "counterexample": {
+    "occupancy_agreements": 8,
+    "different_output_origin": 1
+  },
+  "matches": {
+    "native_four_preparation_tables": 14,
+    "receiver_modes": 7
+  }
+}

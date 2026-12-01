@@ -1,0 +1,96 @@
+{
+  "rod_ticks": 2048,
+  "source_histories": 768,
+  "total_incoming": 4032,
+  "connected_final_echo_counts": {
+    "21284": 192,
+    "27016": 576
+  },
+  "phases": {
+    "(0, 0)": {
+      "raw_echoes": {
+        "O": 15050,
+        "X": 20684,
+        "P": 15598,
+        "Y": 27016,
+        "Z": 27016,
+        "A": 12288
+      },
+      "hz": 13.19140625,
+      "hz_squared_axes": 174,
+      "outer_radius": 13.19140625,
+      "axis_ticks_hz": [
+        8192,
+        2048,
+        22528,
+        12288
+      ]
+    },
+    "(0, 1)": {
+      "raw_echoes": {
+        "O": 15050,
+        "X": 20684,
+        "P": 15598,
+        "Y": 27016,
+        "Z": 21284,
+        "A": 12288
+      },
+      "hz": 10.392578125,
+      "hz_squared_axes": 108,
+      "outer_radius": 13.19140625,
+      "axis_ticks_hz": [
+        4096,
+        4096,
+        16384,
+        12288
+      ]
+    },
+    "(1, 1)": {
+      "raw_echoes": {
+        "O": 15050,
+        "X": 20684,
+        "P": 15598,
+        "Y": 19104,
+        "Z": 21284,
+        "A": 12288
+      },
+      "hz": 10.392578125,
+      "hz_squared_axes": 108,
+      "outer_radius": 10.392578125,
+      "axis_ticks_hz": [
+        4096,
+        4096,
+        16384,
+        12288
+      ]
+    },
+    "(1, 0)": {
+      "raw_echoes": {
+        "O": 15050,
+        "X": 20684,
+        "P": 15598,
+        "Y": 19104,
+        "Z": 27016,
+        "A": 12288
+      },
+      "hz": 13.19140625,
+      "hz_squared_axes": 174,
+      "outer_radius": 13.19140625,
+      "axis_ticks_hz": [
+        8192,
+        2048,
+        22528,
+        12288
+      ]
+    }
+  },
+  "additional_full_runs": 15,
+  "phase_gate_states": 8,
+  "signed_change_per_trigger": [
+    -5732,
+    0,
+    5732,
+    0
+  ],
+  "open_controls_unchanged_per_mode": 768
+}

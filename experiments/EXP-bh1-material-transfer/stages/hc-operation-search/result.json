@@ -1,0 +1,330 @@
+{
+  "source_blobs": {
+    "add3": "4074f734e803268c7e7fed76e0da39fc86966f82",
+    "r130": "f60f2f07bdedaac5ecd8557bb4b85b08d9d7b951",
+    "q03": "9a5f7dc9babef141402d27ff2f211119ab9fc484",
+    "cell": "6c92520eb2342703eaf91ccbcd78282f4ef7aa92",
+    "trigger": "97dc88ad908e87d57ddb9bcf99e6baeb741a0899",
+    "phase": "df5b2dae88a660c3fe87af9c8e41d3ca1ca5dfec",
+    "register": "69e0cf865aaaf1dbf9bf5ba21bc47e467c9b2c0a"
+  },
+  "third_lane": {
+    "empty_lane_cases": 8192,
+    "positive_control": {
+      "0": [
+        {
+          "after_I3": [
+            0,
+            0,
+            48,
+            0,
+            0
+          ],
+          "length": 5,
+          "populations": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "after_I3": [
+            0,
+            4,
+            48,
+            0,
+            0
+          ],
+          "length": 5,
+          "populations": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "1": [
+        {
+          "after_I3": [
+            0,
+            0,
+            48,
+            0,
+            0
+          ],
+          "length": 5,
+          "populations": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "after_I3": [
+            0,
+            4,
+            16,
+            32,
+            0,
+            0
+          ],
+          "length": 6,
+          "populations": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  },
+  "guard_full": [
+    [
+      12,
+      1
+    ],
+    [
+      12,
+      1
+    ],
+    [
+      12,
+      1
+    ]
+  ],
+  "guard_half_diagnostic": [
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      4
+    ]
+  ],
+  "q06_cell_changes": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "positive_control_changes": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "phase_at_frames": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "q03_counts": {
+    "I": {
+      "00": 160,
+      "10": 16,
+      "11": 16,
+      "01": 0
+    },
+    "Q": {
+      "00": 160,
+      "10": 16,
+      "11": 16,
+      "01": 0
+    }
+  },
+  "selected_points": [
+    [
+      "1/3",
+      [
+        [
+          8,
+          "2/3",
+          0
+        ],
+        [
+          8,
+          "1/3",
+          0
+        ]
+      ]
+    ],
+    [
+      "5/8",
+      [
+        [
+          4,
+          "1/4",
+          1
+        ],
+        [
+          4,
+          "1/2",
+          1
+        ]
+      ]
+    ],
+    [
+      "7/8",
+      [
+        [
+          4,
+          "3/4",
+          1
+        ],
+        [
+          3,
+          "1/8",
+          0
+        ]
+      ]
+    ]
+  ],
+  "supports": [
+    [
+      1,
+      [
+        "1/2",
+        "1"
+      ],
+      [
+        "1/4",
+        "3/4"
+      ]
+    ],
+    [
+      2,
+      [
+        "1/2",
+        "3/4"
+      ],
+      [
+        "3/8",
+        "5/8"
+      ]
+    ],
+    [
+      3,
+      [
+        "1/2",
+        "5/8"
+      ],
+      [
+        "7/16",
+        "9/16"
+      ]
+    ],
+    [
+      4,
+      [
+        "1/2",
+        "9/16"
+      ],
+      [
+        "15/32",
+        "17/32"
+      ]
+    ],
+    [
+      5,
+      [
+        "1/2",
+        "17/32"
+      ],
+      [
+        "31/64",
+        "33/64"
+      ]
+    ],
+    [
+      6,
+      [
+        "1/2",
+        "33/64"
+      ],
+      [
+        "63/128",
+        "65/128"
+      ]
+    ],
+    [
+      7,
+      [
+        "1/2",
+        "65/128"
+      ],
+      [
+        "127/256",
+        "129/256"
+      ]
+    ],
+    [
+      8,
+      [
+        "1/2",
+        "129/256"
+      ],
+      [
+        "255/512",
+        "257/512"
+      ]
+    ]
+  ],
+  "fixed_q03_writer": {
+    "steps": [
+      {
+        "word_before": 4,
+        "emitted": 0,
+        "a2_at_next_Q": 1
+      },
+      {
+        "word_before": 3,
+        "emitted": 1,
+        "a2_at_next_Q": 2
+      }
+    ],
+    "target_with_source_emptied": 1,
+    "tagged_source_delta_at_target": 0,
+    "tagged_source_delta_at_longitudinal_seam": 1
+  },
+  "cross_swap": {
+    "tag_before": 4,
+    "tag_after": 1,
+    "output_offset": -1,
+    "next_Q_tag": 1,
+    "a2_from_original_a1": 1,
+    "b2_at_native_Q_seam": true
+  },
+  "renaming_rotation_cases": 18
+}
