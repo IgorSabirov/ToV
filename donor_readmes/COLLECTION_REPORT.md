@@ -130,3 +130,45 @@ This completes recursive README discovery and text capture for the G block's rec
 
 **QG status: ROOT CAPTURES PRESENT; THREE NESTED README FILES ADDED; RECURSIVE INVENTORY AND BYTE-LEVEL INTEGRITY OPEN.**
 
+## Quantum-geometry block QG — recursive inventory results (2026-12-01)
+
+### Complete GitHub tree enumeration
+
+The recursive Git trees were fetched at pinned commits for all six GitHub repositories in the QG register. Every response returned `truncated=false`.
+
+| Donor | Pinned commit | Tree entries | README-prefixed paths | Status |
+|---|---|---:|---:|---|
+| QG01 `qg-cpt-marseille/sl2cfoam-next` | `052e4346028870bd76f69a3034e6cae8defb8f7f` | 53 | 1 | Complete |
+| QG02 `ThiagoLMGuedes/Canonical_LQG` | `03f789295d92e60ae18bf1745aafd6239a7cbf83` | 1 | 0 | Complete; sole file is `GC_canonicalLQG.nb` |
+| QG03 `Quantum-Cosmos-Lab/Ising-spin-networks` | `05c4fc0574a185262bccca1e0489053bba96a724` | 121 | 1 | Complete |
+| QG04 `Quantum-Cosmos-Lab/Tensor-network-representation-of-Ising-spin-networks` | `0891baf7f30ce4137744132bc4fd20798b4ca46e` | 27 | 1 | Complete |
+| QG06 `hilbert6/hilbert6` | `833d80ea0ab6792a5b1ee1b013310f45c1c27d1e` | 550 | 3 | Complete |
+| QG07 `satfra/DiFfRG` | `c93b429393897f89f3411d66fc9e087f4beeff0a` | 1812 | 5 | Complete |
+
+**GitHub subtotal: 11 README-prefixed files across six repositories.** All 11 paths are represented in this corpus, including the three newly added nested README files in this update. Repeated project identities across blocks are retained as separate register rows where applicable.
+
+### QG05 — Zenodo piecewise-flat QG archive and ToV vendored copy
+
+- Source record: `https://doi.org/10.5281/zenodo.23547326`; authors Mihailo Djordjevic, Igor Prlina, Marko Vojinovic; version 1.0.0; associated paper `https://arxiv.org/abs/2610.31776`.
+- The ToV vm-lab pinned tree contains two local README files, both captured above: `third_party/piecewise_flat_qg/README.md` (vendored-source provenance) and `tools/piecewise_flat_qg/README.md` (adapter/build/use instructions). These are ToV-side README files, not represented as upstream-authored documentation.
+- The pinned `UPSTREAM.json` records the official archive download as `https://zenodo.org/api/records/23547326/files/triangulations-algorithms.zip/content`, original ZIP SHA-256 `53b693a2125ab3fedbc0047ea8188859ea7db7588f1adee7498ff4ee19faebb2`, and the unpacked snapshot SHA-256 `38d0aeb4bcd5dc662363d5ebc8498f30df9a5d837111134e52d173f0c678f646`.
+- That same pinned manifest explicitly records two upstream README-like files and their SHA-256: `cpp/README.txt` = `0f952d724a5ceb80fd9c36a3f8a6072d3bdaa3ad6b04a3a0df96aeb6aba7f2eb`; `cpp/symmetric_matrix_signature/README.md` = `d2fd81fdf9a48508482a9db5e4613060fe0e3bbaae01bf86236a16edaa8c66ac`; and `cpp/triangulator/README.md` = `42ea04bcd8ca88a3ad9bd038372853b49650cd1f0e7d47afbcbe7c1e640de067`.
+- The Zenodo API/archive endpoint was not retrievable in this pass. The three upstream README payloads therefore remain **CONTENT_PENDING**; their existence and expected hashes are evidenced by the pinned `UPSTREAM.json`, but their bytes have not been independently fetched or checked here. Do not mark QG05 fully captured.
+
+### Integrity status and remaining closure work
+
+- Recursive GitHub tree discovery is complete for QG01–QG04, QG06 and QG07; exact source paths and commit pins are recorded.
+- All GitHub README texts in those six trees are now captured verbatim in `04_QUANTUM_GEOMETRY.md`; their upstream Git blob SHAs are in `MANIFEST.csv`.
+- QG05 has two ToV-side README texts captured; three README files inside the upstream Zenodo archive remain content-pending.
+- Byte-level SHA-256 of every captured README text and final byte-for-byte reconciliation remain **OPEN**. Git blob SHA-1 is not a substitute for SHA-256.
+- Therefore QG is **NOT YET CLOSED**: the GitHub sub-inventory is complete, but QG05 upstream README payload retrieval and corpus-wide byte-level integrity are outstanding. No semantic or physical donor analysis has been performed.
+
+### Next required actions
+
+1. Retrieve the Zenodo ZIP through a working authorized endpoint or from the already pinned local archive; extract the three upstream README files exactly as archived.
+2. Reconcile all 14 expected README records (11 GitHub + 2 ToV-side QG05 + 3 upstream QG05; clearly distinguish upstream from vendored documentation) and all duplicate blob/path associations.
+3. Calculate SHA-256 over exact captured bytes, verify QG05 archive/file hashes against `UPSTREAM.json`, and record pass/fail for each item.
+4. Close QG only after all payloads and checksums are reconciled. Until then, do not begin physical donor analysis.
+
+**QG STATUS: GITHUB RECURSIVE INVENTORY COMPLETE (11/11); QG05 UPSTREAM CONTENT PENDING (3 README FILES); BYTE-LEVEL SHA-256 PENDING.**
+
