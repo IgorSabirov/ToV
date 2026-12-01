@@ -1,0 +1,352 @@
+{
+  "run_id": "RUN-20261201-5ff522a5bfc2",
+  "experiment_id": "EXP-q04-echo-face",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "a61c73ea99ea985be74b38896e8a1896f49c9058",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q04-echo-face/protocol.json",
+        "sha256": "34d40113023943f1dbb533fbd4dfef287c491924d263f73ae7006f0abdac292c"
+      },
+      {
+        "path": "experiments/EXP-q04-echo-face/check.py",
+        "sha256": "bceec701b73742980c673d18a3ebe4904b96bfe549d5ee61d5f3832d06c49a3a"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q04-shared-face/readout.py",
+        "sha256": "406b5e45373a2bbd8a421021bbe7026b7d42f8a069943718c4bd655c2f2d8ce1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "34d40113023943f1dbb533fbd4dfef287c491924d263f73ae7006f0abdac292c",
+    "config_path": "experiments/EXP-q04-echo-face/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q04-echo-face/fast-echo.json",
+        "sha256": "7fbb507e62a4be6084caf1f6163df941fce682a70e2748bfcf2556f57b3a19f9"
+      },
+      {
+        "path": "experiments/EXP-q04-echo-face/deep-echo.json",
+        "sha256": "dc38d957cfbe4d9b8d2f797f92a2b06f1d114225ab94d1f12053e39fbec03393"
+      },
+      {
+        "path": "results/RUN-20261201-ddf0444aac8c/stdout.txt",
+        "sha256": "429b54d4ce78441e4049092628637983150ea537d09edbded77589110f20f324"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q04-echo-face/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-12-01T02:53:41.940809+00:00",
+    "finished_at_utc": "2026-12-01T02:53:42.119102+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "four_detents": true,
+        "nine_lengths_give_two_positive_cells": true,
+        "opposite_side_supported": true,
+        "fixture_control": true,
+        "same_named_clock": true,
+        "echoes_before_next_Q": true,
+        "repeats_same_setting": true
+      },
+      "profile": "fast",
+      "source": "results/RUN-20261201-df393200d270/stdout.txt",
+      "source_sha256": "1558edc16f2a87ded84d5bd6aa7b6c785a061192a2a3a1c36f7f41dee9e1be60",
+      "rows": [
+        {
+          "state": [
+            0,
+            0
+          ],
+          "face_lengths": [
+            11.984723100107884,
+            8.205378984227917,
+            8.205378984227917
+          ],
+          "volumes": [
+            94.12768241927597,
+            94.12768241927597
+          ],
+          "volume": 188.25536483855194,
+          "predicted_YZ": 16.813904339410875,
+          "folded_YZ": 0.0,
+          "measured_YZ": 16.948957949458695,
+          "absolute_residual": 0.13505361004781946,
+          "folded_residual": 16.948957949458695,
+          "relative_fixture_error": 0.019503308132541974
+        },
+        {
+          "state": [
+            0,
+            1
+          ],
+          "face_lengths": [
+            11.984723100107884,
+            8.205378984227917,
+            8.205378984227917
+          ],
+          "volumes": [
+            94.12768241927597,
+            47.60631382045543
+          ],
+          "volume": 141.7339962397314,
+          "predicted_YZ": 12.816194718649099,
+          "folded_YZ": 4.61214380640097,
+          "measured_YZ": 12.828879634315529,
+          "absolute_residual": 0.01268491566642993,
+          "folded_residual": 8.216735827914558,
+          "relative_fixture_error": 0.01573613722408751
+        },
+        {
+          "state": [
+            1,
+            1
+          ],
+          "face_lengths": [
+            11.984723100107884,
+            8.205378984227917,
+            8.205378984227917
+          ],
+          "volumes": [
+            63.12386942476834,
+            47.60631382045543
+          ],
+          "volume": 110.73018324522377,
+          "predicted_YZ": 10.315978905385936,
+          "folded_YZ": 3.2453402237134896,
+          "measured_YZ": 10.306745734400737,
+          "absolute_residual": 0.00923317098519938,
+          "folded_residual": 7.061405510687248,
+          "relative_fixture_error": 0.011337649596216304
+        },
+        {
+          "state": [
+            1,
+            0
+          ],
+          "face_lengths": [
+            11.984723100107884,
+            8.205378984227917,
+            8.205378984227917
+          ],
+          "volumes": [
+            63.12386942476834,
+            94.12768241927597
+          ],
+          "volume": 157.25155184404431,
+          "predicted_YZ": 14.657607116456877,
+          "folded_YZ": 5.0255681062021305,
+          "measured_YZ": 14.678228151905438,
+          "absolute_residual": 0.020621035448561642,
+          "folded_residual": 9.652660045703307,
+          "relative_fixture_error": 0.01717780097472299
+        }
+      ],
+      "events": [
+        {
+          "prefix": "1",
+          "detent": 0,
+          "volume": 188.25536483855194,
+          "releases": 0,
+          "reunions": 0,
+          "spring_tick": 0,
+          "last_echo_time": 0.23583984375
+        },
+        {
+          "prefix": "10",
+          "detent": 1,
+          "volume": 141.7339962397314,
+          "releases": 2,
+          "reunions": 1,
+          "spring_tick": 196537,
+          "last_echo_time": 0.23583984375
+        },
+        {
+          "prefix": "100",
+          "detent": 2,
+          "volume": 110.73018324522377,
+          "releases": 4,
+          "reunions": 2,
+          "spring_tick": 393075,
+          "last_echo_time": 0.17138671875
+        },
+        {
+          "prefix": "1000",
+          "detent": 3,
+          "volume": 157.25155184404431,
+          "releases": 6,
+          "reunions": 3,
+          "spring_tick": 589613,
+          "last_echo_time": 0.23583984375
+        },
+        {
+          "prefix": "10000",
+          "detent": 0,
+          "volume": 188.25536483855194,
+          "releases": 8,
+          "reunions": 4,
+          "spring_tick": 786151,
+          "last_echo_time": 0.23583984375
+        },
+        {
+          "prefix": "100000",
+          "detent": 1,
+          "volume": 141.7339962397314,
+          "releases": 10,
+          "reunions": 5,
+          "spring_tick": 982689,
+          "last_echo_time": 0.23583984375
+        },
+        {
+          "prefix": "1000000",
+          "detent": 2,
+          "volume": 110.73018324522377,
+          "releases": 12,
+          "reunions": 6,
+          "spring_tick": 1179226,
+          "last_echo_time": 0.17138671875
+        },
+        {
+          "prefix": "10000000",
+          "detent": 3,
+          "volume": 157.25155184404431,
+          "releases": 14,
+          "reunions": 7,
+          "spring_tick": 1375764,
+          "last_echo_time": 0.23583984375
+        },
+        {
+          "prefix": "100000000",
+          "detent": 0,
+          "volume": 188.25536483855194,
+          "releases": 16,
+          "reunions": 8,
+          "spring_tick": 1572302,
+          "last_echo_time": 0.23583984375
+        },
+        {
+          "prefix": "1000000000",
+          "detent": 1,
+          "volume": 141.7339962397314,
+          "releases": 18,
+          "reunions": 9,
+          "spring_tick": 1768840,
+          "last_echo_time": 0.23583984375
+        },
+        {
+          "prefix": "10000000000",
+          "detent": 2,
+          "volume": 110.73018324522377,
+          "releases": 20,
+          "reunions": 10,
+          "spring_tick": 1965378,
+          "last_echo_time": 0.17138671875
+        },
+        {
+          "prefix": "100000000000",
+          "detent": 3,
+          "volume": 157.25155184404431,
+          "releases": 22,
+          "reunions": 11,
+          "spring_tick": 2161916,
+          "last_echo_time": 0.23583984375
+        },
+        {
+          "prefix": "1000000000000",
+          "detent": 0,
+          "volume": 188.25536483855194,
+          "releases": 24,
+          "reunions": 12,
+          "spring_tick": 2358453,
+          "last_echo_time": 0.23583984375
+        },
+        {
+          "prefix": "10000000000000",
+          "detent": 1,
+          "volume": 141.7339962397314,
+          "releases": 26,
+          "reunions": 13,
+          "spring_tick": 2554991,
+          "last_echo_time": 0.23583984375
+        },
+        {
+          "prefix": "100000000000000",
+          "detent": 2,
+          "volume": 110.73018324522377,
+          "releases": 28,
+          "reunions": 14,
+          "spring_tick": 2751529,
+          "last_echo_time": 0.17138671875
+        },
+        {
+          "prefix": "1000000000000000",
+          "detent": 3,
+          "volume": 157.25155184404431,
+          "releases": 30,
+          "reunions": 15,
+          "spring_tick": 2948067,
+          "last_echo_time": 0.23583984375
+        },
+        {
+          "prefix": "10000000000000000",
+          "detent": 0,
+          "volume": 188.25536483855194,
+          "releases": 32,
+          "reunions": 16,
+          "spring_tick": 3144605,
+          "last_echo_time": 0.23583984375
+        }
+      ],
+      "held_pair_volume": 188.25536483855194,
+      "closed_shell_volume": null
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "df5208ef871f3fa13423ebddd0e0f2398da8fdacd64532df75b1edc369e966b1"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "На четырёх положениях обе клетки положительны, общая грань одинакова при смене передатчика, ошибка прогноза YZ менее 0,25 единицы стержневой шкалы, односторонняя склейка расходится более чем на 1. Ошибка полного объёма относительно независимой механической сборки менее 2,5%.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Заданная среда #103 и положения пяти наконечников. Тетраэдры составляют локальный участок дополнительного прибора. Замкнутая оболочка, её собственный радиус и связь с массовыми ветвями BH1 открыты."
+    ],
+    "next_test": "Определить поперечную динамику на материальных степенях свободы и повторить дальномерные отсчёты до и после изменения среды."
+  }
+}

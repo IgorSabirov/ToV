@@ -1,0 +1,784 @@
+{
+  "run_id": "RUN-20261201-1dd696197c24",
+  "experiment_id": "EXP-q04-echo-face",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "a61c73ea99ea985be74b38896e8a1896f49c9058",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q04-echo-face/protocol.json",
+        "sha256": "34d40113023943f1dbb533fbd4dfef287c491924d263f73ae7006f0abdac292c"
+      },
+      {
+        "path": "experiments/EXP-q04-echo-face/check.py",
+        "sha256": "bceec701b73742980c673d18a3ebe4904b96bfe549d5ee61d5f3832d06c49a3a"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q04-shared-face/readout.py",
+        "sha256": "406b5e45373a2bbd8a421021bbe7026b7d42f8a069943718c4bd655c2f2d8ce1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "34d40113023943f1dbb533fbd4dfef287c491924d263f73ae7006f0abdac292c",
+    "config_path": "experiments/EXP-q04-echo-face/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q04-echo-face/fast-echo.json",
+        "sha256": "7fbb507e62a4be6084caf1f6163df941fce682a70e2748bfcf2556f57b3a19f9"
+      },
+      {
+        "path": "experiments/EXP-q04-echo-face/deep-echo.json",
+        "sha256": "dc38d957cfbe4d9b8d2f797f92a2b06f1d114225ab94d1f12053e39fbec03393"
+      },
+      {
+        "path": "results/RUN-20261201-ddf0444aac8c/stdout.txt",
+        "sha256": "429b54d4ce78441e4049092628637983150ea537d09edbded77589110f20f324"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q04-echo-face/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-12-01T02:53:41.928108+00:00",
+    "finished_at_utc": "2026-12-01T02:53:42.105660+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "four_detents": true,
+        "nine_lengths_give_two_positive_cells": true,
+        "opposite_side_supported": true,
+        "fixture_control": true,
+        "same_named_clock": true,
+        "echoes_before_next_Q": true,
+        "repeats_same_setting": true
+      },
+      "profile": "deep",
+      "source": "results/RUN-20261201-a28fa65e2887/stdout.txt",
+      "source_sha256": "0efc2553c6e2f57bbfc4321576ee8672e854202113d38eff9d09e62c6cbd7995",
+      "rows": [
+        {
+          "state": [
+            0,
+            0
+          ],
+          "face_lengths": [
+            11.996175298707632,
+            8.236002668877608,
+            8.236002668877608
+          ],
+          "volumes": [
+            95.53286027993333,
+            95.53286027993333
+          ],
+          "volume": 191.06572055986666,
+          "predicted_YZ": 16.931856119722397,
+          "folded_YZ": 0.0,
+          "measured_YZ": 16.96515380403745,
+          "absolute_residual": 0.03329768431505187,
+          "folded_residual": 16.96515380403745,
+          "relative_fixture_error": 0.004866038750694468
+        },
+        {
+          "state": [
+            0,
+            1
+          ],
+          "face_lengths": [
+            11.996175298707632,
+            8.236002668877608,
+            8.236002668877608
+          ],
+          "volumes": [
+            95.53286027993333,
+            47.90189362035063
+          ],
+          "volume": 143.43475390028397,
+          "predicted_YZ": 12.86722366800275,
+          "folded_YZ": 4.670658648362228,
+          "measured_YZ": 12.870289797227844,
+          "absolute_residual": 0.0030661292250950822,
+          "folded_residual": 8.199631148865617,
+          "relative_fixture_error": 0.003925320136916932
+        },
+        {
+          "state": [
+            1,
+            1
+          ],
+          "face_lengths": [
+            11.996175298707632,
+            8.236002668877608,
+            8.236002668877608
+          ],
+          "volumes": [
+            63.78213625066147,
+            47.90189362035063
+          ],
+          "volume": 111.6840298710121,
+          "predicted_YZ": 10.337112590128093,
+          "folded_YZ": 3.29871424400153,
+          "measured_YZ": 10.334741572250405,
+          "absolute_residual": 0.002371017877688786,
+          "folded_residual": 7.036027328248874,
+          "relative_fixture_error": 0.002821161865963373
+        },
+        {
+          "state": [
+            1,
+            0
+          ],
+          "face_lengths": [
+            11.996175298707632,
+            8.236002668877608,
+            8.236002668877608
+          ],
+          "volumes": [
+            63.78213625066147,
+            95.53286027993333
+          ],
+          "volume": 159.3149965305948,
+          "predicted_YZ": 14.712871909034027,
+          "folded_YZ": 5.0062617305709995,
+          "measured_YZ": 14.717739455653929,
+          "absolute_residual": 0.0048675466199021855,
+          "folded_residual": 9.71147772508293,
+          "relative_fixture_error": 0.0042812716837824505
+        }
+      ],
+      "events": [
+        {
+          "prefix": "1",
+          "detent": 0,
+          "volume": 191.06572055986666,
+          "releases": 0,
+          "reunions": 0,
+          "spring_tick": 0,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "10",
+          "detent": 1,
+          "volume": 143.43475390028397,
+          "releases": 2,
+          "reunions": 1,
+          "spring_tick": 196537,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "100",
+          "detent": 2,
+          "volume": 111.6840298710121,
+          "releases": 4,
+          "reunions": 2,
+          "spring_tick": 393075,
+          "last_echo_time": 0.1707763671875
+        },
+        {
+          "prefix": "1000",
+          "detent": 3,
+          "volume": 159.3149965305948,
+          "releases": 6,
+          "reunions": 3,
+          "spring_tick": 589613,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "10000",
+          "detent": 0,
+          "volume": 191.06572055986666,
+          "releases": 8,
+          "reunions": 4,
+          "spring_tick": 786151,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "100000",
+          "detent": 1,
+          "volume": 143.43475390028397,
+          "releases": 10,
+          "reunions": 5,
+          "spring_tick": 982689,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "1000000",
+          "detent": 2,
+          "volume": 111.6840298710121,
+          "releases": 12,
+          "reunions": 6,
+          "spring_tick": 1179226,
+          "last_echo_time": 0.1707763671875
+        },
+        {
+          "prefix": "10000000",
+          "detent": 3,
+          "volume": 159.3149965305948,
+          "releases": 14,
+          "reunions": 7,
+          "spring_tick": 1375764,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "100000000",
+          "detent": 0,
+          "volume": 191.06572055986666,
+          "releases": 16,
+          "reunions": 8,
+          "spring_tick": 1572302,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "1000000000",
+          "detent": 1,
+          "volume": 143.43475390028397,
+          "releases": 18,
+          "reunions": 9,
+          "spring_tick": 1768840,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "10000000000",
+          "detent": 2,
+          "volume": 111.6840298710121,
+          "releases": 20,
+          "reunions": 10,
+          "spring_tick": 1965378,
+          "last_echo_time": 0.1707763671875
+        },
+        {
+          "prefix": "100000000000",
+          "detent": 3,
+          "volume": 159.3149965305948,
+          "releases": 22,
+          "reunions": 11,
+          "spring_tick": 2161916,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "1000000000000",
+          "detent": 0,
+          "volume": 191.06572055986666,
+          "releases": 24,
+          "reunions": 12,
+          "spring_tick": 2358453,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "10000000000000",
+          "detent": 1,
+          "volume": 143.43475390028397,
+          "releases": 26,
+          "reunions": 13,
+          "spring_tick": 2554991,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "100000000000000",
+          "detent": 2,
+          "volume": 111.6840298710121,
+          "releases": 28,
+          "reunions": 14,
+          "spring_tick": 2751529,
+          "last_echo_time": 0.1707763671875
+        },
+        {
+          "prefix": "1000000000000000",
+          "detent": 3,
+          "volume": 159.3149965305948,
+          "releases": 30,
+          "reunions": 15,
+          "spring_tick": 2948067,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "10000000000000000",
+          "detent": 0,
+          "volume": 191.06572055986666,
+          "releases": 32,
+          "reunions": 16,
+          "spring_tick": 3144605,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "100000000000000000",
+          "detent": 1,
+          "volume": 143.43475390028397,
+          "releases": 34,
+          "reunions": 17,
+          "spring_tick": 3341142,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "1000000000000000000",
+          "detent": 2,
+          "volume": 111.6840298710121,
+          "releases": 36,
+          "reunions": 18,
+          "spring_tick": 3537680,
+          "last_echo_time": 0.1707763671875
+        },
+        {
+          "prefix": "10000000000000000000",
+          "detent": 3,
+          "volume": 159.3149965305948,
+          "releases": 38,
+          "reunions": 19,
+          "spring_tick": 3734218,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "100000000000000000000",
+          "detent": 0,
+          "volume": 191.06572055986666,
+          "releases": 40,
+          "reunions": 20,
+          "spring_tick": 3930756,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "1000000000000000000000",
+          "detent": 1,
+          "volume": 143.43475390028397,
+          "releases": 42,
+          "reunions": 21,
+          "spring_tick": 4127294,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "10000000000000000000000",
+          "detent": 2,
+          "volume": 111.6840298710121,
+          "releases": 44,
+          "reunions": 22,
+          "spring_tick": 4323832,
+          "last_echo_time": 0.1707763671875
+        },
+        {
+          "prefix": "100000000000000000000000",
+          "detent": 3,
+          "volume": 159.3149965305948,
+          "releases": 46,
+          "reunions": 23,
+          "spring_tick": 4520369,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "1000000000000000000000000",
+          "detent": 0,
+          "volume": 191.06572055986666,
+          "releases": 48,
+          "reunions": 24,
+          "spring_tick": 4716907,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "10000000000000000000000000",
+          "detent": 1,
+          "volume": 143.43475390028397,
+          "releases": 50,
+          "reunions": 25,
+          "spring_tick": 4913445,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "100000000000000000000000000",
+          "detent": 2,
+          "volume": 111.6840298710121,
+          "releases": 52,
+          "reunions": 26,
+          "spring_tick": 5109983,
+          "last_echo_time": 0.1707763671875
+        },
+        {
+          "prefix": "1000000000000000000000000000",
+          "detent": 3,
+          "volume": 159.3149965305948,
+          "releases": 54,
+          "reunions": 27,
+          "spring_tick": 5306521,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "10000000000000000000000000000",
+          "detent": 0,
+          "volume": 191.06572055986666,
+          "releases": 56,
+          "reunions": 28,
+          "spring_tick": 5503059,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "100000000000000000000000000000",
+          "detent": 1,
+          "volume": 143.43475390028397,
+          "releases": 58,
+          "reunions": 29,
+          "spring_tick": 5699596,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "1000000000000000000000000000000",
+          "detent": 2,
+          "volume": 111.6840298710121,
+          "releases": 60,
+          "reunions": 30,
+          "spring_tick": 5896134,
+          "last_echo_time": 0.1707763671875
+        },
+        {
+          "prefix": "10000000000000000000000000000000",
+          "detent": 3,
+          "volume": 159.3149965305948,
+          "releases": 62,
+          "reunions": 31,
+          "spring_tick": 6092672,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "100000000000000000000000000000000",
+          "detent": 0,
+          "volume": 191.06572055986666,
+          "releases": 64,
+          "reunions": 32,
+          "spring_tick": 6289210,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "1000000000000000000000000000000000",
+          "detent": 1,
+          "volume": 143.43475390028397,
+          "releases": 66,
+          "reunions": 33,
+          "spring_tick": 6485748,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "10000000000000000000000000000000000",
+          "detent": 2,
+          "volume": 111.6840298710121,
+          "releases": 68,
+          "reunions": 34,
+          "spring_tick": 6682285,
+          "last_echo_time": 0.1707763671875
+        },
+        {
+          "prefix": "100000000000000000000000000000000000",
+          "detent": 3,
+          "volume": 159.3149965305948,
+          "releases": 70,
+          "reunions": 35,
+          "spring_tick": 6878823,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "1000000000000000000000000000000000000",
+          "detent": 0,
+          "volume": 191.06572055986666,
+          "releases": 72,
+          "reunions": 36,
+          "spring_tick": 7075361,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "10000000000000000000000000000000000000",
+          "detent": 1,
+          "volume": 143.43475390028397,
+          "releases": 74,
+          "reunions": 37,
+          "spring_tick": 7271899,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "100000000000000000000000000000000000000",
+          "detent": 2,
+          "volume": 111.6840298710121,
+          "releases": 76,
+          "reunions": 38,
+          "spring_tick": 7468437,
+          "last_echo_time": 0.1707763671875
+        },
+        {
+          "prefix": "1000000000000000000000000000000000000000",
+          "detent": 3,
+          "volume": 159.3149965305948,
+          "releases": 78,
+          "reunions": 39,
+          "spring_tick": 7664975,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "10000000000000000000000000000000000000000",
+          "detent": 0,
+          "volume": 191.06572055986666,
+          "releases": 80,
+          "reunions": 40,
+          "spring_tick": 7861512,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "100000000000000000000000000000000000000000",
+          "detent": 1,
+          "volume": 143.43475390028397,
+          "releases": 82,
+          "reunions": 41,
+          "spring_tick": 8058050,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "1000000000000000000000000000000000000000000",
+          "detent": 2,
+          "volume": 111.6840298710121,
+          "releases": 84,
+          "reunions": 42,
+          "spring_tick": 8254588,
+          "last_echo_time": 0.1707763671875
+        },
+        {
+          "prefix": "10000000000000000000000000000000000000000000",
+          "detent": 3,
+          "volume": 159.3149965305948,
+          "releases": 86,
+          "reunions": 43,
+          "spring_tick": 8451126,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "100000000000000000000000000000000000000000000",
+          "detent": 0,
+          "volume": 191.06572055986666,
+          "releases": 88,
+          "reunions": 44,
+          "spring_tick": 8647664,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "1000000000000000000000000000000000000000000000",
+          "detent": 1,
+          "volume": 143.43475390028397,
+          "releases": 90,
+          "reunions": 45,
+          "spring_tick": 8844202,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "10000000000000000000000000000000000000000000000",
+          "detent": 2,
+          "volume": 111.6840298710121,
+          "releases": 92,
+          "reunions": 46,
+          "spring_tick": 9040739,
+          "last_echo_time": 0.1707763671875
+        },
+        {
+          "prefix": "100000000000000000000000000000000000000000000000",
+          "detent": 3,
+          "volume": 159.3149965305948,
+          "releases": 94,
+          "reunions": 47,
+          "spring_tick": 9237277,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "1000000000000000000000000000000000000000000000000",
+          "detent": 0,
+          "volume": 191.06572055986666,
+          "releases": 96,
+          "reunions": 48,
+          "spring_tick": 9433815,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "10000000000000000000000000000000000000000000000000",
+          "detent": 1,
+          "volume": 143.43475390028397,
+          "releases": 98,
+          "reunions": 49,
+          "spring_tick": 9630353,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "100000000000000000000000000000000000000000000000000",
+          "detent": 2,
+          "volume": 111.6840298710121,
+          "releases": 100,
+          "reunions": 50,
+          "spring_tick": 9826891,
+          "last_echo_time": 0.1707763671875
+        },
+        {
+          "prefix": "1000000000000000000000000000000000000000000000000000",
+          "detent": 3,
+          "volume": 159.3149965305948,
+          "releases": 102,
+          "reunions": 51,
+          "spring_tick": 10023428,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "10000000000000000000000000000000000000000000000000000",
+          "detent": 0,
+          "volume": 191.06572055986666,
+          "releases": 104,
+          "reunions": 52,
+          "spring_tick": 10219966,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "100000000000000000000000000000000000000000000000000000",
+          "detent": 1,
+          "volume": 143.43475390028397,
+          "releases": 106,
+          "reunions": 53,
+          "spring_tick": 10416504,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "1000000000000000000000000000000000000000000000000000000",
+          "detent": 2,
+          "volume": 111.6840298710121,
+          "releases": 108,
+          "reunions": 54,
+          "spring_tick": 10613042,
+          "last_echo_time": 0.1707763671875
+        },
+        {
+          "prefix": "10000000000000000000000000000000000000000000000000000000",
+          "detent": 3,
+          "volume": 159.3149965305948,
+          "releases": 110,
+          "reunions": 55,
+          "spring_tick": 10809580,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "100000000000000000000000000000000000000000000000000000000",
+          "detent": 0,
+          "volume": 191.06572055986666,
+          "releases": 112,
+          "reunions": 56,
+          "spring_tick": 11006118,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "1000000000000000000000000000000000000000000000000000000000",
+          "detent": 1,
+          "volume": 143.43475390028397,
+          "releases": 114,
+          "reunions": 57,
+          "spring_tick": 11202655,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "10000000000000000000000000000000000000000000000000000000000",
+          "detent": 2,
+          "volume": 111.6840298710121,
+          "releases": 116,
+          "reunions": 58,
+          "spring_tick": 11399193,
+          "last_echo_time": 0.1707763671875
+        },
+        {
+          "prefix": "100000000000000000000000000000000000000000000000000000000000",
+          "detent": 3,
+          "volume": 159.3149965305948,
+          "releases": 118,
+          "reunions": 59,
+          "spring_tick": 11595731,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "1000000000000000000000000000000000000000000000000000000000000",
+          "detent": 0,
+          "volume": 191.06572055986666,
+          "releases": 120,
+          "reunions": 60,
+          "spring_tick": 11792269,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "10000000000000000000000000000000000000000000000000000000000000",
+          "detent": 1,
+          "volume": 143.43475390028397,
+          "releases": 122,
+          "reunions": 61,
+          "spring_tick": 11988807,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "100000000000000000000000000000000000000000000000000000000000000",
+          "detent": 2,
+          "volume": 111.6840298710121,
+          "releases": 124,
+          "reunions": 62,
+          "spring_tick": 12185345,
+          "last_echo_time": 0.1707763671875
+        },
+        {
+          "prefix": "1000000000000000000000000000000000000000000000000000000000000000",
+          "detent": 3,
+          "volume": 159.3149965305948,
+          "releases": 126,
+          "reunions": 63,
+          "spring_tick": 12381882,
+          "last_echo_time": 0.2347412109375
+        },
+        {
+          "prefix": "10000000000000000000000000000000000000000000000000000000000000000",
+          "detent": 0,
+          "volume": 191.06572055986666,
+          "releases": 128,
+          "reunions": 64,
+          "spring_tick": 12578420,
+          "last_echo_time": 0.2347412109375
+        }
+      ],
+      "held_pair_volume": 191.06572055986666,
+      "closed_shell_volume": null
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "386ad9ea2e5aaaea07a5034cafe140ed2a5e5ad086ac4e37d38601fde5d348da"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "На четырёх положениях обе клетки положительны, общая грань одинакова при смене передатчика, ошибка прогноза YZ менее 0,25 единицы стержневой шкалы, односторонняя склейка расходится более чем на 1. Ошибка полного объёма относительно независимой механической сборки менее 2,5%.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Заданная среда #103 и положения пяти наконечников. Тетраэдры составляют локальный участок дополнительного прибора. Замкнутая оболочка, её собственный радиус и связь с массовыми ветвями BH1 открыты."
+    ],
+    "next_test": "Определить поперечную динамику на материальных степенях свободы и повторить дальномерные отсчёты до и после изменения среды."
+  }
+}

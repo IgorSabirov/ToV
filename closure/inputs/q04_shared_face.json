@@ -57,5 +57,114 @@
   "full_shell_volume": null,
   "independent_areal_radius": null,
   "independent_confirmation_of_metric_volume": false,
-  "journal": "results/RUN-20261201-ddf0444aac8c/stdout.txt"
+  "journal": "results/RUN-20261201-ddf0444aac8c/stdout.txt",
+  "external_echo_face": {
+    "source_PR": 103,
+    "experiment": "EXP-q04-echo-face",
+    "cell_names": [
+      "OXPY",
+      "OXPZ"
+    ],
+    "common_face": "OXP",
+    "source_commit": "7087b870108b355a5458b0b61af27d4e1ddafb29",
+    "script_commit": "a61c73ea99ea985be74b38896e8a1896f49c9058",
+    "runs": [
+      "RUN-20261201-5ff522a5bfc2",
+      "RUN-20261201-1dd696197c24"
+    ],
+    "detents": [
+      {
+        "state": [
+          0,
+          0
+        ],
+        "face_lengths": [
+          11.996175298707632,
+          8.236002668877608,
+          8.236002668877608
+        ],
+        "volumes": [
+          95.53286027993333,
+          95.53286027993333
+        ],
+        "volume": 191.06572055986666,
+        "predicted_YZ": 16.931856119722397,
+        "folded_YZ": 0.0,
+        "measured_YZ": 16.96515380403745,
+        "absolute_residual": 0.03329768431505187,
+        "folded_residual": 16.96515380403745,
+        "relative_fixture_error": 0.004866038750694468
+      },
+      {
+        "state": [
+          0,
+          1
+        ],
+        "face_lengths": [
+          11.996175298707632,
+          8.236002668877608,
+          8.236002668877608
+        ],
+        "volumes": [
+          95.53286027993333,
+          47.90189362035063
+        ],
+        "volume": 143.43475390028397,
+        "predicted_YZ": 12.86722366800275,
+        "folded_YZ": 4.670658648362228,
+        "measured_YZ": 12.870289797227844,
+        "absolute_residual": 0.0030661292250950822,
+        "folded_residual": 8.199631148865617,
+        "relative_fixture_error": 0.003925320136916932
+      },
+      {
+        "state": [
+          1,
+          1
+        ],
+        "face_lengths": [
+          11.996175298707632,
+          8.236002668877608,
+          8.236002668877608
+        ],
+        "volumes": [
+          63.78213625066147,
+          47.90189362035063
+        ],
+        "volume": 111.6840298710121,
+        "predicted_YZ": 10.337112590128093,
+        "folded_YZ": 3.29871424400153,
+        "measured_YZ": 10.334741572250405,
+        "absolute_residual": 0.002371017877688786,
+        "folded_residual": 7.036027328248874,
+        "relative_fixture_error": 0.002821161865963373
+      },
+      {
+        "state": [
+          1,
+          0
+        ],
+        "face_lengths": [
+          11.996175298707632,
+          8.236002668877608,
+          8.236002668877608
+        ],
+        "volumes": [
+          63.78213625066147,
+          95.53286027993333
+        ],
+        "volume": 159.3149965305948,
+        "predicted_YZ": 14.712871909034027,
+        "folded_YZ": 5.0062617305709995,
+        "measured_YZ": 14.717739455653929,
+        "absolute_residual": 0.0048675466199021855,
+        "folded_residual": 9.71147772508293,
+        "relative_fixture_error": 0.0042812716837824505
+      }
+    ],
+    "joined_named_events": 65,
+    "journal": "results/RUN-20261201-1dd696197c24/stdout.txt",
+    "independent_apex_echo": "YZ",
+    "scope": "added ranging medium of PR 103"
+  }
 }
