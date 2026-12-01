@@ -4135,3 +4135,599 @@ Paths:
 
 E002e target VM environment probe. No production or F2. Exact data: metrics.json.
 
+
+
+---
+
+# T09 recursive README capture — batch 7/8
+
+
+
+## Blob 5f146724cf0eb278847dc555561b06478ef79c0a
+
+Paths:
+- `results/E002e_F2_v001_r001/files/README.md`
+
+### Verbatim content
+
+Время: прогноз 34 с; факт внутреннего участка 28.9571 с; отклонение -5.04288 с; статус PASS. Полное время процесса проверяется по run.json.
+
+# E002e: F2
+
+Режим: production. Источник: 9d2985bb3ab9cde5ad6a6c03b346d68027d81875.
+Объём план/факт: {"small_NESS": 0, "full_NESS": 20, "static_responses": 0, "frequency_responses": 0, "correlation_inputs": 0, "refinement_NESS": 20, "refinement_static_responses": 0, "refinement_frequency_responses": 0} / {"small_NESS": 0, "full_NESS": 20, "static_responses": 0, "frequency_responses": 0, "correlation_inputs": 0, "refinement_NESS": 20, "refinement_static_responses": 0, "refinement_frequency_responses": 0}.
+Полная физика: 3 двухуровневых узла и 3 трёхуровневых ребра; 216 состояний, q=0: 14580 координат. J=1, источник/сток=0,5, шум узлов=0,05; точные параметры каждого случая сохранены.
+
+## Состояние проверки
+
+Ошибка: не зарегистрирована.
+Малые невязки не являются гарантией ошибки наблюдаемых. Оценки условных величин без независимого уточнения помечены ERROR_UNRESOLVED. Автоматического вывода о Фано нет.
+
+|Случай|Модель/геометрия|ε|F|j6 или F/p_e|NESS|
+|---|---|---:|---:|---:|---|
+|full_b5f306b7bff7|QS|-0.5|0.11006222|0.38528978|True|
+|full_44d7ef7e0cd6|QS|-0.125|0.1109393|0.38031735|True|
+|full_661414372cbf|QS|0|0.11101778|0.38013555|True|
+|full_651667c3b87b|QS|0.125|0.1109393|0.38031735|True|
+|full_71f9a6163608|QS|0.5|0.11006222|0.38528978|True|
+|full_8f4fbfb7a5f8|QS|-0.5|0.11011388|0.37841321|True|
+|full_dbea07e5c372|QS|-0.125|0.11096321|0.36930404|True|
+|full_9217f12319ec|QS|0|0.11103917|0.36865684|True|
+|full_141bdc89c1c4|QS|0.125|0.11096321|0.36930404|True|
+|full_3079301d242e|QS|0.5|0.11011388|0.37841321|True|
+|full_105480181cd6|RR_QS|-0.5|0.085721502|0.25982059|True|
+|full_f662f2a0912b|RR_QS|-0.125|0.086051323|0.25629042|True|
+|full_4d0b6dc1ce16|RR_QS|0|0.086074331|0.25604201|True|
+|full_54efc4d48a3e|RR_QS|0.125|0.086051323|0.25629042|True|
+|full_cbb7c2d7b34a|RR_QS|0.5|0.085721502|0.25982059|True|
+|full_5d2a9ed4162f|RR_QS|-0.5|0.085615675|0.27980372|True|
+|full_8d371074c34a|RR_QS|-0.125|0.085961205|0.2781111|True|
+|full_d269932a5ccc|RR_QS|0|0.085985384|0.27799355|True|
+|full_a08b3fa8bc47|RR_QS|0.125|0.085961205|0.2781111|True|
+|full_435cafc8bbe4|RR_QS|0.5|0.085615675|0.27980372|True|
+
+Показатели таблицы округлены до 8 значащих цифр; JSON/NPZ сохраняют исходные числа.
+Контрасты всех доступных троек: contrasts.json. Корреляции: все временные отсчёты в *_qrt.npz; экстремумы по ним в *_qrt.json. Неразрешённый хвост помечен TAIL_UNRESOLVED.
+Отклики с нулевым следом не проверяются на положительность состояния. Новые фон/резонансные разложения требуют физического обоснования и отложенных предсказаний.
+Паспорта среды до/после, фактические счётчики и фазовые времена: metrics.json; контрольные суммы: manifest.json.
+Полные состояния и финальные QRT-векторы остаются в full/. Проверка времени предшествует научной приёмке.
+
+
+
+## Blob 377697b28c6df126df9eb871015f3834985ff461
+
+Paths:
+- `results/E002e_G_v001_r002/files/README.md`
+
+### Verbatim content
+
+Время: прогноз 6 с; факт внутреннего участка 4.37471 с; отклонение -1.62529 с; статус PASS. Полное время процесса проверяется по run.json.
+
+# E002e: G
+
+Режим: production. Источник: 9112ff1a5205a40ce1604a42212d3a6d4baa13ae.
+Объём план/факт: {"small_NESS": 92, "full_NESS": 0, "static_responses": 0, "frequency_responses": 0, "correlation_inputs": 0, "refinement_NESS": 92, "refinement_static_responses": 0, "refinement_frequency_responses": 0} / {"small_NESS": 92, "full_NESS": 0, "static_responses": 0, "frequency_responses": 0, "correlation_inputs": 0, "refinement_NESS": 92, "refinement_static_responses": 0, "refinement_frequency_responses": 0}.
+Полная физика: 3 двухуровневых узла и 3 трёхуровневых ребра; 216 состояний, q=0: 14580 координат. J=1, источник/сток=0,5, шум узлов=0,05; точные параметры каждого случая сохранены.
+
+## Состояние проверки
+
+Ошибка: не зарегистрирована.
+Малые невязки не являются гарантией ошибки наблюдаемых. Оценки условных величин без независимого уточнения помечены ERROR_UNRESOLVED. Автоматического вывода о Фано нет.
+
+|Случай|Модель/геометрия|ε|F|j6 или F/p_e|NESS|
+|---|---|---:|---:|---:|---|
+|small_000|4/6|-0.5|0.16064257|0.23668639|True|
+|small_001|4/6|-0.125|0.16064257|0.23668639|True|
+|small_002|4/6|0|0.16064257|0.23668639|True|
+|small_003|4/6|0.125|0.16064257|0.23668639|True|
+|small_004|4/6|0.5|0.16064257|0.23668639|True|
+|small_005|4/6|-0.5|0.09903406|0.12349435|True|
+|small_006|4/6|-0.125|0.088954497|0.10820517|True|
+|small_007|4/6|0|0.088105727|0.10695187|True|
+|small_008|4/6|0.125|0.088954497|0.10820517|True|
+|small_009|4/6|0.5|0.09903406|0.12349435|True|
+|small_010|4/6|-0.5|0.083828953|0.10071454|True|
+|small_011|4/6|-0.125|0.076196836|0.089896493|True|
+|small_012|4/6|0|0.075614367|0.08908686|True|
+|small_013|4/6|0.125|0.076196836|0.089896493|True|
+|small_014|4/6|0.5|0.083828953|0.10071454|True|
+|small_015|4/6|-0.125|0.076196836|0.089896493|True|
+|small_016|4/6|0|0.075614367|0.08908686|True|
+|small_017|4/6|0.125|0.076196836|0.089896493|True|
+|small_018|4/7|-0.5|0.083828953|0.10071454|True|
+|small_019|4/7|-0.125|0.076196836|0.089896493|True|
+|small_020|4/7|0|0.075614367|0.08908686|True|
+|small_021|4/7|0.125|0.076196836|0.089896493|True|
+|small_022|4/7|0.5|0.083828953|0.10071454|True|
+|small_023|4/7|-0.5|0.10111892|0.12675321|True|
+|small_024|4/7|-0.125|0.098289079|0.12233807|True|
+|small_025|4/7|0|0.098081639|0.12201687|True|
+|small_026|4/7|0.125|0.098289079|0.12233807|True|
+|small_027|4/7|0.5|0.10111892|0.12675321|True|
+|small_028|4/7|-0.5|0.11481389|0.1490369|True|
+|small_029|4/7|-0.125|0.11462639|0.14872111|True|
+|small_030|4/7|0|0.11461318|0.14869888|True|
+|small_031|4/7|0.125|0.11462639|0.14872111|True|
+|small_032|4/7|0.5|0.11481389|0.1490369|True|
+|small_033|4/7|-0.125|0.074824733|0.08799281|True|
+|small_034|4/7|0|0.069753924|0.081062824|True|
+|small_035|4/7|0.125|0.070505229|0.082079263|True|
+|small_036|8/6|-0.5|0.22988506|0.42553191|True|
+|small_037|8/6|-0.125|0.22988506|0.42553191|True|
+|small_038|8/6|0|0.22988506|0.42553191|True|
+|small_039|8/6|0.125|0.22988506|0.42553191|True|
+|small_040|8/6|0.5|0.22988506|0.42553191|True|
+|small_041|8/6|-0.5|0.22451992|0.59376137|True|
+|small_042|8/6|-0.125|0.22432702|0.60273162|True|
+|small_043|8/6|0|0.22431226|0.60336906|True|
+|small_044|8/6|0.125|0.22432702|0.60273162|True|
+|small_045|8/6|0.5|0.22451992|0.59376137|True|
+|small_046|8/6|-0.5|0.20771212|0.51820109|True|
+|small_047|8/6|-0.125|0.20721647|0.52429926|True|
+|small_048|8/6|0|0.20718575|0.52474681|True|
+|small_049|8/6|0.125|0.20721647|0.52429926|True|
+|small_050|8/6|0.5|0.20771212|0.51820109|True|
+|small_051|8/6|-0.125|0.20721647|0.52429926|True|
+|small_052|8/6|0|0.20718575|0.52474681|True|
+|small_053|8/6|0.125|0.20721647|0.52429926|True|
+|small_054|8/7|-0.5|0.20771212|0.51820109|True|
+|small_055|8/7|-0.125|0.20721647|0.52429926|True|
+|small_056|8/7|0|0.20718575|0.52474681|True|
+|small_057|8/7|0.125|0.20721647|0.52429926|True|
+|small_058|8/7|0.5|0.20771212|0.51820109|True|
+|small_059|8/7|-0.5|0.21394247|0.51477258|True|
+|small_060|8/7|-0.125|0.21313151|0.51535898|True|
+|small_061|8/7|0|0.21307603|0.51540964|True|
+|small_062|8/7|0.125|0.21313151|0.51535898|True|
+|small_063|8/7|0.5|0.21394247|0.51477258|True|
+|small_064|8/7|-0.5|0.22872802|0.56470252|True|
+|small_065|8/7|-0.125|0.22858472|0.56302073|True|
+|small_066|8/7|0|0.22857451|0.56290347|True|
+|small_067|8/7|0.125|0.22858472|0.56302073|True|
+|small_068|8/7|0.5|0.22872802|0.56470252|True|
+|small_069|8/7|-0.125|0.19502456|0.47765687|True|
+|small_070|8/7|0|0.19468429|0.47246434|True|
+|small_071|8/7|0.125|0.19502456|0.4696191|True|
+|small_072|4/6|-0.125|0.032129645|0.089896493|True|
+|small_073|4/6|0|0.03202562|0.08908686|True|
+|small_074|4/6|0.125|0.032129645|0.089896493|True|
+|small_075|4/7|-0.125|0.037419555|0.14872111|True|
+|small_076|4/7|0|0.037418148|0.14869888|True|
+|small_077|4/7|0.125|0.037419555|0.14872111|True|
+|small_078|4/7|-8|0.23725282|0.3110504|True|
+|small_079|4/7|-4|0.23806214|0.31244299|True|
+|small_080|4/7|-0.125|0.035784344|0.037112387|True|
+|small_081|4/7|0|0.022119816|0.02262017|True|
+|small_082|4/7|0.125|0.032239545|0.033313559|True|
+|small_083|4/7|4|0.22470936|0.28983886|True|
+|small_084|4/7|8|0.23042196|0.29941337|True|
+|small_085|4/7|-8|0.23076302|0.2999895|True|
+|small_086|4/7|-4|0.22741448|0.29435508|True|
+|small_087|4/7|-0.125|0.21033947|0.26636695|True|
+|small_088|4/7|0|0.21026283|0.26624406|True|
+|small_089|4/7|0.125|0.21033947|0.26636695|True|
+|small_090|4/7|4|0.22741448|0.29435508|True|
+|small_091|4/7|8|0.23076302|0.2999895|True|
+
+Показатели таблицы округлены до 8 значащих цифр; JSON/NPZ сохраняют исходные числа.
+Контрасты всех доступных троек: contrasts.json. Корреляции: все временные отсчёты в *_qrt.npz; экстремумы по ним в *_qrt.json. Неразрешённый хвост помечен TAIL_UNRESOLVED.
+Отклики с нулевым следом не проверяются на положительность состояния. Новые фон/резонансные разложения требуют физического обоснования и отложенных предсказаний.
+Паспорта среды до/после, фактические счётчики и фазовые времена: metrics.json; контрольные суммы: manifest.json.
+Полные состояния и финальные QRT-векторы остаются в full/. Проверка времени предшествует научной приёмке.
+
+
+
+## Blob abf62ec972eb6f7fd8ef02554b7c37cb2562fa1a
+
+Paths:
+- `results/E002e_RESET_CAL_v001_r001/files/README.md`
+
+### Verbatim content
+
+# E002e RESET: calibration
+
+Время: прогноз 25 с; факт внутреннего участка 11.9024 с; статус NOT_EVALUABLE. Полное время — по служебному run.json.
+
+Source: `9b0eb82eefaa3e91c3a6f6144599f9efa9478c1a`. Протокол: `824216f31702e703162b078ba6ca33a73e5e7e0c93d7e15bcba89e1780cfa9c4`.
+
+J=1, Φ=π/2, ε=0, v=1, φ_n=0,05. QS и RR_QS; γ=0/0,001/0,002. Полное пространство 216, q=0:14580.
+
+План/факт объёма: {'NESS': 4, 'response': 0, 'random_rhs': 13, 'factorizations': 13, 'condition_estimates': 6}. Внутренние обращения к факторам учтены отдельно в каждом solver record.
+
+Primary — знак производной S_F(QS), LU-ветвь с собственным фиксированным τ_E. GMRES проверяет решение и чувствительность к baseline; ветви не усредняются.
+
+
+## QS
+
+Только известные baseline и закреплённые случайные бесследовые RHS. Новые S_F/F_ss(γ>0) не вычислены.
+
+Факторизации: 7; обращения к факторам: 461; обработанные столбцы RHS: 562.
+
+Экспортированы обе ветви, векторы, хеши targets, невязки, PSD/sector/balance и сертификат единственности.
+
+
+## RR_QS
+
+Только известные baseline и закреплённые случайные бесследовые RHS. Новые S_F/F_ss(γ>0) не вычислены.
+
+Факторизации: 6; обращения к факторам: 62; обработанные столбцы RHS: 144.
+
+Экспортированы обе ветви, векторы, хеши targets, невязки, PSD/sector/balance и сертификат единственности.
+
+
+## Ограничения
+
+Интервалы инженерные; согласие решателей и onenormest не являются строгой границей общей ошибки. 20%/10% — научные полосы, численные допуски отдельны.
+
+Каждый reset сохраняет узловое состояние и заменяет рёбра фиксированным τ_E. При конечном γ это одновременно удаление корреляций и закрепление marginal рёбер.
+
+Δ_tail — площадь, не время релаксации или спектральная ширина. P_reset не равен полной цене внешнего устройства.
+
+Фано, квантовая специфичность, объяснение всего преимущества QS и автопоэзис не устанавливаются. Ширина/фон остаются UNRESOLVED.
+
+Все научные точки и диагностические векторы опубликованы; непубликованный архив для этой проверки не нужен. Результат требует приёмки пользователем.
+
+
+
+
+## Blob ef809db815a48e987b487b765c07fd622e429cdf
+
+Paths:
+- `results/E002e_RESET_v001_r001/files/README.md`
+
+### Verbatim content
+
+# E002e RESET: production
+
+Время: прогноз 16.7408 с; факт внутреннего участка 11.9793 с; статус PASS. Полное время — по служебному run.json.
+
+Source: `8bf153b67f527f0f7409163fa7f528b053a0a332`. Протокол: `824216f31702e703162b078ba6ca33a73e5e7e0c93d7e15bcba89e1780cfa9c4`.
+
+J=1, Φ=π/2, ε=0, v=1, φ_n=0,05. QS и RR_QS; γ=0/0,001/0,002. Полное пространство 216, q=0:14580.
+
+План/факт объёма: {'NESS': 12, 'response': 4, 'random_rhs': 0, 'factorizations': 12, 'condition_estimates': 6}. Внутренние обращения к факторам учтены отдельно в каждом solver record.
+
+Primary — знак производной S_F(QS), LU-ветвь с собственным фиксированным τ_E. GMRES проверяет решение и чувствительность к baseline; ветви не усредняются.
+
+
+## QS
+
+S_F=0.0465854386263 ± 1e-10; H_sign: SUPPORTED.
+
+A₂₀=0.0464512961646; H_window: SUPPORTED; Δ_tail=0.000134142461764 ± 2.63e-06.
+
+Слабый режим: SUPPORTED.
+
+
+| γ | ΔF | u_ΔF | Qγ | Линейность |
+|---|---:|---:|---:|---|
+| 0.001 | 4.64705539007e-05 | 1e-10 | 0.0464705539007 | SUPPORTED |
+| 0.002 | 9.2712670323e-05 | 1e-10 | 0.0463563351615 | SUPPORTED |
+
+| γ | F | ΔE/event | P_reset | I(N:E) |
+|---|---:|---:|---:|---:|
+| 0.0 | 0.110926546776 | 1.4514109e-20 | 0 | 0.36214292 |
+| 0.001 | 0.110973017329 | 1.5395986e-20 | 1.5395986e-23 | 0.36126493 |
+| 0.002 | 0.111019259446 | 1.6269239e-20 | 3.2538477e-23 | 0.36039162 |
+Факторизации: 6; обращения к факторам: 349; обработанные столбцы RHS: 431.
+
+Экспортированы обе ветви, векторы, хеши targets, невязки, PSD/sector/balance и сертификат единственности.
+
+
+## RR_QS
+
+S_F=0.0679229240974 ± 1e-10; H_sign: SUPPORTED.
+
+A₂₀=0.0679334006123; H_window: SUPPORTED; Δ_tail=-1.04765149805e-05 ± 3.27e-06.
+
+Слабый режим: SUPPORTED.
+
+
+| γ | ΔF | u_ΔF | Qγ | Линейность |
+|---|---:|---:|---:|---|
+| 0.001 | 6.78514947891e-05 | 1e-10 | 0.0678514947891 | SUPPORTED |
+| 0.002 | 0.000135560357919 | 1e-10 | 0.0677801789597 | SUPPORTED |
+
+| γ | F | ΔE/event | P_reset | I(N:E) |
+|---|---:|---:|---:|---:|
+| 0.0 | 0.085234330506 | -6.7679569e-20 | -0 | 0.24932183 |
+| 0.001 | 0.0853021820008 | -6.7490554e-20 | -6.7490554e-23 | 0.24861 |
+| 0.002 | 0.0853698908639 | -6.7302621e-20 | -1.3460524e-22 | 0.24790298 |
+Факторизации: 6; обращения к факторам: 67; обработанные столбцы RHS: 150.
+
+Экспортированы обе ветви, векторы, хеши targets, невязки, PSD/sector/balance и сертификат единственности.
+
+
+## Ограничения
+
+Интервалы инженерные; согласие решателей и onenormest не являются строгой границей общей ошибки. 20%/10% — научные полосы, численные допуски отдельны.
+
+Каждый reset сохраняет узловое состояние и заменяет рёбра фиксированным τ_E. При конечном γ это одновременно удаление корреляций и закрепление marginal рёбер.
+
+Δ_tail — площадь, не время релаксации или спектральная ширина. P_reset не равен полной цене внешнего устройства.
+
+Фано, квантовая специфичность, объяснение всего преимущества QS и автопоэзис не устанавливаются. Ширина/фон остаются UNRESOLVED.
+
+Все научные точки и диагностические векторы опубликованы; непубликованный архив для этой проверки не нужен. Результат требует приёмки пользователем.
+
+
+
+
+## Blob 173a935e387a4bd7a475830233b7a1845705b015
+
+Paths:
+- `results/LAB_20261028_EXPECTED_FAIL_01/files/README.md`
+
+### Verbatim content
+
+# Integration test report
+
+This is a transport test, not a scientific model.
+
+- Run: `LAB_20261028_EXPECTED_FAIL_01`
+- Source commit: `5bccf44106b8015b07072863e35e544b19e85626`
+- Expected sum: 120; actual: 120.
+- Execution mode: `expected_failure`.
+- Detailed data: 4096 records; 16 time bins; exact histogram and statistics.
+- Full file: 32768 bytes retained on the VM; see `data_manifest.json`.
+
+The actual process exit code is in the parent `run.json`. Mode `expected_failure` deliberately exits with code 7.
+
+
+
+## Blob 2042360312b91f85dc9c9385c6bdf589e34b25aa
+
+Paths:
+- `results/LAB_20261028_SUCCESS_01/files/README.md`
+
+### Verbatim content
+
+# Integration test report
+
+This is a transport test, not a scientific model.
+
+- Run: `LAB_20261028_SUCCESS_01`
+- Source commit: `a7c5ae61784a740e49c2134cf3eb892668dbc076`
+- Expected sum: 10; actual: 10.
+- Execution mode: `success`.
+- Detailed data: 4096 records; 16 time bins; exact histogram and statistics.
+- Full file: 32768 bytes retained on the VM; see `data_manifest.json`.
+
+The actual process exit code is in the parent `run.json`. Mode `expected_failure` deliberately exits with code 7.
+
+
+
+## Blob 922679640912ad2ff77118e175c6ac90d3eb3112
+
+Paths:
+- `results/VM_WORKSPACE_SNAPSHOTS/20261109T183515Z_01c68d56/files/results/integrated_cal_e8f3eb2_20261107/input/vm-lab/experiments/now_integrated_v1/README.md`
+- `results/VM_WORKSPACE_SNAPSHOTS/20261109T183515Z_01c68d56/files/results/integrated_scope_cal_6656475_20261107/input/vm-lab/experiments/now_integrated_v1/README.md`
+- `results/VM_WORKSPACE_SNAPSHOTS/20261109T183515Z_01c68d56/files/results/integrated_scope_cal_ea49ebc_20261107/input/vm-lab/experiments/now_integrated_v1/README.md`
+
+### Verbatim content
+
+# NOW_INTEGRATED_CONTINUATION_V1 — исполняемый пакет
+
+Версия 0.2-reviewed. Исправления после соседских ревизий и Copilot; исходник
+этой версии фиксируется до авторских дымовых. Журнал исполнения хранится отдельно
+от нормативной спецификации. Старый кандидат 0.1 сохранён в commit 18aa961.
+
+Путь: источник → доставка → локальная запись/чтение → производство A → списание
+унаследованного A → оплаченный контакт → коррекция → передача аппарата и содержания
+потомку. Все ветви используют этот исполнитель и общий баланс.
+
+## Основание и границы
+
+[Общая постановка](../../analysis/INTEGRATED_EXPERIMENT_20261107/EXPERIMENT_DESIGN.md)
+сохраняется целиком. Её исторический baseline 55a9e69 и baseline реализации
+0cf0f113 — последовательные ревизии, а не конкурирующие реестры. Авторитетный
+реестр содержит 125 R, 42 C, 10 L; карточки не переписывались из соседского пересказа.
+Полные основания и нормы входят в source manifest.
+
+Даны: закон синтеза, геометрия Минковского 1+1, потенциальные носители и адреса,
+собственные часы, первичный катализатор, расписание, конечный донор и банки памяти.
+Новый A — новый материальный экземпляр заданного операционального типа. Его
+компетентность теперь проверяется по шаблону и интерфейсам; химическое происхождение
+этих возможностей не выведено. Контакт — локальный оплаченный gate, не генезис
+геометрии. Контактный адрес и адрес потомка разделены.
+
+A совмещает писателя, читателя, катализатор и корректирующий аппарат. Рабочие
+действия нового A проверяются после удаления унаследованного A, в том числе
+при записи/чтении на следующем носителе. Мутантный шаблон и отключённые интерфейсы
+являются отрицательными контролями. Разные физические Aw/Ar остаются расширением.
+
+Кредиты ≠ джоули; отдельные точные балансы кредитов и материала включают донор,
+транзит, недоступные остатки, расход и отходы. В matched-контролях отключённые
+производство, ремонт и коррекция удерживают свои лимиты. Natural-контроли сохраняют
+неиспользованный ресурс доступным. Это два разных вопроса, оба явно заданы.
+Термодинамическое замыкание, reset среды и бесконечное питание не заявляются.
+
+Разделены конечный inbox с TTL, физический банк записей и decode slots.
+Подготовка самих банков импортирована. Расписание однократное; содержание
+определяет выполнение действий, но не порождает расписание. Поздняя доставка
+проверяет конкретный дедлайн. Транспорт надёжный: весь R125 lease/cancel/loss/multi
+этим не объявляется исправленным. Чужое состояние и журнал исследователя
+не входят в локальный контроллер.
+
+Квантовая ветвь — конечная унитарная память ортогонального классического содержания
+с bright/dark, конечными модами и CP-чтением. Нормировка, PSD, условное состояние
+и фактическое clip/renormalization проверяются. Неизвестное квантовое состояние
+не копируется. Нет континуального BIC, носителя C021/R097, PW или доказанного
+универсального генетического инварианта. Импульс загрузки задан и оплачен кредитом.
+
+## Объём и предрегистрация
+
+59 конфигураций, 44 контраста. Основной пакет: 59 полных конечных перечислений
+и 192 контрольных Monte Carlo-траектории (3×64). Четыре классических входа имеют
+точные рациональные веса. В квантовой ветви суммируются все положительные
+вычисленные исходы, без отсечения вероятности; линейная алгебра остаётся численной.
+У каждого дерева предел 4096 узлов: превышение — остановка, не скрытый переход
+к выборке. Укрупнённая задача перечисления не тождественна одной траектории.
+
+[PROTOCOL.json](preregistration/PROTOCOL.json) задаёт единственные пороги;
+[CASES.json](preregistration/CASES.json) — вмешательства;
+[ANCESTOR_FORECAST.md](ANCESTOR_FORECAST.md) — предзапусковые обещания предкам.
+Число поддержанных поколений, условная передача, функция потомка, ресурс и
+совместный профиль считаются отдельно. TV относится к заранее названным конечным
+наблюдаемым; оценка на выборке не доказывает близость полных распределений.
+Возврат предку трёхзначный: SUPPORTED / REFUTED / INCONCLUSIVE для прогноза кандидата.
+Старое научное утверждение предка этим автоматически не подтверждается.
+
+## Среда, хранение и остановка
+
+[Измеренная ВМ](../../analysis/VM_ENVIRONMENT_20261107/RESULT.md): квота 7 CPU,
+лимит worker 12,49 ГиБ, свободно 4,34 ГиБ; фактический BLAS однопоточен.
+Базовый исполнитель использует один процесс/один поток. Параллелизм — предмет
+последующей калибровки, не обещанное семикратное ускорение.
+
+Дымовой лимит: 600 с, 2 ГиБ адресного пространства/RSS, 256 МиБ вывода на запуск.
+Весь smoke_suite ограничен 600 с. Перед записью проверяется запас 2 ГиБ диска.
+Основной черновой предел — 3600 с / 4 ГиБ / 1 ГиБ; это предел, не прогноз.
+Объём и время main подтверждаются калибровкой исправленного исполнителя на ВМ.
+
+Внешний supervisor ограничивает время и RSS даже при зависшем численном коде.
+Попытки имеют отдельный журнал затрат; возобновление не обнуляет время.
+Если сам supervisor погиб без финальной записи, его неучтённая попытка консервативно
+списывает зарезервированный предел. Прерывание SIGTERM записывается корректно.
+Контрольные точки атомарны с fsync файла/каталога; готовые строки проверяются
+по хешам. Полный журнал не сериализуется после каждого события, сохраняется
+выбранная подробная трасса. Итоговые данные не дублируются в TRAJECTORIES.json.
+
+## Команды
+
+После публикации создаются SOURCE_MANIFEST.json и REVIEW_ACCEPTANCE.json,
+которые связывают все локальные файлы с проверенным GitHub commit/tree/blob.
+Они лежат вне хешируемой нормативной спецификации, чтобы не создавать самохеш.
+Подмена коммита или файла блокирует старт и возобновление. Git checkout не
+обязателен на изолированной ВМ: допустим проверенный экспорт того же коммита.
+
+```bash
+python tools/smoke_suite.py --output /ABS/NEW_SMOKE_DIR --source-commit COMMIT --source-manifest /ABS/SOURCE_MANIFEST.json --acceptance /ABS/REVIEW_ACCEPTANCE.json
+python run.py --phase smoke --output /ABS/NEW_DIR --source-commit COMMIT --source-manifest /ABS/SOURCE_MANIFEST.json --acceptance /ABS/REVIEW_ACCEPTANCE.json
+# После остановки — та же команда с --resume и без диагностического --fault.
+```
+
+smoke_suite запускает unit-тесты, весь набор smoke-кейсов и реальные сбои:
+после записи строки, после checkpoint (оба после ≥80%), при финализации,
+SIGTERM после ≥80%, зависание с watchdog, испорченная готовая строка и неверный
+коммит. Возобновлённые научные payload-хеши должны совпасть с непрерывным запуском.
+Это ограниченная проверка надёжности, а не гарантия отсутствия любых отказов.
+
+Main дополнительно требует успешный полный smoke, совпадающую среду ВМ,
+измеренный прогноз и актуальное разрешение main в квитанции. Данная работа
+разрешает сборку и дымовые; основной опыт не отправляется автоматически.
+
+## Остатки общего проекта
+
+[IMPLEMENTATION_MAP.json](preregistration/IMPLEMENTATION_MAP.json) сохраняет
+X01–X16 и именованные непокрытые механизмы. Пакет полный для объявленного
+вычислительного класса; библиотека модулей не закрывает L01–L10. Генеалогия
+оценивает исходное обещание, а не количество файлов или ссылок.
+
+
+
+## Blob 0d35f557ec54fcd65bb2cad70657634456467789
+
+Paths:
+- `results/VM_WORKSPACE_SNAPSHOTS/20261109T183515Z_01c68d56/files/results/x26_v3_cal_54f8e7d_20261109/source/README.md`
+- `results/VM_WORKSPACE_SNAPSHOTS/20261109T183515Z_01c68d56/files/results/x26_v3_cal_847504d_20261109/source/README.md`
+- `results/VM_WORKSPACE_SNAPSHOTS/20261109T183515Z_01c68d56/files/results/x26_v3_main_54f8e7d_20261109/source/README.md`
+
+### Verbatim content
+
+# X26_R040_ANALYTIC_BATH — VM-ready conditional spectral package
+
+**Code package status:** executable conditional R040 model and local tests.
+**Scientific status:** not ADD-derived; no BIC has been found in the user's physical system.
+**VM status:** prepared for later transfer; no target-VM calibration or submit has been performed.
+
+## Integrated ADD–Phi–R040–Psi extension (v0.2.0)
+
+The v0.2.0 source adds an **optional conditional pipeline** for the explicit interface postulates in `X26_MAPPING_POSTULATES.md`. It is not a derivation of a quantum Hamiltonian or loading reservoir from ADD.
+
+- `x26r040.add_mapping`: verifies the pinned `carrier.py` Git blob, exports ordered local motifs, evaluates the declared local-density/local-barrier `Phi`, and emits a K-preserving motif-permutation control plus one actual `full_step`.
+- `x26r040.loading`: driven coherent loading with signed, gross-input and recovered work channels.
+- `x26r040.thermal_loading`: a separate detailed-balance Davies-type loading reservoir. It is a distinct postulate, not the scattering bath.
+- `x26r040.resource_ledger`: explicit fuel, precursor, actuator, reset, heat and entropy bookkeeping; absent conversions/capacities stay `NOT_EVALUABLE`.
+- `x26r040.transfer`: isometry and moving-projector intertwining tests for a separately declared `T_X`.
+- `x26r040.integrated` / `x26r040.full_cli`: orchestration and fail-closed preflight for the complete conditional pipeline.
+- `x26r040.workload_integrated`: declared operation inventory for runtime planning.
+
+The new template `configs/X26_ADD_R040_LOADING.template.json` intentionally contains null or unaccepted inputs. The complete runner therefore blocks until the user explicitly accepts `Phi`, `Psi`, transfer and resource assumptions and supplies the carrier snapshot, role anchors and nested spectral manifest. No default parameter set is silently promoted to ADD-derived.
+
+Run a fail-closed preflight:
+
+```bash
+PYTHONPATH=. python -m x26r040.full_cli \
+  --manifest configs/X26_ADD_R040_LOADING.template.json \
+  --outdir output/integrated-preflight --preflight-only
+```
+
+After supplying and freezing an accepted manifest, execute the same entry point without `--preflight-only`. The installed console command is `x26-r040-full`. This is a local runner only; it does not submit a VM job.
+
+## What this package implements
+
+1. The inherited three-mode R040 trimer in basis `(V,1,2)`.
+2. An explicitly imported homogeneous 1D tight-binding bath coupled only to mode `2`.
+3. Its analytic local Green function, causal physical branch, and adjacent second-sheet continuation.
+4. Exact Feshbach/Schur reduction retaining the eliminated mode and bath through an energy-dependent `2x2` operator.
+5. The continuous reduced spectral density **and** the discrete point-mass residues outside the bath band.
+6. Direct BIC conditions separated from nonlinear second-sheet resonance poles.
+7. Finite periodic-ring diagnostics with no invented irreversible finite-N width, plus the exact static no-loading projector check on the full finite trimer+ring Hamiltonian.
+8. A separate driven-loading interface that requires an explicit control Hamiltonian and reports external work, while leaving actuator/reset/reservoir costs unevaluated without their models.
+9. A standalone Fano line-shape control that never classifies its zero as a BIC.
+
+It deliberately does not derive `H_d`, `V`, `W`, bath hopping, or the loading controller from `K1,K2` or from the ADD graph.
+
+## Install and local tests
+
+```bash
+python -m pip install -r requirements.txt
+PYTHONPATH=. python -m unittest discover -s tests -v
+```
+
+## Preflight
+
+The frozen template contains null physical parameters and is expected to fail:
+
+```bash
+PYTHONPATH=. python -m x26r040.cli \
+  --manifest configs/R040_SPECTRAL_INPUT.template.json \
+  --outdir output/preflight --preflight-only
+```
+
+Exit code `2` is the correct blocking outcome. It must not be bypassed by setting source labels to `VALIDATED`; every parameter must have an explicit source class and evidence/assumption text, and model assumptions must be explicitly accepted.
+
+## VM execution interface
+
+After the model inputs, source classes, numerical grids, pole seeds, target-VM calibration and runtime forecast have been fixed and accepted, transfer this package at one fixed Git commit SHA to the VM using the repository's existing `infra/LAUNCH_RUNBOOK.md` route. Do not use this package to create a parallel VM submit mechanism.
+
+The executable entry point after installation is:
+
+```bash
+./run_vm.sh /path/to/frozen_manifest.json /path/to/new_output_dir
+```
+
+`run_vm.sh` only runs the package in the environment where it is invoked. It does **not** submit to the VM queue. VM submission must use the existing project launcher and its source-digest/runtime gates.
+
+## Input template and epistemic provenance
+
+- `configs/R040_SPECTRAL_INPUT.template.json` is intentionally incomplete.
+- `IMPORTED_ZERO_ROW.json` lists inherited ADD evidence, R040 conditional assumptions, the imported bath law, the missing ADD-to-local-Hamiltonian rule, and missing loading/resource inputs.
+- `WORKLOAD_VOLUME.template.json` and `RUNTIME_GATE.template.json` are intentionally `NOT_EVALUABLE` until the manifest and target-VM calibration are frozen. A filled manifest emits exact declared operation counts, not a time forecast.
+
+Allowed input provenance classes: `ADD_DERIVED`, `MODEL_ASSUMPTION`, `EXTERNAL_CALIBRATION`, `NOT_AVAILABLE`. Evidence hashes prove file identity, not the truth of its physical claims.
+
+## Important interpretation constraints
+
+- `BIC_IN_CONDITIONAL_R040_TIGHT_BINDING_MODEL` means exactly that, not ADD-derived physics.
+- A finite N ring is a closed Hermitian bath. It has a discrete spectrum and recurrences; the code never calls its finite-size eigenstate a continuum BIC.
+- `J_eff(E)` is only the absolutely-continuous part of the reduced spectral measure. Q-block bound states appear as explicit point masses.
+- The second-sheet pole equation and direct embedded-eigenvalue test are separate outputs.
+- `x26r040.fano` is only a phenomenological line-shape control. A full multi-port Fano scattering observable requires a separately specified scattering background and ports.
+- A driven loading calculation is a different protocol. `external_work_model_units` is not a complete actuator cost or thermodynamic resource ledger.
+
+## Research lineage (not promoted)
+
+Parents: R040/R041/R042, R105, R115, ADD carrier and K-revision. The package is a design/executable implementation for a conditional R040 spectral branch. It does not change the status of R040, R041, R042, R105, R115, L05, B09, R125 or NOW. No main scientific run is authorised or performed by this commit.
+
