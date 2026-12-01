@@ -1,0 +1,25 @@
+{
+  "profile": "deep",
+  "assertions": {
+    "four_inputs_and_interventions": true,
+    "finite_ring_and_open_tail": true,
+    "search_guard_and_kernel": true,
+    "original_arrivals_six_cell_and_split_phase": true
+  },
+  "dependencies": {
+    "python": "3.12.14",
+    "compiler": "g++ (Debian 14.2.0-19) 14.2.0"
+  },
+  "ring96": [
+    278,
+    98,
+    188,
+    97
+  ],
+  "guarded": [
+    354,
+    177,
+    182,
+    183
+  ]
+}

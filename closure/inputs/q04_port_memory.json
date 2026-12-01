@@ -79,5 +79,10 @@
     "native six-place construction and one original packet for each distinct face",
     "actuator to independently measured areal radius",
     "same proper clock on both BH1 mass branches"
-  ]
+  ],
+  "source_commit": "745166ceb23a863fd0ce900c209b5f06051d40ed",
+  "runs": {
+    "deep": "RUN-20261201-752f79282d67",
+    "fast": "RUN-20261201-ce993c443b2a"
+  }
 }

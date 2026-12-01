@@ -1,0 +1,22 @@
+{
+  "profile": "fast",
+  "assertions": {
+    "four_inputs_and_interventions": true,
+    "finite_ring_and_open_tail": true
+  },
+  "dependencies": {
+    "python": "3.12.14"
+  },
+  "ring96": [
+    278,
+    98,
+    188,
+    97
+  ],
+  "guarded": [
+    354,
+    177,
+    182,
+    183
+  ]
+}

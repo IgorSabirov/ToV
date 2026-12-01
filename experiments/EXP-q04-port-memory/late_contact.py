@@ -1,67 +1,75 @@
-"""Test the published D substitution on native probe snapshots, never propagating D in the baseline."""
-import argparse
+"""Replay the local contact on independently located QI snapshots; use no external journals."""
 from collections import Counter
+from itertools import product
 from pathlib import Path
 import json
-import runpy
 import sys
-from zipfile import ZipFile
-from tempfile import TemporaryDirectory
 
-def main():
-    cli=argparse.ArgumentParser()
-    cli.add_argument('archive',type=Path)
-    cli.add_argument('tov',type=Path)
-    args=cli.parse_args()
-    contact=runpy.run_path(str(args.tov/'experiments/EXP-add-contact-law/check.py'))
-    D=contact['collision']
-    R=contact['R']
-    with TemporaryDirectory() as folder, ZipFile(args.archive) as z:
-        for member in ['r130_reference.py','survey.py','carriers.py']:
-            (Path(folder)/member).write_bytes(z.read(member))
-        sys.path.insert(0,folder)
-        from survey import trace
-        rows=json.loads(z.read('probe.json'))
-        states=Counter()
-        reasons=Counter()
-        for row in rows:
-            flags=list(map(int,row['mask']))
-            omit=next(iter(row['omitted']),None)
-            # Primary probe 72, original reference 3. Compare actual stamps from archive.
-            a=row['trials'][0]
-            assert (a['probe_site'],a['mark_site'])==(72,3)
-            for t,ring,idx,ports,tags in trace(row['gap'],flags,omit,a['mark_merge_I_after_Q'],3,a2_sites=(72,)):
-                if t not in (a['writer_Q'],a['mark_merge_I_after_Q']):continue
-                word=tuple(w for _,w in ring)
-                transform=D(word)
-                if t==a['writer_Q']:
-                    i=idx[ports['writer']]
-                    assert word[i]==6
-                    name='writer'
-                else:
-                    i=idx[ports['mark']]
-                    assert word[i]==8 and word[(i+1)%len(word)]==4
-                    name='receiver'
-                reasons[name,any(w&3==3 for w in word)]+=1
-                states[name,word[i],transform[i],word==transform]+=1
-        from itertools import product
-        neighbours=Counter()
-        for left,right in product(range(16),repeat=2):
-            no,hit=[D((0,left,c,right,0)) for c in (2,6)]
-            assert no[:2]+no[3:]==hit[:2]+hit[3:]
-            neighbours[left&3==3,right&3==3,no[2],hit[2]]+=1
-        assert sorted(neighbours.values())==[16,48,48,144]
-        print(dict(neighbours))
-        examples=[]
-        for right in (0,3):
-            for c in (2,6):
-                w=(0,0,c,right,0)
-                out=D(w)
-                assert D(out,inverse=True)==w
-                q=R['transport'](R['named'](out),2)
-                examples.append(dict(right=right,input=c,D_output=out,Q_words=R['word'](q)))
-        print(json.dumps(dict(preparations=len(rows),counts={str(k):v for k,v in states.items()},
-                       any_matter_pair={str(k):v for k,v in reasons.items()},fixed_contexts=examples),indent=2))
+ROOT = Path(__file__).resolve().parent
+sys.path[:0] = [str(ROOT/'two-cells'),str(ROOT/'six-cell'),str(ROOT.parent/'EXP-r130-crosscheck')]
+import r130_reference as R
+from contact import collision
+from survey import trace
 
-if __name__=='__main__':main()
 
+def audit():
+    late=Counter()
+    arrivals=Counter()
+    for gap in (2,3,4):
+        for flags in product((0,1),repeat=6):
+            for omit in (None,*range(6)):
+                if omit is not None and flags[omit]:
+                    continue
+                times={}
+                rank=0
+                for t,ring,idx,ports,tags in trace(gap,flags,omit,85,a2_sites=(72,)):
+                    station=ports['station']
+                    if station in tags:
+                        rank+=1
+                        i=idx[station]
+                        assert tuple(ring[(i+k)%len(ring)][1] for k in (-1,0,1))==(2,9,0)
+                        arrivals[rank==6]+=1
+                    probe,=[node for node,w in ring if w&4 and node!=ports['core']]
+                    mark=ports['mark']
+                    k=idx[mark]
+                    if probe==ports['writer']:
+                        event='writer'
+                        assert ring[idx[probe]][1]==6
+                    elif ring[k][1]==8 and ring[(k+1)%len(ring)]==(probe,4):
+                        event='receiver'
+                        assert dict(R.interact(ring,(1,-1)))[R.join(mark,probe)]==12
+                    else:
+                        continue
+                    words=tuple(w for node,w in ring)
+                    assert collision(words)==words and not any((w&3)==3 for w in words)
+                    assert event not in times
+                    times[event]=t
+                    late[event]+=1
+                assert times['receiver']-times['writer']==rank==6-(omit is not None)
+    assert late=={'writer':768,'receiver':768}
+    assert arrivals=={False:3840,True:192}
+    return dict(late_unchanged=late,early_hits=dict(arrivals))
+
+
+def first_loss(gap):
+    words=[0]*96
+    words[4],words[5]=3,9
+    if gap is not None:
+        words[5+gap]=1
+    for t in range(600):
+        out=collision(words)
+        words=[(v&10)|(out[(i+1)%96]&5) for i,v in enumerate(out)]
+        if t and (words[5]&10)!=2:
+            return t+1
+    raise AssertionError('Expected loss in tested window')
+
+
+if __name__=='__main__':
+    table=Counter()
+    for l,r in product(range(16),repeat=2):
+        no,hit=[collision((0,l,w,r,0))[2] for w in (2,6)]
+        table[no,hit]+=1
+    assert table=={(2,6):160,(1,2):48,(6,9):48}
+    assert first_loss(None)==574
+    assert all(first_loss(g)==g+2 for g in range(2,33))
+    print(json.dumps(dict(**audit(),isolated_first_loss=574),indent=2))
