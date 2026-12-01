@@ -1,0 +1,374 @@
+{
+  "outputs": {
+    "q06_native_phase_echo": {
+      "producer": "Q-06",
+      "recipient": "Q10",
+      "interface": "IF-Q06-Q10-FOCK",
+      "prep_order": [
+        "00",
+        "10",
+        "01",
+        "11"
+      ],
+      "main_theta": "pi/2",
+      "echo": {
+        "9": {
+          "bits": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "delta": 0,
+          "modes": {
+            "echo": {
+              "ratio": [
+                1.0,
+                -0.0
+              ],
+              "phase_settings": 65
+            },
+            "kick_off": {
+              "ratio": [
+                1.0,
+                0.0
+              ],
+              "phase_settings": 1
+            },
+            "opposite_kick": {
+              "ratio": [
+                1.0,
+                0.0
+              ],
+              "phase_settings": 1
+            },
+            "short_inverse": {
+              "ratio": null,
+              "phase_settings": 1
+            },
+            "common_forward": {
+              "ratio": [
+                1.0,
+                0.0
+              ],
+              "phase_settings": 1
+            }
+          },
+          "reverse_by_T_Ft_T": {
+            "00": true,
+            "10": true,
+            "01": true,
+            "11": true
+          }
+        },
+        "10": {
+          "bits": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "delta": -1,
+          "modes": {
+            "echo": {
+              "ratio": [
+                0.0,
+                -1.0
+              ],
+              "phase_settings": 65
+            },
+            "kick_off": {
+              "ratio": [
+                1.0,
+                0.0
+              ],
+              "phase_settings": 1
+            },
+            "opposite_kick": {
+              "ratio": [
+                0.0,
+                1.0
+              ],
+              "phase_settings": 1
+            },
+            "short_inverse": {
+              "ratio": null,
+              "phase_settings": 1
+            },
+            "common_forward": {
+              "ratio": [
+                0.0,
+                -1.0
+              ],
+              "phase_settings": 1
+            }
+          },
+          "reverse_by_T_Ft_T": {
+            "00": true,
+            "10": true,
+            "01": true,
+            "11": true
+          }
+        }
+      },
+      "first_nonzero_delta": 10,
+      "path_diagnostic": {
+        "00": {
+          "bits_F1_to_F10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "before_I10": {
+            "vertices": 3,
+            "a2": "(4\u22285.l)",
+            "b2": "(2.r\u22283)",
+            "bit": 0,
+            "b2_word": 8
+          },
+          "after_I10": {
+            "vertices": 2,
+            "a2": "((2.r\u22283)\u2228(4\u22285.l))",
+            "b2": "((2.r\u22283)\u2228(4\u22285.l))",
+            "bit": 1,
+            "b2_word": 12
+          },
+          "after_Q10": {
+            "vertices": 2,
+            "a2": "((1\u22282.l)\u2228(2.r\u22283))",
+            "b2": "((4\u22285.l)\u2228(5.r\u22280))",
+            "bit": 0,
+            "b2_word": 8
+          }
+        },
+        "10": {
+          "bits_F1_to_F10": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "before_I10": {
+            "vertices": 14,
+            "a2": "(0.r.r.r.r.r.r.r.r.r\u22281.l.l.l.l.l.l.l.l.l)",
+            "b2": "(0.r.r.r.r.r.r.r.r.r\u22281.l.l.l.l.l.l.l.l.l)",
+            "bit": 1,
+            "b2_word": 12
+          },
+          "after_I10": {
+            "vertices": 15,
+            "a2": "1.l.l.l.l.l.l.l.l.l",
+            "b2": "0.r.r.r.r.r.r.r.r.r",
+            "bit": 0,
+            "b2_word": 8
+          },
+          "after_Q10": {
+            "vertices": 15,
+            "a2": "(0.r.r.r.r.r.r.r.r.r.r\u22281.l.l.l.l.l.l.l.l.l.l)",
+            "b2": "(0.r.r.r.r.r.r.r.r.r.r\u22281.l.l.l.l.l.l.l.l.l.l)",
+            "bit": 1,
+            "b2_word": 12
+          }
+        },
+        "01": {
+          "bits_F1_to_F10": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "before_I10": {
+            "vertices": 3,
+            "a2": "(4\u22285.l)",
+            "b2": "(2.r\u22283)",
+            "bit": 0,
+            "b2_word": 9
+          },
+          "after_I10": {
+            "vertices": 3,
+            "a2": "(4\u22285.l)",
+            "b2": "(2.r\u22283)",
+            "bit": 0,
+            "b2_word": 9
+          },
+          "after_Q10": {
+            "vertices": 3,
+            "a2": "(3\u22284)",
+            "b2": "(3\u22284)",
+            "bit": 1,
+            "b2_word": 12
+          }
+        },
+        "11": {
+          "bits_F1_to_F10": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "before_I10": {
+            "vertices": 14,
+            "a2": "(0.r.r.r.r.r.r.r.r.r\u22281.l.l.l.l.l.l.l.l.l)",
+            "b2": "(0.r.r.r.r.r.r.r.r.r\u22281.l.l.l.l.l.l.l.l.l)",
+            "bit": 1,
+            "b2_word": 12
+          },
+          "after_I10": {
+            "vertices": 15,
+            "a2": "1.l.l.l.l.l.l.l.l.l",
+            "b2": "0.r.r.r.r.r.r.r.r.r",
+            "bit": 0,
+            "b2_word": 8
+          },
+          "after_Q10": {
+            "vertices": 15,
+            "a2": "(0.r.r.r.r.r.r.r.r.r.r\u22281.l.l.l.l.l.l.l.l.l.l)",
+            "b2": "(0.r.r.r.r.r.r.r.r.r.r\u22281.l.l.l.l.l.l.l.l.l.l)",
+            "bit": 1,
+            "b2_word": 12
+          }
+        }
+      },
+      "examples": {
+        "9_q00": {
+          "probabilities": {
+            "00": [
+              1.0,
+              0.5
+            ],
+            "10": [
+              0.5,
+              1.0
+            ],
+            "01": [
+              1.0,
+              0.5
+            ],
+            "11": [
+              0.5,
+              1.0
+            ]
+          },
+          "K": [
+            1.0,
+            0.0
+          ]
+        },
+        "9_off_grid": {
+          "probabilities": {
+            "00": [
+              0.8,
+              0.9
+            ],
+            "10": [
+              0.06923076923077,
+              0.24615384615385
+            ],
+            "01": [
+              0.00588235294118,
+              0.57647058823529
+            ],
+            "11": [
+              0.92669683257919,
+              0.2393665158371
+            ]
+          },
+          "K": [
+            1.0,
+            -0.0
+          ]
+        },
+        "10_q00": {
+          "probabilities": {
+            "00": [
+              1.0,
+              0.5
+            ],
+            "10": [
+              0.5,
+              1.0
+            ],
+            "01": [
+              0.5,
+              1.0
+            ],
+            "11": [
+              0.5,
+              1.0
+            ]
+          },
+          "K": [
+            0.0,
+            -1.0
+          ]
+        },
+        "10_off_grid": {
+          "probabilities": {
+            "00": [
+              0.8,
+              0.9
+            ],
+            "10": [
+              0.06923076923077,
+              0.24615384615385
+            ],
+            "01": [
+              0.42352941176471,
+              0.00588235294118
+            ],
+            "11": [
+              0.92669683257919,
+              0.2393665158371
+            ]
+          },
+          "K": [
+            -0.0,
+            -1.0
+          ]
+        }
+      },
+      "max_errors": {
+        "individual_amplitude": 4.002966042486721e-16,
+        "connected": 4.440892098500626e-16,
+        "short_visibility": 0.0
+      },
+      "forecast_sha256": "83d34a48ccf9d8fe056fabf2cc00a918dfbc406d07d3a11a33c1307a275f2135",
+      "readings_sha256": "ceb74bda7f9173fa5443901702f701befe3df6ec1219b8217961d940e7f6bb14",
+      "scope": "Named R130, preloaded reporter, reversible basis permutation, one common gated local phase at a chosen discrete step, ideal coherent reference.",
+      "physical_phase_coupling": null,
+      "native_trigger": null,
+      "physical_quadratures": null
+    }
+  },
+  "assertions": {
+    "raw_rows": true,
+    "predictions": true,
+    "first_connected_bit": true,
+    "only_remote_singleton_changes": true
+  }
+}

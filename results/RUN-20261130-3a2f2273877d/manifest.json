@@ -1,0 +1,615 @@
+{
+  "run_id": "RUN-20261130-3a2f2273877d",
+  "experiment_id": "EXP-q06-native-radius",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "b81a6706e5f4d9daef4ec6d5da47d2a7132b4e97",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q06-native-radius/protocol.json",
+        "sha256": "8939e5517367a8d20191f26a86006dd38441ff0b1c17ac573dc971ae08e026a6"
+      },
+      {
+        "path": "experiments/EXP-q06-native-radius/check.py",
+        "sha256": "7de0ff16982af35fb5f51b1665b4e582c2549089e9649f51d5a06fc09cc9210f"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q06-native-radius/freeze.py",
+        "sha256": "a4b929817207a0522633aa23f05d3a8f25ee3e8a0ddf4830977832c59609bbd1"
+      },
+      {
+        "path": "experiments/EXP-q06-native-radius/native.py",
+        "sha256": "51d42c78306cfa3ca9b7e5edab56a5cc992647d0d98fc22193746d343bf34c54"
+      },
+      {
+        "path": "experiments/EXP-q06-native-radius/carrier.py",
+        "sha256": "879436c010770a6583d1e14419b70b905935e7c97e6288ab2afa37b110096b65"
+      },
+      {
+        "path": "experiments/EXP-q06-calibrated-exchange/calibrate.py",
+        "sha256": "235b4f6878c2b6a65547c520a15af7a044fabde4217536501d332ee87bcce2d7"
+      },
+      {
+        "path": "experiments/EXP-q06-calibrated-exchange/device.py",
+        "sha256": "e2dde8e3bee769e23ac1d54a06cca61cf87df5076e4584f7922d3c7bbae42f1e"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "8939e5517367a8d20191f26a86006dd38441ff0b1c17ac573dc971ae08e026a6",
+    "config_path": "experiments/EXP-q06-native-radius/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q06-native-radius/PROTOCOL.md",
+        "sha256": "ebe1c2d40c9032beb239bed09af4e8d3be60879dcbe76ffd522e934d1d6e8a0b"
+      },
+      {
+        "path": "experiments/EXP-q06-native-radius/forecasts.jsonl",
+        "sha256": "76800c86f3b5b224f5b47927f1b5411776ff0686fdc3b54b4bfaa246cf21eca2"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q06-native-radius/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:18:59.981624+00:00",
+    "finished_at_utc": "2026-11-30T20:19:00.472848+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "outputs": {
+        "q06_native_radius_exchange": {
+          "producer": "Q-06",
+          "recipient": "Q10",
+          "interface": "IF-Q06-Q10-FOCK",
+          "models": [
+            "neighbour",
+            "fock",
+            "uniform_0",
+            "bond_12"
+          ],
+          "phase_settings": 65,
+          "preparations": 4,
+          "pair_readouts": 1040,
+          "forecast_sha256": "76800c86f3b5b224f5b47927f1b5411776ff0686fdc3b54b4bfaa246cf21eca2",
+          "readings_sha256": "72a62757caf861bd68e5283779726ce68665398aecc222b469d730755561fc51",
+          "max_errors": {
+            "native_prediction": 1.8299577474745983e-14,
+            "control_probability": 6.439293542825908e-15,
+            "carrier_class": 2.388930103407436e-14,
+            "named_sweep": 1.1102230246251565e-15
+          },
+          "summaries": {
+            "C4_exchange": {
+              "native": {
+                "steps": 4,
+                "pair_endpoints": [
+                  2,
+                  0
+                ],
+                "center_hits": 8,
+                "site_times": 16,
+                "nonfactorizing_site_times": 8,
+                "first_witness": {
+                  "step": 1,
+                  "list_index": 1,
+                  "patterns": [
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1
+                    ]
+                  ]
+                }
+              },
+              "carrier_hits_by_bond": [
+                0,
+                1,
+                0
+              ],
+              "mean_eta": {
+                "neighbour": [
+                  -1.0,
+                  -0.0
+                ],
+                "fock": [
+                  -1.0,
+                  0.0
+                ],
+                "uniform_0": [
+                  -1.0,
+                  0.0
+                ],
+                "bond_12": [
+                  -1.0,
+                  0.0
+                ]
+              },
+              "matching_forecasts": {
+                "neighbour": {
+                  "fock": 65,
+                  "neighbour": 65
+                },
+                "fock": {
+                  "fock": 65,
+                  "neighbour": 65
+                },
+                "uniform_0": {
+                  "fock": 65,
+                  "neighbour": 65
+                },
+                "bond_12": {
+                  "fock": 65,
+                  "neighbour": 65
+                }
+              }
+            },
+            "C6_exchange": {
+              "native": {
+                "steps": 6,
+                "pair_endpoints": [
+                  3,
+                  0
+                ],
+                "center_hits": 0,
+                "site_times": 36,
+                "nonfactorizing_site_times": 0,
+                "first_witness": null
+              },
+              "carrier_hits_by_bond": [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "mean_eta": {
+                "neighbour": [
+                  1.0,
+                  -0.0
+                ],
+                "fock": [
+                  -1.0,
+                  0.0
+                ],
+                "uniform_0": [
+                  -1.0,
+                  0.0
+                ],
+                "bond_12": [
+                  1.0,
+                  -0.0
+                ]
+              },
+              "matching_forecasts": {
+                "neighbour": {
+                  "fock": 0,
+                  "neighbour": 65
+                },
+                "fock": {
+                  "fock": 65,
+                  "neighbour": 0
+                },
+                "uniform_0": {
+                  "fock": 65,
+                  "neighbour": 0
+                },
+                "bond_12": {
+                  "fock": 0,
+                  "neighbour": 65
+                }
+              }
+            },
+            "C6_double": {
+              "native": {
+                "steps": 12,
+                "pair_endpoints": [
+                  0,
+                  3
+                ],
+                "center_hits": 0,
+                "site_times": 72,
+                "nonfactorizing_site_times": 0,
+                "first_witness": null
+              },
+              "carrier_hits_by_bond": [
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              "mean_eta": {
+                "neighbour": [
+                  1.0,
+                  0.0
+                ],
+                "fock": [
+                  1.0,
+                  0.0
+                ],
+                "uniform_0": [
+                  1.0,
+                  -0.0
+                ],
+                "bond_12": [
+                  1.0,
+                  -0.0
+                ]
+              },
+              "matching_forecasts": {
+                "neighbour": {
+                  "fock": 65,
+                  "neighbour": 65
+                },
+                "fock": {
+                  "fock": 65,
+                  "neighbour": 65
+                },
+                "uniform_0": {
+                  "fock": 65,
+                  "neighbour": 65
+                },
+                "bond_12": {
+                  "fock": 65,
+                  "neighbour": 65
+                }
+              }
+            },
+            "C6_near": {
+              "native": {
+                "steps": 12,
+                "pair_endpoints": [
+                  0,
+                  2
+                ],
+                "center_hits": 12,
+                "site_times": 72,
+                "nonfactorizing_site_times": 12,
+                "first_witness": {
+                  "step": 1,
+                  "list_index": 1,
+                  "patterns": [
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1
+                    ]
+                  ]
+                }
+              },
+              "carrier_hits_by_bond": [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              "mean_eta": {
+                "neighbour": [
+                  0.0,
+                  -1.0
+                ],
+                "fock": [
+                  1.0,
+                  0.0
+                ],
+                "uniform_0": [
+                  1.0,
+                  -0.0
+                ],
+                "bond_12": [
+                  -1.0,
+                  0.0
+                ]
+              },
+              "matching_forecasts": {
+                "neighbour": {
+                  "fock": 0,
+                  "neighbour": 65
+                },
+                "fock": {
+                  "fock": 65,
+                  "neighbour": 0
+                },
+                "uniform_0": {
+                  "fock": 65,
+                  "neighbour": 0
+                },
+                "bond_12": {
+                  "fock": 0,
+                  "neighbour": 0
+                }
+              }
+            }
+          },
+          "off_grid": {
+            "C4_exchange": {
+              "calibration": {
+                "prep": "C4_exchange",
+                "case": "off_grid",
+                "controls": {
+                  "vac": [
+                    0.8,
+                    0.9
+                  ],
+                  "X": [
+                    0.45220920947565,
+                    0.05066542454086
+                  ],
+                  "Y": [
+                    0.47736225712004,
+                    0.28715730636146
+                  ]
+                },
+                "baseline": [
+                  -0.41830622054518,
+                  0.90830606397468
+                ],
+                "fock": [
+                  0.41830622054518,
+                  -0.90830606397468
+                ],
+                "neighbour": [
+                  0.41830622054518,
+                  -0.90830606397468
+                ]
+              },
+              "pair_probabilities": {
+                "neighbour": [
+                  0.7091531102725893,
+                  0.045846968012650945
+                ],
+                "fock": [
+                  0.7091531102725891,
+                  0.04584696801265092
+                ],
+                "uniform_0": [
+                  0.7091531102725893,
+                  0.045846968012650764
+                ],
+                "bond_12": [
+                  0.7091531102725893,
+                  0.045846968012650764
+                ]
+              }
+            },
+            "C6_exchange": {
+              "calibration": {
+                "prep": "C6_exchange",
+                "case": "off_grid",
+                "controls": {
+                  "vac": [
+                    0.8,
+                    0.9
+                  ],
+                  "X": [
+                    0.91896146800482,
+                    0.66928322034164
+                  ],
+                  "Y": [
+                    0.69845543221281,
+                    0.58018678858288
+                  ]
+                },
+                "baseline": [
+                  0.98733825903703,
+                  -0.15862900819751
+                ],
+                "fock": [
+                  -0.98733825903703,
+                  0.15862900819751
+                ],
+                "neighbour": [
+                  0.98733825903703,
+                  -0.15862900819751
+                ]
+              },
+              "pair_probabilities": {
+                "neighbour": [
+                  0.993669129518514,
+                  0.4206854959012395
+                ],
+                "fock": [
+                  0.006330870481485629,
+                  0.5793145040987606
+                ],
+                "uniform_0": [
+                  0.006330870481485761,
+                  0.5793145040987622
+                ],
+                "bond_12": [
+                  0.993669129518516,
+                  0.42068549590123977
+                ]
+              }
+            },
+            "C6_double": {
+              "calibration": {
+                "prep": "C6_double",
+                "case": "off_grid",
+                "controls": {
+                  "vac": [
+                    0.8,
+                    0.9
+                  ],
+                  "first": [
+                    0.99366912951851,
+                    0.42068549590124
+                  ],
+                  "second": [
+                    0.99366912951851,
+                    0.42068549590124
+                  ]
+                },
+                "baseline": [
+                  0.3192114232515,
+                  -0.94768352695703
+                ],
+                "fock": [
+                  0.3192114232515,
+                  -0.94768352695703
+                ],
+                "neighbour": [
+                  0.3192114232515,
+                  -0.94768352695703
+                ]
+              },
+              "pair_probabilities": {
+                "neighbour": [
+                  0.6596057116257537,
+                  0.0261582365214768
+                ],
+                "fock": [
+                  0.6596057116257537,
+                  0.026158236521476787
+                ],
+                "uniform_0": [
+                  0.6596057116257549,
+                  0.02615823652147643
+                ],
+                "bond_12": [
+                  0.6596057116257551,
+                  0.026158236521476513
+                ]
+              }
+            },
+            "C6_near": {
+              "calibration": {
+                "prep": "C6_near",
+                "case": "off_grid",
+                "controls": {
+                  "vac": [
+                    0.8,
+                    0.9
+                  ],
+                  "first": [
+                    0.99366912951851,
+                    0.42068549590124
+                  ],
+                  "second": [
+                    0.99366912951851,
+                    0.42068549590124
+                  ]
+                },
+                "baseline": [
+                  0.3192114232515,
+                  -0.94768352695703
+                ],
+                "fock": [
+                  0.3192114232515,
+                  -0.94768352695703
+                ],
+                "neighbour": [
+                  -0.94768352695703,
+                  -0.3192114232515
+                ]
+              },
+              "pair_probabilities": {
+                "neighbour": [
+                  0.026158236521476835,
+                  0.3403942883742461
+                ],
+                "fock": [
+                  0.6596057116257537,
+                  0.026158236521476787
+                ],
+                "uniform_0": [
+                  0.6596057116257545,
+                  0.026158236521476384
+                ],
+                "bond_12": [
+                  0.34039428837424873,
+                  0.9738417634785269
+                ]
+              }
+            }
+          },
+          "kappa": 0.39269908169872414,
+          "scope": "Native product of instantaneous scalar radius-one phases relative to unsigned occupancy routing; same named geometry, phases and reference across sectors; no memory.",
+          "physical_pair_quadratures": null,
+          "native_phase_law_selected": null
+        }
+      },
+      "assertions": {
+        "all_forecasts": true,
+        "complex_amplitudes": true,
+        "local_factorization": true,
+        "native_exchange": true
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "e001b74088247f073359d26b3aea79177ea668bb952a293c56b9eecb0308ddb2"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Четыре приготовления и 65 троек фаз воспроизводят замороженные прогнозы внешней степени и локальной фазы с допуском 1e−11. На C6 с противоположными портами локальное сокращение выполняется на каждом центре и такте. Обе сети ворот согласуются с отдельным подсчётом совместной занятости связей.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Тихие именованные кольца и заданные квантовые законы. Перенос фаз на физический носитель, независимое физическое показание и выбор закона самим R130 остаются открытыми."
+    ],
+    "next_test": "Измерить обе квадратуры на независимом носителе для узлов 0,3 и контрольной пары 0,2 на C6, сохраняя одну реализацию шага."
+  }
+}

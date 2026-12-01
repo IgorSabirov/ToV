@@ -1,0 +1,841 @@
+{
+  "run_id": "RUN-20261130-785d811fdfac",
+  "experiment_id": "EXP-q06-register-contact",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "4bbf101597e4c6a23a5cdc31ee1cff1d8b1ab4f5",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q06-register-contact/protocol.json",
+        "sha256": "14d5fd4881e037fa1d5f3bbf7f39ad415d6ee55be3289b90345e61e84105f4c6"
+      },
+      {
+        "path": "experiments/EXP-q06-register-contact/check.py",
+        "sha256": "360c10e2094d1153a72726be0738050784036730bb1a62d5b28de03ee56ce9a8"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q06-register-contact/contact.py",
+        "sha256": "9052170e6a5ce04b1ca6c320c26e3fa05db12f4e639d91d162bacbb8f2c97131"
+      },
+      {
+        "path": "experiments/EXP-q06-native-phase-trigger/trigger.py",
+        "sha256": "38daef487f3ff7b55603f16065b3595da3d062abb0683932b185ff89f5f635c2"
+      },
+      {
+        "path": "experiments/EXP-q06-native-phase-echo/apparatus.py",
+        "sha256": "4608daf8942648e42b609d089d7ed1e3b7482cc5bc44ffd4b01a04e1f24f0497"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-q06-calibrated-exchange/calibrate.py",
+        "sha256": "235b4f6878c2b6a65547c520a15af7a044fabde4217536501d332ee87bcce2d7"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "14d5fd4881e037fa1d5f3bbf7f39ad415d6ee55be3289b90345e61e84105f4c6",
+    "config_path": "experiments/EXP-q06-register-contact/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q06-register-contact/PROTOCOL.md",
+        "sha256": "ef952eef4dc130fd91ab99cf9465f5b6fd6a2e606c9d25a101c14caebe7382e6"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q06-register-contact/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T21:01:20.076187+00:00",
+    "finished_at_utc": "2026-11-30T21:01:20.570870+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "outputs": {
+        "q06_register_contact": {
+          "producer": "Q-06",
+          "recipient": "Q10",
+          "interface": "IF-Q06-Q10-FOCK",
+          "native_separate_relative_shift": 0,
+          "native_one_step_insertions": {
+            "10": {
+              "step": 1,
+              "host_length": 8,
+              "words": [
+                9,
+                4
+              ],
+              "trials": 56,
+              "matches": {
+                "free": 0,
+                "target": 0,
+                "mixed_names": 56
+              },
+              "successful_placements": [],
+              "mixed_name_example": {
+                "input_cut": 1,
+                "register_start": 0,
+                "ket": 0,
+                "mixed_name": "(1.r∨100.l)"
+              }
+            },
+            "11": {
+              "step": 1,
+              "host_length": 8,
+              "words": [
+                9,
+                4
+              ],
+              "trials": 56,
+              "matches": {
+                "free": 0,
+                "target": 0,
+                "mixed_names": 56
+              },
+              "successful_placements": [],
+              "mixed_name_example": {
+                "input_cut": 1,
+                "register_start": 0,
+                "ket": 0,
+                "mixed_name": "(1.r∨100.l)"
+              }
+            },
+            "01": {
+              "step": 19,
+              "host_length": 4,
+              "words": [
+                9,
+                4
+              ],
+              "trials": 24,
+              "matches": {
+                "free": 0,
+                "target": 0,
+                "mixed_names": 24
+              },
+              "successful_placements": [],
+              "mixed_name_example": {
+                "input_cut": 1,
+                "register_start": 0,
+                "ket": 0,
+                "mixed_name": "(2.r∨100.l)"
+              }
+            },
+            "00": {
+              "step": 22,
+              "host_length": 2,
+              "words": [
+                8,
+                4
+              ],
+              "trials": 8,
+              "matches": {
+                "free": 0,
+                "target": 0,
+                "mixed_names": 8
+              },
+              "successful_placements": [],
+              "mixed_name_example": {
+                "input_cut": 1,
+                "register_start": 0,
+                "ket": 0,
+                "mixed_name": "((((1∨2.l)∨2.r)∨(3.l∨(3.r∨4)))∨100.l)"
+              }
+            }
+          },
+          "attached_cell_definition": "Extension. At the unique b2 an oriented 9,4 advances the internal C2 once before the free advance. No scalar phase in either branch.",
+          "carrier_orbit": [
+            [
+              [
+                "100",
+                1
+              ],
+              [
+                "101",
+                0
+              ]
+            ],
+            [
+              [
+                "(100.r∨101.l)",
+                0
+              ],
+              [
+                "(101.r∨100.l)",
+                1
+              ]
+            ],
+            [
+              [
+                "101",
+                1
+              ],
+              [
+                "100",
+                0
+              ]
+            ],
+            [
+              [
+                "(101.r∨100.l)",
+                0
+              ],
+              [
+                "(100.r∨101.l)",
+                1
+              ]
+            ]
+          ],
+          "K_definition": "A11*A00/(A10*A01); null if unresolved",
+          "readouts_unit_plates": {
+            "18": {
+              "free": {
+                "chi": {
+                  "K": [
+                    1.0,
+                    0.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      1.0,
+                      0.5
+                    ],
+                    "01": [
+                      1.0,
+                      0.5
+                    ],
+                    "11": [
+                      1.0,
+                      0.5
+                    ]
+                  }
+                },
+                "uniform": {
+                  "K": [
+                    1.0,
+                    0.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      1.0,
+                      0.5
+                    ],
+                    "01": [
+                      1.0,
+                      0.5
+                    ],
+                    "11": [
+                      1.0,
+                      0.5
+                    ]
+                  }
+                },
+                "conjugate": {
+                  "K": [
+                    1.0,
+                    0.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      1.0,
+                      0.5
+                    ],
+                    "01": [
+                      1.0,
+                      0.5
+                    ],
+                    "11": [
+                      1.0,
+                      0.5
+                    ]
+                  }
+                },
+                "s0": {
+                  "K": [
+                    1.0,
+                    0.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      1.0,
+                      0.5
+                    ],
+                    "01": [
+                      1.0,
+                      0.5
+                    ],
+                    "11": [
+                      1.0,
+                      0.5
+                    ]
+                  }
+                }
+              },
+              "attached": {
+                "chi": {
+                  "K": [
+                    1.0,
+                    0.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      0.5,
+                      1.0
+                    ],
+                    "01": [
+                      1.0,
+                      0.5
+                    ],
+                    "11": [
+                      0.5,
+                      1.0
+                    ]
+                  }
+                },
+                "uniform": {
+                  "K": [
+                    1.0,
+                    0.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      1.0,
+                      0.5
+                    ],
+                    "01": [
+                      1.0,
+                      0.5
+                    ],
+                    "11": [
+                      1.0,
+                      0.5
+                    ]
+                  }
+                },
+                "conjugate": {
+                  "K": [
+                    1.0,
+                    0.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      0.5,
+                      0.0
+                    ],
+                    "01": [
+                      1.0,
+                      0.5
+                    ],
+                    "11": [
+                      0.5,
+                      0.0
+                    ]
+                  }
+                },
+                "s0": {
+                  "K": null,
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      0.5,
+                      0.5
+                    ],
+                    "01": [
+                      1.0,
+                      0.5
+                    ],
+                    "11": [
+                      0.5,
+                      0.5
+                    ]
+                  }
+                }
+              }
+            },
+            "19": {
+              "free": {
+                "chi": {
+                  "K": [
+                    1.0,
+                    0.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      1.0,
+                      0.5
+                    ],
+                    "01": [
+                      1.0,
+                      0.5
+                    ],
+                    "11": [
+                      1.0,
+                      0.5
+                    ]
+                  }
+                },
+                "uniform": {
+                  "K": [
+                    1.0,
+                    0.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      1.0,
+                      0.5
+                    ],
+                    "01": [
+                      1.0,
+                      0.5
+                    ],
+                    "11": [
+                      1.0,
+                      0.5
+                    ]
+                  }
+                },
+                "conjugate": {
+                  "K": [
+                    1.0,
+                    0.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      1.0,
+                      0.5
+                    ],
+                    "01": [
+                      1.0,
+                      0.5
+                    ],
+                    "11": [
+                      1.0,
+                      0.5
+                    ]
+                  }
+                },
+                "s0": {
+                  "K": [
+                    1.0,
+                    0.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      1.0,
+                      0.5
+                    ],
+                    "01": [
+                      1.0,
+                      0.5
+                    ],
+                    "11": [
+                      1.0,
+                      0.5
+                    ]
+                  }
+                }
+              },
+              "attached": {
+                "chi": {
+                  "K": [
+                    0.0,
+                    -1.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      0.5,
+                      1.0
+                    ],
+                    "01": [
+                      0.5,
+                      1.0
+                    ],
+                    "11": [
+                      0.5,
+                      1.0
+                    ]
+                  }
+                },
+                "uniform": {
+                  "K": [
+                    1.0,
+                    0.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      1.0,
+                      0.5
+                    ],
+                    "01": [
+                      1.0,
+                      0.5
+                    ],
+                    "11": [
+                      1.0,
+                      0.5
+                    ]
+                  }
+                },
+                "conjugate": {
+                  "K": [
+                    0.0,
+                    1.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      0.5,
+                      0.0
+                    ],
+                    "01": [
+                      0.5,
+                      0.0
+                    ],
+                    "11": [
+                      0.5,
+                      0.0
+                    ]
+                  }
+                },
+                "s0": {
+                  "K": null,
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      0.5,
+                      0.5
+                    ],
+                    "01": [
+                      0.5,
+                      0.5
+                    ],
+                    "11": [
+                      0.5,
+                      0.5
+                    ]
+                  }
+                }
+              }
+            },
+            "22": {
+              "free": {
+                "chi": {
+                  "K": [
+                    1.0,
+                    0.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      1.0,
+                      0.5
+                    ],
+                    "01": [
+                      1.0,
+                      0.5
+                    ],
+                    "11": [
+                      1.0,
+                      0.5
+                    ]
+                  }
+                },
+                "uniform": {
+                  "K": [
+                    1.0,
+                    0.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      1.0,
+                      0.5
+                    ],
+                    "01": [
+                      1.0,
+                      0.5
+                    ],
+                    "11": [
+                      1.0,
+                      0.5
+                    ]
+                  }
+                },
+                "conjugate": {
+                  "K": [
+                    1.0,
+                    0.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      1.0,
+                      0.5
+                    ],
+                    "01": [
+                      1.0,
+                      0.5
+                    ],
+                    "11": [
+                      1.0,
+                      0.5
+                    ]
+                  }
+                },
+                "s0": {
+                  "K": [
+                    1.0,
+                    0.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      1.0,
+                      0.5
+                    ],
+                    "01": [
+                      1.0,
+                      0.5
+                    ],
+                    "11": [
+                      1.0,
+                      0.5
+                    ]
+                  }
+                }
+              },
+              "attached": {
+                "chi": {
+                  "K": [
+                    0.0,
+                    -1.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      0.5,
+                      1.0
+                    ],
+                    "01": [
+                      0.5,
+                      1.0
+                    ],
+                    "11": [
+                      0.5,
+                      1.0
+                    ]
+                  }
+                },
+                "uniform": {
+                  "K": [
+                    1.0,
+                    0.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      1.0,
+                      0.5
+                    ],
+                    "01": [
+                      1.0,
+                      0.5
+                    ],
+                    "11": [
+                      1.0,
+                      0.5
+                    ]
+                  }
+                },
+                "conjugate": {
+                  "K": [
+                    0.0,
+                    1.0
+                  ],
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      0.5,
+                      0.0
+                    ],
+                    "01": [
+                      0.5,
+                      0.0
+                    ],
+                    "11": [
+                      0.5,
+                      0.0
+                    ]
+                  }
+                },
+                "s0": {
+                  "K": null,
+                  "P": {
+                    "00": [
+                      1.0,
+                      0.5
+                    ],
+                    "10": [
+                      0.5,
+                      0.5
+                    ],
+                    "01": [
+                      0.5,
+                      0.5
+                    ],
+                    "11": [
+                      0.5,
+                      0.5
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "settings": 65,
+          "probabilities": 12480,
+          "max_error": 8.881784197001252e-16,
+          "raw_sha256": {
+            "basis.csv": "1671f0cb893fdfe8123a6d71135213c65aae9078931d6b8e03e9381dd27bcb5c",
+            "insertions.csv": "0093e5aa39a11257f9f5e9d314bcb612f44e59c9248e0a1ff46acc457f01bf91",
+            "C8-F18.csv": "223d38a54a4c6830ba32798aac4af68c0d6a231a61d590dd4cceef02de8f80ef",
+            "C8-F19.csv": "3eda458cd9a1a291035399f82b96657905af6d5d6f53bee4f5691f08d959bddb",
+            "C8-F22.csv": "3eda458cd9a1a291035399f82b96657905af6d5d6f53bee4f5691f08d959bddb"
+          },
+          "bare_R130_other_encodings": null,
+          "physical_contact": null,
+          "physical_probabilities": null
+        }
+      },
+      "assertions": {
+        "period_four": true,
+        "named_basis": true,
+        "exhaustive_selected_cuts": true,
+        "all_quadratures": true
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "c674b936fe4eb678070a212377ea7860bdd500fc47eb6c596a6a97f58fdd6b09"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Проверка периода 4, всех четырёх кетов, всех указанных разрезов и 12 480 вероятностей. При заданной связи на C8 на шаге 22 отклик равен −i,1,+i при допуске 1e−11.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Самостоятельные кольца, одношаговая вставка с точным именованным чтением и расширение с присоединённой ячейкой. Другие кодировки, материальное приготовление суперпозиции и физическая реализация контакта открыты."
+    ],
+    "next_test": "Проверить, могут ли смешанные граничные имена при дальнейшем штатном ходе вернуть отдельно читаемые состояния хозяина и регистра."
+  }
+}

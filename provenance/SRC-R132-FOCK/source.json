@@ -1,0 +1,20 @@
+{
+  "id": "SRC-R132-FOCK",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "27b931c71c9c17c3fc3657c5ac868d431ad883a4",
+  "path": "analysis/R132_ADD_YM_CCM_20261119/verify.py",
+  "pr": null,
+  "sha256": "e5c269bdfeab94406921927bbf6b4f8ebe71bebc2d7c46df68ce1ced8aedc0bd",
+  "line_count": 212,
+  "excerpts": [
+    {
+      "lines": [
+        133,
+        157
+      ],
+      "file": "provenance/SRC-R132-FOCK/133-157.txt",
+      "sha256": "f06a52d20a2c6ab9e7ba58f9f0c1340111cb477f2963b483060ce97268da058a"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}

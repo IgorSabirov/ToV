@@ -1,0 +1,19 @@
+{
+  "preparation_order": ["00", "10", "01", "11"],
+  "matter_sites": [0, 3],
+  "reporter_b2_site": 0,
+  "reporter_a2_site": 1,
+  "echo_times": {
+    "9": {"reporter_bits": [0, 1, 0, 1], "delta": 0, "connected_amplitude": [1, 0]},
+    "10": {"reporter_bits": [0, 1, 1, 1], "delta": -1, "connected_amplitude": [0, -1]}
+  },
+  "main_kick_radians": "pi/2",
+  "single_prep_forecast": "g * p**x * q**y * i**c_xy",
+  "ideal_probabilities": ["(1 + Re(A))/2", "(1 + Im(A))/2"],
+  "controls": {
+    "kick_off": {"9": [1, 0], "10": [1, 0]},
+    "kick_minus_pi_over_two": {"9": [1, 0], "10": [0, 1]},
+    "inverse_one_step_short": "zero arm overlap, each P = 1/2 for these four preparations",
+    "both_arms_forward": "same amplitudes as the echo, final graph common within each preparation"
+  }
+}

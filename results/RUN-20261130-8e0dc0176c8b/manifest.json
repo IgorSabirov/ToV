@@ -1,0 +1,834 @@
+{
+  "run_id": "RUN-20261130-8e0dc0176c8b",
+  "experiment_id": "EXP-q06-coherent-port-memory",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "a8b786159a734860db29f717ff08d6068d9b81b0",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q06-coherent-port-memory/protocol.json",
+        "sha256": "75e11ad6e7a40a1eb5747067a5a62071579fbfba6dc129cfbf6c819163b5614b"
+      },
+      {
+        "path": "experiments/EXP-q06-coherent-port-memory/check.py",
+        "sha256": "4dd1ba6073843654ce62f1b1b3d1a28c91afd3d16280038d783f0991b6f425e5"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q06-coherent-port-memory/prepare.py",
+        "sha256": "a40caeab7fa27325eb7376fad178dd9eb8ad8900cd1f35e71f6ad4535b03a822"
+      },
+      {
+        "path": "experiments/EXP-q06-coherent-port-memory/register.py",
+        "sha256": "5ef7d17d54e7a25621ccd82c6f1c5095ac31f92472dbbb7fabb52b0865ff27ce"
+      },
+      {
+        "path": "experiments/EXP-q06-native-radius/freeze.py",
+        "sha256": "a4b929817207a0522633aa23f05d3a8f25ee3e8a0ddf4830977832c59609bbd1"
+      },
+      {
+        "path": "experiments/EXP-q06-native-radius/native.py",
+        "sha256": "51d42c78306cfa3ca9b7e5edab56a5cc992647d0d98fc22193746d343bf34c54"
+      },
+      {
+        "path": "experiments/EXP-q06-calibrated-exchange/calibrate.py",
+        "sha256": "235b4f6878c2b6a65547c520a15af7a044fabde4217536501d332ee87bcce2d7"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "75e11ad6e7a40a1eb5747067a5a62071579fbfba6dc129cfbf6c819163b5614b",
+    "config_path": "experiments/EXP-q06-coherent-port-memory/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q06-coherent-port-memory/PROTOCOL.md",
+        "sha256": "e554e8ff02d6525a9546fbf66db962953a0d4ea5ec3cdb5413e00b3eec8253d7"
+      },
+      {
+        "path": "experiments/EXP-q06-coherent-port-memory/forecasts.jsonl",
+        "sha256": "ba3d8d7238dab7ccaf33c3478d9cac9fee3689e9cb8e21c77580074fc7f0ee59"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q06-coherent-port-memory/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:27:28.841048+00:00",
+    "finished_at_utc": "2026-11-30T20:27:29.045118+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "outputs": {
+        "q06_coherent_port_memory": {
+          "producer": "Q-06",
+          "recipient": "Q10",
+          "interface": "IF-Q06-Q10-FOCK",
+          "settings": 455,
+          "summary": {
+            "C4_exchange": {
+              "instant": 8,
+              "delayed": 0,
+              "eta_clean": [
+                -1.0,
+                0.0
+              ],
+              "eta_fock": -1,
+              "last_write_retained_names": [
+                0,
+                2
+              ]
+            },
+            "C6_exchange": {
+              "instant": 0,
+              "delayed": 6,
+              "eta_clean": [
+                -1.0,
+                0.0
+              ],
+              "eta_fock": -1,
+              "last_write_retained_names": [
+                2,
+                5
+              ]
+            },
+            "C6_double": {
+              "instant": 0,
+              "delayed": 12,
+              "eta_clean": [
+                1.0,
+                -0.0
+              ],
+              "eta_fock": 1,
+              "last_write_retained_names": [
+                2,
+                5
+              ]
+            },
+            "C6_near": {
+              "instant": 12,
+              "delayed": 0,
+              "eta_clean": [
+                -0.0,
+                -1.0
+              ],
+              "eta_fock": 1,
+              "last_write_retained_names": [
+                2,
+                4
+              ]
+            },
+            "C8_exchange": {
+              "instant": 0,
+              "delayed": 0,
+              "eta_clean": [
+                1.0,
+                -0.0
+              ],
+              "eta_fock": -1,
+              "last_write_retained_names": [
+                2,
+                6
+              ]
+            },
+            "C8_double": {
+              "instant": 0,
+              "delayed": 0,
+              "eta_clean": [
+                1.0,
+                0.0
+              ],
+              "eta_fock": 1,
+              "last_write_retained_names": [
+                2,
+                6
+              ]
+            },
+            "C8_near": {
+              "instant": 0,
+              "delayed": 8,
+              "eta_clean": [
+                -0.5,
+                -0.86602540378444
+              ],
+              "eta_fock": 1,
+              "last_write_retained_names": [
+                2,
+                5
+              ]
+            }
+          },
+          "off_grid": {
+            "C4_exchange": {
+              "clean": [
+                0.7091531102725892,
+                0.0458469680126509
+              ],
+              "uncleared": [
+                0.5,
+                0.5
+              ],
+              "fock": [
+                0.7091531102725891,
+                0.04584696801265092
+              ],
+              "forecast": {
+                "prep": "C4_exchange",
+                "case": "off_grid",
+                "controls": {
+                  "vac": [
+                    0.8,
+                    0.9
+                  ],
+                  "X": [
+                    0.45220920947565,
+                    0.05066542454086
+                  ],
+                  "Y": [
+                    0.47736225712004,
+                    0.28715730636146
+                  ]
+                },
+                "baseline": [
+                  -0.41830622054518,
+                  0.90830606397468
+                ],
+                "clean": [
+                  0.41830622054518,
+                  -0.90830606397468
+                ],
+                "fock": [
+                  0.41830622054518,
+                  -0.90830606397468
+                ]
+              }
+            },
+            "C6_exchange": {
+              "clean": [
+                0.006330870481485675,
+                0.5793145040987606
+              ],
+              "uncleared": [
+                0.49999999999999994,
+                0.49999999999999994
+              ],
+              "fock": [
+                0.006330870481485629,
+                0.5793145040987606
+              ],
+              "forecast": {
+                "prep": "C6_exchange",
+                "case": "off_grid",
+                "controls": {
+                  "vac": [
+                    0.8,
+                    0.9
+                  ],
+                  "X": [
+                    0.91896146800482,
+                    0.66928322034164
+                  ],
+                  "Y": [
+                    0.69845543221281,
+                    0.58018678858288
+                  ]
+                },
+                "baseline": [
+                  0.98733825903703,
+                  -0.15862900819751
+                ],
+                "clean": [
+                  -0.98733825903703,
+                  0.15862900819751
+                ],
+                "fock": [
+                  -0.98733825903703,
+                  0.15862900819751
+                ]
+              }
+            },
+            "C6_double": {
+              "clean": [
+                0.6596057116257531,
+                0.02615823652147662
+              ],
+              "uncleared": [
+                0.4999999999999999,
+                0.4999999999999999
+              ],
+              "fock": [
+                0.6596057116257537,
+                0.026158236521476787
+              ],
+              "forecast": {
+                "prep": "C6_double",
+                "case": "off_grid",
+                "controls": {
+                  "vac": [
+                    0.8,
+                    0.9
+                  ],
+                  "first": [
+                    0.99366912951851,
+                    0.42068549590124
+                  ],
+                  "second": [
+                    0.99366912951851,
+                    0.42068549590124
+                  ]
+                },
+                "baseline": [
+                  0.3192114232515,
+                  -0.94768352695703
+                ],
+                "clean": [
+                  0.3192114232515,
+                  -0.94768352695703
+                ],
+                "fock": [
+                  0.3192114232515,
+                  -0.94768352695703
+                ]
+              }
+            },
+            "C6_near": {
+              "clean": [
+                0.026158236521476717,
+                0.34039428837424623
+              ],
+              "uncleared": [
+                0.4999999999999997,
+                0.4999999999999997
+              ],
+              "fock": [
+                0.6596057116257537,
+                0.026158236521476787
+              ],
+              "forecast": {
+                "prep": "C6_near",
+                "case": "off_grid",
+                "controls": {
+                  "vac": [
+                    0.8,
+                    0.9
+                  ],
+                  "first": [
+                    0.99366912951851,
+                    0.42068549590124
+                  ],
+                  "second": [
+                    0.99366912951851,
+                    0.42068549590124
+                  ]
+                },
+                "baseline": [
+                  0.3192114232515,
+                  -0.94768352695703
+                ],
+                "clean": [
+                  -0.94768352695703,
+                  -0.3192114232515
+                ],
+                "fock": [
+                  0.3192114232515,
+                  -0.94768352695703
+                ]
+              }
+            },
+            "C8_exchange": {
+              "clean": [
+                0.1591134573142446,
+                0.1342181455898165
+              ],
+              "uncleared": [
+                0.4999999999999999,
+                0.4999999999999999
+              ],
+              "fock": [
+                0.8408865426857552,
+                0.8657818544101835
+              ],
+              "forecast": {
+                "prep": "C8_exchange",
+                "case": "off_grid",
+                "controls": {
+                  "vac": [
+                    0.8,
+                    0.9
+                  ],
+                  "X": [
+                    0.15347411475511,
+                    0.79000919160819
+                  ],
+                  "Y": [
+                    0.33585615962084,
+                    0.6373727749723
+                  ]
+                },
+                "baseline": [
+                  -0.68177308537151,
+                  -0.73156370882037
+                ],
+                "clean": [
+                  -0.68177308537151,
+                  -0.73156370882037
+                ],
+                "fock": [
+                  0.68177308537151,
+                  0.73156370882037
+                ]
+              }
+            },
+            "C8_double": {
+              "clean": [
+                0.8778970814888228,
+                0.8274046361953804
+              ],
+              "uncleared": [
+                0.4999999999999997,
+                0.4999999999999997
+              ],
+              "fock": [
+                0.8778970814888232,
+                0.8274046361953806
+              ],
+              "forecast": {
+                "prep": "C8_double",
+                "case": "off_grid",
+                "controls": {
+                  "vac": [
+                    0.8,
+                    0.9
+                  ],
+                  "first": [
+                    0.15911345731424,
+                    0.13421814558982
+                  ],
+                  "second": [
+                    0.15911345731424,
+                    0.13421814558982
+                  ]
+                },
+                "baseline": [
+                  0.75579416297766,
+                  0.65480927239075
+                ],
+                "clean": [
+                  0.75579416297766,
+                  0.65480927239075
+                ],
+                "fock": [
+                  0.75579416297766,
+                  0.65480927239075
+                ]
+              }
+            },
+            "C8_near": {
+              "clean": [
+                0.5945921915175892,
+                0.009029209316990408
+              ],
+              "uncleared": [
+                0.4999999999999995,
+                0.4999999999999995
+              ],
+              "fock": [
+                0.8778970814888232,
+                0.8274046361953806
+              ],
+              "forecast": {
+                "prep": "C8_near",
+                "case": "off_grid",
+                "controls": {
+                  "vac": [
+                    0.8,
+                    0.9
+                  ],
+                  "first": [
+                    0.15911345731424,
+                    0.13421814558982
+                  ],
+                  "second": [
+                    0.15911345731424,
+                    0.13421814558982
+                  ]
+                },
+                "baseline": [
+                  0.75579416297766,
+                  0.65480927239075
+                ],
+                "clean": [
+                  0.18918438303516,
+                  -0.98194158136603
+                ],
+                "fock": [
+                  0.75579416297766,
+                  0.65480927239075
+                ]
+              }
+            }
+          },
+          "max_errors": {
+            "controls": 4.6629367034256575e-15,
+            "clean": 2.1449511709005824e-14,
+            "fock": 1.8299577474745983e-14,
+            "uncleared_visibility": 1.4130832128153975e-15
+          },
+          "C6_first_block_named_trace": [
+            {
+              "stage": "ready",
+              "memory_port": "b2",
+              "material": [
+                [
+                  "atom",
+                  0
+                ],
+                [
+                  "atom",
+                  3
+                ]
+              ],
+              "memory": []
+            },
+            {
+              "stage": "write",
+              "memory_port": "b2",
+              "material": [
+                [
+                  "atom",
+                  0
+                ],
+                [
+                  "atom",
+                  3
+                ]
+              ],
+              "memory": [
+                [
+                  "atom",
+                  1
+                ],
+                [
+                  "atom",
+                  4
+                ]
+              ]
+            },
+            {
+              "stage": "F1",
+              "memory_port": "b2",
+              "material": [
+                [
+                  "v",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      2
+                    ]
+                  ],
+                  [
+                    "l",
+                    [
+                      "atom",
+                      3
+                    ]
+                  ]
+                ],
+                [
+                  "v",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      5
+                    ]
+                  ],
+                  [
+                    "l",
+                    [
+                      "atom",
+                      0
+                    ]
+                  ]
+                ]
+              ],
+              "memory": [
+                [
+                  "v",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      1
+                    ]
+                  ],
+                  [
+                    "l",
+                    [
+                      "atom",
+                      2
+                    ]
+                  ]
+                ],
+                [
+                  "v",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      4
+                    ]
+                  ],
+                  [
+                    "l",
+                    [
+                      "atom",
+                      5
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "stage": "turn",
+              "memory_port": "a2",
+              "material": [
+                [
+                  "v",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      2
+                    ]
+                  ],
+                  [
+                    "l",
+                    [
+                      "atom",
+                      3
+                    ]
+                  ]
+                ],
+                [
+                  "v",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      5
+                    ]
+                  ],
+                  [
+                    "l",
+                    [
+                      "atom",
+                      0
+                    ]
+                  ]
+                ]
+              ],
+              "memory": [
+                [
+                  "v",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      1
+                    ]
+                  ],
+                  [
+                    "l",
+                    [
+                      "atom",
+                      2
+                    ]
+                  ]
+                ],
+                [
+                  "v",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      4
+                    ]
+                  ],
+                  [
+                    "l",
+                    [
+                      "atom",
+                      5
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "stage": "F2_and_phase",
+              "memory_port": "a2",
+              "material": [
+                [
+                  "atom",
+                  2
+                ],
+                [
+                  "atom",
+                  5
+                ]
+              ],
+              "memory": [
+                [
+                  "atom",
+                  1
+                ],
+                [
+                  "atom",
+                  4
+                ]
+              ]
+            },
+            {
+              "stage": "after_three_gates",
+              "memory_port": "a2",
+              "material": [
+                [
+                  "atom",
+                  2
+                ],
+                [
+                  "atom",
+                  5
+                ]
+              ],
+              "memory": []
+            },
+            {
+              "stage": "ready_next",
+              "memory_port": "b2",
+              "material": [
+                [
+                  "atom",
+                  2
+                ],
+                [
+                  "atom",
+                  5
+                ]
+              ],
+              "memory": []
+            }
+          ],
+          "C6_single_superposition_material_purity": {
+            "ready": 1.0,
+            "write": 0.5,
+            "F1": 0.5,
+            "turn": 0.5,
+            "F2_and_phase": 0.5,
+            "after_three_gates": 1.0,
+            "ready_next": 1.0
+          },
+          "full_basis_block_checks": {
+            "4": {
+              "dimension": 256,
+              "named_comparisons": 256
+            },
+            "6": {
+              "dimension": 4096,
+              "named_comparisons": 28
+            },
+            "8": {
+              "dimension": 65536,
+              "named_comparisons": 517
+            }
+          },
+          "uncorrected_b2_endpoint": {
+            "4": [
+              1,
+              2,
+              3,
+              0
+            ],
+            "6": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              0
+            ],
+            "8": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              0
+            ]
+          },
+          "forecast_sha256": "ba3d8d7238dab7ccaf33c3478d9cac9fee3689e9cb8e21c77580074fc7f0ee59",
+          "readings_sha256": "83a3dab994d20264cf7710734eb3373c615f171b776133b2762e23d911ab4d62",
+          "scope": "Added controlled gates; quiet a1 matter and a single logical bit per site in the second channel. Shared coherent reference and sector-independent phase plates.",
+          "physical_memory_readout": null,
+          "native_phase_mechanism": null
+        }
+      },
+      "assertions": {
+        "complete": true,
+        "readouts": true,
+        "coherent_unwrite": true,
+        "full_basis": true,
+        "native_unturned_shift": true
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "a04e8cfc9657fd81ab03a16e1043fc69375654cf4daab5ea1d2a735f24dcc186"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "pair-readings.csv",
+      "sha256": "83a3dab994d20264cf7710734eb3373c615f171b776133b2762e23d911ab4d62"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Именованные маршруты и полный базис логической карты подтверждают обратимое снятие записи. Все предварительные прогнозы калибровки, фаз и нулевой видности контроля совпадают в пределах 1e−11.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Конечная когерентная модель с дополнительными воротами и общей опорой. Собственный источник этих ворот в R130 и физическое измерение остаются открытыми."
+    ],
+    "next_test": "Проверить внутренний источник смены направления регистра и фазового чтения либо независимую реализацию переноса с замыканием регистра и двумя квадратурами на C8."
+  }
+}

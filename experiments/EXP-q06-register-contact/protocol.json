@@ -1,0 +1,23 @@
+{
+  "id": "EXP-q06-register-contact",
+  "version": 1,
+  "question_ids": ["Q-06"],
+  "package": "C",
+  "interfaces": ["IF-Q06-Q10-FOCK"],
+  "sources": ["SRC-R130"],
+  "entry": "check.py",
+  "profiles": ["fast", "deep"],
+  "code_paths": [
+    "experiments/EXP-q06-register-contact/contact.py",
+    "experiments/EXP-q06-native-phase-trigger/trigger.py",
+    "experiments/EXP-q06-native-phase-echo/apparatus.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "experiments/EXP-q06-calibrated-exchange/calibrate.py"
+  ],
+  "data_paths": ["experiments/EXP-q06-register-contact/PROTOCOL.md"],
+  "observable": "Точная карта четырёх именованных состояний регистра, сохранение хозяина, две квадратуры и K при трёх собственных состояниях и одном локализованном кете.",
+  "criterion": "Проверка периода 4, всех четырёх кетов, всех указанных разрезов и 12 480 вероятностей. При заданной связи на C8 на шаге 22 отклик равен −i,1,+i при допуске 1e−11.",
+  "argument": "Кольца идут вперёд. Перестановка регистра вычисляется штатным F. Фазовое чтение выполнено сложением амплитуд одноимённых конечных конфигураций.",
+  "limit": "Самостоятельные кольца, одношаговая вставка с точным именованным чтением и расширение с присоединённой ячейкой. Другие кодировки, материальное приготовление суперпозиции и физическая реализация контакта открыты.",
+  "next_test": "Проверить, могут ли смешанные граничные имена при дальнейшем штатном ходе вернуть отдельно читаемые состояния хозяина и регистра."
+}

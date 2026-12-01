@@ -1,0 +1,36 @@
+{
+  "id": "EXP-q06-native-radius",
+  "version": 1,
+  "question_ids": [
+    "Q-06"
+  ],
+  "package": "C",
+  "interfaces": [
+    "IF-Q06-Q10-FOCK"
+  ],
+  "sources": [
+    "SRC-R130"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "code_paths": [
+    "experiments/EXP-q06-native-radius/freeze.py",
+    "experiments/EXP-q06-native-radius/native.py",
+    "experiments/EXP-q06-native-radius/carrier.py",
+    "experiments/EXP-q06-calibrated-exchange/calibrate.py",
+    "experiments/EXP-q06-calibrated-exchange/device.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q06-native-radius/PROTOCOL.md",
+    "experiments/EXP-q06-native-radius/forecasts.jsonl"
+  ],
+  "observable": "Калиброванная амплитуда возврата пары, обе вероятности регистра, имена концов и локальные тройки на каждом такте.",
+  "criterion": "Четыре приготовления и 65 троек фаз воспроизводят замороженные прогнозы внешней степени и локальной фазы с допуском 1e−11. На C6 с противоположными портами локальное сокращение выполняется на каждом центре и такте. Обе сети ворот согласуются с отдельным подсчётом совместной занятости связей.",
+  "argument": "Одночастичная калибровка удаляет фазу путей. При расстоянии более двух рёбер ни одна тройка одновременных заполнений не содержит обеих частиц. Антисимметричный кет меняет знак при транспозиции.",
+  "limit": "Тихие именованные кольца и заданные квантовые законы. Перенос фаз на физический носитель, независимое физическое показание и выбор закона самим R130 остаются открытыми.",
+  "next_test": "Измерить обе квадратуры на независимом носителе для узлов 0,3 и контрольной пары 0,2 на C6, сохраняя одну реализацию шага."
+}

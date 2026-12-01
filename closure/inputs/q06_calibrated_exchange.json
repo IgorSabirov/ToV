@@ -1,0 +1,408 @@
+{
+  "producer": "Q-06",
+  "recipient": "Q10",
+  "interface": "IF-Q06-Q10-FOCK",
+  "phase_cases": 65,
+  "law_schedule_phase_settings": 520,
+  "complex_pair_readouts": 1040,
+  "forecasts_sha256": "1421d6d39c461a906723475f324e9c1024a765badf43dffb410fb5bf890a55ba",
+  "readings_sha256": "d195e781552d98fea5d6e9e9ca04aa44b97dc692d134a01c1dcc6ad892b648d6",
+  "conditions": "Quiet C4; ports a1(0),a1(2); shared arm phase; two calibrated quadratures; explicit gate schedules.",
+  "schedule_start_meaning": "First bond starts at this named site; the marked bond stays (1,2).",
+  "lambda_on_bonds_01_12_23_30": {
+    "uniform_0": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "uniform_2": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "uniform_1": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "bond_12": [
+      2,
+      0,
+      2,
+      2
+    ]
+  },
+  "observations": [
+    {
+      "start": 0,
+      "law": "uniform_0",
+      "occupied_bond_hits": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "eta4": [
+        -1.0,
+        0.0
+      ],
+      "eta8": [
+        1.0,
+        -0.0
+      ],
+      "matched": {
+        "positive4": 0,
+        "negative4": 65,
+        "positive8": 65
+      }
+    },
+    {
+      "start": 0,
+      "law": "uniform_2",
+      "occupied_bond_hits": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "eta4": [
+        1.0,
+        -0.0
+      ],
+      "eta8": [
+        1.0,
+        -0.0
+      ],
+      "matched": {
+        "positive4": 65,
+        "negative4": 0,
+        "positive8": 65
+      }
+    },
+    {
+      "start": 0,
+      "law": "uniform_1",
+      "occupied_bond_hits": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "eta4": [
+        0.0,
+        1.0
+      ],
+      "eta8": [
+        -1.0,
+        0.0
+      ],
+      "matched": {
+        "positive4": 0,
+        "negative4": 0,
+        "positive8": 0
+      }
+    },
+    {
+      "start": 0,
+      "law": "bond_12",
+      "occupied_bond_hits": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "eta4": [
+        -1.0,
+        0.0
+      ],
+      "eta8": [
+        1.0,
+        -0.0
+      ],
+      "matched": {
+        "positive4": 0,
+        "negative4": 65,
+        "positive8": 65
+      }
+    },
+    {
+      "start": 1,
+      "law": "uniform_0",
+      "occupied_bond_hits": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "eta4": [
+        -1.0,
+        0.0
+      ],
+      "eta8": [
+        1.0,
+        -0.0
+      ],
+      "matched": {
+        "positive4": 0,
+        "negative4": 65,
+        "positive8": 65
+      }
+    },
+    {
+      "start": 1,
+      "law": "uniform_2",
+      "occupied_bond_hits": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "eta4": [
+        1.0,
+        -0.0
+      ],
+      "eta8": [
+        1.0,
+        -0.0
+      ],
+      "matched": {
+        "positive4": 65,
+        "negative4": 0,
+        "positive8": 65
+      }
+    },
+    {
+      "start": 1,
+      "law": "uniform_1",
+      "occupied_bond_hits": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "eta4": [
+        0.0,
+        1.0
+      ],
+      "eta8": [
+        -1.0,
+        0.0
+      ],
+      "matched": {
+        "positive4": 0,
+        "negative4": 0,
+        "positive8": 0
+      }
+    },
+    {
+      "start": 1,
+      "law": "bond_12",
+      "occupied_bond_hits": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "eta4": [
+        1.0,
+        -0.0
+      ],
+      "eta8": [
+        1.0,
+        -0.0
+      ],
+      "matched": {
+        "positive4": 65,
+        "negative4": 0,
+        "positive8": 65
+      }
+    }
+  ],
+  "off_grid": {
+    "forecasts": {
+      "id": "off_grid",
+      "controls4": {
+        "vac": [
+          0.8,
+          0.9
+        ],
+        "X": [
+          0.12601809954751,
+          0.75361990950226
+        ],
+        "Y": [
+          0.32285067873303,
+          0.62013574660633
+        ]
+      },
+      "controls8": {
+        "vac": [
+          0.8,
+          0.9
+        ],
+        "site0": [
+          0.2393665158371,
+          0.07330316742081
+        ],
+        "site2": [
+          0.2393665158371,
+          0.07330316742081
+        ]
+      },
+      "forecast": {
+        "unsigned4": [
+          -0.52126696832577,
+          -0.85339366515838
+        ],
+        "fock4": [
+          0.52126696832577,
+          0.85339366515838
+        ],
+        "both8": [
+          0.43781658852195,
+          0.89906431072257
+        ]
+      }
+    },
+    "pair": [
+      {
+        "start": 0,
+        "law": "uniform_0",
+        "probabilities4": [
+          0.7606334841629,
+          0.92669683257919
+        ],
+        "A4": [
+          0.52126696832579,
+          0.85339366515837
+        ],
+        "A8": [
+          0.43781658852194,
+          0.89906431072255
+        ]
+      },
+      {
+        "start": 0,
+        "law": "uniform_2",
+        "probabilities4": [
+          0.2393665158371,
+          0.07330316742081
+        ],
+        "A4": [
+          -0.52126696832579,
+          -0.85339366515837
+        ],
+        "A8": [
+          0.43781658852194,
+          0.89906431072255
+        ]
+      },
+      {
+        "start": 0,
+        "law": "uniform_1",
+        "probabilities4": [
+          0.92669683257919,
+          0.2393665158371
+        ],
+        "A4": [
+          0.85339366515837,
+          -0.52126696832579
+        ],
+        "A8": [
+          -0.43781658852194,
+          -0.89906431072255
+        ]
+      },
+      {
+        "start": 0,
+        "law": "bond_12",
+        "probabilities4": [
+          0.7606334841629,
+          0.92669683257919
+        ],
+        "A4": [
+          0.52126696832579,
+          0.85339366515837
+        ],
+        "A8": [
+          0.43781658852194,
+          0.89906431072255
+        ]
+      },
+      {
+        "start": 1,
+        "law": "uniform_0",
+        "probabilities4": [
+          0.7606334841629,
+          0.92669683257919
+        ],
+        "A4": [
+          0.52126696832579,
+          0.85339366515837
+        ],
+        "A8": [
+          0.43781658852194,
+          0.89906431072255
+        ]
+      },
+      {
+        "start": 1,
+        "law": "uniform_2",
+        "probabilities4": [
+          0.2393665158371,
+          0.07330316742081
+        ],
+        "A4": [
+          -0.52126696832579,
+          -0.85339366515837
+        ],
+        "A8": [
+          0.43781658852194,
+          0.89906431072255
+        ]
+      },
+      {
+        "start": 1,
+        "law": "uniform_1",
+        "probabilities4": [
+          0.92669683257919,
+          0.2393665158371
+        ],
+        "A4": [
+          0.85339366515837,
+          -0.52126696832579
+        ],
+        "A8": [
+          -0.43781658852194,
+          -0.89906431072255
+        ]
+      },
+      {
+        "start": 1,
+        "law": "bond_12",
+        "probabilities4": [
+          0.2393665158371,
+          0.07330316742081
+        ],
+        "A4": [
+          -0.52126696832579,
+          -0.85339366515837
+        ],
+        "A8": [
+          0.43781658852194,
+          0.89906431072255
+        ]
+      }
+    ]
+  },
+  "max_errors": {
+    "control": 5.329070518200751e-15,
+    "analytic": 2.4986557815192468e-14,
+    "named": 6.661338147750939e-16
+  },
+  "physical_pair_readout": null,
+  "native_R130_phase_law": null
+}
