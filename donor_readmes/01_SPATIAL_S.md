@@ -638,7 +638,7 @@ generation on typical desktop systems.
 
 #### Full README (README)
 
-```text
+````text
                           MILC Version 7
 
 This code was developed by the MILC collaboration for simulations of
@@ -823,7 +823,7 @@ Please also see the README files in various subdirectories.
 
 
 
-```
+````
 
 
 ---
@@ -841,22 +841,22 @@ Please also see the README files in various subdirectories.
 
 #### Full README (README_CMAKE.md)
 
-```text
+````text
 # Use CMake to Configure MILC Project
 
 ## Build `su3_rhmd_hisq` with MPI and OpenMP
 
-'''bash
+```bash
 cd milc_qcd
 mkdir -p build && cd build
 cmake .. -DMPP=ON -DOMP=ON -DSUBDIR=ks_imp_rhmc -DPRECISION=1
 cmake --build . -j8 --target su3_rhmd_hisq
 ldd ks_imp_rhmc/su3_rhmd_hisq
-'''
+```
 
 ## Build `su3_rhmd_hisq` with MPI, OpenMP and QUDA
 
-'''bash
+```bash
 cd milc_qcd
 mkdir -p build && cd build
 cmake .. -DMPP=ON -DOMP=ON -DSUBDIR=ks_imp_rhmc -DPRECISION=1 \
@@ -869,11 +869,11 @@ cmake .. -DMPP=ON -DOMP=ON -DSUBDIR=ks_imp_rhmc -DPRECISION=1 \
     -DQUDA_DIR=/path-to-quda-build/lib/cmake/lib/QUDA
 cmake --build . -j8 --target su3_rhmd_hisq
 ldd ks_imp_rhmc/su3_rhmd_hisq
-'''
+```
 
 ## Build `ks_spectrum_hisq` with MPI, OpenMP and QUDA
 
-'''bash
+```bash
 cd milc_qcd
 mkdir -p build && cd build
 cmake .. -DMPP=ON -DOMP=ON -DSUBDIR=ks_spectrum -DPRECISION=1 \
@@ -886,7 +886,7 @@ cmake .. -DMPP=ON -DOMP=ON -DSUBDIR=ks_spectrum -DPRECISION=1 \
     -DQUDA_DIR=/path-to-quda-build/lib/cmake/lib/QUDA
 cmake --build . -j8 --target ks_spectrum_hisq
 ldd ks_spectrum/ks_spectrum_hisq
-'''
+```
 
 ## Limitations
 
@@ -1009,7 +1009,7 @@ in 2005.
 | `string_break` | Unsuitable for use (`a51332b2`) | `layout_hyper.c` |
 | `wilson_dynamical` | Unsuitable for use (`3dfc41a8`) | `d_congrad2.c`, `dslash_w.c`, `layout_hyper.c` |
 
-```
+````
 
 
 ---
@@ -1027,7 +1027,7 @@ in 2005.
 
 #### Full README (README_RELEASE_NOTES)
 
-```text
+````text
 This is MILC Version 7 code
 
 Please note that a few of the application directories contain code
@@ -1335,7 +1335,7 @@ C. DeTar, Utah
 15 February 2016
 
 
-```
+````
 
 
 ---
@@ -1353,7 +1353,7 @@ C. DeTar, Utah
 
 #### Full README (README_UNPACK)
 
-```text
+````text
 MILC Version 7
 
 July 13, 2005
@@ -1411,4 +1411,4 @@ symanzik_sl32
 wilson_dynamical
 wilson_static
 
-```
+````
