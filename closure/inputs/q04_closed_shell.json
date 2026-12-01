@@ -1,0 +1,87 @@
+{
+  "id": "q04_closed_shell",
+  "producer": "Q-04",
+  "consumer": "Q10",
+  "experiment": "EXP-q04-closed-shell",
+  "base_PR": 104,
+  "source_commit": "ae88a405bc1715b64ad47c481f32cac308b444e5",
+  "runs": [
+    "RUN-20261201-86d328010d44",
+    "RUN-20261201-bde533730e6f"
+  ],
+  "shell": "boundary of two 4-simplices sharing AOXP, added apex A and hub H",
+  "f_vector": [
+    6,
+    14,
+    16,
+    8
+  ],
+  "scope": "controlled apparatus coupled to actual R130 split and reunion events",
+  "volume_readout": "sum of 8 Gram volumes, 16 faces checked in both incident tetrahedra",
+  "radial_readout": "maximum of 6 radial echoes from H; first-hit rounding strictly below 1/1024",
+  "scale_rule": "after serial queue drains move each tip halfway to H",
+  "service_rule": "one reunion per patch of OXP; midpoint subdivision into 4 children in next queue",
+  "all_levels": {
+    "radius": "R0 / 2^j",
+    "volume": "V0 / 8^j",
+    "interval_reunions": "4^j",
+    "interval_spring_releases": "2 * 4^j",
+    "interval_time": "d * 4^j",
+    "cumulative_time": "d * (4^N - 1) / 3",
+    "spring_cycle": 5.997858402700926
+  },
+  "preparations": [
+    {
+      "detent": [
+        0,
+        0
+      ],
+      "volume": 1424.6355949722256,
+      "two_base_cells": 192.0,
+      "radius": 13.19140625
+    },
+    {
+      "detent": [
+        0,
+        1
+      ],
+      "volume": 1169.9669779165451,
+      "two_base_cells": 144.0,
+      "radius": 13.19140625
+    },
+    {
+      "detent": [
+        1,
+        1
+      ],
+      "volume": 919.6394090197666,
+      "two_base_cells": 112.0,
+      "radius": 10.392578125
+    },
+    {
+      "detent": [
+        1,
+        0
+      ],
+      "volume": 1174.308026075447,
+      "two_base_cells": 160.0,
+      "radius": 13.19140625
+    }
+  ],
+  "observed": {
+    "deep_levels": 8,
+    "last_reunions": 5461,
+    "last_releases": 10922,
+    "last_spring_tick": 1073293054,
+    "parallel_last_reunions": 7,
+    "parallel_last_spring_tick": 1375764
+  },
+  "native_shell_radius": null,
+  "native_shell_volume": null,
+  "native_BH1_proper_time": null,
+  "unresolved": [
+    "native gluing and metric center",
+    "local material half-stroke and serial acknowledgement",
+    "same worldline, areal-radius and mass normalization on both BH1 branches"
+  ]
+}
