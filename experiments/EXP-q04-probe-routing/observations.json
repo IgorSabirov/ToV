@@ -1,0 +1,695 @@
+{
+  "journals": {
+    "actuator.json": {
+      "sha256": "2709558ac43e53b7aa15da0038e3aa053f6e1b6aaf7d4dd75c691a7096856539",
+      "bytes": 329054
+    },
+    "continuation.json": {
+      "sha256": "178b5a77365b761097b154b1ca4dbc459a7001b822a8d937cf588d69a6472592",
+      "bytes": 3321
+    },
+    "emitter.json": {
+      "sha256": "aa0ac1683a4cf88f6f03d2f7b5538d36e364b6496092678494ada1381d0eb941",
+      "bytes": 210037
+    },
+    "fork.json": {
+      "sha256": "b75dc8029aa8fa1e9842c24f21bc448831d3a4e71cfe14be25b549a8686dd628",
+      "bytes": 56102
+    },
+    "marked-results.json": {
+      "sha256": "4c21ca6a2556ba410cfd1623959d68f8af7f65c57c9449085db986dbad2ee252",
+      "bytes": 71563
+    },
+    "marked-runs.jsonl": {
+      "sha256": "69d4f0d2ab6fd122a38734e01085cc1840e62c25da8a1ca557de96b034736c20",
+      "bytes": 873840
+    },
+    "measure.json": {
+      "sha256": "1f74a3bf75c5940a1feae2b1e485e66c2232d689688eff85af3b2013cca48024",
+      "bytes": 5935
+    },
+    "one_probe.json": {
+      "sha256": "e83269c7804c63d482266e80f9b0902ca216a52f8bbe787ba67fc8870c31f05e",
+      "bytes": 50321
+    },
+    "permanent.json": {
+      "sha256": "53c1ded47f9a2cfe0dfee3cdcbb1d204f32b543bc4892e67d748f2ee306be7fb",
+      "bytes": 13703
+    },
+    "two-results.json": {
+      "sha256": "eb723c41b1131da8defae3ee7aec0edd50a9d0e9caaf7f019da7557e2db0ccd9",
+      "bytes": 52156
+    },
+    "two-runs.jsonl": {
+      "sha256": "ad4b95dde45f50767182f988b9ebc68628b3bca1e9bbf90921e0a584c7569bf0",
+      "bytes": 701952
+    }
+  },
+  "six_lap_clock": {
+    "start_7": [
+      2,
+      607,
+      614,
+      723
+    ],
+    "start_39": [
+      34,
+      639,
+      646,
+      755
+    ],
+    "order": [
+      "first_station",
+      "source_release",
+      "sixth_lap",
+      "seventh_lap"
+    ]
+  },
+  "independent_cuts": [
+    {
+      "start": 7,
+      "after_I_of_cycle": 607,
+      "last_observation": 723,
+      "keep_a1": false,
+      "keep_a2": false,
+      "original_a1_at_station": [],
+      "original_a2_at_receiver": [],
+      "original_a2_path": [],
+      "split_before_Q": []
+    },
+    {
+      "start": 7,
+      "after_I_of_cycle": 607,
+      "last_observation": 723,
+      "keep_a1": false,
+      "keep_a2": true,
+      "original_a1_at_station": [],
+      "original_a2_at_receiver": [
+        614
+      ],
+      "original_a2_path": [
+        [
+          608,
+          6
+        ],
+        [
+          609,
+          5
+        ],
+        [
+          610,
+          4
+        ],
+        [
+          611,
+          3
+        ],
+        [
+          612,
+          2
+        ],
+        [
+          613,
+          1
+        ],
+        [
+          614,
+          0
+        ]
+      ],
+      "split_before_Q": []
+    },
+    {
+      "start": 7,
+      "after_I_of_cycle": 607,
+      "last_observation": 723,
+      "keep_a1": true,
+      "keep_a2": false,
+      "original_a1_at_station": [
+        614,
+        723
+      ],
+      "original_a2_at_receiver": [],
+      "original_a2_path": [],
+      "split_before_Q": []
+    },
+    {
+      "start": 7,
+      "after_I_of_cycle": 607,
+      "last_observation": 723,
+      "keep_a1": true,
+      "keep_a2": true,
+      "original_a1_at_station": [
+        614,
+        723
+      ],
+      "original_a2_at_receiver": [
+        614
+      ],
+      "original_a2_path": [
+        [
+          608,
+          6
+        ],
+        [
+          609,
+          5
+        ],
+        [
+          610,
+          4
+        ],
+        [
+          611,
+          3
+        ],
+        [
+          612,
+          2
+        ],
+        [
+          613,
+          1
+        ],
+        [
+          614,
+          0
+        ]
+      ],
+      "split_before_Q": [
+        614
+      ]
+    },
+    {
+      "start": 39,
+      "after_I_of_cycle": 639,
+      "last_observation": 755,
+      "keep_a1": false,
+      "keep_a2": false,
+      "original_a1_at_station": [],
+      "original_a2_at_receiver": [],
+      "original_a2_path": [],
+      "split_before_Q": []
+    },
+    {
+      "start": 39,
+      "after_I_of_cycle": 639,
+      "last_observation": 755,
+      "keep_a1": false,
+      "keep_a2": true,
+      "original_a1_at_station": [],
+      "original_a2_at_receiver": [
+        646
+      ],
+      "original_a2_path": [
+        [
+          640,
+          6
+        ],
+        [
+          641,
+          5
+        ],
+        [
+          642,
+          4
+        ],
+        [
+          643,
+          3
+        ],
+        [
+          644,
+          2
+        ],
+        [
+          645,
+          1
+        ],
+        [
+          646,
+          0
+        ]
+      ],
+      "split_before_Q": []
+    },
+    {
+      "start": 39,
+      "after_I_of_cycle": 639,
+      "last_observation": 755,
+      "keep_a1": true,
+      "keep_a2": false,
+      "original_a1_at_station": [
+        646,
+        755
+      ],
+      "original_a2_at_receiver": [],
+      "original_a2_path": [],
+      "split_before_Q": []
+    },
+    {
+      "start": 39,
+      "after_I_of_cycle": 639,
+      "last_observation": 755,
+      "keep_a1": true,
+      "keep_a2": true,
+      "original_a1_at_station": [
+        646,
+        755
+      ],
+      "original_a2_at_receiver": [
+        646
+      ],
+      "original_a2_path": [
+        [
+          640,
+          6
+        ],
+        [
+          641,
+          5
+        ],
+        [
+          642,
+          4
+        ],
+        [
+          643,
+          3
+        ],
+        [
+          644,
+          2
+        ],
+        [
+          645,
+          1
+        ],
+        [
+          646,
+          0
+        ]
+      ],
+      "split_before_Q": [
+        646
+      ]
+    }
+  ],
+  "permanent_from_launch": [
+    {
+      "start": 7,
+      "stop": 1100,
+      "probe_at_material_station": [
+        24
+      ],
+      "simultaneous_wire_A2": [],
+      "source_T_word_3": [
+        1
+      ]
+    },
+    {
+      "start": 39,
+      "stop": 1100,
+      "probe_at_material_station": [
+        56
+      ],
+      "simultaneous_wire_A2": [],
+      "source_T_word_3": [
+        33
+      ]
+    }
+  ],
+  "first_Q": {
+    "snapshots": 24,
+    "programs": [
+      "Q",
+      "DQ",
+      "RQ",
+      "TQ",
+      "WQ",
+      "XQ",
+      "q",
+      "IQ",
+      "HQ",
+      "GQ",
+      "gQ",
+      "AQ",
+      "BQ",
+      "CQ",
+      "RQTQRTRQ",
+      "QXTWDDTWQQ",
+      "XWTWDTWQ"
+    ],
+    "variants": 4
+  },
+  "distance_by_size": [
+    {
+      "start": 7,
+      "input_Q": 607,
+      "line_nodes": 9,
+      "live_line": false,
+      "joined_nodes": 118,
+      "cut_gap": 8,
+      "pairs_6_1": 1,
+      "pairs_0_0": 103,
+      "controls": [
+        {
+          "control": "D_omitted",
+          "word_at_E": 2,
+          "equal_named_ball_through_radius": 7,
+          "first_difference_at_radius": 8
+        },
+        {
+          "control": "remove_a2_after_D",
+          "word_at_E": 2,
+          "equal_named_ball_through_radius": 7,
+          "first_difference_at_radius": 8
+        },
+        {
+          "control": "empty_b1_before_D",
+          "word_at_E": 0,
+          "equal_named_ball_through_radius": 7,
+          "first_difference_at_radius": 8
+        }
+      ],
+      "imposed_swap_matches_both_rings": true
+    },
+    {
+      "start": 7,
+      "input_Q": 607,
+      "line_nodes": 11,
+      "live_line": false,
+      "joined_nodes": 120,
+      "cut_gap": 10,
+      "pairs_6_1": 1,
+      "pairs_0_0": 105,
+      "controls": [
+        {
+          "control": "D_omitted",
+          "word_at_E": 2,
+          "equal_named_ball_through_radius": 9,
+          "first_difference_at_radius": 10
+        },
+        {
+          "control": "remove_a2_after_D",
+          "word_at_E": 2,
+          "equal_named_ball_through_radius": 9,
+          "first_difference_at_radius": 10
+        },
+        {
+          "control": "empty_b1_before_D",
+          "word_at_E": 0,
+          "equal_named_ball_through_radius": 9,
+          "first_difference_at_radius": 10
+        }
+      ],
+      "imposed_swap_matches_both_rings": true
+    },
+    {
+      "start": 7,
+      "input_Q": 607,
+      "line_nodes": 23,
+      "live_line": true,
+      "joined_nodes": 132,
+      "cut_gap": 22,
+      "pairs_6_1": 1,
+      "pairs_0_0": 117,
+      "controls": [
+        {
+          "control": "D_omitted",
+          "word_at_E": 2,
+          "equal_named_ball_through_radius": 21,
+          "first_difference_at_radius": 22
+        },
+        {
+          "control": "remove_a2_after_D",
+          "word_at_E": 2,
+          "equal_named_ball_through_radius": 21,
+          "first_difference_at_radius": 22
+        },
+        {
+          "control": "empty_b1_before_D",
+          "word_at_E": 0,
+          "equal_named_ball_through_radius": 21,
+          "first_difference_at_radius": 22
+        }
+      ],
+      "imposed_swap_matches_both_rings": true
+    },
+    {
+      "start": 7,
+      "input_Q": 607,
+      "line_nodes": 47,
+      "live_line": false,
+      "joined_nodes": 156,
+      "cut_gap": 46,
+      "pairs_6_1": 1,
+      "pairs_0_0": 141,
+      "controls": [
+        {
+          "control": "D_omitted",
+          "word_at_E": 2,
+          "equal_named_ball_through_radius": 45,
+          "first_difference_at_radius": 46
+        },
+        {
+          "control": "remove_a2_after_D",
+          "word_at_E": 2,
+          "equal_named_ball_through_radius": 45,
+          "first_difference_at_radius": 46
+        },
+        {
+          "control": "empty_b1_before_D",
+          "word_at_E": 0,
+          "equal_named_ball_through_radius": 45,
+          "first_difference_at_radius": 46
+        }
+      ],
+      "imposed_swap_matches_both_rings": true
+    }
+  ],
+  "models": {
+    "native": {
+      "runs": 288,
+      "both_own": 0,
+      "mixed_runs": 0,
+      "live_signals_on_own_wire": 288,
+      "own_probes": 0
+    },
+    "split": {
+      "runs": 288,
+      "both_own": 288,
+      "mixed_runs": 0,
+      "live_signals_on_own_wire": 288,
+      "own_probes": 576
+    },
+    "signal": {
+      "runs": 288,
+      "both_own": 48,
+      "mixed_runs": 0,
+      "live_signals_on_own_wire": 288,
+      "own_probes": 288
+    },
+    "wrong_partner": {
+      "runs": 288,
+      "both_own": 0,
+      "mixed_runs": 288,
+      "live_signals_on_own_wire": 288,
+      "own_probes": 0
+    }
+  },
+  "marked": {
+    "preparations": 576,
+    "intact": 192,
+    "damaged": 384,
+    "intact_correct_addresses": 384,
+    "damaged_correct_surviving": 384,
+    "damaged_abstentions": 384
+  },
+  "example_four_edges": [
+    {
+      "mode": "native",
+      "source_modes": [
+        "active",
+        "vacant"
+      ],
+      "outgoing": [
+        {
+          "E_to": "L0",
+          "U_to": "V0",
+          "probe_seam": "J(E0,L0)",
+          "signal_seam": "J(P0,E0)",
+          "wire_word": 4
+        },
+        {
+          "E_to": "L1",
+          "U_to": "V1",
+          "probe_seam": "J(E1,L1)",
+          "signal_seam": null,
+          "wire_word": 0
+        }
+      ]
+    },
+    {
+      "mode": "split",
+      "source_modes": [
+        "active",
+        "vacant"
+      ],
+      "outgoing": [
+        {
+          "E_to": "V0",
+          "U_to": "L0",
+          "probe_seam": "J(U0,L0)",
+          "signal_seam": "J(P0,E0)",
+          "wire_word": 4
+        },
+        {
+          "E_to": "V1",
+          "U_to": "L1",
+          "probe_seam": "J(U1,L1)",
+          "signal_seam": null,
+          "wire_word": 0
+        }
+      ]
+    },
+    {
+      "mode": "signal",
+      "source_modes": [
+        "active",
+        "vacant"
+      ],
+      "outgoing": [
+        {
+          "E_to": "V0",
+          "U_to": "L0",
+          "probe_seam": "J(U0,L0)",
+          "signal_seam": "J(P0,E0)",
+          "wire_word": 4
+        },
+        {
+          "E_to": "L1",
+          "U_to": "V1",
+          "probe_seam": "J(E1,L1)",
+          "signal_seam": null,
+          "wire_word": 0
+        }
+      ]
+    },
+    {
+      "mode": "wrong_partner",
+      "source_modes": [
+        "active",
+        "vacant"
+      ],
+      "outgoing": [
+        {
+          "E_to": "V1",
+          "U_to": "L1",
+          "probe_seam": "J(U1,L0)",
+          "signal_seam": "J(P0,E0)",
+          "wire_word": 4
+        },
+        {
+          "E_to": "V0",
+          "U_to": "L0",
+          "probe_seam": "J(U0,L1)",
+          "signal_seam": null,
+          "wire_word": 0
+        }
+      ]
+    },
+    {
+      "mode": "native",
+      "source_modes": [
+        "vacant",
+        "active"
+      ],
+      "outgoing": [
+        {
+          "E_to": "L0",
+          "U_to": "V0",
+          "probe_seam": "J(E0,L0)",
+          "signal_seam": null,
+          "wire_word": 0
+        },
+        {
+          "E_to": "L1",
+          "U_to": "V1",
+          "probe_seam": "J(E1,L1)",
+          "signal_seam": "J(P1,E1)",
+          "wire_word": 4
+        }
+      ]
+    },
+    {
+      "mode": "split",
+      "source_modes": [
+        "vacant",
+        "active"
+      ],
+      "outgoing": [
+        {
+          "E_to": "V0",
+          "U_to": "L0",
+          "probe_seam": "J(U0,L0)",
+          "signal_seam": null,
+          "wire_word": 0
+        },
+        {
+          "E_to": "V1",
+          "U_to": "L1",
+          "probe_seam": "J(U1,L1)",
+          "signal_seam": "J(P1,E1)",
+          "wire_word": 4
+        }
+      ]
+    },
+    {
+      "mode": "signal",
+      "source_modes": [
+        "vacant",
+        "active"
+      ],
+      "outgoing": [
+        {
+          "E_to": "L0",
+          "U_to": "V0",
+          "probe_seam": "J(E0,L0)",
+          "signal_seam": null,
+          "wire_word": 0
+        },
+        {
+          "E_to": "V1",
+          "U_to": "L1",
+          "probe_seam": "J(U1,L1)",
+          "signal_seam": "J(P1,E1)",
+          "wire_word": 4
+        }
+      ]
+    },
+    {
+      "mode": "wrong_partner",
+      "source_modes": [
+        "vacant",
+        "active"
+      ],
+      "outgoing": [
+        {
+          "E_to": "V1",
+          "U_to": "L1",
+          "probe_seam": "J(U1,L0)",
+          "signal_seam": null,
+          "wire_word": 0
+        },
+        {
+          "E_to": "V0",
+          "U_to": "L0",
+          "probe_seam": "J(U0,L1)",
+          "signal_seam": "J(P1,E1)",
+          "wire_word": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+[
+  {
+    "start": 7,
+    "input_Q": 607,
+    "line_nodes": 9,
+    "live_line": false,
+    "joined_nodes": 118,
+    "cut_gap": 8,
+    "pairs_6_1": 1,
+    "pairs_0_0": 103,
+    "controls": [
+      {
+        "control": "D_omitted",
+        "word_at_E": 2,
+        "equal_named_ball_through_radius": 7,
+        "first_difference_at_radius": 8
+      },
+      {
+        "control": "remove_a2_after_D",
+        "word_at_E": 2,
+        "equal_named_ball_through_radius": 7,
+        "first_difference_at_radius": 8
+      },
+      {
+        "control": "empty_b1_before_D",
+        "word_at_E": 0,
+        "equal_named_ball_through_radius": 7,
+        "first_difference_at_radius": 8
+      }
+    ],
+    "imposed_swap_matches_both_rings": true
+  },
+  {
+    "start": 7,
+    "input_Q": 607,
+    "line_nodes": 11,
+    "live_line": false,
+    "joined_nodes": 120,
+    "cut_gap": 10,
+    "pairs_6_1": 1,
+    "pairs_0_0": 105,
+    "controls": [
+      {
+        "control": "D_omitted",
+        "word_at_E": 2,
+        "equal_named_ball_through_radius": 9,
+        "first_difference_at_radius": 10
+      },
+      {
+        "control": "remove_a2_after_D",
+        "word_at_E": 2,
+        "equal_named_ball_through_radius": 9,
+        "first_difference_at_radius": 10
+      },
+      {
+        "control": "empty_b1_before_D",
+        "word_at_E": 0,
+        "equal_named_ball_through_radius": 9,
+        "first_difference_at_radius": 10
+      }
+    ],
+    "imposed_swap_matches_both_rings": true
+  },
+  {
+    "start": 7,
+    "input_Q": 607,
+    "line_nodes": 23,
+    "live_line": true,
+    "joined_nodes": 132,
+    "cut_gap": 22,
+    "pairs_6_1": 1,
+    "pairs_0_0": 117,
+    "controls": [
+      {
+        "control": "D_omitted",
+        "word_at_E": 2,
+        "equal_named_ball_through_radius": 21,
+        "first_difference_at_radius": 22
+      },
+      {
+        "control": "remove_a2_after_D",
+        "word_at_E": 2,
+        "equal_named_ball_through_radius": 21,
+        "first_difference_at_radius": 22
+      },
+      {
+        "control": "empty_b1_before_D",
+        "word_at_E": 0,
+        "equal_named_ball_through_radius": 21,
+        "first_difference_at_radius": 22
+      }
+    ],
+    "imposed_swap_matches_both_rings": true
+  },
+  {
+    "start": 7,
+    "input_Q": 607,
+    "line_nodes": 47,
+    "live_line": false,
+    "joined_nodes": 156,
+    "cut_gap": 46,
+    "pairs_6_1": 1,
+    "pairs_0_0": 141,
+    "controls": [
+      {
+        "control": "D_omitted",
+        "word_at_E": 2,
+        "equal_named_ball_through_radius": 45,
+        "first_difference_at_radius": 46
+      },
+      {
+        "control": "remove_a2_after_D",
+        "word_at_E": 2,
+        "equal_named_ball_through_radius": 45,
+        "first_difference_at_radius": 46
+      },
+      {
+        "control": "empty_b1_before_D",
+        "word_at_E": 0,
+        "equal_named_ball_through_radius": 45,
+        "first_difference_at_radius": 46
+      }
+    ],
+    "imposed_swap_matches_both_rings": true
+  },
+  {
+    "start": 39,
+    "input_Q": 639,
+    "line_nodes": 9,
+    "live_line": false,
+    "joined_nodes": 118,
+    "cut_gap": 8,
+    "pairs_6_1": 1,
+    "pairs_0_0": 103,
+    "controls": [
+      {
+        "control": "D_omitted",
+        "word_at_E": 2,
+        "equal_named_ball_through_radius": 7,
+        "first_difference_at_radius": 8
+      },
+      {
+        "control": "remove_a2_after_D",
+        "word_at_E": 2,
+        "equal_named_ball_through_radius": 7,
+        "first_difference_at_radius": 8
+      },
+      {
+        "control": "empty_b1_before_D",
+        "word_at_E": 0,
+        "equal_named_ball_through_radius": 7,
+        "first_difference_at_radius": 8
+      }
+    ],
+    "imposed_swap_matches_both_rings": true
+  },
+  {
+    "start": 39,
+    "input_Q": 639,
+    "line_nodes": 11,
+    "live_line": false,
+    "joined_nodes": 120,
+    "cut_gap": 10,
+    "pairs_6_1": 1,
+    "pairs_0_0": 105,
+    "controls": [
+      {
+        "control": "D_omitted",
+        "word_at_E": 2,
+        "equal_named_ball_through_radius": 9,
+        "first_difference_at_radius": 10
+      },
+      {
+        "control": "remove_a2_after_D",
+        "word_at_E": 2,
+        "equal_named_ball_through_radius": 9,
+        "first_difference_at_radius": 10
+      },
+      {
+        "control": "empty_b1_before_D",
+        "word_at_E": 0,
+        "equal_named_ball_through_radius": 9,
+        "first_difference_at_radius": 10
+      }
+    ],
+    "imposed_swap_matches_both_rings": true
+  },
+  {
+    "start": 39,
+    "input_Q": 639,
+    "line_nodes": 23,
+    "live_line": true,
+    "joined_nodes": 132,
+    "cut_gap": 22,
+    "pairs_6_1": 1,
+    "pairs_0_0": 117,
+    "controls": [
+      {
+        "control": "D_omitted",
+        "word_at_E": 2,
+        "equal_named_ball_through_radius": 21,
+        "first_difference_at_radius": 22
+      },
+      {
+        "control": "remove_a2_after_D",
+        "word_at_E": 2,
+        "equal_named_ball_through_radius": 21,
+        "first_difference_at_radius": 22
+      },
+      {
+        "control": "empty_b1_before_D",
+        "word_at_E": 0,
+        "equal_named_ball_through_radius": 21,
+        "first_difference_at_radius": 22
+      }
+    ],
+    "imposed_swap_matches_both_rings": true
+  },
+  {
+    "start": 39,
+    "input_Q": 639,
+    "line_nodes": 47,
+    "live_line": false,
+    "joined_nodes": 156,
+    "cut_gap": 46,
+    "pairs_6_1": 1,
+    "pairs_0_0": 141,
+    "controls": [
+      {
+        "control": "D_omitted",
+        "word_at_E": 2,
+        "equal_named_ball_through_radius": 45,
+        "first_difference_at_radius": 46
+      },
+      {
+        "control": "remove_a2_after_D",
+        "word_at_E": 2,
+        "equal_named_ball_through_radius": 45,
+        "first_difference_at_radius": 46
+      },
+      {
+        "control": "empty_b1_before_D",
+        "word_at_E": 0,
+        "equal_named_ball_through_radius": 45,
+        "first_difference_at_radius": 46
+      }
+    ],
+    "imposed_swap_matches_both_rings": true
+  }
+]

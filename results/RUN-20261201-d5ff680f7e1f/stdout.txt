@@ -1,0 +1,10 @@
+{
+  "profile": "fast",
+  "assertions": {
+    "two-results.json": true,
+    "marked-results.json": true
+  },
+  "dependencies": {
+    "python": "3.12.14"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "profile": "deep",
+  "assertions": {
+    "two-results.json": true,
+    "marked-results.json": true,
+    "one_probe.json": true,
+    "actuator.json": true,
+    "emitter.json": true,
+    "permanent.json": true,
+    "fork.json": true,
+    "continuation.json": true,
+    "measure.json": true,
+    "two-runs.jsonl": true,
+    "marked-runs.jsonl": true
+  },
+  "dependencies": {
+    "python": "3.12.14"
+  }
+}
