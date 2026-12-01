@@ -1,0 +1,61 @@
+{
+  "id": "q04_shared_face",
+  "producer": "Q-04",
+  "consumer": "Q10",
+  "experiment": "EXP-q04-shared-face",
+  "base_PR": 102,
+  "source_commit": "c266985a1bbc5978ba8e7f75418d14ca88512f61",
+  "runs": [
+    "RUN-20261201-dd6fd16a5983",
+    "RUN-20261201-ddf0444aac8c"
+  ],
+  "cut": "occupied a2 directly after I on R130 (1,2,12)",
+  "transverse_transport": "two added register directions, gated by the separated b2 and a2 patterns",
+  "metric": "one-burst log attenuation, calibrated once on a longitudinal neighbour",
+  "geometry": {
+    "outcome": "two_cells",
+    "volume": 0.5,
+    "cell_volumes": [
+      0.16666666666666666,
+      0.3333333333333333
+    ],
+    "face_squared": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "squared_cross": 3.0,
+    "same_side_prediction": 0.3333333333333333,
+    "opposite_side_prediction": 2.9999999999999996
+  },
+  "changed_wait_volume": 0.8038909286590372,
+  "first_arrival": {
+    "OX": 1,
+    "OY": 1,
+    "OZ": 1,
+    "OW": 3,
+    "XY": 2,
+    "XZ": 2,
+    "YZ": 2,
+    "WX": 2,
+    "WY": 2,
+    "WZ": 2
+  },
+  "first_arrival_gram_eigenvalues": [
+    -1,
+    2,
+    2
+  ],
+  "first_arrival_two_cell_volume": null,
+  "native_transverse_path_observed": false,
+  "native_short_arc_positive": 0,
+  "cuts": 65,
+  "last_reunions": 64,
+  "last_releases": 128,
+  "last_clock_tick": 12578420,
+  "adjacent_local_volume_ratio": 1,
+  "full_shell_volume": null,
+  "independent_areal_radius": null,
+  "independent_confirmation_of_metric_volume": false,
+  "journal": "results/RUN-20261201-ddf0444aac8c/stdout.txt"
+}
