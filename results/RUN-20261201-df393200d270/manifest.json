@@ -1,0 +1,894 @@
+{
+  "run_id": "RUN-20261201-df393200d270",
+  "experiment_id": "EXP-bh1-transverse-ranging",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "5e510a588c1f072dc246e0bc06332d117b142b06",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-bh1-transverse-ranging/protocol.json",
+        "sha256": "8c0df1653aa4b98330a65ddbd2990912bb243081fab219ea3a3f88fb2e129e84"
+      },
+      {
+        "path": "experiments/EXP-bh1-transverse-ranging/check.py",
+        "sha256": "123259ac36d9fdc90d99b915ad6c084681642f030b6aad1fe5757eb9e43e002d"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-bh1-transverse-ranging/apparatus.py",
+        "sha256": "e2d1f793ee8f05b3c2df8ff4008cd9e98e7ecfe941356201082159112fe86c57"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "8c0df1653aa4b98330a65ddbd2990912bb243081fab219ea3a3f88fb2e129e84",
+    "config_path": "experiments/EXP-bh1-transverse-ranging/protocol.json",
+    "data": []
+  },
+  "environment": {
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-bh1-transverse-ranging/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-12-01T02:46:06.365026+00:00",
+    "finished_at_utc": "2026-12-01T02:46:06.545740+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "profile": "fast",
+      "study": {
+        "resolution": 1,
+        "rod_roundtrip": 264,
+        "rows": [
+          {
+            "detent": [
+              0,
+              0
+            ],
+            "raw": {
+              "clocks": {
+                "OX": [
+                  [
+                    137,
+                    331
+                  ],
+                  [
+                    371,
+                    565
+                  ]
+                ],
+                "OY": [
+                  [
+                    137,
+                    331
+                  ],
+                  [
+                    508,
+                    702
+                  ]
+                ],
+                "OZ": [
+                  [
+                    137,
+                    331
+                  ],
+                  [
+                    645,
+                    839
+                  ]
+                ],
+                "OP": [
+                  [
+                    137,
+                    229
+                  ],
+                  [
+                    731,
+                    823
+                  ]
+                ],
+                "XY": [
+                  [
+                    371,
+                    757
+                  ],
+                  [
+                    508,
+                    894
+                  ]
+                ],
+                "XZ": [
+                  [
+                    371,
+                    757
+                  ],
+                  [
+                    645,
+                    1031
+                  ]
+                ],
+                "XP": [
+                  [
+                    371,
+                    463
+                  ],
+                  [
+                    731,
+                    823
+                  ]
+                ],
+                "YZ": [
+                  [
+                    508,
+                    894
+                  ],
+                  [
+                    645,
+                    1031
+                  ]
+                ],
+                "YP": [
+                  [
+                    508,
+                    664
+                  ],
+                  [
+                    731,
+                    887
+                  ]
+                ],
+                "ZP": [
+                  [
+                    645,
+                    801
+                  ],
+                  [
+                    731,
+                    887
+                  ]
+                ]
+              },
+              "armed": {
+                "O": 0,
+                "X": 97,
+                "Y": 97,
+                "Z": 97,
+                "P": 46
+              },
+              "last_echo": 483
+            },
+            "distances": {
+              "OX": 11.984723100107884,
+              "OY": 11.984723100107884,
+              "OZ": 11.984723100107884,
+              "OP": 8.205378984227918,
+              "XY": 16.948957949458695,
+              "XZ": 16.948957949458695,
+              "XP": 8.205378984227918,
+              "YZ": 16.948957949458695,
+              "YP": 10.733410775248892,
+              "ZP": 10.733410775248892
+            },
+            "cell": {
+              "positive": true,
+              "eigenvalues": [
+                143.63358778625937,
+                143.6335877862595,
+                143.63358778625954
+              ],
+              "volume": 286.90146291555976,
+              "transverse_altitudes": [
+                11.984723100107884,
+                11.984723100107884
+              ],
+              "heldout_ZP_predicted": 10.803433032803547,
+              "heldout_ZP_read": 10.733410775248892
+            },
+            "fixture_volume": 288.00000000000017,
+            "relative_error": 0.003814364876529197
+          },
+          {
+            "detent": [
+              0,
+              1
+            ],
+            "raw": {
+              "clocks": {
+                "OX": [
+                  [
+                    137,
+                    331
+                  ],
+                  [
+                    371,
+                    565
+                  ]
+                ],
+                "OY": [
+                  [
+                    137,
+                    331
+                  ],
+                  [
+                    508,
+                    702
+                  ]
+                ],
+                "OZ": [
+                  [
+                    137,
+                    263
+                  ],
+                  [
+                    611,
+                    737
+                  ]
+                ],
+                "OP": [
+                  [
+                    137,
+                    229
+                  ],
+                  [
+                    731,
+                    823
+                  ]
+                ],
+                "XY": [
+                  [
+                    371,
+                    757
+                  ],
+                  [
+                    508,
+                    894
+                  ]
+                ],
+                "XZ": [
+                  [
+                    371,
+                    625
+                  ],
+                  [
+                    611,
+                    865
+                  ]
+                ],
+                "XP": [
+                  [
+                    371,
+                    463
+                  ],
+                  [
+                    731,
+                    823
+                  ]
+                ],
+                "YZ": [
+                  [
+                    508,
+                    730
+                  ],
+                  [
+                    611,
+                    833
+                  ]
+                ],
+                "YP": [
+                  [
+                    508,
+                    664
+                  ],
+                  [
+                    731,
+                    887
+                  ]
+                ],
+                "ZP": [
+                  [
+                    611,
+                    669
+                  ],
+                  [
+                    731,
+                    789
+                  ]
+                ]
+              },
+              "armed": {
+                "O": 0,
+                "X": 97,
+                "Y": 97,
+                "Z": 63,
+                "P": 46
+              },
+              "last_echo": 483
+            },
+            "distances": {
+              "OX": 11.984723100107884,
+              "OY": 11.984723100107884,
+              "OZ": 9.631373670387104,
+              "OP": 8.205378984227918,
+              "XY": 16.948957949458695,
+              "XZ": 13.730225197332551,
+              "XP": 8.205378984227918,
+              "YZ": 12.828879634315529,
+              "YP": 10.733410775248892,
+              "ZP": 6.472490229501499
+            },
+            "cell": {
+              "positive": true,
+              "eigenvalues": [
+                68.10425752083191,
+                143.63358778625954,
+                168.29268904405345
+              ],
+              "volume": 213.84372464110893,
+              "transverse_altitudes": [
+                11.984723100107884,
+                8.93288518111775
+              ],
+              "heldout_ZP_predicted": 6.47809209985826,
+              "heldout_ZP_read": 6.472490229501499
+            },
+            "fixture_volume": 215.99999999999997,
+            "relative_error": 0.009982756291162187
+          },
+          {
+            "detent": [
+              1,
+              1
+            ],
+            "raw": {
+              "clocks": {
+                "OX": [
+                  [
+                    137,
+                    331
+                  ],
+                  [
+                    371,
+                    565
+                  ]
+                ],
+                "OY": [
+                  [
+                    137,
+                    237
+                  ],
+                  [
+                    461,
+                    561
+                  ]
+                ],
+                "OZ": [
+                  [
+                    137,
+                    263
+                  ],
+                  [
+                    611,
+                    737
+                  ]
+                ],
+                "OP": [
+                  [
+                    137,
+                    229
+                  ],
+                  [
+                    731,
+                    823
+                  ]
+                ],
+                "XY": [
+                  [
+                    371,
+                    565
+                  ],
+                  [
+                    461,
+                    655
+                  ]
+                ],
+                "XZ": [
+                  [
+                    371,
+                    625
+                  ],
+                  [
+                    611,
+                    865
+                  ]
+                ],
+                "XP": [
+                  [
+                    371,
+                    463
+                  ],
+                  [
+                    731,
+                    823
+                  ]
+                ],
+                "YZ": [
+                  [
+                    461,
+                    605
+                  ],
+                  [
+                    611,
+                    755
+                  ]
+                ],
+                "YP": [
+                  [
+                    461,
+                    517
+                  ],
+                  [
+                    731,
+                    787
+                  ]
+                ],
+                "ZP": [
+                  [
+                    611,
+                    669
+                  ],
+                  [
+                    731,
+                    789
+                  ]
+                ]
+              },
+              "armed": {
+                "O": 0,
+                "X": 97,
+                "Y": 50,
+                "Z": 63,
+                "P": 46
+              },
+              "last_echo": 351
+            },
+            "distances": {
+              "OX": 11.984723100107884,
+              "OY": 8.562299755278172,
+              "OZ": 9.631373670387104,
+              "OP": 8.205378984227918,
+              "XY": 11.984723100107884,
+              "XZ": 13.730225197332551,
+              "XP": 8.205378984227918,
+              "YZ": 10.306745734400737,
+              "YP": 6.355859231047011,
+              "ZP": 6.472490229501499
+            },
+            "cell": {
+              "positive": true,
+              "eigenvalues": [
+                48.11823145168535,
+                87.75887080592665,
+                173.83282140651013
+              ],
+              "volume": 142.79565103303395,
+              "transverse_altitudes": [
+                7.997370552290055,
+                8.939042613888303
+              ],
+              "heldout_ZP_predicted": 6.467591978382154,
+              "heldout_ZP_read": 6.472490229501499
+            },
+            "fixture_volume": 144.00000000000009,
+            "relative_error": 0.008363534492820346
+          },
+          {
+            "detent": [
+              1,
+              0
+            ],
+            "raw": {
+              "clocks": {
+                "OX": [
+                  [
+                    137,
+                    331
+                  ],
+                  [
+                    371,
+                    565
+                  ]
+                ],
+                "OY": [
+                  [
+                    137,
+                    237
+                  ],
+                  [
+                    461,
+                    561
+                  ]
+                ],
+                "OZ": [
+                  [
+                    137,
+                    331
+                  ],
+                  [
+                    645,
+                    839
+                  ]
+                ],
+                "OP": [
+                  [
+                    137,
+                    229
+                  ],
+                  [
+                    731,
+                    823
+                  ]
+                ],
+                "XY": [
+                  [
+                    371,
+                    565
+                  ],
+                  [
+                    461,
+                    655
+                  ]
+                ],
+                "XZ": [
+                  [
+                    371,
+                    757
+                  ],
+                  [
+                    645,
+                    1031
+                  ]
+                ],
+                "XP": [
+                  [
+                    371,
+                    463
+                  ],
+                  [
+                    731,
+                    823
+                  ]
+                ],
+                "YZ": [
+                  [
+                    461,
+                    751
+                  ],
+                  [
+                    645,
+                    935
+                  ]
+                ],
+                "YP": [
+                  [
+                    461,
+                    517
+                  ],
+                  [
+                    731,
+                    787
+                  ]
+                ],
+                "ZP": [
+                  [
+                    645,
+                    801
+                  ],
+                  [
+                    731,
+                    887
+                  ]
+                ]
+              },
+              "armed": {
+                "O": 0,
+                "X": 97,
+                "Y": 50,
+                "Z": 97,
+                "P": 46
+              },
+              "last_echo": 483
+            },
+            "distances": {
+              "OX": 11.984723100107884,
+              "OY": 8.562299755278172,
+              "OZ": 11.984723100107884,
+              "OP": 8.205378984227918,
+              "XY": 11.984723100107884,
+              "XZ": 16.948957949458695,
+              "XP": 8.205378984227918,
+              "YZ": 14.67822815190544,
+              "YP": 6.355859231047011,
+              "ZP": 10.733410775248892
+            },
+            "cell": {
+              "positive": true,
+              "eigenvalues": [
+                57.67461252232775,
+                143.6335877862595,
+                159.27195236316842
+              ],
+              "volume": 191.44267261384195,
+              "transverse_altitudes": [
+                7.997370552290055,
+                11.98435804053942
+              ],
+              "heldout_ZP_predicted": 10.747279622364283,
+              "heldout_ZP_read": 10.733410775248892
+            },
+            "fixture_volume": 191.9999999999999,
+            "relative_error": 0.00290274680290592
+          }
+        ],
+        "blocks": {
+          "Y_off": {
+            "reachable": [
+              "OX",
+              "OZ",
+              "XZ"
+            ],
+            "volume": null,
+            "armed": {
+              "O": 0,
+              "X": 145,
+              "Y": null,
+              "Z": 145,
+              "P": null
+            }
+          },
+          "Z_off": {
+            "reachable": [
+              "OX",
+              "OY",
+              "XY"
+            ],
+            "volume": null,
+            "armed": {
+              "O": 0,
+              "X": 145,
+              "Y": 145,
+              "Z": null,
+              "P": null
+            }
+          },
+          "both_off": {
+            "reachable": [
+              "OX"
+            ],
+            "volume": null,
+            "armed": {
+              "O": 0,
+              "X": 289,
+              "Y": null,
+              "Z": null,
+              "P": null
+            }
+          }
+        },
+        "native_meeting_gaps": {
+          "OX": 1,
+          "OY": 1,
+          "OZ": 1,
+          "XY": 1,
+          "XZ": 1,
+          "YZ": 0
+        },
+        "native_gram": {
+          "positive": false,
+          "eigenvalues": [
+            -2.372134266465332e-17,
+            0.633974596215561,
+            2.3660254037844384
+          ]
+        },
+        "coincident_extended_YZ": 0.0,
+        "coincident_cell": {
+          "positive": false,
+          "eigenvalues": [
+            -2.5113818776954265e-14,
+            143.63358778625954,
+            287.26717557251885
+          ]
+        },
+        "half_scale_volume": 35.86268286444496,
+        "half_scale_echo": 123,
+        "half_scale_ratio": 0.12499999999999997,
+        "event_log": [
+          [
+            "1",
+            0,
+            483
+          ],
+          [
+            "10",
+            1,
+            483
+          ],
+          [
+            "100",
+            2,
+            351
+          ],
+          [
+            "1000",
+            3,
+            483
+          ],
+          [
+            "10000",
+            0,
+            483
+          ],
+          [
+            "100000",
+            1,
+            483
+          ],
+          [
+            "1000000",
+            2,
+            351
+          ],
+          [
+            "10000000",
+            3,
+            483
+          ],
+          [
+            "100000000",
+            0,
+            483
+          ],
+          [
+            "1000000000",
+            1,
+            483
+          ],
+          [
+            "10000000000",
+            2,
+            351
+          ],
+          [
+            "100000000000",
+            3,
+            483
+          ],
+          [
+            "1000000000000",
+            0,
+            483
+          ],
+          [
+            "10000000000000",
+            1,
+            483
+          ],
+          [
+            "100000000000000",
+            2,
+            351
+          ],
+          [
+            "1000000000000000",
+            3,
+            483
+          ],
+          [
+            "10000000000000000",
+            0,
+            483
+          ]
+        ],
+        "detent_counts": {
+          "0": 5,
+          "1": 4,
+          "2": 4,
+          "3": 4
+        },
+        "renamed_same_addresses": true,
+        "fixed_volume_range": [
+          286.90146291555976,
+          286.90146291555976
+        ],
+        "missing_echo_rejected": true,
+        "exchange_mass_error": 6.661338147750939e-16,
+        "direct_3d_scatter_error": 0.0,
+        "latest_echo_time": 0.23583984375,
+        "instrument_tick": 0.00048828125,
+        "native_wait_to_Q": 1.8419219616678841
+      },
+      "coarse_max_errors": {
+        "volume_fraction": 0.009982756291162187,
+        "heldout_length": 0.07002225755465474
+      },
+      "max_errors": {
+        "volume_fraction": 0.009982756291162187,
+        "heldout_length": 0.07002225755465474
+      },
+      "native": {
+        "cuts": 17,
+        "reunions_between": 16,
+        "checked_single_bit_Q": 68,
+        "simultaneous_ports": 4,
+        "distinct_native_sites": 3
+      },
+      "assertions": {
+        "all_same_named_cuts": true,
+        "native_zero_and_five_meetings": true,
+        "colocated_tips_zero": true,
+        "conserved_exchange": true,
+        "echoes_precede_Q": true,
+        "four_positive_cells": true,
+        "blind_volume_accuracy": true,
+        "fifth_tip_without_refit": true,
+        "independent_y_knockout": true,
+        "independent_z_knockout": true,
+        "axial_only": true,
+        "unreachable_cell": true,
+        "loss_rejected": true,
+        "half_scale_check": true,
+        "static_and_switched_share_events": true,
+        "refinement": true
+      },
+      "dependencies": {
+        "numpy": "2.3.5"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "1558edc16f2a87ded84d5bd6aa7b6c785a061192a2a3a1c36f7f41dee9e1be60"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "На каждом исходном событии установлены ноль и пять единичных кольцевых расстояний. В дополнительной среде расхождение объёмов с четырьмя сборками меньше 4%, независимая дальность отличается меньше чем на 0,3 единицы. Выключения каналов, совмещение концов и потеря ответа различаются. Полные отсчёты штатного опыта заканчиваются до Q при масштабе времени прибора.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Нативные носители дают три различных места и ранг два в данном приготовлении. Две дополнительные связи, движение наконечников, линейная среда и её время заданы. Их возникновение из R130 и покрытие S³ не установлены."
+    ],
+    "next_test": "Для одного реального материального конца предъявить два различных локальных маршрута с независимым выключением и прежним событием запуска. Подать отсчёты фактического переноса тому же декодеру."
+  }
+}
