@@ -4731,3 +4731,278 @@ Allowed input provenance classes: `ADD_DERIVED`, `MODEL_ASSUMPTION`, `EXTERNAL_C
 
 Parents: R040/R041/R042, R105, R115, ADD carrier and K-revision. The package is a design/executable implementation for a conditional R040 spectral branch. It does not change the status of R040, R041, R042, R105, R115, L05, B09, R125 or NOW. No main scientific run is authorised or performed by this commit.
 
+
+
+---
+
+# T09 recursive README capture — batch 8/8
+
+
+
+## Blob d8cc37723af2a6fdba4fb4b8bca04c3e41dd5fc4
+
+Paths:
+- `results/VM_WORKSPACE_SNAPSHOTS/20261109T183515Z_01c68d56/files/results/x26_v3_cal_54f8e7d_20261109/source/README_V3.md`
+- `results/VM_WORKSPACE_SNAPSHOTS/20261109T183515Z_01c68d56/files/results/x26_v3_cal_847504d_20261109/source/README_V3.md`
+- `results/VM_WORKSPACE_SNAPSHOTS/20261109T183515Z_01c68d56/files/results/x26_v3_main_54f8e7d_20261109/source/README_V3.md`
+
+### Verbatim content
+
+# X26 v0.3 physical run
+
+Authoritative scope: RUN_CONTRACT.md + PHYSICAL_MANIFEST.json + x26r040/physical.py.
+Inherited v0.1/v0.2 README/templates/CHECKS are historical, not this run's readiness receipt.
+The old full manifest is deliberately rejected. Use:
+
+    python -m unittest discover -s tests -v
+    python -m x26r040.physical_cli --manifest PHYSICAL_MANIFEST.json --outdir NEW_DIR --mode preflight
+
+Main requires the pinned bundle, a target-VM calibration, and its matching runtime gate.
+The conditional model and the run are authorized by the user's 9 November instruction.
+No ADD derivation, spontaneous symmetry breaking, autonomous resource reproduction,
+or correspondence to the authors' exact named-graph model is asserted.
+
+
+
+## Blob ca65f67d8d9a50c714de40991e91b0cc494aa7bd
+
+Paths:
+- `results/VM_WORKSPACE_SNAPSHOTS/20261109T183515Z_01c68d56/files/results/x26r040_cal_02a8192_20261109/X26_R040_ANALYTIC_BATH/README.md`
+- `results/VM_WORKSPACE_SNAPSHOTS/20261109T183515Z_01c68d56/files/results/x26r040_cal_e71d871_20261109/X26_R040_ANALYTIC_BATH/README.md`
+
+### Verbatim content
+
+# X26_R040_ANALYTIC_BATH — VM-ready conditional spectral package
+
+**Code package status:** executable conditional R040 model and local tests.
+**Scientific status:** not ADD-derived; no BIC has been found in the user's physical system.
+**VM status:** prepared for later transfer; no target-VM calibration or submit has been performed.
+
+## What this package implements
+
+1. The inherited three-mode R040 trimer in basis `(V,1,2)`.
+2. An explicitly imported homogeneous 1D tight-binding bath coupled only to mode `2`.
+3. Its analytic local Green function, causal physical branch, and adjacent second-sheet continuation.
+4. Exact Feshbach/Schur reduction retaining the eliminated mode and bath through an energy-dependent `2x2` operator.
+5. The continuous reduced spectral density **and** the discrete point-mass residues outside the bath band.
+6. Direct BIC conditions separated from nonlinear second-sheet resonance poles.
+7. Finite periodic-ring diagnostics with no invented irreversible finite-N width, plus the exact static no-loading projector check on the full finite trimer+ring Hamiltonian.
+8. A separate driven-loading interface that requires an explicit control Hamiltonian and reports external work, while leaving actuator/reset/reservoir costs unevaluated without their models.
+9. A standalone Fano line-shape control that never classifies its zero as a BIC.
+
+It deliberately does not derive `H_d`, `V`, `W`, bath hopping, or the loading controller from `K1,K2` or from the ADD graph.
+
+## Install and local tests
+
+```bash
+python -m pip install -r requirements.txt
+PYTHONPATH=. python -m unittest discover -s tests -v
+```
+
+## Preflight
+
+The frozen template contains null physical parameters and is expected to fail:
+
+```bash
+PYTHONPATH=. python -m x26r040.cli \
+  --manifest configs/R040_SPECTRAL_INPUT.template.json \
+  --outdir output/preflight --preflight-only
+```
+
+Exit code `2` is the correct blocking outcome. It must not be bypassed by setting source labels to `VALIDATED`; every parameter must have an explicit source class and evidence/assumption text, and model assumptions must be explicitly accepted.
+
+## VM execution interface
+
+After the model inputs, source classes, numerical grids, pole seeds, target-VM calibration and runtime forecast have been fixed and accepted, transfer this package at one fixed Git commit SHA to the VM using the repository's existing `infra/LAUNCH_RUNBOOK.md` route. Do not use this package to create a parallel VM submit mechanism.
+
+The executable entry point after installation is:
+
+```bash
+./run_vm.sh /path/to/frozen_manifest.json /path/to/new_output_dir
+```
+
+`run_vm.sh` only runs the package in the environment where it is invoked. It does **not** submit to the VM queue. VM submission must use the existing project launcher and its source-digest/runtime gates.
+
+## Input template and epistemic provenance
+
+- `configs/R040_SPECTRAL_INPUT.template.json` is intentionally incomplete.
+- `IMPORTED_ZERO_ROW.json` lists inherited ADD evidence, R040 conditional assumptions, the imported bath law, the missing ADD-to-local-Hamiltonian rule, and missing loading/resource inputs.
+- `WORKLOAD_VOLUME.template.json` and `RUNTIME_GATE.template.json` are intentionally `NOT_EVALUABLE` until the manifest and target-VM calibration are frozen. A filled manifest emits exact declared operation counts, not a time forecast.
+
+Allowed input provenance classes: `ADD_DERIVED`, `MODEL_ASSUMPTION`, `EXTERNAL_CALIBRATION`, `NOT_AVAILABLE`. Evidence hashes prove file identity, not the truth of its physical claims.
+
+## Important interpretation constraints
+
+- `BIC_IN_CONDITIONAL_R040_TIGHT_BINDING_MODEL` means exactly that, not ADD-derived physics.
+- A finite N ring is a closed Hermitian bath. It has a discrete spectrum and recurrences; the code never calls its finite-size eigenstate a continuum BIC.
+- `J_eff(E)` is only the absolutely-continuous part of the reduced spectral measure. Q-block bound states appear as explicit point masses.
+- The second-sheet pole equation and direct embedded-eigenvalue test are separate outputs.
+- `x26r040.fano` is only a phenomenological line-shape control. A full multi-port Fano scattering observable requires a separately specified scattering background and ports.
+- A driven loading calculation is a different protocol. `external_work_model_units` is not a complete actuator cost or thermodynamic resource ledger.
+
+## Research lineage (not promoted)
+
+Parents: R040/R041/R042, R105, R115, ADD carrier and K-revision. The package is a design/executable implementation for a conditional R040 spectral branch. It does not change the status of R040, R041, R042, R105, R115, L05, B09, R125 or NOW. No main scientific run is authorised or performed by this commit.
+
+
+
+## Blob 431728c65ae5ee8318e31edbe0d96fcb8b4cbf36
+
+Paths:
+- `results/X26_V3_MAIN_54f8e7d6_20261109_RAW/README.md`
+
+### Verbatim content
+
+# X26 v0.3 — полный сырой результат основного прогона
+
+Каталог содержит байт-в-байт экспорт output с ВМ. Ничего не пересчитывалось,
+NPZ не распаковывались и не пересжимались.
+
+## Состав
+
+- 249 подробных JSON строк опыта;
+- 156 NPZ: cycle-матрицы и ramp-векторы;
+- 12 файлов output-корня: подготовка, среда, checkpoint, runtime gate,
+  preflight, process/launcher receipts, output manifest, результаты,
+  индекс строк, тайминги и workload;
+- PUBLICATION_MANIFEST.json с SHA-256, размерами и Git blob SHA каждого файла.
+
+## Содержимое NPZ
+
+Cycle: rho_load, rho_after, rho_final, H_before, H_after, T, P_before, P_after.
+Ramp: times, ket. Это сохранённая сетка вывода, не все внутренние шаги решателя.
+
+В cycle NPZ нет полной временной серии матриц плотности во время загрузки.
+JSON содержит сохранённые ряды населения, энергии и норм. Отсутствующие
+промежуточные фазы по одним населённостям восстановить нельзя.
+
+## Назначение
+
+- D01: отличить сохранение защищённого состояния от простого заселения сектора;
+- D02: разобрать спад тёмного населения и отдельно проверить ресурсный учёт;
+- D03: сопоставить движущийся проектор, leakage и bath population.
+
+Население сектора само по себе не доказывает сохранение исходной матрицы.
+Условия модели и границы описаны в соседнем X26 RESULT.md.
+
+Квитанция закреплена на commit cb8780fc8857fa036e456b63718030dbb37a4130.
+Исходный прогон: 54f8e7d6974b2059b150214021dc74a5ce6e2583.
+
+
+
+## Blob 4c0dd35e9ae88e5bd25c7b389dad012658462fc9
+
+Paths:
+- `third_party/piecewise_flat_qg/README.md`
+
+### Verbatim content
+
+# Авторские исходники piecewise-flat quantum gravity
+
+Авторы: Mihailo Djordjevic, Igor Prlina, Marko Vojinovic, Institute of Physics
+Belgrade. Источник: [Zenodo 23547326](https://doi.org/10.5281/zenodo.23547326),
+версия 1.0.0; [статья](https://arxiv.org/abs/2610.31776).
+
+`upstream_cpp.tar.xz` содержит 95 файлов исходного каталога `algorithms/cpp`,
+включая численную библиотеку, её тесты, триангулятор, три генератора, CMake и
+лицензии. Служебные данные системы контроля версий не входят в снимок.
+Содержимое исходных файлов не изменено. `UPSTREAM.json` фиксирует SHA-256 каждого
+файла, исходного ZIP и нашего архива. MD5 исходного ZIP сверён с метаданными Zenodo.
+
+Лицензия записи Zenodo — GPL-3.0-or-later. Текст GPL сохранён в `LICENSE`;
+лицензионные файлы компонентов, включая RapidXML, сохранены внутри снимка.
+Наши адаптеры также помечены GPL-3.0-or-later. Архив не содержит собранных бинарников.
+
+Сборка и применение: [tools/piecewise_flat_qg](../../tools/piecewise_flat_qg/README.md).
+
+
+
+## Blob 93d40c809ce81a8738fbd3f9f6625afc7002fea0
+
+Paths:
+- `tools/piecewise_flat_qg/README.md`
+
+### Verbatim content
+
+# Авторское C++-ядро с интерфейсом Python
+
+Здесь используется оригинальная библиотека `symmetric_matrix_signature` из
+[кода сербской группы](../../third_party/piecewise_flat_qg/README.md).
+Алгоритм не переписан на Python: тонкий C ABI принимает пакет симметричных матриц,
+а Python получает инерцию `(число положительных, отрицательных, нулевых)` и
+диагностику. Это самостоятельный инструмент; NOW v0.3 его пока не вызывает.
+
+## Сборка и проверка
+
+Из корня репозитория, в Linux с компилятором C++11, Python 3.12+ и NumPy:
+
+```bash
+python tools/piecewise_flat_qg/build_and_check.py \
+  --build /tmp/vm-lab-piecewise-flat-qg \
+  --report /tmp/vm-lab-piecewise-flat-qg-build.json
+```
+
+Скрипт работает без скачиваний и CMake: проверяет закреплённые хеши, собирает
+библиотеку, восемь авторских тестовых наборов, три исходных генератора и малую
+проверку склейки. Затем проверяет Python-интерфейс и измеряет три способа
+классификации на 4096 матрицах 4×4. Общий предел исполнения — 300 секунд;
+команды, времена и вывод сохраняются в отчёте. Большие авторские генераторы
+только собираются. Их запуск не входит в эту команду. Исходные CMake-файлы
+сохранены для дальнейшего освоения стандартной авторской сборки.
+
+Сборка использует `-O2 -fno-fast-math`: свободное преобразование вычислений
+компилятором здесь нежелательно. Выводы о скорости относятся к измеренной
+машине и задаче, а не к языку вообще.
+
+## Использование
+
+```python
+import sys
+import numpy as np
+
+sys.path.insert(0, "tools/piecewise_flat_qg")
+from signature_kernel import SignatureKernel
+
+kernel = SignatureKernel("/tmp/vm-lab-piecewise-flat-qg/libvm_signature.so")
+result = kernel.classify(np.diag([1., 1., 1., -1.]))
+print(result["counts"])  # [[3, 1, 0]]
+```
+
+Можно передать массив формы `(batch, n, n)` одним вызовом. Допустимы
+`1 <= n <= 256` и `1 <= batch <= 1000000`, с учётом доступной памяти.
+По умолчанию любой ненадёжный результат вызывает `ValueError`. Для исследования
+причины нужно явно вызвать `classify(matrices, strict=False)` и читать
+`status`, `reliable`, `symmetry_adjusted`, `numerically_ambiguous`,
+`zero_tolerance`; строку с ошибкой нельзя использовать как классификацию.
+
+Обёртка не исправляет симметрию входа молча. Авторское ядро может усреднить
+незначительную асимметрию, но помечает такой результат ненадёжным, и строгий
+интерфейс его отвергает. Если симметризация обоснована построением матрицы,
+её следует сделать явно до вызова и сохранить размер поправки.
+
+## Что перенесено
+
+- Оригинальная LDLᵀ-факторизация с выбором блоков 1×1/2×2, масштабированием
+  и проверкой чувствительности результата к порогу.
+- Пакетный вызов C++ из Python: Python управляет опытом, C++ выполняет ядро.
+- Авторские проверки и дополнительная проверка нашего интерфейса.
+- Триангулятор: `mesh_probe.cpp` строит два 4-симплекса с общей гранью и минимальную
+  4-сферу, проверяет инцидентности и общие объекты рёбер.
+
+`1e-30` из генераторов — порог знака детерминанта Кэли–Менгера. Это **не**
+порог классификатора LDLᵀ: у него собственные масштабные и машинные допуски.
+Ни один из этих методов не гарантирует точную классификацию произвольно близко
+к вырождению. Честный флаг неопределённости — полезная часть результата.
+
+Проверенные результаты и ограничения: [RESULT.md](../../analysis/SERBIAN_CPP_ADOPTION_20261108/RESULT.md).
+
+## Связь с NOW и исследованием времени
+
+`audit_now_geometry.py` читает сохранённый snapshot NOW без исполнения новых
+траекторий. Он восстанавливает заданную 1+1-геометрию из интервалов, проверяет
+причинность зарегистрированных передач и показывает, что отражение времени
+не меняет сигнатуру. Использует ненормированную Gram-форму, поэтому поддерживает
+нулевые интервалы световых каналов без деления на ноль.
+
+[Результат, команда и предложения для общего опыта](../../analysis/SERBIAN_TIME_BRIDGE_20261108/RESULT.md).
+
