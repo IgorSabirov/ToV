@@ -21,8 +21,8 @@ This is an initial source-capture pass, not a completed exhaustive recursive REA
 
 - The manifest preserves all 54 source-register entries, including repeated projects appearing in multiple blocks.
 - Captured README texts are reproduced as returned by upstream raw GitHub files; collection metadata is outside the source text.
-- Root README discovery was performed for GitHub repositories. Nested README files were not exhaustively enumerated in every repository.
-- Where a repository root contains multiple README-prefixed files (for example MILC and Grid), the manifest records variants; the collection files do not yet contain every variant. These entries are explicitly marked partial.
+- Root README discovery was performed for GitHub repositories. Nested README files were not exhaustively enumerated in every repository, including the S-block repositories.
+- Where a repository root contains multiple README-prefixed files, all five MILC root variants (README.md, README, README_CMAKE.md, README_RELEASE_NOTES, README_UNPACK) are now captured in full in 01_SPATIAL_S.md. Grid variants remain partial in block A; the manifest records this.
 - README_NOT_IN_ROOT_LISTING means no README-prefixed file appeared in the root directory listing; it does not mean no README exists anywhere in the repository.
 - REPOSITORY_404 means the supplied URL could not be resolved by GitHub at collection time; it does not establish that the project is nonexistent or that no alternate repository exists.
 - Zenodo archive QG05 remains ARCHIVE_README_PENDING; the archive documentation has not been independently extracted here.
