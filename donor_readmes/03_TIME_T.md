@@ -3830,3 +3830,109 @@ Paths:
 
 Основной самодостаточный файл: [RESULT.md](RESULT.md).
 
+
+
+---
+
+# T09 recursive README capture — batch 5/8
+
+
+
+## Blob fc1675170960c646c44d331a09578359066af6dd
+
+Paths:
+- `results/E001X_SQRT_CAL_v001_r001/files/README.md`
+- `results/E001X_SQRT_GH_v001_r001/files/README.md`
+
+### Verbatim content
+
+# SQRT
+
+Главный самодостаточный результат: [RESULT.md](RESULT.md).
+
+Сначала время, затем полнота и численные проверки. Подробности: metrics.json, checks.json, series/, data_manifest.json.
+
+
+
+## Blob 9aa719630c0839646f026c2bd0cece5febb53dd8
+
+Paths:
+- `results/E002_GH_v001_r001/files/README.md`
+
+### Verbatim content
+
+# E002
+
+[Главный результат](RESULT.md).
+
+
+
+## Blob cd265f531a3a527548f33d15175c3f53b6a768dc
+
+Paths:
+- `results/E002b_FEAS_GH_v001_r001/files/README.md`
+
+### Verbatim content
+
+Главный самодостаточный отчёт: [RESULT.md](RESULT.md).
+
+
+
+## Blob fd2da08f3a1eb4897d75be8ab27244467ac896eb
+
+Paths:
+- `results/E002c_CAL_v002_r001/files/README.md`
+- `results/E002c_CAL_v003_r001/files/README.md`
+- `results/E002c_PROD_v001_r001/files/README.md`
+- `results/E002c_REPAIR_v001_r001/files/README.md`
+
+### Verbatim content
+
+E002c: see RESULT.md for time-first review, schema.json for arrays and data_manifest.json for hashes.
+
+
+
+## Blob 09cfe11d8c142f29a6fb4ac88ab66266f93198e7
+
+Paths:
+- `results/E002c_IC_RETRY_CAL_v001_r001/files/README.md`
+- `results/E002c_IC_RETRY_CAL_v002_r001/files/README.md`
+- `results/E002c_IC_RETRY_v001_r001/files/README.md`
+
+### Verbatim content
+
+IC-1 repeat search/calibration. Read RESULT.md, checks.json, metrics.json; full states remain on VM.
+
+
+
+## Blob 1a009be136659822c42d2766031f1a4ab4cf6540
+
+Paths:
+- `results/E002c_WINDOW_EXPORT_v001_r001/files/README.md`
+
+### Verbatim content
+
+Read RESULT.md. Existing archive window export; no new dynamics. Raw six-point blocks in windows/.
+
+
+
+## Blob 8f032f987807568d68e01040d33f478675341be6
+
+Paths:
+- `results/E002d_CAL_v001_r001/files/README.md`
+
+### Verbatim content
+
+E002d: RESULT.md, metrics.json, checks.json, schema.json; exact window blocks in windows/.
+
+
+
+## Blob e8569170316a16df676d1b3c839810e5fe4964f7
+
+Paths:
+- `results/E002d_CAL_v003_r001/files/README.md`
+
+### Verbatim content
+
+E002d v003: RESULT.md, metrics.json, checks.json, schema.json; one compressed NPZ per case.
+
