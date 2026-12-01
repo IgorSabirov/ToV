@@ -39,7 +39,7 @@ This is an initial source-capture pass, not a completed exhaustive recursive REA
 ## Required next steps before textual analysis
 
 1. Recursively enumerate every README-prefixed file in each repository tree at the recorded commit.
-2. Add all additional README files verbatim, including README variants and nested documentation READMEs, or explicitly record each missing file.
+2. Continue recursive tree-based enumeration for all nine resolvable S repositories. One nested MILC README was found by code search and captured; search results alone are not a complete tree inventory.
 3. Resolve 404 repository entries or preserve them as unresolved with evidence.
 4. Retrieve and inspect the QG05 Zenodo archive README/documentation.
 5. Calculate byte-level SHA-256 for each captured source text and update the manifest.
