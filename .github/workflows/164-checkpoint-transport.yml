@@ -1,7 +1,7 @@
 name: SU3 164 checkpoint transport
 on:
-  pull_request:
-    types: [synchronize, opened, reopened]
+  push:
+    branches: [research/plan-su3-d4-marker-20261130]
     paths:
       - '.github/workflows/164-checkpoint-transport.yml'
 permissions:
@@ -9,7 +9,7 @@ permissions:
   actions: read
 jobs:
   send:
-    if: github.event.number == 24 && github.event.pull_request.head.repo.full_name == github.repository && github.event.repository.private == false
+    if: github.repository == 'IgorSabirov/ToV' && github.event.repository.private == false
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     outputs:
@@ -75,4 +75,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           CACHE_KEY: su3-164-probe-${{ github.run_id }}-${{ github.run_attempt }}
-        run: gh api --method DELETE "repos/$GITHUB_REPOSITORY/actions/caches" -f key="$CACHE_KEY" -f ref="$GITHUB_REF"
+        run: |
+          set -euo pipefail
+          gh api --method DELETE "repos/$GITHUB_REPOSITORY/actions/caches?key=$CACHE_KEY&ref=$GITHUB_REF"
+          old="su3-164-probe-46569112768-1"
+          ids=$(gh api "repos/$GITHUB_REPOSITORY/actions/caches?key=$old&ref=refs/pull/24/merge" --jq ".actions_caches[] | select(.key==\"$old\") | .id")
+          for id in $ids; do gh api --method DELETE "repos/$GITHUB_REPOSITORY/actions/caches/$id"; done
