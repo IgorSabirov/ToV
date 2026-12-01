@@ -66,3 +66,7 @@ $$
 | [Q09, центр и петли, строки 44–53](https://github.com/IgorSabirov/ToV/blob/d6e64dcdb2cfe3d9e9c16a106df13a3d9b49d1bc/questions/Q-09.md#L44-L53) | 151a4ba15319196c5b86982ee72feb1b26609174b6e6e7292f6a22a15741ed1e |
 | [Q10, осевая длина, строки 5–34](https://github.com/IgorSabirov/ToV/blob/8fc054fde03cf10b71fc1222fd1b51d65bb5a3e3/experiments/EXP-q10-sol-axial/RESULT.md#L5-L34) | fd98bff75a5819ca4df940deea9f3b7ad9e1d9e763721534c17cc6ca3c10132e |
 | [Q04, оболочки и часы, строки 23–49](https://github.com/IgorSabirov/ToV/blob/9c138d03ac0d4e7711346ca1b30d045ec11561ff/experiments/EXP-q04-closed-shell/PROOF.md#L23-L49) | 0f455ad3e65c4db1a883b283c0404543e399660129df35e681d6ae39f5eec8b4 |
+
+## Цветовой поток при равной осевой длине
+
+В продолжении опыта оптически совмещены три осевые длины, прочитаны поперечная площадь и времена прибытия света. Для тестового ротора с фиксированным потоком проверена величина ωS/L. При общем времени 0,15 отношение частот B/A составило 0,9823718, при общей длине 1,10 — 0,9939349. Измерена площадь сопутствующей площадки. Сопоставление её с площадью штатной цветовой трубки и механическая работа остаются открытыми. [Отчёт](../experiments/EXP-q01-q09-links/confinement/ToV-confinement-hypotheses.md) · [Код](../experiments/EXP-q01-q09-links/confinement/check_hypotheses.py) · [Полные отсчёты](../experiments/EXP-q01-q09-links/confinement/results.json)
