@@ -1,12 +1,19 @@
-"""Recompute four finite cross-question tests. Run with Python 3.11+, numpy, scipy, sympy."""
+"""Recompute the finite cross-question tests and the audit controls.
+
+Run with Python 3.11+, numpy, scipy, sympy.
+"""
 import argparse
 import hashlib
 import json
+import os
 import re
 import runpy
 from collections import Counter
 from itertools import combinations
 from pathlib import Path
+
+os.environ.setdefault('OPENBLAS_NUM_THREADS', '1')
+os.environ.setdefault('OMP_NUM_THREADS', '1')
 
 import numpy as np
 import sympy as sp
@@ -291,11 +298,17 @@ def verify_sources():
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--profile', choices=('fast', 'deep'), default='fast',
-                        help='Both profiles cover the full finite experiment.')
+                        help='Both profiles run the same finite checks, including audit_controls.')
     parser.parse_args()
     verified = verify_sources()
+    tri = triangulene()
+    gau = gauge_ring()
+    q04_journal = json.loads((DATA / 'results/RUN-20261130-b16829ba97a5/stdout.txt').read_text())
+    sol = sol_transfer()
+    from audit_controls import controls
+    audit = controls(tri['relative_to_half_per_site'], gau, q04_journal)
     result = dict(corpus=corpus(), rings=compare_rings(), ring_class=ring_class(),
-                  triangulene=triangulene(), gauge=gauge_ring(), sol=sol_transfer())
+                  triangulene=tri, gauge=gau, sol=sol, audit_controls=audit['record'])
     archival = result['corpus']
     pairs = archival['shared_archival_R_in_first_paragraph']
     rings = result['rings']
@@ -323,6 +336,7 @@ if __name__ == '__main__':
         gauge_and_spectrum=max(result['gauge']['max_errors'].values()) < 1e-10
             and bool(abs(result['gauge']['mean_W']-result['gauge']['archived_W']) < 1e-12),
         sol_transfer=bool(abs(result['sol']['extrapolated_minus_q07']) < 1e-8),
+        **audit['assertions'],
     )
     print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))
     raise SystemExit(0 if all(result['assertions'].values()) else 1)
