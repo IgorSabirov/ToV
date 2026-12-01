@@ -1,0 +1,723 @@
+{
+  "run_id": "RUN-20261201-820037ddaa5d",
+  "experiment_id": "EXP-q04-named-cut-tail",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "14749c2e3ba5604e11d9ac5229c033568cdd8445",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q04-named-cut-tail/protocol.json",
+        "sha256": "a4b322f2f344cedde785ae56a4b2e391b5ffcb7ce6a723809d97c890ba617879"
+      },
+      {
+        "path": "experiments/EXP-q04-named-cut-tail/check.py",
+        "sha256": "3e91f08445649bcd80d03f9530fe1fcb46264df414c35d72acfc2413673e3385"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-q04-tidal-clock/geometry.py",
+        "sha256": "9fe52dcdfbf1275d543e6ce539c547ecf928390ebb72925547fa5870001a3c35"
+      },
+      {
+        "path": "experiments/EXP-q04-tidal-clock/receiver.py",
+        "sha256": "8aef3fec3441de53b4e03babd59712cd9b49ff67ca477d5cbcf3aa5e6841c298"
+      },
+      {
+        "path": "experiments/EXP-bh1-two-energy-clock/receiver.py",
+        "sha256": "570511e4f70d7a7772f51881aabac9dfb8a6f453ecac5e2e4b83452a2a4a784c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "a4b322f2f344cedde785ae56a4b2e391b5ffcb7ce6a723809d97c890ba617879",
+    "config_path": "experiments/EXP-q04-named-cut-tail/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-bh1-two-energy-clock/setup.json",
+        "sha256": "2b6bed90a2e51870cdbda481133d9e8cd60feff123f354598ffa1e008e055a11"
+      },
+      {
+        "path": "results/RUN-20261201-175cb2189dac/stdout.txt",
+        "sha256": "1ad6b7fe89c2531a08f9e6c1b3f37e675838cdfcfb68aaacbfd25ca6f42c38ea"
+      },
+      {
+        "path": "results/RUN-20261201-6b654636f2d7/stdout.txt",
+        "sha256": "2a5fc08c7d50111a4f3b5a8aa3f6532736459525f662e444aed427a1a9aa7b5d"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q04-named-cut-tail/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-12-01T02:04:54.467959+00:00",
+    "finished_at_utc": "2026-12-01T02:04:57.552177+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "reunion_detector": true,
+        "native_recurrence_and_two_ports": true,
+        "atom_rename_and_rotation": true,
+        "spring_time": true,
+        "all_clock_gaps_positive": true,
+        "curvature_bounds": true,
+        "held_99_primary_and_next": true,
+        "finite_held_return": true,
+        "all_BH1_stamps_match": true,
+        "capped_law_beyond_registered_range": true,
+        "deep_tail_discrimination": true,
+        "smooth_join": true
+      },
+      "active": {
+        "depth": 12,
+        "unique_right_cuts": 13,
+        "registered_reunions": 12,
+        "errors": 0,
+        "samples": [
+          {
+            "t": 0,
+            "b2_prefix": "0",
+            "a2_prefix": "1",
+            "material_tick": 0,
+            "electronic_mark": 0,
+            "E_before_Q": "-6/11",
+            "E_before_I": "-12/7"
+          },
+          {
+            "t": 1,
+            "b2_prefix": "01",
+            "a2_prefix": "10",
+            "material_tick": 1,
+            "electronic_mark": 196537,
+            "E_before_Q": "-6/11",
+            "E_before_I": "-12/7"
+          },
+          {
+            "t": 2,
+            "b2_prefix": "011",
+            "a2_prefix": "100",
+            "material_tick": 2,
+            "electronic_mark": 393075,
+            "E_before_Q": "-6/11",
+            "E_before_I": "-12/7"
+          },
+          {
+            "t": 12,
+            "b2_prefix": "0111111111111",
+            "a2_prefix": "1000000000000",
+            "material_tick": 12,
+            "electronic_mark": 2358453,
+            "E_before_Q": "-6/11",
+            "E_before_I": "-12/7"
+          }
+        ],
+        "first_mark": 0,
+        "last_mark": 2358453,
+        "tick_gap_range": [
+          196537,
+          196538
+        ],
+        "clock_period": 5.997858402700926,
+        "mean_numerical_period": 5.997858383496949,
+        "max_continuous_mark_error": 0.9448382235132158
+      },
+      "held": {
+        "A": [
+          {
+            "half_step": 0,
+            "name": [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  3
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  4
+                ]
+              ]
+            ],
+            "d": 4,
+            "tick": 0
+          },
+          {
+            "half_step": 1,
+            "name": [
+              "atom",
+              4
+            ],
+            "d": 3,
+            "tick": 51471
+          },
+          {
+            "half_step": 2,
+            "name": [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  4
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  5
+                ]
+              ]
+            ],
+            "d": 2,
+            "tick": 106538
+          },
+          {
+            "half_step": 3,
+            "name": [
+              "atom",
+              5
+            ],
+            "d": 1,
+            "tick": 166895
+          },
+          {
+            "half_step": 4,
+            "name": [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  5
+                ]
+              ],
+              [
+                "l",
+                [
+                  "l",
+                  [
+                    "atom",
+                    0
+                  ]
+                ]
+              ]
+            ],
+            "d": 0,
+            "tick": 218366
+          },
+          {
+            "half_step": 5,
+            "name": [
+              "l",
+              [
+                "atom",
+                0
+              ]
+            ],
+            "d": 11,
+            "tick": 261431
+          },
+          {
+            "half_step": 6,
+            "name": [
+              "v",
+              [
+                "r",
+                [
+                  "l",
+                  [
+                    "atom",
+                    0
+                  ]
+                ]
+              ],
+              [
+                "r",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            "d": 10,
+            "tick": 303740
+          },
+          {
+            "half_step": 7,
+            "name": [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  0
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  1
+                ]
+              ]
+            ],
+            "d": 9,
+            "tick": 346805
+          },
+          {
+            "half_step": 8,
+            "name": [
+              "atom",
+              1
+            ],
+            "d": 8,
+            "tick": 398277
+          },
+          {
+            "half_step": 9,
+            "name": [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  1
+                ]
+              ],
+              [
+                "atom",
+                2
+              ]
+            ],
+            "d": 7,
+            "tick": 458633
+          },
+          {
+            "half_step": 10,
+            "name": [
+              "v",
+              [
+                "atom",
+                2
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ],
+            "d": 6,
+            "tick": 513700
+          },
+          {
+            "half_step": 11,
+            "name": [
+              "atom",
+              3
+            ],
+            "d": 5,
+            "tick": 565172
+          },
+          {
+            "half_step": 12,
+            "name": [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  3
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  4
+                ]
+              ]
+            ],
+            "d": 4,
+            "tick": 616644
+          }
+        ],
+        "B": [
+          {
+            "half_step": 0,
+            "name": [
+              "v",
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ]
+            ],
+            "d": 4,
+            "tick": 0
+          },
+          {
+            "half_step": 1,
+            "name": [
+              "v",
+              [
+                "atom",
+                5
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            "d": 3,
+            "tick": 43064
+          },
+          {
+            "half_step": 2,
+            "name": [
+              "atom",
+              0
+            ],
+            "d": 2,
+            "tick": 85374
+          },
+          {
+            "half_step": 3,
+            "name": [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  0
+                ]
+              ],
+              [
+                "l",
+                [
+                  "atom",
+                  1
+                ]
+              ]
+            ],
+            "d": 1,
+            "tick": 128438
+          },
+          {
+            "half_step": 4,
+            "name": [
+              "atom",
+              1
+            ],
+            "d": 0,
+            "tick": 179910
+          },
+          {
+            "half_step": 5,
+            "name": [
+              "v",
+              [
+                "r",
+                [
+                  "atom",
+                  1
+                ]
+              ],
+              [
+                "atom",
+                2
+              ]
+            ],
+            "d": 7,
+            "tick": 240266
+          },
+          {
+            "half_step": 6,
+            "name": [
+              "v",
+              [
+                "atom",
+                2
+              ],
+              [
+                "atom",
+                3
+              ]
+            ],
+            "d": 6,
+            "tick": 299912
+          },
+          {
+            "half_step": 7,
+            "name": [
+              "v",
+              [
+                "atom",
+                3
+              ],
+              [
+                "atom",
+                4
+              ]
+            ],
+            "d": 5,
+            "tick": 360268
+          },
+          {
+            "half_step": 8,
+            "name": [
+              "v",
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ]
+            ],
+            "d": 4,
+            "tick": 411740
+          }
+        ]
+      },
+      "bh1": {
+        "source_run": "RUN-20261201-175cb2189dac",
+        "cutoff": 5.841333965851681e+33,
+        "min_cut": 0.000244140625,
+        "max_sampled_over_cutoff": 0.003906253780125688,
+        "matches": [
+          {
+            "branch": "large",
+            "control": "common",
+            "outer": 0.046875,
+            "stamps": [
+              481230982,
+              7354925872,
+              34844461645
+            ],
+            "same": true
+          },
+          {
+            "branch": "small",
+            "control": "common",
+            "outer": 0.046875,
+            "stamps": [
+              190970778,
+              2911777447,
+              13781698142
+            ],
+            "same": true
+          },
+          {
+            "branch": "large",
+            "control": "common",
+            "outer": 0.01171875,
+            "stamps": [
+              7692533148,
+              117645440466,
+              557451836037
+            ],
+            "same": true
+          },
+          {
+            "branch": "small",
+            "control": "common",
+            "outer": 0.01171875,
+            "stamps": [
+              3041482646,
+              46507909907,
+              220360376012
+            ],
+            "same": true
+          },
+          {
+            "branch": "large",
+            "control": "common",
+            "outer": 0.0029296875,
+            "stamps": [
+              123073382918,
+              1882293731736,
+              8919169894702
+            ],
+            "same": true
+          },
+          {
+            "branch": "small",
+            "control": "common",
+            "outer": 0.0029296875,
+            "stamps": [
+              48649767754,
+              744046392272,
+              3525619651615
+            ],
+            "same": true
+          },
+          {
+            "branch": "large",
+            "control": "common",
+            "outer": 0.0009765625,
+            "stamps": [
+              1107656634783,
+              16940625819152,
+              80272497331391
+            ],
+            "same": true
+          },
+          {
+            "branch": "small",
+            "control": "common",
+            "outer": 0.0009765625,
+            "stamps": [
+              437840470477,
+              6696374787122,
+              31730498817760
+            ],
+            "same": true
+          },
+          {
+            "branch": "small",
+            "control": "by_horizon",
+            "outer": 0.0234375,
+            "stamps": [
+              761069559,
+              11630990254,
+              55097417520
+            ],
+            "same": true
+          },
+          {
+            "branch": "large",
+            "control": "coupling_off",
+            "outer": 0.046875,
+            "stamps": [
+              181747,
+              186630,
+              187851
+            ],
+            "same": true
+          },
+          {
+            "branch": "small",
+            "control": "coupling_off",
+            "outer": 0.046875,
+            "stamps": [
+              184347,
+              196631,
+              199717
+            ],
+            "same": true
+          }
+        ],
+        "tails": [
+          {
+            "branch": "large",
+            "outer": 7.62939453125e-06,
+            "power": {
+              "first": 30923764537.70746,
+              "second": 123695058150.206,
+              "D": 3.9999999999798264
+            },
+            "capped": {
+              "first": 144476.78380604854,
+              "second": 36119.19595126576,
+              "D": 0.24999999999829473
+            }
+          },
+          {
+            "branch": "small",
+            "outer": 7.62939453125e-06,
+            "power": {
+              "first": 12223691221.181297,
+              "second": 48894764883.14699,
+              "D": 3.99999999987089
+            },
+            "capped": {
+              "first": 365500.5646922259,
+              "second": 91375.14116906743,
+              "D": 0.2499999999890861
+            }
+          }
+        ]
+      },
+      "E_bounds": [
+        "-12/7",
+        "12/5"
+      ],
+      "half_wait_bounds": [
+        1.059030667482885,
+        4.15593644103304
+      ]
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "ea3bbb559995283921e3052f92b41e90acabf1eb8ad0dabeea6a6476997c7215"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Прямые I,Q воспроизводят оба адреса, материальные события и аналитический период дополнительного прибора. Репер #99 достигается. Все 33 отметки #100 на каждом профиле совместимы с общей ограниченной чувствительностью, у которой суммы до центра конечны.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Адресный предел фиксируется относительно исходного атома. Связь времени пружины с исполнением I,Q задана. Физическое трёхмерное сечение, его радиус и собственное время падающего BH1-зонда не выведены из адреса."
+    ],
+    "next_test": "На фактическом порте a₂ независимо определить трёхобъём и число зарегистрированных локальных выпусков между двумя соседними уровнями объёма. Сверить обе массовые ветви при одном приготовлении прибора."
+  }
+}
