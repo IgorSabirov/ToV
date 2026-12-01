@@ -1,0 +1,211 @@
+{
+  "run_id": "RUN-20261201-d5ff680f7e1f",
+  "experiment_id": "EXP-q04-probe-routing",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "16bd553b785545fae6c60b319c9cacdd629d5e90",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q04-probe-routing/protocol.json",
+        "sha256": "58a9ce53524ea18003253b25fcdeb353abc6775e54236b8e904002ea78b0c591"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/check.py",
+        "sha256": "238bfb01a10862e8db7355fa3a1e98cc9e84b658e972927a9e3f543edd1a12c6"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-q04-port-memory/six-cell/carriers.py",
+        "sha256": "0d8daa7d8fbcd67dab25e4650cf93188196112ffa0d67034cdf1c5acf7743343"
+      },
+      {
+        "path": "experiments/EXP-q04-port-memory/six-cell/experiment.py",
+        "sha256": "a00fc0d6a88306b21692498ffdeff1e55ae1836cd6498cfb5c8b249f09602019"
+      },
+      {
+        "path": "experiments/EXP-q04-port-memory/six-cell/memory.py",
+        "sha256": "7d82e3d3706a054911d38e413076f93824d55cd2809c1b378057967cf25d09e8"
+      },
+      {
+        "path": "experiments/EXP-q04-port-memory/two-cells/contact.py",
+        "sha256": "54bb74ccb61217dff654c9adece17ff7aa0a37d452906012cef02d81bc47bea1"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/actuator.py",
+        "sha256": "89196156c1655f25e6649643235f468a28e015e6de970d65f1b98ffede8e9c47"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/continuation.py",
+        "sha256": "36487650e55ec08696f7ccae55aa6d7119afa6edf7306651fee8f4f8a92ba3f2"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/emitter.py",
+        "sha256": "3957849803969690fe22c5accc88c774bc7e8bd9c2be945c1fb506ab682bf858"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/fork.py",
+        "sha256": "a3b0e73d1cff5b35ea5858bde576aa59461125d18e9e6c70cf6e35b4438bffc2"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/judge.py",
+        "sha256": "67dd0e56001b377b7d0d37a1399b5fe809324c2665d2405512954e15ae060e2e"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/live.py",
+        "sha256": "077e73af2db09adbd5567cf74bb29e958e85dd60daa130e9a49cc08fd43d38f8"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/marked.py",
+        "sha256": "c9b1dec20870e1eb07837a9978803cccd4b1cc4f47fbc03cac512ba8ceaa68e2"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/measure.py",
+        "sha256": "3aa9db6156159f1b0cc30580d3f8be73b9c86a722aca12b8414d79c22c14949f"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/one_probe.py",
+        "sha256": "48eacbf051d7a1ef1688a2d41070fe648235291f3de2545403effaf0ad2f6047"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/permanent.py",
+        "sha256": "874656f69bf663cd992a601129434ae10e66871716e2bcf72fbc798e03858bdc"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/register.py",
+        "sha256": "8f7144d68b8e18d81760784c588d7a0c0adff3a8c5a42e9a45b5224af1c38bb4"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/routing.py",
+        "sha256": "00ab6917303c812fc985e9a2dd677b987b83e8388f0ba40c82fc99a88d22dbcd"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/two_contacts.py",
+        "sha256": "f45698fd07e90a51353df785b6083ee5aae5298e3e17eb28b3f829d5e8e2aa2c"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "58a9ce53524ea18003253b25fcdeb353abc6775e54236b8e904002ea78b0c591",
+    "config_path": "experiments/EXP-q04-probe-routing/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q04-probe-routing/observations.json",
+        "sha256": "e13ea71cf09a7d98523841ff424c6bc65f6dea4869a94b545bdc769573e970a6"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/observations/actuator.json",
+        "sha256": "2709558ac43e53b7aa15da0038e3aa053f6e1b6aaf7d4dd75c691a7096856539"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/observations/continuation.json",
+        "sha256": "178b5a77365b761097b154b1ca4dbc459a7001b822a8d937cf588d69a6472592"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/observations/emitter.json",
+        "sha256": "aa0ac1683a4cf88f6f03d2f7b5538d36e364b6496092678494ada1381d0eb941"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/observations/fork.json",
+        "sha256": "b75dc8029aa8fa1e9842c24f21bc448831d3a4e71cfe14be25b549a8686dd628"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/observations/marked-results.json",
+        "sha256": "4c21ca6a2556ba410cfd1623959d68f8af7f65c57c9449085db986dbad2ee252"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/observations/marked-runs.jsonl",
+        "sha256": "69d4f0d2ab6fd122a38734e01085cc1840e62c25da8a1ca557de96b034736c20"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/observations/measure.json",
+        "sha256": "1f74a3bf75c5940a1feae2b1e485e66c2232d689688eff85af3b2013cca48024"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/observations/one_probe.json",
+        "sha256": "e83269c7804c63d482266e80f9b0902ca216a52f8bbe787ba67fc8870c31f05e"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/observations/permanent.json",
+        "sha256": "53c1ded47f9a2cfe0dfee3cdcbb1d204f32b543bc4892e67d748f2ee306be7fb"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/observations/two-results.json",
+        "sha256": "eb723c41b1131da8defae3ee7aec0edd50a9d0e9caaf7f019da7557e2db0ccd9"
+      },
+      {
+        "path": "experiments/EXP-q04-probe-routing/observations/two-runs.jsonl",
+        "sha256": "ad4b95dde45f50767182f988b9ebc68628b3bca1e9bbf90921e0a584c7569bf0"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "python": "3.12.14"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q04-probe-routing/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-12-01T05:32:22.090747+00:00",
+    "finished_at_utc": "2026-12-01T05:32:27.133514+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "profile": "fast",
+      "assertions": {
+        "two-results.json": true,
+        "marked-results.json": true
+      },
+      "dependencies": {
+        "python": "3.12.14"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "2bf5e74f2add32aea48afb144efa3dd17bacad4d6917e8d6c817b840f8934349"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "На штатном шаге 0/576 зондов в J(U,L) при 288/288 доставленных сохранившихся сигналах. Две целые метки дают 384/384 правильных адреса; при повреждении одной записи 384/384 отказа в ней.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Читатель использует дугу кольца. Дополнительный обмен преемников служит контролем. Геометрия вращающейся ЧД и собственные часы не следуют из графового опыта."
+    ],
+    "next_test": "Вывести из локального материального перехода изменение обеих связей до первого Q."
+  }
+}
