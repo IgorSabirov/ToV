@@ -1,0 +1,62 @@
+{
+  "id": "q04_probe_routing",
+  "producer": "Q-04",
+  "consumer": "Q10",
+  "experiment": "EXP-q04-probe-routing",
+  "report": "experiments/EXP-q04-probe-routing/RESULT.md",
+  "scope": "Ветвь 8 R130. Именованные графовые швы в первом Q после общего D и расщепления I.",
+  "cycle": {
+    "first_visit": [
+      2,
+      34
+    ],
+    "emission": [
+      607,
+      639
+    ],
+    "sixth_full_lap": [
+      614,
+      646
+    ],
+    "seventh_full_lap": [
+      723,
+      755
+    ]
+  },
+  "native": {
+    "paired_preparations": 288,
+    "own_probes": [
+      0,
+      576
+    ],
+    "own_surviving_signals": [
+      288,
+      288
+    ],
+    "different_graphs_positive_control": true
+  },
+  "address": {
+    "two_intact_b2_correct": [
+      384,
+      384
+    ],
+    "damaged_abstentions": [
+      384,
+      384
+    ],
+    "undamaged_partner_correct": [
+      384,
+      384
+    ],
+    "wire_23_distance_to_changed_word": 22
+  },
+  "constraints": [
+    "На постоянно склеенном кольце J(U,L) несвязно в материале этого приготовления.",
+    "Читатель обходит дугу. Модельное переключение рёбер введено явно."
+  ],
+  "unresolved": [
+    "штатное местное действие на парование до первого Q",
+    "связь с измеренным радиусом",
+    "закон собственных часов вращающегося зонда"
+  ]
+}

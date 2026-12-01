@@ -1,0 +1,61 @@
+{
+  "id": "EXP-q04-probe-routing",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-ADD-HX"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-q04-port-memory/six-cell/carriers.py",
+    "experiments/EXP-q04-port-memory/six-cell/experiment.py",
+    "experiments/EXP-q04-port-memory/six-cell/memory.py",
+    "experiments/EXP-q04-port-memory/two-cells/contact.py",
+    "experiments/EXP-q04-probe-routing/actuator.py",
+    "experiments/EXP-q04-probe-routing/continuation.py",
+    "experiments/EXP-q04-probe-routing/emitter.py",
+    "experiments/EXP-q04-probe-routing/fork.py",
+    "experiments/EXP-q04-probe-routing/judge.py",
+    "experiments/EXP-q04-probe-routing/live.py",
+    "experiments/EXP-q04-probe-routing/marked.py",
+    "experiments/EXP-q04-probe-routing/measure.py",
+    "experiments/EXP-q04-probe-routing/one_probe.py",
+    "experiments/EXP-q04-probe-routing/permanent.py",
+    "experiments/EXP-q04-probe-routing/register.py",
+    "experiments/EXP-q04-probe-routing/routing.py",
+    "experiments/EXP-q04-probe-routing/two_contacts.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q04-probe-routing/observations.json",
+    "experiments/EXP-q04-probe-routing/observations/actuator.json",
+    "experiments/EXP-q04-probe-routing/observations/continuation.json",
+    "experiments/EXP-q04-probe-routing/observations/emitter.json",
+    "experiments/EXP-q04-probe-routing/observations/fork.json",
+    "experiments/EXP-q04-probe-routing/observations/marked-results.json",
+    "experiments/EXP-q04-probe-routing/observations/marked-runs.jsonl",
+    "experiments/EXP-q04-probe-routing/observations/measure.json",
+    "experiments/EXP-q04-probe-routing/observations/one_probe.json",
+    "experiments/EXP-q04-probe-routing/observations/permanent.json",
+    "experiments/EXP-q04-probe-routing/observations/two-results.json",
+    "experiments/EXP-q04-probe-routing/observations/two-runs.jsonl"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Именованные связи между I и Q, материальные адреса a₁ и a₂ после Q, собственный или посторонний дальний партнёр, отказ при повреждённой метке.",
+  "criterion": "На штатном шаге 0/576 зондов в J(U,L) при 288/288 доставленных сохранившихся сигналах. Две целые метки дают 384/384 правильных адреса; при повреждении одной записи 384/384 отказа в ней.",
+  "argument": "Независимые выключения зонда и сигнала, обмен активного источника, одно и два кольца, три переименования, скрытое от читателя парование, намеренная подмена партнёра.",
+  "limit": "Читатель использует дугу кольца. Дополнительный обмен преемников служит контролем. Геометрия вращающейся ЧД и собственные часы не следуют из графового опыта.",
+  "next_test": "Вывести из локального материального перехода изменение обеих связей до первого Q."
+}

@@ -1,0 +1,230 @@
+[
+  {
+    "start": 7,
+    "after_I_of_cycle": 607,
+    "last_observation": 723,
+    "keep_a1": false,
+    "keep_a2": false,
+    "original_a1_at_station": [],
+    "original_a2_at_receiver": [],
+    "original_a2_path": [],
+    "split_before_Q": []
+  },
+  {
+    "start": 7,
+    "after_I_of_cycle": 607,
+    "last_observation": 723,
+    "keep_a1": false,
+    "keep_a2": true,
+    "original_a1_at_station": [],
+    "original_a2_at_receiver": [
+      614
+    ],
+    "original_a2_path": [
+      [
+        608,
+        6
+      ],
+      [
+        609,
+        5
+      ],
+      [
+        610,
+        4
+      ],
+      [
+        611,
+        3
+      ],
+      [
+        612,
+        2
+      ],
+      [
+        613,
+        1
+      ],
+      [
+        614,
+        0
+      ]
+    ],
+    "split_before_Q": []
+  },
+  {
+    "start": 7,
+    "after_I_of_cycle": 607,
+    "last_observation": 723,
+    "keep_a1": true,
+    "keep_a2": false,
+    "original_a1_at_station": [
+      614,
+      723
+    ],
+    "original_a2_at_receiver": [],
+    "original_a2_path": [],
+    "split_before_Q": []
+  },
+  {
+    "start": 7,
+    "after_I_of_cycle": 607,
+    "last_observation": 723,
+    "keep_a1": true,
+    "keep_a2": true,
+    "original_a1_at_station": [
+      614,
+      723
+    ],
+    "original_a2_at_receiver": [
+      614
+    ],
+    "original_a2_path": [
+      [
+        608,
+        6
+      ],
+      [
+        609,
+        5
+      ],
+      [
+        610,
+        4
+      ],
+      [
+        611,
+        3
+      ],
+      [
+        612,
+        2
+      ],
+      [
+        613,
+        1
+      ],
+      [
+        614,
+        0
+      ]
+    ],
+    "split_before_Q": [
+      614
+    ]
+  },
+  {
+    "start": 39,
+    "after_I_of_cycle": 639,
+    "last_observation": 755,
+    "keep_a1": false,
+    "keep_a2": false,
+    "original_a1_at_station": [],
+    "original_a2_at_receiver": [],
+    "original_a2_path": [],
+    "split_before_Q": []
+  },
+  {
+    "start": 39,
+    "after_I_of_cycle": 639,
+    "last_observation": 755,
+    "keep_a1": false,
+    "keep_a2": true,
+    "original_a1_at_station": [],
+    "original_a2_at_receiver": [
+      646
+    ],
+    "original_a2_path": [
+      [
+        640,
+        6
+      ],
+      [
+        641,
+        5
+      ],
+      [
+        642,
+        4
+      ],
+      [
+        643,
+        3
+      ],
+      [
+        644,
+        2
+      ],
+      [
+        645,
+        1
+      ],
+      [
+        646,
+        0
+      ]
+    ],
+    "split_before_Q": []
+  },
+  {
+    "start": 39,
+    "after_I_of_cycle": 639,
+    "last_observation": 755,
+    "keep_a1": true,
+    "keep_a2": false,
+    "original_a1_at_station": [
+      646,
+      755
+    ],
+    "original_a2_at_receiver": [],
+    "original_a2_path": [],
+    "split_before_Q": []
+  },
+  {
+    "start": 39,
+    "after_I_of_cycle": 639,
+    "last_observation": 755,
+    "keep_a1": true,
+    "keep_a2": true,
+    "original_a1_at_station": [
+      646,
+      755
+    ],
+    "original_a2_at_receiver": [
+      646
+    ],
+    "original_a2_path": [
+      [
+        640,
+        6
+      ],
+      [
+        641,
+        5
+      ],
+      [
+        642,
+        4
+      ],
+      [
+        643,
+        3
+      ],
+      [
+        644,
+        2
+      ],
+      [
+        645,
+        1
+      ],
+      [
+        646,
+        0
+      ]
+    ],
+    "split_before_Q": [
+      646
+    ]
+  }
+]

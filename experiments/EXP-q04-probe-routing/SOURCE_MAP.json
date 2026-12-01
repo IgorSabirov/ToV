@@ -1,0 +1,360 @@
+{
+  "Q04-first-Q-fork.zip": {
+    "archive_sha256": "c41952f879215d4ddcf0cfed128020844bd7e42d67fef423abfa30bcfe67411f",
+    "files": {
+      "actuator.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/actuator.py",
+        "sha256": "89196156c1655f25e6649643235f468a28e015e6de970d65f1b98ffede8e9c47"
+      },
+      "bh1/add3.py": {
+        "repo_path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      "bh1/port_energy.py": {
+        "repo_path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      "bh1/register.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/sources/original/bh1/register.py",
+        "sha256": "5ef7d17d54e7a25621ccd82c6f1c5095ac31f92472dbbb7fabb52b0865ff27ce"
+      },
+      "continuation.json": {
+        "repo_path": "experiments/EXP-q04-probe-routing/observations/continuation.json",
+        "sha256": "178b5a77365b761097b154b1ca4dbc459a7001b822a8d937cf588d69a6472592"
+      },
+      "continuation.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/continuation.py",
+        "sha256": "36487650e55ec08696f7ccae55aa6d7119afa6edf7306651fee8f4f8a92ba3f2"
+      },
+      "donor/carriers.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/six-cell/carriers.py",
+        "sha256": "0d8daa7d8fbcd67dab25e4650cf93188196112ffa0d67034cdf1c5acf7743343"
+      },
+      "donor/contact.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/two-cells/contact.py",
+        "sha256": "54bb74ccb61217dff654c9adece17ff7aa0a37d452906012cef02d81bc47bea1"
+      },
+      "donor/experiment.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/six-cell/experiment.py",
+        "sha256": "a00fc0d6a88306b21692498ffdeff1e55ae1836cd6498cfb5c8b249f09602019"
+      },
+      "donor/memory.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/six-cell/memory.py",
+        "sha256": "7d82e3d3706a054911d38e413076f93824d55cd2809c1b378057967cf25d09e8"
+      },
+      "donor/r130_reference.py": {
+        "repo_path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      "emitter.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/emitter.py",
+        "sha256": "3957849803969690fe22c5accc88c774bc7e8bd9c2be945c1fb506ab682bf858"
+      },
+      "fork.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/sources/original/fork.py",
+        "sha256": "0f954ceb6a2a28c84d52ad5277ea806094282590d5f5b3b9e8b491f1f22bc5e5"
+      },
+      "live.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/live.py",
+        "sha256": "077e73af2db09adbd5567cf74bb29e958e85dd60daa130e9a49cc08fd43d38f8"
+      },
+      "one_probe.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/sources/original/one_probe.py",
+        "sha256": "437ea8cae856aa6cc0b699620dc50eb9dc7990f711ed3063653c176a88abc2f2"
+      },
+      "permanent.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/permanent.py",
+        "sha256": "874656f69bf663cd992a601129434ae10e66871716e2bcf72fbc798e03858bdc"
+      },
+      "positive-replay.json": {
+        "repo_path": "experiments/EXP-q04-probe-routing/observations/emitter.json",
+        "sha256": "aa0ac1683a4cf88f6f03d2f7b5538d36e364b6496092678494ada1381d0eb941"
+      },
+      "result.json": {
+        "repo_path": "experiments/EXP-q04-probe-routing/observations/fork.json",
+        "sha256": "b75dc8029aa8fa1e9842c24f21bc448831d3a4e71cfe14be25b549a8686dd628"
+      }
+    }
+  },
+  "Q04-single-probe-returns.zip": {
+    "archive_sha256": "0f257d02a4ab9fc901c32ca19ec6124f4d10b98907e74e4f1d0a40abc8f29c6c",
+    "files": {
+      "donor/carriers.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/six-cell/carriers.py",
+        "sha256": "0d8daa7d8fbcd67dab25e4650cf93188196112ffa0d67034cdf1c5acf7743343"
+      },
+      "donor/contact.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/two-cells/contact.py",
+        "sha256": "54bb74ccb61217dff654c9adece17ff7aa0a37d452906012cef02d81bc47bea1"
+      },
+      "donor/experiment.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/six-cell/experiment.py",
+        "sha256": "a00fc0d6a88306b21692498ffdeff1e55ae1836cd6498cfb5c8b249f09602019"
+      },
+      "donor/memory.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/six-cell/memory.py",
+        "sha256": "7d82e3d3706a054911d38e413076f93824d55cd2809c1b378057967cf25d09e8"
+      },
+      "donor/r130_reference.py": {
+        "repo_path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      "one_probe.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/sources/original/one_probe.py",
+        "sha256": "437ea8cae856aa6cc0b699620dc50eb9dc7990f711ed3063653c176a88abc2f2"
+      },
+      "result.json": {
+        "repo_path": "experiments/EXP-q04-probe-routing/observations/one_probe.json",
+        "sha256": "e83269c7804c63d482266e80f9b0902ca216a52f8bbe787ba67fc8870c31f05e"
+      }
+    }
+  },
+  "Q04-sixth-lap-actuator.zip": {
+    "archive_sha256": "23d4d207ead655c8d65f143c79bf4df7cdf720142d0b05f0eae0b0b6ed173662",
+    "files": {
+      "actuator.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/actuator.py",
+        "sha256": "89196156c1655f25e6649643235f468a28e015e6de970d65f1b98ffede8e9c47"
+      },
+      "donor/carriers.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/six-cell/carriers.py",
+        "sha256": "0d8daa7d8fbcd67dab25e4650cf93188196112ffa0d67034cdf1c5acf7743343"
+      },
+      "donor/contact.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/two-cells/contact.py",
+        "sha256": "54bb74ccb61217dff654c9adece17ff7aa0a37d452906012cef02d81bc47bea1"
+      },
+      "donor/experiment.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/six-cell/experiment.py",
+        "sha256": "a00fc0d6a88306b21692498ffdeff1e55ae1836cd6498cfb5c8b249f09602019"
+      },
+      "donor/memory.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/six-cell/memory.py",
+        "sha256": "7d82e3d3706a054911d38e413076f93824d55cd2809c1b378057967cf25d09e8"
+      },
+      "donor/r130_reference.py": {
+        "repo_path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      "one_probe.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/sources/original/one_probe.py",
+        "sha256": "437ea8cae856aa6cc0b699620dc50eb9dc7990f711ed3063653c176a88abc2f2"
+      },
+      "result.json": {
+        "repo_path": "experiments/EXP-q04-probe-routing/observations/actuator.json",
+        "sha256": "2709558ac43e53b7aa15da0038e3aa053f6e1b6aaf7d4dd75c691a7096856539"
+      }
+    }
+  },
+  "Q04-stock-free-emitter.zip": {
+    "archive_sha256": "0d8685297f88f01d5a8436b9e50f7eec8cfc3991c20fad846c3cce3b13b64606",
+    "files": {
+      "actuator.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/actuator.py",
+        "sha256": "89196156c1655f25e6649643235f468a28e015e6de970d65f1b98ffede8e9c47"
+      },
+      "donor/carriers.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/six-cell/carriers.py",
+        "sha256": "0d8daa7d8fbcd67dab25e4650cf93188196112ffa0d67034cdf1c5acf7743343"
+      },
+      "donor/contact.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/two-cells/contact.py",
+        "sha256": "54bb74ccb61217dff654c9adece17ff7aa0a37d452906012cef02d81bc47bea1"
+      },
+      "donor/experiment.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/six-cell/experiment.py",
+        "sha256": "a00fc0d6a88306b21692498ffdeff1e55ae1836cd6498cfb5c8b249f09602019"
+      },
+      "donor/memory.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/six-cell/memory.py",
+        "sha256": "7d82e3d3706a054911d38e413076f93824d55cd2809c1b378057967cf25d09e8"
+      },
+      "donor/r130_reference.py": {
+        "repo_path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      "emitter.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/emitter.py",
+        "sha256": "3957849803969690fe22c5accc88c774bc7e8bd9c2be945c1fb506ab682bf858"
+      },
+      "one_probe.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/sources/original/one_probe.py",
+        "sha256": "437ea8cae856aa6cc0b699620dc50eb9dc7990f711ed3063653c176a88abc2f2"
+      },
+      "permanent.json": {
+        "repo_path": "experiments/EXP-q04-probe-routing/observations/permanent.json",
+        "sha256": "53c1ded47f9a2cfe0dfee3cdcbb1d204f32b543bc4892e67d748f2ee306be7fb"
+      },
+      "permanent.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/permanent.py",
+        "sha256": "874656f69bf663cd992a601129434ae10e66871716e2bcf72fbc798e03858bdc"
+      },
+      "result.json": {
+        "repo_path": "experiments/EXP-q04-probe-routing/observations/emitter.json",
+        "sha256": "aa0ac1683a4cf88f6f03d2f7b5538d36e364b6496092678494ada1381d0eb941"
+      }
+    }
+  },
+  "Q04-two-blind-contacts.zip": {
+    "archive_sha256": "30c31a59e2745e210e15828f87f5ac0652b4520bf7645fe8411cb2ce0f2226f9",
+    "files": {
+      "actuator.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/actuator.py",
+        "sha256": "89196156c1655f25e6649643235f468a28e015e6de970d65f1b98ffede8e9c47"
+      },
+      "bh1/add3.py": {
+        "repo_path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      "bh1/port_energy.py": {
+        "repo_path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      "bh1/register.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/sources/original/bh1/register.py",
+        "sha256": "5ef7d17d54e7a25621ccd82c6f1c5095ac31f92472dbbb7fabb52b0865ff27ce"
+      },
+      "donor/carriers.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/six-cell/carriers.py",
+        "sha256": "0d8daa7d8fbcd67dab25e4650cf93188196112ffa0d67034cdf1c5acf7743343"
+      },
+      "donor/contact.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/two-cells/contact.py",
+        "sha256": "54bb74ccb61217dff654c9adece17ff7aa0a37d452906012cef02d81bc47bea1"
+      },
+      "donor/experiment.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/six-cell/experiment.py",
+        "sha256": "a00fc0d6a88306b21692498ffdeff1e55ae1836cd6498cfb5c8b249f09602019"
+      },
+      "donor/memory.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/six-cell/memory.py",
+        "sha256": "7d82e3d3706a054911d38e413076f93824d55cd2809c1b378057967cf25d09e8"
+      },
+      "donor/r130_reference.py": {
+        "repo_path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      "emitter.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/emitter.py",
+        "sha256": "3957849803969690fe22c5accc88c774bc7e8bd9c2be945c1fb506ab682bf858"
+      },
+      "fork.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/sources/original/fork.py",
+        "sha256": "0f954ceb6a2a28c84d52ad5277ea806094282590d5f5b3b9e8b491f1f22bc5e5"
+      },
+      "judge.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/judge.py",
+        "sha256": "67dd0e56001b377b7d0d37a1399b5fe809324c2665d2405512954e15ae060e2e"
+      },
+      "live.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/live.py",
+        "sha256": "077e73af2db09adbd5567cf74bb29e958e85dd60daa130e9a49cc08fd43d38f8"
+      },
+      "marked-results.json": {
+        "repo_path": "experiments/EXP-q04-probe-routing/observations/marked-results.json",
+        "sha256": "4c21ca6a2556ba410cfd1623959d68f8af7f65c57c9449085db986dbad2ee252"
+      },
+      "marked-runs.jsonl": {
+        "repo_path": "experiments/EXP-q04-probe-routing/observations/marked-runs.jsonl",
+        "sha256": "69d4f0d2ab6fd122a38734e01085cc1840e62c25da8a1ca557de96b034736c20"
+      },
+      "marked.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/marked.py",
+        "sha256": "c9b1dec20870e1eb07837a9978803cccd4b1cc4f47fbc03cac512ba8ceaa68e2"
+      },
+      "one_probe.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/sources/original/one_probe.py",
+        "sha256": "437ea8cae856aa6cc0b699620dc50eb9dc7990f711ed3063653c176a88abc2f2"
+      },
+      "permanent.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/permanent.py",
+        "sha256": "874656f69bf663cd992a601129434ae10e66871716e2bcf72fbc798e03858bdc"
+      },
+      "routing.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/routing.py",
+        "sha256": "00ab6917303c812fc985e9a2dd677b987b83e8388f0ba40c82fc99a88d22dbcd"
+      },
+      "two-results.json": {
+        "repo_path": "experiments/EXP-q04-probe-routing/observations/two-results.json",
+        "sha256": "eb723c41b1131da8defae3ee7aec0edd50a9d0e9caaf7f019da7557e2db0ccd9"
+      },
+      "two-runs.jsonl": {
+        "repo_path": "experiments/EXP-q04-probe-routing/observations/two-runs.jsonl",
+        "sha256": "ad4b95dde45f50767182f988b9ebc68628b3bca1e9bbf90921e0a584c7569bf0"
+      },
+      "two_contacts.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/two_contacts.py",
+        "sha256": "f45698fd07e90a51353df785b6083ee5aae5298e3e17eb28b3f829d5e8e2aa2c"
+      }
+    }
+  },
+  "Q04-two-edge-distance.zip": {
+    "archive_sha256": "a58c6ec820e8c4539a1c4a163b30382b611763c2226eaee9d0019334e2667b73",
+    "files": {
+      "actuator.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/actuator.py",
+        "sha256": "89196156c1655f25e6649643235f468a28e015e6de970d65f1b98ffede8e9c47"
+      },
+      "bh1/add3.py": {
+        "repo_path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      "bh1/port_energy.py": {
+        "repo_path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      "bh1/register.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/sources/original/bh1/register.py",
+        "sha256": "5ef7d17d54e7a25621ccd82c6f1c5095ac31f92472dbbb7fabb52b0865ff27ce"
+      },
+      "donor/carriers.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/six-cell/carriers.py",
+        "sha256": "0d8daa7d8fbcd67dab25e4650cf93188196112ffa0d67034cdf1c5acf7743343"
+      },
+      "donor/contact.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/two-cells/contact.py",
+        "sha256": "54bb74ccb61217dff654c9adece17ff7aa0a37d452906012cef02d81bc47bea1"
+      },
+      "donor/experiment.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/six-cell/experiment.py",
+        "sha256": "a00fc0d6a88306b21692498ffdeff1e55ae1836cd6498cfb5c8b249f09602019"
+      },
+      "donor/memory.py": {
+        "repo_path": "experiments/EXP-q04-port-memory/six-cell/memory.py",
+        "sha256": "7d82e3d3706a054911d38e413076f93824d55cd2809c1b378057967cf25d09e8"
+      },
+      "donor/r130_reference.py": {
+        "repo_path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      "emitter.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/emitter.py",
+        "sha256": "3957849803969690fe22c5accc88c774bc7e8bd9c2be945c1fb506ab682bf858"
+      },
+      "fork.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/sources/original/fork.py",
+        "sha256": "0f954ceb6a2a28c84d52ad5277ea806094282590d5f5b3b9e8b491f1f22bc5e5"
+      },
+      "live.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/live.py",
+        "sha256": "077e73af2db09adbd5567cf74bb29e958e85dd60daa130e9a49cc08fd43d38f8"
+      },
+      "measure.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/measure.py",
+        "sha256": "3aa9db6156159f1b0cc30580d3f8be73b9c86a722aca12b8414d79c22c14949f"
+      },
+      "one_probe.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/sources/original/one_probe.py",
+        "sha256": "437ea8cae856aa6cc0b699620dc50eb9dc7990f711ed3063653c176a88abc2f2"
+      },
+      "permanent.py": {
+        "repo_path": "experiments/EXP-q04-probe-routing/permanent.py",
+        "sha256": "874656f69bf663cd992a601129434ae10e66871716e2bcf72fbc798e03858bdc"
+      },
+      "result.json": {
+        "repo_path": "experiments/EXP-q04-probe-routing/observations/measure.json",
+        "sha256": "1f74a3bf75c5940a1feae2b1e485e66c2232d689688eff85af3b2013cca48024"
+      }
+    }
+  }
+}
