@@ -1,6 +1,6 @@
 {
   "id": "EXP-q01-q09-links",
-  "version": 1,
+  "version": 2,
   "question_ids": [
     "Q-01",
     "Q-02",
@@ -15,11 +15,21 @@
   "package": "B",
   "interfaces": [
     "IF-C2-F",
-    "IF-C4-Cobs"
+    "IF-C4-Cobs",
+    "IF-Q01-Q06-WORDS",
+    "IF-Q06-Q03-NAMED-PORTS",
+    "IF-Q03-Q01-WORK-NOGO",
+    "IF-Q05-Q06-OCCUPIED-PAIR",
+    "IF-Q05-Q08-EDGE-EXCESS",
+    "IF-Q02-Q09-LOOP-FRAMES",
+    "IF-Q07-Q09-GAUGE-DETERMINANT",
+    "IF-Q09-Q06-RING-INCIDENCE",
+    "IF-Q07-Q04-SOL-BEAT"
   ],
   "sources": [
     "SRC-R130",
-    "SRC-SOL"
+    "SRC-SOL",
+    "SRC-Q01-Q09-LINKS"
   ],
   "entry": "check.py",
   "profiles": [

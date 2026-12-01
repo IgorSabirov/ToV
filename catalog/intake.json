@@ -726,5 +726,224 @@
     ],
     "unallocated": "Остальные сценарии сети, CLASS и оконные производные в подготовку не входят.",
     "duplicates": []
+  },
+  {
+    "source": "SRC-Q01-Q09-LINKS",
+    "targets": [
+      "Q-01",
+      "Q-02",
+      "Q-03",
+      "Q-04",
+      "Q-05",
+      "Q-06",
+      "Q-07",
+      "Q-08",
+      "Q-09",
+      "IF-Q01-Q06-WORDS",
+      "IF-Q06-Q03-NAMED-PORTS",
+      "IF-Q03-Q01-WORK-NOGO",
+      "IF-Q05-Q06-OCCUPIED-PAIR",
+      "IF-Q05-Q08-EDGE-EXCESS",
+      "IF-Q02-Q09-LOOP-FRAMES",
+      "IF-Q07-Q09-GAUGE-DETERMINANT",
+      "IF-Q09-Q06-RING-INCIDENCE",
+      "IF-Q07-Q04-SOL-BEAT"
+    ],
+    "unallocated": "",
+    "state": "COMPLETE",
+    "duplicates": [],
+    "coverage": [
+      {
+        "lines": [
+          1,
+          14
+        ],
+        "targets": [
+          "Q-01",
+          "Q-02",
+          "Q-03",
+          "Q-04",
+          "Q-05",
+          "Q-06",
+          "Q-07",
+          "Q-08",
+          "Q-09"
+        ]
+      },
+      {
+        "lines": [
+          15,
+          25
+        ],
+        "targets": [
+          "Q-01",
+          "Q-03",
+          "Q-06",
+          "IF-Q01-Q06-WORDS",
+          "IF-Q06-Q03-NAMED-PORTS"
+        ]
+      },
+      {
+        "lines": [
+          26,
+          28
+        ],
+        "targets": [
+          "Q-01",
+          "Q-02",
+          "Q-03",
+          "Q-04",
+          "Q-05",
+          "Q-06",
+          "Q-07",
+          "Q-08",
+          "Q-09"
+        ]
+      },
+      {
+        "lines": [
+          29,
+          40
+        ],
+        "targets": [
+          "Q-01",
+          "Q-03",
+          "IF-Q03-Q01-WORK-NOGO"
+        ]
+      },
+      {
+        "lines": [
+          41,
+          43
+        ],
+        "targets": [
+          "Q-01",
+          "Q-02",
+          "Q-03",
+          "Q-04",
+          "Q-05",
+          "Q-06",
+          "Q-07",
+          "Q-08",
+          "Q-09"
+        ]
+      },
+      {
+        "lines": [
+          44,
+          52
+        ],
+        "targets": [
+          "Q-05",
+          "Q-06",
+          "IF-Q05-Q06-OCCUPIED-PAIR"
+        ]
+      },
+      {
+        "lines": [
+          53,
+          53
+        ],
+        "targets": [
+          "Q-01",
+          "Q-02",
+          "Q-03",
+          "Q-04",
+          "Q-05",
+          "Q-06",
+          "Q-07",
+          "Q-08",
+          "Q-09"
+        ]
+      },
+      {
+        "lines": [
+          54,
+          62
+        ],
+        "targets": [
+          "Q-05",
+          "Q-08",
+          "IF-Q05-Q08-EDGE-EXCESS"
+        ]
+      },
+      {
+        "lines": [
+          63,
+          65
+        ],
+        "targets": [
+          "Q-01",
+          "Q-02",
+          "Q-03",
+          "Q-04",
+          "Q-05",
+          "Q-06",
+          "Q-07",
+          "Q-08",
+          "Q-09"
+        ]
+      },
+      {
+        "lines": [
+          66,
+          68
+        ],
+        "targets": [
+          "Q-02",
+          "Q-06",
+          "Q-07",
+          "Q-09",
+          "IF-Q02-Q09-LOOP-FRAMES",
+          "IF-Q07-Q09-GAUGE-DETERMINANT",
+          "IF-Q09-Q06-RING-INCIDENCE"
+        ]
+      },
+      {
+        "lines": [
+          69,
+          73
+        ],
+        "targets": [
+          "Q-01",
+          "Q-02",
+          "Q-03",
+          "Q-04",
+          "Q-05",
+          "Q-06",
+          "Q-07",
+          "Q-08",
+          "Q-09"
+        ]
+      },
+      {
+        "lines": [
+          74,
+          76
+        ],
+        "targets": [
+          "Q-04",
+          "Q-07",
+          "IF-Q07-Q04-SOL-BEAT"
+        ]
+      },
+      {
+        "lines": [
+          77,
+          148
+        ],
+        "targets": [
+          "Q-01",
+          "Q-02",
+          "Q-03",
+          "Q-04",
+          "Q-05",
+          "Q-06",
+          "Q-07",
+          "Q-08",
+          "Q-09"
+        ]
+      }
+    ]
   }
 ]
