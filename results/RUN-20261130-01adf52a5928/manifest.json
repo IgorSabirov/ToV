@@ -1,0 +1,544 @@
+{
+  "run_id": "RUN-20261130-01adf52a5928",
+  "experiment_id": "EXP-q08-bond-force",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "969865f75b6b5e15370764947f64bddea31678c1",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q08-bond-force/protocol.json",
+        "sha256": "6991c78034065da6812d28cc3d2f9c572fe793583f4d3eb46698bc9c8ab3dfe8"
+      },
+      {
+        "path": "experiments/EXP-q08-bond-force/check.py",
+        "sha256": "0c2216b2f5f1e2bb7691496b63c346acf455b53e8627489ed4a3dd410fe790b5"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q08-bond-force/meter.py",
+        "sha256": "e6164e4bcecc56fefc417f098865047250aada206de85a39ce35327dbc10dbc7"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "6991c78034065da6812d28cc3d2f9c572fe793583f4d3eb46698bc9c8ab3dfe8",
+    "config_path": "experiments/EXP-q08-bond-force/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q08-bond-force/forecast.json",
+        "sha256": "0e7adeed56cf7efa432a783434b4cd7fbb375868c66dcc45aed7e6b3d89a70ed"
+      },
+      {
+        "path": "experiments/EXP-q08-bond-force/PROTOCOL.md",
+        "sha256": "458345d00cc800a8d9b5c6fcd99479cce4c5bdcb724e383c52256f8789460f62"
+      },
+      {
+        "path": "closure/inputs/ssh_wall_number_and_bond_energy.json",
+        "sha256": "2096968b2f30d51e4efcb3fca9fffc4f988d0197c66b1c969874de8042a4e61b"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q08-bond-force/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:38:16.428310+00:00",
+    "finished_at_utc": "2026-11-30T20:38:16.768378+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "parent_input_hash": true,
+        "forecast_agrees_with_parent_Q08": true,
+        "two_signed_calibration_loads": true,
+        "all_stable_interior_positions": true,
+        "forces_within_registered_tolerance": true,
+        "halving_compliance_converges": true,
+        "marked_A_equals_B": true,
+        "marked_C_less_compressive": true,
+        "contrast_vanishes_on_weak_center": true,
+        "zero_length_coupling_zero_signal": true,
+        "reversing_slope_reverses_force": true
+      },
+      "cases": {
+        "marked": {
+          "A": {
+            "readings": [
+              {
+                "stiffness": 512,
+                "displacement": -0.0016973413758432556,
+                "spring_readout": -0.8690387844317469,
+                "total_curvature": 511.80491638183594
+              },
+              {
+                "stiffness": 1024,
+                "displacement": -0.0008485088223004289,
+                "spring_readout": -0.8688730340356392,
+                "total_curvature": 1023.8045520782471
+              },
+              {
+                "stiffness": 2048,
+                "displacement": -0.0004242138994599323,
+                "spring_readout": -0.8687900660939414,
+                "total_curvature": 2047.804365158081
+              },
+              {
+                "stiffness": 4096,
+                "displacement": -0.0002120968161942055,
+                "spring_readout": -0.8687485591314658,
+                "total_curvature": 4095.804262161255
+              }
+            ],
+            "force_at_reference": -0.8687070521689901,
+            "previous_extrapolation": -0.8687070981522436
+          },
+          "B": {
+            "readings": [
+              {
+                "stiffness": 512,
+                "displacement": -0.0016973413758432556,
+                "spring_readout": -0.8690387844317469,
+                "total_curvature": 511.80491638183594
+              },
+              {
+                "stiffness": 1024,
+                "displacement": -0.0008485088223004289,
+                "spring_readout": -0.8688730340356392,
+                "total_curvature": 1023.8045520782471
+              },
+              {
+                "stiffness": 2048,
+                "displacement": -0.0004242138994599323,
+                "spring_readout": -0.8687900660939414,
+                "total_curvature": 2047.804365158081
+              },
+              {
+                "stiffness": 4096,
+                "displacement": -0.0002120968161942055,
+                "spring_readout": -0.8687485591314658,
+                "total_curvature": 4095.804262161255
+              }
+            ],
+            "force_at_reference": -0.8687070521689901,
+            "previous_extrapolation": -0.8687070981522436
+          },
+          "C": {
+            "readings": [
+              {
+                "stiffness": 512,
+                "displacement": -0.0016846069451962246,
+                "spring_readout": -0.862518755940467,
+                "total_curvature": 511.7810363769531
+              },
+              {
+                "stiffness": 1024,
+                "displacement": -0.0008421231185433997,
+                "spring_readout": -0.8623340733884413,
+                "total_curvature": 1023.7805576324463
+              },
+              {
+                "stiffness": 2048,
+                "displacement": -0.0004210164123445342,
+                "spring_readout": -0.862241612481606,
+                "total_curvature": 2047.7803173065186
+              },
+              {
+                "stiffness": 4096,
+                "displacement": -0.0002104969121663497,
+                "spring_readout": -0.8621953522333684,
+                "total_curvature": 4095.7801837921143
+              }
+            ],
+            "force_at_reference": -0.8621490919851308,
+            "previous_extrapolation": -0.8621491515747708
+          }
+        },
+        "weak_center": {
+          "A": {
+            "readings": [
+              {
+                "stiffness": 512,
+                "displacement": -0.00042431847102517554,
+                "spring_readout": -0.21725105716488988,
+                "total_curvature": 511.8249206542969
+              },
+              {
+                "stiffness": 1024,
+                "displacement": -0.00021212295322454934,
+                "spring_readout": -0.21721390410193853,
+                "total_curvature": 1023.8248996734619
+              },
+              {
+                "stiffness": 2048,
+                "displacement": -0.00010605240746749251,
+                "spring_readout": -0.21719533049342465,
+                "total_curvature": 2047.8248863220215
+              },
+              {
+                "stiffness": 4096,
+                "displacement": -5.3023936659265554e-05,
+                "spring_readout": -0.2171860445563517,
+                "total_curvature": 4095.82488822937
+              }
+            ],
+            "force_at_reference": -0.21717675861927876,
+            "previous_extrapolation": -0.21717675688491078
+          },
+          "B": {
+            "readings": [
+              {
+                "stiffness": 512,
+                "displacement": -0.00042431847102517554,
+                "spring_readout": -0.21725105716488988,
+                "total_curvature": 511.8249206542969
+              },
+              {
+                "stiffness": 1024,
+                "displacement": -0.00021212295322454934,
+                "spring_readout": -0.21721390410193853,
+                "total_curvature": 1023.8248996734619
+              },
+              {
+                "stiffness": 2048,
+                "displacement": -0.00010605240746749251,
+                "spring_readout": -0.21719533049342465,
+                "total_curvature": 2047.8248863220215
+              },
+              {
+                "stiffness": 4096,
+                "displacement": -5.3023936659265554e-05,
+                "spring_readout": -0.2171860445563517,
+                "total_curvature": 4095.82488822937
+              }
+            ],
+            "force_at_reference": -0.21717675861927876,
+            "previous_extrapolation": -0.21717675688491078
+          },
+          "C": {
+            "readings": [
+              {
+                "stiffness": 512,
+                "displacement": -0.00042431847102517554,
+                "spring_readout": -0.21725105716488988,
+                "total_curvature": 511.8249206542969
+              },
+              {
+                "stiffness": 1024,
+                "displacement": -0.00021212295322454934,
+                "spring_readout": -0.21721390410193853,
+                "total_curvature": 1023.8248996734619
+              },
+              {
+                "stiffness": 2048,
+                "displacement": -0.00010605240746749251,
+                "spring_readout": -0.21719533049342465,
+                "total_curvature": 2047.8248863220215
+              },
+              {
+                "stiffness": 4096,
+                "displacement": -5.3023936659265554e-05,
+                "spring_readout": -0.2171860445563517,
+                "total_curvature": 4095.82488822937
+              }
+            ],
+            "force_at_reference": -0.21717675861927876,
+            "previous_extrapolation": -0.21717675688491078
+          }
+        },
+        "uncoupled": {
+          "A": {
+            "readings": [
+              {
+                "stiffness": 512,
+                "displacement": 0.0,
+                "spring_readout": 0.0,
+                "total_curvature": 512.0
+              },
+              {
+                "stiffness": 1024,
+                "displacement": 0.0,
+                "spring_readout": 0.0,
+                "total_curvature": 1024.0
+              },
+              {
+                "stiffness": 2048,
+                "displacement": 0.0,
+                "spring_readout": 0.0,
+                "total_curvature": 2048.0
+              },
+              {
+                "stiffness": 4096,
+                "displacement": 0.0,
+                "spring_readout": 0.0,
+                "total_curvature": 4096.0
+              }
+            ],
+            "force_at_reference": 0.0,
+            "previous_extrapolation": 0.0
+          },
+          "B": {
+            "readings": [
+              {
+                "stiffness": 512,
+                "displacement": 0.0,
+                "spring_readout": 0.0,
+                "total_curvature": 512.0
+              },
+              {
+                "stiffness": 1024,
+                "displacement": 0.0,
+                "spring_readout": 0.0,
+                "total_curvature": 1024.0
+              },
+              {
+                "stiffness": 2048,
+                "displacement": 0.0,
+                "spring_readout": 0.0,
+                "total_curvature": 2048.0
+              },
+              {
+                "stiffness": 4096,
+                "displacement": 0.0,
+                "spring_readout": 0.0,
+                "total_curvature": 4096.0
+              }
+            ],
+            "force_at_reference": 0.0,
+            "previous_extrapolation": 0.0
+          },
+          "C": {
+            "readings": [
+              {
+                "stiffness": 512,
+                "displacement": 0.0,
+                "spring_readout": 0.0,
+                "total_curvature": 512.0
+              },
+              {
+                "stiffness": 1024,
+                "displacement": 0.0,
+                "spring_readout": 0.0,
+                "total_curvature": 1024.0
+              },
+              {
+                "stiffness": 2048,
+                "displacement": 0.0,
+                "spring_readout": 0.0,
+                "total_curvature": 2048.0
+              },
+              {
+                "stiffness": 4096,
+                "displacement": 0.0,
+                "spring_readout": 0.0,
+                "total_curvature": 4096.0
+              }
+            ],
+            "force_at_reference": 0.0,
+            "previous_extrapolation": 0.0
+          }
+        },
+        "reversed_slope": {
+          "A": {
+            "readings": [
+              {
+                "stiffness": 512,
+                "displacement": 0.0016973413758432556,
+                "spring_readout": 0.8690387844317469,
+                "total_curvature": 511.80491638183594
+              },
+              {
+                "stiffness": 1024,
+                "displacement": 0.0008485088223004289,
+                "spring_readout": 0.8688730340356392,
+                "total_curvature": 1023.8045520782471
+              },
+              {
+                "stiffness": 2048,
+                "displacement": 0.0004242138994599323,
+                "spring_readout": 0.8687900660939414,
+                "total_curvature": 2047.804365158081
+              },
+              {
+                "stiffness": 4096,
+                "displacement": 0.0002120968161942055,
+                "spring_readout": 0.8687485591314658,
+                "total_curvature": 4095.804262161255
+              }
+            ],
+            "force_at_reference": 0.8687070521689901,
+            "previous_extrapolation": 0.8687070981522436
+          },
+          "B": {
+            "readings": [
+              {
+                "stiffness": 512,
+                "displacement": 0.0016973413758432556,
+                "spring_readout": 0.8690387844317469,
+                "total_curvature": 511.80491638183594
+              },
+              {
+                "stiffness": 1024,
+                "displacement": 0.0008485088223004289,
+                "spring_readout": 0.8688730340356392,
+                "total_curvature": 1023.8045520782471
+              },
+              {
+                "stiffness": 2048,
+                "displacement": 0.0004242138994599323,
+                "spring_readout": 0.8687900660939414,
+                "total_curvature": 2047.804365158081
+              },
+              {
+                "stiffness": 4096,
+                "displacement": 0.0002120968161942055,
+                "spring_readout": 0.8687485591314658,
+                "total_curvature": 4095.804262161255
+              }
+            ],
+            "force_at_reference": 0.8687070521689901,
+            "previous_extrapolation": 0.8687070981522436
+          },
+          "C": {
+            "readings": [
+              {
+                "stiffness": 512,
+                "displacement": 0.0016846069451962246,
+                "spring_readout": 0.862518755940467,
+                "total_curvature": 511.7810363769531
+              },
+              {
+                "stiffness": 1024,
+                "displacement": 0.0008421231185433997,
+                "spring_readout": 0.8623340733884413,
+                "total_curvature": 1023.7805576324463
+              },
+              {
+                "stiffness": 2048,
+                "displacement": 0.0004210164123445342,
+                "spring_readout": 0.862241612481606,
+                "total_curvature": 2047.7803173065186
+              },
+              {
+                "stiffness": 4096,
+                "displacement": 0.0002104969121663497,
+                "spring_readout": 0.8621953522333684,
+                "total_curvature": 4095.7801837921143
+              }
+            ],
+            "force_at_reference": 0.8621490919851308,
+            "previous_extrapolation": 0.8621491515747708
+          }
+        }
+      },
+      "calibration": [
+        {
+          "load": -0.5,
+          "stiffness": 512,
+          "displacement": -0.0009765625,
+          "spring_readout": -0.5,
+          "total_curvature": 512.0
+        },
+        {
+          "load": 0.5,
+          "stiffness": 512,
+          "displacement": 0.0009765625,
+          "spring_readout": 0.5,
+          "total_curvature": 512.0
+        },
+        {
+          "load": -0.5,
+          "stiffness": 1024,
+          "displacement": -0.00048828125,
+          "spring_readout": -0.5,
+          "total_curvature": 1024.0
+        },
+        {
+          "load": 0.5,
+          "stiffness": 1024,
+          "displacement": 0.00048828125,
+          "spring_readout": 0.5,
+          "total_curvature": 1024.0
+        },
+        {
+          "load": -0.5,
+          "stiffness": 2048,
+          "displacement": -0.000244140625,
+          "spring_readout": -0.5,
+          "total_curvature": 2048.0
+        },
+        {
+          "load": 0.5,
+          "stiffness": 2048,
+          "displacement": 0.000244140625,
+          "spring_readout": 0.5,
+          "total_curvature": 2048.0
+        },
+        {
+          "load": -0.5,
+          "stiffness": 4096,
+          "displacement": -0.0001220703125,
+          "spring_readout": -0.5,
+          "total_curvature": 4096.0
+        },
+        {
+          "load": 0.5,
+          "stiffness": 4096,
+          "displacement": 0.0001220703125,
+          "spring_readout": 0.5,
+          "total_curvature": 4096.0
+        }
+      ],
+      "max_force_error": 1.997610166171171e-08,
+      "max_refinement_difference": 5.9589640000190514e-08,
+      "marked_C_minus_A": 0.006557960183859346,
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "7b8ad8d7556857c77d49e71a733cc6bf01f1a3463a78f57ba86ece4f13077da5"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Каждое показание при опорной длине совпадает с записанным прогнозом в пределах 0,00002. На связи 30 ожидается F_C−F_A>0,006 при совпадении A и B. На связи 31 этот контраст меньше 0,00002.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Модельный прибор при назначенном законе переноса. Возбуждение C удерживается на своей поверхности. Физический датчик, закон длины ToV и размерная калибровка открыты."
+    ],
+    "next_test": "Отпустить выбранную связь при одинаковых начальных длине и скорости, до прогона предсказать различие длин по времени и проверить его при сохранении полной энергии."
+  }
+}

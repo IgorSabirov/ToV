@@ -1,0 +1,30 @@
+{
+  "parent_commit": "8af980d7d4b388c65282911c7ab7a888d88be7c1",
+  "input_path": "closure/inputs/ssh_marked_bond_release.json",
+  "input_sha256": "3a0384aff2e4ed8d3fd29be8335250051fa89a527a538a5e8bb05d0761369eac",
+  "units": "hbar=1, M=1, strong hopping=1, unstrained length=1",
+  "stiffness": 512,
+  "bond": [
+    30,
+    31
+  ],
+  "steps": [
+    0.001953125,
+    0.0009765625
+  ],
+  "initial_acceleration_contrast": 0.0065579646131579405,
+  "predicted_A_B_length_difference": 0,
+  "reference_C": {
+    "time": 0.13886979151430714,
+    "length": 0.9966307871433739,
+    "displacement": -0.0033692128566260096,
+    "velocity": -3.144186300207963e-18,
+    "independent_turn_displacement": -0.003369212856625852,
+    "acceleration": 0.8621501308885583
+  },
+  "resolution_floor": {
+    "length": 1e-09,
+    "time": 1e-08,
+    "outside_number": 1e-10
+  }
+}

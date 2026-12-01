@@ -1,0 +1,37 @@
+{
+  "id": "EXP-q08-ehrenfest",
+  "version": 1,
+  "question_ids": [
+    "Q-08"
+  ],
+  "package": "C",
+  "interfaces": [
+    "IF-Q08-Q10-WALL"
+  ],
+  "sources": [
+    "SRC-R150-LAYERS"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "code_paths": [
+    "experiments/EXP-q08-ehrenfest/ehrenfest.py",
+    "experiments/EXP-q08-ehrenfest/density.py",
+    "experiments/EXP-q08-bond-release/trajectory.py",
+    "experiments/EXP-q08-bond-force/meter.py",
+    "experiments/EXP-q08-wall-material/model.py",
+    "requirements-ci.txt"
+  ],
+  "data_paths": [
+    "experiments/EXP-q08-ehrenfest/forecast.json",
+    "experiments/EXP-q08-ehrenfest/PROTOCOL.md",
+    "closure/inputs/ssh_marked_bond_release.json"
+  ],
+  "observable": "Длины и силы A, B, C, первый разворот и число частиц вне исходного набора мгновенных уровней при совместной динамике.",
+  "criterion": "Начальная разность ускорений и одинаковые траектории A, B выдерживают допуск. Состояние C проверено двумя представлениями. Различимость отклонений определяется зарегистрированным правилом.",
+  "argument": "Эволюция занятых орбиталей со свободной координатой и независимый коммутаторный расчёт C. Две сетки, энергия и унитарность.",
+  "limit": "Бесспиновые независимые фермионы и одна классическая связь Эренфеста при заданных M, K, ħ и t(ℓ). Физическая размерная калибровка и связь с геометрией ToV открыты.",
+  "next_test": "Варьировать массу связи при том же гамильтониане и ħ, проверяя, как меняются отклонение длины и число частиц вне адиабатического подпространства."
+}

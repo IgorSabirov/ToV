@@ -8,7 +8,7 @@
     "OPEN"
   ],
   "blocks": [],
-  "inventory_scope": "Подготовки Q4/Q7 по Sol, именованной динамике R130 и часам на одном генераторе вакуумного конуса.",
+  "inventory_scope": "Подготовки Q4/Q7 по Sol, именованной динамике R130 и часам на одном генераторе вакуумного конуса. Для Q08 включён вычисленный материальный вход на SSH-цепи с заданной доменной стенкой.",
   "inputs": {
     "Q-04": [
       "cell_index",
@@ -29,6 +29,12 @@
     "Q-07": [
       "orbit_spectrum",
       "six_cycle_phase_ambiguity"
+    ],
+    "Q-08": [
+      "ssh_wall_number_and_bond_energy",
+      "ssh_marked_bond_force",
+      "ssh_marked_bond_release",
+      "ssh_marked_bond_ehrenfest"
     ]
   },
   "residuals": [

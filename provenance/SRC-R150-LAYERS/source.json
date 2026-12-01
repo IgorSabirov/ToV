@@ -1,0 +1,20 @@
+{
+  "id": "SRC-R150-LAYERS",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "57723bada165cdf9461440b8936bcdf658510551",
+  "path": "analysis/R150_THREE_GENERATIONS/floquet/physical_audit/README.md",
+  "pr": null,
+  "sha256": "cfb769e7f60c55f32175f04e9a37c90ac830bd375777be7eb5a44bc0df139db2",
+  "line_count": 262,
+  "excerpts": [
+    {
+      "lines": [
+        181,
+        189
+      ],
+      "file": "provenance/SRC-R150-LAYERS/181-189.txt",
+      "sha256": "de8478d3b4385fb572e73415e96756739726cad15798dbe26fc21ec27bcc12a0"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}
