@@ -21,10 +21,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          limit=$(gh api "repos/$GITHUB_REPOSITORY/actions/cache/storage-limit" --jq .max_cache_size_gb)
+          limit=10  # GitHub includes 10 GiB of cache per repository regardless of a higher configured ceiling.
           used=$(gh api "repos/$GITHUB_REPOSITORY/actions/cache/usage" --jq .active_caches_size_in_bytes)
           [[ "$limit" =~ ^[0-9]+$ && "$used" =~ ^[0-9]+$ ]]
-          (( limit > 0 && limit <= 10 && used + 2300000000 <= limit * 1073741824 ))
+          echo "Current cache bytes: $used; this probe adds at most 2.3 GB."
+          (( used + 2300000000 <= 6 * 1073741824 ))  # 4 GiB reserve for concurrent activity
       - name: Generate four nonscientific checkpoint-sized files
         id: sample
         run: |
