@@ -172,3 +172,13 @@ The recursive Git trees were fetched at pinned commits for all six GitHub reposi
 
 **QG STATUS: GITHUB RECURSIVE INVENTORY COMPLETE (11/11); QG05 UPSTREAM CONTENT PENDING (3 README FILES); BYTE-LEVEL SHA-256 PENDING.**
 
+## QG byte-integrity register — 2026-12-01
+
+- Added `QG_README_INVENTORY.csv` with 17 explicit rows: 11 recursively discovered GitHub README files (all captured), two ToV-side QG05 README files (captured), three upstream QG05 archive README files (content pending but expected SHA-256 recorded from pinned `UPSTREAM.json`), and the QG02 no-README result.
+- SHA-256 values for the 13 captured README texts were computed over their UTF-8 contents and recorded separately from Git blob SHA-1. The source-tree upstream byte sizes are recorded where GitHub tree metadata provides them.
+- QG02 recursive tree response was complete (`truncated=false`) and contained exactly one blob, `GC_canonicalLQG.nb`; no README-prefixed path exists in that pinned tree.
+- QG06 recursive tree: 3/3 README paths captured. QG07 recursive tree: 5/5 README paths captured. QG01, QG03 and QG04: 1/1 each captured.
+- QG05 archive: `UPSTREAM.json` records three README payloads and their expected SHA-256 values, but the archive bytes could not yet be unpacked in the available execution environment. They remain explicitly `CONTENT_PENDING_EXPECTED_SHA256`, not falsely marked captured or verified.
+
+**Current QG inventory status:** GitHub README inventory and text capture complete; QG05 source-archive README payloads pending; captured-text SHA-256 register populated. Overall QG closure remains OPEN until QG05 payload extraction and independent hash reconciliation are complete.
+
