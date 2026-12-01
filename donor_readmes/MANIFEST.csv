@@ -1,6 +1,6 @@
 ID,Collection,Repository,Branch_or_ref,README_path,Status,Git_blob_SHA
 "S01","01_SPATIAL_S.md","mrlhansen/YaHMC","master","README.md","FETCHED_ROOT","c95137d048e2aede947b76b24121e43c4584937d"
-"S02","01_SPATIAL_S.md","milc-qcd/milc_qcd","develop","README.md; README; README_CMAKE.md; README_RELEASE_NOTES; README_UNPACK","PARTIAL_ROOT_README_VARIANTS","91ae35601e6128975e126926d562e8f30cc9f4af"
+"S02","01_SPATIAL_S.md","milc-qcd/milc_qcd","develop","README.md; README; README_CMAKE.md; README_RELEASE_NOTES; README_UNPACK","ROOT_README_VARIANTS_CAPTURED_RECURSIVE_PENDING","91ae35601e6128975e126926d562e8f30cc9f4af"
 "S03","01_SPATIAL_S.md","claudiopica/HiRep","master","README.md","FETCHED_ROOT","3bc70277d406f8347c6a06ed8f4a96c2db994813"
 "S04","01_SPATIAL_S.md","LatticeQCD/SIMULATeQCD","main","README.md","FETCHED_ROOT","af39da2fd5915d1b2e49706707bf4fd401c6d0ea"
 "S05","01_SPATIAL_S.md","samuel-gythia/lattice-qed-schwinger-model","","","REPOSITORY_404",""
@@ -53,3 +53,7 @@ ID,Collection,Repository,Branch_or_ref,README_path,Status,Git_blob_SHA
 "I04","07_INTERNAL_TOV.md","IgorSabirov/vm-lab","9f57d11a156bdccf9baeebb288989b3c75938ae1","analysis/PRIMAT_LINX_BBN_BRIDGE_20261117","README_NOT_IN_DIRECTORY_LISTING",""
 "I05","07_INTERNAL_TOV.md","IgorSabirov/ToV","main","experiments/EXP-r151-ring-readout","README_NOT_IN_DIRECTORY_LISTING",""
 "I06","07_INTERNAL_TOV.md","IgorSabirov/vm-lab","9f57d11a156bdccf9baeebb288989b3c75938ae1","third_party/piecewise_flat_qg/README.md","FETCHED_PINNED","4c0dd35e9ae88e5bd25c7b389dad012658462fc9"
+"S02","01_SPATIAL_S.md","milc-qcd/milc_qcd","develop","README","FETCHED_ROOT_VARIANT","3df5e4fb5a1835077dbcd54162e3cfd77e1429e9"
+"S02","01_SPATIAL_S.md","milc-qcd/milc_qcd","develop","README_CMAKE.md","FETCHED_ROOT_VARIANT","faefa580f8a085d892576f8df231a9843af9394a"
+"S02","01_SPATIAL_S.md","milc-qcd/milc_qcd","develop","README_RELEASE_NOTES","FETCHED_ROOT_VARIANT","aeb8125d4b415b6abcf64f90d9de26746e89d2b0"
+"S02","01_SPATIAL_S.md","milc-qcd/milc_qcd","develop","README_UNPACK","FETCHED_ROOT_VARIANT","1249388cb82cf1e3ba1bb9110124eae8270afad7"
