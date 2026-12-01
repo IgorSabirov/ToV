@@ -185,3 +185,17 @@ The recursive Git trees were fetched at pinned commits for all six GitHub reposi
 
 
 Correction to the preceding QG status entry: the expected README count is 16, not 14. The later QG byte-integrity addendum supersedes the earlier blanket SHA-256-pending statement: SHA-256 is now calculated for all 13 captured README texts; only the three upstream QG05 archive README payloads remain unextracted and unverified.
+
+
+## Additional block A — recursive README inventory (2026-12-01)
+
+- A01 `odinvik/michel_flow_codes`: complete recursive tree at `af4fc60eb2d6c2f162785f3f73f76f2625cadfa3`, `truncated=false`; 1 README-prefixed path captured.
+- A02 `davidwhogg/cosmography`: complete recursive tree at `bb41785d5f4d4fcfff061a59cfe19eeb6e889c6b`, `truncated=false`; 1 README-prefixed path captured.
+- A03 `Skabber2000/strings-from-almost-nothing`: complete recursive tree at `a71bd690a128e725fd1e900ac54133bd5bc3b907`, `truncated=false`; 1 README-prefixed path captured.
+- A04 `tryggth/causal-triangulations`: GitHub repository API returned HTTP 404. Preserved as unresolved; A05 is not treated as a substitute.
+- A05 `tryggth/CDT`: complete recursive tree at `f6ecdfcc23c20b19473054089cbd68333a52d409`, `truncated=false`; 6 README-prefixed paths captured, including root, fixed-boundary, high-throughput, HL and sphere-generator README files.
+- A06 `paboyle/Grid`: complete recursive tree at `3232b438f2cf729e515c185e2dbf29d7cc276bb7`, `truncated=false`; 10 README-prefixed paths captured, including both root variants and nested algorithm, HMC, dependency, Xcode, system and visualization readmes.
+
+**A-block inventory result:** 19 README-prefixed files captured across five resolvable repositories (A01=1, A02=1, A03=1, A05=6, A06=10); A04 remains unresolved by the supplied URL. Exact paths, pinned commits and Git blob SHAs are recorded in `MANIFEST.csv`. The full texts are in `06_ADDITIONAL.md`.
+
+This closes recursive README-path discovery and verbatim text capture for the five resolvable A repositories at the recorded commits. It does not establish semantic relevance of every nested README. Byte-level SHA-256 verification and byte-for-byte reconciliation remain pending. No semantic or physical donor analysis has been performed. Do not begin donor interpretation until the separate integrity pass and final path/content reconciliation are complete.
