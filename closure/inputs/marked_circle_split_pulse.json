@@ -1,0 +1,239 @@
+{
+  "id": "marked_circle_split_pulse",
+  "producer": "Q-03",
+  "consumer": "Q10",
+  "interface": "IF-Q03-Q10-CIRCLE",
+  "version": 1,
+  "experiment": "EXP-q03-split-pulse",
+  "source_manifest": "results/RUN-20261130-33e3a854a71d/manifest.json",
+  "source_stdout": "results/RUN-20261130-33e3a854a71d/stdout.txt",
+  "witness": [
+    {
+      "placement": "reference",
+      "N0": 24,
+      "N_after_F": 27,
+      "parent": 19,
+      "early": [
+        {
+          "bit": 4,
+          "size_after_F": 26,
+          "unsplit_parent": true,
+          "daughters_present": [
+            false,
+            false
+          ]
+        },
+        {
+          "bit": 8,
+          "size_after_F": 26,
+          "unsplit_parent": true,
+          "daughters_present": [
+            false,
+            false
+          ]
+        }
+      ],
+      "delayed": [
+        {
+          "path": "split",
+          "direction": "forward",
+          "bit": 4,
+          "launched_toward": false,
+          "detected_at_2F_4F": [
+            false,
+            false
+          ]
+        },
+        {
+          "path": "split",
+          "direction": "forward",
+          "bit": 8,
+          "launched_toward": true,
+          "detected_at_2F_4F": [
+            false,
+            true
+          ]
+        },
+        {
+          "path": "split",
+          "direction": "reverse",
+          "bit": 4,
+          "launched_toward": true,
+          "detected_at_2F_4F": [
+            false,
+            true
+          ]
+        },
+        {
+          "path": "split",
+          "direction": "reverse",
+          "bit": 8,
+          "launched_toward": false,
+          "detected_at_2F_4F": [
+            false,
+            false
+          ]
+        },
+        {
+          "path": "intact",
+          "direction": "forward",
+          "bit": 4,
+          "launched_toward": false,
+          "detected_at_2F_4F": [
+            false,
+            false
+          ]
+        },
+        {
+          "path": "intact",
+          "direction": "forward",
+          "bit": 8,
+          "launched_toward": true,
+          "detected_at_2F_4F": [
+            true,
+            false
+          ]
+        },
+        {
+          "path": "intact",
+          "direction": "reverse",
+          "bit": 4,
+          "launched_toward": true,
+          "detected_at_2F_4F": [
+            true,
+            false
+          ]
+        },
+        {
+          "path": "intact",
+          "direction": "reverse",
+          "bit": 8,
+          "launched_toward": false,
+          "detected_at_2F_4F": [
+            false,
+            false
+          ]
+        }
+      ],
+      "assertions": {
+        "birth_without_probe": true,
+        "both_early_probes_suppress_the_same_split": true,
+        "intact_and_split_timing_with_wrong_way_controls": true
+      }
+    },
+    {
+      "placement": "holdout",
+      "N0": 24,
+      "N_after_F": 27,
+      "parent": 19,
+      "early": [
+        {
+          "bit": 4,
+          "size_after_F": 26,
+          "unsplit_parent": true,
+          "daughters_present": [
+            false,
+            false
+          ]
+        },
+        {
+          "bit": 8,
+          "size_after_F": 26,
+          "unsplit_parent": true,
+          "daughters_present": [
+            false,
+            false
+          ]
+        }
+      ],
+      "delayed": [
+        {
+          "path": "split",
+          "direction": "forward",
+          "bit": 4,
+          "launched_toward": false,
+          "detected_at_2F_4F": [
+            false,
+            false
+          ]
+        },
+        {
+          "path": "split",
+          "direction": "forward",
+          "bit": 8,
+          "launched_toward": true,
+          "detected_at_2F_4F": [
+            false,
+            true
+          ]
+        },
+        {
+          "path": "split",
+          "direction": "reverse",
+          "bit": 4,
+          "launched_toward": true,
+          "detected_at_2F_4F": [
+            false,
+            true
+          ]
+        },
+        {
+          "path": "split",
+          "direction": "reverse",
+          "bit": 8,
+          "launched_toward": false,
+          "detected_at_2F_4F": [
+            false,
+            false
+          ]
+        },
+        {
+          "path": "intact",
+          "direction": "forward",
+          "bit": 4,
+          "launched_toward": false,
+          "detected_at_2F_4F": [
+            false,
+            false
+          ]
+        },
+        {
+          "path": "intact",
+          "direction": "forward",
+          "bit": 8,
+          "launched_toward": true,
+          "detected_at_2F_4F": [
+            true,
+            false
+          ]
+        },
+        {
+          "path": "intact",
+          "direction": "reverse",
+          "bit": 4,
+          "launched_toward": true,
+          "detected_at_2F_4F": [
+            true,
+            false
+          ]
+        },
+        {
+          "path": "intact",
+          "direction": "reverse",
+          "bit": 8,
+          "launched_toward": false,
+          "detected_at_2F_4F": [
+            false,
+            false
+          ]
+        }
+      ],
+      "assertions": {
+        "birth_without_probe": true,
+        "both_early_probes_suppress_the_same_split": true,
+        "intact_and_split_timing_with_wrong_way_controls": true
+      }
+    }
+  ],
+  "scope": "Шаги прихода одного бита второго канала через два именованных участка при продолжающемся F в двух приготовлениях N=24. Стационарный отклик скалярного поля и его физическая связь с током частиц остаются открытыми."
+}

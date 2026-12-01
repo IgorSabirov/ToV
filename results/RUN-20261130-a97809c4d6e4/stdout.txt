@@ -1,0 +1,1459 @@
+{
+  "sizes": [
+    24,
+    48,
+    54,
+    60,
+    96,
+    120,
+    192
+  ],
+  "rows": [
+    {
+      "N0": 24,
+      "placement": "quiet",
+      "events_I2": [
+        "intact",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "d19b79f0977be3299e7c85cff978367c02a5ce1432695afbc037ee85f3d65287",
+        "geometry": {
+          "forward": 8,
+          "backward": 16,
+          "lap": 24,
+          "shortest": 8,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12687509624587967,
+          0.09760334303140819
+        ],
+        "fields": [
+          {
+            "P": 0.016329931618554526,
+            "B": 0.0054433105395181765,
+            "amplitude": 0.3333333333333334,
+            "inferred_fraction": 0.33333333333333326,
+            "equation_residual": 3.0277911687687574e-15
+          },
+          {
+            "P": 0.024014605321403718,
+            "B": 0.008004868440467909,
+            "amplitude": 0.3333333333333335,
+            "inferred_fraction": 0.33333333333333326,
+            "equation_residual": 3.552713678800501e-15
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "7c7b596acad500b009cc4c771e1ee704ab6bd8b6dcfa459d7f4b6f525e079b8e",
+        "geometry": {
+          "forward": 8,
+          "backward": 16,
+          "lap": 24,
+          "shortest": 8,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12687509624587967,
+          0.09760334303140819
+        ],
+        "fields": [
+          {
+            "P": 0.016329931618554526,
+            "B": 0.0054433105395181765,
+            "amplitude": 0.3333333333333334,
+            "inferred_fraction": 0.33333333333333326,
+            "equation_residual": 3.0277911687687574e-15
+          },
+          {
+            "P": 0.024014605321403718,
+            "B": 0.008004868440467909,
+            "amplitude": 0.3333333333333335,
+            "inferred_fraction": 0.33333333333333326,
+            "equation_residual": 3.552713678800501e-15
+          }
+        ]
+      }
+    },
+    {
+      "N0": 24,
+      "placement": "inside",
+      "events_I2": [
+        "split_to_right",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "9b05b26b2a9d3d007ea206a3e4876c2bb30e1af6279182efd14486df0e083662",
+        "geometry": {
+          "forward": 12,
+          "backward": 16,
+          "lap": 28,
+          "shortest": 12,
+          "fraction": "3/7"
+        },
+        "ratios": [
+          0.1318091240948427,
+          0.0973414790655889
+        ],
+        "fields": [
+          {
+            "P": 0.019984182050678624,
+            "B": 0.002854883150096953,
+            "amplitude": 0.14285714285714318,
+            "inferred_fraction": 0.4285714285714284,
+            "equation_residual": 3.552713678800501e-15
+          },
+          {
+            "P": 0.03284756360054074,
+            "B": 0.004692509085791543,
+            "amplitude": 0.14285714285714313,
+            "inferred_fraction": 0.42857142857142844,
+            "equation_residual": 7.105427357601002e-15
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "c4ace5dfcaf4e24e4e185921f18aa650303e25aad9e2e860e0d05e5d66f241ca",
+        "geometry": {
+          "forward": 12,
+          "backward": 17,
+          "lap": 29,
+          "shortest": 12,
+          "fraction": "12/29"
+        },
+        "ratios": [
+          0.13331058695214015,
+          0.09753840886504511
+        ],
+        "fields": [
+          {
+            "P": 0.020954337032658397,
+            "B": 0.003612816729768695,
+            "amplitude": 0.17241379310344856,
+            "inferred_fraction": 0.4137931034482757,
+            "equation_residual": 3.552713678800501e-15
+          },
+          {
+            "P": 0.03555315442478072,
+            "B": 0.0061298542111691,
+            "amplitude": 0.17241379310344856,
+            "inferred_fraction": 0.4137931034482757,
+            "equation_residual": 7.105427357601002e-15
+          }
+        ]
+      }
+    },
+    {
+      "N0": 24,
+      "placement": "outside",
+      "events_I2": [
+        "intact",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "b0b807b9e7f77beb6f52030797f6b2c0e3608c6b1bb7f9c062b407d031e13b06",
+        "geometry": {
+          "forward": 8,
+          "backward": 20,
+          "lap": 28,
+          "shortest": 8,
+          "fraction": "2/7"
+        },
+        "ratios": [
+          0.1318091240948427,
+          0.0973414790655889
+        ],
+        "fields": [
+          {
+            "P": 0.019984182050678624,
+            "B": 0.008564649450290843,
+            "amplitude": 0.42857142857142877,
+            "inferred_fraction": 0.2857142857142856,
+            "equation_residual": 3.552713678800501e-15
+          },
+          {
+            "P": 0.03284756360054074,
+            "B": 0.014077527257374609,
+            "amplitude": 0.42857142857142877,
+            "inferred_fraction": 0.2857142857142856,
+            "equation_residual": 7.105427357601002e-15
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "307bae85f3c6fcc6425be1556193a1ff965babdda88b468e582904c45e4dd37e",
+        "geometry": {
+          "forward": 8,
+          "backward": 20,
+          "lap": 28,
+          "shortest": 8,
+          "fraction": "2/7"
+        },
+        "ratios": [
+          0.1318091240948427,
+          0.0973414790655889
+        ],
+        "fields": [
+          {
+            "P": 0.019984182050678624,
+            "B": 0.008564649450290843,
+            "amplitude": 0.42857142857142877,
+            "inferred_fraction": 0.2857142857142856,
+            "equation_residual": 3.552713678800501e-15
+          },
+          {
+            "P": 0.03284756360054074,
+            "B": 0.014077527257374609,
+            "amplitude": 0.42857142857142877,
+            "inferred_fraction": 0.2857142857142856,
+            "equation_residual": 7.105427357601002e-15
+          }
+        ]
+      }
+    },
+    {
+      "N0": 48,
+      "placement": "quiet",
+      "events_I2": [
+        "intact",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "4dbd1cdb8430a949f9d618967a0c140b2000ad38cd0862ea6450ae856d256356",
+        "geometry": {
+          "forward": 16,
+          "backward": 32,
+          "lap": 48,
+          "shortest": 16,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12565071369549172,
+          0.09667565575560817
+        ],
+        "fields": [
+          {
+            "P": 0.011547005383792488,
+            "B": 0.0038490017945974975,
+            "amplitude": 0.3333333333333335,
+            "inferred_fraction": 0.33333333333333326,
+            "equation_residual": 7.105427357601002e-15
+          },
+          {
+            "P": 0.01698089027028305,
+            "B": 0.005660296756761023,
+            "amplitude": 0.3333333333333337,
+            "inferred_fraction": 0.33333333333333315,
+            "equation_residual": 1.4210854715202004e-14
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "445220c38468e1ca7f2acd9c57a51fc6c0cbeb102fbc3bc09b0a0a1873fd3a5d",
+        "geometry": {
+          "forward": 16,
+          "backward": 32,
+          "lap": 48,
+          "shortest": 16,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12565071369549172,
+          0.09667565575560817
+        ],
+        "fields": [
+          {
+            "P": 0.011547005383792488,
+            "B": 0.0038490017945974975,
+            "amplitude": 0.3333333333333335,
+            "inferred_fraction": 0.33333333333333326,
+            "equation_residual": 7.105427357601002e-15
+          },
+          {
+            "P": 0.01698089027028305,
+            "B": 0.005660296756761023,
+            "amplitude": 0.3333333333333337,
+            "inferred_fraction": 0.33333333333333315,
+            "equation_residual": 1.4210854715202004e-14
+          }
+        ]
+      }
+    },
+    {
+      "N0": 48,
+      "placement": "inside",
+      "events_I2": [
+        "split_to_right",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "c5f14b7f69f733b4069befee7a531bddff7fa08fd04ea77ee838d61caa84763e",
+        "geometry": {
+          "forward": 24,
+          "backward": 32,
+          "lap": 56,
+          "shortest": 24,
+          "fraction": "3/7"
+        },
+        "ratios": [
+          0.13086907110327803,
+          0.09665516514531175
+        ],
+        "fields": [
+          {
+            "P": 0.014130950644501199,
+            "B": 0.0020187072349287503,
+            "amplitude": 0.1428571428571434,
+            "inferred_fraction": 0.42857142857142827,
+            "equation_residual": 7.105427357601002e-15
+          },
+          {
+            "P": 0.023226734967398383,
+            "B": 0.0033181049953426374,
+            "amplitude": 0.14285714285714335,
+            "inferred_fraction": 0.4285714285714283,
+            "equation_residual": 1.4210854715202004e-14
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "4468d46995536fedfa5719c3e880994c8a1337da338fac53bd755049cef8f6dd",
+        "geometry": {
+          "forward": 24,
+          "backward": 33,
+          "lap": 57,
+          "shortest": 24,
+          "fraction": "8/19"
+        },
+        "ratios": [
+          0.13163358166918493,
+          0.09676300549778029
+        ],
+        "fields": [
+          {
+            "P": 0.01447184052058407,
+            "B": 0.002285027450618543,
+            "amplitude": 0.15789473684210567,
+            "inferred_fraction": 0.4210526315789472,
+            "equation_residual": 1.4210854715202004e-14
+          },
+          {
+            "P": 0.024162235935248123,
+            "B": 0.0038150898845128746,
+            "amplitude": 0.1578947368421058,
+            "inferred_fraction": 0.4210526315789471,
+            "equation_residual": 2.353672812205332e-14
+          }
+        ]
+      }
+    },
+    {
+      "N0": 48,
+      "placement": "outside",
+      "events_I2": [
+        "intact",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "33eaf2d4914cf3f26b57cd5746911fd5c8ff3fb5b9e225e7ce6fb0fb6b2bf6d9",
+        "geometry": {
+          "forward": 16,
+          "backward": 40,
+          "lap": 56,
+          "shortest": 16,
+          "fraction": "2/7"
+        },
+        "ratios": [
+          0.13086907110327803,
+          0.09665516514531175
+        ],
+        "fields": [
+          {
+            "P": 0.014130950644501199,
+            "B": 0.006056121704786232,
+            "amplitude": 0.4285714285714289,
+            "inferred_fraction": 0.2857142857142856,
+            "equation_residual": 7.105427357601002e-15
+          },
+          {
+            "P": 0.023226734967398383,
+            "B": 0.009954314986027885,
+            "amplitude": 0.4285714285714289,
+            "inferred_fraction": 0.2857142857142856,
+            "equation_residual": 1.4210854715202004e-14
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "e58bc138b37b1fa738289b1171a815438cab229c4f8fdf072a35f5d8c9cb75d6",
+        "geometry": {
+          "forward": 16,
+          "backward": 40,
+          "lap": 56,
+          "shortest": 16,
+          "fraction": "2/7"
+        },
+        "ratios": [
+          0.13086907110327803,
+          0.09665516514531175
+        ],
+        "fields": [
+          {
+            "P": 0.014130950644501199,
+            "B": 0.006056121704786232,
+            "amplitude": 0.4285714285714289,
+            "inferred_fraction": 0.2857142857142856,
+            "equation_residual": 7.105427357601002e-15
+          },
+          {
+            "P": 0.023226734967398383,
+            "B": 0.009954314986027885,
+            "amplitude": 0.4285714285714289,
+            "inferred_fraction": 0.2857142857142856,
+            "equation_residual": 1.4210854715202004e-14
+          }
+        ]
+      }
+    },
+    {
+      "N0": 54,
+      "placement": "quiet",
+      "events_I2": [
+        "intact",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "30def385aae66c999ba8d6aea735b6bd79aaed747bc89b80ddff950c30f0392a",
+        "geometry": {
+          "forward": 18,
+          "backward": 36,
+          "lap": 54,
+          "shortest": 18,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.1255656485491108,
+          0.09661120297038223
+        ],
+        "fields": [
+          {
+            "P": 0.010886621079036256,
+            "B": 0.0036288736930121207,
+            "amplitude": 0.3333333333333366,
+            "inferred_fraction": 0.3333333333333317,
+            "equation_residual": 7.105427357601002e-15
+          },
+          {
+            "P": 0.016009736880935606,
+            "B": 0.005336578960311917,
+            "amplitude": 0.3333333333333363,
+            "inferred_fraction": 0.3333333333333318,
+            "equation_residual": 1.4210854715202004e-14
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "61796fd66b02ad56c14d36e77d98ce2d0cd782e7bf00cc3827a086e53cc6b9c6",
+        "geometry": {
+          "forward": 18,
+          "backward": 36,
+          "lap": 54,
+          "shortest": 18,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.1255656485491108,
+          0.09661120297038223
+        ],
+        "fields": [
+          {
+            "P": 0.010886621079036256,
+            "B": 0.0036288736930121207,
+            "amplitude": 0.3333333333333366,
+            "inferred_fraction": 0.3333333333333317,
+            "equation_residual": 7.105427357601002e-15
+          },
+          {
+            "P": 0.016009736880935606,
+            "B": 0.005336578960311917,
+            "amplitude": 0.3333333333333363,
+            "inferred_fraction": 0.3333333333333318,
+            "equation_residual": 1.4210854715202004e-14
+          }
+        ]
+      }
+    },
+    {
+      "N0": 54,
+      "placement": "inside",
+      "events_I2": [
+        "split_to_right",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "c4426a9c02e64ec10bab264feca65bf51b74be4462c72faed9c2a0e107f2d260",
+        "geometry": {
+          "forward": 27,
+          "backward": 36,
+          "lap": 63,
+          "shortest": 27,
+          "fraction": "3/7"
+        },
+        "ratios": [
+          0.13080364081999443,
+          0.09660739635784334
+        ],
+        "fields": [
+          {
+            "P": 0.013322788033785558,
+            "B": 0.0019032554333979915,
+            "amplitude": 0.14285714285714696,
+            "inferred_fraction": 0.4285714285714265,
+            "equation_residual": 2.1316282072803006e-14
+          },
+          {
+            "P": 0.021898375733693316,
+            "B": 0.0031283393905277073,
+            "amplitude": 0.142857142857147,
+            "inferred_fraction": 0.4285714285714265,
+            "equation_residual": 2.842170943040401e-14
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "2b97cfd4a85c44c3499ed8c0c986f0a4ab20eae702c990decad1677b5717de72",
+        "geometry": {
+          "forward": 27,
+          "backward": 37,
+          "lap": 64,
+          "shortest": 27,
+          "fraction": "27/64"
+        },
+        "ratios": [
+          0.1314836407467901,
+          0.09670341872505299
+        ],
+        "fields": [
+          {
+            "P": 0.013608276348795354,
+            "B": 0.002126293179499335,
+            "amplitude": 0.15625000000000447,
+            "inferred_fraction": 0.4218749999999978,
+            "equation_residual": 1.4210854715202004e-14
+          },
+          {
+            "P": 0.02268046058132543,
+            "B": 0.0035438219658321902,
+            "amplitude": 0.15625000000000405,
+            "inferred_fraction": 0.421874999999998,
+            "equation_residual": 2.842170943040401e-14
+          }
+        ]
+      }
+    },
+    {
+      "N0": 54,
+      "placement": "outside",
+      "events_I2": [
+        "intact",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "f98f61714a416ddc4572e77b7eecb15bdfeec1c1bad7667b800c7b57c15074b1",
+        "geometry": {
+          "forward": 18,
+          "backward": 45,
+          "lap": 63,
+          "shortest": 18,
+          "fraction": "2/7"
+        },
+        "ratios": [
+          0.13080364081999443,
+          0.09660739635784334
+        ],
+        "fields": [
+          {
+            "P": 0.013322788033785558,
+            "B": 0.005709766300193861,
+            "amplitude": 0.4285714285714323,
+            "inferred_fraction": 0.2857142857142838,
+            "equation_residual": 2.1316282072803006e-14
+          },
+          {
+            "P": 0.021898375733693316,
+            "B": 0.00938501817158293,
+            "amplitude": 0.42857142857143227,
+            "inferred_fraction": 0.28571428571428387,
+            "equation_residual": 2.842170943040401e-14
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "96c2449f85f779a5eab4f750c757ce35db5b43e06115e724b30b42e41ca21633",
+        "geometry": {
+          "forward": 18,
+          "backward": 45,
+          "lap": 63,
+          "shortest": 18,
+          "fraction": "2/7"
+        },
+        "ratios": [
+          0.13080364081999443,
+          0.09660739635784334
+        ],
+        "fields": [
+          {
+            "P": 0.013322788033785558,
+            "B": 0.005709766300193861,
+            "amplitude": 0.4285714285714323,
+            "inferred_fraction": 0.2857142857142838,
+            "equation_residual": 2.1316282072803006e-14
+          },
+          {
+            "P": 0.021898375733693316,
+            "B": 0.00938501817158293,
+            "amplitude": 0.42857142857143227,
+            "inferred_fraction": 0.28571428571428387,
+            "equation_residual": 2.842170943040401e-14
+          }
+        ]
+      }
+    },
+    {
+      "N0": 60,
+      "placement": "quiet",
+      "events_I2": [
+        "intact",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "a6fdeaa50ca62b5ffacfad39e27e7db1a41489711db6a1be3464c7ebd6aead38",
+        "geometry": {
+          "forward": 20,
+          "backward": 40,
+          "lap": 60,
+          "shortest": 20,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12550484908298576,
+          0.09656513591737897
+        ],
+        "fields": [
+          {
+            "P": 0.01032795558988633,
+            "B": 0.0034426518632954266,
+            "amplitude": 0.3333333333333317,
+            "inferred_fraction": 0.33333333333333415,
+            "equation_residual": 1.4504651852600598e-14
+          },
+          {
+            "P": 0.015188169985126879,
+            "B": 0.005062723328375605,
+            "amplitude": 0.3333333333333319,
+            "inferred_fraction": 0.33333333333333404,
+            "equation_residual": 3.430203991855556e-14
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "6afd1c1bdc77daf368d22a99474bc9997d77c89fd3eb9fd5fab309f3fb5d6fa0",
+        "geometry": {
+          "forward": 20,
+          "backward": 40,
+          "lap": 60,
+          "shortest": 20,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12550484908298576,
+          0.09656513591737897
+        ],
+        "fields": [
+          {
+            "P": 0.01032795558988633,
+            "B": 0.0034426518632954266,
+            "amplitude": 0.3333333333333317,
+            "inferred_fraction": 0.33333333333333415,
+            "equation_residual": 1.4504651852600598e-14
+          },
+          {
+            "P": 0.015188169985126879,
+            "B": 0.005062723328375605,
+            "amplitude": 0.3333333333333319,
+            "inferred_fraction": 0.33333333333333404,
+            "equation_residual": 3.430203991855556e-14
+          }
+        ]
+      }
+    },
+    {
+      "N0": 60,
+      "placement": "inside",
+      "events_I2": [
+        "split_to_right",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "70d7fb9d836866ae0c5c1b9e5de0441de5726f8495774df18694f85b63ed2f75",
+        "geometry": {
+          "forward": 30,
+          "backward": 40,
+          "lap": 70,
+          "shortest": 30,
+          "fraction": "3/7"
+        },
+        "ratios": [
+          0.13075686565253075,
+          0.09657324718371658
+        ],
+        "fields": [
+          {
+            "P": 0.012639106491119748,
+            "B": 0.0018055866415884916,
+            "amplitude": 0.14285714285713938,
+            "inferred_fraction": 0.4285714285714303,
+            "equation_residual": 1.4210854715202004e-14
+          },
+          {
+            "P": 0.020774623312989904,
+            "B": 0.002967803330427053,
+            "amplitude": 0.14285714285713919,
+            "inferred_fraction": 0.4285714285714304,
+            "equation_residual": 1.4210854715202004e-14
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "70c3bb7454508bccbac6079347420b502841ef6b179c07ea0c2dfe01687dbadb",
+        "geometry": {
+          "forward": 30,
+          "backward": 41,
+          "lap": 71,
+          "shortest": 30,
+          "fraction": "30/71"
+        },
+        "ratios": [
+          0.131369057136233,
+          0.09665968510981898
+        ],
+        "fields": [
+          {
+            "P": 0.012882727457518174,
+            "B": 0.001995915521587279,
+            "amplitude": 0.15492957746478533,
+            "inferred_fraction": 0.42253521126760735,
+            "equation_residual": 1.4210854715202004e-14
+          },
+          {
+            "P": 0.021441077394208505,
+            "B": 0.003321857061074484,
+            "amplitude": 0.15492957746478533,
+            "inferred_fraction": 0.42253521126760735,
+            "equation_residual": 2.842170943040401e-14
+          }
+        ]
+      }
+    },
+    {
+      "N0": 60,
+      "placement": "outside",
+      "events_I2": [
+        "intact",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "d22201d420ca2ab1193ce6b505be38cb44a19b60abc9b2a4b66291518b6358a1",
+        "geometry": {
+          "forward": 20,
+          "backward": 50,
+          "lap": 70,
+          "shortest": 20,
+          "fraction": "2/7"
+        },
+        "ratios": [
+          0.13075686565253075,
+          0.09657324718371658
+        ],
+        "fields": [
+          {
+            "P": 0.012639106491119748,
+            "B": 0.0054167599247655655,
+            "amplitude": 0.42857142857142533,
+            "inferred_fraction": 0.28571428571428736,
+            "equation_residual": 1.4210854715202004e-14
+          },
+          {
+            "P": 0.020774623312989904,
+            "B": 0.008903409991281315,
+            "amplitude": 0.4285714285714251,
+            "inferred_fraction": 0.2857142857142875,
+            "equation_residual": 1.4210854715202004e-14
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "ef989350357630383d15d8e631c83fa63b32700823bc813a27664b7f2b48a019",
+        "geometry": {
+          "forward": 20,
+          "backward": 50,
+          "lap": 70,
+          "shortest": 20,
+          "fraction": "2/7"
+        },
+        "ratios": [
+          0.13075686565253075,
+          0.09657324718371658
+        ],
+        "fields": [
+          {
+            "P": 0.012639106491119748,
+            "B": 0.0054167599247655655,
+            "amplitude": 0.42857142857142533,
+            "inferred_fraction": 0.28571428571428736,
+            "equation_residual": 1.4210854715202004e-14
+          },
+          {
+            "P": 0.020774623312989904,
+            "B": 0.008903409991281315,
+            "amplitude": 0.4285714285714251,
+            "inferred_fraction": 0.2857142857142875,
+            "equation_residual": 1.4210854715202004e-14
+          }
+        ]
+      }
+    },
+    {
+      "N0": 96,
+      "placement": "quiet",
+      "events_I2": [
+        "intact",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "d60133cfe90928bebf84b5d828e893d2ded0b87c4f91165ec587fce7f3d9ed1d",
+        "geometry": {
+          "forward": 32,
+          "backward": 64,
+          "lap": 96,
+          "shortest": 32,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12534708392003702,
+          0.09644559881605423
+        ],
+        "fields": [
+          {
+            "P": 0.008164965809277428,
+            "B": 0.002721655269759094,
+            "amplitude": 0.3333333333333274,
+            "inferred_fraction": 0.3333333333333363,
+            "equation_residual": 2.842170943040401e-14
+          },
+          {
+            "P": 0.012007302660702218,
+            "B": 0.004002434220233994,
+            "amplitude": 0.3333333333333268,
+            "inferred_fraction": 0.3333333333333366,
+            "equation_residual": 2.842170943040401e-14
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "5ee1456c0b5b9f24fb0e6a90b86155496086b03c44822bef57f3dee8d04275f8",
+        "geometry": {
+          "forward": 32,
+          "backward": 64,
+          "lap": 96,
+          "shortest": 32,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12534708392003702,
+          0.09644559881605423
+        ],
+        "fields": [
+          {
+            "P": 0.008164965809277428,
+            "B": 0.002721655269759094,
+            "amplitude": 0.3333333333333274,
+            "inferred_fraction": 0.3333333333333363,
+            "equation_residual": 2.842170943040401e-14
+          },
+          {
+            "P": 0.012007302660702218,
+            "B": 0.004002434220233994,
+            "amplitude": 0.3333333333333268,
+            "inferred_fraction": 0.3333333333333366,
+            "equation_residual": 2.842170943040401e-14
+          }
+        ]
+      }
+    },
+    {
+      "N0": 96,
+      "placement": "inside",
+      "events_I2": [
+        "split_to_right",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "e2211cd64ba1c634f870562d918ca08327b51985ccf45c8f5b15ad086f0aeefd",
+        "geometry": {
+          "forward": 48,
+          "backward": 64,
+          "lap": 112,
+          "shortest": 48,
+          "fraction": "3/7"
+        },
+        "ratios": [
+          0.13063545430470613,
+          0.09648460850172186
+        ],
+        "fields": [
+          {
+            "P": 0.009992091025339496,
+            "B": 0.001427441575048457,
+            "amplitude": 0.1428571428571386,
+            "inferred_fraction": 0.4285714285714307,
+            "equation_residual": 2.842170943040401e-14
+          },
+          {
+            "P": 0.016423781800270872,
+            "B": 0.0023462545428957733,
+            "amplitude": 0.14285714285713885,
+            "inferred_fraction": 0.4285714285714306,
+            "equation_residual": 5.684341886080802e-14
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "12c2bd7af83a05237298a90133e89a909b9799c423fa88816be712ea3e8269d6",
+        "geometry": {
+          "forward": 48,
+          "backward": 65,
+          "lap": 113,
+          "shortest": 48,
+          "fraction": "48/113"
+        },
+        "ratios": [
+          0.13101797494341919,
+          0.09653825347671843
+        ],
+        "fields": [
+          {
+            "P": 0.010112243933015679,
+            "B": 0.001521311034170457,
+            "amplitude": 0.1504424778761019,
+            "inferred_fraction": 0.42477876106194906,
+            "equation_residual": 2.842170943040401e-14
+          },
+          {
+            "P": 0.016750928403202033,
+            "B": 0.0025200511757028877,
+            "amplitude": 0.15044247787610185,
+            "inferred_fraction": 0.42477876106194906,
+            "equation_residual": 5.684341886080802e-14
+          }
+        ]
+      }
+    },
+    {
+      "N0": 96,
+      "placement": "outside",
+      "events_I2": [
+        "intact",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "f291058270c7d26cc1d8bc56b3a1e51c34a350f1f364ae9c4d0464bb6b4e9e28",
+        "geometry": {
+          "forward": 32,
+          "backward": 80,
+          "lap": 112,
+          "shortest": 32,
+          "fraction": "2/7"
+        },
+        "ratios": [
+          0.13063545430470613,
+          0.09648460850172186
+        ],
+        "fields": [
+          {
+            "P": 0.009992091025339496,
+            "B": 0.004282324725145477,
+            "amplitude": 0.42857142857142644,
+            "inferred_fraction": 0.2857142857142868,
+            "equation_residual": 2.842170943040401e-14
+          },
+          {
+            "P": 0.016423781800270872,
+            "B": 0.007038763628687488,
+            "amplitude": 0.4285714285714268,
+            "inferred_fraction": 0.2857142857142866,
+            "equation_residual": 5.684341886080802e-14
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "e89e068193862a21f91f7c19c81c6b0365e875bdc9bfad741c583c73638453a3",
+        "geometry": {
+          "forward": 32,
+          "backward": 80,
+          "lap": 112,
+          "shortest": 32,
+          "fraction": "2/7"
+        },
+        "ratios": [
+          0.13063545430470613,
+          0.09648460850172186
+        ],
+        "fields": [
+          {
+            "P": 0.009992091025339496,
+            "B": 0.004282324725145477,
+            "amplitude": 0.42857142857142644,
+            "inferred_fraction": 0.2857142857142868,
+            "equation_residual": 2.842170943040401e-14
+          },
+          {
+            "P": 0.016423781800270872,
+            "B": 0.007038763628687488,
+            "amplitude": 0.4285714285714268,
+            "inferred_fraction": 0.2857142857142866,
+            "equation_residual": 5.684341886080802e-14
+          }
+        ]
+      }
+    },
+    {
+      "N0": 120,
+      "placement": "quiet",
+      "events_I2": [
+        "intact",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "282b6fbcb1b15416abab8642ce5f38f1a4a7680b03d263041f020d42570b293b",
+        "geometry": {
+          "forward": 40,
+          "backward": 80,
+          "lap": 120,
+          "shortest": 40,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.125310714152467,
+          0.09641804175004724
+        ],
+        "fields": [
+          {
+            "P": 0.007302967433402527,
+            "B": 0.0024343224778008436,
+            "amplitude": 0.33333333333333354,
+            "inferred_fraction": 0.33333333333333326,
+            "equation_residual": 5.684341886080802e-14
+          },
+          {
+            "P": 0.01073965799029805,
+            "B": 0.0035798859967660166,
+            "amplitude": 0.3333333333333333,
+            "inferred_fraction": 0.33333333333333337,
+            "equation_residual": 5.684341886080802e-14
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "c8b49e6fbefa998d87683b4874a6ae9007d034804806d942d1e2adbb3734a269",
+        "geometry": {
+          "forward": 40,
+          "backward": 80,
+          "lap": 120,
+          "shortest": 40,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.125310714152467,
+          0.09641804175004724
+        ],
+        "fields": [
+          {
+            "P": 0.007302967433402527,
+            "B": 0.0024343224778008436,
+            "amplitude": 0.33333333333333354,
+            "inferred_fraction": 0.33333333333333326,
+            "equation_residual": 5.684341886080802e-14
+          },
+          {
+            "P": 0.01073965799029805,
+            "B": 0.0035798859967660166,
+            "amplitude": 0.3333333333333333,
+            "inferred_fraction": 0.33333333333333337,
+            "equation_residual": 5.684341886080802e-14
+          }
+        ]
+      }
+    },
+    {
+      "N0": 120,
+      "placement": "inside",
+      "events_I2": [
+        "split_to_right",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "e75b2542e020b9f7d5c927d9131d13784433a94dd375996bdbb34015380eb69e",
+        "geometry": {
+          "forward": 60,
+          "backward": 80,
+          "lap": 140,
+          "shortest": 60,
+          "fraction": "3/7"
+        },
+        "ratios": [
+          0.13060745762658302,
+          0.09646416902548365
+        ],
+        "fields": [
+          {
+            "P": 0.008937197908009646,
+            "B": 0.0012767425582871038,
+            "amplitude": 0.14285714285714415,
+            "inferred_fraction": 0.42857142857142794,
+            "equation_residual": 3.127527666370656e-14
+          },
+          {
+            "P": 0.014689877021211202,
+            "B": 0.002098553860173053,
+            "amplitude": 0.14285714285714451,
+            "inferred_fraction": 0.4285714285714277,
+            "equation_residual": 1.1567590866308659e-13
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "780f42d507d19cdbb33862b8f90f7d5789e13485bf6dad6624c69fd0c73e520e",
+        "geometry": {
+          "forward": 60,
+          "backward": 81,
+          "lap": 141,
+          "shortest": 60,
+          "fraction": "20/47"
+        },
+        "ratios": [
+          0.13091330845575752,
+          0.09650686860339215
+        ],
+        "fields": [
+          {
+            "P": 0.009023119594371777,
+            "B": 0.0013438688757575132,
+            "amplitude": 0.14893617021276756,
+            "inferred_fraction": 0.4255319148936162,
+            "equation_residual": 4.263256414560601e-14
+          },
+          {
+            "P": 0.014923455189995766,
+            "B": 0.0022226422623398217,
+            "amplitude": 0.14893617021276775,
+            "inferred_fraction": 0.42553191489361614,
+            "equation_residual": 5.684341886080802e-14
+          }
+        ]
+      }
+    },
+    {
+      "N0": 120,
+      "placement": "outside",
+      "events_I2": [
+        "intact",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "6f665af955557d72d70fdb32ccbcb0c7dffd595bebb58c047f1442162a96077b",
+        "geometry": {
+          "forward": 40,
+          "backward": 100,
+          "lap": 140,
+          "shortest": 40,
+          "fraction": "2/7"
+        },
+        "ratios": [
+          0.13060745762658302,
+          0.09646416902548365
+        ],
+        "fields": [
+          {
+            "P": 0.008937197908009646,
+            "B": 0.0038302276748613103,
+            "amplitude": 0.4285714285714323,
+            "inferred_fraction": 0.2857142857142838,
+            "equation_residual": 3.127527666370656e-14
+          },
+          {
+            "P": 0.014689877021211202,
+            "B": 0.006295661580519147,
+            "amplitude": 0.42857142857143266,
+            "inferred_fraction": 0.2857142857142837,
+            "equation_residual": 1.1567590866308659e-13
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "b920be8b018c6b0c4e9a3a4d18b5c3a9e5f45db601f5e4a88eaa6072018ec06f",
+        "geometry": {
+          "forward": 40,
+          "backward": 100,
+          "lap": 140,
+          "shortest": 40,
+          "fraction": "2/7"
+        },
+        "ratios": [
+          0.13060745762658302,
+          0.09646416902548365
+        ],
+        "fields": [
+          {
+            "P": 0.008937197908009646,
+            "B": 0.0038302276748613103,
+            "amplitude": 0.4285714285714323,
+            "inferred_fraction": 0.2857142857142838,
+            "equation_residual": 3.127527666370656e-14
+          },
+          {
+            "P": 0.014689877021211202,
+            "B": 0.006295661580519147,
+            "amplitude": 0.42857142857143266,
+            "inferred_fraction": 0.2857142857142837,
+            "equation_residual": 1.1567590866308659e-13
+          }
+        ]
+      }
+    },
+    {
+      "N0": 192,
+      "placement": "quiet",
+      "events_I2": [
+        "intact",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "5612c35e8108d04a9e101df3420d6ed31544f00d3cae690030c76419e40d81fb",
+        "geometry": {
+          "forward": 64,
+          "backward": 128,
+          "lap": 192,
+          "shortest": 64,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12527132945610014,
+          0.09638820027468885
+        ],
+        "fields": [
+          {
+            "P": 0.005773502691896302,
+            "B": 0.0019245008972986674,
+            "amplitude": 0.333333333333316,
+            "inferred_fraction": 0.33333333333334203,
+            "equation_residual": 5.684341886080802e-14
+          },
+          {
+            "P": 0.008490445135141649,
+            "B": 0.0028301483783804053,
+            "amplitude": 0.33333333333331633,
+            "inferred_fraction": 0.3333333333333418,
+            "equation_residual": 1.1368683772161603e-13
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "f871efa4667351bf8429991bf056dda0668eb1cccd82505b9aa1c5403dac7ca0",
+        "geometry": {
+          "forward": 64,
+          "backward": 128,
+          "lap": 192,
+          "shortest": 64,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12527132945610014,
+          0.09638820027468885
+        ],
+        "fields": [
+          {
+            "P": 0.005773502691896302,
+            "B": 0.0019245008972986674,
+            "amplitude": 0.333333333333316,
+            "inferred_fraction": 0.33333333333334203,
+            "equation_residual": 5.684341886080802e-14
+          },
+          {
+            "P": 0.008490445135141649,
+            "B": 0.0028301483783804053,
+            "amplitude": 0.33333333333331633,
+            "inferred_fraction": 0.3333333333333418,
+            "equation_residual": 1.1368683772161603e-13
+          }
+        ]
+      }
+    },
+    {
+      "N0": 192,
+      "placement": "inside",
+      "events_I2": [
+        "split_to_right",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "67e31edb4733904dee2c1e0e253d28eb245aaeb4b5330b201f4e37c807991e61",
+        "geometry": {
+          "forward": 96,
+          "backward": 128,
+          "lap": 224,
+          "shortest": 96,
+          "fraction": "3/7"
+        },
+        "ratios": [
+          0.13057713690961076,
+          0.09644203285778559
+        ],
+        "fields": [
+          {
+            "P": 0.007065475322251059,
+            "B": 0.001009353617464312,
+            "amplitude": 0.14285714285712517,
+            "inferred_fraction": 0.42857142857143743,
+            "equation_residual": 5.684341886080802e-14
+          },
+          {
+            "P": 0.011613367483700432,
+            "B": 0.0016590524976712816,
+            "amplitude": 0.1428571428571249,
+            "inferred_fraction": 0.42857142857143754,
+            "equation_residual": 1.1368683772161603e-13
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "71fc818f42df45096bff12f8329569c5febc78013e7bb6c1b1853b7d04a3a3c3",
+        "geometry": {
+          "forward": 96,
+          "backward": 129,
+          "lap": 225,
+          "shortest": 96,
+          "fraction": "32/75"
+        },
+        "ratios": [
+          0.13076805578874667,
+          0.09646844869292297
+        ],
+        "fields": [
+          {
+            "P": 0.007107890707357902,
+            "B": 0.0010424906370790285,
+            "amplitude": 0.14666666666664832,
+            "inferred_fraction": 0.42666666666667585,
+            "equation_residual": 1.0480505352461478e-13
+          },
+          {
+            "P": 0.011728404709974397,
+            "B": 0.0017201660241293563,
+            "amplitude": 0.14666666666664774,
+            "inferred_fraction": 0.42666666666667613,
+            "equation_residual": 2.2737367544323206e-13
+          }
+        ]
+      }
+    },
+    {
+      "N0": 192,
+      "placement": "outside",
+      "events_I2": [
+        "intact",
+        "intact"
+      ],
+      "first": {
+        "state_and_markers_sha256": "e868250f8d69dd2fb76ae4a0a082e85215355c4c14c79c17cb575274bb777194",
+        "geometry": {
+          "forward": 64,
+          "backward": 160,
+          "lap": 224,
+          "shortest": 64,
+          "fraction": "2/7"
+        },
+        "ratios": [
+          0.13057713690961076,
+          0.09644203285778559
+        ],
+        "fields": [
+          {
+            "P": 0.007065475322251059,
+            "B": 0.0030280608523931543,
+            "amplitude": 0.4285714285714064,
+            "inferred_fraction": 0.2857142857142968,
+            "equation_residual": 5.684341886080802e-14
+          },
+          {
+            "P": 0.011613367483700432,
+            "B": 0.004977157493014212,
+            "amplitude": 0.4285714285714063,
+            "inferred_fraction": 0.28571428571429686,
+            "equation_residual": 1.1368683772161603e-13
+          }
+        ]
+      },
+      "second": {
+        "state_and_markers_sha256": "9c04a292ca9ce42e3cc337170e9b3db0fb91242a6b9f91d9172321a12eec2671",
+        "geometry": {
+          "forward": 64,
+          "backward": 160,
+          "lap": 224,
+          "shortest": 64,
+          "fraction": "2/7"
+        },
+        "ratios": [
+          0.13057713690961076,
+          0.09644203285778559
+        ],
+        "fields": [
+          {
+            "P": 0.007065475322251059,
+            "B": 0.0030280608523931543,
+            "amplitude": 0.4285714285714064,
+            "inferred_fraction": 0.2857142857142968,
+            "equation_residual": 5.684341886080802e-14
+          },
+          {
+            "P": 0.011613367483700432,
+            "B": 0.004977157493014212,
+            "amplitude": 0.4285714285714063,
+            "inferred_fraction": 0.28571428571429686,
+            "equation_residual": 1.1368683772161603e-13
+          }
+        ]
+      }
+    }
+  ],
+  "g_order": [
+    1,
+    2
+  ],
+  "max_fraction_error": 1.1157741397482823e-14,
+  "assertions": {
+    "continued from published first step": true,
+    "predicted material events": true,
+    "predicted second geometry": true,
+    "recovered distance from scalar field": true,
+    "source equation solved": true,
+    "contact independent response": true,
+    "cyclic presentation": true
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}

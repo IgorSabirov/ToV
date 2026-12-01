@@ -8,7 +8,7 @@
     "OPEN"
   ],
   "blocks": [],
-  "inventory_scope": "Подготовки Q4/Q7 по Sol, именованной динамике R130 и часам на одном генераторе вакуумного конуса.",
+  "inventory_scope": "Подготовки Q4/Q7 по Sol, именованной динамике R130 и часам на одном генераторе вакуумного конуса. От Q03 получен континуальный спектральный контроль для G4. Для того же скалярного носителя зарегистрированы независимые дуги между двумя переносимыми b-портами на одном ходе R130. Для F и F² включено восстановление относительного расстояния по двум амплитудам поля. На том же F отдельно проверены эффективные коэффициенты и длины неоднородных путей.",
   "inputs": {
     "Q-04": [
       "cell_index",
@@ -29,6 +29,21 @@
     "Q-07": [
       "orbit_spectrum",
       "six_cycle_phase_ambiguity"
+    ],
+    "Q-03": [
+      "marked_circle_gap_ratio",
+      "marked_circle_paired_distance",
+      "marked_circle_two_point",
+      "marked_circle_split_conductance",
+      "marked_circle_split_pulse",
+      "marked_circle_split_reservoir",
+      "marked_circle_collision_flux",
+      "marked_circle_address_duration",
+      "marked_circle_crossed_a1",
+      "marked_circle_crossed_arc",
+      "marked_circle_before_i4",
+      "marked_circle_source23",
+      "marked_circle_right_a1"
     ]
   },
   "residuals": [

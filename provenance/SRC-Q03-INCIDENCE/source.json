@@ -1,0 +1,20 @@
+{
+  "id": "SRC-Q03-INCIDENCE",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "27b931c71c9c17c3fc3657c5ac868d431ad883a4",
+  "path": "analysis/ADD_CONNES_PORT_TRANSPORT_20261120/REPORT.md",
+  "pr": null,
+  "sha256": "9c30ac53ddbe70f791c2a742c3696482743dfb758006cc320ec45bd648eafdd0",
+  "line_count": 74,
+  "excerpts": [
+    {
+      "lines": [
+        19,
+        25
+      ],
+      "file": "provenance/SRC-Q03-INCIDENCE/19-25.txt",
+      "sha256": "52c911e52fe6e7bd12797eba0e0ac121b4059299ed96d9ae588e230fa1abb33c"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}

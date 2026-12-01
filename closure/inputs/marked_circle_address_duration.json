@@ -1,0 +1,765 @@
+{
+  "id": "marked_circle_address_duration",
+  "producer": "Q-03",
+  "consumer": "Q10",
+  "interface": "IF-Q03-Q10-CIRCLE",
+  "version": 1,
+  "design_commit": "8e714ef893963f8e8a900a8c933323d18c8ce9cc",
+  "source_manifest": "results/RUN-20261130-be33720b92ca/manifest.json",
+  "source_stdout": "results/RUN-20261130-be33720b92ca/stdout.txt",
+  "rows": [
+    {
+      "placement": "reference",
+      "split_sites": [
+        3,
+        13,
+        19
+      ],
+      "addresses": [
+        [
+          "1/3",
+          "1/3"
+        ],
+        [
+          "1/3",
+          "2/3"
+        ],
+        [
+          "2/3",
+          "1/3"
+        ],
+        [
+          "2/3",
+          "2/3"
+        ]
+      ],
+      "all_address_series_identical": true,
+      "periods": [
+        {
+          "end": 4,
+          "histories_per_path": 4,
+          "ratio": {
+            "1/8": {
+              "block": [
+                "1",
+                "1"
+              ],
+              "cumulative": [
+                "1",
+                "1"
+              ]
+            },
+            "1/4": {
+              "block": [
+                "1",
+                "1"
+              ],
+              "cumulative": [
+                "1",
+                "1"
+              ]
+            }
+          },
+          "zero_bias_means": {
+            "intact": [
+              "0",
+              "0",
+              "0"
+            ],
+            "split": [
+              "1/64",
+              "-1/64",
+              "1/8"
+            ]
+          }
+        },
+        {
+          "end": 8,
+          "histories_per_path": 16,
+          "ratio": {
+            "1/8": {
+              "block": [
+                "497/512",
+                "497/512"
+              ],
+              "cumulative": [
+                "1009/1024",
+                "1009/1024"
+              ]
+            },
+            "1/4": {
+              "block": [
+                "125/128",
+                "125/128"
+              ],
+              "cumulative": [
+                "253/256",
+                "253/256"
+              ]
+            }
+          },
+          "zero_bias_means": {
+            "intact": [
+              "1/64",
+              "-1/64",
+              "1/8"
+            ],
+            "split": [
+              "1/256",
+              "-1/256",
+              "5/32"
+            ]
+          }
+        },
+        {
+          "end": 12,
+          "histories_per_path": 64,
+          "ratio": {
+            "1/8": {
+              "block": [
+                "1",
+                "1"
+              ],
+              "cumulative": [
+                "502/507",
+                "502/507"
+              ]
+            },
+            "1/4": {
+              "block": [
+                "1",
+                "1"
+              ],
+              "cumulative": [
+                "126/127",
+                "126/127"
+              ]
+            }
+          },
+          "zero_bias_means": {
+            "intact": [
+              "79/16384",
+              "-79/16384",
+              "335/2048"
+            ],
+            "split": [
+              "1/256",
+              "-1/256",
+              "3/16"
+            ]
+          }
+        },
+        {
+          "end": 16,
+          "histories_per_path": 256,
+          "ratio": {
+            "1/8": {
+              "block": [
+                "32571392/32517167",
+                "32571392/32517167"
+              ],
+              "cumulative": [
+                "131268608/132197423",
+                "131268608/132197423"
+              ]
+            },
+            "1/4": {
+              "block": [
+                "512000/511451",
+                "512000/511451"
+              ],
+              "cumulative": [
+                "2060288/2072027",
+                "2060288/2072027"
+              ]
+            }
+          },
+          "zero_bias_means": {
+            "intact": [
+              "4909/262144",
+              "-4909/262144",
+              "10269/32768"
+            ],
+            "split": [
+              "1/256",
+              "-1/256",
+              "7/32"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "placement": "near_left",
+      "split_sites": [
+        3,
+        16,
+        19
+      ],
+      "addresses": [
+        [
+          "1/3",
+          "1/3"
+        ],
+        [
+          "1/3",
+          "2/3"
+        ],
+        [
+          "2/3",
+          "1/3"
+        ],
+        [
+          "2/3",
+          "2/3"
+        ]
+      ],
+      "all_address_series_identical": true,
+      "periods": [
+        {
+          "end": 4,
+          "histories_per_path": 4,
+          "ratio": {
+            "1/8": {
+              "block": [
+                "1",
+                "1"
+              ],
+              "cumulative": [
+                "1",
+                "1"
+              ]
+            },
+            "1/4": {
+              "block": [
+                "1",
+                "1"
+              ],
+              "cumulative": [
+                "1",
+                "1"
+              ]
+            }
+          },
+          "zero_bias_means": {
+            "intact": [
+              "0",
+              "0",
+              "0"
+            ],
+            "split": [
+              "1/64",
+              "-1/64",
+              "1/8"
+            ]
+          }
+        },
+        {
+          "end": 8,
+          "histories_per_path": 16,
+          "ratio": {
+            "1/8": {
+              "block": [
+                "497/512",
+                "497/512"
+              ],
+              "cumulative": [
+                "1009/1024",
+                "1009/1024"
+              ]
+            },
+            "1/4": {
+              "block": [
+                "125/128",
+                "125/128"
+              ],
+              "cumulative": [
+                "253/256",
+                "253/256"
+              ]
+            }
+          },
+          "zero_bias_means": {
+            "intact": [
+              "1/64",
+              "-1/64",
+              "1/8"
+            ],
+            "split": [
+              "1/256",
+              "-1/256",
+              "5/32"
+            ]
+          }
+        },
+        {
+          "end": 12,
+          "histories_per_path": 64,
+          "ratio": {
+            "1/8": {
+              "block": [
+                "1",
+                "1"
+              ],
+              "cumulative": [
+                "502/507",
+                "502/507"
+              ]
+            },
+            "1/4": {
+              "block": [
+                "1",
+                "1"
+              ],
+              "cumulative": [
+                "126/127",
+                "126/127"
+              ]
+            }
+          },
+          "zero_bias_means": {
+            "intact": [
+              "79/16384",
+              "-79/16384",
+              "335/2048"
+            ],
+            "split": [
+              "19/1024",
+              "-19/1024",
+              "39/128"
+            ]
+          }
+        },
+        {
+          "end": 16,
+          "histories_per_path": 256,
+          "ratio": {
+            "1/8": {
+              "block": [
+                "31645952/32517167",
+                "31645952/32517167"
+              ],
+              "cumulative": [
+                "130343168/132197423",
+                "130343168/132197423"
+              ]
+            },
+            "1/4": {
+              "block": [
+                "500288/511451",
+                "500288/511451"
+              ],
+              "cumulative": [
+                "2048576/2072027",
+                "2048576/2072027"
+              ]
+            }
+          },
+          "zero_bias_means": {
+            "intact": [
+              "271/65536",
+              "-271/65536",
+              "1611/8192"
+            ],
+            "split": [
+              "31/4096",
+              "-31/4096",
+              "187/512"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "placement": "near_right",
+      "split_sites": [
+        3,
+        19,
+        23
+      ],
+      "addresses": [
+        [
+          "1/3",
+          "1/3"
+        ],
+        [
+          "1/3",
+          "2/3"
+        ],
+        [
+          "2/3",
+          "1/3"
+        ],
+        [
+          "2/3",
+          "2/3"
+        ]
+      ],
+      "all_address_series_identical": true,
+      "periods": [
+        {
+          "end": 4,
+          "histories_per_path": 4,
+          "ratio": {
+            "1/8": {
+              "block": [
+                "1",
+                "1"
+              ],
+              "cumulative": [
+                "1",
+                "1"
+              ]
+            },
+            "1/4": {
+              "block": [
+                "1",
+                "1"
+              ],
+              "cumulative": [
+                "1",
+                "1"
+              ]
+            }
+          },
+          "zero_bias_means": {
+            "intact": [
+              "0",
+              "0",
+              "0"
+            ],
+            "split": [
+              "1/64",
+              "-1/64",
+              "1/8"
+            ]
+          }
+        },
+        {
+          "end": 8,
+          "histories_per_path": 16,
+          "ratio": {
+            "1/8": {
+              "block": [
+                "497/512",
+                "497/512"
+              ],
+              "cumulative": [
+                "1009/1024",
+                "1009/1024"
+              ]
+            },
+            "1/4": {
+              "block": [
+                "125/128",
+                "125/128"
+              ],
+              "cumulative": [
+                "253/256",
+                "253/256"
+              ]
+            }
+          },
+          "zero_bias_means": {
+            "intact": [
+              "0",
+              "0",
+              "0"
+            ],
+            "split": [
+              "1/256",
+              "-1/256",
+              "5/32"
+            ]
+          }
+        },
+        {
+          "end": 12,
+          "histories_per_path": 64,
+          "ratio": {
+            "1/8": {
+              "block": [
+                "497/512",
+                "497/512"
+              ],
+              "cumulative": [
+                "251/256",
+                "251/256"
+              ]
+            },
+            "1/4": {
+              "block": [
+                "125/128",
+                "125/128"
+              ],
+              "cumulative": [
+                "63/64",
+                "63/64"
+              ]
+            }
+          },
+          "zero_bias_means": {
+            "intact": [
+              "1/16384",
+              "-1/16384",
+              "1/2048"
+            ],
+            "split": [
+              "1/256",
+              "-1/256",
+              "3/16"
+            ]
+          }
+        },
+        {
+          "end": 16,
+          "histories_per_path": 256,
+          "ratio": {
+            "1/8": {
+              "block": [
+                "32571392/33551057",
+                "32571392/33551057"
+              ],
+              "cumulative": [
+                "131268608/134214353",
+                "131268608/134214353"
+              ]
+            },
+            "1/4": {
+              "block": [
+                "512000/524261",
+                "512000/524261"
+              ],
+              "cumulative": [
+                "2060288/2097125",
+                "2060288/2097125"
+              ]
+            }
+          },
+          "zero_bias_means": {
+            "intact": [
+              "1/65536",
+              "-1/65536",
+              "5/8192"
+            ],
+            "split": [
+              "1/256",
+              "-1/256",
+              "7/32"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "post_hoc_trace_code": "experiments/EXP-q03-address-duration/trace.py",
+  "post_hoc_trace": [
+    {
+      "placement": "reference",
+      "path": "intact",
+      "addresses": [
+        "1/3",
+        "2/3"
+      ],
+      "periods": [
+        {
+          "start_F": 0,
+          "command": "none",
+          "initial_names": [
+            "v(r(20),l(21))",
+            "v(r(21),l(22))"
+          ],
+          "initial_words": [
+            0,
+            0
+          ],
+          "emitted": [
+            0,
+            0
+          ],
+          "absorptions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "current_counts": [
+            0,
+            0
+          ],
+          "stock": 0
+        },
+        {
+          "start_F": 4,
+          "command": "both",
+          "initial_names": [
+            "v(r(20),l(21))",
+            "v(r(21),l(22))"
+          ],
+          "initial_words": [
+            0,
+            2
+          ],
+          "emitted": [
+            1,
+            1
+          ],
+          "absorptions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "current_counts": [
+            1,
+            -1
+          ],
+          "stock": 2
+        },
+        {
+          "start_F": 8,
+          "command": "left",
+          "initial_names": [
+            "v(r(20),l(l(21)))",
+            "v(r(r(21)),l(22))"
+          ],
+          "initial_words": [
+            0,
+            0
+          ],
+          "emitted": [
+            1,
+            0
+          ],
+          "absorptions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "current_counts": [
+            1,
+            0
+          ],
+          "stock": 3
+        }
+      ]
+    },
+    {
+      "placement": "near_right",
+      "path": "intact",
+      "addresses": [
+        "1/3",
+        "2/3"
+      ],
+      "periods": [
+        {
+          "start_F": 0,
+          "command": "none",
+          "initial_names": [
+            "v(r(20),l(21))",
+            "v(r(21),l(22))"
+          ],
+          "initial_words": [
+            0,
+            0
+          ],
+          "emitted": [
+            0,
+            0
+          ],
+          "absorptions": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "current_counts": [
+            0,
+            0
+          ],
+          "stock": 0
+        },
+        {
+          "start_F": 4,
+          "command": "both",
+          "initial_names": [
+            "v(r(20),l(l(21)))",
+            "v(r(r(21)),l(22))"
+          ],
+          "initial_words": [
+            1,
+            2
+          ],
+          "emitted": [
+            1,
+            1
+          ],
+          "absorptions": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "current_counts": [
+            0,
+            0
+          ],
+          "stock": 0
+        },
+        {
+          "start_F": 8,
+          "command": "left",
+          "initial_names": [
+            "v(r(20),l(21))",
+            "v(r(21),l(22))"
+          ],
+          "initial_words": [
+            0,
+            0
+          ],
+          "emitted": [
+            1,
+            0
+          ],
+          "absorptions": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "current_counts": [
+            1,
+            1
+          ],
+          "stock": 0
+        }
+      ]
+    }
+  ],
+  "scope": "Конечные отклики за 4–16 шагов на двух участках при четырёх парах начальных адресов, одном опорном и двух новых размещениях. Контакты задают p=1/4+ψ. Стационарная скалярная проводимость открыта."
+}

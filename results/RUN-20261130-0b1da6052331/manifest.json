@@ -1,0 +1,318 @@
+{
+  "run_id": "RUN-20261130-0b1da6052331",
+  "experiment_id": "EXP-q03-marked-circle",
+  "experiment_version": 2,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "8fbd9af2a37339ce97e25ede4a4aeb7ce00985de",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q03-marked-circle/protocol.json",
+        "sha256": "886a67e6f160b70ca681941818284eadfb1e8af8b2de4c6b1461a15fd6b7d923"
+      },
+      {
+        "path": "experiments/EXP-q03-marked-circle/check.py",
+        "sha256": "fc0e3f36a0d71a21340c37c67f2b7d88efcae6366ce64e65ae7d1c7858c6c508"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "886a67e6f160b70ca681941818284eadfb1e8af8b2de4c6b1461a15fd6b7d923",
+    "config_path": "experiments/EXP-q03-marked-circle/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q03-marked-circle/preparations.json",
+        "sha256": "2c53e129f73c90bb22b9829570bd6c9133a7d8fc76a28a9c55aba068b43fbfce"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q03-marked-circle/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T19:17:58.407356+00:00",
+    "finished_at_utc": "2026-11-30T19:17:58.921496+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "profile": "fast",
+      "u": 2,
+      "h": 0.5,
+      "regular_sizes": [
+        24,
+        48,
+        96
+      ],
+      "independent_sizes": [
+        53
+      ],
+      "preparations": [
+        {
+          "g": 1,
+          "continuum_active": [
+            -2.0681803996359807,
+            7.820854610660224,
+            86.82253782120169,
+            244.73874003269646
+          ],
+          "continuum_nodal": [
+            9.869604401089358,
+            88.82643960980423,
+            246.74011002723395
+          ],
+          "continuum_ratio": 0.12524609154046618,
+          "predicted_coefficient": 0.9302454840417214,
+          "matrices": [
+            {
+              "N": 24,
+              "active": [
+                -2.0681323805933305,
+                7.8072235772764635,
+                85.68735362114548,
+                236.0560967706552
+              ],
+              "nodal": [
+                9.855519697369951,
+                87.6907785469971,
+                238.0569519844965
+              ],
+              "nodal_max_residual": 5.968558980384842e-13,
+              "ratio": 0.12687509624588472,
+              "ratio_minus_limit": 0.0016290047054185464,
+              "scaled_error": 0.9383067103210827,
+              "coefficient_residual": 0.008061226279361344
+            },
+            {
+              "N": 48,
+              "active": [
+                -2.0681683870994734,
+                7.817445011338495,
+                86.53764169440515,
+                242.54471114076483
+              ],
+              "nodal": [
+                9.866081716515914,
+                88.54142790191506,
+                244.5459632865547
+              ],
+              "nodal_max_residual": 1.6200374375330284e-12,
+              "ratio": 0.12565071369552583,
+              "ratio_minus_limit": 0.00040462215505965293,
+              "scaled_error": 0.9322494452574404,
+              "coefficient_residual": 0.0020039612157189968
+            },
+            {
+              "N": 53,
+              "active": [
+                -2.0681705463205646,
+                7.818057896166847,
+                86.58880592868601,
+                242.937996498924
+              ],
+              "nodal": [
+                9.866714948043189,
+                88.59261309040207,
+                244.93927033449575
+              ],
+              "nodal_max_residual": 1.2221335055073723e-12,
+              "ratio": 0.1255778425621806,
+              "ratio_minus_limit": 0.00033175102171442705,
+              "scaled_error": 0.9318886199958256,
+              "coefficient_residual": 0.0016431359541042578,
+              "active_minus_prediction": [
+                4.694022948115162e-13,
+                3.559819106158102e-12,
+                -1.3522436859148002e-07,
+                -8.253987715534095e-06
+              ]
+            },
+            {
+              "N": 96,
+              "active": [
+                -2.0681773960139624,
+                7.820002095771786,
+                86.75124486285385,
+                244.18876184602868
+              ],
+              "nodal": [
+                9.86872363562947,
+                88.75511797806296,
+                246.19010301150763
+              ],
+              "nodal_max_residual": 4.035882739117369e-12,
+              "ratio": 0.1253470839199813,
+              "ratio_minus_limit": 0.00010099237951513573,
+              "scaled_error": 0.9307457696114909,
+              "coefficient_residual": 0.0005002855697695541
+            }
+          ],
+          "richardson": {
+            "24": 0.12524258617873954,
+            "48": 0.1252458739947998
+          },
+          "raw_error_factor": 4.025989889699402,
+          "richardson_error_factor": 16.11322250232154
+        },
+        {
+          "g": 2,
+          "continuum_active": [
+            -2.093470906636577,
+            5.515526479952027,
+            84.80107756306276,
+            242.7312069349901
+          ],
+          "continuum_nodal": [
+            9.869604401089358,
+            88.82643960980423,
+            246.74011002723395
+          ],
+          "continuum_ratio": 0.09636907769257651,
+          "predicted_coefficient": 0.7048403245449469,
+          "matrices": [
+            {
+              "N": 24,
+              "active": [
+                -2.0933799514752707,
+                5.503601517963167,
+                83.66751713339086,
+                234.0503108657257
+              ],
+              "nodal": [
+                9.855519697369951,
+                87.6907785469971,
+                238.0569519844965
+              ],
+              "nodal_max_residual": 5.968558980384842e-13,
+              "ratio": 0.09760334303140601,
+              "ratio_minus_limit": 0.0012342653388295044,
+              "scaled_error": 0.7109368351657945,
+              "coefficient_residual": 0.006096510620847595
+            },
+            {
+              "N": 48,
+              "active": [
+                -2.0934481482296414,
+                5.512542536044778,
+                84.51657484615572,
+                240.53757687589317
+              ],
+              "nodal": [
+                9.866081716515914,
+                88.54142790191506,
+                244.5459632865547
+              ],
+              "nodal_max_residual": 1.6200374375330284e-12,
+              "ratio": 0.09667565575562687,
+              "ratio_minus_limit": 0.0003065780630503584,
+              "scaled_error": 0.7063558572680257,
+              "coefficient_residual": 0.0015155327230788052
+            },
+            {
+              "N": 53,
+              "active": [
+                -2.093452238752387,
+                5.513078854438735,
+                84.56766774883903,
+                240.93078876947243
+              ],
+              "nodal": [
+                9.866714948043189,
+                88.59261309040207,
+                244.93927033449575
+              ],
+              "nodal_max_residual": 1.2221335055073723e-12,
+              "ratio": 0.09662044222647474,
+              "ratio_minus_limit": 0.0002513645338982351,
+              "scaled_error": 0.7060829757201423,
+              "coefficient_residual": 0.0012426511751953973
+            },
+            {
+              "N": 96,
+              "active": [
+                -2.0934652158076252,
+                5.514780324992563,
+                84.72988219089832,
+                242.18132623751728
+              ],
+              "nodal": [
+                9.86872363562947,
+                88.75511797806296,
+                246.19010301150763
+              ],
+              "nodal_max_residual": 4.035882739117369e-12,
+              "ratio": 0.09644559881611504,
+              "ratio_minus_limit": 7.652112353853657e-05,
+              "scaled_error": 0.7052186745311531,
+              "coefficient_residual": 0.0003783499862061168
+            }
+          ],
+          "richardson": {
+            "24": 0.09636642666370049,
+            "48": 0.0963689131696111
+          },
+          "raw_error_factor": 4.025941473270918,
+          "richardson_error_factor": 16.113427505446392
+        }
+      ],
+      "contact_shift": -0.028877013847889668,
+      "finite_contact_shift_at_largest_N": -0.028901485103866267,
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      },
+      "assertions": {
+        "g=1 nodal levels": true,
+        "g=1 gap ratio convergence": true,
+        "g=1 Richardson convergence": true,
+        "g=1 predicted error coefficient on new sizes": true,
+        "archived continuum levels": true,
+        "archived correction predicts independent matrices": true,
+        "g=2 nodal levels": true,
+        "g=2 gap ratio convergence": true,
+        "g=2 Richardson convergence": true,
+        "g=2 predicted error coefficient on new sizes": true,
+        "contact shift at fixed geometry": true
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "6766daca5bb8fe174f7f295d289225b54cb05e406882f49a469c39686e0176f0"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "При g=1 и 2 максимум узловой ошибки <2e-8, отношение ошибок последней доступной пары при удвоении N лежит в (3.8,4.2), после Ричардсона в (14,18). На новых сетках N=53 (fast) и 53,101,157 (deep) проверяется коэффициент C, вычисленный из производной секулярного уравнения и точной узловой дисперсии. Для каждой строки |N²(R_N−R)−C|<0.01. Для g=1 архивные e,A,B дают ошибку <0.002 исходной для каждой ветви и независимого N. Смена контакта на той же окружности уменьшает предельное отношение более чем на 0.01, конечная разность на старшей сетке отличается от предельной менее чем на 0.0002.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Низкие фиксированные моды одной отмеченной окружности при заданной длине, фазе и контактах. Нормировка безразмерна. Изменение сетки не задаёт эволюцию геометрии, часы или слабополевой предел ОТО."
+    ],
+    "next_test": "На носителе с заданным правилом переноса отметки проверить применимость того же отношения на двух историях уточнения с одним именованным концом."
+  }
+}

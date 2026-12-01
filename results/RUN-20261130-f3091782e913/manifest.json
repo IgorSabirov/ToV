@@ -1,0 +1,591 @@
+{
+  "run_id": "RUN-20261130-f3091782e913",
+  "experiment_id": "EXP-q03-paired-distance",
+  "experiment_version": 2,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "afc17e38724674bd6504cb4a01e15f692c1c501e",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q03-paired-distance/protocol.json",
+        "sha256": "b615ef8d36dc3499681e8d485524e1627b2af50888ef32017c8af77053ff4cc9"
+      },
+      {
+        "path": "experiments/EXP-q03-paired-distance/check.py",
+        "sha256": "3d9f7b89b93294929c5be2bedbf824d8bca4746c3e9d17c3ad610fcec8bce27d"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q03-marked-circle/check.py",
+        "sha256": "fc0e3f36a0d71a21340c37c67f2b7d88efcae6366ce64e65ae7d1c7858c6c508"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "b615ef8d36dc3499681e8d485524e1627b2af50888ef32017c8af77053ff4cc9",
+    "config_path": "experiments/EXP-q03-paired-distance/protocol.json",
+    "data": [
+      {
+        "path": "results/RUN-20261130-84de9057405f/stdout.txt",
+        "sha256": "03a51bd8b46ebf1eabb0a5d3de7f52969e257a60bb5a475b1ec3198ab0465128"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q03-paired-distance/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T19:27:01.946195+00:00",
+    "finished_at_utc": "2026-11-30T19:27:02.372661+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "profile": "fast",
+      "u": 2,
+      "h": 0.5,
+      "g_order": [
+        1,
+        2
+      ],
+      "original": [
+        {
+          "N": 24,
+          "state_and_markers_sha256": "7c7424cd48ad1ed42a744039416408418839d1984753a5f49afa09ab53ae830b",
+          "geometry": {
+            "forward": 8,
+            "backward": 16,
+            "lap": 24,
+            "shortest": 8,
+            "fraction": "1/3"
+          },
+          "ratios": [
+            0.12687509624587967,
+            0.09760334303140819
+          ]
+        },
+        {
+          "N": 48,
+          "state_and_markers_sha256": "e17e0b71e6e3d642a64dc72878a20d95e4ff29f9d17e9fd81df9703d9fadd615",
+          "geometry": {
+            "forward": 16,
+            "backward": 32,
+            "lap": 48,
+            "shortest": 16,
+            "fraction": "1/3"
+          },
+          "ratios": [
+            0.12565071369549172,
+            0.09667565575560817
+          ]
+        }
+      ],
+      "trajectories": [
+        {
+          "N0": 24,
+          "placement": "quiet",
+          "before": {
+            "state_and_markers_sha256": "7c7424cd48ad1ed42a744039416408418839d1984753a5f49afa09ab53ae830b",
+            "geometry": {
+              "forward": 8,
+              "backward": 16,
+              "lap": 24,
+              "shortest": 8,
+              "fraction": "1/3"
+            },
+            "ratios": [
+              0.12687509624587967,
+              0.09760334303140819
+            ]
+          },
+          "after": {
+            "state_and_markers_sha256": "d19b79f0977be3299e7c85cff978367c02a5ce1432695afbc037ee85f3d65287",
+            "geometry": {
+              "forward": 8,
+              "backward": 16,
+              "lap": 24,
+              "shortest": 8,
+              "fraction": "1/3"
+            },
+            "ratios": [
+              0.12687509624587967,
+              0.09760334303140819
+            ]
+          }
+        },
+        {
+          "N0": 24,
+          "placement": "inside",
+          "before": {
+            "state_and_markers_sha256": "b8b1d1d359221a6e92b533bd094082cfc4e46288bd023b5f2882f8733699c642",
+            "geometry": {
+              "forward": 8,
+              "backward": 16,
+              "lap": 24,
+              "shortest": 8,
+              "fraction": "1/3"
+            },
+            "ratios": [
+              0.12687509624587967,
+              0.09760334303140819
+            ]
+          },
+          "after": {
+            "state_and_markers_sha256": "9b05b26b2a9d3d007ea206a3e4876c2bb30e1af6279182efd14486df0e083662",
+            "geometry": {
+              "forward": 12,
+              "backward": 16,
+              "lap": 28,
+              "shortest": 12,
+              "fraction": "3/7"
+            },
+            "ratios": [
+              0.1318091240948427,
+              0.0973414790655889
+            ]
+          }
+        },
+        {
+          "N0": 24,
+          "placement": "outside",
+          "before": {
+            "state_and_markers_sha256": "8f19cc66344eed77697c8de1f4c11339fe5e650a77ed1d8302e7dd45547cb277",
+            "geometry": {
+              "forward": 8,
+              "backward": 16,
+              "lap": 24,
+              "shortest": 8,
+              "fraction": "1/3"
+            },
+            "ratios": [
+              0.12687509624587967,
+              0.09760334303140819
+            ]
+          },
+          "after": {
+            "state_and_markers_sha256": "b0b807b9e7f77beb6f52030797f6b2c0e3608c6b1bb7f9c062b407d031e13b06",
+            "geometry": {
+              "forward": 8,
+              "backward": 20,
+              "lap": 28,
+              "shortest": 8,
+              "fraction": "2/7"
+            },
+            "ratios": [
+              0.1318091240948427,
+              0.0973414790655889
+            ]
+          }
+        },
+        {
+          "N0": 48,
+          "placement": "quiet",
+          "before": {
+            "state_and_markers_sha256": "e17e0b71e6e3d642a64dc72878a20d95e4ff29f9d17e9fd81df9703d9fadd615",
+            "geometry": {
+              "forward": 16,
+              "backward": 32,
+              "lap": 48,
+              "shortest": 16,
+              "fraction": "1/3"
+            },
+            "ratios": [
+              0.12565071369549172,
+              0.09667565575560817
+            ]
+          },
+          "after": {
+            "state_and_markers_sha256": "4dbd1cdb8430a949f9d618967a0c140b2000ad38cd0862ea6450ae856d256356",
+            "geometry": {
+              "forward": 16,
+              "backward": 32,
+              "lap": 48,
+              "shortest": 16,
+              "fraction": "1/3"
+            },
+            "ratios": [
+              0.12565071369549172,
+              0.09667565575560817
+            ]
+          }
+        },
+        {
+          "N0": 48,
+          "placement": "inside",
+          "before": {
+            "state_and_markers_sha256": "0a3202db356e3bdc57a3ea6d910a94372064fb346bf6390f963d003d294c9c99",
+            "geometry": {
+              "forward": 16,
+              "backward": 32,
+              "lap": 48,
+              "shortest": 16,
+              "fraction": "1/3"
+            },
+            "ratios": [
+              0.12565071369549172,
+              0.09667565575560817
+            ]
+          },
+          "after": {
+            "state_and_markers_sha256": "c5f14b7f69f733b4069befee7a531bddff7fa08fd04ea77ee838d61caa84763e",
+            "geometry": {
+              "forward": 24,
+              "backward": 32,
+              "lap": 56,
+              "shortest": 24,
+              "fraction": "3/7"
+            },
+            "ratios": [
+              0.13086907110327803,
+              0.09665516514531175
+            ]
+          }
+        },
+        {
+          "N0": 48,
+          "placement": "outside",
+          "before": {
+            "state_and_markers_sha256": "6be530a498bdf050e88c8658f712e49ae8ffeb39f44513be0732391539bc87ee",
+            "geometry": {
+              "forward": 16,
+              "backward": 32,
+              "lap": 48,
+              "shortest": 16,
+              "fraction": "1/3"
+            },
+            "ratios": [
+              0.12565071369549172,
+              0.09667565575560817
+            ]
+          },
+          "after": {
+            "state_and_markers_sha256": "33eaf2d4914cf3f26b57cd5746911fd5c8ff3fb5b9e225e7ce6fb0fb6b2bf6d9",
+            "geometry": {
+              "forward": 16,
+              "backward": 40,
+              "lap": 56,
+              "shortest": 16,
+              "fraction": "2/7"
+            },
+            "ratios": [
+              0.13086907110327803,
+              0.09665516514531175
+            ]
+          }
+        },
+        {
+          "N0": 54,
+          "placement": "quiet",
+          "before": {
+            "state_and_markers_sha256": "24d7f9746e00697f0636950eeebc21607436832ff16b74dfc3718f6cd8a78fae",
+            "geometry": {
+              "forward": 18,
+              "backward": 36,
+              "lap": 54,
+              "shortest": 18,
+              "fraction": "1/3"
+            },
+            "ratios": [
+              0.1255656485491108,
+              0.09661120297038223
+            ]
+          },
+          "after": {
+            "state_and_markers_sha256": "30def385aae66c999ba8d6aea735b6bd79aaed747bc89b80ddff950c30f0392a",
+            "geometry": {
+              "forward": 18,
+              "backward": 36,
+              "lap": 54,
+              "shortest": 18,
+              "fraction": "1/3"
+            },
+            "ratios": [
+              0.1255656485491108,
+              0.09661120297038223
+            ]
+          }
+        },
+        {
+          "N0": 54,
+          "placement": "inside",
+          "before": {
+            "state_and_markers_sha256": "01ef4a0507e6b34d23c8be027327d0cc1b3e7676a60593b761cbf34d87046c59",
+            "geometry": {
+              "forward": 18,
+              "backward": 36,
+              "lap": 54,
+              "shortest": 18,
+              "fraction": "1/3"
+            },
+            "ratios": [
+              0.1255656485491108,
+              0.09661120297038223
+            ]
+          },
+          "after": {
+            "state_and_markers_sha256": "c4426a9c02e64ec10bab264feca65bf51b74be4462c72faed9c2a0e107f2d260",
+            "geometry": {
+              "forward": 27,
+              "backward": 36,
+              "lap": 63,
+              "shortest": 27,
+              "fraction": "3/7"
+            },
+            "ratios": [
+              0.13080364081999443,
+              0.09660739635784334
+            ]
+          }
+        },
+        {
+          "N0": 54,
+          "placement": "outside",
+          "before": {
+            "state_and_markers_sha256": "7ef1215bbbd0ae5cbf952e4dfb3cfbd1535ac6569ef04606c894b9a4de468b13",
+            "geometry": {
+              "forward": 18,
+              "backward": 36,
+              "lap": 54,
+              "shortest": 18,
+              "fraction": "1/3"
+            },
+            "ratios": [
+              0.1255656485491108,
+              0.09661120297038223
+            ]
+          },
+          "after": {
+            "state_and_markers_sha256": "f98f61714a416ddc4572e77b7eecb15bdfeec1c1bad7667b800c7b57c15074b1",
+            "geometry": {
+              "forward": 18,
+              "backward": 45,
+              "lap": 63,
+              "shortest": 18,
+              "fraction": "2/7"
+            },
+            "ratios": [
+              0.13080364081999443,
+              0.09660739635784334
+            ]
+          }
+        },
+        {
+          "N0": 60,
+          "placement": "quiet",
+          "before": {
+            "state_and_markers_sha256": "4543652a125f5b54411c457cd9f3279baf9dad75b6c166d7294cba8d7f1c1d86",
+            "geometry": {
+              "forward": 20,
+              "backward": 40,
+              "lap": 60,
+              "shortest": 20,
+              "fraction": "1/3"
+            },
+            "ratios": [
+              0.12550484908298576,
+              0.09656513591737897
+            ]
+          },
+          "after": {
+            "state_and_markers_sha256": "a6fdeaa50ca62b5ffacfad39e27e7db1a41489711db6a1be3464c7ebd6aead38",
+            "geometry": {
+              "forward": 20,
+              "backward": 40,
+              "lap": 60,
+              "shortest": 20,
+              "fraction": "1/3"
+            },
+            "ratios": [
+              0.12550484908298576,
+              0.09656513591737897
+            ]
+          }
+        },
+        {
+          "N0": 60,
+          "placement": "inside",
+          "before": {
+            "state_and_markers_sha256": "5d981498a76225bbd0eb52ffeef1093cf3796101b8a04a27502e35f1628af2b6",
+            "geometry": {
+              "forward": 20,
+              "backward": 40,
+              "lap": 60,
+              "shortest": 20,
+              "fraction": "1/3"
+            },
+            "ratios": [
+              0.12550484908298576,
+              0.09656513591737897
+            ]
+          },
+          "after": {
+            "state_and_markers_sha256": "70d7fb9d836866ae0c5c1b9e5de0441de5726f8495774df18694f85b63ed2f75",
+            "geometry": {
+              "forward": 30,
+              "backward": 40,
+              "lap": 70,
+              "shortest": 30,
+              "fraction": "3/7"
+            },
+            "ratios": [
+              0.13075686565253075,
+              0.09657324718371658
+            ]
+          }
+        },
+        {
+          "N0": 60,
+          "placement": "outside",
+          "before": {
+            "state_and_markers_sha256": "9e6e216f25d9ab759a59dfcf01127d2f613c8b20966a6d4d9d0a9e4ff6732a2c",
+            "geometry": {
+              "forward": 20,
+              "backward": 40,
+              "lap": 60,
+              "shortest": 20,
+              "fraction": "1/3"
+            },
+            "ratios": [
+              0.12550484908298576,
+              0.09656513591737897
+            ]
+          },
+          "after": {
+            "state_and_markers_sha256": "d22201d420ca2ab1193ce6b505be38cb44a19b60abc9b2a4b66291518b6358a1",
+            "geometry": {
+              "forward": 20,
+              "backward": 50,
+              "lap": 70,
+              "shortest": 20,
+              "fraction": "2/7"
+            },
+            "ratios": [
+              0.13075686565253075,
+              0.09657324718371658
+            ]
+          }
+        }
+      ],
+      "max_archive_error": 3.4111602431607935e-14,
+      "max_ratio_difference_equal_circumference": 0.0,
+      "initial_continuum_ratios": [
+        0.12524609154046618,
+        0.09636907769257651
+      ],
+      "extended_continuum_ratios": [
+        0.13055770548257023,
+        0.09642784661426752
+      ],
+      "shift_limit": [
+        0.005311613942104054,
+        5.8768921691015885e-05
+      ],
+      "shift_coefficient": [
+        -0.2139963621451343,
+        -0.1819305951081931
+      ],
+      "fresh_predictions": [
+        {
+          "N0": 54,
+          "predicted": [
+            0.005238226986635901,
+            -3.621543023727978e-06
+          ],
+          "measured": [
+            0.005237992270883646,
+            -3.8066125388896976e-06
+          ],
+          "residual": [
+            -2.3471575225520597e-07,
+            -1.8506951516171954e-07
+          ]
+        },
+        {
+          "N0": 60,
+          "predicted": [
+            0.00525217050817485,
+            8.232645272073362e-06
+          ],
+          "measured": [
+            0.005252016569544993,
+            8.111266337609835e-06
+          ],
+          "residual": [
+            -1.5393862985713103e-07,
+            -1.2137893446352718e-07
+          ]
+        }
+      ],
+      "original_cutoff_failures": [
+        {
+          "N0": 48,
+          "g": 2,
+          "delta": -2.0490610296422518e-05
+        }
+      ],
+      "extended_error_reduction": [
+        [
+          4.019129052936947,
+          4.019172775419819
+        ]
+      ],
+      "assertions": {
+        "same finite preparations as archived spectrum": true,
+        "initial geometric and spectral coincidence": true,
+        "exact named arc predictions for all three placements": true,
+        "equal spectra with unequal named distances": true,
+        "new sizes match signed spectral shift": true,
+        "g2 sign reversal on fresh grid pair": true,
+        "extended ring agrees with continuum at second order": true
+      },
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "4f2e9437a1ce1dce630502190285d452a72b67c45943babdc512074a5a69afe2"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Исходный R совпадает с архивом до 1e-9. При N=24,48 (fast), также 96,192 (deep) прогноз (длина кольца, короткая дуга) в рёбрах: до F и при тихом ходе (N,N/3), после N/6 внутренних расщеплений (7N/6,N/2), после стольких же внешних (7N/6,N/3). При двух размещениях на каждом g разность R <1e-9; провалы прежнего порога |ΔR|>1e-4 сохраняются в журнале. На новых N=54,60 (также 120 в deep) знаковый сдвиг должен уложиться в 1e-6 от ΔR∞+[C(7/6)/(7/6)²−C(1)]/N². При g=2 прогноз отрицателен на 54, положителен на 60. Ошибка относительно предела при L=7/6 уменьшается в 3.7–4.3 раза при удвоении N.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Один полный шаг и расстояния на его снимках. Экстенсивная серия состоит из разных приготовлений с N/6 локальными расщеплениями, только при объявленном продолжении длины ребра и связи со скалярным пробником. Физический метр и длительность обхода открыты."
+    ],
+    "next_test": "Проверить совместное чтение на следующем полном F, включая случай, где I затрагивает саму материальную метку."
+  },
+  "supersedes": "RUN-20261130-b1ffb00d3de9",
+  "correction_reason": "Сохранён провал порога |ΔR|>1e-4. По формуле Q03 спрогнозированы знаки и величины ΔR на новых размерах независимой диагонализации."
+}

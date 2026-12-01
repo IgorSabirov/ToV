@@ -1,0 +1,857 @@
+{
+  "run_id": "RUN-20261130-c021d62c1675",
+  "experiment_id": "EXP-q03-crossed-arc",
+  "experiment_version": 2,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "39be367b12223f423e56488e4b91e414e5b7ad7b",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q03-crossed-arc/protocol.json",
+        "sha256": "6a23a620b3194cd88f0c3efd13509192c0fdc8e68bdf37022b44cb755fbbb9f7"
+      },
+      {
+        "path": "experiments/EXP-q03-crossed-arc/check.py",
+        "sha256": "1c5e6772863a0557ffa5c04c0f722344b39ede5d315bec0589aaf430f0fcb929"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q03-crossed-a1/check.py",
+        "sha256": "150cbadc1c5899c8ba32d4bf2609b131a4d8fbe177395244cef6d421dfdc6b49"
+      },
+      {
+        "path": "experiments/EXP-q03-address-duration/check.py",
+        "sha256": "0f5c1ecda9dc5208ff061dc8e256e7b1ce29684d96f938b48f258ceb24d172f7"
+      },
+      {
+        "path": "experiments/EXP-q03-moving-boundary-flux/check.py",
+        "sha256": "7ae057e250d9107af87744b5c5411e439438f1edf7c89db14d1ab2b7f7cf699b"
+      },
+      {
+        "path": "experiments/EXP-q03-collision-counters/check.py",
+        "sha256": "f108d130e51c512922b0cd414fcbc272262825b12d2553f453bd81b4cfb7a41b"
+      },
+      {
+        "path": "experiments/EXP-q03-split-reservoir/check.py",
+        "sha256": "e5911af916d5741e5100f098fc130ffabe29f9ec057a8a92c0fb29ac8437235e"
+      },
+      {
+        "path": "experiments/EXP-q03-split-pulse/check.py",
+        "sha256": "89d34dbfb1fc89c117e919d4dca4d5645158b428e82311d408f97bbf2d6fa368"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "6a23a620b3194cd88f0c3efd13509192c0fdc8e68bdf37022b44cb755fbbb9f7",
+    "config_path": "experiments/EXP-q03-crossed-arc/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q03-address-duration/design.json",
+        "sha256": "a08264f074278370c82908d15eef6d0444e0a352da648097cb212b0062559cd3"
+      },
+      {
+        "path": "experiments/EXP-q03-split-conductance/forecast.json",
+        "sha256": "52529c1a78053f8f8cd2b207c29cc4959cc5660a7134863d1ef9062b73bc8b11"
+      },
+      {
+        "path": "experiments/EXP-q03-split-reservoir/drive.json",
+        "sha256": "8c1d8dba9b1b4cc32eaaa377f456e0a0b704a277f396d9a4d3bf3f7bf38c0d98"
+      },
+      {
+        "path": "experiments/EXP-q03-split-reservoir/second_period_forecast.json",
+        "sha256": "51fd3ae7b54a082c0e8d4436543dfdcf79c87f8bce421f39332adc31e6061db7"
+      },
+      {
+        "path": "results/RUN-20261130-88a7b1f37469/stdout.txt",
+        "sha256": "88a8c5cbb3480a7fb3a26af61050395092f425fe05323856d1febdd5ecafe46e"
+      },
+      {
+        "path": "results/RUN-20261130-ce6920661cc0/stdout.txt",
+        "sha256": "299042f4f4a06d40f5fb37dc707f671006af152cb655ae4f3fffc605bbb28653"
+      },
+      {
+        "path": "closure/inputs/marked_circle_address_duration.json",
+        "sha256": "75e6116f5578b54d8c065787191e64f5ef18a1fc410b0957886c90080a1cfaab"
+      },
+      {
+        "path": "closure/inputs/marked_circle_crossed_a1.json",
+        "sha256": "3ba70e6dfb6ce999fbb321fe94444973658cf02f0df024361f68c0b22ffeabcf"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q03-crossed-arc/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:39:32.560131+00:00",
+    "finished_at_utc": "2026-11-30T20:39:32.655843+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "profile": "fast",
+      "cases": {
+        "reference": {
+          "split_sites": [
+            3,
+            13,
+            19
+          ],
+          "snapshot": "8e6c40e027c4c711aa2d15cf18b5e61e4e6ea0c9399a698f2a6e85146d2c61e6",
+          "native_edges": 1,
+          "native_word": 0,
+          "exterior_vertices": 26,
+          "history": [
+            {
+              "tick": 1,
+              "before_I": {},
+              "after_I": {},
+              "after_Q": {
+                "21": 0
+              }
+            },
+            {
+              "tick": 2,
+              "before_I": {
+                "21": 0
+              },
+              "after_I": {
+                "21": 0
+              },
+              "after_Q": {}
+            },
+            {
+              "tick": 3,
+              "before_I": {},
+              "after_I": {},
+              "after_Q": {
+                "21": 2
+              }
+            },
+            {
+              "tick": 4,
+              "before_I": {
+                "21": 2
+              },
+              "after_I": {
+                "21": 2
+              },
+              "after_Q": {}
+            }
+          ],
+          "branches": {
+            "0": {
+              "1": {
+                "start_digest": "8e6c40e027c4c711aa2d15cf18b5e61e4e6ea0c9399a698f2a6e85146d2c61e6",
+                "changed": [],
+                "path_at_4": [
+                  [
+                    "v(r(20),l(21))",
+                    0
+                  ],
+                  [
+                    "v(r(21),l(22))",
+                    2
+                  ]
+                ],
+                "first_collision": {
+                  "after_emission": [
+                    [
+                      "v(r(20),l(21))",
+                      8
+                    ],
+                    [
+                      "v(r(21),l(22))",
+                      6
+                    ]
+                  ],
+                  "I5": [
+                    [
+                      "v(r(20),l(21))",
+                      8
+                    ],
+                    [
+                      "v(r(21),l(22))",
+                      6
+                    ]
+                  ],
+                  "Q5": [
+                    [
+                      "20",
+                      0
+                    ],
+                    [
+                      "21",
+                      12
+                    ],
+                    [
+                      "22",
+                      2
+                    ]
+                  ],
+                  "I6": [
+                    [
+                      "20",
+                      0
+                    ],
+                    [
+                      "l(21)",
+                      8
+                    ],
+                    [
+                      "r(21)",
+                      4
+                    ],
+                    [
+                      "22",
+                      2
+                    ]
+                  ],
+                  "Q6": [
+                    [
+                      "v(r(20),l(l(21)))",
+                      0
+                    ],
+                    [
+                      "v(r(l(21)),l(r(21)))",
+                      12
+                    ],
+                    [
+                      "v(r(r(21)),l(22))",
+                      0
+                    ]
+                  ]
+                },
+                "emitted": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                "reads": [
+                  {
+                    "tick": 6,
+                    "absorbed": [
+                      0,
+                      0
+                    ],
+                    "stock": 2,
+                    "boundary_counts": [
+                      1,
+                      -1
+                    ]
+                  },
+                  {
+                    "tick": 8,
+                    "absorbed": [
+                      0,
+                      0
+                    ],
+                    "stock": 2,
+                    "boundary_counts": [
+                      1,
+                      -1
+                    ]
+                  },
+                  {
+                    "tick": 10,
+                    "absorbed": [
+                      0,
+                      0
+                    ],
+                    "stock": 3,
+                    "boundary_counts": [
+                      1,
+                      0
+                    ]
+                  },
+                  {
+                    "tick": 12,
+                    "absorbed": [
+                      0,
+                      0
+                    ],
+                    "stock": 3,
+                    "boundary_counts": [
+                      1,
+                      0
+                    ]
+                  }
+                ],
+                "end_digest": "d4391c3ffd45df9f82de335d6a6eb22ec7c3bfaf3cc7239f3828441cbff0a728",
+                "balance_checks": 22,
+                "ring_size": 28
+              },
+              "2": {
+                "start_digest": "9209aae8441ba6b74b5155d41e1a55e4ca6d7555baa5950de77b08e436e2f686",
+                "changed": [],
+                "path_at_4": [
+                  [
+                    "v(r(20),l(l(21)))",
+                    0
+                  ],
+                  [
+                    "v(r(l(21)),l(r(21)))",
+                    0
+                  ],
+                  [
+                    "v(r(r(21)),l(22))",
+                    2
+                  ]
+                ],
+                "first_collision": {
+                  "after_emission": [
+                    [
+                      "v(r(20),l(l(21)))",
+                      8
+                    ],
+                    [
+                      "v(r(l(21)),l(r(21)))",
+                      0
+                    ],
+                    [
+                      "v(r(r(21)),l(22))",
+                      6
+                    ]
+                  ],
+                  "I5": [
+                    [
+                      "v(r(20),l(l(21)))",
+                      8
+                    ],
+                    [
+                      "v(r(l(21)),l(r(21)))",
+                      0
+                    ],
+                    [
+                      "v(r(r(21)),l(22))",
+                      6
+                    ]
+                  ],
+                  "Q5": [
+                    [
+                      "20",
+                      0
+                    ],
+                    [
+                      "l(21)",
+                      8
+                    ],
+                    [
+                      "r(21)",
+                      4
+                    ],
+                    [
+                      "22",
+                      2
+                    ]
+                  ],
+                  "I6": [
+                    [
+                      "20",
+                      0
+                    ],
+                    [
+                      "21",
+                      12
+                    ],
+                    [
+                      "22",
+                      2
+                    ]
+                  ],
+                  "Q6": [
+                    [
+                      "v(r(20),l(21))",
+                      4
+                    ],
+                    [
+                      "v(r(21),l(22))",
+                      8
+                    ]
+                  ]
+                },
+                "emitted": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                "reads": [
+                  {
+                    "tick": 6,
+                    "absorbed": [
+                      1,
+                      1
+                    ],
+                    "stock": 0,
+                    "boundary_counts": [
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "tick": 8,
+                    "absorbed": [
+                      0,
+                      0
+                    ],
+                    "stock": 0,
+                    "boundary_counts": [
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "tick": 10,
+                    "absorbed": [
+                      0,
+                      1
+                    ],
+                    "stock": 0,
+                    "boundary_counts": [
+                      1,
+                      1
+                    ]
+                  },
+                  {
+                    "tick": 12,
+                    "absorbed": [
+                      0,
+                      0
+                    ],
+                    "stock": 0,
+                    "boundary_counts": [
+                      1,
+                      1
+                    ]
+                  }
+                ],
+                "end_digest": "6339702ad966ea65527d19bd80f8965a9e8f62b16bb5c6815bd379cdc81483c3",
+                "balance_checks": 22,
+                "ring_size": 29
+              }
+            }
+          }
+        },
+        "near_right": {
+          "split_sites": [
+            3,
+            19,
+            23
+          ],
+          "snapshot": "f900cad7e0d4a8dcea35ff34acf47446f093ed0a6684be7cab2f128f11608935",
+          "native_edges": 2,
+          "native_word": 1,
+          "exterior_vertices": 27,
+          "history": [
+            {
+              "tick": 1,
+              "before_I": {},
+              "after_I": {},
+              "after_Q": {
+                "21": 0
+              }
+            },
+            {
+              "tick": 2,
+              "before_I": {
+                "21": 0
+              },
+              "after_I": {
+                "21": 0
+              },
+              "after_Q": {}
+            },
+            {
+              "tick": 3,
+              "before_I": {},
+              "after_I": {},
+              "after_Q": {
+                "21": 3
+              }
+            },
+            {
+              "tick": 4,
+              "before_I": {
+                "21": 3
+              },
+              "after_I": {
+                "l(21)": 1,
+                "r(21)": 2
+              },
+              "after_Q": {}
+            }
+          ],
+          "branches": {
+            "1": {
+              "1": {
+                "start_digest": "bb24e79185e42e64cae264175ff65a78feb182479ec96d186a58aa9dcad4e4bc",
+                "changed": [],
+                "path_at_4": [
+                  [
+                    "v(r(20),l(21))",
+                    1
+                  ],
+                  [
+                    "v(r(21),l(22))",
+                    2
+                  ]
+                ],
+                "first_collision": {
+                  "after_emission": [
+                    [
+                      "v(r(20),l(21))",
+                      9
+                    ],
+                    [
+                      "v(r(21),l(22))",
+                      6
+                    ]
+                  ],
+                  "I5": [
+                    [
+                      "v(r(20),l(21))",
+                      9
+                    ],
+                    [
+                      "v(r(21),l(22))",
+                      6
+                    ]
+                  ],
+                  "Q5": [
+                    [
+                      "20",
+                      1
+                    ],
+                    [
+                      "21",
+                      12
+                    ],
+                    [
+                      "22",
+                      2
+                    ]
+                  ],
+                  "I6": [
+                    [
+                      "20",
+                      1
+                    ],
+                    [
+                      "l(21)",
+                      8
+                    ],
+                    [
+                      "r(21)",
+                      4
+                    ],
+                    [
+                      "22",
+                      2
+                    ]
+                  ],
+                  "Q6": [
+                    [
+                      "v(r(20),l(l(21)))",
+                      0
+                    ],
+                    [
+                      "v(r(l(21)),l(r(21)))",
+                      12
+                    ],
+                    [
+                      "v(r(r(21)),l(22))",
+                      0
+                    ]
+                  ]
+                },
+                "emitted": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                "reads": [
+                  {
+                    "tick": 6,
+                    "absorbed": [
+                      0,
+                      0
+                    ],
+                    "stock": 2,
+                    "boundary_counts": [
+                      1,
+                      -1
+                    ]
+                  },
+                  {
+                    "tick": 8,
+                    "absorbed": [
+                      0,
+                      0
+                    ],
+                    "stock": 2,
+                    "boundary_counts": [
+                      1,
+                      -1
+                    ]
+                  },
+                  {
+                    "tick": 10,
+                    "absorbed": [
+                      0,
+                      0
+                    ],
+                    "stock": 3,
+                    "boundary_counts": [
+                      1,
+                      0
+                    ]
+                  },
+                  {
+                    "tick": 12,
+                    "absorbed": [
+                      0,
+                      0
+                    ],
+                    "stock": 3,
+                    "boundary_counts": [
+                      1,
+                      0
+                    ]
+                  }
+                ],
+                "end_digest": "dbfac94eed2399a1fe1966503b15c3ae1f9827bdf2fff4bff3e689c844e9d6cc",
+                "balance_checks": 22,
+                "ring_size": 29
+              },
+              "2": {
+                "start_digest": "f900cad7e0d4a8dcea35ff34acf47446f093ed0a6684be7cab2f128f11608935",
+                "changed": [],
+                "path_at_4": [
+                  [
+                    "v(r(20),l(l(21)))",
+                    1
+                  ],
+                  [
+                    "v(r(l(21)),l(r(21)))",
+                    0
+                  ],
+                  [
+                    "v(r(r(21)),l(22))",
+                    2
+                  ]
+                ],
+                "first_collision": {
+                  "after_emission": [
+                    [
+                      "v(r(20),l(l(21)))",
+                      9
+                    ],
+                    [
+                      "v(r(l(21)),l(r(21)))",
+                      0
+                    ],
+                    [
+                      "v(r(r(21)),l(22))",
+                      6
+                    ]
+                  ],
+                  "I5": [
+                    [
+                      "v(r(20),l(l(21)))",
+                      9
+                    ],
+                    [
+                      "v(r(l(21)),l(r(21)))",
+                      0
+                    ],
+                    [
+                      "v(r(r(21)),l(22))",
+                      6
+                    ]
+                  ],
+                  "Q5": [
+                    [
+                      "20",
+                      1
+                    ],
+                    [
+                      "l(21)",
+                      8
+                    ],
+                    [
+                      "r(21)",
+                      4
+                    ],
+                    [
+                      "22",
+                      2
+                    ]
+                  ],
+                  "I6": [
+                    [
+                      "20",
+                      1
+                    ],
+                    [
+                      "21",
+                      12
+                    ],
+                    [
+                      "22",
+                      2
+                    ]
+                  ],
+                  "Q6": [
+                    [
+                      "v(r(20),l(21))",
+                      4
+                    ],
+                    [
+                      "v(r(21),l(22))",
+                      8
+                    ]
+                  ]
+                },
+                "emitted": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                "reads": [
+                  {
+                    "tick": 6,
+                    "absorbed": [
+                      1,
+                      1
+                    ],
+                    "stock": 0,
+                    "boundary_counts": [
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "tick": 8,
+                    "absorbed": [
+                      0,
+                      0
+                    ],
+                    "stock": 0,
+                    "boundary_counts": [
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "tick": 10,
+                    "absorbed": [
+                      0,
+                      1
+                    ],
+                    "stock": 0,
+                    "boundary_counts": [
+                      1,
+                      1
+                    ]
+                  },
+                  {
+                    "tick": 12,
+                    "absorbed": [
+                      0,
+                      0
+                    ],
+                    "stock": 0,
+                    "boundary_counts": [
+                      1,
+                      1
+                    ]
+                  }
+                ],
+                "end_digest": "3795b62d32463d9e5b748448a1636a28545cd54b718c02b478dfce98f0547a56",
+                "balance_checks": 22,
+                "ring_size": 30
+              }
+            }
+          }
+        }
+      },
+      "absorption_and_stock_match_by_geometry": {
+        "reference/0/1": true,
+        "reference/0/2": true,
+        "near_right/1/1": true,
+        "near_right/1/2": true
+      },
+      "collision_matches_by_geometry": {
+        "reference/0/1": true,
+        "reference/0/2": true,
+        "near_right/1/1": true,
+        "near_right/1/2": true
+      },
+      "exchange_in_both_directions": true,
+      "assertions": {
+        "reference/0/archive": true,
+        "near_right/1/archive": true,
+        "all_branches": true
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "1da696716466133fc839bc911de65f477b416b36538806aa833401fac4b6d742"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Для каждого фона и фиксированного левого слова предсказано, что дуга с одним ребром оставит три носителя, а с двумя даст два поглощения на шаге 6, одно справа на шаге 10 и нулевой конечный запас. Взаимный обмен признаётся только при совпадении расписаний обоих поглотителей и запасов с противоположным геометрическим контролем в обеих заменах. Направление I6 также сравнивается с прежним контролем. Технический успех требует изоляции вмешательства, полной обратимости, совпадения собственных контролей с архивом и баланса граничных потоков на всех полушагах. Исход гипотезы записывается независимо от успешного исполнения. При сравнении контрольной траектории с архивом запись a1, если она была, берётся из этапа подготовки. Сам геометрический прогон сохраняет подготовленный бит.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Два известных именованных окружения и один конкретный способ подразделения 21, с фиксированными глобальными адресами двух счётчиков и прежним расписанием. Число рёбер всего кольца меняется на единицу. У материнской и дочерней рамок различаются локальные имена. Этим опытом нельзя установить, что любая вставка ребра эквивалентна именно такой замене."
+    ],
+    "next_test": "По собственному ходу до 4F выяснить, из каких портов в районе 21 появляется материальное слово, разрешающее локальное образование дополнительного ребра."
+  }
+}

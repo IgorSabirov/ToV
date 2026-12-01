@@ -1,0 +1,263 @@
+{
+  "profile": "fast",
+  "u": 2,
+  "h": 0.5,
+  "g_order": [
+    1,
+    2
+  ],
+  "original": [
+    {
+      "N": 24,
+      "state_and_markers_sha256": "7c7424cd48ad1ed42a744039416408418839d1984753a5f49afa09ab53ae830b",
+      "geometry": {
+        "forward": 8,
+        "backward": 16,
+        "lap": 24,
+        "shortest": 8,
+        "fraction": "1/3"
+      },
+      "ratios": [
+        0.12687509624587967,
+        0.09760334303140819
+      ]
+    },
+    {
+      "N": 48,
+      "state_and_markers_sha256": "e17e0b71e6e3d642a64dc72878a20d95e4ff29f9d17e9fd81df9703d9fadd615",
+      "geometry": {
+        "forward": 16,
+        "backward": 32,
+        "lap": 48,
+        "shortest": 16,
+        "fraction": "1/3"
+      },
+      "ratios": [
+        0.12565071369549172,
+        0.09667565575560817
+      ]
+    }
+  ],
+  "trajectories": [
+    {
+      "N0": 24,
+      "placement": "quiet",
+      "before": {
+        "state_and_markers_sha256": "7c7424cd48ad1ed42a744039416408418839d1984753a5f49afa09ab53ae830b",
+        "geometry": {
+          "forward": 8,
+          "backward": 16,
+          "lap": 24,
+          "shortest": 8,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12687509624587967,
+          0.09760334303140819
+        ]
+      },
+      "after": {
+        "state_and_markers_sha256": "d19b79f0977be3299e7c85cff978367c02a5ce1432695afbc037ee85f3d65287",
+        "geometry": {
+          "forward": 8,
+          "backward": 16,
+          "lap": 24,
+          "shortest": 8,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12687509624587967,
+          0.09760334303140819
+        ]
+      }
+    },
+    {
+      "N0": 24,
+      "placement": "inside",
+      "before": {
+        "state_and_markers_sha256": "b8b1d1d359221a6e92b533bd094082cfc4e46288bd023b5f2882f8733699c642",
+        "geometry": {
+          "forward": 8,
+          "backward": 16,
+          "lap": 24,
+          "shortest": 8,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12687509624587967,
+          0.09760334303140819
+        ]
+      },
+      "after": {
+        "state_and_markers_sha256": "9b05b26b2a9d3d007ea206a3e4876c2bb30e1af6279182efd14486df0e083662",
+        "geometry": {
+          "forward": 12,
+          "backward": 16,
+          "lap": 28,
+          "shortest": 12,
+          "fraction": "3/7"
+        },
+        "ratios": [
+          0.1318091240948427,
+          0.0973414790655889
+        ]
+      }
+    },
+    {
+      "N0": 24,
+      "placement": "outside",
+      "before": {
+        "state_and_markers_sha256": "8f19cc66344eed77697c8de1f4c11339fe5e650a77ed1d8302e7dd45547cb277",
+        "geometry": {
+          "forward": 8,
+          "backward": 16,
+          "lap": 24,
+          "shortest": 8,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12687509624587967,
+          0.09760334303140819
+        ]
+      },
+      "after": {
+        "state_and_markers_sha256": "b0b807b9e7f77beb6f52030797f6b2c0e3608c6b1bb7f9c062b407d031e13b06",
+        "geometry": {
+          "forward": 8,
+          "backward": 20,
+          "lap": 28,
+          "shortest": 8,
+          "fraction": "2/7"
+        },
+        "ratios": [
+          0.1318091240948427,
+          0.0973414790655889
+        ]
+      }
+    },
+    {
+      "N0": 48,
+      "placement": "quiet",
+      "before": {
+        "state_and_markers_sha256": "e17e0b71e6e3d642a64dc72878a20d95e4ff29f9d17e9fd81df9703d9fadd615",
+        "geometry": {
+          "forward": 16,
+          "backward": 32,
+          "lap": 48,
+          "shortest": 16,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12565071369549172,
+          0.09667565575560817
+        ]
+      },
+      "after": {
+        "state_and_markers_sha256": "4dbd1cdb8430a949f9d618967a0c140b2000ad38cd0862ea6450ae856d256356",
+        "geometry": {
+          "forward": 16,
+          "backward": 32,
+          "lap": 48,
+          "shortest": 16,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12565071369549172,
+          0.09667565575560817
+        ]
+      }
+    },
+    {
+      "N0": 48,
+      "placement": "inside",
+      "before": {
+        "state_and_markers_sha256": "0a3202db356e3bdc57a3ea6d910a94372064fb346bf6390f963d003d294c9c99",
+        "geometry": {
+          "forward": 16,
+          "backward": 32,
+          "lap": 48,
+          "shortest": 16,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12565071369549172,
+          0.09667565575560817
+        ]
+      },
+      "after": {
+        "state_and_markers_sha256": "c5f14b7f69f733b4069befee7a531bddff7fa08fd04ea77ee838d61caa84763e",
+        "geometry": {
+          "forward": 24,
+          "backward": 32,
+          "lap": 56,
+          "shortest": 24,
+          "fraction": "3/7"
+        },
+        "ratios": [
+          0.13086907110327803,
+          0.09665516514531175
+        ]
+      }
+    },
+    {
+      "N0": 48,
+      "placement": "outside",
+      "before": {
+        "state_and_markers_sha256": "6be530a498bdf050e88c8658f712e49ae8ffeb39f44513be0732391539bc87ee",
+        "geometry": {
+          "forward": 16,
+          "backward": 32,
+          "lap": 48,
+          "shortest": 16,
+          "fraction": "1/3"
+        },
+        "ratios": [
+          0.12565071369549172,
+          0.09667565575560817
+        ]
+      },
+      "after": {
+        "state_and_markers_sha256": "33eaf2d4914cf3f26b57cd5746911fd5c8ff3fb5b9e225e7ce6fb0fb6b2bf6d9",
+        "geometry": {
+          "forward": 16,
+          "backward": 40,
+          "lap": 56,
+          "shortest": 16,
+          "fraction": "2/7"
+        },
+        "ratios": [
+          0.13086907110327803,
+          0.09665516514531175
+        ]
+      }
+    }
+  ],
+  "max_archive_error": 3.4111602431607935e-14,
+  "max_ratio_difference_equal_circumference": 0.0,
+  "initial_continuum_ratios": [
+    0.12524609154046618,
+    0.09636907769257651
+  ],
+  "extended_continuum_ratios": [
+    0.13055770548257023,
+    0.09642784661426752
+  ],
+  "extended_error_reduction": [
+    [
+      4.019129052936947,
+      4.019172775419819
+    ]
+  ],
+  "assertions": {
+    "same finite preparations as archived spectrum": true,
+    "initial geometric and spectral coincidence": true,
+    "exact named arc predictions for all three placements": true,
+    "equal spectra with unequal named distances": true,
+    "response at fixed microscopic coefficients for both contacts": false,
+    "extended ring agrees with continuum at second order": true
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}

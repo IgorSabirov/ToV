@@ -1,0 +1,1400 @@
+{
+  "run_id": "RUN-20261130-2f1e65de0dfb",
+  "experiment_id": "EXP-q03-collision-counters",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "d3b140f74bfda695d0b7d5894e9130565e61494d",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q03-collision-counters/protocol.json",
+        "sha256": "771ee64907b1f244f2a1f2b9efeef4981433dcac2503bc1babe174977bb2c8bd"
+      },
+      {
+        "path": "experiments/EXP-q03-collision-counters/check.py",
+        "sha256": "f108d130e51c512922b0cd414fcbc272262825b12d2553f453bd81b4cfb7a41b"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q03-split-reservoir/check.py",
+        "sha256": "e5911af916d5741e5100f098fc130ffabe29f9ec057a8a92c0fb29ac8437235e"
+      },
+      {
+        "path": "experiments/EXP-q03-split-pulse/check.py",
+        "sha256": "89d34dbfb1fc89c117e919d4dca4d5645158b428e82311d408f97bbf2d6fa368"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "771ee64907b1f244f2a1f2b9efeef4981433dcac2503bc1babe174977bb2c8bd",
+    "config_path": "experiments/EXP-q03-collision-counters/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q03-split-conductance/forecast.json",
+        "sha256": "52529c1a78053f8f8cd2b207c29cc4959cc5660a7134863d1ef9062b73bc8b11"
+      },
+      {
+        "path": "experiments/EXP-q03-split-reservoir/drive.json",
+        "sha256": "8c1d8dba9b1b4cc32eaaa377f456e0a0b704a277f396d9a4d3bf3f7bf38c0d98"
+      },
+      {
+        "path": "experiments/EXP-q03-split-reservoir/second_period_forecast.json",
+        "sha256": "51fd3ae7b54a082c0e8d4436543dfdcf79c87f8bce421f39332adc31e6061db7"
+      },
+      {
+        "path": "results/RUN-20261130-88a7b1f37469/stdout.txt",
+        "sha256": "88a8c5cbb3480a7fb3a26af61050395092f425fe05323856d1febdd5ecafe46e"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q03-collision-counters/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:14:57.326176+00:00",
+    "finished_at_utc": "2026-11-30T20:14:57.400705+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "profile": "fast",
+      "rows": [
+        {
+          "anchors": [
+            [
+              20,
+              "5/6"
+            ],
+            [
+              22,
+              "1/6"
+            ]
+          ],
+          "collision_state_after_4F": "27a146c3340111c2c8a57bf7986d21348cc4eae263273f612a6fb04e32696792",
+          "first_collision": {
+            "command": "both",
+            "stock_at_start": 0,
+            "emitted": [
+              1,
+              1
+            ],
+            "reads": [
+              {
+                "tick": 2,
+                "ports": [
+                  "v(v(r(20),l(21)),v(r(21),l(22)))",
+                  "v(v(r(20),l(21)),v(r(21),l(22)))"
+                ],
+                "span": 1,
+                "stock": 0,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "Q": [
+                  1,
+                  -1
+                ],
+                "local_residual": 2
+              },
+              {
+                "tick": 4,
+                "ports": [
+                  "v(v(r(20),l(21)),v(r(21),l(22)))",
+                  "v(v(r(20),l(21)),v(r(21),l(22)))"
+                ],
+                "span": 1,
+                "stock": 0,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "Q": [
+                  1,
+                  -1
+                ],
+                "local_residual": 2
+              }
+            ],
+            "events": [
+              {
+                "tick": 1,
+                "inputs": [
+                  "v(r(20),l(21))",
+                  "v(r(21),l(22))"
+                ],
+                "outputs": [
+                  "v(v(r(20),l(21)),v(r(21),l(22)))"
+                ],
+                "ports_before": [
+                  0,
+                  1
+                ],
+                "ports_after": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "after_collision": {
+            "left": {
+              "command": "left",
+              "stock_at_start": 0,
+              "emitted": [
+                1,
+                0
+              ],
+              "reads": [
+                {
+                  "tick": 6,
+                  "ports": [
+                    "v(v(r(20),l(21)),v(r(21),l(22)))",
+                    "v(v(r(20),l(21)),v(r(21),l(22)))"
+                  ],
+                  "span": 1,
+                  "stock": 0,
+                  "absorbed": [
+                    0,
+                    0
+                  ],
+                  "Q": [
+                    1,
+                    0
+                  ],
+                  "local_residual": 1
+                },
+                {
+                  "tick": 8,
+                  "ports": [
+                    "v(v(r(20),l(21)),v(r(21),l(22)))",
+                    "v(v(r(20),l(21)),v(r(21),l(22)))"
+                  ],
+                  "span": 1,
+                  "stock": 0,
+                  "absorbed": [
+                    0,
+                    0
+                  ],
+                  "Q": [
+                    1,
+                    0
+                  ],
+                  "local_residual": 1
+                }
+              ],
+              "events": []
+            },
+            "right": {
+              "command": "right",
+              "stock_at_start": 0,
+              "emitted": [
+                0,
+                1
+              ],
+              "reads": [
+                {
+                  "tick": 6,
+                  "ports": [
+                    "v(v(r(20),l(21)),v(r(21),l(22)))",
+                    "v(v(r(20),l(21)),v(r(21),l(22)))"
+                  ],
+                  "span": 1,
+                  "stock": 0,
+                  "absorbed": [
+                    0,
+                    0
+                  ],
+                  "Q": [
+                    0,
+                    -1
+                  ],
+                  "local_residual": 1
+                },
+                {
+                  "tick": 8,
+                  "ports": [
+                    "v(v(r(20),l(21)),v(r(21),l(22)))",
+                    "v(v(r(20),l(21)),v(r(21),l(22)))"
+                  ],
+                  "span": 1,
+                  "stock": 0,
+                  "absorbed": [
+                    0,
+                    0
+                  ],
+                  "Q": [
+                    0,
+                    -1
+                  ],
+                  "local_residual": 1
+                }
+              ],
+              "events": []
+            }
+          },
+          "D": [
+            1,
+            1
+          ],
+          "J": {
+            "0": {
+              "second": [
+                "19/1024",
+                "-19/1024"
+              ],
+              "eight": [
+                "35/2048",
+                "-35/2048"
+              ]
+            },
+            "1/8": {
+              "second": [
+                "12527/262144",
+                "3377/262144"
+              ],
+              "eight": [
+                "24559/524288",
+                "7729/524288"
+              ]
+            },
+            "-1/8": {
+              "second": [
+                "-3377/262144",
+                "-12527/262144"
+              ],
+              "eight": [
+                "-7729/524288",
+                "-24559/524288"
+              ]
+            },
+            "1/4": {
+              "second": [
+                "1231/16384",
+                "769/16384"
+              ],
+              "eight": [
+                "2447/32768",
+                "1601/32768"
+              ]
+            },
+            "-1/4": {
+              "second": [
+                "-769/16384",
+                "-1231/16384"
+              ],
+              "eight": [
+                "-1601/32768",
+                "-2447/32768"
+              ]
+            }
+          },
+          "G": {
+            "1/8": {
+              "second": {
+                "direct": [
+                  "497/2048",
+                  "497/2048"
+                ],
+                "predicted": [
+                  "497/2048",
+                  "497/2048"
+                ]
+              },
+              "eight": {
+                "direct": [
+                  "1009/4096",
+                  "1009/4096"
+                ],
+                "predicted": [
+                  "1009/4096",
+                  "1009/4096"
+                ]
+              }
+            },
+            "1/4": {
+              "second": {
+                "direct": [
+                  "125/512",
+                  "125/512"
+                ],
+                "predicted": [
+                  "125/512",
+                  "125/512"
+                ]
+              },
+              "eight": {
+                "direct": [
+                  "253/1024",
+                  "253/1024"
+                ],
+                "predicted": [
+                  "253/1024",
+                  "253/1024"
+                ]
+              }
+            }
+          },
+          "histories": [
+            {
+              "first": "none",
+              "second": "none",
+              "Q1": [
+                0,
+                0
+              ],
+              "Q2": [
+                0,
+                0
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "none",
+              "second": "left",
+              "Q1": [
+                0,
+                0
+              ],
+              "Q2": [
+                1,
+                1
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "none",
+              "second": "right",
+              "Q1": [
+                0,
+                0
+              ],
+              "Q2": [
+                -1,
+                -1
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "none",
+              "second": "both",
+              "Q1": [
+                0,
+                0
+              ],
+              "Q2": [
+                1,
+                -1
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 2
+            },
+            {
+              "first": "left",
+              "second": "none",
+              "Q1": [
+                1,
+                1
+              ],
+              "Q2": [
+                0,
+                0
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "left",
+              "second": "left",
+              "Q1": [
+                1,
+                1
+              ],
+              "Q2": [
+                1,
+                1
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "left",
+              "second": "right",
+              "Q1": [
+                1,
+                1
+              ],
+              "Q2": [
+                -1,
+                -1
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "left",
+              "second": "both",
+              "Q1": [
+                1,
+                1
+              ],
+              "Q2": [
+                1,
+                -1
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 2
+            },
+            {
+              "first": "right",
+              "second": "none",
+              "Q1": [
+                -1,
+                -1
+              ],
+              "Q2": [
+                0,
+                0
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "right",
+              "second": "left",
+              "Q1": [
+                -1,
+                -1
+              ],
+              "Q2": [
+                1,
+                1
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "right",
+              "second": "right",
+              "Q1": [
+                -1,
+                -1
+              ],
+              "Q2": [
+                -1,
+                -1
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "right",
+              "second": "both",
+              "Q1": [
+                -1,
+                -1
+              ],
+              "Q2": [
+                1,
+                -1
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 2
+            },
+            {
+              "first": "both",
+              "second": "none",
+              "Q1": [
+                1,
+                -1
+              ],
+              "Q2": [
+                0,
+                0
+              ],
+              "residuals": [
+                2,
+                2,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "both",
+              "second": "left",
+              "Q1": [
+                1,
+                -1
+              ],
+              "Q2": [
+                1,
+                0
+              ],
+              "residuals": [
+                2,
+                2,
+                1,
+                1
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "both",
+              "second": "right",
+              "Q1": [
+                1,
+                -1
+              ],
+              "Q2": [
+                0,
+                -1
+              ],
+              "residuals": [
+                2,
+                2,
+                1,
+                1
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "both",
+              "second": "both",
+              "Q1": [
+                1,
+                -1
+              ],
+              "Q2": [
+                1,
+                -1
+              ],
+              "residuals": [
+                2,
+                2,
+                0,
+                0
+              ],
+              "stock8": 2
+            }
+          ],
+          "local_residual_counts": {
+            "0": 52,
+            "2": 8,
+            "1": 4
+          },
+          "max_abs_local_residual": 2,
+          "matched_archived_free_shots": true,
+          "placement": "reference",
+          "path": "intact"
+        },
+        {
+          "anchors": [
+            [
+              19,
+              "5/12"
+            ],
+            [
+              21,
+              "1/6"
+            ]
+          ],
+          "collision_state_after_4F": "8e65d76ff5390a3d54da9b81ad1edf5a26fa0847b4d5edc58473264e3eda8182",
+          "first_collision": {
+            "command": "both",
+            "stock_at_start": 0,
+            "emitted": [
+              1,
+              1
+            ],
+            "reads": [
+              {
+                "tick": 2,
+                "ports": [
+                  "v(r(l(19)),l(r(19)))",
+                  "v(r(20),l(21))"
+                ],
+                "span": 3,
+                "stock": 2,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "Q": [
+                  1,
+                  -1
+                ],
+                "local_residual": 0
+              },
+              {
+                "tick": 4,
+                "ports": [
+                  "v(r(l(19)),l(r(19)))",
+                  "v(r(20),l(21))"
+                ],
+                "span": 5,
+                "stock": 2,
+                "absorbed": [
+                  0,
+                  0
+                ],
+                "Q": [
+                  1,
+                  -1
+                ],
+                "local_residual": 0
+              }
+            ],
+            "events": [
+              {
+                "tick": 3,
+                "inputs": [
+                  "v(r(r(19)),l(20))"
+                ],
+                "outputs": [
+                  "r(r(19))",
+                  "l(20)"
+                ],
+                "ports_before": [],
+                "ports_after": []
+              },
+              {
+                "tick": 4,
+                "inputs": [
+                  "v(r(r(r(19))),l(l(20)))"
+                ],
+                "outputs": [
+                  "r(r(r(19)))",
+                  "l(l(20))"
+                ],
+                "ports_before": [],
+                "ports_after": []
+              }
+            ]
+          },
+          "after_collision": {
+            "left": {
+              "command": "left",
+              "stock_at_start": 2,
+              "emitted": [
+                1,
+                0
+              ],
+              "reads": [
+                {
+                  "tick": 6,
+                  "ports": [
+                    "v(r(l(19)),l(r(19)))",
+                    "v(r(20),l(21))"
+                  ],
+                  "span": 7,
+                  "stock": 3,
+                  "absorbed": [
+                    0,
+                    0
+                  ],
+                  "Q": [
+                    1,
+                    0
+                  ],
+                  "local_residual": 0
+                },
+                {
+                  "tick": 8,
+                  "ports": [
+                    "v(r(l(19)),l(r(19)))",
+                    "v(r(20),l(21))"
+                  ],
+                  "span": 9,
+                  "stock": 3,
+                  "absorbed": [
+                    0,
+                    0
+                  ],
+                  "Q": [
+                    1,
+                    0
+                  ],
+                  "local_residual": 0
+                }
+              ],
+              "events": [
+                {
+                  "tick": 5,
+                  "inputs": [
+                    "v(r(r(r(r(19)))),l(l(l(20))))"
+                  ],
+                  "outputs": [
+                    "r(r(r(r(19))))",
+                    "l(l(l(20)))"
+                  ],
+                  "ports_before": [],
+                  "ports_after": []
+                },
+                {
+                  "tick": 6,
+                  "inputs": [
+                    "v(r(r(r(r(r(19))))),l(l(l(l(20)))))"
+                  ],
+                  "outputs": [
+                    "r(r(r(r(r(19)))))",
+                    "l(l(l(l(20))))"
+                  ],
+                  "ports_before": [],
+                  "ports_after": []
+                },
+                {
+                  "tick": 7,
+                  "inputs": [
+                    "v(r(r(r(r(r(r(19)))))),l(l(l(l(l(20))))))"
+                  ],
+                  "outputs": [
+                    "r(r(r(r(r(r(19))))))",
+                    "l(l(l(l(l(20)))))"
+                  ],
+                  "ports_before": [],
+                  "ports_after": []
+                },
+                {
+                  "tick": 8,
+                  "inputs": [
+                    "v(r(r(r(r(r(r(r(19))))))),l(l(l(l(l(l(20)))))))"
+                  ],
+                  "outputs": [
+                    "r(r(r(r(r(r(r(19)))))))",
+                    "l(l(l(l(l(l(20))))))"
+                  ],
+                  "ports_before": [],
+                  "ports_after": []
+                }
+              ]
+            },
+            "right": {
+              "command": "right",
+              "stock_at_start": 2,
+              "emitted": [
+                0,
+                1
+              ],
+              "reads": [
+                {
+                  "tick": 6,
+                  "ports": [
+                    "v(r(l(19)),l(r(19)))",
+                    "v(r(20),l(21))"
+                  ],
+                  "span": 7,
+                  "stock": 3,
+                  "absorbed": [
+                    0,
+                    0
+                  ],
+                  "Q": [
+                    0,
+                    -1
+                  ],
+                  "local_residual": 0
+                },
+                {
+                  "tick": 8,
+                  "ports": [
+                    "v(r(l(19)),l(r(19)))",
+                    "v(r(20),l(21))"
+                  ],
+                  "span": 9,
+                  "stock": 3,
+                  "absorbed": [
+                    0,
+                    0
+                  ],
+                  "Q": [
+                    0,
+                    -1
+                  ],
+                  "local_residual": 0
+                }
+              ],
+              "events": [
+                {
+                  "tick": 5,
+                  "inputs": [
+                    "v(r(r(r(r(19)))),l(l(l(20))))"
+                  ],
+                  "outputs": [
+                    "r(r(r(r(19))))",
+                    "l(l(l(20)))"
+                  ],
+                  "ports_before": [],
+                  "ports_after": []
+                },
+                {
+                  "tick": 6,
+                  "inputs": [
+                    "v(r(r(r(r(r(19))))),l(l(l(l(20)))))"
+                  ],
+                  "outputs": [
+                    "r(r(r(r(r(19)))))",
+                    "l(l(l(l(20))))"
+                  ],
+                  "ports_before": [],
+                  "ports_after": []
+                },
+                {
+                  "tick": 7,
+                  "inputs": [
+                    "v(r(r(r(r(r(r(19)))))),l(l(l(l(l(20))))))"
+                  ],
+                  "outputs": [
+                    "r(r(r(r(r(r(19))))))",
+                    "l(l(l(l(l(20)))))"
+                  ],
+                  "ports_before": [],
+                  "ports_after": []
+                },
+                {
+                  "tick": 8,
+                  "inputs": [
+                    "v(r(r(r(r(r(r(r(19))))))),l(l(l(l(l(l(20)))))))"
+                  ],
+                  "outputs": [
+                    "r(r(r(r(r(r(r(19)))))))",
+                    "l(l(l(l(l(l(20))))))"
+                  ],
+                  "ports_before": [],
+                  "ports_after": []
+                }
+              ]
+            }
+          },
+          "D": [
+            1,
+            1
+          ],
+          "J": {
+            "0": {
+              "second": [
+                "1/256",
+                "-1/256"
+              ],
+              "eight": [
+                "5/512",
+                "-5/512"
+              ]
+            },
+            "1/8": {
+              "second": [
+                "557/16384",
+                "437/16384"
+              ],
+              "eight": [
+                "1309/32768",
+                "709/32768"
+              ]
+            },
+            "-1/8": {
+              "second": [
+                "-437/16384",
+                "-557/16384"
+              ],
+              "eight": [
+                "-709/32768",
+                "-1309/32768"
+              ]
+            },
+            "1/4": {
+              "second": [
+                "131/2048",
+                "119/2048"
+              ],
+              "eight": [
+                "283/4096",
+                "223/4096"
+              ]
+            },
+            "-1/4": {
+              "second": [
+                "-119/2048",
+                "-131/2048"
+              ],
+              "eight": [
+                "-223/4096",
+                "-283/4096"
+              ]
+            }
+          },
+          "G": {
+            "1/8": {
+              "second": {
+                "direct": [
+                  "497/2048",
+                  "497/2048"
+                ],
+                "predicted": [
+                  "497/2048",
+                  "497/2048"
+                ]
+              },
+              "eight": {
+                "direct": [
+                  "1009/4096",
+                  "1009/4096"
+                ],
+                "predicted": [
+                  "1009/4096",
+                  "1009/4096"
+                ]
+              }
+            },
+            "1/4": {
+              "second": {
+                "direct": [
+                  "125/512",
+                  "125/512"
+                ],
+                "predicted": [
+                  "125/512",
+                  "125/512"
+                ]
+              },
+              "eight": {
+                "direct": [
+                  "253/1024",
+                  "253/1024"
+                ],
+                "predicted": [
+                  "253/1024",
+                  "253/1024"
+                ]
+              }
+            }
+          },
+          "histories": [
+            {
+              "first": "none",
+              "second": "none",
+              "Q1": [
+                0,
+                0
+              ],
+              "Q2": [
+                0,
+                0
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "none",
+              "second": "left",
+              "Q1": [
+                0,
+                0
+              ],
+              "Q2": [
+                1,
+                1
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "none",
+              "second": "right",
+              "Q1": [
+                0,
+                0
+              ],
+              "Q2": [
+                -1,
+                -1
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "none",
+              "second": "both",
+              "Q1": [
+                0,
+                0
+              ],
+              "Q2": [
+                0,
+                0
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "left",
+              "second": "none",
+              "Q1": [
+                1,
+                1
+              ],
+              "Q2": [
+                0,
+                0
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "left",
+              "second": "left",
+              "Q1": [
+                1,
+                1
+              ],
+              "Q2": [
+                1,
+                1
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "left",
+              "second": "right",
+              "Q1": [
+                1,
+                1
+              ],
+              "Q2": [
+                -1,
+                -1
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "left",
+              "second": "both",
+              "Q1": [
+                1,
+                1
+              ],
+              "Q2": [
+                0,
+                0
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "right",
+              "second": "none",
+              "Q1": [
+                -1,
+                -1
+              ],
+              "Q2": [
+                0,
+                0
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "right",
+              "second": "left",
+              "Q1": [
+                -1,
+                -1
+              ],
+              "Q2": [
+                1,
+                1
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "right",
+              "second": "right",
+              "Q1": [
+                -1,
+                -1
+              ],
+              "Q2": [
+                -1,
+                -1
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "right",
+              "second": "both",
+              "Q1": [
+                -1,
+                -1
+              ],
+              "Q2": [
+                0,
+                0
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 0
+            },
+            {
+              "first": "both",
+              "second": "none",
+              "Q1": [
+                1,
+                -1
+              ],
+              "Q2": [
+                0,
+                0
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 2
+            },
+            {
+              "first": "both",
+              "second": "left",
+              "Q1": [
+                1,
+                -1
+              ],
+              "Q2": [
+                1,
+                0
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 3
+            },
+            {
+              "first": "both",
+              "second": "right",
+              "Q1": [
+                1,
+                -1
+              ],
+              "Q2": [
+                0,
+                -1
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 3
+            },
+            {
+              "first": "both",
+              "second": "both",
+              "Q1": [
+                1,
+                -1
+              ],
+              "Q2": [
+                1,
+                -1
+              ],
+              "residuals": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "stock8": 4
+            }
+          ],
+          "local_residual_counts": {
+            "0": 64
+          },
+          "max_abs_local_residual": 0,
+          "matched_archived_free_shots": true,
+          "placement": "reference",
+          "path": "split"
+        }
+      ],
+      "assertions": {
+        "reference/intact/old_controls": true,
+        "reference/intact/all_histories": true,
+        "reference/intact/forecast": true,
+        "reference/intact/all_local_balances_recorded": true,
+        "reference/split/old_controls": true,
+        "reference/split/all_histories": true,
+        "reference/split/forecast": true,
+        "reference/split/all_local_balances_recorded": true
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "856e96eb6cdae084baef0d8ffeb45aaa9a7c652e9bb8802667317a8667043c3f"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "С одного состояния на стробе 4F продолжить обе ветви и все контрольные команды без повторной подготовки. Воспроизвести оба прежних свободных блока для одиночных посылок и возврат назначения портов. Перечислить все 16 историй с единичной суммой вероятностей при пяти перепадах. Сравнить их прямую взвешенную сумму с прогнозом через D для обоих концов и двух окон. Отдельно зарегистрировать каждое нарушение локального баланса Q_L−Q_R=Δn, если оно возникает при движении границ. Проверка полного кольца обязательна. Сообщить абсолютные токи и область, в которой их можно считать током измеряемого участка.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Выбор начальных адресов и соответствие p=1/4+ψ являются соглашениями прибора. Горизонт восемь F после рождения участков, два прежних размещения N=24. Адреса внутри слова не задают метрической длины."
+    ],
+    "next_test": "Проверить зависимость результата от положения счётчиков внутри исходных имён и длительности окна на продолжающемся кольце."
+  }
+}

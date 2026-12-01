@@ -1,0 +1,1183 @@
+{
+  "run_id": "RUN-20261130-f57aebfe9d2b",
+  "experiment_id": "EXP-q03-right-a1",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "7bf6ea8b18c7ac9872e09119d2384ee0182fcf04",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q03-right-a1/protocol.json",
+        "sha256": "0346631f4fb2e08d6d2a7009d09460932db69c77fbf9c0215667e3d2219cb824"
+      },
+      {
+        "path": "experiments/EXP-q03-right-a1/check.py",
+        "sha256": "381f3525b78698ab3e0d75e9bfcee30524654ffde3794e1949f20cb552405025"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q03-before-i4/check.py",
+        "sha256": "666b805bcaaf7ad97afef31827cafac088b3be53f02cd8691841211419366edd"
+      },
+      {
+        "path": "experiments/EXP-q03-crossed-arc/check.py",
+        "sha256": "1c5e6772863a0557ffa5c04c0f722344b39ede5d315bec0589aaf430f0fcb929"
+      },
+      {
+        "path": "experiments/EXP-q03-crossed-a1/check.py",
+        "sha256": "150cbadc1c5899c8ba32d4bf2609b131a4d8fbe177395244cef6d421dfdc6b49"
+      },
+      {
+        "path": "experiments/EXP-q03-address-duration/check.py",
+        "sha256": "0f5c1ecda9dc5208ff061dc8e256e7b1ce29684d96f938b48f258ceb24d172f7"
+      },
+      {
+        "path": "experiments/EXP-q03-moving-boundary-flux/check.py",
+        "sha256": "02bf88e0c73a70c24518d5da41cf45973c5db2f2050b3d26e15a99064dab63bc"
+      },
+      {
+        "path": "experiments/EXP-q03-collision-counters/check.py",
+        "sha256": "f108d130e51c512922b0cd414fcbc272262825b12d2553f453bd81b4cfb7a41b"
+      },
+      {
+        "path": "experiments/EXP-q03-split-reservoir/check.py",
+        "sha256": "e5911af916d5741e5100f098fc130ffabe29f9ec057a8a92c0fb29ac8437235e"
+      },
+      {
+        "path": "experiments/EXP-q03-split-pulse/check.py",
+        "sha256": "89d34dbfb1fc89c117e919d4dca4d5645158b428e82311d408f97bbf2d6fa368"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "0346631f4fb2e08d6d2a7009d09460932db69c77fbf9c0215667e3d2219cb824",
+    "config_path": "experiments/EXP-q03-right-a1/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q03-address-duration/design.json",
+        "sha256": "a08264f074278370c82908d15eef6d0444e0a352da648097cb212b0062559cd3"
+      },
+      {
+        "path": "experiments/EXP-q03-split-conductance/forecast.json",
+        "sha256": "52529c1a78053f8f8cd2b207c29cc4959cc5660a7134863d1ef9062b73bc8b11"
+      },
+      {
+        "path": "experiments/EXP-q03-split-reservoir/drive.json",
+        "sha256": "8c1d8dba9b1b4cc32eaaa377f456e0a0b704a277f396d9a4d3bf3f7bf38c0d98"
+      },
+      {
+        "path": "experiments/EXP-q03-split-reservoir/second_period_forecast.json",
+        "sha256": "51fd3ae7b54a082c0e8d4436543dfdcf79c87f8bce421f39332adc31e6061db7"
+      },
+      {
+        "path": "results/RUN-20261130-88a7b1f37469/stdout.txt",
+        "sha256": "88a8c5cbb3480a7fb3a26af61050395092f425fe05323856d1febdd5ecafe46e"
+      },
+      {
+        "path": "results/RUN-20261130-ce6920661cc0/stdout.txt",
+        "sha256": "299042f4f4a06d40f5fb37dc707f671006af152cb655ae4f3fffc605bbb28653"
+      },
+      {
+        "path": "closure/inputs/marked_circle_address_duration.json",
+        "sha256": "75e6116f5578b54d8c065787191e64f5ef18a1fc410b0957886c90080a1cfaab"
+      },
+      {
+        "path": "closure/inputs/marked_circle_crossed_a1.json",
+        "sha256": "3ba70e6dfb6ce999fbb321fe94444973658cf02f0df024361f68c0b22ffeabcf"
+      },
+      {
+        "path": "closure/inputs/marked_circle_crossed_arc.json",
+        "sha256": "ee4d54bc0d5547b271b4b3b091da031107ff67a1714daf38fd187215e2007af2"
+      },
+      {
+        "path": "closure/inputs/marked_circle_source23.json",
+        "sha256": "22428a3c490dd65dcb175a7775442d8d01569fe5b9852c8cb58f24e66ee2bd98"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q03-right-a1/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T21:04:45.252301+00:00",
+    "finished_at_utc": "2026-11-30T21:04:45.463672+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "after_initial_I/archive": true,
+        "after_initial_I/control/rotation": true,
+        "after_initial_I/crossed/rotation": true,
+        "after_initial_I/snapshot": true,
+        "initial/archive": true,
+        "initial/control/rotation": true,
+        "initial/crossed/rotation": true,
+        "initial/snapshot": true
+      },
+      "cases": {
+        "after_initial_I": {
+          "branches": {
+            "control": {
+              "balance_checks": 22,
+              "detected": [
+                [
+                  "R4",
+                  "L4"
+                ],
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  "L8"
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "edits": [],
+              "emitted": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "final_digest": "829dfd24c5a4e2e8c15feaba5e63b01edada82e344978281ab9ff09597e77b70",
+              "q4_path": [
+                [
+                  "v(r(20),l(l(21)))",
+                  1
+                ],
+                [
+                  "v(r(l(21)),l(r(21)))",
+                  0
+                ],
+                [
+                  "v(r(r(21)),l(22))",
+                  2
+                ]
+              ],
+              "reads": [
+                {
+                  "absorbed": [
+                    1,
+                    1
+                  ],
+                  "boundary_counts": [
+                    0,
+                    0
+                  ],
+                  "stock": 0,
+                  "tick": 6
+                },
+                {
+                  "absorbed": [
+                    0,
+                    0
+                  ],
+                  "boundary_counts": [
+                    0,
+                    0
+                  ],
+                  "stock": 0,
+                  "tick": 8
+                },
+                {
+                  "absorbed": [
+                    0,
+                    1
+                  ],
+                  "boundary_counts": [
+                    1,
+                    1
+                  ],
+                  "stock": 0,
+                  "tick": 10
+                },
+                {
+                  "absorbed": [
+                    0,
+                    0
+                  ],
+                  "boundary_counts": [
+                    1,
+                    1
+                  ],
+                  "stock": 0,
+                  "tick": 12
+                }
+              ],
+              "right_word": 2,
+              "trace": [
+                {
+                  "half": "I",
+                  "left": "v(r(20),l(l(21)))",
+                  "positions": {
+                    "L4": "v(r(20),l(l(21)))",
+                    "R4": "v(r(r(21)),l(22))"
+                  },
+                  "right": "v(r(r(21)),l(22))",
+                  "tick": 5
+                },
+                {
+                  "half": "Q",
+                  "left": "20",
+                  "positions": {
+                    "L4": "l(21)",
+                    "R4": "r(21)"
+                  },
+                  "right": "22",
+                  "tick": 5
+                },
+                {
+                  "half": "I",
+                  "left": "20",
+                  "positions": {
+                    "L4": "21",
+                    "R4": "21"
+                  },
+                  "right": "22",
+                  "tick": 6
+                },
+                {
+                  "half": "Q",
+                  "left": "v(r(20),l(21))",
+                  "positions": {
+                    "L4": "v(r(21),l(22))",
+                    "R4": "v(r(20),l(21))"
+                  },
+                  "right": "v(r(21),l(22))",
+                  "tick": 6
+                },
+                {
+                  "half": "I",
+                  "left": "v(r(20),l(21))",
+                  "positions": {},
+                  "right": "v(r(21),l(22))",
+                  "tick": 7
+                },
+                {
+                  "half": "Q",
+                  "left": "20",
+                  "positions": {},
+                  "right": "22",
+                  "tick": 7
+                },
+                {
+                  "half": "I",
+                  "left": "20",
+                  "positions": {},
+                  "right": "22",
+                  "tick": 8
+                },
+                {
+                  "half": "Q",
+                  "left": "v(r(20),l(21))",
+                  "positions": {},
+                  "right": "v(r(21),l(22))",
+                  "tick": 8
+                },
+                {
+                  "half": "I",
+                  "left": "v(r(20),l(21))",
+                  "positions": {
+                    "L8": "v(r(20),l(21))"
+                  },
+                  "right": "v(r(21),l(22))",
+                  "tick": 9
+                },
+                {
+                  "half": "Q",
+                  "left": "20",
+                  "positions": {
+                    "L8": "21"
+                  },
+                  "right": "22",
+                  "tick": 9
+                },
+                {
+                  "half": "I",
+                  "left": "20",
+                  "positions": {
+                    "L8": "21"
+                  },
+                  "right": "22",
+                  "tick": 10
+                },
+                {
+                  "half": "Q",
+                  "left": "v(r(20),l(21))",
+                  "positions": {
+                    "L8": "v(r(21),l(22))"
+                  },
+                  "right": "v(r(21),l(22))",
+                  "tick": 10
+                },
+                {
+                  "half": "I",
+                  "left": "v(r(20),l(21))",
+                  "positions": {},
+                  "right": "v(r(21),l(22))",
+                  "tick": 11
+                },
+                {
+                  "half": "Q",
+                  "left": "20",
+                  "positions": {},
+                  "right": "22",
+                  "tick": 11
+                },
+                {
+                  "half": "I",
+                  "left": "20",
+                  "positions": {},
+                  "right": "22",
+                  "tick": 12
+                },
+                {
+                  "half": "Q",
+                  "left": "v(r(20),l(21))",
+                  "positions": {},
+                  "right": "v(r(21),l(22))",
+                  "tick": 12
+                }
+              ]
+            },
+            "crossed": {
+              "balance_checks": 22,
+              "detected": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  "R4",
+                  "L4"
+                ],
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  "L8"
+                ]
+              ],
+              "edits": [
+                [
+                  "v(r(r(21)),l(22))",
+                  2,
+                  3
+                ]
+              ],
+              "emitted": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "final_digest": "8b37c70f100ef6bb7ae26030286047ffaeb60e3b5f034ec227dec5225e8bdf60",
+              "q4_path": [
+                [
+                  "v(r(20),l(l(21)))",
+                  1
+                ],
+                [
+                  "v(r(l(21)),l(r(21)))",
+                  0
+                ],
+                [
+                  "v(r(r(21)),l(22))",
+                  3
+                ]
+              ],
+              "reads": [
+                {
+                  "absorbed": [
+                    0,
+                    0
+                  ],
+                  "boundary_counts": [
+                    1,
+                    -1
+                  ],
+                  "stock": 2,
+                  "tick": 6
+                },
+                {
+                  "absorbed": [
+                    1,
+                    1
+                  ],
+                  "boundary_counts": [
+                    0,
+                    0
+                  ],
+                  "stock": 0,
+                  "tick": 8
+                },
+                {
+                  "absorbed": [
+                    0,
+                    0
+                  ],
+                  "boundary_counts": [
+                    1,
+                    0
+                  ],
+                  "stock": 1,
+                  "tick": 10
+                },
+                {
+                  "absorbed": [
+                    0,
+                    1
+                  ],
+                  "boundary_counts": [
+                    1,
+                    1
+                  ],
+                  "stock": 0,
+                  "tick": 12
+                }
+              ],
+              "right_word": 3,
+              "trace": [
+                {
+                  "half": "I",
+                  "left": "v(r(20),l(l(21)))",
+                  "positions": {
+                    "L4": "v(r(20),l(l(21)))",
+                    "R4": "v(r(r(21)),l(22))"
+                  },
+                  "right": "v(r(r(21)),l(22))",
+                  "tick": 5
+                },
+                {
+                  "half": "Q",
+                  "left": "20",
+                  "positions": {
+                    "L4": "l(21)",
+                    "R4": "r(21)"
+                  },
+                  "right": "22",
+                  "tick": 5
+                },
+                {
+                  "half": "I",
+                  "left": "20",
+                  "positions": {
+                    "L4": "l(21)",
+                    "R4": "r(21)"
+                  },
+                  "right": "22",
+                  "tick": 6
+                },
+                {
+                  "half": "Q",
+                  "left": "v(r(20),l(l(21)))",
+                  "positions": {
+                    "L4": "v(r(l(21)),l(r(21)))",
+                    "R4": "v(r(l(21)),l(r(21)))"
+                  },
+                  "right": "v(r(r(21)),l(22))",
+                  "tick": 6
+                },
+                {
+                  "half": "I",
+                  "left": "v(r(20),l(l(21)))",
+                  "positions": {
+                    "L4": "v(r(l(21)),l(r(21)))",
+                    "R4": "v(r(l(21)),l(r(21)))"
+                  },
+                  "right": "v(r(r(21)),l(22))",
+                  "tick": 7
+                },
+                {
+                  "half": "Q",
+                  "left": "20",
+                  "positions": {
+                    "L4": "r(21)",
+                    "R4": "l(21)"
+                  },
+                  "right": "22",
+                  "tick": 7
+                },
+                {
+                  "half": "I",
+                  "left": "20",
+                  "positions": {
+                    "L4": "r(21)",
+                    "R4": "l(21)"
+                  },
+                  "right": "22",
+                  "tick": 8
+                },
+                {
+                  "half": "Q",
+                  "left": "v(r(20),l(l(21)))",
+                  "positions": {
+                    "L4": "v(r(r(21)),l(22))",
+                    "R4": "v(r(20),l(l(21)))"
+                  },
+                  "right": "v(r(r(21)),l(22))",
+                  "tick": 8
+                },
+                {
+                  "half": "I",
+                  "left": "v(r(20),l(l(21)))",
+                  "positions": {
+                    "L8": "v(r(20),l(l(21)))"
+                  },
+                  "right": "v(r(r(21)),l(22))",
+                  "tick": 9
+                },
+                {
+                  "half": "Q",
+                  "left": "20",
+                  "positions": {
+                    "L8": "l(21)"
+                  },
+                  "right": "22",
+                  "tick": 9
+                },
+                {
+                  "half": "I",
+                  "left": "20",
+                  "positions": {
+                    "L8": "l(21)"
+                  },
+                  "right": "22",
+                  "tick": 10
+                },
+                {
+                  "half": "Q",
+                  "left": "v(r(20),l(l(21)))",
+                  "positions": {
+                    "L8": "v(r(l(21)),l(r(21)))"
+                  },
+                  "right": "v(r(r(21)),l(22))",
+                  "tick": 10
+                },
+                {
+                  "half": "I",
+                  "left": "v(r(20),l(l(21)))",
+                  "positions": {
+                    "L8": "v(r(l(21)),l(r(21)))"
+                  },
+                  "right": "v(r(r(21)),l(22))",
+                  "tick": 11
+                },
+                {
+                  "half": "Q",
+                  "left": "20",
+                  "positions": {
+                    "L8": "r(21)"
+                  },
+                  "right": "22",
+                  "tick": 11
+                },
+                {
+                  "half": "I",
+                  "left": "20",
+                  "positions": {
+                    "L8": "r(21)"
+                  },
+                  "right": "22",
+                  "tick": 12
+                },
+                {
+                  "half": "Q",
+                  "left": "v(r(20),l(l(21)))",
+                  "positions": {
+                    "L8": "v(r(r(21)),l(22))"
+                  },
+                  "right": "v(r(r(21)),l(22))",
+                  "tick": 12
+                }
+              ]
+            }
+          },
+          "q4_digest": "872a2b127a006a8a6255d81fad05e2627c782007e047072fb999d4c0f1f8b87d"
+        },
+        "initial": {
+          "branches": {
+            "control": {
+              "balance_checks": 22,
+              "detected": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  "R4",
+                  "L4"
+                ],
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  "L8"
+                ]
+              ],
+              "edits": [],
+              "emitted": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "final_digest": "8d072d870f1b4e4a56ec5d65451ea9af4469d08975ac81adb1c1a997f66e44d7",
+              "q4_path": [
+                [
+                  "v(r(20),l(l(21)))",
+                  1
+                ],
+                [
+                  "v(r(l(21)),l(r(21)))",
+                  0
+                ],
+                [
+                  "v(r(r(21)),v(l(22),v(r(22),23)))",
+                  3
+                ]
+              ],
+              "reads": [
+                {
+                  "absorbed": [
+                    0,
+                    0
+                  ],
+                  "boundary_counts": [
+                    1,
+                    -1
+                  ],
+                  "stock": 2,
+                  "tick": 6
+                },
+                {
+                  "absorbed": [
+                    1,
+                    1
+                  ],
+                  "boundary_counts": [
+                    0,
+                    0
+                  ],
+                  "stock": 0,
+                  "tick": 8
+                },
+                {
+                  "absorbed": [
+                    0,
+                    0
+                  ],
+                  "boundary_counts": [
+                    1,
+                    0
+                  ],
+                  "stock": 1,
+                  "tick": 10
+                },
+                {
+                  "absorbed": [
+                    0,
+                    1
+                  ],
+                  "boundary_counts": [
+                    1,
+                    1
+                  ],
+                  "stock": 0,
+                  "tick": 12
+                }
+              ],
+              "right_word": 3,
+              "trace": [
+                {
+                  "half": "I",
+                  "left": "v(r(20),l(l(21)))",
+                  "positions": {
+                    "L4": "v(r(20),l(l(21)))",
+                    "R4": "v(r(r(21)),v(l(22),v(r(22),23)))"
+                  },
+                  "right": "v(r(r(21)),v(l(22),v(r(22),23)))",
+                  "tick": 5
+                },
+                {
+                  "half": "Q",
+                  "left": "20",
+                  "positions": {
+                    "L4": "l(21)",
+                    "R4": "r(21)"
+                  },
+                  "right": "v(v(l(22),v(r(22),23)),v(0,l(1)))",
+                  "tick": 5
+                },
+                {
+                  "half": "I",
+                  "left": "20",
+                  "positions": {
+                    "L4": "l(21)",
+                    "R4": "r(21)"
+                  },
+                  "right": "v(v(l(22),v(r(22),23)),v(0,l(1)))",
+                  "tick": 6
+                },
+                {
+                  "half": "Q",
+                  "left": "v(r(20),l(l(21)))",
+                  "positions": {
+                    "L4": "v(r(l(21)),l(r(21)))",
+                    "R4": "v(r(l(21)),l(r(21)))"
+                  },
+                  "right": "v(r(r(21)),v(l(22),v(r(22),23)))",
+                  "tick": 6
+                },
+                {
+                  "half": "I",
+                  "left": "v(r(20),l(l(21)))",
+                  "positions": {
+                    "L4": "v(r(l(21)),l(r(21)))",
+                    "R4": "v(r(l(21)),l(r(21)))"
+                  },
+                  "right": "v(r(r(21)),v(l(22),v(r(22),23)))",
+                  "tick": 7
+                },
+                {
+                  "half": "Q",
+                  "left": "20",
+                  "positions": {
+                    "L4": "r(21)",
+                    "R4": "l(21)"
+                  },
+                  "right": "v(v(l(22),v(r(22),23)),v(0,l(1)))",
+                  "tick": 7
+                },
+                {
+                  "half": "I",
+                  "left": "20",
+                  "positions": {
+                    "L4": "r(21)",
+                    "R4": "l(21)"
+                  },
+                  "right": "v(v(l(22),v(r(22),23)),v(0,l(1)))",
+                  "tick": 8
+                },
+                {
+                  "half": "Q",
+                  "left": "v(r(20),l(l(21)))",
+                  "positions": {
+                    "L4": "v(r(r(21)),v(l(22),v(r(22),23)))",
+                    "R4": "v(r(20),l(l(21)))"
+                  },
+                  "right": "v(r(r(21)),v(l(22),v(r(22),23)))",
+                  "tick": 8
+                },
+                {
+                  "half": "I",
+                  "left": "v(r(20),l(l(21)))",
+                  "positions": {
+                    "L8": "v(r(20),l(l(21)))"
+                  },
+                  "right": "v(r(r(21)),v(l(22),v(r(22),23)))",
+                  "tick": 9
+                },
+                {
+                  "half": "Q",
+                  "left": "20",
+                  "positions": {
+                    "L8": "l(21)"
+                  },
+                  "right": "v(v(l(22),v(r(22),23)),v(0,l(1)))",
+                  "tick": 9
+                },
+                {
+                  "half": "I",
+                  "left": "20",
+                  "positions": {
+                    "L8": "l(21)"
+                  },
+                  "right": "v(v(l(22),v(r(22),23)),v(0,l(1)))",
+                  "tick": 10
+                },
+                {
+                  "half": "Q",
+                  "left": "v(r(20),l(l(21)))",
+                  "positions": {
+                    "L8": "v(r(l(21)),l(r(21)))"
+                  },
+                  "right": "v(r(r(21)),v(l(22),v(r(22),23)))",
+                  "tick": 10
+                },
+                {
+                  "half": "I",
+                  "left": "v(r(20),l(l(21)))",
+                  "positions": {
+                    "L8": "v(r(l(21)),l(r(21)))"
+                  },
+                  "right": "v(r(r(21)),v(l(22),v(r(22),23)))",
+                  "tick": 11
+                },
+                {
+                  "half": "Q",
+                  "left": "20",
+                  "positions": {
+                    "L8": "r(21)"
+                  },
+                  "right": "v(v(l(22),v(r(22),23)),v(0,l(1)))",
+                  "tick": 11
+                },
+                {
+                  "half": "I",
+                  "left": "20",
+                  "positions": {
+                    "L8": "r(21)"
+                  },
+                  "right": "v(v(l(22),v(r(22),23)),v(0,l(1)))",
+                  "tick": 12
+                },
+                {
+                  "half": "Q",
+                  "left": "v(r(20),l(l(21)))",
+                  "positions": {
+                    "L8": "v(r(r(21)),v(l(22),v(r(22),23)))"
+                  },
+                  "right": "v(r(r(21)),v(l(22),v(r(22),23)))",
+                  "tick": 12
+                }
+              ]
+            },
+            "crossed": {
+              "balance_checks": 22,
+              "detected": [
+                [
+                  "R4",
+                  "L4"
+                ],
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  "L8"
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "edits": [
+                [
+                  "v(r(r(21)),v(l(22),v(r(22),23)))",
+                  3,
+                  2
+                ]
+              ],
+              "emitted": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "final_digest": "74cc77668718e89523884d0ea059da60adefffd70e4296a8099f9758a6f5389b",
+              "q4_path": [
+                [
+                  "v(r(20),l(l(21)))",
+                  1
+                ],
+                [
+                  "v(r(l(21)),l(r(21)))",
+                  0
+                ],
+                [
+                  "v(r(r(21)),v(l(22),v(r(22),23)))",
+                  2
+                ]
+              ],
+              "reads": [
+                {
+                  "absorbed": [
+                    1,
+                    1
+                  ],
+                  "boundary_counts": [
+                    0,
+                    0
+                  ],
+                  "stock": 0,
+                  "tick": 6
+                },
+                {
+                  "absorbed": [
+                    0,
+                    0
+                  ],
+                  "boundary_counts": [
+                    0,
+                    0
+                  ],
+                  "stock": 0,
+                  "tick": 8
+                },
+                {
+                  "absorbed": [
+                    0,
+                    1
+                  ],
+                  "boundary_counts": [
+                    1,
+                    1
+                  ],
+                  "stock": 0,
+                  "tick": 10
+                },
+                {
+                  "absorbed": [
+                    0,
+                    0
+                  ],
+                  "boundary_counts": [
+                    1,
+                    1
+                  ],
+                  "stock": 0,
+                  "tick": 12
+                }
+              ],
+              "right_word": 2,
+              "trace": [
+                {
+                  "half": "I",
+                  "left": "v(r(20),l(l(21)))",
+                  "positions": {
+                    "L4": "v(r(20),l(l(21)))",
+                    "R4": "v(r(r(21)),v(l(22),v(r(22),23)))"
+                  },
+                  "right": "v(r(r(21)),v(l(22),v(r(22),23)))",
+                  "tick": 5
+                },
+                {
+                  "half": "Q",
+                  "left": "20",
+                  "positions": {
+                    "L4": "l(21)",
+                    "R4": "r(21)"
+                  },
+                  "right": "v(v(l(22),v(r(22),23)),v(0,l(1)))",
+                  "tick": 5
+                },
+                {
+                  "half": "I",
+                  "left": "20",
+                  "positions": {
+                    "L4": "21",
+                    "R4": "21"
+                  },
+                  "right": "v(v(l(22),v(r(22),23)),v(0,l(1)))",
+                  "tick": 6
+                },
+                {
+                  "half": "Q",
+                  "left": "v(r(20),l(21))",
+                  "positions": {
+                    "L4": "v(r(21),v(l(22),v(r(22),23)))",
+                    "R4": "v(r(20),l(21))"
+                  },
+                  "right": "v(r(21),v(l(22),v(r(22),23)))",
+                  "tick": 6
+                },
+                {
+                  "half": "I",
+                  "left": "v(r(20),l(21))",
+                  "positions": {},
+                  "right": "v(r(21),v(l(22),v(r(22),23)))",
+                  "tick": 7
+                },
+                {
+                  "half": "Q",
+                  "left": "20",
+                  "positions": {},
+                  "right": "v(v(l(22),v(r(22),23)),v(0,l(1)))",
+                  "tick": 7
+                },
+                {
+                  "half": "I",
+                  "left": "20",
+                  "positions": {},
+                  "right": "v(v(l(22),v(r(22),23)),v(0,l(1)))",
+                  "tick": 8
+                },
+                {
+                  "half": "Q",
+                  "left": "v(r(20),l(21))",
+                  "positions": {},
+                  "right": "v(r(21),v(l(22),v(r(22),23)))",
+                  "tick": 8
+                },
+                {
+                  "half": "I",
+                  "left": "v(r(20),l(21))",
+                  "positions": {
+                    "L8": "v(r(20),l(21))"
+                  },
+                  "right": "v(r(21),v(l(22),v(r(22),23)))",
+                  "tick": 9
+                },
+                {
+                  "half": "Q",
+                  "left": "20",
+                  "positions": {
+                    "L8": "21"
+                  },
+                  "right": "v(v(l(22),v(r(22),23)),v(0,l(1)))",
+                  "tick": 9
+                },
+                {
+                  "half": "I",
+                  "left": "20",
+                  "positions": {
+                    "L8": "21"
+                  },
+                  "right": "v(v(l(22),v(r(22),23)),v(0,l(1)))",
+                  "tick": 10
+                },
+                {
+                  "half": "Q",
+                  "left": "v(r(20),l(21))",
+                  "positions": {
+                    "L8": "v(r(21),v(l(22),v(r(22),23)))"
+                  },
+                  "right": "v(r(21),v(l(22),v(r(22),23)))",
+                  "tick": 10
+                },
+                {
+                  "half": "I",
+                  "left": "v(r(20),l(21))",
+                  "positions": {},
+                  "right": "v(r(21),v(l(22),v(r(22),23)))",
+                  "tick": 11
+                },
+                {
+                  "half": "Q",
+                  "left": "20",
+                  "positions": {},
+                  "right": "v(v(l(22),v(r(22),23)),v(0,l(1)))",
+                  "tick": 11
+                },
+                {
+                  "half": "I",
+                  "left": "20",
+                  "positions": {},
+                  "right": "v(v(l(22),v(r(22),23)),v(0,l(1)))",
+                  "tick": 12
+                },
+                {
+                  "half": "Q",
+                  "left": "v(r(20),l(21))",
+                  "positions": {},
+                  "right": "v(r(21),v(l(22),v(r(22),23)))",
+                  "tick": 12
+                }
+              ]
+            }
+          },
+          "q4_digest": "0d6273c2998c8a87d46a6153656685a1de6ffa604df80e2acc62b42737c035c2"
+        }
+      },
+      "comparisons": {
+        "after_initial_I": {
+          "opposite": {
+            "absorbed": true,
+            "boundary_counts": true,
+            "stock": true,
+            "tick": true
+          },
+          "own": {
+            "absorbed": false,
+            "boundary_counts": false,
+            "stock": false,
+            "tick": true
+          }
+        },
+        "initial": {
+          "opposite": {
+            "absorbed": true,
+            "boundary_counts": true,
+            "stock": true,
+            "tick": true
+          },
+          "own": {
+            "absorbed": false,
+            "boundary_counts": false,
+            "stock": false,
+            "tick": true
+          }
+        }
+      },
+      "full_exchange": true,
+      "profile": "deep"
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "5053bc8125f7dbae7f806128383119b8f4bbe3ec8f21d8f6af467a8911721481"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Прогноз полного взаимного обмена. Для раннего снимка после 3→2 ожидаются поглощения на шаге 6 с обеих сторон и 10 справа, запасы 0,0,0,0. Для позднего после 2→3 ожидаются поглощения на 8 с обеих сторон и 12 справа, запасы 2,0,1,0. Любая асимметрия или частичное совпадение фиксируются отдельно. Исход гипотезы оценивается независимо от технической приёмки, которая требует воспроизведения архивных контролей и баланса носителей.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Два снимка на одном 24-узловом исходном фоне, две заданные точки считывания, одна история команд. Запись меняет число a1 на единицу. Фиксируется геометрия в момент вмешательства, далее действует штатное перестроение."
+    ],
+    "next_test": "Если замена работает лишь в одном направлении или не действует, сравнить траектории испущенных носителей и хозяев материальных отметок у первого расходящегося чтения. Если обмен полный, проверить независимую пару приготовлений."
+  }
+}

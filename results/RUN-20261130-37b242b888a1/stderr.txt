@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/3587a625042a/ToV/experiments/EXP-q03-moving-boundary-flux/check.py", line 153, in <module>
+    out = experiment(parser.parse_args().profile)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/3587a625042a/ToV/experiments/EXP-q03-moving-boundary-flux/check.py", line 142, in experiment
+    row = measure(free,path,prior)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/3587a625042a/ToV/experiments/EXP-q03-moving-boundary-flux/check.py", line 118, in measure
+    assert far_moves == 0, 'A direct exterior-to-exterior move requires a cut audit'
+           ^^^^^^^^^^^^^^
+AssertionError: A direct exterior-to-exterior move requires a cut audit

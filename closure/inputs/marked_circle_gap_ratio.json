@@ -1,0 +1,41 @@
+{
+  "id": "marked_circle_gap_ratio",
+  "producer": "Q-03",
+  "consumer": "Q10",
+  "interface": "IF-Q03-Q10-CIRCLE",
+  "version": 1,
+  "purpose": "G4: величина изменения отношения интервалов при уточнении фиксированного скалярного носителя и при смене контакта на том же носителе.",
+  "units": "dimensionless",
+  "observable": "(active[1]-active[0])/(nodal[m=3]-nodal[m=1])",
+  "expansion": "R_N=R+C/N²+O(N⁻⁴)",
+  "preparation": {
+    "circumference": 1,
+    "twist": "pi",
+    "mark": 0,
+    "u": 2,
+    "h": 0.5
+  },
+  "profiles": [
+    {
+      "g": 1,
+      "R": 0.12524609154046618,
+      "C": 0.9302454840417214,
+      "max_abs_coefficient_residual": 0.0016431359541042578
+    },
+    {
+      "g": 2,
+      "R": 0.09636907769257651,
+      "C": 0.7048403245449469,
+      "max_abs_coefficient_residual": 0.0012426511751953973
+    }
+  ],
+  "contact_shift_g2_minus_g1": -0.028877013847889668,
+  "independent_sizes": [
+    53,
+    101,
+    157
+  ],
+  "source_manifest": "results/RUN-20261130-84de9057405f/manifest.json",
+  "source_stdout": "results/RUN-20261130-84de9057405f/stdout.txt",
+  "scope": "Только указанные простые низкие уровни и узловые моды. Для движущейся отметки, физического масштаба, обратного влияния материи и предела ОТО требуется собственное свидетельство."
+}
