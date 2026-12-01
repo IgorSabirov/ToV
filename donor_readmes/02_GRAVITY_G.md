@@ -317,3 +317,173 @@ as well as the GRChombo JOSS publication, which has the following BibTeX referen
 }
 ```
 
+
+
+---
+
+## G05 — GECo
+- Repository: https://github.com/anderslogg/geco
+- Branch: main
+- Commit: 2a11e1b0eebab5fcc59be7b03d8f58c2b0d84758
+- Retrieved: 2026-12-01
+- README: README.md
+
+### Full README
+
+# GECo - Gothenburg Einstein solver Collection
+
+GECo is a collection of solvers for the Einstein-Vlasov equations
+developed at Chalmers University of Technology / University of
+Gothenburg.
+
+## Documentation
+
+* [Introduction](./docs/introduction.md)
+* [Installation](./docs/installation.md)
+* [Usage](./docs/usage.md)
+
+## Authors
+
+GECo is written by Ellery Ames (<ellery.ames@humboldt.edu>) and Anders Logg (<logg@chalmers.se>)
+
+with valuable theoretical / modeling / algorithmic input from Håkan Andreasson (<hand@chalmers.se>).
+
+and contributions to postprocessing capabilities by Eric Malekos.
+
+## Citing GECo
+
+If you use GECo in your work please cite the following papers:
+
+    @article{GECo2016,
+        author = {Ames, Ellery and Andr{\\'e}asson, H{\\aa}kan and Logg, Anders},
+        title = {{On axisymmetric and stationary solutions of the self-gravitating Vlasov system}},
+        journal = {Class. Quantum Grav.},
+        year = {2016},
+        volume = {33},
+        number = {15},
+        pages = {155008},
+        doi = {10.1088/0264-9381/33/15/155008}
+    }
+
+    @article{Ames_GECo_A_collection_2023,
+        author = {Ames, Ellery and Logg, Anders},
+        title = {{GECo: A collection of solvers for the self-gravitating Vlasov equations}},
+        journal = {Journal of Open Source Software},
+        year = {2023},
+        volume = {8},
+        number = {92},
+        pages = {5979},
+        month = dec,
+        doi = {10.21105/joss.05979},
+        url = {https://joss.theoj.org/papers/10.21105/joss.05979}
+    }
+
+[![DOI](https://joss.theoj.org/papers/10.21105/joss.05979/status.svg)](https://doi.org/10.21105/joss.05979)
+
+## License
+
+GECo is licensed under the
+[GNU GPL v3](https://www.gnu.org/licenses/gpl-3.0.html).
+
+## Community guidelines
+
+Comments, contributions, and questions are welcome. Please engage with us
+through Issues, Pull Requests, and Discussions on our GitHub page.
+
+
+---
+
+## G06 — IsingCauset
+- Repository: https://github.com/LisaGlaser/IsingCauset
+- Branch: master
+- Commit: ebcca8bfd06ff61c11b8b84cc4abe9eb5a7dea17
+- Retrieved: 2026-12-01
+- README: README
+
+### Full README
+
+Requirements:
+  CPU which supports AVX2 (Haswell or beyond)
+   > Check with 'cat /proc/cpuinfo | grep avx2'
+  g++ version 4.8.1 or greater
+   > Check with 'g++ -v'
+  Assembler version 2.24 or greater
+   > Check with 'as --version'
+  GSL version 1.13 or greater
+   > Check with 'rpm -qa gsl' (RedHat) or 'apt-cache policy gsl' (Debian/Ubuntu)
+  Boost version 1.55.0 or greater
+   > Check with 'cat /usr/include/boost/version.hpp'
+
+Install FastMath:
+   > tar -zxvf fastmath.tar.gz -C /home/$USER/projects/fastmath
+   > cd /home/$USER/projects/fastmath
+   > sh ./bootstrap.sh
+   > ./configure --prefix=/home/$USER/release/fastmath
+   > make
+   > make install
+
+Install This Package:
+   > ./install --with-fastmath=/home/$USER/release --with-platform=$HOSTNAME
+
+Run This Package:
+   > ./bin/Evolution_$HOSTNAME -h
+   > ./test
+
+
+---
+
+## G08 — Ising spin networks
+- Repository: https://github.com/Quantum-Cosmos-Lab/Ising-spin-networks
+- Branch: main
+- Commit: 05c4fc0574a185262bccca1e0489053bba96a724
+- Retrieved: 2026-12-01
+- README: README.md
+
+### Full README
+
+# Ising-spin-networks
+
+[![DOI](https://zenodo.org/badge/596688434.svg)](https://zenodo.org/badge/latestdoi/596688434)
+
+This repository contains materials related to the article *G. Czelusta, J. Mielczarek, **Quantum circuits for the Ising spin networks*** https://arxiv.org/abs/2304.03559.
+
+* **tutorial.ipynb** introduce methods given in article
+* **results.ipynb** contains results of simulations presented in the article
+* **classical_results.ipynb** contains computations of spin networks states using tensor networks, in order to compare with ones obtained from quantum methods
+
+The files **cost_history_*network*.csv** contain the histories of the cost function during optimisation, for 10 runs with random initial parameters.
+
+The **params_last_*network*** folders contain files with the last parameters for each optimisation run.
+
+In the **params_best_*network*** folders there are saved files with the best parameters for each optimisation run. Best parameter means that for this parameter the cost function had the smallest value during optimisation. Note: Due to statistical noise these are not necessarily the best "true" parameters.
+
+The file **deka.csv** contains non-zero elements of the state vector for the dekagram.
+
+In Loop Quantum Gravity (LQG), the states of the quantum geometry are represented by spin networks. These are graphs with links labelled by spin numbers. The nodes correspond to volume quanta (in the case of four-valent networks, tetrahedra) and the links represent the connectivity between them.
+
+We can construct the state of the spin network by preparing a pair of spins for each link and then applying the Gauss constraint in each node.
+
+In this article we present this construction on a quantum processor. We introduce operator $\\hat{W}$ which can be used to apply Gauss constraint. The obtained state is transferred to an ansatz. The state can be represented in the form of ansatz parameters and can be easily reconstructed for further purposes.
+
+We also introduce a method of gluing smaller spin networks to obtain larger ones. This method uses fewer qubits than building from scratch.
+
+
+---
+
+## G09 — Tensor-network Ising spin networks
+- Repository: https://github.com/Quantum-Cosmos-Lab/Tensor-network-representation-of-Ising-spin-networks
+- Branch: main
+- Commit: 0891baf7f30ce4137744132bc4fd20798b4ca46e
+- Retrieved: 2026-12-01
+- README: README.md
+
+### Full README
+
+# Tensor network representation of Ising spin networks
+
+This repository contains materials related to the article: G. Czelusta, J. Mielczarek, From $SU(2)$ holonomies to holographic duality via tensor networks, [arXiv:2410.18812](https://arxiv.org/pdf/2410.18812)
+- **BlocksDefinitions.py** - explicit definitions of the operators $A, B, C, D, E, A', B'$ in the PennyLane framework
+- **BlocksTests.ipynb** - tests of agreement between circuits and analitically obtained tensors
+- **Functions.py** - additional functions
+- **Pentagram.ipynb** - example of construction and transfer of spin network as a quantum circuit
+- **BulkBoundaryMap.ipynb** - example of application our method to computations in the bulk-boundary map framework
