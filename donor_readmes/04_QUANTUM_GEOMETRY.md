@@ -1080,3 +1080,467 @@ The full set is `cpu` and `cuda12`, each also as an Open MPI build
 - **macOS arm64** (`macos-arm64-cpu.sh`): experimental, see above; no `-march`
   pinning needed (all M-series share Apple clang's arm64 baseline).
 
+
+
+---
+
+## QG06 — hilbert6/hilbert6 / notes/agents/inventory-1.0/README.md
+- Repository: https://github.com/hilbert6/hilbert6
+- Branch/ref: 833d80ea0ab6792a5b1ee1b013310f45c1c27d1e
+- Commit: 833d80ea0ab6792a5b1ee1b013310f45c1c27d1e
+- Retrieved: 2026-12-01
+- README: notes/agents/inventory-1.0/README.md
+- Git blob SHA: 908b8730a60a7735dbdd968efc81aa15b0cb5f89
+
+### Full README
+
+# Inventory of backward-looking wording (Stage 1 of the 1.0 present-tense plan)
+
+Date: 2026-10-09. Plan: `../plan-release-1.0-present-tense-2026-10-08.md`. Read-only; no
+project file was changed.
+
+| File | Area | Rows | Notes |
+|---|---|---|---|
+| `A-blueprint-ch10-hk.md` | Ch. 10: HK axioms (Minkowski, curved), general covariance, GNS, introduction | 79 | 21 history, 18 process, 15 change-notice, 10 retraction, 9 version-dated, 3 rationale, 3 blog; 64 rows in `haag-kastler-axioms.tex`, mostly inside statements/proofs |
+| `B-blueprint-ch10-spectral-spacetime.md` | Ch. 10: spectral (bounded, unbounded), Stone, spacetime | 27 | 21 in `spacetime.tex` (pullback / cross-metric part); **coverage gap:** `spectral-theorems.tex` and the second half of `unbounded-spectral-theorems.tex` were only grep-checked |
+| `C-blueprint-ch0-9.md` | Ch. 0–9 (user's text) | 2 | 1 blog-origin clause (`sec9/prologue.tex:12`), 1 version-dated (`sec9/axiom-5-isometric-covariance.tex:18`); 30 positional references kept |
+| `D-lean.md` | Lean docstrings and comments | 46 | 15 history, 14 process, 8 version-dated, 6 change-notice, 3 rationale; 28 files |
+| `E-home-page-readme.md` | Home page and README | 60 | 25 change-notice, 9 history, 8 process, 8 version-dated, 6 rationale, 2 blog (config comments only) |
+
+About 214 action items in total. Each file ends with a "To CHANGELOG" list and totals.
+
+## Findings beyond wording (need a decision or a fix in a later stage)
+
+1. **Stale or false statements in docs** (fix in Stages 3, 5 and 6, as present-tense corrections):
+   - `haag-kastler-axioms.tex:1620` says `lmm:von-neumann-inter-general` "is not yet formalized",
+     but the node is `\leanok`.
+   - `HaagKastler/Net.lean:56` says the net bundles `def:quasilocal-completeness`, but no such field
+     exists.
+   - `HaagKastler/Net.lean:41` promises Axiom 6 fields later, but the blueprint abandons Axiom 6.
+   - `GNS/Construction.lean` says `H : Type`, but the code uses `Type u`.
+   - `LorentzCone.lean:33` says the cone sign "is not available", but `bilin_neg_of_inner_t_neg`
+     proves it.
+   - `HaagKastlerCurved/GeometricCovariance.lean:22` says the interface lacks `isBasisSet_smul`, but
+     it is a field.
+   - `GNS/PureStateExists.lean:29`: one of the two "missing instance" claims is now false at
+     v4.34.1 (`IsScalarTower ℝ ℂ (A →L[ℂ] ℂ)` resolves).
+   - README lines 61 and 63 ("what remains open", "items not yet linked to Lean proofs").
+   - `home_page/guide.md:38` says the items run to "Definition 678". The last item is
+     Definition 677, an orchestrator error from the Axiom 3 refresh.
+   - `guide.md:32–34` repeats a sentence.
+   - `sec10-6-haag-kastler.md:15` is missing the bicommutant `''`.
+2. **Docs describing finished work as unfinished:** `QuasilocalIntertwiner` ("the remaining step
+   will use"), `KMS.lean` ("left for later development"), the curved `Spacetime.lean` ("the eventual
+   … construction will instantiate this interface"). Rewrite in the present tense.
+3. **Formalizer instructions inside blueprint proofs** (`spacetime.tex:2001, 2015, 2067`: "Do not
+   re-derive this", "Take the skeleton from the repository"). These are process text; the inventory
+   proposes rewriting them as references.
+4. **Version strings:**
+   - None of the Lean/Mathlib version strings that D6 targets appear in `home_page/` or
+     `README.md`. D6 needs two *additions* there (index.md "Contributing", README) plus one sentence
+     in `sec10/introduction.tex`.
+   - Mathlib source line numbers in the blueprint (`Completion.lean:75`, `ContMDiffMFDeriv.lean:241`,
+     …) are version-dated. The proposal drops the line numbers and keeps the file paths.
+5. **Decisions for the user:**
+   - **Chapters 0–9 items:**
+     - `sec9/prologue.tex:12`: delete "as we have seen previously," (the theorem is not earlier in
+       the blueprint).
+     - `sec9/axiom-5-isometric-covariance.tex:18`: "not yet available in Mathlib" → "that Mathlib
+       does not provide".
+     - `sec5/quasilocal-algebra.tex:37`: a stray one-word line, "Clarification.", which the
+       inventory suggests deleting.
+     - `sec9/axiom-4-local-algebra.tex:18`: "As shown in earlier in this blueprint" (stray "in").
+   - **A possible missing `**Restriction:**` line** for `orientedIdentityComponent`
+     (`Spacetime/IsometryCausality.lean:192`). That is a convention question, not wording.
+   - **Highlights:** two "Recently completed" topics, the von Neumann density theorem and the inverse
+     musical isomorphism, are not among the four D8 highlights, so they disappear from the landing
+     page (their section pages keep them).
+
+## Next
+
+Stage 2 (CHANGELOG) can start from the "To CHANGELOG" lists. Before Stage 3, re-read
+`spectral-theorems.tex` and the second half of `unbounded-spectral-theorems.tex` in full to close
+the coverage gap in inventory B.
+
+
+
+---
+
+## QG07 — satfra/DiFfRG / DiFfRG/documentation/doxygen-awesome-css/README.md
+- Repository: https://github.com/satfra/DiFfRG
+- Branch/ref: c93b429393897f89f3411d66fc9e087f4beeff0a
+- Commit: c93b429393897f89f3411d66fc9e087f4beeff0a
+- Retrieved: 2026-12-01
+- README: DiFfRG/documentation/doxygen-awesome-css/README.md
+- Git blob SHA: 169f46b78bb76a18ffffb19d3c9ec8112abfec18
+
+### Full README
+
+# Doxygen Awesome
+
+[![GitHub release (latest by date)](https://img.shields.io/github/v/release/jothepro/doxygen-awesome-css)](https://github.com/jothepro/doxygen-awesome-css/releases/latest)
+[![GitHub](https://img.shields.io/github/license/jothepro/doxygen-awesome-css)](https://github.com/jothepro/doxygen-awesome-css/blob/main/LICENSE)
+![GitHub Repo stars](https://img.shields.io/github/stars/jothepro/doxygen-awesome-css)
+
+<div class="title_screenshot">
+
+![Screenshot of Doxygen Awesome CSS](img/screenshot.png)
+
+</div>
+
+**Doxygen Awesome** is a custom CSS theme for Doxygen HTML documentation with many customization options.
+
+## Motivation
+
+I really like how the Doxygen HTML documentation is structured, but IMHO it looks a bit outdated.
+
+This theme is an attempt to modernize the visuals of Doxygen without changing its overall layout too much.
+
+## Features
+
+- 🌈 Clean, modern design
+- 🚀 Highly customizable by adjusting CSS variables
+- 🧩 No changes to the HTML structure of Doxygen are required
+- 📱 Improved mobile usability
+- 🌘 Dark mode support!
+- 🥇 Works best with **Doxygen 1.9.1** - **1.9.4** and **1.9.6** - **1.16.1**
+
+## Examples
+
+Some websites using this theme:
+
+- [Documentation of this repository](https://jothepro.github.io/doxygen-awesome-css/)
+- [wxWidgets](https://docs.wxwidgets.org/3.2/)
+- [OpenCV 5.x](https://docs.opencv.org/5.x/)
+- [Zephyr](https://docs.zephyrproject.org/latest/doxygen/html/index.html)
+- [Spatial Audio Framework (SAF)](https://leomccormack.github.io/Spatial_Audio_Framework/index.html)
+- [Randolf Richardson's C++ classes](https://www.randolf.ca/c++/docs/)
+- [libsl3](https://a4z.github.io/libsl3/)
+- [DuMu<sup>x</sup>](https://dumux.org/docs/doxygen/master/)
+- [OpenRemise](https://openremise.at/)
+
+## Installation
+
+To use the theme when generating your documentation, bring the required CSS and JS files from this repository into your project.
+
+This can be done in several ways:
+
+- manually copying the files
+- adding the project as a Git submodule
+- downloading the project with CMake FetchContent
+- adding the project as an npm/xpm dependency
+- installing the theme system-wide
+
+All theme files are located in the root of this repository and start with the prefix `doxygen-awesome-`. You may not need all of them. Follow the installation instructions to determine which files are required for your setup.
+
+### Git submodule
+
+For projects that use Git, add the repository as a submodule and check out the desired release:
+
+```sh
+git submodule add https://github.com/jothepro/doxygen-awesome-css.git
+cd doxygen-awesome-css
+git checkout v2.4.2
+```
+
+### CMake with FetchContent
+
+For projects that build with CMake, the `FetchContent` module can be used to download the repository at configuration time.
+
+Add the following snippet to your `CMakeLists.txt`:
+
+```cmake
+include(FetchContent)
+FetchContent_Declare(
+    doxygen-awesome-css
+    URL https://github.com/jothepro/doxygen-awesome-css/archive/refs/heads/main.zip
+)
+FetchContent_MakeAvailable(doxygen-awesome-css)
+
+# Save the location the files were cloned into
+# This allows us to get the path to doxygen-awesome.css
+FetchContent_GetProperties(doxygen-awesome-css SOURCE_DIR AWESOME_CSS_DIR)
+
+# Generate the Doxyfile
+set(DOXYFILE_IN ${CMAKE_CURRENT_SOURCE_DIR}/doc/Doxyfile.in)
+set(DOXYFILE_OUT ${CMAKE_CURRENT_BINARY_DIR}/Doxyfile)
+configure_file(${DOXYFILE_IN} ${DOXYFILE_OUT} @ONLY)
+```
+
+This downloads the latest main (but any other revision could be used) and unpacks in the build folder. The `Doxyfile.in` can reference this location in the `HTML_EXTRA_STYLESHEET` field
+
+```text
+HTML_EXTRA_STYLESHEET  = @AWESOME_CSS_DIR@/doxygen-awesome.css
+```
+
+When the configure stage of CMake is run, the `Doxyfile.in` is rendered to Doxyfile and Doxygen can be run as usual.
+
+### npm/xpm dependency
+
+In the npm ecosystem, this project can be added as a development dependency
+to your project:
+
+```sh
+cd your-project
+npm install https://github.com/jothepro/doxygen-awesome-css#v2.4.2 --save-dev
+
+ls -l node_modules/@jothepro/doxygen-awesome-css
+```
+
+Similarly, in the [xPack](https://xpack.github.io) ecosystem, this project can be added
+as a development dependency to an [`xpm`](https://xpack.github.io/xpm/)
+managed project.
+
+### System-wide
+
+You can even install the theme system-wide by running `make install`.
+The files will be installed to `/usr/local/share/` by default,
+but you can customize the install location with `make PREFIX=/my/custom/path install`.
+
+### Choosing a layout
+
+There are two layout options. Choose one of them and configure Doxygen accordingly:
+
+<div class="tabbed">
+
+- <b class="tab-title">Base Theme</b><div class="darkmode_inverted_image">
+    ![](img/theme-variants-base.drawio.svg)
+    </div>
+    Comes with the typical Doxygen titlebar. Optionally the treeview in the sidebar can be enabled.
+
+    Required files: `doxygen-awesome.css`
+
+    Required `Doxyfile` configuration:
+    ```
+    GENERATE_TREEVIEW      = YES # optional. Also works without treeview
+    DISABLE_INDEX = NO
+    FULL_SIDEBAR = NO
+    HTML_EXTRA_STYLESHEET  = doxygen-awesome-css/doxygen-awesome.css
+    HTML_COLORSTYLE        = LIGHT # required with Doxygen >= 1.9.5
+    ```
+
+- <b class="tab-title">Sidebar-Only Theme</b><div class="darkmode_inverted_image">
+    ![](img/theme-variants-sidebar-only.drawio.svg)
+    </div>
+    Hides the top titlebar to give more space to the content. The treeview must be enabled in order for this theme to work.
+
+    Required files: `doxygen-awesome.css`, `doxygen-awesome-sidebar-only.css`
+
+    Required `Doxyfile` configuration:
+    ```
+
+    GENERATE_TREEVIEW      = YES # required!
+    DISABLE_INDEX          = NO
+    FULL_SIDEBAR           = NO
+    HTML_EXTRA_STYLESHEET  = doxygen-awesome-css/doxygen-awesome.css \
+                            doxygen-awesome-css/doxygen-awesome-sidebar-only.css
+    HTML_COLORSTYLE        = LIGHT # required with Doxygen >= 1.9.5
+    ```
+
+</div>
+
+<br>
+
+@warning
+- This theme is not compatible with the `FULL_SIDEBAR = YES` option provided by Doxygen!
+- `HTML_COLORSTYLE` must be set to `LIGHT` since Doxygen 1.9.5!
+
+### Further installation instructions
+
+- [Installing extensions](docs/extensions.md)
+- [Customizing the theme (colors, spacing, border-radius, ...)](docs/customization.md)
+- [Tips and Tricks for further configuration](docs/tricks.md)
+
+## Browser support
+
+Tested with
+
+- Chrome 140, Chrome 140 for Android, Chrome 141 for iOS
+- Safari 26, Safari for iOS 26
+- Firefox 143, Firefox 142 for Android, Firefox 143 for iOS
+- Edge 140
+- Opera One 122
+
+
+The theme does not strive to be backward compatible with (significantly) older browser versions.
+
+
+## Credits
+
+Thanks for all the bug reports and inspiring feedback on GitHub!
+
+Special thanks to all the contributors:
+<br><br>
+<a href="https://github.com/jothepro/doxygen-awesome-css/graphs/contributors">
+    <img src="https://contrib.rocks/image?repo=jothepro/doxygen-awesome-css" />
+</a>
+
+
+<div class="section_buttons">
+
+|                        Read Next |
+|---------------------------------:|
+| [Extensions](docs/extensions.md) |
+
+</div>
+
+
+
+---
+
+## QG07 — satfra/DiFfRG / Examples/ci_baselines/README.md
+- Repository: https://github.com/satfra/DiFfRG
+- Branch/ref: c93b429393897f89f3411d66fc9e087f4beeff0a
+- Commit: c93b429393897f89f3411d66fc9e087f4beeff0a
+- Retrieved: 2026-12-01
+- README: Examples/ci_baselines/README.md
+- Git blob SHA: 0ee17d3dae38a40fa63146260b61f14b343e3dd9
+
+### Full README
+
+# Example CI baselines
+
+This directory stores small, normalized text baselines for example regression
+runs. The intended CI flow is:
+
+1. Run the Wolfram generator where available.
+2. Rebuild the example CMake project against the generated sources.
+3. Run the example with short CI timestepping overrides.
+4. Normalize text outputs and compare them with the baseline in this directory.
+
+Baselines are created or refreshed by running `containers/ci/run-example-regressions.sh`
+with `UPDATE_BASELINES=1` after the examples have been built. Only examples with
+a subdirectory here are part of the baseline comparison by default.
+
+The regression runner stores each executable's stdout as `stdout.txt` beside
+any CSV/JSON/TXT files emitted by the example, so examples whose primary data is
+HDF5 still get a small text readout in CI.
+
+
+
+---
+
+## QG05 — IgorSabirov/vm-lab / third_party/piecewise_flat_qg/README.md
+- Repository: https://github.com/IgorSabirov/vm-lab
+- Branch/ref: 9f57d11a156bdccf9baeebb288989b3c75938ae1
+- Commit: 9f57d11a156bdccf9baeebb288989b3c75938ae1
+- Retrieved: 2026-12-01
+- README: third_party/piecewise_flat_qg/README.md
+- Git blob SHA: 4c0dd35e9ae88e5bd25c7b389dad012658462fc9
+
+### Full README
+
+# Авторские исходники piecewise-flat quantum gravity
+
+Авторы: Mihailo Djordjevic, Igor Prlina, Marko Vojinovic, Institute of Physics
+Belgrade. Источник: [Zenodo 23547326](https://doi.org/10.5281/zenodo.23547326),
+версия 1.0.0; [статья](https://arxiv.org/abs/2610.31776).
+
+`upstream_cpp.tar.xz` содержит 95 файлов исходного каталога `algorithms/cpp`,
+включая численную библиотеку, её тесты, триангулятор, три генератора, CMake и
+лицензии. Служебные данные системы контроля версий не входят в снимок.
+Содержимое исходных файлов не изменено. `UPSTREAM.json` фиксирует SHA-256 каждого
+файла, исходного ZIP и нашего архива. MD5 исходного ZIP сверён с метаданными Zenodo.
+
+Лицензия записи Zenodo — GPL-3.0-or-later. Текст GPL сохранён в `LICENSE`;
+лицензионные файлы компонентов, включая RapidXML, сохранены внутри снимка.
+Наши адаптеры также помечены GPL-3.0-or-later. Архив не содержит собранных бинарников.
+
+Сборка и применение: [tools/piecewise_flat_qg](../../tools/piecewise_flat_qg/README.md).
+
+
+
+---
+
+## QG05 — IgorSabirov/vm-lab / tools/piecewise_flat_qg/README.md
+- Repository: https://github.com/IgorSabirov/vm-lab
+- Branch/ref: 9f57d11a156bdccf9baeebb288989b3c75938ae1
+- Commit: 9f57d11a156bdccf9baeebb288989b3c75938ae1
+- Retrieved: 2026-12-01
+- README: tools/piecewise_flat_qg/README.md
+- Git blob SHA: 93d40c809ce81a8738fbd3f9f6625afc7002fea0
+
+### Full README
+
+# Авторское C++-ядро с интерфейсом Python
+
+Здесь используется оригинальная библиотека `symmetric_matrix_signature` из
+[кода сербской группы](../../third_party/piecewise_flat_qg/README.md).
+Алгоритм не переписан на Python: тонкий C ABI принимает пакет симметричных матриц,
+а Python получает инерцию `(число положительных, отрицательных, нулевых)` и
+диагностику. Это самостоятельный инструмент; NOW v0.3 его пока не вызывает.
+
+## Сборка и проверка
+
+Из корня репозитория, в Linux с компилятором C++11, Python 3.12+ и NumPy:
+
+```bash
+python tools/piecewise_flat_qg/build_and_check.py \
+  --build /tmp/vm-lab-piecewise-flat-qg \
+  --report /tmp/vm-lab-piecewise-flat-qg-build.json
+```
+
+Скрипт работает без скачиваний и CMake: проверяет закреплённые хеши, собирает
+библиотеку, восемь авторских тестовых наборов, три исходных генератора и малую
+проверку склейки. Затем проверяет Python-интерфейс и измеряет три способа
+классификации на 4096 матрицах 4×4. Общий предел исполнения — 300 секунд;
+команды, времена и вывод сохраняются в отчёте. Большие авторские генераторы
+только собираются. Их запуск не входит в эту команду. Исходные CMake-файлы
+сохранены для дальнейшего освоения стандартной авторской сборки.
+
+Сборка использует `-O2 -fno-fast-math`: свободное преобразование вычислений
+компилятором здесь нежелательно. Выводы о скорости относятся к измеренной
+машине и задаче, а не к языку вообще.
+
+## Использование
+
+```python
+import sys
+import numpy as np
+
+sys.path.insert(0, "tools/piecewise_flat_qg")
+from signature_kernel import SignatureKernel
+
+kernel = SignatureKernel("/tmp/vm-lab-piecewise-flat-qg/libvm_signature.so")
+result = kernel.classify(np.diag([1., 1., 1., -1.]))
+print(result["counts"])  # [[3, 1, 0]]
+```
+
+Можно передать массив формы `(batch, n, n)` одним вызовом. Допустимы
+`1 <= n <= 256` и `1 <= batch <= 1000000`, с учётом доступной памяти.
+По умолчанию любой ненадёжный результат вызывает `ValueError`. Для исследования
+причины нужно явно вызвать `classify(matrices, strict=False)` и читать
+`status`, `reliable`, `symmetry_adjusted`, `numerically_ambiguous`,
+`zero_tolerance`; строку с ошибкой нельзя использовать как классификацию.
+
+Обёртка не исправляет симметрию входа молча. Авторское ядро может усреднить
+незначительную асимметрию, но помечает такой результат ненадёжным, и строгий
+интерфейс его отвергает. Если симметризация обоснована построением матрицы,
+её следует сделать явно до вызова и сохранить размер поправки.
+
+## Что перенесено
+
+- Оригинальная LDLᵀ-факторизация с выбором блоков 1×1/2×2, масштабированием
+  и проверкой чувствительности результата к порогу.
+- Пакетный вызов C++ из Python: Python управляет опытом, C++ выполняет ядро.
+- Авторские проверки и дополнительная проверка нашего интерфейса.
+- Триангулятор: `mesh_probe.cpp` строит два 4-симплекса с общей гранью и минимальную
+  4-сферу, проверяет инцидентности и общие объекты рёбер.
+
+`1e-30` из генераторов — порог знака детерминанта Кэли–Менгера. Это **не**
+порог классификатора LDLᵀ: у него собственные масштабные и машинные допуски.
+Ни один из этих методов не гарантирует точную классификацию произвольно близко
+к вырождению. Честный флаг неопределённости — полезная часть результата.
+
+Проверенные результаты и ограничения: [RESULT.md](../../analysis/SERBIAN_CPP_ADOPTION_20261108/RESULT.md).
+
+## Связь с NOW и исследованием времени
+
+`audit_now_geometry.py` читает сохранённый snapshot NOW без исполнения новых
+траекторий. Он восстанавливает заданную 1+1-геометрию из интервалов, проверяет
+причинность зарегистрированных передач и показывает, что отражение времени
+не меняет сигнатуру. Использует ненормированную Gram-форму, поэтому поддерживает
+нулевые интервалы световых каналов без деления на ноль.
+
+[Результат, команда и предложения для общего опыта](../../analysis/SERBIAN_TIME_BRIDGE_20261108/RESULT.md).
+
