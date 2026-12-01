@@ -298,8 +298,9 @@ def verify_sources():
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--profile', choices=('fast', 'deep'), default='fast',
-                        help='Both profiles run the same finite checks, including audit_controls.')
-    parser.parse_args()
+                        help='Fast runs the registered finite checks; deep also runs F2, local-readout, clock-scale and confinement extensions.')
+    args = parser.parse_args()
+    profile = args.profile
     verified = verify_sources()
     tri = triangulene()
     gau = gauge_ring()
@@ -307,8 +308,14 @@ if __name__ == '__main__':
     sol = sol_transfer()
     from audit_controls import controls
     audit = controls(tri['relative_to_half_per_site'], gau, q04_journal)
-    result = dict(corpus=corpus(), rings=compare_rings(), ring_class=ring_class(),
-                  triangulene=tri, gauge=gau, sol=sol, audit_controls=audit['record'])
+    extended = None
+    if profile == 'deep':
+        from extended_research import run as run_extended_research
+        extended = run_extended_research()
+    result = dict(profile=profile, corpus=corpus(), rings=compare_rings(), ring_class=ring_class(),
+                  triangulene=tri, gauge=gau, sol=sol, audit_controls=audit['record'],
+                  extended_research=extended if extended is not None else
+                  {'status': 'NOT_RUN_IN_FAST_PROFILE'})
     archival = result['corpus']
     pairs = archival['shared_archival_R_in_first_paragraph']
     rings = result['rings']
@@ -337,6 +344,7 @@ if __name__ == '__main__':
             and bool(abs(result['gauge']['mean_W']-result['gauge']['archived_W']) < 1e-12),
         sol_transfer=bool(abs(result['sol']['extrapolated_minus_q07']) < 1e-8),
         **audit['assertions'],
+        **(extended['assertions'] if extended is not None else {}),
     )
     print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))
     raise SystemExit(0 if all(result['assertions'].values()) else 1)
