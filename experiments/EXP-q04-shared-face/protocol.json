@@ -1,0 +1,42 @@
+{
+  "id": "EXP-q04-shared-face",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-ADD-HX",
+    "SRC-CONE-CLOCK"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "requirements-ci.txt",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-q04-tidal-clock/geometry.py",
+    "experiments/EXP-q04-tidal-clock/receiver.py",
+    "experiments/EXP-q04-named-cut-tail/check.py",
+    "experiments/EXP-space-ring-gram/check.py",
+    "experiments/EXP-q04-shared-face/transport.py",
+    "experiments/EXP-q04-shared-face/readout.py"
+  ],
+  "data_paths": [
+    "results/RUN-20261201-f9b940eca701/stdout.txt"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Две локальные ячейки на именованном событии a₂. Двенадцать измерений рёбер в двух сериях и отдельное десятое расстояние между вершинами. Счёт материальных встреч, выпусков пружины и её собственное время.",
+  "criterion": "Полные ячейки проходят проверку положительности, сопоставление трёх сторон общей грани и проверку противоположных сторон. Разрыв одного поперечного канала лишает связности. Контроли и деформация различимы при неизменной калибровке.",
+  "argument": "Три последовательных симметричных транспортных перехода пакета. Квадрат расстояния определяется логарифмом отношения возврата и попадания. Реконструктор видит только отсчёты и идентификаторы станций.",
+  "limit": "Два новых поперечных регистра, правило распространения и калибровка длины по затуханию заданы дополнительно. Измерение выполняется на копиях моментального среза. Пара ячеек не задаёт замкнутую трёхсферу, геодезический диаметр и физический радиус BH1.",
+  "next_test": "Приготовить поперечный перенос из локальных состояний материи и проверить его независимую длину, затем замкнуть срез и измерить его диаметр и сумму неперекрывающихся ячеек."
+}
