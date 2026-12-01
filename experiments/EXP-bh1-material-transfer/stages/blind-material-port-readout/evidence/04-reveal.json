@@ -1,0 +1,41 @@
+{
+  "previous": "fdf07d0792287ff5b239e859ed7487b6655924c5ae217c282c636e34da3ce708",
+  "results": {
+    "D_off": {
+      "K": "source",
+      "O1": "dark",
+      "blocks": 6,
+      "shots": 384
+    },
+    "inlet_off": {
+      "K": "source",
+      "O1": "dark",
+      "blocks": 6,
+      "shots": 384
+    },
+    "on": {
+      "K": "source",
+      "O1": "aux",
+      "blocks": 6,
+      "shots": 384
+    },
+    "reader_off": {
+      "K": "source",
+      "O1": "dark",
+      "blocks": 6,
+      "shots": 384
+    },
+    "source_control": {
+      "K": "dark",
+      "O1": "source",
+      "blocks": 6,
+      "shots": 384
+    },
+    "spin_extension": {
+      "K": "source",
+      "O1": "aux",
+      "blocks": 6,
+      "shots": 384
+    }
+  }
+}

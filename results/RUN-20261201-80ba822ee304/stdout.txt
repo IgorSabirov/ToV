@@ -1,0 +1,52 @@
+{
+  "profile": "fast",
+  "assertions": {
+    "source_files_match_manifest": true,
+    "six_source_and_companion_journals_reproduced": true
+  },
+  "source_members": 136,
+  "compared_runs": 132,
+  "compared_cuts": 1254,
+  "simultaneous_readouts_n8": {
+    "on": {
+      "companion_before": true,
+      "companion_after": true,
+      "permission_after": true,
+      "source_after": false,
+      "O1": 1,
+      "separate_owners": true
+    },
+    "at_hit_source_off": {
+      "companion_before": true,
+      "companion_after": true,
+      "permission_after": true,
+      "source_after": false,
+      "O1": 0,
+      "separate_owners": true
+    },
+    "at_hit_signal_off": {
+      "companion_before": true,
+      "companion_after": true,
+      "permission_after": false,
+      "source_after": true,
+      "O1": 0,
+      "separate_owners": true
+    },
+    "new_inlet_off": {
+      "companion_before": true,
+      "companion_after": true,
+      "permission_after": true,
+      "source_after": true,
+      "O1": 0,
+      "separate_owners": true
+    }
+  },
+  "dependencies": {
+    "python": "3.12.14"
+  },
+  "range_checked": [
+    5,
+    64
+  ],
+  "native_transverse_geometry_established": false
+}

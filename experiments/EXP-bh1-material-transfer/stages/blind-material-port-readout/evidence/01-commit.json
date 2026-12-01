@@ -1,0 +1,59 @@
+{
+  "codebooks_sha256": "7fc020519628b84c0fee31d4b21d57f36b32ad85311f16c9251755a7345e4b4b",
+  "engine": {
+    "apparatus.py": "cfcac3321f0bbc6b8a8a62481b02cf98d6c22e2e19315dbff75f3d335ed7445c",
+    "engine/donor/add3.py": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724",
+    "engine/donor/memory.py": "7d82e3d3706a054911d38e413076f93824d55cd2809c1b378057967cf25d09e8",
+    "engine/donor/phase.py": "4608daf8942648e42b609d089d7ed1e3b7482cc5bc44ffd4b01a04e1f24f0497",
+    "engine/donor/port_energy.py": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b",
+    "engine/donor/q03.py": "f108d130e51c512922b0cd414fcbc272262825b12d2553f453bd81b4cfb7a41b",
+    "engine/donor/r130.py": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1",
+    "engine/donor/register.py": "5ef7d17d54e7a25621ccd82c6f1c5095ac31f92472dbbb7fabb52b0865ff27ce",
+    "engine/reference.py": "4be2c2b56e986f91032f607e5474dca36710f079150d406b88b849cf7870267a",
+    "judge.py": "43bd1b8f466c3336bc807365d7f4a268c8b231e616eb9282ce80fdae62276e99",
+    "trial.py": "78442cb4aa8ace3a36c662e1896bd2e8a67ea5e680b199b8e137d8e01992711c"
+  },
+  "key_sha256": "a7bc08dd7ef2c5cf0983323f32b75d631a2b40fdac2b094b54a4935b4edae9f3",
+  "modes": [
+    "on",
+    "reader_off",
+    "inlet_off",
+    "D_off",
+    "source_control",
+    "spin_extension"
+  ],
+  "order": "K, O1; classify by exact equality with A, B, or all zero before key revelation",
+  "predictions": {
+    "D_off": [
+      "source",
+      "dark"
+    ],
+    "inlet_off": [
+      "source",
+      "dark"
+    ],
+    "on": [
+      "source",
+      "aux"
+    ],
+    "reader_off": [
+      "source",
+      "dark"
+    ],
+    "source_control": [
+      "dark",
+      "source"
+    ],
+    "spin_extension": [
+      "source",
+      "aux"
+    ]
+  },
+  "shots_per_block": 64,
+  "sizes": [
+    5,
+    8,
+    16
+  ],
+  "sources_blinded": true
+}

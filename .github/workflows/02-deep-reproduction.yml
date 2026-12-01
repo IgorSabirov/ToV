@@ -24,11 +24,14 @@ jobs:
           persist-credentials: false
       - name: Install dependencies for numerical experiments
         if: >-
-          contains(fromJSON('["EXP-add-contact-law","EXP-bbn-binding-feedback","EXP-bbn-binding-response","EXP-port-null-projection","EXP-figure16-raster","EXP-contact-recoil","EXP-contact-shell-comparison","EXP-total-source-delay","EXP-source-jump-delay","EXP-registered-contact","EXP-bh1-common-scalar","EXP-bh1-transverse-ranging"]'), inputs.experiment)
+          contains(fromJSON('["EXP-add-contact-law","EXP-bbn-binding-feedback","EXP-bbn-binding-response","EXP-port-null-projection","EXP-figure16-raster","EXP-contact-recoil","EXP-contact-shell-comparison","EXP-total-source-delay","EXP-source-jump-delay","EXP-registered-contact","EXP-bh1-common-scalar","EXP-bh1-transverse-ranging","EXP-bh1-material-transfer"]'), inputs.experiment)
         run: |
           python3 -m venv "$RUNNER_TEMP/tov-numerics"
           "$RUNNER_TEMP/tov-numerics/bin/pip" install -r requirements-ci.txt
           echo "$RUNNER_TEMP/tov-numerics/bin" >> "$GITHUB_PATH"
+      - name: Install symbolic algebra for the BH1 replay
+        if: inputs.experiment == 'EXP-bh1-material-transfer' && inputs.profile == 'deep'
+        run: python3 -m pip install -r experiments/EXP-bh1-material-transfer/requirements-deep.txt
       - name: Install readers for the original figure files
         if: inputs.experiment == 'EXP-figure16-raster' && inputs.profile == 'deep'
         run: python3 -m pip install -r experiments/EXP-figure16-raster/requirements-deep.txt

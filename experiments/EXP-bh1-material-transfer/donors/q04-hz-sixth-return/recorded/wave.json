@@ -1,0 +1,311 @@
+[
+  {
+    "refinement": 1,
+    "rod_roundtrip": 198,
+    "phases": [
+      {
+        "detent": [
+          0,
+          0
+        ],
+        "clocks": [
+          [
+            137,
+            313
+          ],
+          [
+            274,
+            450
+          ]
+        ],
+        "roundtrip": 176,
+        "distance": 13.19090595827292,
+        "analytic_distance": 13.19090595827292,
+        "relative_error": 0.0,
+        "blocked_fourth_axis": [
+          null,
+          null
+        ]
+      },
+      {
+        "detent": [
+          0,
+          1
+        ],
+        "clocks": [
+          [
+            137,
+            247
+          ],
+          [
+            274,
+            384
+          ]
+        ],
+        "roundtrip": 110,
+        "distance": 10.392304845413262,
+        "analytic_distance": 10.392304845413264,
+        "relative_error": -2.220446049250313e-16,
+        "blocked_fourth_axis": [
+          null,
+          null
+        ]
+      },
+      {
+        "detent": [
+          1,
+          1
+        ],
+        "clocks": [
+          [
+            137,
+            247
+          ],
+          [
+            274,
+            384
+          ]
+        ],
+        "roundtrip": 110,
+        "distance": 10.392304845413262,
+        "analytic_distance": 10.392304845413264,
+        "relative_error": -2.220446049250313e-16,
+        "blocked_fourth_axis": [
+          null,
+          null
+        ]
+      },
+      {
+        "detent": [
+          1,
+          0
+        ],
+        "clocks": [
+          [
+            137,
+            313
+          ],
+          [
+            274,
+            450
+          ]
+        ],
+        "roundtrip": 176,
+        "distance": 13.19090595827292,
+        "analytic_distance": 13.19090595827292,
+        "relative_error": 0.0,
+        "blocked_fourth_axis": [
+          null,
+          null
+        ]
+      }
+    ],
+    "propagation_mass_error": 6.661338147750939e-16
+  },
+  {
+    "refinement": 2,
+    "rod_roundtrip": 786,
+    "phases": [
+      {
+        "detent": [
+          0,
+          0
+        ],
+        "clocks": [
+          [
+            137,
+            835
+          ],
+          [
+            274,
+            972
+          ]
+        ],
+        "roundtrip": 698,
+        "distance": 13.19090595827292,
+        "analytic_distance": 13.19090595827292,
+        "relative_error": 0.0,
+        "blocked_fourth_axis": [
+          null,
+          null
+        ]
+      },
+      {
+        "detent": [
+          0,
+          1
+        ],
+        "clocks": [
+          [
+            137,
+            571
+          ],
+          [
+            274,
+            708
+          ]
+        ],
+        "roundtrip": 434,
+        "distance": 10.392304845413262,
+        "analytic_distance": 10.392304845413264,
+        "relative_error": -2.220446049250313e-16,
+        "blocked_fourth_axis": [
+          null,
+          null
+        ]
+      },
+      {
+        "detent": [
+          1,
+          1
+        ],
+        "clocks": [
+          [
+            137,
+            571
+          ],
+          [
+            274,
+            708
+          ]
+        ],
+        "roundtrip": 434,
+        "distance": 10.392304845413262,
+        "analytic_distance": 10.392304845413264,
+        "relative_error": -2.220446049250313e-16,
+        "blocked_fourth_axis": [
+          null,
+          null
+        ]
+      },
+      {
+        "detent": [
+          1,
+          0
+        ],
+        "clocks": [
+          [
+            137,
+            835
+          ],
+          [
+            274,
+            972
+          ]
+        ],
+        "roundtrip": 698,
+        "distance": 13.19090595827292,
+        "analytic_distance": 13.19090595827292,
+        "relative_error": 0.0,
+        "blocked_fourth_axis": [
+          null,
+          null
+        ]
+      }
+    ],
+    "propagation_mass_error": 2.220446049250313e-16
+  },
+  {
+    "refinement": 4,
+    "rod_roundtrip": 3138,
+    "phases": [
+      {
+        "detent": [
+          0,
+          0
+        ],
+        "clocks": [
+          [
+            137,
+            2923
+          ],
+          [
+            274,
+            3060
+          ]
+        ],
+        "roundtrip": 2786,
+        "distance": 13.19090595827292,
+        "analytic_distance": 13.19090595827292,
+        "relative_error": 0.0,
+        "blocked_fourth_axis": [
+          null,
+          null
+        ]
+      },
+      {
+        "detent": [
+          0,
+          1
+        ],
+        "clocks": [
+          [
+            137,
+            1867
+          ],
+          [
+            274,
+            2004
+          ]
+        ],
+        "roundtrip": 1730,
+        "distance": 10.392304845413262,
+        "analytic_distance": 10.392304845413264,
+        "relative_error": -2.220446049250313e-16,
+        "blocked_fourth_axis": [
+          null,
+          null
+        ]
+      },
+      {
+        "detent": [
+          1,
+          1
+        ],
+        "clocks": [
+          [
+            137,
+            1867
+          ],
+          [
+            274,
+            2004
+          ]
+        ],
+        "roundtrip": 1730,
+        "distance": 10.392304845413262,
+        "analytic_distance": 10.392304845413264,
+        "relative_error": -2.220446049250313e-16,
+        "blocked_fourth_axis": [
+          null,
+          null
+        ]
+      },
+      {
+        "detent": [
+          1,
+          0
+        ],
+        "clocks": [
+          [
+            137,
+            2923
+          ],
+          [
+            274,
+            3060
+          ]
+        ],
+        "roundtrip": 2786,
+        "distance": 13.19090595827292,
+        "analytic_distance": 13.19090595827292,
+        "relative_error": 0.0,
+        "blocked_fourth_axis": [
+          null,
+          null
+        ]
+      }
+    ],
+    "propagation_mass_error": 0.0
+  }
+]

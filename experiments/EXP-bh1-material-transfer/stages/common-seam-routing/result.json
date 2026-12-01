@@ -1,0 +1,677 @@
+{
+  "geometry": {
+    "one_bit_preparations": 532,
+    "exchange_truth_cases": 24576,
+    "extended_rings": {
+      "3": {
+        "RQTQRTR": [
+          6,
+          7,
+          14,
+          15
+        ],
+        "QXTWDDTWQ": [
+          4,
+          5,
+          10,
+          11
+        ]
+      },
+      "4": {
+        "RQTQRTR": [
+          4,
+          5,
+          12,
+          13
+        ],
+        "QXTWDDTWQ": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "5": {
+        "RQTQRTR": [
+          4,
+          5,
+          12,
+          13
+        ],
+        "QXTWDDTWQ": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "6": {
+        "RQTQRTR": [
+          4,
+          5,
+          12,
+          13
+        ],
+        "QXTWDDTWQ": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "7": {
+        "RQTQRTR": [
+          4,
+          5,
+          12,
+          13
+        ],
+        "QXTWDDTWQ": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "8": {
+        "RQTQRTR": [
+          4,
+          5,
+          12,
+          13
+        ],
+        "QXTWDDTWQ": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "9": {
+        "RQTQRTR": [
+          4,
+          5,
+          12,
+          13
+        ],
+        "QXTWDDTWQ": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "10": {
+        "RQTQRTR": [
+          4,
+          5,
+          12,
+          13
+        ],
+        "QXTWDDTWQ": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "11": {
+        "RQTQRTR": [
+          4,
+          5,
+          12,
+          13
+        ],
+        "QXTWDDTWQ": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "12": {
+        "RQTQRTR": [
+          4,
+          5,
+          12,
+          13
+        ],
+        "QXTWDDTWQ": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "13": {
+        "RQTQRTR": [
+          4,
+          5,
+          12,
+          13
+        ],
+        "QXTWDDTWQ": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "14": {
+        "RQTQRTR": [
+          4,
+          5,
+          12,
+          13
+        ],
+        "QXTWDDTWQ": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "15": {
+        "RQTQRTR": [
+          4,
+          5,
+          12,
+          13
+        ],
+        "QXTWDDTWQ": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "16": {
+        "RQTQRTR": [
+          4,
+          5,
+          12,
+          13
+        ],
+        "QXTWDDTWQ": [
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    }
+  },
+  "common_seam": [
+    {
+      "b1_M": 0,
+      "a2_S": 0,
+      "Q": 1,
+      "D_then_Q": 1,
+      "R_then_Q": 0
+    },
+    {
+      "b1_M": 0,
+      "a2_S": 1,
+      "Q": 1,
+      "D_then_Q": 1,
+      "R_then_Q": 2
+    },
+    {
+      "b1_M": 1,
+      "a2_S": 0,
+      "Q": 1,
+      "D_then_Q": 1,
+      "R_then_Q": 4
+    },
+    {
+      "b1_M": 1,
+      "a2_S": 1,
+      "Q": 1,
+      "D_then_Q": 1,
+      "R_then_Q": 6
+    }
+  ],
+  "circuits": {
+    "RQTQRTR": {
+      "controls": {
+        "on": {
+          "cuts": [
+            {
+              "host_before": 4,
+              "host_while_read": 0,
+              "O0": 0,
+              "O1": 0,
+              "a2_K": 1,
+              "b2_K": 1
+            },
+            {
+              "host_before": 3,
+              "host_while_read": 15,
+              "O0": 1,
+              "O1": 1,
+              "a2_K": 0,
+              "b2_K": 1
+            }
+          ],
+          "tail": [
+            [
+              [
+                2,
+                "incoming"
+              ]
+            ],
+            [
+              [
+                3,
+                "incoming"
+              ]
+            ],
+            [
+              [
+                4,
+                "incoming"
+              ]
+            ],
+            [
+              [
+                5,
+                "incoming"
+              ]
+            ],
+            [
+              [
+                5,
+                "stored"
+              ]
+            ]
+          ]
+        },
+        "inlet_off": {
+          "cuts": [
+            {
+              "host_before": 4,
+              "host_while_read": 0,
+              "O0": 0,
+              "O1": 0,
+              "a2_K": 1,
+              "b2_K": 1
+            },
+            {
+              "host_before": 3,
+              "host_while_read": 15,
+              "O0": 0,
+              "O1": 0,
+              "a2_K": 1,
+              "b2_K": 1
+            }
+          ],
+          "tail": [
+            [],
+            [],
+            [],
+            [],
+            []
+          ]
+        },
+        "source_off": {
+          "cuts": [
+            {
+              "host_before": 4,
+              "host_while_read": 0,
+              "O0": 0,
+              "O1": 0,
+              "a2_K": 1,
+              "b2_K": 1
+            },
+            {
+              "host_before": 3,
+              "host_while_read": 14,
+              "O0": 0,
+              "O1": 0,
+              "a2_K": 0,
+              "b2_K": 1
+            }
+          ],
+          "tail": [
+            [],
+            [],
+            [],
+            [],
+            []
+          ]
+        },
+        "reader_off": {
+          "cuts": [
+            {
+              "host_before": 4,
+              "host_while_read": 0,
+              "O0": 0,
+              "O1": 0,
+              "a2_K": 1,
+              "b2_K": 1
+            },
+            {
+              "host_before": 1,
+              "host_while_read": 7,
+              "O0": 0,
+              "O1": 0,
+              "a2_K": 1,
+              "b2_K": 1
+            }
+          ],
+          "tail": [
+            [],
+            [],
+            [],
+            [],
+            []
+          ]
+        }
+      },
+      "path": [
+        [
+          "R",
+          "S",
+          2
+        ],
+        [
+          "Q",
+          "J(S,M)",
+          2
+        ],
+        [
+          "T",
+          "J(S,M)",
+          2
+        ],
+        [
+          "Q",
+          "M",
+          2
+        ],
+        [
+          "R",
+          "M",
+          4
+        ],
+        [
+          "T",
+          "M",
+          8
+        ],
+        [
+          "R",
+          "M",
+          1
+        ]
+      ],
+      "permutations_and_rotations_per_main_control": 18
+    },
+    "QXTWDDTWQ": {
+      "controls": {
+        "on": {
+          "cuts": [
+            {
+              "host_before": 4,
+              "host_while_read": 0,
+              "O0": 0,
+              "O1": 0,
+              "a2_K": 1,
+              "b2_K": 1
+            },
+            {
+              "host_before": 3,
+              "host_while_read": 11,
+              "O0": 1,
+              "O1": 1,
+              "a2_K": 0,
+              "b2_K": 1
+            }
+          ],
+          "tail": [
+            [
+              [
+                2,
+                "incoming"
+              ]
+            ],
+            [
+              [
+                3,
+                "incoming"
+              ]
+            ],
+            [
+              [
+                4,
+                "incoming"
+              ]
+            ],
+            [
+              [
+                5,
+                "incoming"
+              ]
+            ],
+            [
+              [
+                5,
+                "stored"
+              ]
+            ]
+          ]
+        },
+        "inlet_off": {
+          "cuts": [
+            {
+              "host_before": 4,
+              "host_while_read": 0,
+              "O0": 0,
+              "O1": 0,
+              "a2_K": 1,
+              "b2_K": 1
+            },
+            {
+              "host_before": 3,
+              "host_while_read": 11,
+              "O0": 0,
+              "O1": 0,
+              "a2_K": 1,
+              "b2_K": 1
+            }
+          ],
+          "tail": [
+            [],
+            [],
+            [],
+            [],
+            []
+          ]
+        },
+        "source_off": {
+          "cuts": [
+            {
+              "host_before": 4,
+              "host_while_read": 0,
+              "O0": 0,
+              "O1": 0,
+              "a2_K": 1,
+              "b2_K": 1
+            },
+            {
+              "host_before": 3,
+              "host_while_read": 10,
+              "O0": 0,
+              "O1": 0,
+              "a2_K": 0,
+              "b2_K": 1
+            }
+          ],
+          "tail": [
+            [],
+            [],
+            [],
+            [],
+            []
+          ]
+        },
+        "reader_off": {
+          "cuts": [
+            {
+              "host_before": 4,
+              "host_while_read": 0,
+              "O0": 0,
+              "O1": 0,
+              "a2_K": 1,
+              "b2_K": 1
+            },
+            {
+              "host_before": 1,
+              "host_while_read": 5,
+              "O0": 0,
+              "O1": 0,
+              "a2_K": 1,
+              "b2_K": 1
+            }
+          ],
+          "tail": [
+            [],
+            [],
+            [],
+            [],
+            []
+          ]
+        },
+        "D_off": {
+          "cuts": [
+            {
+              "host_before": 4,
+              "host_while_read": 0,
+              "O0": 0,
+              "O1": 0,
+              "a2_K": 1,
+              "b2_K": 1
+            },
+            {
+              "host_before": 3,
+              "host_while_read": 5,
+              "O0": 0,
+              "O1": 0,
+              "a2_K": 1,
+              "b2_K": 1
+            }
+          ],
+          "tail": [
+            [],
+            [],
+            [],
+            [],
+            []
+          ]
+        },
+        "single_D": {
+          "cuts": [
+            {
+              "host_before": 4,
+              "host_while_read": 0,
+              "O0": 0,
+              "O1": 0,
+              "a2_K": 1,
+              "b2_K": 1
+            },
+            {
+              "host_before": 3,
+              "host_while_read": 3,
+              "O0": 0,
+              "O1": 0,
+              "a2_K": 1,
+              "b2_K": 1
+            }
+          ],
+          "tail": [
+            [],
+            [],
+            [],
+            [],
+            []
+          ]
+        },
+        "X_off": {
+          "cuts": [
+            {
+              "host_before": 4,
+              "host_while_read": 0,
+              "O0": 0,
+              "O1": 0,
+              "a2_K": 1,
+              "b2_K": 1
+            },
+            {
+              "host_before": 3,
+              "host_while_read": 1,
+              "O0": 0,
+              "O1": 0,
+              "a2_K": 1,
+              "b2_K": 1
+            }
+          ],
+          "tail": [
+            [],
+            [],
+            [],
+            [],
+            []
+          ]
+        }
+      },
+      "path": [
+        [
+          "Q",
+          "J(L,S)",
+          4
+        ],
+        [
+          "X",
+          "J(L,S)",
+          4
+        ],
+        [
+          "T",
+          "J(L,S)",
+          8
+        ],
+        [
+          "W",
+          "J(L,S)",
+          8
+        ],
+        [
+          "D",
+          "J(L,S)",
+          8
+        ],
+        [
+          "D",
+          "J(L,S)",
+          8
+        ],
+        [
+          "T",
+          "J(L,S)",
+          4
+        ],
+        [
+          "W",
+          "J(M,L)",
+          1
+        ],
+        [
+          "Q",
+          "M",
+          1
+        ]
+      ],
+      "permutations_and_rotations_per_main_control": 18
+    }
+  }
+}

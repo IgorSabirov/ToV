@@ -1,0 +1,568 @@
+{
+  "receiver_sha256": "7d82e3d3706a054911d38e413076f93824d55cd2809c1b378057967cf25d09e8",
+  "add": {
+    "native_empty": {
+      "steps": 18,
+      "source_settings": 2,
+      "padding_settings": 2,
+      "births": 0
+    },
+    "after_diagnostic_conversion": [
+      "M",
+      "seam(S,M)",
+      "S",
+      "K=seam(L,S)",
+      "L",
+      "seam(M,L)",
+      "M"
+    ],
+    "replayed_steps": 18,
+    "single_quantum_background_cases": 49152,
+    "q03_generic_writer": [
+      {
+        "incoming_a2": 1,
+        "birth_a3": 1,
+        "output_at_tip": 1,
+        "a2_in_K": 1
+      },
+      {
+        "incoming_a2": 0,
+        "birth_a3": 1,
+        "output_at_tip": 1,
+        "a2_in_K": 0
+      }
+    ]
+  },
+  "q04": {
+    "positive_original_receiver": [
+      {
+        "mouth_before_advance": 1,
+        "data_after_advance": [
+          [
+            1,
+            "incoming"
+          ]
+        ],
+        "witness_indices": []
+      },
+      {
+        "mouth_before_advance": 0,
+        "data_after_advance": [
+          [
+            2,
+            "incoming"
+          ]
+        ],
+        "witness_indices": []
+      },
+      {
+        "mouth_before_advance": 0,
+        "data_after_advance": [
+          [
+            3,
+            "incoming"
+          ]
+        ],
+        "witness_indices": []
+      },
+      {
+        "mouth_before_advance": 0,
+        "data_after_advance": [
+          [
+            4,
+            "incoming"
+          ]
+        ],
+        "witness_indices": []
+      },
+      {
+        "mouth_before_advance": 0,
+        "data_after_advance": [
+          [
+            5,
+            "incoming"
+          ]
+        ],
+        "witness_indices": []
+      },
+      {
+        "mouth_before_advance": 0,
+        "data_after_advance": [
+          [
+            5,
+            "stored"
+          ]
+        ],
+        "witness_indices": [
+          5
+        ]
+      },
+      {
+        "mouth_before_advance": 0,
+        "data_after_advance": [
+          [
+            5,
+            "stored"
+          ]
+        ],
+        "witness_indices": []
+      }
+    ],
+    "two_independent_native_frames": {
+      "00": 160,
+      "10": 16,
+      "11": 16,
+      "01": 0
+    },
+    "sequential_first_intact": 160,
+    "address_controls": {
+      "1/3": {
+        "I1": {
+          "on": {
+            "captured": 1,
+            "word_at_K": 8,
+            "unchanged": false,
+            "outside": [
+              [
+                1,
+                "incoming"
+              ]
+            ]
+          },
+          "source_absent": {
+            "captured": 0,
+            "word_at_K": 8,
+            "unchanged": true,
+            "outside": []
+          },
+          "detached": {
+            "captured": 0,
+            "word_at_K": 12,
+            "unchanged": true,
+            "outside": []
+          },
+          "path": [
+            [
+              [
+                1,
+                "incoming"
+              ]
+            ],
+            [
+              [
+                2,
+                "incoming"
+              ]
+            ],
+            [
+              [
+                3,
+                "incoming"
+              ]
+            ],
+            [
+              [
+                4,
+                "incoming"
+              ]
+            ],
+            [
+              [
+                5,
+                "incoming"
+              ]
+            ],
+            [
+              [
+                5,
+                "stored"
+              ]
+            ]
+          ]
+        },
+        "I2": {
+          "on": {
+            "captured": 1,
+            "word_at_K": 8,
+            "unchanged": false,
+            "outside": [
+              [
+                1,
+                "incoming"
+              ]
+            ]
+          },
+          "source_absent": {
+            "captured": 0,
+            "word_at_K": 8,
+            "unchanged": true,
+            "outside": []
+          },
+          "detached": {
+            "captured": 0,
+            "word_at_K": 12,
+            "unchanged": true,
+            "outside": []
+          },
+          "path": [
+            [
+              [
+                1,
+                "incoming"
+              ]
+            ],
+            [
+              [
+                2,
+                "incoming"
+              ]
+            ],
+            [
+              [
+                3,
+                "incoming"
+              ]
+            ],
+            [
+              [
+                4,
+                "incoming"
+              ]
+            ],
+            [
+              [
+                5,
+                "incoming"
+              ]
+            ],
+            [
+              [
+                5,
+                "stored"
+              ]
+            ]
+          ]
+        }
+      },
+      "7/8": {
+        "I1": {
+          "on": {
+            "captured": 0,
+            "word_at_K": 12,
+            "unchanged": true,
+            "outside": []
+          },
+          "source_absent": {
+            "captured": 0,
+            "word_at_K": 8,
+            "unchanged": true,
+            "outside": []
+          },
+          "detached": {
+            "captured": 0,
+            "word_at_K": 12,
+            "unchanged": true,
+            "outside": []
+          },
+          "path": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ]
+        },
+        "I2": {
+          "on": {
+            "captured": 0,
+            "word_at_K": 12,
+            "unchanged": true,
+            "outside": []
+          },
+          "source_absent": {
+            "captured": 0,
+            "word_at_K": 8,
+            "unchanged": true,
+            "outside": []
+          },
+          "detached": {
+            "captured": 0,
+            "word_at_K": 12,
+            "unchanged": true,
+            "outside": []
+          },
+          "path": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ]
+        }
+      }
+    }
+  },
+  "mounted_q04": {
+    "on": {
+      "cuts": [
+        {
+          "reader": 0,
+          "mouth": 0,
+          "data": [],
+          "a2_in_seam": 1,
+          "b2_in_seam": 1
+        },
+        {
+          "reader": 1,
+          "mouth": 1,
+          "data": [
+            [
+              1,
+              "incoming"
+            ]
+          ],
+          "a2_in_seam": 0,
+          "b2_in_seam": 1
+        }
+      ],
+      "track": [
+        [
+          [
+            1,
+            "incoming"
+          ]
+        ],
+        [
+          [
+            2,
+            "incoming"
+          ]
+        ],
+        [
+          [
+            3,
+            "incoming"
+          ]
+        ],
+        [
+          [
+            4,
+            "incoming"
+          ]
+        ],
+        [
+          [
+            5,
+            "incoming"
+          ]
+        ],
+        [
+          [
+            5,
+            "stored"
+          ]
+        ]
+      ],
+      "intercepted": 0
+    },
+    "inlet_off": {
+      "cuts": [
+        {
+          "reader": 0,
+          "mouth": 0,
+          "data": [],
+          "a2_in_seam": 1,
+          "b2_in_seam": 1
+        },
+        {
+          "reader": 1,
+          "mouth": 0,
+          "data": [],
+          "a2_in_seam": 1,
+          "b2_in_seam": 1
+        }
+      ],
+      "track": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "intercepted": 0
+    },
+    "source_removed": {
+      "cuts": [
+        {
+          "reader": 0,
+          "mouth": 0,
+          "data": [],
+          "a2_in_seam": 1,
+          "b2_in_seam": 1
+        },
+        {
+          "reader": 1,
+          "mouth": 0,
+          "data": [],
+          "a2_in_seam": 0,
+          "b2_in_seam": 1
+        }
+      ],
+      "track": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "intercepted": 0
+    },
+    "reader_removed": {
+      "cuts": [
+        {
+          "reader": 0,
+          "mouth": 0,
+          "data": [],
+          "a2_in_seam": 1,
+          "b2_in_seam": 1
+        },
+        {
+          "reader": 0,
+          "mouth": 0,
+          "data": [],
+          "a2_in_seam": 1,
+          "b2_in_seam": 1
+        }
+      ],
+      "track": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "intercepted": 0
+    },
+    "edge_cut": {
+      "cuts": [
+        {
+          "reader": 0,
+          "mouth": 0,
+          "data": [],
+          "a2_in_seam": 1,
+          "b2_in_seam": 1
+        },
+        {
+          "reader": 1,
+          "mouth": 1,
+          "data": [],
+          "a2_in_seam": 0,
+          "b2_in_seam": 1
+        }
+      ],
+      "track": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "intercepted": 1
+    },
+    "x_1_8": {
+      "cuts": [
+        {
+          "reader": 0,
+          "mouth": 0,
+          "data": [],
+          "a2_in_seam": 1,
+          "b2_in_seam": 1
+        },
+        {
+          "reader": 1,
+          "mouth": 1,
+          "data": [
+            [
+              1,
+              "incoming"
+            ]
+          ],
+          "a2_in_seam": 0,
+          "b2_in_seam": 1
+        }
+      ],
+      "track": [
+        [
+          [
+            1,
+            "incoming"
+          ]
+        ],
+        [
+          [
+            2,
+            "incoming"
+          ]
+        ],
+        [
+          [
+            3,
+            "incoming"
+          ]
+        ],
+        [
+          [
+            4,
+            "incoming"
+          ]
+        ],
+        [
+          [
+            5,
+            "incoming"
+          ]
+        ],
+        [
+          [
+            5,
+            "stored"
+          ]
+        ]
+      ],
+      "intercepted": 0
+    },
+    "x_5_8": {
+      "cuts": [
+        {
+          "reader": 0,
+          "mouth": 0,
+          "data": [],
+          "a2_in_seam": 1,
+          "b2_in_seam": 1
+        },
+        {
+          "reader": 0,
+          "mouth": 0,
+          "data": [],
+          "a2_in_seam": 1,
+          "b2_in_seam": 1
+        }
+      ],
+      "track": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "intercepted": 0
+    }
+  }
+}

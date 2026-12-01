@@ -1,0 +1,422 @@
+[
+  {
+    "n": 5,
+    "arrivals": [
+      3
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 6,
+    "arrivals": [
+      4
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 7,
+    "arrivals": [
+      5
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 8,
+    "arrivals": [
+      6
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 9,
+    "arrivals": [
+      7
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 10,
+    "arrivals": [
+      8
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 11,
+    "arrivals": [
+      9
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 12,
+    "arrivals": [
+      10
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 13,
+    "arrivals": [
+      11
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 14,
+    "arrivals": [
+      12
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 15,
+    "arrivals": [
+      13
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 16,
+    "arrivals": [
+      14
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 17,
+    "arrivals": [
+      15
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 18,
+    "arrivals": [
+      16
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 19,
+    "arrivals": [
+      17
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 20,
+    "arrivals": [
+      18
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 21,
+    "arrivals": [
+      19
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 22,
+    "arrivals": [
+      20
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 23,
+    "arrivals": [
+      21
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 24,
+    "arrivals": [
+      22
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 25,
+    "arrivals": [
+      23
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 26,
+    "arrivals": [
+      24
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 27,
+    "arrivals": [
+      25
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 28,
+    "arrivals": [
+      26
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 29,
+    "arrivals": [
+      27
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 30,
+    "arrivals": [
+      28
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 31,
+    "arrivals": [
+      29
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 32,
+    "arrivals": [
+      30
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 33,
+    "arrivals": [
+      31
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 34,
+    "arrivals": [
+      32
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 35,
+    "arrivals": [
+      33
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 36,
+    "arrivals": [
+      34
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 37,
+    "arrivals": [
+      35
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 38,
+    "arrivals": [
+      36
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 39,
+    "arrivals": [
+      37
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 40,
+    "arrivals": [
+      38
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 41,
+    "arrivals": [
+      39
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 42,
+    "arrivals": [
+      40
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 43,
+    "arrivals": [
+      41
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 44,
+    "arrivals": [
+      42
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 45,
+    "arrivals": [
+      43
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 46,
+    "arrivals": [
+      44
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 47,
+    "arrivals": [
+      45
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 48,
+    "arrivals": [
+      46
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 49,
+    "arrivals": [
+      47
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 50,
+    "arrivals": [
+      48
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 51,
+    "arrivals": [
+      49
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 52,
+    "arrivals": [
+      50
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 53,
+    "arrivals": [
+      51
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 54,
+    "arrivals": [
+      52
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 55,
+    "arrivals": [
+      53
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 56,
+    "arrivals": [
+      54
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 57,
+    "arrivals": [
+      55
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 58,
+    "arrivals": [
+      56
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 59,
+    "arrivals": [
+      57
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 60,
+    "arrivals": [
+      58
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 61,
+    "arrivals": [
+      59
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 62,
+    "arrivals": [
+      60
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 63,
+    "arrivals": [
+      61
+    ],
+    "at_original_longitudinal_station": false
+  },
+  {
+    "n": 64,
+    "arrivals": [
+      62
+    ],
+    "at_original_longitudinal_station": false
+  }
+]
