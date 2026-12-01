@@ -703,3 +703,424 @@ MIT
 - Project directory: analysis/CCC_TL_REVIEW_20261112
 - Retrieved: 2026-12-01
 - README: README_NOT_FOUND in the immediate project directory listing. The repository-root README is captured separately under T09.
+
+
+---
+
+## G01 — additional README: Doxygen/README
+
+- Repository: https://github.com/GRTLCollaboration/GRChombo
+- Pinned commit: `37e659523830418b210acea1661dac0e00bb1b75`
+- Retrieved: 2026-12-01
+- README path: `Doxygen/README`
+- Git blob SHA: `7b163a137997653f053faa81bcb6008b99083137`
+
+### Full README
+
+To create the doxygen documentation install doxygen and then execute doxygen doxygen_config in this directory.
+
+
+
+---
+
+## G01 — additional README: Examples/BinaryBH/README.md
+
+- Repository: https://github.com/GRTLCollaboration/GRChombo
+- Pinned commit: `37e659523830418b210acea1661dac0e00bb1b75`
+- Retrieved: 2026-12-01
+- README path: `Examples/BinaryBH/README.md`
+- Git blob SHA: `9ed8368f6f03aa1372c0bd623605cc17252fd41b`
+
+### Full README
+
+# Using TwoPunctures initial data with this example
+
+To build this example with [TwoPunctures](https://github.com/GRChombo/TwoPunctures)
+initial data, set the environment variable `TWOPUNCTURES_SOURCE` to the Source
+subdirectory of the local clone of the [TwoPunctures repository](https://github.com/GRChombo/TwoPunctures)
+e.g.
+```bash
+export TWOPUNCTURES_SOURCE=/path/to/TwoPunctures/Source
+```
+Then, use `make` to build the `all-tp` target using a command such as
+```bash
+make all-tp -j 4
+```
+The created executable will have the filename
+```
+Main_BinaryBH_TP.<config>.ex
+```
+
+To stop using TwoPunctures, undefine the `TWOPUNCTURES_SOURCE` environment variable:
+```bash
+unset TWOPUNCTURES_SOURCE
+```
+Alternatively, you can avoid defining an environment variable by defining it in
+the make command:
+```bash
+make all-tp -j 4 TWOPUNCTURES_SOURCE=/path/to/TwoPunctures/Source
+```
+Note that the parameter names for TwoPunctures initial data differ to that of
+the vanilla example: see [params_two_punctures.txt](./params_two_punctures.txt)
+for the parameter names.
+
+
+
+---
+
+## G01 — additional README: Examples/ScalarFieldBH/GRTresna_restart_setup/README.md
+
+- Repository: https://github.com/GRTLCollaboration/GRChombo
+- Pinned commit: `37e659523830418b210acea1661dac0e00bb1b75`
+- Retrieved: 2026-12-01
+- README path: `Examples/ScalarFieldBH/GRTresna_restart_setup/README.md`
+- Git blob SHA: `fbafc535dc5e0e84bf07c0b4c6cb905781bd3bba`
+
+### Full README
+
+## Restarting from GRTresna and convergence testing 
+
+GRTresna is the GRTL Collaboration code for solving the initial data constraints of GR. See [the GRTresna repository](https://github.com/GRTLCollaboration/GRTresna).
+
+These parameters relate to the GRTresna [ScalarFieldBH example](https://github.com/GRTLCollaboration/GRTresna/tree/main/Examples/ScalarFieldBH). One should run the solver there, and use the output as a restart file for this evolution example. We also provide an example of how to perform a convergence test on the outputs, which is essential for verifying that things are working correctly. For more details see the [GRTresna wiki page](https://github.com/GRTLCollaboration/GRTresna/wiki/Convergence-testing).
+
+
+---
+
+## G01 — additional README: Examples/ScalarFieldCosmo/GRTresna_restart_setup/README.md
+
+- Repository: https://github.com/GRTLCollaboration/GRChombo
+- Pinned commit: `37e659523830418b210acea1661dac0e00bb1b75`
+- Retrieved: 2026-12-01
+- README path: `Examples/ScalarFieldCosmo/GRTresna_restart_setup/README.md`
+- Git blob SHA: `42c9ef6ec3aa2e93b90bee566a66088a5e51491d`
+
+### Full README
+
+## Restarting from GRTresna and convergence testing 
+
+GRTresna is the GRTL Collaboration code for solving the initial data constraints of GR. See [the GRTresna repository](https://github.com/GRTLCollaboration/GRTresna).
+
+These parameters relate to the GRTresna [ScalarFieldCosmo example](https://github.com/GRTLCollaboration/GRTresna/tree/main/Examples/ScalarFieldCosmo). One should run the solver there, and use the output as a restart file for this evolution example. We also provide an example of how to perform a convergence test on the outputs, which is essential for verifying that things are working correctly. For more details see the [GRTresna wiki page](https://github.com/GRTLCollaboration/GRTresna/wiki/Convergence-testing).
+
+
+---
+
+## G02 — additional README: external/EffectiveSource/README.md
+
+- Repository: https://github.com/sxs-collaboration/spectre
+- Pinned commit: `275a4ae341c150e0b51b89007b3f1f52f1283a1b`
+- Retrieved: 2026-12-01
+- README path: `external/EffectiveSource/README.md`
+- Git blob SHA: `8048ed412c3c09e2d9ccdeaac031921344836878`
+
+### Full README
+
+This is a modified version of https://github.com/barrywardell/EffectiveSource
+(revision 07a31cedfcc895fbdaab47de88825234a03f7cec).
+This code is licensed under MIT. The license can be found in LICENSE.md.
+
+Summary of modifications:
+
+- Added CMakeLists.txt.
+- Added C++ compatibility header `effsource.hpp`.
+
+
+
+---
+
+## G02 — additional README: external/GravitationalEffectiveSource/README.md
+
+- Repository: https://github.com/sxs-collaboration/spectre
+- Pinned commit: `275a4ae341c150e0b51b89007b3f1f52f1283a1b`
+- Retrieved: 2026-12-01
+- README path: `external/GravitationalEffectiveSource/README.md`
+- Git blob SHA: `9f0d74ca7bea82b3ae3c852f85c70acc0fb2fe02`
+
+### Full README
+
+This is a modified version of https://github.com/barrywardell/GravitationalEffectiveSource
+(revision 4c73ea39b23bdf17bcc17dc28f980dabdd97dfec).
+This repository is currently private (as of Jun 2025) and can be made available
+upon request by the developers of the Black Hole Perturbation Toolkit
+(https://bhptoolkit.org). A similar public repository but for the scalar (not
+gravitational) effective source with more information is available at:
+https://github.com/barrywardell/EffectiveSource.
+This code is licensed under MIT. The license can be found in LICENSE.md.
+
+Summary of modifications:
+
+- Added CMakeLists.txt.
+- Renamed `effsource.h` to `effsource_gr.h`.
+- Added C++ compatibility header `effsource_gr.hpp`.
+
+
+
+---
+
+## G02 — additional README: external/SPHEREPACK/README.txt
+
+- Repository: https://github.com/sxs-collaboration/spectre
+- Pinned commit: `275a4ae341c150e0b51b89007b3f1f52f1283a1b`
+- Retrieved: 2026-12-01
+- README path: `external/SPHEREPACK/README.txt`
+- Git blob SHA: `5fcae468d87c439c54cc38f2ff4a481d3bea5d84`
+
+### Full README
+
+This is a modified version of SPHEREPACK 3.2.
+The SPHEREPACK 3.2 license can be found in LICENSE.txt.
+
+Only 13 FORTRAN files, with the functionality we need for SpECTRE,
+have been retained here.  The unmodified SPHEREPACK contains
+additional files with more functionality than we need, and we do not
+include these files, nor do we include the SPHEREPACK makefiles or
+tests.
+
+A summary of the modifications:
+
+1) We have added our own Spherepack.hpp for #including SPHEREPACK
+   subroutines into C/C++.
+2) All computations were changed to double precision.
+3) divgs, gradgs, shags, shsgs, slapgs, vhags, vhsgs, vrtgs, vtsgs now
+   have the ability to loop over 'offsets' and do multiple
+   computations at once with a single call to a SPHEREPACK function.
+   This is useful if you have a (r,theta,phi) grid, and you need to do
+   spherical transforms on (theta,phi) for multiple values of r.
+4) Bugfix in vtsgs.f, where mmax was computed incorrectly if nlon is even.
+5) shsgs and shags no longer have limitations on the size of the passed-in
+   coefficient arrays 'a' and 'b'.  They also take additional arguments,
+   'mdabmax, 'ndabmax'.  Coefficients that do not fit into the provided
+   storage are ignored / treated as zero / not computed.   The same holds
+   for coefficients with indices above {m,n}dabmax.  This allows for
+   more efficient implementation of definite integrals, where now
+   one can request computation of the l=0 coefficient only.   This also
+   helps in changing resolution, since restriction or prolongation
+   of the coefficient array is no longer (explicitly) needed.
+6) Given that we so far do not need to call SPHEREPACK with symmetries
+   (e.g. equatorial symmetry, octant symmetry, etc) enforced, the above
+   changes were not tested with SPHEREPACK's symmetry options turned on.
+   In order to avoid surprises, SPHEREPACK's symmetry options are disabled.
+   If you need symmetries, please test them.
+
+
+
+---
+
+## G02 — additional README: external/brigand/README.md
+
+- Repository: https://github.com/sxs-collaboration/spectre
+- Pinned commit: `275a4ae341c150e0b51b89007b3f1f52f1283a1b`
+- Retrieved: 2026-12-01
+- README path: `external/brigand/README.md`
+- Git blob SHA: `a05f5b450666d4572a5ea861bffc1936db4261dc`
+
+### Full README
+
+Brigand Meta-programming library
+================================
+
+![A brigand](https://raw.githubusercontent.com/wiki/edouarda/brigand/brigand_small.jpg)
+
+[![Build Status](https://travis-ci.org/edouarda/brigand.svg?branch=master)](https://travis-ci.org/edouarda/brigand)
+
+[![Build Status](https://ci.appveyor.com/api/projects/status/github/edouarda/brigand)](https://ci.appveyor.com/project/edouarda/brigand)
+
+# Introduction
+
+Brigand is a light-weight, fully functional, instant-compile time C++ 11 meta-programming library.
+
+Everything you were doing with Boost.MPL can be done with Brigand. And if that's not the case, open an issue!
+
+# Learning
+
+Should you wish to learn more, feel free to [watch our Meeting C++ 2015 lightning talk](https://www.youtube.com/watch?v=B8XSDhWx7hY)!
+
+Want more? Our [CppCon 2016 presentation](https://www.youtube.com/watch?v=ky0JdPh_LgE) explains in details the library concepts and goes through two concrete usages.
+
+If you are looking to learn the concepts of metaprogramming, [have a look at our free e-book](http://www.oreilly.com/programming/free/practical-c-plus-plus-metaprogramming.csp).
+
+# Tutorials
+
+ * [Introduction](https://github.com/edouarda/brigand/wiki/Introduction)
+ * [Algorithms](https://github.com/edouarda/brigand/wiki/Algorithms)
+ * [Runtime](https://github.com/edouarda/brigand/wiki/Runtime)
+
+# Documentation
+
+The documentation is available [here](https://github.com/edouarda/brigand/wiki).
+
+# Contributors
+
+We'd like to thank the following contributors, in alphabetical order
+
+ * Odin Holmes
+ * Marek Kurdej
+ * Jonathan Poelen
+
+
+# Note:
+The copy in this directory is based on upstream hash
+9a86130c87479a38659edd7c0dda776a27f7077d.
+
+
+
+---
+
+## G02 — additional README: external/libsharp/README.md
+
+- Repository: https://github.com/sxs-collaboration/spectre
+- Pinned commit: `275a4ae341c150e0b51b89007b3f1f52f1283a1b`
+- Retrieved: 2026-12-01
+- README path: `external/libsharp/README.md`
+- Git blob SHA: `8fc389389d24cbd22d9a7d984523254157f82ee7`
+
+### Full README
+
+# Development has moved
+
+This repository has been archived and is only kept so that packages depending on
+it have a cacnonical place to download the last version.
+
+For new projects using spherical harmonic transforms we recommend to use
+- `libsharp2` (https://gitlab.mpcdf.mpg.de/mtr/libsharp) if you need MPI
+  functionality, or
+- the `sht` component of https://gitlab.mpcdf.mpg.de/mtr/ducc if your project
+  is written in modern C++ or Python, and you don't need MPI support within
+  the transforms.
+
+Both of the above libraries are successors to `libsharp` which are
+significantly faster than the last `libsharp` version available here. Since the
+switch to the new algorithms required slight changes to the API, we decided to
+develop them in separate repositories and keep the original `libsharp`
+repository unchanged.
+
+
+# Libsharp
+
+*IMPORTANT NOTE*: It appears that the default branch upon cloning from
+github.com/dagss/libsharp was an outdated 'dagss' branch instead of
+the 'master' branch. To get the latest copy,
+please do `git checkout master; git pull`. New clones are no longer affected.
+
+## Paper
+
+https://arxiv.org/abs/1303.4945
+
+## Compilation
+
+GNU make is required for compilation.
+
+Libsharp compilation has been successfully tested with GNU and Intel compilers.
+When using gcc, version 4.x is required [1].
+Since libsharp was written in standard C99, other compilers should work fine,
+but SSE2/AVX support will most likely be deactivated.
+
+If you obtained libsharp directly from the git repository, you will also
+need a copy of the GNU autotools. In this case, run "autoconf" in libsharp's
+main directory before any other steps.
+For libsharp releases distributed as a .tar.gz file, this step is not necessary.
+
+Afterwards, simply run "./configure"; if this fails, please refer to the output
+of "./configure --help" for additional hints and, if necessary, provide
+additional flags to the configure script.
+Once the script finishes successfully, run "make"
+(or "gmake"). This should install the compilation products in the
+subdirectory "auto/".
+
+Documentation can be created by the command "(g)make doc".
+However this requires the doxygen application to be installed
+on your system.
+The documentation will be created in the subdirectory doc/.
+
+
+[1] Some versions of the gcc 4.4.x release series contain a bug which causes
+the compiler to crash during libsharp compilation. This appears to be fixed
+in the gcc 4.4.7 release. It is possible to work around this problem by adding
+the compiler flag "-fno-tree-fre" after the other optimization flags - the
+configure script should do this automatically.
+
+
+
+---
+
+## G02 — additional README: external/libsharp/libfftpack/README
+
+- Repository: https://github.com/sxs-collaboration/spectre
+- Pinned commit: `275a4ae341c150e0b51b89007b3f1f52f1283a1b`
+- Retrieved: 2026-12-01
+- README path: `external/libsharp/libfftpack/README`
+- Git blob SHA: `2c7e7cb4245476549f1be39ee92cea03db7ea1b6`
+
+### Full README
+
+ls_fft description:
+
+This package is intended to calculate one-dimensional real or complex FFTs
+with high accuracy and good efficiency even for lengths containing large
+prime factors.
+The code is written in C, but a Fortran wrapper exists as well.
+
+Before any FFT is executed, a plan must be generated for it. Plan creation
+is designed to be fast, so that there is no significant overhead if the
+plan is only used once or a few times.
+
+The main component of the code is based on Paul N. Swarztrauber's FFTPACK in the
+double precision incarnation by Hugh C. Pumphrey
+(http://www.netlib.org/fftpack/dp.tgz).
+
+I replaced the iterative sine and cosine calculations in radfg() and radbg()
+by an exact calculation, which slightly improves the transform accuracy for
+real FFTs with lengths containing large prime factors.
+
+Since FFTPACK becomes quite slow for FFT lengths with large prime factors
+(in the worst case of prime lengths it reaches O(n*n) complexity), I
+implemented Bluestein's algorithm, which computes a FFT of length n by
+several FFTs of length n2>=2*n-1 and a convolution. Since n2 can be chosen
+to be highly composite, this algorithm is more efficient if n has large
+prime factors. The longer FFTs themselves are then computed using the FFTPACK
+routines.
+Bluestein's algorithm was implemented according to the description at
+http://en.wikipedia.org/wiki/Bluestein's_FFT_algorithm.
+
+Thread-safety:
+All routines can be called concurrently; all information needed by ls_fft
+is stored in the plan variable. However, using the same plan variable on
+multiple threads simultaneously is not supported and will lead to data
+corruption.
+
+
+
+---
+
+## G02 — additional README: external/libsharp/python/fake_pyrex/README
+
+- Repository: https://github.com/sxs-collaboration/spectre
+- Pinned commit: `275a4ae341c150e0b51b89007b3f1f52f1283a1b`
+- Retrieved: 2026-12-01
+- README path: `external/libsharp/python/fake_pyrex/README`
+- Git blob SHA: `cf3f3ff2f1e93452ceb9ef1cee7c15724024ae54`
+
+### Full README
+
+This directory is here to fool setuptools into building .pyx files
+even if Pyrex is not installed. See ../setup.py.
+
+
+---
+
+## G02 — additional README: external/slatec/README.txt
+
+- Repository: https://github.com/sxs-collaboration/spectre
+- Pinned commit: `275a4ae341c150e0b51b89007b3f1f52f1283a1b`
+- Retrieved: 2026-12-01
+- README path: `external/slatec/README.txt`
+- Git blob SHA: `b4316868523b51e6aea3b61bd4dab07be72d47ac`
+
+### Full README
+
+These are routines from the public domain slatec library,
+https://www.netlib.org/slatec
+
+We include only routines that we use, not the entire library.
+
