@@ -111,3 +111,22 @@ This completes recursive README discovery and text capture for the G block's rec
 
 **QG status: ROOT CAPTURES PRESENT; THREE NESTED README FILES ADDED; RECURSIVE INVENTORY AND BYTE-LEVEL INTEGRITY OPEN.**
 
+## Quantum-geometry block QG — recursive inventory follow-up (2026-12-01)
+
+- Source scope: the seven QG entries QG01–QG07 in the user-provided 54-entry donor register.
+- The QG collection includes the registered root README captures and explicit status records, plus three nested README files added in this update: QG06 `hilbert6/hilbert6/web/README.md`; QG07 `satfra/DiFfRG/containers/ci/README.md` and `containers/release/README.md`.
+- QG02 (`ThiagoLMGuedes/Canonical_LQG`) inspected repository listing contains only `GC_canonicalLQG.nb`; no root README was listed. This is a root-listing result, not a recursive no-README conclusion.
+- QG05 (Zenodo record `10.5281/zenodo.23547326`) remains `ARCHIVE_README_PENDING`: record/archive documentation could not be retrieved in this pass. It is not marked absent.
+- GitHub code search is discovery evidence, not a complete recursive Git-tree enumeration. Therefore QG recursive inventory is **NOT COMPLETE**; additional nested README files may remain undiscovered. Do not start semantic/physical donor analysis on the basis of this partial inventory.
+- Git blob SHAs for the three newly captured files are recorded in `MANIFEST.csv`. Byte-level SHA-256 and final byte-for-byte reconciliation remain pending; Git blob SHA must not be mislabeled as SHA-256.
+
+### QG completion requirements
+
+1. Enumerate complete recursive Git trees at pinned commits for QG01, QG03, QG04, QG06 and QG07; inspect all README-prefixed paths and capture every one verbatim.
+2. Recheck QG02 recursively and record its exact pinned commit/tree evidence.
+3. Retrieve QG05 Zenodo record files and documentation; extract any README-like documentation without inventing a README.
+4. Reconcile all QG IDs, paths, duplicates and statuses against `MANIFEST.csv`.
+5. Calculate byte-level SHA-256 for each captured text and run final byte-for-byte reconciliation.
+
+**QG status: ROOT CAPTURES PRESENT; THREE NESTED README FILES ADDED; RECURSIVE INVENTORY AND BYTE-LEVEL INTEGRITY OPEN.**
+
