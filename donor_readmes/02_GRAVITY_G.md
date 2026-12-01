@@ -693,3 +693,13 @@ python code/check_bc_universality.py
 
 MIT
 
+
+
+---
+
+## G07 — CCC+TL (vm-lab)
+- Repository: https://github.com/IgorSabirov/vm-lab
+- Pinned commit: 9f57d11a156bdccf9baeebb288989b3c75938ae1
+- Project directory: analysis/CCC_TL_REVIEW_20261112
+- Retrieved: 2026-12-01
+- README: README_NOT_FOUND in the immediate project directory listing. The repository-root README is captured separately under T09.
