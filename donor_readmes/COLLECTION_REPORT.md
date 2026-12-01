@@ -1,0 +1,48 @@
+# Donor README corpus — collection report
+
+Collection date: 2026-12-01
+Source register: user-provided computational donor register (54 rows across seven blocks).
+Branch: donor-readme-corpus-20261201
+
+## Artifacts
+
+- 01_SPATIAL_S.md
+- 02_GRAVITY_G.md
+- 03_TIME_T.md
+- 04_QUANTUM_GEOMETRY.md
+- 05_MATTER.md
+- 06_ADDITIONAL.md
+- 07_INTERNAL_TOV.md
+- MANIFEST.csv
+
+## Collection status
+
+This is an initial source-capture pass, not a completed exhaustive recursive README crawl.
+
+- The manifest preserves all 54 source-register entries, including repeated projects appearing in multiple blocks.
+- Captured README texts are reproduced as returned by upstream raw GitHub files; collection metadata is outside the source text.
+- Root README discovery was performed for GitHub repositories. Nested README files were not exhaustively enumerated in every repository.
+- Where a repository root contains multiple README-prefixed files (for example MILC and Grid), the manifest records variants; the collection files do not yet contain every variant. These entries are explicitly marked partial.
+- README_NOT_IN_ROOT_LISTING means no README-prefixed file appeared in the root directory listing; it does not mean no README exists anywhere in the repository.
+- REPOSITORY_404 means the supplied URL could not be resolved by GitHub at collection time; it does not establish that the project is nonexistent or that no alternate repository exists.
+- Zenodo archive QG05 remains ARCHIVE_README_PENDING; the archive documentation has not been independently extracted here.
+- Internal project folders I01-I05 have no README in their immediate directory listings. I06 has a pinned README, reproduced in full.
+- G07 is a project directory with no README in its immediate listing; the root vm-lab README is captured under T09.
+
+## Version and integrity policy
+
+- Branch/ref, commit SHA, source path, and Git blob SHA are recorded where retrieved.
+- Git blob SHA is not represented as SHA-256 of the downloaded text.
+- A separate byte-level SHA-256 pass has not yet been performed. Do not treat blank SHA-256 fields or Git blob SHAs as SHA-256.
+- Retrieval date is 2026-12-01.
+
+## Required next steps before textual analysis
+
+1. Recursively enumerate every README-prefixed file in each repository tree at the recorded commit.
+2. Add all additional README files verbatim, including README variants and nested documentation READMEs, or explicitly record each missing file.
+3. Resolve 404 repository entries or preserve them as unresolved with evidence.
+4. Retrieve and inspect the QG05 Zenodo archive README/documentation.
+5. Calculate byte-level SHA-256 for each captured source text and update the manifest.
+6. Reconcile all 54 IDs and repeated-project instances against the seven collections.
+
+No semantic/textual analysis has been performed in this corpus. Analysis begins only after the exhaustive source inventory and integrity pass are complete.
