@@ -1,0 +1,51 @@
+{
+  "id": "EXP-q01-q09-links",
+  "version": 1,
+  "question_ids": [
+    "Q-01",
+    "Q-02",
+    "Q-03",
+    "Q-04",
+    "Q-05",
+    "Q-06",
+    "Q-07",
+    "Q-08",
+    "Q-09"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C4-Cobs"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-SOL"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Работа на двух срезах отмеченного кольца; вероятность сохранения пары и краевая плотность; петля и детерминант; время четверти биения.",
+  "criterion": "На 42 приготовлениях при G₀=28 и одной отмеченной геометрии возможны пять значений работы. Вероятность пары 9075/9269. Петля совпадает с эталоном Q09 до 1e-12; четверть биения после экстраполяции совпадает с прогнозом Q07 до 1e-8.",
+  "argument": "Независимый счёт по стягиванию и именованный шаг; обход и статическое поле; два рациональных вычисления внешней степени; локальные реперы и прямой детерминант; два независимых спектральных журнала Sol.",
+  "limit": "Конечные приготовления и указанная орбита. Использованы модельные энергии, метки, наблюдаемые и единицы времени. Архивные совпадения R сами по себе не устанавливают интерфейса.",
+  "code_paths": [
+    "experiments/EXP-q01-q09-links/primary/experiments/EXP-r130-crosscheck/r130_reference.py",
+    "experiments/EXP-q01-q09-links/primary/experiments/EXP-q06-fock-exchange/check.py",
+    "experiments/EXP-q01-q09-links/primary/experiments/EXP-q03-paired-distance/check.py",
+    "experiments/EXP-q01-q09-links/primary/experiments/EXP-q03-two-point/check.py",
+    "experiments/EXP-q01-q09-links/primary/experiments/EXP-q03-marked-circle/check.py",
+    "experiments/EXP-q01-q09-links/primary/experiments/EXP-q01-electric-ring/model.py",
+    "requirements-ci.txt"
+  ],
+  "data_paths": [
+    "experiments/EXP-q01-q09-links/primary/closure/inputs/q05_chiral_sector.json",
+    "experiments/EXP-q01-q09-links/primary/closure/inputs/q09_fixed_measure.json",
+    "experiments/EXP-q01-q09-links/primary/results/RUN-20261130-b16829ba97a5/stdout.txt",
+    "experiments/EXP-q01-q09-links/primary/results/RUN-20261130-3bbe0a434a1a/stdout.txt",
+    "experiments/EXP-q01-q09-links/primary/SOURCES.json",
+    "experiments/EXP-q01-q09-links/primary/corpus.json"
+  ],
+  "next_test": "На A и A с обменом 7 и 18 проверить, какая локальная запись позволяет различить работы 2h и 0 при равных начальной энергии и двух срезах отмеченной геометрии."
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "pr": 61,
+    "revision": "37fbc4f8b9cdaad001c7549f753dd578933e4eaf",
+    "url": "https://github.com/IgorSabirov/ToV/blob/37fbc4f8b9cdaad001c7549f753dd578933e4eaf/experiments/EXP-r130-crosscheck/r130_reference.py",
+    "git_blob_sha1": "f60f2f07bdedaac5ecd8557bb4b85b08d9d7b951"
+  },
+  {
+    "path": "experiments/EXP-q06-fock-exchange/check.py",
+    "pr": 78,
+    "revision": "ed9cff11710651f302d05587172544934cd7cb8a",
+    "url": "https://github.com/IgorSabirov/ToV/blob/ed9cff11710651f302d05587172544934cd7cb8a/experiments/EXP-q06-fock-exchange/check.py",
+    "git_blob_sha1": "bcb7bfcc9aaa4fedd8cdc119f3d23ab852e714c6"
+  },
+  {
+    "path": "experiments/EXP-q03-paired-distance/check.py",
+    "pr": 64,
+    "revision": "307cd9a12f1ec175b15f4bba1fb1fb71fa494b54",
+    "url": "https://github.com/IgorSabirov/ToV/blob/307cd9a12f1ec175b15f4bba1fb1fb71fa494b54/experiments/EXP-q03-paired-distance/check.py",
+    "git_blob_sha1": "c76cdd7ae28afe7db78e01c20eb864abb72aa4c1"
+  },
+  {
+    "path": "experiments/EXP-q03-two-point/check.py",
+    "pr": 64,
+    "revision": "307cd9a12f1ec175b15f4bba1fb1fb71fa494b54",
+    "url": "https://github.com/IgorSabirov/ToV/blob/307cd9a12f1ec175b15f4bba1fb1fb71fa494b54/experiments/EXP-q03-two-point/check.py",
+    "git_blob_sha1": "2ba245ad2ce9a3a1110f3ca647419aa6629f0118"
+  },
+  {
+    "path": "experiments/EXP-q03-marked-circle/check.py",
+    "pr": 64,
+    "revision": "307cd9a12f1ec175b15f4bba1fb1fb71fa494b54",
+    "url": "https://github.com/IgorSabirov/ToV/blob/307cd9a12f1ec175b15f4bba1fb1fb71fa494b54/experiments/EXP-q03-marked-circle/check.py",
+    "git_blob_sha1": "f965163a7e4a16fa35d70d14352620f59335e999"
+  },
+  {
+    "path": "closure/inputs/q05_chiral_sector.json",
+    "pr": 65,
+    "revision": "25c34c0ef89df5e63a26bc8e4c82a6cefaf289cc",
+    "url": "https://github.com/IgorSabirov/ToV/blob/25c34c0ef89df5e63a26bc8e4c82a6cefaf289cc/closure/inputs/q05_chiral_sector.json",
+    "git_blob_sha1": "014a90d31aa7855b637172b80782e6f6a97732cc"
+  },
+  {
+    "path": "closure/inputs/q09_fixed_measure.json",
+    "pr": 84,
+    "revision": "d6e64dcdb2cfe3d9e9c16a106df13a3d9b49d1bc",
+    "url": "https://github.com/IgorSabirov/ToV/blob/d6e64dcdb2cfe3d9e9c16a106df13a3d9b49d1bc/closure/inputs/q09_fixed_measure.json",
+    "git_blob_sha1": "aefe526d52e243c25a7958b6bb56bce732506573"
+  },
+  {
+    "path": "experiments/EXP-q01-electric-ring/model.py",
+    "pr": 61,
+    "revision": "37fbc4f8b9cdaad001c7549f753dd578933e4eaf",
+    "url": "https://github.com/IgorSabirov/ToV/blob/37fbc4f8b9cdaad001c7549f753dd578933e4eaf/experiments/EXP-q01-electric-ring/model.py",
+    "git_blob_sha1": "1f8d32a99bb9a6b8f766fc2583a8cf03d7474ed5"
+  },
+  {
+    "path": "results/RUN-20261130-b16829ba97a5/stdout.txt",
+    "pr": 62,
+    "revision": "482e6ddcaf4592b8d471cb3b95673a659bd7e5f4",
+    "url": "https://github.com/IgorSabirov/ToV/blob/482e6ddcaf4592b8d471cb3b95673a659bd7e5f4/results/RUN-20261130-b16829ba97a5/stdout.txt",
+    "git_blob_sha1": "04a9276aac61d50270d45af48b851dae8f827800"
+  },
+  {
+    "path": "results/RUN-20261130-3bbe0a434a1a/stdout.txt",
+    "pr": 76,
+    "revision": "bbc7f293ac020bd2c933d25ab6aec4d15f7bbd76",
+    "url": "https://github.com/IgorSabirov/ToV/blob/bbc7f293ac020bd2c933d25ab6aec4d15f7bbd76/results/RUN-20261130-3bbe0a434a1a/stdout.txt",
+    "git_blob_sha1": "c5c84e35b9d79dce7feb2ea4d7c5baf43a4b727c"
+  }
+]
