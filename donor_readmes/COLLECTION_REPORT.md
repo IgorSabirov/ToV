@@ -66,3 +66,13 @@ This completes recursive README discovery and text capture for the G block's rec
 ### S-block completion decision
 
 **NOT COMPLETE — source-tree enumeration and byte-level SHA-256 remain open.** The current capture is saved and traceable, but it must not be represented as an exhaustive recursive README corpus.
+
+
+## G-block inventory closure — scope and completeness
+
+- Recursive Git tree responses for all 10 external G donor repositories were complete (`truncated=false`). The 33 README-prefixed files in those trees are all represented in `02_GRAVITY_G.md` and `G_README_INVENTORY.csv`.
+- Per-repository counts: G01=5, G02=9, G03=1, G04=1, G05=4, G06=1, G08=1, G09=1, G10=9, G11=1. Total=33.
+- G07 is scoped to `vm-lab/analysis/CCC_TL_REVIEW_20261112` at commit `9f57d11a156bdccf9baeebb288989b3c75938ae1`. Its exact directory listing contains five files: `ALGEBRA_CHECK.json`, `NEIGHBOR_REVIEW.txt`, `REPORT.md`, `SOURCES.json`, and `verify_algebra.py`. No README-prefixed file exists in that target directory. The five-file inventory is in `G07_SCOPE_INVENTORY.csv`. The 85 README files elsewhere in the vm-lab repository are outside this G07 source-register scope and are not incorrectly attributed to it.
+- The 33 README texts are captured verbatim in `02_GRAVITY_G.md`; `G_README_INVENTORY.csv` records each exact source path, pinned commit, Git blob SHA, upstream byte size, and capture status.
+- Completeness claim is limited to README-prefixed files in the exact pinned Git trees and the exact G07 project directory listing. This does not claim that every non-README source/code/data file in all donor repositories has been inventoried.
+- Byte-level SHA-256 verification of the locally captured text remains pending. Git blob SHA and upstream size are recorded separately and must not be mislabeled as SHA-256.
