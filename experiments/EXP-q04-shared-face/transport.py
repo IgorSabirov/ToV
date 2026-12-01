@@ -68,3 +68,30 @@ def capture(steps, weights):
     second = acquire_cell(tuple(reversed(CELLS[1])),(2,1,0))
     cross = send(OFFSETS['O'],OFFSETS['W'],(1,2,0))
     return dict(calibration=calibration, first=first, second=second, cross=cross)
+
+
+def arrival_ruler(steps, enabled):
+    """An independent equal-time edge probe. Record the earliest half-edge transit."""
+    from collections import deque
+
+    def first_arrivals(source):
+        at = {source:0}
+        queue = deque([source])
+        while queue:
+            site = queue.popleft()
+            for axis,on in enumerate(enabled):
+                if on:
+                    for adjacent in steps[site[axis]]:
+                        nxt = site[:axis]+(adjacent,)+site[axis+1:]
+                        if nxt not in at:
+                            at[nxt] = at[site]+1
+                            queue.append(nxt)
+        return at
+
+    times = {}
+    for a,source in OFFSETS.items():
+        arrivals = first_arrivals(source)
+        for b,target in OFFSETS.items():
+            if a < b:
+                times[a+b] = arrivals.get(target)
+    return times

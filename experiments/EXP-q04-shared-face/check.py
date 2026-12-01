@@ -8,7 +8,7 @@ import json
 import math
 from pathlib import Path
 
-from transport import native_neighbours, capture
+from transport import native_neighbours, capture, arrival_ruler
 from readout import read, unit
 
 HERE = Path(__file__).resolve().parent
@@ -77,7 +77,9 @@ def series(depth, labels=(0,1,2), rotation=0):
             joined, = (u for u,s in nxt if s==12)
             after = capture(native_neighbours(R,nxt,joined),switched_weights(nxt))
             controls['after_reunion'] = dict(raw=after, read=read(after,scale))
-            classes[digest] = dict(raw=raw,read=view,controls=controls)
+            classes[digest] = dict(raw=raw,read=view,controls=controls,
+                                   first_arrivals=arrival_ruler(steps,(True,True,True)),
+                                   one_line_arrivals=arrival_ruler(steps,(True,False,False)))
         journal.append(dict(index=j,a2_prefix=prefix,reunions=clock.count,releases=releases,
                             oscillator_tick=math.floor(elapsed*native.RATE),
                             packet_sha256=digest,cell_pair_volume=view['volume']))
@@ -123,6 +125,14 @@ def run(profile):
         wrong_tenth_reading_rejected=outcomes['altered_cross']=='opposition_unverified',
         native_short_arc_positive_count=sum(x==(3,0,0) for x in native_inertia)==0,
     )
+    travel = p['first_arrivals']
+    checks['independent_first_arrival_face_degenerate'] = (
+        travel['OX']==travel['OY']==travel['OZ']==1 and
+        travel['XY']==travel['YZ']==travel['XZ']==2 and travel['OW']==3
+        and all(travel[k]==2 for k in ('WX','WY','WZ')))
+    checks['native_first_arrival_transverse_absent'] = (
+        p['one_line_arrivals']['OX']==1 and
+        all(p['one_line_arrivals'][k] is None for k in ('OY','OZ','OW')))
     if profile=='deep':
         rotated = series(depth,labels=(39,11,71),rotation=2)
         checks['covariant_under_rotation_and_atom_names'] = rotated==data
