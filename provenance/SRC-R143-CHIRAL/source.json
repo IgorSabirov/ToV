@@ -1,0 +1,20 @@
+{
+  "id": "SRC-R143-CHIRAL",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "47d73271835e5bee3056f148b8b95a512bec339a",
+  "path": "analysis/R143_MASS_SECTOR_BRIDGE_20261128/REPORT.md",
+  "pr": null,
+  "sha256": "45d038af3b1a7fe97e652ac96d162557b5d0a56855a668737fc3bbda1c588c25",
+  "line_count": 203,
+  "excerpts": [
+    {
+      "lines": [
+        66,
+        124
+      ],
+      "file": "provenance/SRC-R143-CHIRAL/66-124.txt",
+      "sha256": "0085c93112709f27d9226c743a4ab6da0f169030368e7cc568d6cd4c3b40d31a"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}

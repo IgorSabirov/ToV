@@ -1,0 +1,226 @@
+{
+  "run_id": "RUN-20261130-7e389a4a7779",
+  "experiment_id": "EXP-q05-detuning-window",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "e14e1bc7ade8a62dd41b197569b21739bf88aa74",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q05-detuning-window/protocol.json",
+        "sha256": "62791245082f52da5cf9b47f2380ebbc8890e1406d64ff5d670dc0c2b67e1182"
+      },
+      {
+        "path": "experiments/EXP-q05-detuning-window/check.py",
+        "sha256": "92d38c728c12d90ecafd50885e7cbda1c4c7e75738793057b95dce9bf3485653"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q05-weak-contact/check.py",
+        "sha256": "b57a9ea3fb10176e940c4962a8a5d1851b0d12a7d6b95c0cf1b8e04ffaaeb6a1"
+      },
+      {
+        "path": "experiments/EXP-q05-squared-contact/check.py",
+        "sha256": "94e2f47c2eeabb66af57f5d95f3556a17dbb53e7d2770e425a48f213aaccb00c"
+      },
+      {
+        "path": "experiments/EXP-q05-two-contact-switch/check.py",
+        "sha256": "f97ed62aa7092e144dbc10931a307708d33990a39371fe308a81d78ab1d03a77"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "62791245082f52da5cf9b47f2380ebbc8890e1406d64ff5d670dc0c2b67e1182",
+    "config_path": "experiments/EXP-q05-detuning-window/protocol.json",
+    "data": [
+      {
+        "path": "closure/inputs/q05_chiral_sector.json",
+        "sha256": "5cd7ac15da766e7218804bb8747beb9d7e39b289c7a07a67563c416a67d21080"
+      },
+      {
+        "path": "closure/inputs/q05_sector_transport.json",
+        "sha256": "dbf2212d6036f96cc4fb34da8b29606ad5ab8de96ffd7d64776f230571b78af5"
+      },
+      {
+        "path": "closure/inputs/q05_squared_contact.json",
+        "sha256": "8a0bde83cfa9e8e03587ed82bc12ac4587593f222e29fbcb888975f7a6a0ea7f"
+      },
+      {
+        "path": "closure/inputs/q05_weak_contact.json",
+        "sha256": "716a0f2d48e926926b909657dbdca3b505c5cc58bbf2dd9ef5a175bda7626cec"
+      },
+      {
+        "path": "experiments/EXP-q05-detuning-window/PROTOCOL.md",
+        "sha256": "3854b4b1cda4d6e576d7789a8f0e636c336b1e7e625a77297644201accd1b296"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q05-detuning-window/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:09:33.425007+00:00",
+    "finished_at_utc": "2026-11-30T20:09:43.863835+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "previous_resonances_reproduced": true,
+        "evenness_verified": true,
+        "continuum_and_exterior_certified": true
+      },
+      "outputs": {
+        "q05_detuning_window": {
+          "producer": "Q-05",
+          "recipient": "Q10",
+          "interface": "IF-Q05-Q10-CHIRAL",
+          "reference_input": "q05_weak_contact",
+          "threshold": "0.99",
+          "observable": "min_joint_probability_register_1_and_new_kernel",
+          "time_rule": "s=t*tau/hbar=Theta/epsilon",
+          "theta": [
+            "59.37489712627727",
+            "59.37489712627728"
+          ],
+          "detuning": "branch 1 uniform energy increment delta*t; Pprime fixed",
+          "symmetry": "f(delta)=f(-delta)",
+          "interpolation_coordinate": "u=s*delta",
+          "valid_interval": "closed [-inner,+inner]; f(+/-outer)<threshold",
+          "anchor_gram_error_upper": "1/10000000000000000000000",
+          "row_results": [
+            {
+              "epsilon": "1/8",
+              "s": [
+                "474.99917701021818",
+                "474.99917701021819"
+              ],
+              "resonance_min_joint": [
+                "0.98737650380924",
+                "0.98737650380925"
+              ],
+              "status": "empty_at_resonance",
+              "halfwidth_bracket": null
+            },
+            {
+              "epsilon": "1/16",
+              "s": [
+                "949.99835402043636",
+                "949.99835402043637"
+              ],
+              "resonance_min_joint": [
+                "0.99349808648730",
+                "0.99349808648731"
+              ],
+              "status": "contains_resonance",
+              "halfwidth_bracket": [
+                "0.00024289383818",
+                "0.00024289384127"
+              ],
+              "min_joint_at_inner": [
+                "0.99000000004780",
+                "0.99000000004781"
+              ],
+              "min_joint_at_outer": [
+                "0.98999999991441",
+                "0.98999999991442"
+              ],
+              "certified_interior_cells": 15,
+              "max_bisection_depth": 14,
+              "interior_probability_lower": "0.99000000002301"
+            },
+            {
+              "epsilon": "1/32",
+              "s": [
+                "1899.99670804087272",
+                "1899.99670804087273"
+              ],
+              "resonance_min_joint": [
+                "0.99457508597907",
+                "0.99457508597908"
+              ],
+              "status": "contains_resonance",
+              "halfwidth_bracket": [
+                "0.00012005221847",
+                "0.00012005222002"
+              ],
+              "min_joint_at_inner": [
+                "0.99000000006729",
+                "0.99000000006730"
+              ],
+              "min_joint_at_outer": [
+                "0.98999999993504",
+                "0.98999999993505"
+              ],
+              "certified_interior_cells": 15,
+              "max_bisection_depth": 14,
+              "interior_probability_lower": "0.99000000004307"
+            },
+            {
+              "epsilon": "1/64",
+              "s": [
+                "3799.99341608174544",
+                "3799.99341608174545"
+              ],
+              "resonance_min_joint": [
+                "0.99498338431703",
+                "0.99498338431704"
+              ],
+              "status": "contains_resonance",
+              "halfwidth_bracket": [
+                "0.00005989282473",
+                "0.00005989282551"
+              ],
+              "min_joint_at_inner": [
+                "0.99000000008752",
+                "0.99000000008753"
+              ],
+              "min_joint_at_outer": [
+                "0.98999999995471",
+                "0.98999999995472"
+              ],
+              "certified_interior_cells": 15,
+              "max_bisection_depth": 14,
+              "interior_probability_lower": "0.99000000006340"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "3c74ae4fc750850c97d167d227cae19e73e0ff12131b3e999c3fb7c3660f0814"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Сертифицировать непрерывное симметричное окно уровня 0,99 и строгое нарушение на внешнем краю с точностью 1e-10 по полуширине либо исключить резонанс.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Изолированные 44 состояния, однородный постоянный сдвиг энергии и прежнее время чтения."
+    ],
+    "next_test": "Проверить совместное влияние расстройки энергии и погрешности времени чтения."
+  }
+}

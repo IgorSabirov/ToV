@@ -1,0 +1,36 @@
+{
+  "id": "EXP-q05-detuning-window",
+  "version": 1,
+  "package": "C",
+  "question_ids": [
+    "Q-05"
+  ],
+  "interfaces": [
+    "IF-Q05-Q10-CHIRAL"
+  ],
+  "sources": [
+    "SRC-R143-CHIRAL"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "code_paths": [
+    "experiments/EXP-q05-weak-contact/check.py",
+    "experiments/EXP-q05-squared-contact/check.py",
+    "experiments/EXP-q05-two-contact-switch/check.py"
+  ],
+  "data_paths": [
+    "closure/inputs/q05_chiral_sector.json",
+    "closure/inputs/q05_sector_transport.json",
+    "closure/inputs/q05_squared_contact.json",
+    "closure/inputs/q05_weak_contact.json",
+    "experiments/EXP-q05-detuning-window/PROTOCOL.md"
+  ],
+  "observable": "Минимальная совместная вероятность регистра 1 и нового ядра при равномерной энергетической расстройке второй ветви.",
+  "criterion": "Сертифицировать непрерывное симметричное окно уровня 0,99 и строгое нарушение на внешнем краю с точностью 1e-10 по полуширине либо исключить резонанс.",
+  "argument": "Полная экспонента и границы производных на всех входах контролируют промежутки между значениями расстройки.",
+  "limit": "Изолированные 44 состояния, однородный постоянный сдвиг энергии и прежнее время чтения.",
+  "next_test": "Проверить совместное влияние расстройки энергии и погрешности времени чтения."
+}

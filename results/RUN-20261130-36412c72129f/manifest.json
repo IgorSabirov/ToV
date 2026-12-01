@@ -1,0 +1,191 @@
+{
+  "run_id": "RUN-20261130-36412c72129f",
+  "experiment_id": "EXP-q05-sector-transport",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "f8f31085d2e569b7194b68cb940f77f9fc32f2f7",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q05-sector-transport/protocol.json",
+        "sha256": "dd587161cd76dc0e64309a1a8ba162f09500fc05dce4dab668035cf44b6a05e0"
+      },
+      {
+        "path": "experiments/EXP-q05-sector-transport/check.py",
+        "sha256": "58f2f575ce7dfad5936ad52c13afc9f24710f8bda5c663a9818d6651499f4827"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "dd587161cd76dc0e64309a1a8ba162f09500fc05dce4dab668035cf44b6a05e0",
+    "config_path": "experiments/EXP-q05-sector-transport/protocol.json",
+    "data": [
+      {
+        "path": "closure/inputs/q05_chiral_sector.json",
+        "sha256": "5cd7ac15da766e7218804bb8747beb9d7e39b289c7a07a67563c416a67d21080"
+      },
+      {
+        "path": "experiments/EXP-q05-sector-transport/PROTOCOL.md",
+        "sha256": "957735570cbfd605fe72e1b32b3971cc6b82b4b3d18d27d0f9eef59bff0c2211"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q05-sector-transport/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T19:30:21.719673+00:00",
+    "finished_at_utc": "2026-11-30T19:30:21.758175+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "identity": true,
+        "mixed": true,
+        "local_bound_tight": true,
+        "swap_worse": true,
+        "cayley_whole_graph": true,
+        "minimal_support": true,
+        "reflection": true
+      },
+      "outputs": {
+        "q05_sector_transport": {
+          "producer": "Q-05",
+          "recipient": "Q10",
+          "interface": "IF-Q05-Q10-CHIRAL",
+          "sectors": "q05_chiral_sector: clean -> bond; A,B order from that input",
+          "quantity": "largest probability outside the target sector over normalized pure inputs",
+          "vectors_on_B": {
+            "common": [
+              0,
+              2,
+              -3,
+              0,
+              -2,
+              1,
+              3,
+              2,
+              1,
+              -4,
+              -3,
+              3
+            ],
+            "old_bright": [
+              2,
+              -2,
+              1,
+              -2,
+              0,
+              1,
+              -1,
+              2,
+              -1,
+              0,
+              -1,
+              1
+            ],
+            "new_bright": [
+              264,
+              -304,
+              159,
+              -396,
+              40,
+              145,
+              -159,
+              356,
+              -185,
+              14,
+              -171,
+              171
+            ]
+          },
+          "squared_norms": {
+            "common": 66,
+            "old_bright": 22,
+            "new_bright": 611754
+          },
+          "exact_worst_leakage": {
+            "identity": "194/9269",
+            "final_H_evolution_all_times": "194/9269",
+            "endpoint_unitaries_infimum": "194/9269",
+            "endpoint_swap": "2642/9269",
+            "cayley_midpoint_dt_1": "26126837870379580034/1718606432011628359109",
+            "householder": "0"
+          },
+          "exact_leakage_for_mixed_identity": "97/9269",
+          "endpoint_bright_amplitude": {
+            "outside": 3102,
+            "coefficient_Ubb": 528,
+            "denominator_squared": 13458588
+          },
+          "required_support_sites": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "householder_support_sites": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "scope": "Endpoint bound assumes U is identity on all other sites. Cayley duration hbar/t; reflector is constructed from both endpoint sectors."
+        }
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "b6f79a72806864dbf38d24dc0615396b0fe8c05efeb87b7b3f97eb6040e0c4d9"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Проверить тождественный шаг и достижимую нижнюю границу по U(2) на концах связи, шаг Кэли на полном графе и точный перенос отражением. Сопоставить его носитель с независимой нижней границей из диагоналей проекторов.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Первое испытание при изменении одной связи t → 3t/2 на конечном графе Q05. Физический закон выбора шага в ToV открыт."
+    ],
+    "next_test": "Предъявить оператор, полученный из заданной динамики вещества и связей, с калиброванным временем действия и проверить обе сингулярные величины."
+  }
+}
