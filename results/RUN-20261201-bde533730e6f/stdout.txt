@@ -1,0 +1,466 @@
+{
+  "profile": "deep",
+  "assertions": {
+    "base_has_six_free_faces": true,
+    "closed_oriented_3_chain": true,
+    "each_face_read_twice_in_opposite_orientations": true,
+    "one_calibration": true,
+    "original_base_volumes": true,
+    "five_tips_admit_also_abstract_gluing": true,
+    "ambient_gram_changes_sign": true,
+    "radial_forecast_on_all_six_tips": true,
+    "heldout_11_after_same_calibration": true,
+    "missing_ack_blocks_shell": true,
+    "radial_enclosure": true,
+    "axial_scale_halves": true,
+    "volume_eighth": true,
+    "same_radius_different_volume": true,
+    "screen_counts": true,
+    "actual_releases_and_addresses": true,
+    "numerical_spring_agrees": true,
+    "parallel_changes_clock": true,
+    "altered_edge_rejected": true,
+    "missing_facet_rejected": true,
+    "reversed_facet_rejected": true,
+    "missing_radial_echo_rejected": true,
+    "locked_tail_shares_prefix": true
+  },
+  "unit_rod": [
+    2048,
+    2048
+  ],
+  "spring_cycle": 5.997858402700926,
+  "incidence": {
+    "OPXY": -1,
+    "APXY": 1,
+    "AOPY": 1,
+    "AOXY": -1,
+    "OPXZ": 1,
+    "APXZ": -1,
+    "AOPZ": -1,
+    "AOXZ": 1
+  },
+  "f_vector": [
+    6,
+    14,
+    16,
+    8
+  ],
+  "archived_echoes": [
+    {
+      "detent": [
+        0,
+        0
+      ],
+      "abstract_five_volumes": {
+        "OPXY": 95.53286027993333,
+        "OPXZ": 95.53286027993333,
+        "OPYZ": 143.61237641781122,
+        "OXYZ": 287.7247092676645,
+        "PXYZ": 45.650960473608144
+      },
+      "observed_pair_volume": 191.06572055986666,
+      "ambient_gram_determinant_sign": -1
+    },
+    {
+      "detent": [
+        0,
+        1
+      ],
+      "abstract_five_volumes": {
+        "OPXY": 95.53286027993333,
+        "OPXZ": 47.90189362035064,
+        "OPYZ": 91.78972793535469,
+        "OXYZ": 215.46025988784993,
+        "PXYZ": 19.665410345424842
+      },
+      "observed_pair_volume": 143.43475390028397,
+      "ambient_gram_determinant_sign": -1
+    },
+    {
+      "detent": [
+        1,
+        1
+      ],
+      "abstract_five_volumes": {
+        "OPXY": 63.78213625066153,
+        "OPXZ": 47.90189362035064,
+        "OPYZ": 49.20304346935007,
+        "OXYZ": 143.69966542722705,
+        "PXYZ": 17.21852032272736
+      },
+      "observed_pair_volume": 111.68402987101217,
+      "ambient_gram_determinant_sign": 1
+    },
+    {
+      "detent": [
+        1,
+        0
+      ],
+      "abstract_five_volumes": {
+        "OPXY": 63.78213625066153,
+        "OPXZ": 95.53286027993333,
+        "OPYZ": 71.85750754746822,
+        "OXYZ": 191.86256577890276,
+        "PXYZ": 39.226001842434975
+      },
+      "observed_pair_volume": 159.31499653059487,
+      "ambient_gram_determinant_sign": -1
+    }
+  ],
+  "geometries": [
+    {
+      "detent": [
+        0,
+        0
+      ],
+      "volume": 1424.6355949722256,
+      "two_base_cells": 192.0,
+      "radius": 13.19140625
+    },
+    {
+      "detent": [
+        0,
+        1
+      ],
+      "volume": 1169.9669779165451,
+      "two_base_cells": 144.0,
+      "radius": 13.19140625
+    },
+    {
+      "detent": [
+        1,
+        1
+      ],
+      "volume": 919.6394090197666,
+      "two_base_cells": 112.0,
+      "radius": 10.392578125
+    },
+    {
+      "detent": [
+        1,
+        0
+      ],
+      "volume": 1174.308026075447,
+      "two_base_cells": 160.0,
+      "radius": 13.19140625
+    }
+  ],
+  "levels": [
+    {
+      "level": 0,
+      "cells": {
+        "OPXY": 96.0,
+        "APXY": 153.10127367203708,
+        "AOPY": 174.21825392306053,
+        "AOXY": 288.9982698910151,
+        "OPXZ": 96.0,
+        "APXZ": 153.10127367203708,
+        "AOPZ": 174.21825392306053,
+        "AOXZ": 288.9982698910151
+      },
+      "matched_faces": 16,
+      "volume": 1424.6355949722256,
+      "radial_echoes": {
+        "O": 15050,
+        "X": 20684,
+        "P": 15598,
+        "Y": 27016,
+        "Z": 27016,
+        "A": 12288
+      },
+      "outer_radius": 13.19140625,
+      "axial_half_height": 6.0,
+      "a2_trailing_zeros": 0,
+      "reunions": 0,
+      "releases": 0,
+      "spring_tick": 0,
+      "parallel_reunions": 0,
+      "parallel_spring_tick": 0,
+      "heldout_11_volume": 919.6394090197666,
+      "heldout_11_outer_radius": 10.392578125,
+      "served_patches": 1,
+      "patch_digest": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "level": 1,
+      "cells": {
+        "OPXY": 12.0,
+        "APXY": 19.137659209004635,
+        "AOPY": 21.777281740382566,
+        "AOXY": 36.12478373637689,
+        "OPXZ": 12.0,
+        "APXZ": 19.137659209004635,
+        "AOPZ": 21.777281740382566,
+        "AOXZ": 36.12478373637689
+      },
+      "matched_faces": 16,
+      "volume": 178.0794493715282,
+      "radial_echoes": {
+        "O": 7526,
+        "X": 10342,
+        "P": 7800,
+        "Y": 13508,
+        "Z": 13508,
+        "A": 6144
+      },
+      "outer_radius": 6.595703125,
+      "axial_half_height": 3.0,
+      "a2_trailing_zeros": 1,
+      "reunions": 1,
+      "releases": 2,
+      "spring_tick": 196537,
+      "parallel_reunions": 1,
+      "parallel_spring_tick": 196537,
+      "heldout_11_volume": 114.95492612747083,
+      "heldout_11_outer_radius": 5.1962890625,
+      "served_patches": 4,
+      "patch_digest": "e169bdf59fac30d230f7d21be511d04dc8cc61e5edb1d8255758bc220ba3d4c7"
+    },
+    {
+      "level": 2,
+      "cells": {
+        "OPXY": 1.5,
+        "APXY": 2.3922074011255794,
+        "AOPY": 2.722160217547821,
+        "AOXY": 4.515597967047111,
+        "OPXZ": 1.5,
+        "APXZ": 2.3922074011255794,
+        "AOPZ": 2.722160217547821,
+        "AOXZ": 4.515597967047111
+      },
+      "matched_faces": 16,
+      "volume": 22.259931171441025,
+      "radial_echoes": {
+        "O": 3764,
+        "X": 5172,
+        "P": 3900,
+        "Y": 6754,
+        "Z": 6754,
+        "A": 3072
+      },
+      "outer_radius": 3.2978515625,
+      "axial_half_height": 1.5,
+      "a2_trailing_zeros": 5,
+      "reunions": 5,
+      "releases": 10,
+      "spring_tick": 982689,
+      "parallel_reunions": 2,
+      "parallel_spring_tick": 393075,
+      "heldout_11_volume": 14.369365765933853,
+      "heldout_11_outer_radius": 2.5986328125,
+      "served_patches": 16,
+      "patch_digest": "dfc38e30ee2ed02cda946952e497018d499e34aea811d74899113645f1a0c6ed"
+    },
+    {
+      "level": 3,
+      "cells": {
+        "OPXY": 0.1875,
+        "APXY": 0.2990259251406974,
+        "AOPY": 0.3402700271934776,
+        "AOXY": 0.5644497458808889,
+        "OPXZ": 0.1875,
+        "APXZ": 0.2990259251406974,
+        "AOPZ": 0.3402700271934776,
+        "AOXZ": 0.5644497458808889
+      },
+      "matched_faces": 16,
+      "volume": 2.782491396430128,
+      "radial_echoes": {
+        "O": 1882,
+        "X": 2586,
+        "P": 1950,
+        "Y": 3378,
+        "Z": 3378,
+        "A": 1536
+      },
+      "outer_radius": 1.6494140625,
+      "axial_half_height": 0.75,
+      "a2_trailing_zeros": 21,
+      "reunions": 21,
+      "releases": 42,
+      "spring_tick": 4127294,
+      "parallel_reunions": 3,
+      "parallel_spring_tick": 589613,
+      "heldout_11_volume": 1.7961707207417317,
+      "heldout_11_outer_radius": 1.2998046875,
+      "served_patches": 64,
+      "patch_digest": "72a5377657439dfc4ed2ab33507433f7c7578cf3b582ab13353f17f3e928a687"
+    },
+    {
+      "level": 4,
+      "cells": {
+        "OPXY": 0.0234375,
+        "APXY": 0.03737824064258718,
+        "AOPY": 0.0425337533991847,
+        "AOXY": 0.07055621823511112,
+        "OPXZ": 0.0234375,
+        "APXZ": 0.03737824064258718,
+        "AOPZ": 0.0425337533991847,
+        "AOXZ": 0.07055621823511112
+      },
+      "matched_faces": 16,
+      "volume": 0.347811424553766,
+      "radial_echoes": {
+        "O": 942,
+        "X": 1294,
+        "P": 976,
+        "Y": 1690,
+        "Z": 1690,
+        "A": 768
+      },
+      "outer_radius": 0.8251953125,
+      "axial_half_height": 0.375,
+      "a2_trailing_zeros": 85,
+      "reunions": 85,
+      "releases": 170,
+      "spring_tick": 16705714,
+      "parallel_reunions": 4,
+      "parallel_spring_tick": 786151,
+      "heldout_11_volume": 0.22452134009271646,
+      "heldout_11_outer_radius": 0.650390625,
+      "served_patches": 256,
+      "patch_digest": "6ce266c04268d3a8d0e4de9d3f3315baa4d5b147e32cb078d6f847829c7d34ac"
+    },
+    {
+      "level": 5,
+      "cells": {
+        "OPXY": 0.0029296875,
+        "APXY": 0.004672280080323397,
+        "AOPY": 0.0053167191748980875,
+        "AOXY": 0.00881952727938889,
+        "OPXZ": 0.0029296875,
+        "APXZ": 0.004672280080323397,
+        "AOPZ": 0.0053167191748980875,
+        "AOXZ": 0.00881952727938889
+      },
+      "matched_faces": 16,
+      "volume": 0.04347642806922075,
+      "radial_echoes": {
+        "O": 472,
+        "X": 648,
+        "P": 488,
+        "Y": 846,
+        "Z": 846,
+        "A": 384
+      },
+      "outer_radius": 0.4130859375,
+      "axial_half_height": 0.1875,
+      "a2_trailing_zeros": 341,
+      "reunions": 341,
+      "releases": 682,
+      "spring_tick": 67019397,
+      "parallel_reunions": 5,
+      "parallel_spring_tick": 982689,
+      "heldout_11_volume": 0.028065167511589557,
+      "heldout_11_outer_radius": 0.3251953125,
+      "served_patches": 1024,
+      "patch_digest": "9cf00e6b64d3db70dac3db97ea98c59c7d15637557df3a4664fbfcc283e78ae9"
+    },
+    {
+      "level": 6,
+      "cells": {
+        "OPXY": 0.0003662109375,
+        "APXY": 0.0005840350100404247,
+        "AOPY": 0.0006645898968622609,
+        "AOXY": 0.0011024409099236112,
+        "OPXZ": 0.0003662109375,
+        "APXZ": 0.0005840350100404247,
+        "AOPZ": 0.0006645898968622609,
+        "AOXZ": 0.0011024409099236112
+      },
+      "matched_faces": 16,
+      "volume": 0.005434553508652594,
+      "radial_echoes": {
+        "O": 236,
+        "X": 324,
+        "P": 244,
+        "Y": 424,
+        "Z": 424,
+        "A": 192
+      },
+      "outer_radius": 0.20703125,
+      "axial_half_height": 0.09375,
+      "a2_trailing_zeros": 1365,
+      "reunions": 1365,
+      "releases": 2730,
+      "spring_tick": 268274129,
+      "parallel_reunions": 6,
+      "parallel_spring_tick": 1179226,
+      "heldout_11_volume": 0.0035081459389486947,
+      "heldout_11_outer_radius": 0.1630859375,
+      "served_patches": 4096,
+      "patch_digest": "c2f5856aa2fc360eeaaf9d592d65abbed01c04cee35d7d911e896dbbc65d3ad3"
+    },
+    {
+      "level": 7,
+      "cells": {
+        "OPXY": 4.57763671875e-05,
+        "APXY": 7.300437625505308e-05,
+        "AOPY": 8.307373710778262e-05,
+        "AOXY": 0.0001378051137404514,
+        "OPXZ": 4.57763671875e-05,
+        "APXZ": 7.300437625505308e-05,
+        "AOPZ": 8.307373710778262e-05,
+        "AOXZ": 0.0001378051137404514
+      },
+      "matched_faces": 16,
+      "volume": 0.0006793191885815742,
+      "radial_echoes": {
+        "O": 118,
+        "X": 162,
+        "P": 122,
+        "Y": 212,
+        "Z": 212,
+        "A": 96
+      },
+      "outer_radius": 0.103515625,
+      "axial_half_height": 0.046875,
+      "a2_trailing_zeros": 5461,
+      "reunions": 5461,
+      "releases": 10922,
+      "spring_tick": 1073293054,
+      "parallel_reunions": 7,
+      "parallel_spring_tick": 1375764,
+      "heldout_11_volume": 0.00043851824236858683,
+      "heldout_11_outer_radius": 0.08203125
+    }
+  ],
+  "locked_actuator": [
+    {
+      "radius": 13.19140625,
+      "volume": 1424.6355949722256
+    },
+    {
+      "radius": 6.595703125,
+      "volume": 178.0794493715282
+    },
+    {
+      "radius": 3.2978515625,
+      "volume": 22.259931171441025
+    },
+    {
+      "radius": 3.2978515625,
+      "volume": 22.259931171441025
+    },
+    {
+      "radius": 3.2978515625,
+      "volume": 22.259931171441025
+    },
+    {
+      "radius": 3.2978515625,
+      "volume": 22.259931171441025
+    },
+    {
+      "radius": 3.2978515625,
+      "volume": 22.259931171441025
+    },
+    {
+      "radius": 3.2978515625,
+      "volume": 22.259931171441025
+    }
+  ],
+  "native_shell_radius": null,
+  "native_shell_volume": null,
+  "native_BH1_proper_time": null
+}

@@ -1,0 +1,41 @@
+{
+  "id": "EXP-q04-closed-shell",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-ADD-HX",
+    "SRC-CONE-CLOCK"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "requirements-ci.txt",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-q04-tidal-clock/geometry.py",
+    "experiments/EXP-q04-tidal-clock/receiver.py",
+    "experiments/EXP-q04-closed-shell/screen.py",
+    "experiments/EXP-q04-closed-shell/shell_geometry.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q04-echo-face/fast-echo.json",
+    "experiments/EXP-q04-echo-face/deep-echo.json"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Объём восьми ячеек по направленным отсчётам проекций и максимальное из шести отдельных радиальных эхо. Счёт встреч и выпусков пружины на адресах a₂.",
+  "criterion": "16 общих граней согласованы. Для обоих приготовлений объём убывает в восемь раз и радиальная дальность совместима с делением пополам с точностью одного деления. Каждый обработанный треугольник получает реальную встречу R130, по четыре дочерних участка на следующий проход.",
+  "argument": "Граница объединения двух 4-симплексов, гомотетия около внутренней станции и индукция по подразделению одной общей грани. Сравнение последовательного и параллельного обслуживания.",
+  "limit": "Плоские ячейки во внешней четырёхмерной сборке, центральная станция, привод половинного хода и правило обслуживания добавлены. Часы пружины из #101. Нативная оболочка, её площадной радиус BH1 и собственное время частицы открыты.",
+  "next_test": "Получить из перехода материального носителя имена смежных ячеек, независимого центра и четырёх отдельных откликов общей грани, которые один порт обязан обслужить до перемещения."
+}
