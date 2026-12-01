@@ -1,0 +1,82 @@
+{
+  "id": "named_cut_tail",
+  "producer": "Q-04",
+  "consumer": "Q10",
+  "experiment": "EXP-q04-named-cut-tail",
+  "proof": "experiments/EXP-q04-named-cut-tail/PROOF.md",
+  "runs": [
+    "RUN-20261201-820037ddaa5d",
+    "RUN-20261201-f9b940eca701"
+  ],
+  "base_PR": 100,
+  "source_commit": "14749c2e3ba5604e11d9ac5229c033568cdd8445",
+  "held_99_anchor_tick": {
+    "A": 218366,
+    "B": 179910
+  },
+  "native": {
+    "rule": "R130 F=QI, chirality (+1,-1), seed (1,2,12)",
+    "mark": "occupied a2 after I, relative to initial 12 atom",
+    "right_prefix": "1 followed by j zeros",
+    "left_prefix": "0 followed by j ones",
+    "reunion_count_after_N": "N",
+    "verified_reunions": 64,
+    "verified_distinct_cuts": 65,
+    "ordinal_sum_diverges": true
+  },
+  "timed_extension": {
+    "trigger": "reset #99 spring at each actual half-step, zero triggers next I or Q",
+    "period": 5.997858402700926,
+    "half_wait_bounds": [
+      1.059030667482885,
+      4.15593644103304
+    ],
+    "unit": "bare spring inverse angular frequency",
+    "mean_seconds_per_unit": null,
+    "sum_diverges": true,
+    "adjacent_ratio": 1
+  },
+  "bh1": {
+    "source": "closure/inputs/bh1_two_energy_clock.json",
+    "clock": "B=1+0.01*K",
+    "adjacent_ratio_limit": 4,
+    "proper_time_to_zero": "infinite",
+    "capped_countermodel": "common C2 saturation of K beyond all measured surfaces",
+    "capped_matched_stamps_per_profile": 33,
+    "capped_adjacent_ratio_limit": 0.25,
+    "capped_proper_time_to_zero": "finite",
+    "sampled_tails": [
+      {
+        "branch": "large",
+        "outer": 7.62939453125e-06,
+        "power": {
+          "first": 30923764537.70746,
+          "second": 123695058150.206,
+          "D": 3.9999999999798264
+        },
+        "capped": {
+          "first": 144476.78380604854,
+          "second": 36119.19595126576,
+          "D": 0.24999999999829473
+        }
+      },
+      {
+        "branch": "small",
+        "outer": 7.62939453125e-06,
+        "power": {
+          "first": 12223691221.181297,
+          "second": 48894764883.14699,
+          "D": 3.99999999987089
+        },
+        "capped": {
+          "first": 365500.5646922259,
+          "second": 91375.14116906743,
+          "D": 0.2499999999890861
+        }
+      }
+    ]
+  },
+  "independent_native_three_volume": null,
+  "native_to_BH1_clock_map": null,
+  "necessary_count_if_same_bounded_clock": "order 4^j releases per radius halving, if their waits account for the whole proper interval"
+}
