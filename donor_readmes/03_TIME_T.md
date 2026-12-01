@@ -3936,3 +3936,202 @@ Paths:
 
 E002d v003: RESULT.md, metrics.json, checks.json, schema.json; one compressed NPZ per case.
 
+
+
+---
+
+# T09 recursive README capture — batch 6/8
+
+
+
+## Blob 77fcad254ceb09deabb437a8ce622dfdd417db2e
+
+Paths:
+- `results/E002d_CAL_v003_r002/files/README.md`
+- `results/E002d_PROD_v003_r001/files/README.md`
+
+### Verbatim content
+
+E002d v003: RESULT.md, metrics.json, checks.json, schema.json; cases/*.npz.xz: XZ-decompress before np.load. Manifest verifies compressed and uncompressed bytes.
+
+
+
+## Blob e0c1051d3c1af44f4be9d83e5c89d94cfd1589df
+
+Paths:
+- `results/E002e_BASELINE_v001_r001/files/README.md`
+
+### Verbatim content
+
+Время: прогноз 383 с; факт внутреннего участка 374.855 с; отклонение -8.14456 с; статус PASS. Полное время процесса проверяется по run.json.
+
+# E002e: baseline
+
+Режим: production. Источник: 464e7d2ec560426ae106c6d607f47a7a6b667cc9.
+Объём план/факт: {"small_NESS": 0, "full_NESS": 24, "static_responses": 30, "frequency_responses": 20, "correlation_inputs": 18, "refinement_NESS": 24, "refinement_static_responses": 30, "refinement_frequency_responses": 20} / {"small_NESS": 0, "full_NESS": 24, "static_responses": 30, "frequency_responses": 20, "correlation_inputs": 18, "refinement_NESS": 24, "refinement_static_responses": 30, "refinement_frequency_responses": 20}.
+Полная физика: 3 двухуровневых узла и 3 трёхуровневых ребра; 216 состояний, q=0: 14580 координат. J=1, источник/сток=0,5, шум узлов=0,05; точные параметры каждого случая сохранены.
+
+## Состояние проверки
+
+Ошибка: не зарегистрирована.
+Малые невязки не являются гарантией ошибки наблюдаемых. Оценки условных величин без независимого уточнения помечены ERROR_UNRESOLVED. Автоматического вывода о Фано нет.
+
+|Случай|Модель/геометрия|ε|F|j6 или F/p_e|NESS|
+|---|---|---:|---:|---:|---|
+|full_f9b055f16d41|QS|0|0.10984009|0.38359889|True|
+|full_69151f2f50a7|QS|-0.125|0.11084776|0.36277824|True|
+|full_7c1820e764ee|QS|0|0.11092655|0.36191496|True|
+|full_728cfb28dbcd|QS|0.125|0.11084776|0.36277824|True|
+|full_b48f717c5018|RR_QS|0|0.085033683|0.27522439|True|
+|full_19742cc2d08b|RR_QS|-0.125|0.085212239|0.27490698|True|
+|full_5222212ebc04|RR_QS|0|0.085234331|0.27473332|True|
+|full_8818d1cd657d|RR_QS|0.125|0.085212239|0.27490698|True|
+|full_52be73f1ff34|IC1_QS|0|0.093283014|0.33593032|True|
+|full_99351db449f5|IC1_QS|-0.125|0.093424731|0.33596146|True|
+|full_a2a1b36cf33b|IC1_QS|0|0.093463128|0.33558991|True|
+|full_94c7f9229b8c|IC1_QS|0.125|0.093424731|0.33596146|True|
+|full_34c4cd5bc192|QS|-0.5|0.10995625|0.37352449|True|
+|full_057526d606cd|QS|-0.25|0.1106335|0.36520496|True|
+|full_95d08f2169fd|QS|-0.0625|0.11090644|0.36213381|True|
+|full_1d4b718da5ca|QS|0.0625|0.11090644|0.36213381|True|
+|full_ea882974d544|QS|0.25|0.1106335|0.36520496|True|
+|full_693acb27b8a7|QS|0.5|0.10995625|0.37352449|True|
+|full_2a3758352f7d|RR_QS|-0.5|0.084897007|0.2773393|True|
+|full_fceffb0cef2f|RR_QS|-0.25|0.085146891|0.27541792|True|
+|full_ed21b52775d9|RR_QS|-0.0625|0.085228792|0.27477691|True|
+|full_e58a80c2f67d|RR_QS|0.0625|0.085228792|0.27477691|True|
+|full_c2de31619cb2|RR_QS|0.25|0.085146891|0.27541792|True|
+|full_3bafcf8e2513|RR_QS|0.5|0.084897007|0.2773393|True|
+
+Показатели таблицы округлены до 8 значащих цифр; JSON/NPZ сохраняют исходные числа.
+Контрасты всех доступных троек: contrasts.json. Корреляции: все временные отсчёты в *_qrt.npz; экстремумы по ним в *_qrt.json. Неразрешённый хвост помечен TAIL_UNRESOLVED.
+Отклики с нулевым следом не проверяются на положительность состояния. Новые фон/резонансные разложения требуют физического обоснования и отложенных предсказаний.
+Паспорта среды до/после, фактические счётчики и фазовые времена: metrics.json; контрольные суммы: manifest.json.
+Полные состояния и финальные QRT-векторы остаются в full/. Проверка времени предшествует научной приёмке.
+
+
+
+## Blob 90159f5665b7367cd95f394f5167b6e4ba736c2e
+
+Paths:
+- `results/E002e_CORR_CAL_v001_r001/files/README.md`
+
+### Verbatim content
+
+Время: NOT_EVALUABLE; аварийное завершение.
+
+dict() got multiple values for keyword argument 'calibrated'
+Частичные данные не приняты.
+
+
+
+## Blob 31ff1b1c74767c6d1c27309c423057a4d76331f1
+
+Paths:
+- `results/E002e_CORR_CAL_v001_r002/files/README.md`
+
+### Verbatim content
+
+Время: прогноз 13.48 с; внутренний факт 9.81759 с; статус NOT_EVALUABLE.
+Полное время процесса, включая окончательную запись/повторную проверку, проверяется по run.json.
+
+# E002e CORR v001
+
+Режим: calibration. Никакой автоматической научной приёмки.
+Источник: da5496388a2a809e504182995ebcb7b4637e2e8f.
+План/факт: {"NESS": 3, "refinement_NESS": 3, "propagations": 9, "block_steps": 3000, "checkpoint_writes": 27, "block_rhs_calls": 12000, "scalar_rhs_equivalents": 24000} / {"NESS": 3, "refinement_NESS": 3, "propagations": 9, "block_steps": 3000, "checkpoint_writes": 27, "block_rhs_calls": 12000, "scalar_rhs_equivalents": 24000}.
+
+| Модель | Среднее абсолютное относительное отклонение потока | Вердикт |
+|---|---:|---|
+|IC1_QS|—|CALIBRATION_SHAM_ONLY|
+|QS|—|CALIBRATION_SHAM_ONLY|
+|RR_QS|—|CALIBRATION_SHAM_ONLY|
+
+Primary интегрирует модуль: затухающий осцилляторный транзиент тоже считается эффектом.
+Signed area и условные токи — диагностические показатели, не самостоятельные критерии механизма.
+NOT_REJECTED означает отсутствие превышения порога в данном окне/разрешении, не доказательство общей достаточности.
+Ненулевой эффект относится ко всем межподсистемным корреляциям, включая классические.
+Локальные состояния сохранены только в начальный момент. Энергия взаимодействия может изменяться.
+Сравнения между моделями вторичные: исходные возмущения и генераторы различаются.
+Хвост за H не оценён. Время восстановления, Фано и автопоэзис не назначаются.
+Численные интервалы инженерные, не строгие границы и не статистические сигмы.
+На ВМ сохранены начальные состояния и последний checkpoint каждого прогона; resume не реализован.
+Корневой manifest.json закрепляется внешним манифестом службы публикации и Git commit.
+
+
+
+## Blob f9368dcdc779ebdd85cccab42b2300a324feaa7a
+
+Paths:
+- `results/E002e_CORR_ENV_v001_r001/files/README.md`
+- `results/E002e_COVERAGE_CAL_v001_r001/files/README.md`
+- `results/E002e_ENV_v002_r001/files/README.md`
+- `results/E002e_FINAL_CAL_v001_r001/files/README.md`
+- `results/E002e_FINAL_CAL_v001_r002/files/README.md`
+- `results/E002e_QRT_CAL_v001_r001/files/README.md`
+- `results/E002e_SOLVER_CAL_v001_r001/files/README.md`
+- `results/E002e_SOLVER_CAL_v001_r002/files/README.md`
+
+### Verbatim content
+
+E002e bounded target VM calibration. No production or F2. Exact data: metrics.json.
+
+
+
+## Blob 48ec60cbf4dc9a9f351b3f5916b024d7fc238584
+
+Paths:
+- `results/E002e_CORR_EXPORT_v001_r001/files/README.md`
+
+### Verbatim content
+
+Время: прогноз 0.4 с; внутренний факт 0.039184655994176865 с. Полное время см. run.json.
+
+Транспорт опубликованных GitHub-данных без изменения байтов. Никаких новых решений или доступа к неопубликованному архиву. Исходный отчёт 5654dff87b3b7ca9b32ec2ce2a51454316c7ac78.
+
+
+
+## Blob d64986ce3ccb82dd270d03292cb50202d2d6e7aa
+
+Paths:
+- `results/E002e_CORR_v001_r001/files/README.md`
+
+### Verbatim content
+
+Время: прогноз 75.8449 с; внутренний факт 63.8372 с; статус PASS.
+Полное время процесса, включая окончательную запись/повторную проверку, проверяется по run.json.
+
+# E002e CORR v001
+
+Режим: production. Никакой автоматической научной приёмки.
+Источник: 426b83c7b5544cb953ca0d60b3abf01d1eb4b76e.
+План/факт: {"NESS": 3, "refinement_NESS": 3, "propagations": 9, "block_steps": 30000, "checkpoint_writes": 189, "block_rhs_calls": 120000, "scalar_rhs_equivalents": 240000} / {"NESS": 3, "refinement_NESS": 3, "propagations": 9, "block_steps": 30000, "checkpoint_writes": 189, "block_rhs_calls": 120000, "scalar_rhs_equivalents": 240000}.
+
+| Модель | Среднее абсолютное относительное отклонение потока | Вердикт |
+|---|---:|---|
+|IC1_QS|0.02938673341851527|MARGINAL_SUFFICIENCY_REJECTED_AT_DECLARED_RESOLUTION|
+|QS|0.023264350540408183|MARGINAL_SUFFICIENCY_REJECTED_AT_DECLARED_RESOLUTION|
+|RR_QS|0.04035351507510917|MARGINAL_SUFFICIENCY_REJECTED_AT_DECLARED_RESOLUTION|
+
+Primary интегрирует модуль: затухающий осцилляторный транзиент тоже считается эффектом.
+Signed area и условные токи — диагностические показатели, не самостоятельные критерии механизма.
+NOT_REJECTED означает отсутствие превышения порога в данном окне/разрешении, не доказательство общей достаточности.
+Ненулевой эффект относится ко всем межподсистемным корреляциям, включая классические.
+Локальные состояния сохранены только в начальный момент. Энергия взаимодействия может изменяться.
+Сравнения между моделями вторичные: исходные возмущения и генераторы различаются.
+Хвост за H не оценён. Время восстановления, Фано и автопоэзис не назначаются.
+Численные интервалы инженерные, не строгие границы и не статистические сигмы.
+На ВМ сохранены начальные состояния и последний checkpoint каждого прогона; resume не реализован.
+Корневой manifest.json закрепляется внешним манифестом службы публикации и Git commit.
+
+
+
+## Blob 6da734ef1495cd58a0a6b9a7f46fbcbe8f41c48b
+
+Paths:
+- `results/E002e_ENV_v001_r001/files/README.md`
+
+### Verbatim content
+
+E002e target VM environment probe. No production or F2. Exact data: metrics.json.
+
