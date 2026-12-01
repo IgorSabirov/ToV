@@ -1,6 +1,7 @@
 """Supervise the frozen primary driver. No modifications to the registered kernel or runner."""
 from datetime import datetime, timezone
 from pathlib import Path
+import argparse
 import fcntl
 import hashlib
 import json
@@ -8,6 +9,7 @@ import os
 import subprocess
 import sys
 import time
+from uuid import UUID
 
 import numpy as np
 
@@ -17,6 +19,27 @@ PILOT = BASE / 'pilot164'
 RUN = PILOT / 'primary_run'
 SEEDS = range(13501, 13505)
 TARGET = 2048
+
+
+def use_store(mount, identifier):
+    """Select an existing job on a separately mounted filesystem, never create a job."""
+    global HERE, BASE, PILOT, RUN
+    mount = mount.resolve(strict=True)
+    key = str(UUID(identifier))
+    if not mount.is_mount() or mount == Path('/') or os.stat(mount).st_dev == os.stat(BASE).st_dev:
+        raise ValueError("Recovery requires a separate mounted volume")
+    root = mount / key
+    if root.resolve(strict=True) != root:
+        raise ValueError("Job directory must reside on the requested volume")
+    marker = root / 'store-id'
+    run = root / 'pilot164' / 'primary_run'
+    log = root / 'run164_now'
+    for path in (marker, run, run / 'active.lock', log, root / 'pilot164' / 'primary.py'):
+        if path.resolve(strict=True) != path or path.stat().st_dev != mount.stat().st_dev:
+            raise ValueError(f"Unexpected store path: {path}")
+    if marker.read_text().strip() != key:
+        raise ValueError("Store identity mismatch")
+    HERE, BASE, PILOT, RUN = log, root, root / 'pilot164', run
 
 
 def record(event, **details):
@@ -97,8 +120,22 @@ def main():
 
 
 if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--mount', type=Path)
+    parser.add_argument('--store-id')
+    parser.add_argument('--check', action='store_true', help='verify checkpoint files without starting the driver')
+    args = parser.parse_args()
+    if args.mount is None or args.store_id is None:
+        parser.error("Supply the existing shared --mount and --store-id; the local workspace is not a recovery store")
+    use_store(args.mount, args.store_id)
+    if args.check:
+        with (RUN / 'active.lock').open('r') as lock:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            print(json.dumps(dict(zip(SEEDS, verify()))))
+        sys.exit(0)
     try:
         main()
     except Exception as error:
         record('supervisor_error', detail=repr(error))
         raise
+
