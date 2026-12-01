@@ -1,0 +1,24 @@
+{
+  "d": 3,
+  "reader": "a1(4)",
+  "target": "b1(2)",
+  "table": "A",
+  "directed_preparations": 378,
+  "words": 126,
+  "half_steps": [
+    0,
+    383
+  ],
+  "eligible_samples": 19274,
+  "classes": {
+    "window": {
+      "keys": 596,
+      "mixed": 0
+    },
+    "full_names_phase_two_cells": {
+      "keys": 933,
+      "mixed": 0
+    }
+  },
+  "pairs": {}
+}
