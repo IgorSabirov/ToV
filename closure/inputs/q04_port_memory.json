@@ -76,7 +76,7 @@
     "generated_journal": "six-cell/split_cuts.json"
   },
   "unresolved": [
-    "native six-place construction and one original packet for each distinct face",
+    "formation of inputs from six distinct faces and autonomous release by the sixth response; prepared six-place QD storage is verified in the continuation",
     "actuator to independently measured areal radius",
     "same proper clock on both BH1 mass branches"
   ],
@@ -84,5 +84,6 @@
   "runs": {
     "deep": "RUN-20261201-752f79282d67",
     "fast": "RUN-20261201-ce993c443b2a"
-  }
+  },
+  "continuation": "closure/inputs/q04_six_port_readout.json"
 }

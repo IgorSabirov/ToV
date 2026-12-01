@@ -1,0 +1,2 @@
+PASS 4096 local triples, 8 open cases, 8 ring cases, 512 spacing controls, 126 size/mask cases
+PASS: 64 protected reads, 8 interventions, 128 delayed reads, fixed receiver and boundary controls.

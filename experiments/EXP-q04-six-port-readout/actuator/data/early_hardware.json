@@ -1,0 +1,386 @@
+{
+  "000000": {
+    "cargo_first_off": null,
+    "final": 8,
+    "first": null,
+    "frozen": 0
+  },
+  "000001": {
+    "cargo_first_off": null,
+    "final": 8,
+    "first": null,
+    "frozen": 49
+  },
+  "000010": {
+    "cargo_first_off": null,
+    "final": 8,
+    "first": null,
+    "frozen": 45
+  },
+  "000011": {
+    "cargo_first_off": 43,
+    "final": 2,
+    "first": 45,
+    "frozen": 48
+  },
+  "000100": {
+    "cargo_first_off": null,
+    "final": 8,
+    "first": null,
+    "frozen": 41
+  },
+  "000101": {
+    "cargo_first_off": 43,
+    "final": 2,
+    "first": 45,
+    "frozen": 48
+  },
+  "000110": {
+    "cargo_first_off": 39,
+    "final": 2,
+    "first": 41,
+    "frozen": 44
+  },
+  "000111": {
+    "cargo_first_off": 39,
+    "final": 2,
+    "first": 41,
+    "frozen": 48
+  },
+  "001000": {
+    "cargo_first_off": null,
+    "final": 8,
+    "first": null,
+    "frozen": 37
+  },
+  "001001": {
+    "cargo_first_off": 43,
+    "final": 2,
+    "first": 45,
+    "frozen": 48
+  },
+  "001010": {
+    "cargo_first_off": 39,
+    "final": 2,
+    "first": 41,
+    "frozen": 44
+  },
+  "001011": {
+    "cargo_first_off": 39,
+    "final": 2,
+    "first": 41,
+    "frozen": 48
+  },
+  "001100": {
+    "cargo_first_off": 35,
+    "final": 2,
+    "first": 37,
+    "frozen": 40
+  },
+  "001101": {
+    "cargo_first_off": 35,
+    "final": 2,
+    "first": 37,
+    "frozen": 48
+  },
+  "001110": {
+    "cargo_first_off": 35,
+    "final": 2,
+    "first": 37,
+    "frozen": 44
+  },
+  "001111": {
+    "cargo_first_off": 35,
+    "final": 2,
+    "first": 37,
+    "frozen": 48
+  },
+  "010000": {
+    "cargo_first_off": null,
+    "final": 8,
+    "first": null,
+    "frozen": 33
+  },
+  "010001": {
+    "cargo_first_off": 43,
+    "final": 2,
+    "first": 45,
+    "frozen": 48
+  },
+  "010010": {
+    "cargo_first_off": 39,
+    "final": 2,
+    "first": 41,
+    "frozen": 44
+  },
+  "010011": {
+    "cargo_first_off": 39,
+    "final": 2,
+    "first": 41,
+    "frozen": 48
+  },
+  "010100": {
+    "cargo_first_off": 35,
+    "final": 2,
+    "first": 37,
+    "frozen": 40
+  },
+  "010101": {
+    "cargo_first_off": 35,
+    "final": 2,
+    "first": 37,
+    "frozen": 48
+  },
+  "010110": {
+    "cargo_first_off": 35,
+    "final": 2,
+    "first": 37,
+    "frozen": 44
+  },
+  "010111": {
+    "cargo_first_off": 35,
+    "final": 2,
+    "first": 37,
+    "frozen": 48
+  },
+  "011000": {
+    "cargo_first_off": 31,
+    "final": 2,
+    "first": 33,
+    "frozen": 36
+  },
+  "011001": {
+    "cargo_first_off": 31,
+    "final": 2,
+    "first": 33,
+    "frozen": 48
+  },
+  "011010": {
+    "cargo_first_off": 31,
+    "final": 2,
+    "first": 33,
+    "frozen": 44
+  },
+  "011011": {
+    "cargo_first_off": 31,
+    "final": 2,
+    "first": 33,
+    "frozen": 48
+  },
+  "011100": {
+    "cargo_first_off": 31,
+    "final": 2,
+    "first": 33,
+    "frozen": 40
+  },
+  "011101": {
+    "cargo_first_off": 31,
+    "final": 2,
+    "first": 33,
+    "frozen": 48
+  },
+  "011110": {
+    "cargo_first_off": 31,
+    "final": 2,
+    "first": 33,
+    "frozen": 44
+  },
+  "011111": {
+    "cargo_first_off": 31,
+    "final": 2,
+    "first": 33,
+    "frozen": 48
+  },
+  "100000": {
+    "cargo_first_off": null,
+    "final": 8,
+    "first": null,
+    "frozen": 29
+  },
+  "100001": {
+    "cargo_first_off": 43,
+    "final": 2,
+    "first": 45,
+    "frozen": 48
+  },
+  "100010": {
+    "cargo_first_off": 39,
+    "final": 2,
+    "first": 41,
+    "frozen": 44
+  },
+  "100011": {
+    "cargo_first_off": 39,
+    "final": 2,
+    "first": 41,
+    "frozen": 48
+  },
+  "100100": {
+    "cargo_first_off": 35,
+    "final": 2,
+    "first": 37,
+    "frozen": 40
+  },
+  "100101": {
+    "cargo_first_off": 35,
+    "final": 2,
+    "first": 37,
+    "frozen": 48
+  },
+  "100110": {
+    "cargo_first_off": 35,
+    "final": 2,
+    "first": 37,
+    "frozen": 44
+  },
+  "100111": {
+    "cargo_first_off": 35,
+    "final": 2,
+    "first": 37,
+    "frozen": 48
+  },
+  "101000": {
+    "cargo_first_off": 31,
+    "final": 2,
+    "first": 33,
+    "frozen": 36
+  },
+  "101001": {
+    "cargo_first_off": 31,
+    "final": 2,
+    "first": 33,
+    "frozen": 48
+  },
+  "101010": {
+    "cargo_first_off": 31,
+    "final": 2,
+    "first": 33,
+    "frozen": 44
+  },
+  "101011": {
+    "cargo_first_off": 31,
+    "final": 2,
+    "first": 33,
+    "frozen": 48
+  },
+  "101100": {
+    "cargo_first_off": 31,
+    "final": 2,
+    "first": 33,
+    "frozen": 40
+  },
+  "101101": {
+    "cargo_first_off": 31,
+    "final": 2,
+    "first": 33,
+    "frozen": 48
+  },
+  "101110": {
+    "cargo_first_off": 31,
+    "final": 2,
+    "first": 33,
+    "frozen": 44
+  },
+  "101111": {
+    "cargo_first_off": 31,
+    "final": 2,
+    "first": 33,
+    "frozen": 48
+  },
+  "110000": {
+    "cargo_first_off": 27,
+    "final": 2,
+    "first": 29,
+    "frozen": 32
+  },
+  "110001": {
+    "cargo_first_off": 27,
+    "final": 2,
+    "first": 29,
+    "frozen": 48
+  },
+  "110010": {
+    "cargo_first_off": 27,
+    "final": 2,
+    "first": 29,
+    "frozen": 44
+  },
+  "110011": {
+    "cargo_first_off": 27,
+    "final": 2,
+    "first": 29,
+    "frozen": 48
+  },
+  "110100": {
+    "cargo_first_off": 27,
+    "final": 2,
+    "first": 29,
+    "frozen": 40
+  },
+  "110101": {
+    "cargo_first_off": 27,
+    "final": 2,
+    "first": 29,
+    "frozen": 48
+  },
+  "110110": {
+    "cargo_first_off": 27,
+    "final": 2,
+    "first": 29,
+    "frozen": 44
+  },
+  "110111": {
+    "cargo_first_off": 27,
+    "final": 2,
+    "first": 29,
+    "frozen": 48
+  },
+  "111000": {
+    "cargo_first_off": 27,
+    "final": 2,
+    "first": 29,
+    "frozen": 36
+  },
+  "111001": {
+    "cargo_first_off": 27,
+    "final": 2,
+    "first": 29,
+    "frozen": 48
+  },
+  "111010": {
+    "cargo_first_off": 27,
+    "final": 2,
+    "first": 29,
+    "frozen": 44
+  },
+  "111011": {
+    "cargo_first_off": 27,
+    "final": 2,
+    "first": 29,
+    "frozen": 48
+  },
+  "111100": {
+    "cargo_first_off": 27,
+    "final": 2,
+    "first": 29,
+    "frozen": 40
+  },
+  "111101": {
+    "cargo_first_off": 27,
+    "final": 2,
+    "first": 29,
+    "frozen": 48
+  },
+  "111110": {
+    "cargo_first_off": 27,
+    "final": 2,
+    "first": 29,
+    "frozen": 44
+  },
+  "111111": {
+    "cargo_first_off": 27,
+    "final": 2,
+    "first": 29,
+    "frozen": 48
+  }
+}

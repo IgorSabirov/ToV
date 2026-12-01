@@ -1,0 +1,548 @@
+{
+  "000000": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": null,
+    "frame": null
+  },
+  "000001": {
+    "end": 355,
+    "first_birth": 329,
+    "first_wrong_tag": 124,
+    "frame": [
+      4,
+      2,
+      3,
+      8,
+      9
+    ]
+  },
+  "000010": {
+    "end": 355,
+    "first_birth": 325,
+    "first_wrong_tag": 120,
+    "frame": [
+      4,
+      2,
+      3,
+      8,
+      9
+    ]
+  },
+  "000011": {
+    "end": 355,
+    "first_birth": 322,
+    "first_wrong_tag": 122,
+    "frame": [
+      0,
+      2,
+      3,
+      12,
+      12
+    ]
+  },
+  "000100": {
+    "end": 355,
+    "first_birth": 321,
+    "first_wrong_tag": 116,
+    "frame": [
+      4,
+      2,
+      3,
+      8,
+      9
+    ]
+  },
+  "000101": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 119,
+    "frame": null
+  },
+  "000110": {
+    "end": 355,
+    "first_birth": 318,
+    "first_wrong_tag": 118,
+    "frame": [
+      0,
+      2,
+      3,
+      12,
+      12
+    ]
+  },
+  "000111": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 121,
+    "frame": null
+  },
+  "001000": {
+    "end": 355,
+    "first_birth": 317,
+    "first_wrong_tag": 112,
+    "frame": [
+      4,
+      2,
+      3,
+      8,
+      9
+    ]
+  },
+  "001001": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 115,
+    "frame": null
+  },
+  "001010": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 115,
+    "frame": null
+  },
+  "001011": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 118,
+    "frame": null
+  },
+  "001100": {
+    "end": 355,
+    "first_birth": 314,
+    "first_wrong_tag": 114,
+    "frame": [
+      0,
+      2,
+      3,
+      12,
+      12
+    ]
+  },
+  "001101": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 117,
+    "frame": null
+  },
+  "001110": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 117,
+    "frame": null
+  },
+  "001111": {
+    "end": 355,
+    "first_birth": 132,
+    "first_wrong_tag": 120,
+    "frame": [
+      0,
+      2,
+      3,
+      4,
+      6
+    ]
+  },
+  "010000": {
+    "end": 355,
+    "first_birth": 313,
+    "first_wrong_tag": 108,
+    "frame": [
+      4,
+      2,
+      3,
+      8,
+      9
+    ]
+  },
+  "010001": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 111,
+    "frame": null
+  },
+  "010010": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 111,
+    "frame": null
+  },
+  "010011": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 114,
+    "frame": null
+  },
+  "010100": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 111,
+    "frame": null
+  },
+  "010101": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 114,
+    "frame": null
+  },
+  "010110": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 114,
+    "frame": null
+  },
+  "010111": {
+    "end": 355,
+    "first_birth": 132,
+    "first_wrong_tag": 117,
+    "frame": [
+      0,
+      2,
+      3,
+      4,
+      6
+    ]
+  },
+  "011000": {
+    "end": 355,
+    "first_birth": 310,
+    "first_wrong_tag": 110,
+    "frame": [
+      0,
+      2,
+      3,
+      12,
+      12
+    ]
+  },
+  "011001": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 113,
+    "frame": null
+  },
+  "011010": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 113,
+    "frame": null
+  },
+  "011011": {
+    "end": 355,
+    "first_birth": 132,
+    "first_wrong_tag": 116,
+    "frame": [
+      0,
+      2,
+      3,
+      4,
+      6
+    ]
+  },
+  "011100": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 113,
+    "frame": null
+  },
+  "011101": {
+    "end": 355,
+    "first_birth": 128,
+    "first_wrong_tag": 116,
+    "frame": [
+      0,
+      2,
+      3,
+      4,
+      6
+    ]
+  },
+  "011110": {
+    "end": 355,
+    "first_birth": 128,
+    "first_wrong_tag": 116,
+    "frame": [
+      0,
+      2,
+      3,
+      4,
+      6
+    ]
+  },
+  "011111": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 119,
+    "frame": null
+  },
+  "100000": {
+    "end": 355,
+    "first_birth": 309,
+    "first_wrong_tag": 104,
+    "frame": [
+      4,
+      2,
+      3,
+      8,
+      9
+    ]
+  },
+  "100001": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 107,
+    "frame": null
+  },
+  "100010": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 107,
+    "frame": null
+  },
+  "100011": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 110,
+    "frame": null
+  },
+  "100100": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 107,
+    "frame": null
+  },
+  "100101": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 110,
+    "frame": null
+  },
+  "100110": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 110,
+    "frame": null
+  },
+  "100111": {
+    "end": 355,
+    "first_birth": 132,
+    "first_wrong_tag": 113,
+    "frame": [
+      0,
+      2,
+      3,
+      4,
+      6
+    ]
+  },
+  "101000": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 107,
+    "frame": null
+  },
+  "101001": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 110,
+    "frame": null
+  },
+  "101010": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 110,
+    "frame": null
+  },
+  "101011": {
+    "end": 355,
+    "first_birth": 132,
+    "first_wrong_tag": 113,
+    "frame": [
+      0,
+      2,
+      3,
+      4,
+      6
+    ]
+  },
+  "101100": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 110,
+    "frame": null
+  },
+  "101101": {
+    "end": 355,
+    "first_birth": 128,
+    "first_wrong_tag": 113,
+    "frame": [
+      0,
+      2,
+      3,
+      4,
+      6
+    ]
+  },
+  "101110": {
+    "end": 355,
+    "first_birth": 128,
+    "first_wrong_tag": 113,
+    "frame": [
+      0,
+      2,
+      3,
+      4,
+      6
+    ]
+  },
+  "101111": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 116,
+    "frame": null
+  },
+  "110000": {
+    "end": 355,
+    "first_birth": 306,
+    "first_wrong_tag": 106,
+    "frame": [
+      0,
+      2,
+      3,
+      12,
+      12
+    ]
+  },
+  "110001": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 109,
+    "frame": null
+  },
+  "110010": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 109,
+    "frame": null
+  },
+  "110011": {
+    "end": 355,
+    "first_birth": 132,
+    "first_wrong_tag": 112,
+    "frame": [
+      0,
+      2,
+      3,
+      4,
+      6
+    ]
+  },
+  "110100": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 109,
+    "frame": null
+  },
+  "110101": {
+    "end": 355,
+    "first_birth": 128,
+    "first_wrong_tag": 112,
+    "frame": [
+      0,
+      2,
+      3,
+      4,
+      6
+    ]
+  },
+  "110110": {
+    "end": 355,
+    "first_birth": 128,
+    "first_wrong_tag": 112,
+    "frame": [
+      0,
+      2,
+      3,
+      4,
+      6
+    ]
+  },
+  "110111": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 115,
+    "frame": null
+  },
+  "111000": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 109,
+    "frame": null
+  },
+  "111001": {
+    "end": 355,
+    "first_birth": 124,
+    "first_wrong_tag": 112,
+    "frame": [
+      0,
+      2,
+      3,
+      4,
+      6
+    ]
+  },
+  "111010": {
+    "end": 355,
+    "first_birth": 124,
+    "first_wrong_tag": 112,
+    "frame": [
+      0,
+      2,
+      3,
+      4,
+      6
+    ]
+  },
+  "111011": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 115,
+    "frame": null
+  },
+  "111100": {
+    "end": 355,
+    "first_birth": 124,
+    "first_wrong_tag": 112,
+    "frame": [
+      0,
+      2,
+      3,
+      4,
+      6
+    ]
+  },
+  "111101": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 115,
+    "frame": null
+  },
+  "111110": {
+    "end": 355,
+    "first_birth": null,
+    "first_wrong_tag": 115,
+    "frame": null
+  },
+  "111111": {
+    "end": 355,
+    "first_birth": 116,
+    "first_wrong_tag": 118,
+    "frame": [
+      0,
+      2,
+      3,
+      1,
+      8
+    ]
+  }
+}

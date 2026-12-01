@@ -1,0 +1,1 @@
+{"assertions": {"Q04-three-native-cells.zip": true, "Q04-sixth-b1-actuator.zip": true, "all_sizes_and_masks": true, "cargo_release": true, "false_releases": true, "delayed_false_opening": true}, "profile": "fast", "archive_members": 25, "dependencies": {"python": "3.12.14"}}
