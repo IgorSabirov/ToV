@@ -1,0 +1,41 @@
+{
+  "id": "EXP-q04-named-cut-tail",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-ADD-HX",
+    "SRC-CONE-CLOCK"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "requirements-ci.txt",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-q04-tidal-clock/geometry.py",
+    "experiments/EXP-q04-tidal-clock/receiver.py",
+    "experiments/EXP-bh1-two-energy-clock/receiver.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-bh1-two-energy-clock/setup.json",
+    "results/RUN-20261201-175cb2189dac/stdout.txt",
+    "results/RUN-20261201-6b654636f2d7/stdout.txt"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Вложенные адреса при регистрации порта a₂, полные циклы встречи двух квантов, накопленный счёт пружины, конец маршрута #99 и показания двух законов часов в #100.",
+  "criterion": "Прямые I,Q воспроизводят оба адреса, материальные события и аналитический период дополнительного прибора. Репер #99 достигается. Все 33 отметки #100 на каждом профиле совместимы с общей ограниченной чувствительностью, у которой суммы до центра конечны.",
+  "argument": "Индукция для активного C2-кольца и явные оценки собственных времён в двух продолжениях BH1. Проверка на исходных операторах и журнале соответствующего профиля.",
+  "limit": "Адресный предел фиксируется относительно исходного атома. Связь времени пружины с исполнением I,Q задана. Физическое трёхмерное сечение, его радиус и собственное время падающего BH1-зонда не выведены из адреса.",
+  "next_test": "На фактическом порте a₂ независимо определить трёхобъём и число зарегистрированных локальных выпусков между двумя соседними уровнями объёма. Сверить обе массовые ветви при одном приготовлении прибора."
+}
