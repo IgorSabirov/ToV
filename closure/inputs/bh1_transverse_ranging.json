@@ -1,0 +1,119 @@
+{
+  "id": "bh1_transverse_ranging",
+  "producer": "Q-04",
+  "consumer": "Q10",
+  "experiment": "EXP-bh1-transverse-ranging",
+  "runs": [
+    "RUN-20261201-df393200d270",
+    "RUN-20261201-a28fa65e2887"
+  ],
+  "source_commit": "5e510a588c1f072dc246e0bc06332d117b142b06",
+  "native": {
+    "cuts": 65,
+    "reunions_between": 64,
+    "checked_single_bit_Q": 260,
+    "simultaneous_ports": 4,
+    "distinct_native_sites": 3,
+    "post_I_labels": {
+      "O": "a2",
+      "X": "b2",
+      "Y": "a1",
+      "Z": "b1"
+    },
+    "gaps_in_ring_edges": {
+      "OX": 1,
+      "OY": 1,
+      "OZ": 1,
+      "XY": 1,
+      "XZ": 1,
+      "YZ": 0
+    },
+    "distance_gram_rank": 2,
+    "four_port_tetrahedron_volume": 0,
+    "note": "Y and Z have the same material name on every registered cut. This zero applies to this tetrahedron."
+  },
+  "auxiliary": {
+    "trigger": "post-I occupied a2, actuators advance on Q radiation reunion; no influence on R130",
+    "assumed_medium": "homogeneous Cartesian material exchange with two separately removable transverse couplings, common tick rate and labelled probes",
+    "unit": "one fourteenth of the calibration rod length",
+    "fine_rod_rtt": 1048,
+    "detents": [
+      {
+        "state": [
+          0,
+          0
+        ],
+        "height_YZ": [
+          11.996175298707632,
+          11.996175298707632
+        ],
+        "measured_volume": 287.7247092676644,
+        "heldout_ZP_expected": 10.77852694249551,
+        "heldout_ZP_measured": 10.761094146392988
+      },
+      {
+        "state": [
+          0,
+          1
+        ],
+        "height_YZ": [
+          11.996175298707632,
+          8.98323628199502
+        ],
+        "measured_volume": 215.46025988785004,
+        "heldout_ZP_expected": 6.480029583190345,
+        "heldout_ZP_measured": 6.478675123630802
+      },
+      {
+        "state": [
+          1,
+          1
+        ],
+        "height_YZ": [
+          7.9993872131265285,
+          8.984780764529871
+        ],
+        "measured_volume": 143.69966542722716,
+        "heldout_ZP_expected": 6.477414559676089,
+        "heldout_ZP_measured": 6.478675123630802
+      },
+      {
+        "state": [
+          1,
+          0
+        ],
+        "height_YZ": [
+          7.9993872131265285,
+          11.996152428876934
+        ],
+        "measured_volume": 191.86256577890288,
+        "heldout_ZP_expected": 10.76440913184827,
+        "heldout_ZP_measured": 10.761094146392988
+      }
+    ],
+    "enabled_pairs_on_knockout": {
+      "Y_off": [
+        "OX",
+        "OZ",
+        "XZ"
+      ],
+      "Z_off": [
+        "OX",
+        "OY",
+        "XY"
+      ],
+      "both_off": [
+        "OX"
+      ]
+    },
+    "last_echo_by": 0.2347412109375,
+    "time_to_Q": 1.8419219616678841,
+    "half_scale_ratio": 0.12499999999999997,
+    "half_scale": "external fixture control only",
+    "max_relative_volume_error": 0.002498796815508908,
+    "max_fifth_length_error": 0.01743279610252202
+  },
+  "independent_native_three_volume": null,
+  "native_to_round_S3": null,
+  "native_transverse_exchange": null
+}

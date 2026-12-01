@@ -18,7 +18,8 @@
       "named_tidal_clock",
       "bh1_two_energy_clock",
       "named_cut_tail",
-      "bh1_common_scalar"
+      "bh1_common_scalar",
+      "bh1_transverse_ranging"
     ],
     "Q-07": [
       "metric_b",
@@ -34,7 +35,8 @@
       "named_tidal_clock",
       "bh1_two_energy_clock",
       "named_cut_tail",
-      "bh1_common_scalar"
+      "bh1_common_scalar",
+      "bh1_transverse_ranging"
     ],
     "Q-07": [
       "orbit_spectrum",
