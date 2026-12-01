@@ -61,3 +61,8 @@ ID,Collection,Repository,Branch_or_ref,README_path,Status,Git_blob_SHA
 "QG06","04_QUANTUM_GEOMETRY.md","hilbert6/hilbert6","main","web/README.md","FETCHED_NESTED","34571e4b45f377d1756936bc2e83af7612baccf3"
 "QG07","04_QUANTUM_GEOMETRY.md","satfra/DiFfRG","main","containers/ci/README.md","FETCHED_NESTED","cab5ebf2aab5d2d22bf7a97bb828e55e67a61185"
 "QG07","04_QUANTUM_GEOMETRY.md","satfra/DiFfRG","main","containers/release/README.md","FETCHED_NESTED","54553e8d7b7053032d66f42e53593751ca268c1a"
+"QG06","04_QUANTUM_GEOMETRY.md","hilbert6/hilbert6","833d80ea0ab6792a5b1ee1b013310f45c1c27d1e","notes/agents/inventory-1.0/README.md","FETCHED_RECURSIVE","908b8730a60a7735dbdd968efc81aa15b0cb5f89"
+"QG07","04_QUANTUM_GEOMETRY.md","satfra/DiFfRG","c93b429393897f89f3411d66fc9e087f4beeff0a","DiFfRG/documentation/doxygen-awesome-css/README.md","FETCHED_RECURSIVE","169f46b78bb76a18ffffb19d3c9ec8112abfec18"
+"QG07","04_QUANTUM_GEOMETRY.md","satfra/DiFfRG","c93b429393897f89f3411d66fc9e087f4beeff0a","Examples/ci_baselines/README.md","FETCHED_RECURSIVE","0ee17d3dae38a40fa63146260b61f14b343e3dd9"
+"QG05","04_QUANTUM_GEOMETRY.md","IgorSabirov/vm-lab","9f57d11a156bdccf9baeebb288989b3c75938ae1","third_party/piecewise_flat_qg/README.md","FETCHED_RECURSIVE","4c0dd35e9ae88e5bd25c7b389dad012658462fc9"
+"QG05","04_QUANTUM_GEOMETRY.md","IgorSabirov/vm-lab","9f57d11a156bdccf9baeebb288989b3c75938ae1","tools/piecewise_flat_qg/README.md","FETCHED_RECURSIVE","93d40c809ce81a8738fbd3f9f6625afc7002fea0"
