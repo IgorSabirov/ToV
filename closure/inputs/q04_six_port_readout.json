@@ -1,0 +1,102 @@
+{
+  "id": "q04_six_port_readout",
+  "producer": "Q-04",
+  "consumer": "Q10",
+  "experiment": "EXP-q04-six-port-readout",
+  "report": "experiments/EXP-q04-six-port-readout/RESULT.md",
+  "preparation": {
+    "rule": "QD",
+    "blocks": "(288)^n 2222",
+    "sizes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "sources": [
+      39,
+      43,
+      47,
+      51,
+      55,
+      59
+    ],
+    "cells": [
+      32,
+      29,
+      26,
+      23,
+      20,
+      17
+    ],
+    "ports_derive_from_faces": false
+  },
+  "third_carrier": {
+    "111": {
+      "port": "C",
+      "first_read": 22
+    },
+    "101": {
+      "port": "B",
+      "first_read": 19
+    },
+    "001": {
+      "port": "A",
+      "first_read": 16
+    }
+  },
+  "memory": {
+    "verified_masks_by_size": [
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "full_first_reads": [
+      8,
+      15,
+      22,
+      29,
+      36,
+      43
+    ],
+    "open_line_storage": "empty-cut invariant; no further arrivals",
+    "three_input_ring96_first_error": 109,
+    "all_runs": "experiments/EXP-q04-six-port-readout/memory/data/one_through_six.json"
+  },
+  "prepared_read": {
+    "start": 80,
+    "clock": "relative to reader preparation",
+    "masks": 64,
+    "cargo_release_D": 2,
+    "cargo_at_14": 3,
+    "probe_latched_at_14": 5,
+    "correct_waits": 63,
+    "source_tags_preserved": true,
+    "all_runs": "experiments/EXP-q04-six-port-readout/actuator/data/blind.json",
+    "interventions": "experiments/EXP-q04-six-port-readout/actuator/data/controls.json"
+  },
+  "connected_from_start": {
+    "incomplete_masks": 63,
+    "false_openings": 56,
+    "all_runs": "experiments/EXP-q04-six-port-readout/actuator/data/early_hardware.json"
+  },
+  "late_first": {
+    "first_source": 143,
+    "reader_start": 80,
+    "full_F_first_read": 127,
+    "missing_second_F_first_read": null,
+    "output_first_read_both": 129,
+    "reader_after_settling": 160,
+    "all_runs": "experiments/EXP-q04-six-port-readout/actuator/data/delayed.json"
+  },
+  "unresolved": [
+    "autonomous release upon the sixth distinct face response while keeping the cargo isolated from filling waves",
+    "formation of the six material inputs from six distinct shell faces",
+    "areal radius and proper clock on both BH1 branches"
+  ]
+}

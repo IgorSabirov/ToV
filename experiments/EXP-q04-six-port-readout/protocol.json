@@ -1,0 +1,55 @@
+{
+  "id": "EXP-q04-six-port-readout",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-ADD-HX"
+  ],
+  "entry": "verify.py",
+  "code_paths": [
+    "experiments/EXP-q04-six-port-readout/actuator/check.py",
+    "experiments/EXP-q04-six-port-readout/actuator/contact.py",
+    "experiments/EXP-q04-six-port-readout/actuator/model.py",
+    "experiments/EXP-q04-six-port-readout/actuator/replay.py",
+    "experiments/EXP-q04-six-port-readout/memory/contact.py",
+    "experiments/EXP-q04-six-port-readout/memory/experiment.py",
+    "experiments/EXP-q04-six-port-readout/memory/model.py",
+    "experiments/EXP-q04-six-port-readout/memory/replay.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q04-six-port-readout/sources.json",
+    "experiments/EXP-q04-six-port-readout/actuator/data/SHA256SUMS",
+    "experiments/EXP-q04-six-port-readout/actuator/data/blind.json",
+    "experiments/EXP-q04-six-port-readout/actuator/data/controls.json",
+    "experiments/EXP-q04-six-port-readout/actuator/data/delayed.json",
+    "experiments/EXP-q04-six-port-readout/actuator/data/early_hardware.json",
+    "experiments/EXP-q04-six-port-readout/actuator/data/stored_bit_without_probe.json",
+    "experiments/EXP-q04-six-port-readout/actuator/data/unprobed_line.json",
+    "experiments/EXP-q04-six-port-readout/actuator/data/unprobed_ring96.json",
+    "experiments/EXP-q04-six-port-readout/memory/data/SHA256SUMS",
+    "experiments/EXP-q04-six-port-readout/memory/data/eight_runs.json",
+    "experiments/EXP-q04-six-port-readout/memory/data/frames.jsonl",
+    "experiments/EXP-q04-six-port-readout/memory/data/gap_three_failure.json",
+    "experiments/EXP-q04-six-port-readout/memory/data/input_gaps.csv",
+    "experiments/EXP-q04-six-port-readout/memory/data/one_through_six.json",
+    "experiments/EXP-q04-six-port-readout/memory/data/three_paths.json",
+    "experiments/EXP-q04-six-port-readout/actuator/README.md",
+    "experiments/EXP-q04-six-port-readout/memory/README.md"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Порт и идентичность каждого зарегистрированного ответа, выпуск меченого груза с 15 и удержание пробной частицы на 14.",
+  "criterion": "При шаге источников 4 верны все 126 приготовлений для 1…6 ячеек. Опрос после заполнения выпускает груз только при 111111. Постоянное подключение даёт 56 ложных выпусков среди 63 неполных масок.",
+  "argument": "Все маски, пассивные метки, плотная независимая реализация D, пустая разделяющая граница, переключение только b₁(17), перехват a₂(16→15) и контроль с задержанным первым ответом.",
+  "limit": "Фиксированная открытая линия QD, приготовленные места и максимум один ответ от каждого источника. Чтение установившейся памяти запускается извне. Автономный допуск, происхождение граней, площадной радиус и собственные часы обеих ветвей BH1 открыты.",
+  "next_test": "Защитить груз от волн заполнения до локального чтения. При задержке первого источника полный пуск должен выпустить груз, а 101111 должен продолжать ждать."
+}

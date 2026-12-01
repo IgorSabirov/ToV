@@ -1,0 +1,8 @@
+# Preserve the original bytes recorded in sources.json on every checkout.
+memory/** -text
+actuator/** -text
+memory/data/input_gaps.csv whitespace=cr-at-eol
+memory/contact.py whitespace=-blank-at-eof
+memory/model.py whitespace=-blank-at-eof
+actuator/contact.py whitespace=-blank-at-eof
+actuator/model.py whitespace=-blank-at-eof

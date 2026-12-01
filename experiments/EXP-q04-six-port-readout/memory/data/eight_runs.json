@@ -1,0 +1,702 @@
+[
+  {
+    "cut_t": 0,
+    "cut_x": 24,
+    "final_tags": {},
+    "first_error": null,
+    "frozen_words": [
+      [
+        25,
+        2
+      ],
+      [
+        26,
+        8
+      ],
+      [
+        27,
+        8
+      ],
+      [
+        28,
+        2
+      ],
+      [
+        29,
+        8
+      ],
+      [
+        30,
+        8
+      ],
+      [
+        31,
+        2
+      ],
+      [
+        32,
+        8
+      ],
+      [
+        33,
+        8
+      ],
+      [
+        34,
+        2
+      ],
+      [
+        35,
+        2
+      ],
+      [
+        36,
+        2
+      ],
+      [
+        37,
+        2
+      ]
+    ],
+    "last_port_a2_born": [],
+    "last_port_a2_out": [],
+    "mask": "000",
+    "ok": true,
+    "records": [],
+    "ring96": {
+      "first_error": null,
+      "fixed_state_from": 0
+    }
+  },
+  {
+    "cut_t": 25,
+    "cut_x": 24,
+    "final_tags": {
+      "3": [
+        32,
+        2
+      ]
+    },
+    "first_error": null,
+    "frozen_words": [
+      [
+        25,
+        2
+      ],
+      [
+        26,
+        8
+      ],
+      [
+        27,
+        8
+      ],
+      [
+        28,
+        2
+      ],
+      [
+        29,
+        8
+      ],
+      [
+        30,
+        8
+      ],
+      [
+        31,
+        2
+      ],
+      [
+        32,
+        2
+      ],
+      [
+        34,
+        2
+      ],
+      [
+        35,
+        2
+      ],
+      [
+        36,
+        2
+      ]
+    ],
+    "last_port_a2_born": [],
+    "last_port_a2_out": [
+      21,
+      22
+    ],
+    "mask": "001",
+    "ok": true,
+    "records": [
+      {
+        "cell": 32,
+        "collision": 15,
+        "first_read": 16,
+        "source": 3
+      }
+    ],
+    "ring96": {
+      "first_error": {
+        "actual": [
+          31,
+          1
+        ],
+        "expected": [
+          32,
+          2
+        ],
+        "kind": "source",
+        "label": 3,
+        "t": 112
+      }
+    }
+  },
+  {
+    "cut_t": 21,
+    "cut_x": 24,
+    "final_tags": {
+      "2": [
+        32,
+        2
+      ]
+    },
+    "first_error": null,
+    "frozen_words": [
+      [
+        25,
+        2
+      ],
+      [
+        26,
+        8
+      ],
+      [
+        27,
+        8
+      ],
+      [
+        28,
+        2
+      ],
+      [
+        29,
+        8
+      ],
+      [
+        30,
+        8
+      ],
+      [
+        31,
+        2
+      ],
+      [
+        32,
+        2
+      ],
+      [
+        34,
+        2
+      ],
+      [
+        35,
+        2
+      ],
+      [
+        36,
+        2
+      ]
+    ],
+    "last_port_a2_born": [],
+    "last_port_a2_out": [
+      17,
+      18
+    ],
+    "mask": "010",
+    "ok": true,
+    "records": [
+      {
+        "cell": 32,
+        "collision": 11,
+        "first_read": 12,
+        "source": 2
+      }
+    ],
+    "ring96": {
+      "first_error": {
+        "actual": [
+          31,
+          1
+        ],
+        "expected": [
+          32,
+          2
+        ],
+        "kind": "source",
+        "label": 2,
+        "t": 108
+      }
+    }
+  },
+  {
+    "cut_t": 24,
+    "cut_x": 24,
+    "final_tags": {
+      "2": [
+        32,
+        2
+      ],
+      "3": [
+        29,
+        2
+      ]
+    },
+    "first_error": null,
+    "frozen_words": [
+      [
+        25,
+        2
+      ],
+      [
+        26,
+        8
+      ],
+      [
+        27,
+        8
+      ],
+      [
+        28,
+        2
+      ],
+      [
+        29,
+        2
+      ],
+      [
+        31,
+        2
+      ],
+      [
+        32,
+        2
+      ],
+      [
+        33,
+        2
+      ],
+      [
+        35,
+        2
+      ]
+    ],
+    "last_port_a2_born": [],
+    "last_port_a2_out": [
+      17,
+      18,
+      19,
+      21
+    ],
+    "mask": "011",
+    "ok": true,
+    "records": [
+      {
+        "cell": 32,
+        "collision": 11,
+        "first_read": 12,
+        "source": 2
+      },
+      {
+        "cell": 29,
+        "collision": 18,
+        "first_read": 19,
+        "source": 3
+      }
+    ],
+    "ring96": {
+      "first_error": {
+        "actual": [
+          31,
+          1
+        ],
+        "expected": [
+          32,
+          2
+        ],
+        "kind": "source",
+        "label": 2,
+        "t": 110
+      }
+    }
+  },
+  {
+    "cut_t": 17,
+    "cut_x": 24,
+    "final_tags": {
+      "1": [
+        32,
+        2
+      ]
+    },
+    "first_error": null,
+    "frozen_words": [
+      [
+        25,
+        2
+      ],
+      [
+        26,
+        8
+      ],
+      [
+        27,
+        8
+      ],
+      [
+        28,
+        2
+      ],
+      [
+        29,
+        8
+      ],
+      [
+        30,
+        8
+      ],
+      [
+        31,
+        2
+      ],
+      [
+        32,
+        2
+      ],
+      [
+        34,
+        2
+      ],
+      [
+        35,
+        2
+      ],
+      [
+        36,
+        2
+      ]
+    ],
+    "last_port_a2_born": [],
+    "last_port_a2_out": [
+      13,
+      14
+    ],
+    "mask": "100",
+    "ok": true,
+    "records": [
+      {
+        "cell": 32,
+        "collision": 7,
+        "first_read": 8,
+        "source": 1
+      }
+    ],
+    "ring96": {
+      "first_error": {
+        "actual": [
+          31,
+          1
+        ],
+        "expected": [
+          32,
+          2
+        ],
+        "kind": "source",
+        "label": 1,
+        "t": 104
+      }
+    }
+  },
+  {
+    "cut_t": 24,
+    "cut_x": 24,
+    "final_tags": {
+      "1": [
+        32,
+        2
+      ],
+      "3": [
+        29,
+        2
+      ]
+    },
+    "first_error": null,
+    "frozen_words": [
+      [
+        25,
+        2
+      ],
+      [
+        26,
+        8
+      ],
+      [
+        27,
+        8
+      ],
+      [
+        28,
+        2
+      ],
+      [
+        29,
+        2
+      ],
+      [
+        31,
+        2
+      ],
+      [
+        32,
+        2
+      ],
+      [
+        33,
+        2
+      ],
+      [
+        35,
+        2
+      ]
+    ],
+    "last_port_a2_born": [],
+    "last_port_a2_out": [
+      13,
+      14,
+      19,
+      21
+    ],
+    "mask": "101",
+    "ok": true,
+    "records": [
+      {
+        "cell": 32,
+        "collision": 7,
+        "first_read": 8,
+        "source": 1
+      },
+      {
+        "cell": 29,
+        "collision": 18,
+        "first_read": 19,
+        "source": 3
+      }
+    ],
+    "ring96": {
+      "first_error": {
+        "actual": [
+          28,
+          1
+        ],
+        "expected": [
+          29,
+          2
+        ],
+        "kind": "source",
+        "label": 3,
+        "t": 107
+      }
+    }
+  },
+  {
+    "cut_t": 20,
+    "cut_x": 24,
+    "final_tags": {
+      "1": [
+        32,
+        2
+      ],
+      "2": [
+        29,
+        2
+      ]
+    },
+    "first_error": null,
+    "frozen_words": [
+      [
+        25,
+        2
+      ],
+      [
+        26,
+        8
+      ],
+      [
+        27,
+        8
+      ],
+      [
+        28,
+        2
+      ],
+      [
+        29,
+        2
+      ],
+      [
+        31,
+        2
+      ],
+      [
+        32,
+        2
+      ],
+      [
+        33,
+        2
+      ],
+      [
+        35,
+        2
+      ]
+    ],
+    "last_port_a2_born": [],
+    "last_port_a2_out": [
+      13,
+      14,
+      15,
+      17
+    ],
+    "mask": "110",
+    "ok": true,
+    "records": [
+      {
+        "cell": 32,
+        "collision": 7,
+        "first_read": 8,
+        "source": 1
+      },
+      {
+        "cell": 29,
+        "collision": 14,
+        "first_read": 15,
+        "source": 2
+      }
+    ],
+    "ring96": {
+      "first_error": {
+        "actual": [
+          31,
+          1
+        ],
+        "expected": [
+          32,
+          2
+        ],
+        "kind": "source",
+        "label": 1,
+        "t": 106
+      }
+    }
+  },
+  {
+    "cut_t": 24,
+    "cut_x": 24,
+    "final_tags": {
+      "1": [
+        32,
+        2
+      ],
+      "2": [
+        29,
+        2
+      ],
+      "3": [
+        26,
+        2
+      ]
+    },
+    "first_error": null,
+    "frozen_words": [
+      [
+        25,
+        2
+      ],
+      [
+        26,
+        2
+      ],
+      [
+        28,
+        2
+      ],
+      [
+        29,
+        2
+      ],
+      [
+        30,
+        2
+      ],
+      [
+        32,
+        2
+      ],
+      [
+        35,
+        2
+      ]
+    ],
+    "last_port_a2_born": [
+      21
+    ],
+    "last_port_a2_out": [
+      13,
+      14,
+      15,
+      17,
+      19,
+      21
+    ],
+    "mask": "111",
+    "ok": true,
+    "records": [
+      {
+        "cell": 32,
+        "collision": 7,
+        "first_read": 8,
+        "source": 1
+      },
+      {
+        "cell": 29,
+        "collision": 14,
+        "first_read": 15,
+        "source": 2
+      },
+      {
+        "cell": 26,
+        "collision": 21,
+        "first_read": 22,
+        "source": 3
+      }
+    ],
+    "ring96": {
+      "first_error": {
+        "actual": [
+          28,
+          1
+        ],
+        "expected": [
+          29,
+          2
+        ],
+        "kind": "source",
+        "label": 2,
+        "t": 109
+      }
+    }
+  }
+]

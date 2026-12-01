@@ -1,0 +1,353 @@
+{
+  "000000": {
+    "cut": 0,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "000001": {
+    "cut": 46,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "000010": {
+    "cut": 42,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "000011": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "000100": {
+    "cut": 38,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "000101": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "000110": {
+    "cut": 41,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "000111": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "001000": {
+    "cut": 34,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "001001": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "001010": {
+    "cut": 41,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "001011": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "001100": {
+    "cut": 37,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "001101": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "001110": {
+    "cut": 41,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "001111": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "010000": {
+    "cut": 30,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "010001": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "010010": {
+    "cut": 41,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "010011": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "010100": {
+    "cut": 37,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "010101": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "010110": {
+    "cut": 41,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "010111": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "011000": {
+    "cut": 33,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "011001": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "011010": {
+    "cut": 41,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "011011": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "011100": {
+    "cut": 37,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "011101": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "011110": {
+    "cut": 41,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "011111": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "100000": {
+    "cut": 26,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "100001": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "100010": {
+    "cut": 41,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "100011": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "100100": {
+    "cut": 37,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "100101": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "100110": {
+    "cut": 41,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "100111": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "101000": {
+    "cut": 33,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "101001": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "101010": {
+    "cut": 41,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "101011": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "101100": {
+    "cut": 37,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "101101": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "101110": {
+    "cut": 41,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "101111": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "110000": {
+    "cut": 29,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "110001": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "110010": {
+    "cut": 41,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "110011": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "110100": {
+    "cut": 37,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "110101": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "110110": {
+    "cut": 41,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "110111": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "111000": {
+    "cut": 33,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "111001": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "111010": {
+    "cut": 41,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "111011": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "111100": {
+    "cut": 37,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "111101": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "111110": {
+    "cut": 41,
+    "first_birth": null,
+    "postwrite": []
+  },
+  "111111": {
+    "cut": 45,
+    "first_birth": null,
+    "postwrite": [
+      [
+        43,
+        [
+          1,
+          6,
+          2,
+          0,
+          2
+        ]
+      ],
+      [
+        44,
+        [
+          4,
+          2,
+          2,
+          0,
+          2
+        ]
+      ],
+      [
+        45,
+        [
+          0,
+          2,
+          2,
+          0,
+          2
+        ]
+      ]
+    ]
+  }
+}

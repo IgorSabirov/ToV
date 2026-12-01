@@ -21,7 +21,8 @@
       "bh1_common_scalar",
       "q04_shared_face",
       "q04_closed_shell",
-      "q04_port_memory"
+      "q04_port_memory",
+      "q04_six_port_readout"
     ],
     "Q-07": [
       "metric_b",
@@ -40,7 +41,8 @@
       "bh1_common_scalar",
       "q04_shared_face",
       "q04_closed_shell",
-      "q04_port_memory"
+      "q04_port_memory",
+      "q04_six_port_readout"
     ],
     "Q-07": [
       "orbit_spectrum",

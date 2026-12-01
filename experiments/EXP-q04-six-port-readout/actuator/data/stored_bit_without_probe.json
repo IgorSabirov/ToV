@@ -1,0 +1,20 @@
+[
+  {
+    "F": 2,
+    "F_removed": 0,
+    "cut": false,
+    "t": 43
+  },
+  {
+    "F": 2,
+    "F_removed": 0,
+    "cut": false,
+    "t": 44
+  },
+  {
+    "F": 2,
+    "F_removed": 0,
+    "cut": true,
+    "t": 45
+  }
+]
