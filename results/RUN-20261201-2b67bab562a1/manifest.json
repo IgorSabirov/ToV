@@ -1,0 +1,369 @@
+{
+  "run_id": "RUN-20261201-2b67bab562a1",
+  "experiment_id": "EXP-bh1-common-scalar",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "f1d03b946c32e0df268fd78e914668cf128b1132",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-bh1-common-scalar/protocol.json",
+        "sha256": "f2d46ea851a349d3d9505b0e9446dae87f7a822d7062105c09f2011897cdad3c"
+      },
+      {
+        "path": "experiments/EXP-bh1-common-scalar/check.py",
+        "sha256": "d3a856aa26610706641faeee75aad508413363674a27daa2beea329541312fba"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-bh1-common-scalar/scalar.py",
+        "sha256": "7cc39a5b3d7c2ea90c47a061babfbf2464d24a3f08a74e19c437a531546ca30e"
+      },
+      {
+        "path": "experiments/EXP-bh1-common-scalar/source.py",
+        "sha256": "818b7313af8c1a4c41d01b6e3c39dc06cb4a7527a5900d37d628522e50228f5a"
+      },
+      {
+        "path": "experiments/EXP-bh1-common-scalar/native.py",
+        "sha256": "21ce06e909c857c501964a063cb8105e1c32cb875740faba4a5e947d4691e18c"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-space-ring-gram/check.py",
+        "sha256": "a5d0df199a05bb893d93df9e5bc87f2c9659f97e06fc7b410c9ee130af0169f2"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "f2d46ea851a349d3d9505b0e9446dae87f7a822d7062105c09f2011897cdad3c",
+    "config_path": "experiments/EXP-bh1-common-scalar/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-bh1-two-energy-clock/setup.json",
+        "sha256": "2b6bed90a2e51870cdbda481133d9e8cd60feff123f354598ffa1e008e055a11"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-bh1-common-scalar/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-12-01T02:33:17.023999+00:00",
+    "finished_at_utc": "2026-12-01T02:33:23.096672+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "source": {
+        "bins": 1536,
+        "width": 0.0625,
+        "half_window": 48.0,
+        "projected_continuum_fidelity": 0.9999703667220032,
+        "emitted_norm": 0.9999999999999994,
+        "residual_emitter_population": 5.992334961896373e-43,
+        "discrete_fidelity": 0.9999999999999991,
+        "max_excitation_balance_error": 2.886579864025407e-15
+      },
+      "branches": {
+        "large": {
+          "horizon": 1.0,
+          "source_peak": 0.999999999999999,
+          "absorbed_charge": 22.869149992226017,
+          "flux_error": 1.1626255513874639e-10,
+          "boundary_extraction_error": 1.8102427453685302e-10,
+          "ray": {
+            "initial_B": 2275.6944820973154,
+            "initial_radial": -160.6571427048433,
+            "endpoint": 0.1,
+            "status": "cutoff",
+            "readings": [
+              {
+                "r": 0.4,
+                "v": 0.0,
+                "tau": 0.0,
+                "modulus": 0.6891263210419518,
+                "radial": -160.6571427048433,
+                "B": 2275.6944820973154
+              },
+              {
+                "r": 0.2,
+                "v": 0.009874855847632927,
+                "tau": 11.38515937470387,
+                "modulus": 0.22820732087319565,
+                "radial": -11720.00813856533,
+                "B": 2805526.682539608
+              },
+              {
+                "r": 0.1,
+                "v": 0.01105756371948427,
+                "tau": 56.67192968774324,
+                "modulus": 0.1757817706981805,
+                "radial": -158026.30090618413,
+                "B": 125495310.18508573
+              }
+            ],
+            "phase_clock_error": 3.208569410162454e-09,
+            "largest_phase_step": 0.3063909131868954,
+            "min_B": 2272.2351849419856,
+            "max_radial": -160.6571427048433,
+            "min_modulus": 0.11535216661440587
+          },
+          "intervals": [
+            11.38515937470387,
+            45.28677031303937
+          ],
+          "adjacent_ratio": 3.9777019207706337
+        },
+        "small": {
+          "horizon": 0.5,
+          "source_peak": 0.999999999999999,
+          "absorbed_charge": 3.2088823125263963,
+          "flux_error": 5.956801718554061e-11,
+          "boundary_extraction_error": 3.7147233311576944e-10,
+          "ray": {
+            "initial_B": 57.89672428567459,
+            "initial_radial": -7.110699131424793,
+            "endpoint": 0.1,
+            "status": "cutoff",
+            "readings": [
+              {
+                "r": 0.4,
+                "v": 0.0,
+                "tau": 0.0,
+                "modulus": 1.1752750768985631,
+                "radial": -7.110699131424793,
+                "B": 57.89672428567459
+              },
+              {
+                "r": 0.2,
+                "v": 0.08894779348694454,
+                "tau": 5.439785494976314,
+                "modulus": 0.4209343058368874,
+                "radial": -443.32782181913797,
+                "B": 29019.561581499624
+              },
+              {
+                "r": 0.1,
+                "v": 0.09711871791672531,
+                "tau": 23.721682579421486,
+                "modulus": 0.17990546002823113,
+                "radial": -19415.780162627,
+                "B": 12466022.310577974
+              }
+            ],
+            "phase_clock_error": 1.291518003654346e-10,
+            "largest_phase_step": 0.10905289399003948,
+            "min_B": 57.89672428567459,
+            "max_radial": -7.110699131424793,
+            "min_modulus": 0.1778022749996587
+          },
+          "intervals": [
+            5.439785494976314,
+            18.281897084445173
+          ],
+          "adjacent_ratio": 3.360775365375832
+        }
+      },
+      "emitted_branches": {
+        "large": {
+          "horizon": 1.0,
+          "source_peak": 0.999983131502272,
+          "absorbed_charge": 22.868297716409728,
+          "flux_error": 1.1778156228103853e-10,
+          "boundary_extraction_error": 7.56037563924875e-11,
+          "ray": {
+            "initial_B": 2275.697970850987,
+            "initial_radial": -160.6572658639277,
+            "endpoint": 0.1,
+            "status": "cutoff",
+            "readings": [
+              {
+                "r": 0.4,
+                "v": 0.0,
+                "tau": 0.0,
+                "modulus": 0.6891148719279636,
+                "radial": -160.6572658639277,
+                "B": 2275.697970850987
+              },
+              {
+                "r": 0.2,
+                "v": 0.009874855805381475,
+                "tau": 11.385159281351845,
+                "modulus": 0.22820369559049847,
+                "radial": -11720.000056736313,
+                "B": 2805522.8132963413
+              },
+              {
+                "r": 0.1,
+                "v": 0.011057563677080804,
+                "tau": 56.6719297843747,
+                "modulus": 0.17577884792056886,
+                "radial": -158026.42625728497,
+                "B": 125495509.27829272
+              }
+            ],
+            "phase_clock_error": 3.2034535024649813e-09,
+            "largest_phase_step": 0.30639069067058244,
+            "min_B": 2272.2387155319784,
+            "max_radial": -160.6572658639277,
+            "min_modulus": 0.1153503400102244
+          },
+          "transmitted_norm": 0.9999703882707718,
+          "intervals": [
+            11.385159281351845,
+            45.28677050302285
+          ],
+          "adjacent_ratio": 3.977701970072536,
+          "max_interval_refinement": 2.3045562613788206e-07,
+          "band_norm_refinement": 1.0387368742925673e-10
+        },
+        "small": {
+          "horizon": 0.5,
+          "source_peak": 0.999983131502272,
+          "absorbed_charge": 3.208720223653066,
+          "flux_error": 5.687805781917632e-11,
+          "boundary_extraction_error": 3.2305697811278713e-10,
+          "ray": {
+            "initial_B": 57.89691433442227,
+            "initial_radial": -7.110711268882238,
+            "endpoint": 0.1,
+            "status": "cutoff",
+            "readings": [
+              {
+                "r": 0.4,
+                "v": 0.0,
+                "tau": 0.0,
+                "modulus": 1.1752568458375199,
+                "radial": -7.110711268882238,
+                "B": 57.89691433442227
+              },
+              {
+                "r": 0.2,
+                "v": 0.08894777592064683,
+                "tau": 5.439784469749154,
+                "modulus": 0.42092806138693634,
+                "radial": -443.3279620949139,
+                "B": 29019.579943066783
+              },
+              {
+                "r": 0.1,
+                "v": 0.09711870031815505,
+                "tau": 23.72168185821178,
+                "modulus": 0.1799029338670131,
+                "radial": -19415.755506319038,
+                "B": 12465990.649125334
+              }
+            ],
+            "phase_clock_error": 1.2717649156002153e-10,
+            "largest_phase_step": 0.10905273035799823,
+            "min_B": 57.89691433442227,
+            "max_radial": -7.110711268882238,
+            "min_modulus": 0.17779980303807627
+          },
+          "transmitted_norm": 0.9999703882707718,
+          "intervals": [
+            5.439784469749154,
+            18.281897388462628
+          ],
+          "adjacent_ratio": 3.360776054663369,
+          "max_interval_refinement": 9.825420477227453e-10,
+          "band_norm_refinement": 1.0387368742925673e-10
+        }
+      },
+      "refinement": {
+        "large": {
+          "charge_rel": 4.880882453761615e-08,
+          "max_clock_abs": 2.325457373331119e-07,
+          "max_B_rel": 2.3676478555501035e-09
+        },
+        "small": {
+          "charge_rel": 4.275604315040482e-10,
+          "max_clock_abs": 1.2342162847289728e-09,
+          "max_B_rel": 2.5362676403517526e-09
+        }
+      },
+      "native": {
+        "cuts": 65,
+        "stations": 6,
+        "reunions": 64,
+        "patterns": {
+          "([4, 8], [12])": 65
+        },
+        "tested": 975,
+        "positive": 0,
+        "inertia": {
+          "(1, 0, 2)": 390,
+          "(2, 1, 0)": 585
+        },
+        "unit_tetrahedron_pass": true
+      },
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      },
+      "assertions": {
+        "one_emitted_quantum": true,
+        "source_shape_verified": true,
+        "source_excitation_conserved": true,
+        "common_source_peak": true,
+        "boundary_coefficient_converged": true,
+        "conserved_mono_flux": true,
+        "numerical_refinement": true,
+        "inward_timelike_nodeless_samples": true,
+        "phase_agrees_with_clock": true,
+        "emitted_port_passband": true,
+        "emitted_clock_convergence": true,
+        "equal_emitted_boundary": true,
+        "source_absorption_differs": true,
+        "native_events": true,
+        "all_native_quadruples": true,
+        "native_volume_unresolved": true
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "be37c818db5f221c2cdcc38dab228a6959821c31a545f3006bd925e0bec8f9cf"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Источник выпускает одно возбуждение с верностью к непрерывной моде выше 0,999. Обе ветви проходят независимые проверки тока, фазы и численной сходимости на конечном интервале. На зарегистрированных срезах проверяются все четвёрки станций и положительный контроль.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Идеальный внешний источник. Передаточная функция к материальным портам 9+1 и независимый трёхобъём остаются открытыми. Данные луча покрывают 0,1 ≤ r/L ≤ 0,4."
+    ],
+    "next_test": "Измерить комплексный отклик одного материального порта на заданную моду и получить три независимых локальных длины на тех же срезах."
+  }
+}

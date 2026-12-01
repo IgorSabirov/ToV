@@ -1,0 +1,71 @@
+{
+  "id": "bh1_common_scalar",
+  "producer": "Q-04",
+  "consumer": "Q10",
+  "experiment": "EXP-bh1-common-scalar",
+  "source_commit": "f1d03b946c32e0df268fd78e914668cf128b1132",
+  "runs": [
+    "RUN-20261201-65ebd1faa758",
+    "RUN-20261201-2b67bab562a1"
+  ],
+  "preparation": "one excitation, lossless external emitter, time bins, common ideal passband and flat boundary transfer",
+  "source": {
+    "bins": 1536,
+    "width": 0.0625,
+    "half_window": 48.0,
+    "projected_continuum_fidelity": 0.9999703667220032,
+    "emitted_norm": 0.9999999999999994,
+    "residual_emitter_population": 5.992334961896373e-43,
+    "discrete_fidelity": 0.9999999999999991,
+    "max_excitation_balance_error": 2.886579864025407e-15
+  },
+  "r_over_L": [
+    0.4,
+    0.2,
+    0.1
+  ],
+  "effective_clock": "minus unwrapped phase along one timelike phase ray from v=0 at r/L=0.4; m=1",
+  "emitted_branches": {
+    "large": {
+      "horizon": 1.0,
+      "intervals": [
+        11.385159281351845,
+        45.28677050302285
+      ],
+      "adjacent_ratio": 3.977701970072536,
+      "absorbed_charge": 22.868297716409728,
+      "transmitted_norm": 0.9999703882707718,
+      "max_interval_refinement": 2.3045562613788206e-07
+    },
+    "small": {
+      "horizon": 0.5,
+      "intervals": [
+        5.439784469749154,
+        18.281897388462628
+      ],
+      "adjacent_ratio": 3.360776054663369,
+      "absorbed_charge": 3.208720223653066,
+      "transmitted_norm": 0.9999703882707718,
+      "max_interval_refinement": 9.825420477227453e-10
+    }
+  },
+  "current_units": "per unit solid angle, fixed boundary amplitude convention, not a one-particle probability",
+  "native": {
+    "cuts": 65,
+    "stations": 6,
+    "reunions": 64,
+    "patterns": {
+      "([4, 8], [12])": 65
+    },
+    "tested": 975,
+    "positive": 0,
+    "inertia": {
+      "(1, 0, 2)": 390,
+      "(2, 1, 0)": 585
+    },
+    "unit_tetrahedron_pass": true
+  },
+  "material_source_transfer": null,
+  "independent_native_three_volume": null,
+  "proper_time_to_zero": null
+}
