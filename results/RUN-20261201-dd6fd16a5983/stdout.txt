@@ -1,0 +1,804 @@
+{
+  "assertions": {
+    "same_named_readout_each_cut": true,
+    "separate_reunion_release_counters": true,
+    "original_clock_marks": true,
+    "identical_shared_lengths": true,
+    "heldout_cross_excludes_fold": true,
+    "positive_volumes": true,
+    "adjacent_sum_and_no_contraction": true,
+    "disabled_links_unreachable": true,
+    "material_gate_after_reunion": true,
+    "deformed_without_recalibrating": true,
+    "disputed_face_rejected": true,
+    "wrong_tenth_reading_rejected": true,
+    "native_short_arc_positive_count": true,
+    "independent_first_arrival_face_degenerate": true,
+    "native_first_arrival_transverse_absent": true
+  },
+  "profile": "fast",
+  "calibration": 0.6931471805599453,
+  "classes": {
+    "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253": {
+      "raw": {
+        "calibration": [
+          8,
+          4,
+          64
+        ],
+        "first": {
+          "XY": [
+            8,
+            2,
+            64
+          ],
+          "XZ": [
+            8,
+            2,
+            64
+          ],
+          "OX": [
+            8,
+            4,
+            64
+          ],
+          "YZ": [
+            8,
+            2,
+            64
+          ],
+          "OY": [
+            8,
+            4,
+            64
+          ],
+          "OZ": [
+            8,
+            4,
+            64
+          ]
+        },
+        "second": {
+          "WZ": [
+            8,
+            2,
+            64
+          ],
+          "WY": [
+            8,
+            2,
+            64
+          ],
+          "WX": [
+            8,
+            2,
+            64
+          ],
+          "YZ": [
+            8,
+            2,
+            64
+          ],
+          "XZ": [
+            8,
+            2,
+            64
+          ],
+          "XY": [
+            8,
+            2,
+            64
+          ]
+        },
+        "cross": [
+          8,
+          1,
+          64
+        ]
+      },
+      "read": {
+        "outcome": "two_cells",
+        "volume": 0.5,
+        "cell_volumes": [
+          0.16666666666666666,
+          0.3333333333333333
+        ],
+        "face_squared": [
+          2.0,
+          2.0,
+          2.0
+        ],
+        "squared_cross": 3.0,
+        "same_side_prediction": 0.3333333333333333,
+        "opposite_side_prediction": 2.9999999999999996
+      },
+      "controls": {
+        "no_y": {
+          "raw": {
+            "calibration": [
+              16,
+              8,
+              64
+            ],
+            "first": {
+              "XY": [
+                16,
+                0,
+                64
+              ],
+              "XZ": [
+                16,
+                4,
+                64
+              ],
+              "OX": [
+                16,
+                8,
+                64
+              ],
+              "YZ": [
+                16,
+                0,
+                64
+              ],
+              "OY": [
+                16,
+                0,
+                64
+              ],
+              "OZ": [
+                16,
+                8,
+                64
+              ]
+            },
+            "second": {
+              "WZ": [
+                16,
+                0,
+                64
+              ],
+              "WY": [
+                16,
+                4,
+                64
+              ],
+              "WX": [
+                16,
+                0,
+                64
+              ],
+              "YZ": [
+                16,
+                0,
+                64
+              ],
+              "XZ": [
+                16,
+                4,
+                64
+              ],
+              "XY": [
+                16,
+                0,
+                64
+              ]
+            },
+            "cross": [
+              16,
+              0,
+              64
+            ]
+          },
+          "read": {
+            "outcome": "unreachable",
+            "volume": null
+          }
+        },
+        "no_z": {
+          "raw": {
+            "calibration": [
+              16,
+              8,
+              64
+            ],
+            "first": {
+              "XY": [
+                16,
+                4,
+                64
+              ],
+              "XZ": [
+                16,
+                0,
+                64
+              ],
+              "OX": [
+                16,
+                8,
+                64
+              ],
+              "YZ": [
+                16,
+                0,
+                64
+              ],
+              "OY": [
+                16,
+                8,
+                64
+              ],
+              "OZ": [
+                16,
+                0,
+                64
+              ]
+            },
+            "second": {
+              "WZ": [
+                16,
+                4,
+                64
+              ],
+              "WY": [
+                16,
+                0,
+                64
+              ],
+              "WX": [
+                16,
+                0,
+                64
+              ],
+              "YZ": [
+                16,
+                0,
+                64
+              ],
+              "XZ": [
+                16,
+                0,
+                64
+              ],
+              "XY": [
+                16,
+                4,
+                64
+              ]
+            },
+            "cross": [
+              16,
+              0,
+              64
+            ]
+          },
+          "read": {
+            "outcome": "unreachable",
+            "volume": null
+          }
+        },
+        "native_axis": {
+          "raw": {
+            "calibration": [
+              32,
+              16,
+              64
+            ],
+            "first": {
+              "XY": [
+                32,
+                0,
+                64
+              ],
+              "XZ": [
+                32,
+                0,
+                64
+              ],
+              "OX": [
+                32,
+                16,
+                64
+              ],
+              "YZ": [
+                32,
+                0,
+                64
+              ],
+              "OY": [
+                32,
+                0,
+                64
+              ],
+              "OZ": [
+                32,
+                0,
+                64
+              ]
+            },
+            "second": {
+              "WZ": [
+                32,
+                0,
+                64
+              ],
+              "WY": [
+                32,
+                0,
+                64
+              ],
+              "WX": [
+                32,
+                0,
+                64
+              ],
+              "YZ": [
+                32,
+                0,
+                64
+              ],
+              "XZ": [
+                32,
+                0,
+                64
+              ],
+              "XY": [
+                32,
+                0,
+                64
+              ]
+            },
+            "cross": [
+              32,
+              0,
+              64
+            ]
+          },
+          "read": {
+            "outcome": "unreachable",
+            "volume": null
+          }
+        },
+        "slower_y": {
+          "raw": {
+            "calibration": [
+              24,
+              12,
+              128
+            ],
+            "first": {
+              "XY": [
+                24,
+                2,
+                128
+              ],
+              "XZ": [
+                24,
+                6,
+                128
+              ],
+              "OX": [
+                24,
+                12,
+                128
+              ],
+              "YZ": [
+                24,
+                2,
+                128
+              ],
+              "OY": [
+                24,
+                4,
+                128
+              ],
+              "OZ": [
+                24,
+                12,
+                128
+              ]
+            },
+            "second": {
+              "WZ": [
+                24,
+                2,
+                128
+              ],
+              "WY": [
+                24,
+                6,
+                128
+              ],
+              "WX": [
+                24,
+                2,
+                128
+              ],
+              "YZ": [
+                24,
+                2,
+                128
+              ],
+              "XZ": [
+                24,
+                6,
+                128
+              ],
+              "XY": [
+                24,
+                2,
+                128
+              ]
+            },
+            "cross": [
+              24,
+              1,
+              128
+            ]
+          },
+          "read": {
+            "outcome": "two_cells",
+            "volume": 0.8038909286590372,
+            "cell_volumes": [
+              0.2679636428863457,
+              0.5359272857726914
+            ],
+            "face_squared": [
+              3.5849625007211565,
+              2.0,
+              3.5849625007211565
+            ],
+            "squared_cross": 4.584962500721157,
+            "same_side_prediction": 1.233268598293646,
+            "opposite_side_prediction": 4.584962500721157
+          }
+        },
+        "altered_common_edge": {
+          "raw": {
+            "calibration": [
+              8,
+              4,
+              64
+            ],
+            "first": {
+              "XY": [
+                8,
+                2,
+                64
+              ],
+              "XZ": [
+                8,
+                2,
+                64
+              ],
+              "OX": [
+                8,
+                4,
+                64
+              ],
+              "YZ": [
+                8,
+                2,
+                64
+              ],
+              "OY": [
+                8,
+                4,
+                64
+              ],
+              "OZ": [
+                8,
+                4,
+                64
+              ]
+            },
+            "second": {
+              "WZ": [
+                8,
+                2,
+                64
+              ],
+              "WY": [
+                8,
+                2,
+                64
+              ],
+              "WX": [
+                8,
+                2,
+                64
+              ],
+              "YZ": [
+                8,
+                2,
+                64
+              ],
+              "XZ": [
+                8,
+                2,
+                64
+              ],
+              "XY": [
+                8,
+                3,
+                64
+              ]
+            },
+            "cross": [
+              8,
+              1,
+              64
+            ]
+          },
+          "read": {
+            "outcome": "different_face",
+            "volume": null
+          }
+        },
+        "altered_cross": {
+          "raw": {
+            "calibration": [
+              8,
+              4,
+              64
+            ],
+            "first": {
+              "XY": [
+                8,
+                2,
+                64
+              ],
+              "XZ": [
+                8,
+                2,
+                64
+              ],
+              "OX": [
+                8,
+                4,
+                64
+              ],
+              "YZ": [
+                8,
+                2,
+                64
+              ],
+              "OY": [
+                8,
+                4,
+                64
+              ],
+              "OZ": [
+                8,
+                4,
+                64
+              ]
+            },
+            "second": {
+              "WZ": [
+                8,
+                2,
+                64
+              ],
+              "WY": [
+                8,
+                2,
+                64
+              ],
+              "WX": [
+                8,
+                2,
+                64
+              ],
+              "YZ": [
+                8,
+                2,
+                64
+              ],
+              "XZ": [
+                8,
+                2,
+                64
+              ],
+              "XY": [
+                8,
+                2,
+                64
+              ]
+            },
+            "cross": [
+              8,
+              2,
+              64
+            ]
+          },
+          "read": {
+            "outcome": "opposition_unverified",
+            "volume": null,
+            "measured_cross2": 2.0
+          }
+        },
+        "after_reunion": {
+          "raw": {
+            "calibration": [
+              32,
+              16,
+              64
+            ],
+            "first": {
+              "XY": [
+                32,
+                0,
+                64
+              ],
+              "XZ": [
+                32,
+                0,
+                64
+              ],
+              "OX": [
+                32,
+                16,
+                64
+              ],
+              "YZ": [
+                32,
+                0,
+                64
+              ],
+              "OY": [
+                32,
+                0,
+                64
+              ],
+              "OZ": [
+                32,
+                0,
+                64
+              ]
+            },
+            "second": {
+              "WZ": [
+                32,
+                0,
+                64
+              ],
+              "WY": [
+                32,
+                0,
+                64
+              ],
+              "WX": [
+                32,
+                0,
+                64
+              ],
+              "YZ": [
+                32,
+                0,
+                64
+              ],
+              "XZ": [
+                32,
+                0,
+                64
+              ],
+              "XY": [
+                32,
+                0,
+                64
+              ]
+            },
+            "cross": [
+              32,
+              0,
+              64
+            ]
+          },
+          "read": {
+            "outcome": "unreachable",
+            "volume": null
+          }
+        }
+      },
+      "first_arrivals": {
+        "OX": 1,
+        "OY": 1,
+        "OZ": 1,
+        "OW": 3,
+        "XY": 2,
+        "XZ": 2,
+        "YZ": 2,
+        "WX": 2,
+        "WY": 2,
+        "WZ": 2
+      },
+      "one_line_arrivals": {
+        "OX": 1,
+        "OY": null,
+        "OZ": null,
+        "OW": null,
+        "XY": null,
+        "XZ": null,
+        "YZ": null,
+        "WX": null,
+        "WY": null,
+        "WZ": null
+      }
+    }
+  },
+  "journal": [
+    {
+      "index": 0,
+      "a2_prefix": "1",
+      "reunions": 0,
+      "releases": 0,
+      "oscillator_tick": 0,
+      "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+      "cell_pair_volume": 0.5
+    },
+    {
+      "index": 1,
+      "a2_prefix": "10",
+      "reunions": 1,
+      "releases": 2,
+      "oscillator_tick": 196537,
+      "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+      "cell_pair_volume": 0.5
+    },
+    {
+      "index": 2,
+      "a2_prefix": "100",
+      "reunions": 2,
+      "releases": 4,
+      "oscillator_tick": 393075,
+      "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+      "cell_pair_volume": 0.5
+    },
+    {
+      "index": 3,
+      "a2_prefix": "1000",
+      "reunions": 3,
+      "releases": 6,
+      "oscillator_tick": 589613,
+      "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+      "cell_pair_volume": 0.5
+    },
+    {
+      "index": 4,
+      "a2_prefix": "10000",
+      "reunions": 4,
+      "releases": 8,
+      "oscillator_tick": 786151,
+      "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+      "cell_pair_volume": 0.5
+    },
+    {
+      "index": 5,
+      "a2_prefix": "100000",
+      "reunions": 5,
+      "releases": 10,
+      "oscillator_tick": 982689,
+      "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+      "cell_pair_volume": 0.5
+    },
+    {
+      "index": 6,
+      "a2_prefix": "1000000",
+      "reunions": 6,
+      "releases": 12,
+      "oscillator_tick": 1179226,
+      "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+      "cell_pair_volume": 0.5
+    }
+  ],
+  "prior_clock_matching_indices": [
+    0,
+    1,
+    2
+  ],
+  "native_quadruples": 105,
+  "intrinsic_positive_tetrahedra": 0,
+  "full_shell_volume": null,
+  "independent_areal_radius": null
+}

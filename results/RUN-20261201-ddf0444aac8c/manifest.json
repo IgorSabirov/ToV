@@ -1,0 +1,1447 @@
+{
+  "run_id": "RUN-20261201-ddf0444aac8c",
+  "experiment_id": "EXP-q04-shared-face",
+  "experiment_version": 2,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "c266985a1bbc5978ba8e7f75418d14ca88512f61",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q04-shared-face/protocol.json",
+        "sha256": "7746dcbd6b15b608ca2ffa6bd3c66aab44b6e663faf91bcb2d51671fe62d95a3"
+      },
+      {
+        "path": "experiments/EXP-q04-shared-face/check.py",
+        "sha256": "ce21162c781b3ee570febe8409a89632cdb6ab3f1957e5985a0cfe001e51cb38"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-q04-tidal-clock/geometry.py",
+        "sha256": "9fe52dcdfbf1275d543e6ce539c547ecf928390ebb72925547fa5870001a3c35"
+      },
+      {
+        "path": "experiments/EXP-q04-tidal-clock/receiver.py",
+        "sha256": "8aef3fec3441de53b4e03babd59712cd9b49ff67ca477d5cbcf3aa5e6841c298"
+      },
+      {
+        "path": "experiments/EXP-q04-named-cut-tail/check.py",
+        "sha256": "3e91f08445649bcd80d03f9530fe1fcb46264df414c35d72acfc2413673e3385"
+      },
+      {
+        "path": "experiments/EXP-space-ring-gram/check.py",
+        "sha256": "a5d0df199a05bb893d93df9e5bc87f2c9659f97e06fc7b410c9ee130af0169f2"
+      },
+      {
+        "path": "experiments/EXP-q04-shared-face/transport.py",
+        "sha256": "00dda1fba23fff7fbcd22d439045c36680788fbb315ff63a16149982189b67bd"
+      },
+      {
+        "path": "experiments/EXP-q04-shared-face/readout.py",
+        "sha256": "406b5e45373a2bbd8a421021bbe7026b7d42f8a069943718c4bd655c2f2d8ce1"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "7746dcbd6b15b608ca2ffa6bd3c66aab44b6e663faf91bcb2d51671fe62d95a3",
+    "config_path": "experiments/EXP-q04-shared-face/protocol.json",
+    "data": [
+      {
+        "path": "results/RUN-20261201-f9b940eca701/stdout.txt",
+        "sha256": "bcd39d2628e9861861974cf8088e321f40cc3ce4e5b38f6040b9da3c89a4bb55"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q04-shared-face/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-12-01T02:50:31.068713+00:00",
+    "finished_at_utc": "2026-12-01T02:50:31.794103+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "same_named_readout_each_cut": true,
+        "separate_reunion_release_counters": true,
+        "original_clock_marks": true,
+        "identical_shared_lengths": true,
+        "heldout_cross_excludes_fold": true,
+        "positive_volumes": true,
+        "adjacent_sum_and_no_contraction": true,
+        "disabled_links_unreachable": true,
+        "material_gate_after_reunion": true,
+        "deformed_without_recalibrating": true,
+        "disputed_face_rejected": true,
+        "wrong_tenth_reading_rejected": true,
+        "native_short_arc_positive_count": true,
+        "independent_first_arrival_face_degenerate": true,
+        "native_first_arrival_transverse_absent": true,
+        "covariant_under_rotation_and_atom_names": true
+      },
+      "profile": "deep",
+      "calibration": 0.6931471805599453,
+      "classes": {
+        "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253": {
+          "raw": {
+            "calibration": [
+              8,
+              4,
+              64
+            ],
+            "first": {
+              "XY": [
+                8,
+                2,
+                64
+              ],
+              "XZ": [
+                8,
+                2,
+                64
+              ],
+              "OX": [
+                8,
+                4,
+                64
+              ],
+              "YZ": [
+                8,
+                2,
+                64
+              ],
+              "OY": [
+                8,
+                4,
+                64
+              ],
+              "OZ": [
+                8,
+                4,
+                64
+              ]
+            },
+            "second": {
+              "WZ": [
+                8,
+                2,
+                64
+              ],
+              "WY": [
+                8,
+                2,
+                64
+              ],
+              "WX": [
+                8,
+                2,
+                64
+              ],
+              "YZ": [
+                8,
+                2,
+                64
+              ],
+              "XZ": [
+                8,
+                2,
+                64
+              ],
+              "XY": [
+                8,
+                2,
+                64
+              ]
+            },
+            "cross": [
+              8,
+              1,
+              64
+            ]
+          },
+          "read": {
+            "outcome": "two_cells",
+            "volume": 0.5,
+            "cell_volumes": [
+              0.16666666666666666,
+              0.3333333333333333
+            ],
+            "face_squared": [
+              2.0,
+              2.0,
+              2.0
+            ],
+            "squared_cross": 3.0,
+            "same_side_prediction": 0.3333333333333333,
+            "opposite_side_prediction": 2.9999999999999996
+          },
+          "controls": {
+            "no_y": {
+              "raw": {
+                "calibration": [
+                  16,
+                  8,
+                  64
+                ],
+                "first": {
+                  "XY": [
+                    16,
+                    0,
+                    64
+                  ],
+                  "XZ": [
+                    16,
+                    4,
+                    64
+                  ],
+                  "OX": [
+                    16,
+                    8,
+                    64
+                  ],
+                  "YZ": [
+                    16,
+                    0,
+                    64
+                  ],
+                  "OY": [
+                    16,
+                    0,
+                    64
+                  ],
+                  "OZ": [
+                    16,
+                    8,
+                    64
+                  ]
+                },
+                "second": {
+                  "WZ": [
+                    16,
+                    0,
+                    64
+                  ],
+                  "WY": [
+                    16,
+                    4,
+                    64
+                  ],
+                  "WX": [
+                    16,
+                    0,
+                    64
+                  ],
+                  "YZ": [
+                    16,
+                    0,
+                    64
+                  ],
+                  "XZ": [
+                    16,
+                    4,
+                    64
+                  ],
+                  "XY": [
+                    16,
+                    0,
+                    64
+                  ]
+                },
+                "cross": [
+                  16,
+                  0,
+                  64
+                ]
+              },
+              "read": {
+                "outcome": "unreachable",
+                "volume": null
+              }
+            },
+            "no_z": {
+              "raw": {
+                "calibration": [
+                  16,
+                  8,
+                  64
+                ],
+                "first": {
+                  "XY": [
+                    16,
+                    4,
+                    64
+                  ],
+                  "XZ": [
+                    16,
+                    0,
+                    64
+                  ],
+                  "OX": [
+                    16,
+                    8,
+                    64
+                  ],
+                  "YZ": [
+                    16,
+                    0,
+                    64
+                  ],
+                  "OY": [
+                    16,
+                    8,
+                    64
+                  ],
+                  "OZ": [
+                    16,
+                    0,
+                    64
+                  ]
+                },
+                "second": {
+                  "WZ": [
+                    16,
+                    4,
+                    64
+                  ],
+                  "WY": [
+                    16,
+                    0,
+                    64
+                  ],
+                  "WX": [
+                    16,
+                    0,
+                    64
+                  ],
+                  "YZ": [
+                    16,
+                    0,
+                    64
+                  ],
+                  "XZ": [
+                    16,
+                    0,
+                    64
+                  ],
+                  "XY": [
+                    16,
+                    4,
+                    64
+                  ]
+                },
+                "cross": [
+                  16,
+                  0,
+                  64
+                ]
+              },
+              "read": {
+                "outcome": "unreachable",
+                "volume": null
+              }
+            },
+            "native_axis": {
+              "raw": {
+                "calibration": [
+                  32,
+                  16,
+                  64
+                ],
+                "first": {
+                  "XY": [
+                    32,
+                    0,
+                    64
+                  ],
+                  "XZ": [
+                    32,
+                    0,
+                    64
+                  ],
+                  "OX": [
+                    32,
+                    16,
+                    64
+                  ],
+                  "YZ": [
+                    32,
+                    0,
+                    64
+                  ],
+                  "OY": [
+                    32,
+                    0,
+                    64
+                  ],
+                  "OZ": [
+                    32,
+                    0,
+                    64
+                  ]
+                },
+                "second": {
+                  "WZ": [
+                    32,
+                    0,
+                    64
+                  ],
+                  "WY": [
+                    32,
+                    0,
+                    64
+                  ],
+                  "WX": [
+                    32,
+                    0,
+                    64
+                  ],
+                  "YZ": [
+                    32,
+                    0,
+                    64
+                  ],
+                  "XZ": [
+                    32,
+                    0,
+                    64
+                  ],
+                  "XY": [
+                    32,
+                    0,
+                    64
+                  ]
+                },
+                "cross": [
+                  32,
+                  0,
+                  64
+                ]
+              },
+              "read": {
+                "outcome": "unreachable",
+                "volume": null
+              }
+            },
+            "slower_y": {
+              "raw": {
+                "calibration": [
+                  24,
+                  12,
+                  128
+                ],
+                "first": {
+                  "XY": [
+                    24,
+                    2,
+                    128
+                  ],
+                  "XZ": [
+                    24,
+                    6,
+                    128
+                  ],
+                  "OX": [
+                    24,
+                    12,
+                    128
+                  ],
+                  "YZ": [
+                    24,
+                    2,
+                    128
+                  ],
+                  "OY": [
+                    24,
+                    4,
+                    128
+                  ],
+                  "OZ": [
+                    24,
+                    12,
+                    128
+                  ]
+                },
+                "second": {
+                  "WZ": [
+                    24,
+                    2,
+                    128
+                  ],
+                  "WY": [
+                    24,
+                    6,
+                    128
+                  ],
+                  "WX": [
+                    24,
+                    2,
+                    128
+                  ],
+                  "YZ": [
+                    24,
+                    2,
+                    128
+                  ],
+                  "XZ": [
+                    24,
+                    6,
+                    128
+                  ],
+                  "XY": [
+                    24,
+                    2,
+                    128
+                  ]
+                },
+                "cross": [
+                  24,
+                  1,
+                  128
+                ]
+              },
+              "read": {
+                "outcome": "two_cells",
+                "volume": 0.8038909286590372,
+                "cell_volumes": [
+                  0.2679636428863457,
+                  0.5359272857726914
+                ],
+                "face_squared": [
+                  3.5849625007211565,
+                  2.0,
+                  3.5849625007211565
+                ],
+                "squared_cross": 4.584962500721157,
+                "same_side_prediction": 1.233268598293646,
+                "opposite_side_prediction": 4.584962500721157
+              }
+            },
+            "altered_common_edge": {
+              "raw": {
+                "calibration": [
+                  8,
+                  4,
+                  64
+                ],
+                "first": {
+                  "XY": [
+                    8,
+                    2,
+                    64
+                  ],
+                  "XZ": [
+                    8,
+                    2,
+                    64
+                  ],
+                  "OX": [
+                    8,
+                    4,
+                    64
+                  ],
+                  "YZ": [
+                    8,
+                    2,
+                    64
+                  ],
+                  "OY": [
+                    8,
+                    4,
+                    64
+                  ],
+                  "OZ": [
+                    8,
+                    4,
+                    64
+                  ]
+                },
+                "second": {
+                  "WZ": [
+                    8,
+                    2,
+                    64
+                  ],
+                  "WY": [
+                    8,
+                    2,
+                    64
+                  ],
+                  "WX": [
+                    8,
+                    2,
+                    64
+                  ],
+                  "YZ": [
+                    8,
+                    2,
+                    64
+                  ],
+                  "XZ": [
+                    8,
+                    2,
+                    64
+                  ],
+                  "XY": [
+                    8,
+                    3,
+                    64
+                  ]
+                },
+                "cross": [
+                  8,
+                  1,
+                  64
+                ]
+              },
+              "read": {
+                "outcome": "different_face",
+                "volume": null
+              }
+            },
+            "altered_cross": {
+              "raw": {
+                "calibration": [
+                  8,
+                  4,
+                  64
+                ],
+                "first": {
+                  "XY": [
+                    8,
+                    2,
+                    64
+                  ],
+                  "XZ": [
+                    8,
+                    2,
+                    64
+                  ],
+                  "OX": [
+                    8,
+                    4,
+                    64
+                  ],
+                  "YZ": [
+                    8,
+                    2,
+                    64
+                  ],
+                  "OY": [
+                    8,
+                    4,
+                    64
+                  ],
+                  "OZ": [
+                    8,
+                    4,
+                    64
+                  ]
+                },
+                "second": {
+                  "WZ": [
+                    8,
+                    2,
+                    64
+                  ],
+                  "WY": [
+                    8,
+                    2,
+                    64
+                  ],
+                  "WX": [
+                    8,
+                    2,
+                    64
+                  ],
+                  "YZ": [
+                    8,
+                    2,
+                    64
+                  ],
+                  "XZ": [
+                    8,
+                    2,
+                    64
+                  ],
+                  "XY": [
+                    8,
+                    2,
+                    64
+                  ]
+                },
+                "cross": [
+                  8,
+                  2,
+                  64
+                ]
+              },
+              "read": {
+                "outcome": "opposition_unverified",
+                "volume": null,
+                "measured_cross2": 2.0
+              }
+            },
+            "after_reunion": {
+              "raw": {
+                "calibration": [
+                  32,
+                  16,
+                  64
+                ],
+                "first": {
+                  "XY": [
+                    32,
+                    0,
+                    64
+                  ],
+                  "XZ": [
+                    32,
+                    0,
+                    64
+                  ],
+                  "OX": [
+                    32,
+                    16,
+                    64
+                  ],
+                  "YZ": [
+                    32,
+                    0,
+                    64
+                  ],
+                  "OY": [
+                    32,
+                    0,
+                    64
+                  ],
+                  "OZ": [
+                    32,
+                    0,
+                    64
+                  ]
+                },
+                "second": {
+                  "WZ": [
+                    32,
+                    0,
+                    64
+                  ],
+                  "WY": [
+                    32,
+                    0,
+                    64
+                  ],
+                  "WX": [
+                    32,
+                    0,
+                    64
+                  ],
+                  "YZ": [
+                    32,
+                    0,
+                    64
+                  ],
+                  "XZ": [
+                    32,
+                    0,
+                    64
+                  ],
+                  "XY": [
+                    32,
+                    0,
+                    64
+                  ]
+                },
+                "cross": [
+                  32,
+                  0,
+                  64
+                ]
+              },
+              "read": {
+                "outcome": "unreachable",
+                "volume": null
+              }
+            }
+          },
+          "first_arrivals": {
+            "OX": 1,
+            "OY": 1,
+            "OZ": 1,
+            "OW": 3,
+            "XY": 2,
+            "XZ": 2,
+            "YZ": 2,
+            "WX": 2,
+            "WY": 2,
+            "WZ": 2
+          },
+          "one_line_arrivals": {
+            "OX": 1,
+            "OY": null,
+            "OZ": null,
+            "OW": null,
+            "XY": null,
+            "XZ": null,
+            "YZ": null,
+            "WX": null,
+            "WY": null,
+            "WZ": null
+          }
+        }
+      },
+      "journal": [
+        {
+          "index": 0,
+          "a2_prefix": "1",
+          "reunions": 0,
+          "releases": 0,
+          "oscillator_tick": 0,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 1,
+          "a2_prefix": "10",
+          "reunions": 1,
+          "releases": 2,
+          "oscillator_tick": 196537,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 2,
+          "a2_prefix": "100",
+          "reunions": 2,
+          "releases": 4,
+          "oscillator_tick": 393075,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 3,
+          "a2_prefix": "1000",
+          "reunions": 3,
+          "releases": 6,
+          "oscillator_tick": 589613,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 4,
+          "a2_prefix": "10000",
+          "reunions": 4,
+          "releases": 8,
+          "oscillator_tick": 786151,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 5,
+          "a2_prefix": "100000",
+          "reunions": 5,
+          "releases": 10,
+          "oscillator_tick": 982689,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 6,
+          "a2_prefix": "1000000",
+          "reunions": 6,
+          "releases": 12,
+          "oscillator_tick": 1179226,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 7,
+          "a2_prefix": "10000000",
+          "reunions": 7,
+          "releases": 14,
+          "oscillator_tick": 1375764,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 8,
+          "a2_prefix": "100000000",
+          "reunions": 8,
+          "releases": 16,
+          "oscillator_tick": 1572302,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 9,
+          "a2_prefix": "1000000000",
+          "reunions": 9,
+          "releases": 18,
+          "oscillator_tick": 1768840,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 10,
+          "a2_prefix": "10000000000",
+          "reunions": 10,
+          "releases": 20,
+          "oscillator_tick": 1965378,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 11,
+          "a2_prefix": "100000000000",
+          "reunions": 11,
+          "releases": 22,
+          "oscillator_tick": 2161916,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 12,
+          "a2_prefix": "1000000000000",
+          "reunions": 12,
+          "releases": 24,
+          "oscillator_tick": 2358453,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 13,
+          "a2_prefix": "10000000000000",
+          "reunions": 13,
+          "releases": 26,
+          "oscillator_tick": 2554991,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 14,
+          "a2_prefix": "100000000000000",
+          "reunions": 14,
+          "releases": 28,
+          "oscillator_tick": 2751529,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 15,
+          "a2_prefix": "1000000000000000",
+          "reunions": 15,
+          "releases": 30,
+          "oscillator_tick": 2948067,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 16,
+          "a2_prefix": "10000000000000000",
+          "reunions": 16,
+          "releases": 32,
+          "oscillator_tick": 3144605,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 17,
+          "a2_prefix": "100000000000000000",
+          "reunions": 17,
+          "releases": 34,
+          "oscillator_tick": 3341142,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 18,
+          "a2_prefix": "1000000000000000000",
+          "reunions": 18,
+          "releases": 36,
+          "oscillator_tick": 3537680,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 19,
+          "a2_prefix": "10000000000000000000",
+          "reunions": 19,
+          "releases": 38,
+          "oscillator_tick": 3734218,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 20,
+          "a2_prefix": "100000000000000000000",
+          "reunions": 20,
+          "releases": 40,
+          "oscillator_tick": 3930756,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 21,
+          "a2_prefix": "1000000000000000000000",
+          "reunions": 21,
+          "releases": 42,
+          "oscillator_tick": 4127294,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 22,
+          "a2_prefix": "10000000000000000000000",
+          "reunions": 22,
+          "releases": 44,
+          "oscillator_tick": 4323832,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 23,
+          "a2_prefix": "100000000000000000000000",
+          "reunions": 23,
+          "releases": 46,
+          "oscillator_tick": 4520369,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 24,
+          "a2_prefix": "1000000000000000000000000",
+          "reunions": 24,
+          "releases": 48,
+          "oscillator_tick": 4716907,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 25,
+          "a2_prefix": "10000000000000000000000000",
+          "reunions": 25,
+          "releases": 50,
+          "oscillator_tick": 4913445,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 26,
+          "a2_prefix": "100000000000000000000000000",
+          "reunions": 26,
+          "releases": 52,
+          "oscillator_tick": 5109983,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 27,
+          "a2_prefix": "1000000000000000000000000000",
+          "reunions": 27,
+          "releases": 54,
+          "oscillator_tick": 5306521,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 28,
+          "a2_prefix": "10000000000000000000000000000",
+          "reunions": 28,
+          "releases": 56,
+          "oscillator_tick": 5503059,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 29,
+          "a2_prefix": "100000000000000000000000000000",
+          "reunions": 29,
+          "releases": 58,
+          "oscillator_tick": 5699596,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 30,
+          "a2_prefix": "1000000000000000000000000000000",
+          "reunions": 30,
+          "releases": 60,
+          "oscillator_tick": 5896134,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 31,
+          "a2_prefix": "10000000000000000000000000000000",
+          "reunions": 31,
+          "releases": 62,
+          "oscillator_tick": 6092672,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 32,
+          "a2_prefix": "100000000000000000000000000000000",
+          "reunions": 32,
+          "releases": 64,
+          "oscillator_tick": 6289210,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 33,
+          "a2_prefix": "1000000000000000000000000000000000",
+          "reunions": 33,
+          "releases": 66,
+          "oscillator_tick": 6485748,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 34,
+          "a2_prefix": "10000000000000000000000000000000000",
+          "reunions": 34,
+          "releases": 68,
+          "oscillator_tick": 6682285,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 35,
+          "a2_prefix": "100000000000000000000000000000000000",
+          "reunions": 35,
+          "releases": 70,
+          "oscillator_tick": 6878823,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 36,
+          "a2_prefix": "1000000000000000000000000000000000000",
+          "reunions": 36,
+          "releases": 72,
+          "oscillator_tick": 7075361,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 37,
+          "a2_prefix": "10000000000000000000000000000000000000",
+          "reunions": 37,
+          "releases": 74,
+          "oscillator_tick": 7271899,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 38,
+          "a2_prefix": "100000000000000000000000000000000000000",
+          "reunions": 38,
+          "releases": 76,
+          "oscillator_tick": 7468437,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 39,
+          "a2_prefix": "1000000000000000000000000000000000000000",
+          "reunions": 39,
+          "releases": 78,
+          "oscillator_tick": 7664975,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 40,
+          "a2_prefix": "10000000000000000000000000000000000000000",
+          "reunions": 40,
+          "releases": 80,
+          "oscillator_tick": 7861512,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 41,
+          "a2_prefix": "100000000000000000000000000000000000000000",
+          "reunions": 41,
+          "releases": 82,
+          "oscillator_tick": 8058050,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 42,
+          "a2_prefix": "1000000000000000000000000000000000000000000",
+          "reunions": 42,
+          "releases": 84,
+          "oscillator_tick": 8254588,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 43,
+          "a2_prefix": "10000000000000000000000000000000000000000000",
+          "reunions": 43,
+          "releases": 86,
+          "oscillator_tick": 8451126,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 44,
+          "a2_prefix": "100000000000000000000000000000000000000000000",
+          "reunions": 44,
+          "releases": 88,
+          "oscillator_tick": 8647664,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 45,
+          "a2_prefix": "1000000000000000000000000000000000000000000000",
+          "reunions": 45,
+          "releases": 90,
+          "oscillator_tick": 8844202,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 46,
+          "a2_prefix": "10000000000000000000000000000000000000000000000",
+          "reunions": 46,
+          "releases": 92,
+          "oscillator_tick": 9040739,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 47,
+          "a2_prefix": "100000000000000000000000000000000000000000000000",
+          "reunions": 47,
+          "releases": 94,
+          "oscillator_tick": 9237277,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 48,
+          "a2_prefix": "1000000000000000000000000000000000000000000000000",
+          "reunions": 48,
+          "releases": 96,
+          "oscillator_tick": 9433815,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 49,
+          "a2_prefix": "10000000000000000000000000000000000000000000000000",
+          "reunions": 49,
+          "releases": 98,
+          "oscillator_tick": 9630353,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 50,
+          "a2_prefix": "100000000000000000000000000000000000000000000000000",
+          "reunions": 50,
+          "releases": 100,
+          "oscillator_tick": 9826891,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 51,
+          "a2_prefix": "1000000000000000000000000000000000000000000000000000",
+          "reunions": 51,
+          "releases": 102,
+          "oscillator_tick": 10023428,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 52,
+          "a2_prefix": "10000000000000000000000000000000000000000000000000000",
+          "reunions": 52,
+          "releases": 104,
+          "oscillator_tick": 10219966,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 53,
+          "a2_prefix": "100000000000000000000000000000000000000000000000000000",
+          "reunions": 53,
+          "releases": 106,
+          "oscillator_tick": 10416504,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 54,
+          "a2_prefix": "1000000000000000000000000000000000000000000000000000000",
+          "reunions": 54,
+          "releases": 108,
+          "oscillator_tick": 10613042,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 55,
+          "a2_prefix": "10000000000000000000000000000000000000000000000000000000",
+          "reunions": 55,
+          "releases": 110,
+          "oscillator_tick": 10809580,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 56,
+          "a2_prefix": "100000000000000000000000000000000000000000000000000000000",
+          "reunions": 56,
+          "releases": 112,
+          "oscillator_tick": 11006118,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 57,
+          "a2_prefix": "1000000000000000000000000000000000000000000000000000000000",
+          "reunions": 57,
+          "releases": 114,
+          "oscillator_tick": 11202655,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 58,
+          "a2_prefix": "10000000000000000000000000000000000000000000000000000000000",
+          "reunions": 58,
+          "releases": 116,
+          "oscillator_tick": 11399193,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 59,
+          "a2_prefix": "100000000000000000000000000000000000000000000000000000000000",
+          "reunions": 59,
+          "releases": 118,
+          "oscillator_tick": 11595731,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 60,
+          "a2_prefix": "1000000000000000000000000000000000000000000000000000000000000",
+          "reunions": 60,
+          "releases": 120,
+          "oscillator_tick": 11792269,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 61,
+          "a2_prefix": "10000000000000000000000000000000000000000000000000000000000000",
+          "reunions": 61,
+          "releases": 122,
+          "oscillator_tick": 11988807,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 62,
+          "a2_prefix": "100000000000000000000000000000000000000000000000000000000000000",
+          "reunions": 62,
+          "releases": 124,
+          "oscillator_tick": 12185345,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 63,
+          "a2_prefix": "1000000000000000000000000000000000000000000000000000000000000000",
+          "reunions": 63,
+          "releases": 126,
+          "oscillator_tick": 12381882,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        },
+        {
+          "index": 64,
+          "a2_prefix": "10000000000000000000000000000000000000000000000000000000000000000",
+          "reunions": 64,
+          "releases": 128,
+          "oscillator_tick": 12578420,
+          "packet_sha256": "f3a9c4c77009309ec2d3e5f9abf97c8b2802f5d4bf683f648a52030c66722253",
+          "cell_pair_volume": 0.5
+        }
+      ],
+      "prior_clock_matching_indices": [
+        0,
+        1,
+        2,
+        64
+      ],
+      "native_quadruples": 975,
+      "intrinsic_positive_tetrahedra": 0,
+      "full_shell_volume": null,
+      "independent_areal_radius": null
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "429b54d4ce78441e4049092628637983150ea537d09edbded77589110f20f324"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Полные ячейки проходят проверку положительности, сопоставление трёх сторон общей грани и проверку противоположных сторон. Разрыв одного поперечного канала лишает связности. Контроли и деформация различимы при неизменной калибровке. Независимая метка при единичном времени прохода каждого разрешённого ребра должна различать чисто продольный ход и путь между копиями. Сверяются все десять первых приходов.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Два новых поперечных регистра, правило распространения и калибровка длины по затуханию заданы дополнительно. Измерение выполняется на копиях моментального среза. Пара ячеек не задаёт замкнутую трёхсферу, геодезический диаметр и физический радиус BH1."
+    ],
+    "next_test": "Приготовить поперечный перенос из локальных состояний материи и проверить его независимую длину, затем замкнуть срез и измерить его диаметр и сумму неперекрывающихся ячеек."
+  }
+}
