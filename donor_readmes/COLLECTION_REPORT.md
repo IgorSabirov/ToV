@@ -53,3 +53,16 @@ No semantic/textual analysis has been performed in this corpus. Analysis begins 
 The G block was separately enumerated using recursive Git trees at pinned commits. The capture contains **33 README-prefixed files** across 10 repositories: G01 (5), G02 (9), G03 (1), G04 (1), G05 (4), G06 (1), G08 (1), G09 (1), G10 (9), and G11 (1). G07 (the `analysis/CCC_TL_REVIEW_20261112` project directory in vm-lab) has no README in that directory at the pinned commit; unrelated repository README files were not misattributed to G07.
 
 This completes recursive README discovery and text capture for the G block's recorded GitHub repositories. The capture does not claim that every README is semantically relevant to the matter-backreaction question: upstream dependency and bundled-library README files are retained verbatim to preserve the requested source corpus. Git blob SHAs identify upstream Git objects; they are not byte-level SHA-256 checksums. Independent SHA-256 verification remains a separate integrity task.
+
+
+## Spatial block follow-up — 2026-12-01
+
+- Revalidated repository availability for all ten S entries: nine public repositories resolve; the supplied S05 repository URL returns HTTP 404. This is a URL-resolution result, not proof that no alternate source exists.
+- Captured all five MILC root README variants and one nested file, `smooth_inst/README.smooth_inst.04oct01`, with upstream Git blob SHA recorded in the manifest.
+- Checked GitHub code-search results for README references in the nine resolvable S repositories. This identified the MILC nested README above. Code search is not a recursive Git tree listing and cannot certify that no additional README files exist.
+- S10 (Area-Regge-Calculus) resolves as a repository, but no root README was retrievable under the tested names. Recursive inventory remains unverified.
+- The SHA-256 column remains unverified: Git blob SHA-1 values are not SHA-256 checksums. No SHA-256 values have been fabricated.
+
+### S-block completion decision
+
+**NOT COMPLETE — source-tree enumeration and byte-level SHA-256 remain open.** The current capture is saved and traceable, but it must not be represented as an exhaustive recursive README corpus.
