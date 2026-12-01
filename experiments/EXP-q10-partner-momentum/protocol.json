@@ -1,0 +1,51 @@
+{
+  "id": "EXP-q10-partner-momentum",
+  "version": 1,
+  "question_ids": [
+    "Q-04",
+    "Q-07"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130",
+    "SRC-CONE-CLOCK"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q10-meeting-pulse/native.py",
+    "experiments/EXP-q10-meeting-pulse/optics.py",
+    "experiments/EXP-q10-lorentz/axis.py",
+    "experiments/EXP-q10-local-arrival/arrival.py",
+    "experiments/EXP-q10-lorentz/seams.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt",
+    "experiments/EXP-q10-local-arrival/check.py",
+    "experiments/EXP-q10-partner-memory/check.py",
+    "experiments/EXP-q10-partner-neighborhood/reader.py",
+    "experiments/EXP-q10-partner-neighborhood/check.py",
+    "experiments/EXP-q10-partner-momentum/readout.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-partner-momentum/PLAN.md",
+    "experiments/EXP-q10-partner-momentum/lookup.json",
+    "experiments/EXP-q10-partner-neighborhood/orbit-lookup.json"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Ответ о принадлежности b₁ по пяти именам, местной занятости и точному знаковому импульсу j.",
+  "criterion": "Сверить таблицу со всей исходной орбитой, учесть все исходы переноса при d=2,3 и проверить совпадения входов с разным ответом.",
+  "argument": "Сравнить с прежним читателем на одних срезах. Незнакомые входы считать отдельно от неверных решений. Эталон задаёт независимый перенос портов.",
+  "limit": "Конечное семейство приготовлений с двумя носителями. Приборная регистрация и связь с фокусировкой остаются открытыми.",
+  "next_test": "По итогам определить, какая дополнительная информация различает наблюдаемые столкновения или даёт решение для незнакомых входов."
+}

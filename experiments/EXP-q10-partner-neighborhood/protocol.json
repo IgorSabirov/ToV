@@ -1,0 +1,48 @@
+{
+  "id": "EXP-q10-partner-neighborhood",
+  "version": 1,
+  "question_ids": [
+    "Q-04",
+    "Q-07"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130",
+    "SRC-CONE-CLOCK"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q10-meeting-pulse/native.py",
+    "experiments/EXP-q10-meeting-pulse/optics.py",
+    "experiments/EXP-q10-lorentz/axis.py",
+    "experiments/EXP-q10-local-arrival/arrival.py",
+    "experiments/EXP-q10-lorentz/seams.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt",
+    "experiments/EXP-q10-local-arrival/check.py",
+    "experiments/EXP-q10-partner-memory/check.py",
+    "experiments/EXP-q10-partner-neighborhood/reader.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-partner-neighborhood/PLAN.md",
+    "experiments/EXP-q10-partner-neighborhood/orbit-lookup.json"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Радиус доступной окрестности, полнота материального состояния, принадлежность b₁ на замкнутой орбите и ошибки при переносе.",
+  "criterion": "Проверить полный возврат отмеченного кольца, предъявить неразличимые входы для более узких наблюдений, сверить все решения фиксированной таблицы на орбите и зарегистрировать исходы переноса.",
+  "argument": "Сравнить ориентированные окрестности с точностью до переименования, сертифицировать период полным состоянием и раздельно учитывать неизвестные и ошибочные ответы.",
+  "limit": "Справочник построен для одного именованного приготовления и двух носителей. Физическая доступность деревьев соседних узлов и оптический закон открыты.",
+  "next_test": "Найти правило по строению соседних имён, которое переносится между приготовлениями, либо предъявить совпадающие пространственные входы с разной принадлежностью."
+}

@@ -1,0 +1,1102 @@
+{
+  "run_id": "RUN-20261201-67e4f38f728c",
+  "experiment_id": "EXP-q10-partner-own-word",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "413cc9b428622018e1a1068a273ebcb30f392b9c",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q10-partner-own-word/protocol.json",
+        "sha256": "4b9d60b002822c3b6e12ffb1b205bf44e942c7083efe9919c2b45ce859d6599c"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-own-word/check.py",
+        "sha256": "7b4c902c4cccb1c52b5be01193925ed9f444f60c406236ceb82aeedfca765d0a"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q10-meeting-pulse/native.py",
+        "sha256": "3b8206a293d29d70db4bdb53c12e34a476b52296397922de64e02a63c7efabbb"
+      },
+      {
+        "path": "experiments/EXP-q10-meeting-pulse/optics.py",
+        "sha256": "95d8c345215274a8bb8d15f29e34f2d437ed7b52dd8a083ca99c5ffb47310b64"
+      },
+      {
+        "path": "experiments/EXP-q10-lorentz/axis.py",
+        "sha256": "202ef9b51c07569c2559587058d0d9bdb6c9b606fe9ac00004e70fc8fd4cf82e"
+      },
+      {
+        "path": "experiments/EXP-q10-local-arrival/arrival.py",
+        "sha256": "54dff70b5830919823759c4fc1d1a5c075ef3f075c3760de34df0b351722a15b"
+      },
+      {
+        "path": "experiments/EXP-q10-lorentz/seams.py",
+        "sha256": "39d942e722b6933550d5970a75d60ad20dc5e8b0ee0973b4b5b8425a4fc4d7b5"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/check.py",
+        "sha256": "f107c4897709a6d39418f0a213caa0fa950b9edc26bfced3eb5c6afb1cd09c96"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      },
+      {
+        "path": "experiments/EXP-q10-local-arrival/check.py",
+        "sha256": "85a8bea4849c0188308d8e9b5486f26acc82ed1609a974104ab352179eabe165"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-memory/check.py",
+        "sha256": "32f72746e5ecf8d59b416501d4374e4a2f3f88a53b38c36f9a8d1e5fa8a6339f"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-neighborhood/reader.py",
+        "sha256": "b3b13eabf86a139d5e3c6bddd68be993a7d1238eba0e29cc8c77e707b2b1030c"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-neighborhood/check.py",
+        "sha256": "03a87bbcff230f7c51c92acc2f42132e63b37a4a3a3cb3676d4f81a01b559aed"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-momentum/readout.py",
+        "sha256": "6f17b305205ccb601738228073eb089f2d471a27418127d188f729591def9ec1"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-second-port/second_port.py",
+        "sha256": "014542688a349ff6b3d5752d1a1c37ae7f4566bddc8b589ad729b303efc075c4"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-b2-structure/structure.py",
+        "sha256": "a9afdd99ab30081e5bb1de9447293c1d452d9ad5c4be124575d75f65e7eea2f7"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-b2-structure/empty_port.py",
+        "sha256": "a29e8338a760750ad51a18fa8daa85347c6a4efd45f7db2b324617dc428e8c13"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-origin/origin.py",
+        "sha256": "fb44e49dbdbbc17577309958e490779801695eed919f89866655ed5bf33bfef2"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-own-word/word_reader.py",
+        "sha256": "cd1fc50d39ed81e7967f7cfe8d0398f8b3e1b8ea679a649d2c817e821c18cd91"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "4b9d60b002822c3b6e12ffb1b205bf44e942c7083efe9919c2b45ce859d6599c",
+    "config_path": "experiments/EXP-q10-partner-own-word/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q10-partner-own-word/PLAN.md",
+        "sha256": "4337e633403e5fb158177482f55648f8c090f65b679b2751042721793ccbcedb"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-own-word/predictions.json",
+        "sha256": "991aa078179397738dc5f5777e883c1c84ca649d8cbaf35137d8705b26ff7be7"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-second-port/lookup.json",
+        "sha256": "b0344ea8d337d086c79e5be53da938995317d2f39eac6e389cf122d4ae49a5ea"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q10-partner-own-word/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-12-01T05:18:37.776093+00:00",
+    "finished_at_utc": "2026-12-01T05:18:39.051930+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "profile": "fast",
+      "assertions": {
+        "calibration_verified": true,
+        "blind_forecasts_verified": true,
+        "complete_grid": true,
+        "material_owners_and_parity_agree": true
+      },
+      "training_keys": 126,
+      "preparations": {
+        "reference": 60,
+        "impulse": 84,
+        "spectator": 100,
+        "energy": 24
+      },
+      "scored": {
+        "reference": 5880,
+        "impulse": 4200,
+        "spectator": 5000,
+        "energy": 2352
+      },
+      "archive_without_word_mixed": 0,
+      "blind": {
+        "totals": {
+          "unknown": 7,
+          "correct_yes": 16,
+          "false_yes": 13,
+          "correct_no": 16,
+          "false_no": 12
+        },
+        "verification": [
+          {
+            "h": 1,
+            "reader": 1,
+            "truth": true,
+            "outcome": "unknown"
+          },
+          {
+            "h": 5,
+            "reader": 0,
+            "truth": true,
+            "outcome": "correct_yes"
+          },
+          {
+            "h": 6,
+            "reader": 0,
+            "truth": true,
+            "outcome": "correct_yes"
+          },
+          {
+            "h": 9,
+            "reader": 0,
+            "truth": false,
+            "outcome": "false_yes"
+          },
+          {
+            "h": 9,
+            "reader": 1,
+            "truth": false,
+            "outcome": "correct_no"
+          },
+          {
+            "h": 10,
+            "reader": 0,
+            "truth": false,
+            "outcome": "correct_no"
+          },
+          {
+            "h": 12,
+            "reader": 0,
+            "truth": false,
+            "outcome": "correct_no"
+          },
+          {
+            "h": 13,
+            "reader": 1,
+            "truth": true,
+            "outcome": "correct_yes"
+          },
+          {
+            "h": 19,
+            "reader": 0,
+            "truth": true,
+            "outcome": "false_no"
+          },
+          {
+            "h": 20,
+            "reader": 0,
+            "truth": true,
+            "outcome": "false_no"
+          },
+          {
+            "h": 21,
+            "reader": 1,
+            "truth": false,
+            "outcome": "false_yes"
+          },
+          {
+            "h": 22,
+            "reader": 1,
+            "truth": false,
+            "outcome": "false_yes"
+          },
+          {
+            "h": 27,
+            "reader": 0,
+            "truth": false,
+            "outcome": "false_yes"
+          },
+          {
+            "h": 29,
+            "reader": 1,
+            "truth": true,
+            "outcome": "false_no"
+          },
+          {
+            "h": 30,
+            "reader": 1,
+            "truth": true,
+            "outcome": "false_no"
+          },
+          {
+            "h": 32,
+            "reader": 1,
+            "truth": true,
+            "outcome": "correct_yes"
+          },
+          {
+            "h": 3,
+            "reader": 0,
+            "truth": true,
+            "outcome": "correct_yes"
+          },
+          {
+            "h": 3,
+            "reader": 1,
+            "truth": true,
+            "outcome": "false_no"
+          },
+          {
+            "h": 4,
+            "reader": 1,
+            "truth": true,
+            "outcome": "false_no"
+          },
+          {
+            "h": 9,
+            "reader": 0,
+            "truth": false,
+            "outcome": "correct_no"
+          },
+          {
+            "h": 9,
+            "reader": 1,
+            "truth": false,
+            "outcome": "false_yes"
+          },
+          {
+            "h": 10,
+            "reader": 0,
+            "truth": false,
+            "outcome": "correct_no"
+          },
+          {
+            "h": 10,
+            "reader": 1,
+            "truth": false,
+            "outcome": "false_yes"
+          },
+          {
+            "h": 15,
+            "reader": 0,
+            "truth": true,
+            "outcome": "correct_yes"
+          },
+          {
+            "h": 16,
+            "reader": 0,
+            "truth": true,
+            "outcome": "correct_yes"
+          },
+          {
+            "h": 17,
+            "reader": 1,
+            "truth": true,
+            "outcome": "correct_yes"
+          },
+          {
+            "h": 18,
+            "reader": 0,
+            "truth": true,
+            "outcome": "false_no"
+          },
+          {
+            "h": 18,
+            "reader": 1,
+            "truth": true,
+            "outcome": "correct_yes"
+          },
+          {
+            "h": 23,
+            "reader": 0,
+            "truth": false,
+            "outcome": "unknown"
+          },
+          {
+            "h": 23,
+            "reader": 1,
+            "truth": false,
+            "outcome": "false_yes"
+          },
+          {
+            "h": 24,
+            "reader": 1,
+            "truth": false,
+            "outcome": "false_yes"
+          },
+          {
+            "h": 29,
+            "reader": 0,
+            "truth": true,
+            "outcome": "correct_yes"
+          },
+          {
+            "h": 0,
+            "reader": 0,
+            "truth": false,
+            "outcome": "false_yes"
+          },
+          {
+            "h": 0,
+            "reader": 1,
+            "truth": false,
+            "outcome": "correct_no"
+          },
+          {
+            "h": 1,
+            "reader": 1,
+            "truth": true,
+            "outcome": "false_no"
+          },
+          {
+            "h": 5,
+            "reader": 0,
+            "truth": true,
+            "outcome": "false_no"
+          },
+          {
+            "h": 7,
+            "reader": 1,
+            "truth": false,
+            "outcome": "correct_no"
+          },
+          {
+            "h": 9,
+            "reader": 0,
+            "truth": false,
+            "outcome": "false_yes"
+          },
+          {
+            "h": 10,
+            "reader": 0,
+            "truth": false,
+            "outcome": "false_yes"
+          },
+          {
+            "h": 12,
+            "reader": 0,
+            "truth": false,
+            "outcome": "correct_no"
+          },
+          {
+            "h": 13,
+            "reader": 1,
+            "truth": true,
+            "outcome": "unknown"
+          },
+          {
+            "h": 14,
+            "reader": 1,
+            "truth": true,
+            "outcome": "unknown"
+          },
+          {
+            "h": 19,
+            "reader": 0,
+            "truth": true,
+            "outcome": "false_no"
+          },
+          {
+            "h": 21,
+            "reader": 1,
+            "truth": false,
+            "outcome": "unknown"
+          },
+          {
+            "h": 22,
+            "reader": 1,
+            "truth": false,
+            "outcome": "unknown"
+          },
+          {
+            "h": 24,
+            "reader": 1,
+            "truth": false,
+            "outcome": "unknown"
+          },
+          {
+            "h": 25,
+            "reader": 0,
+            "truth": false,
+            "outcome": "correct_no"
+          },
+          {
+            "h": 26,
+            "reader": 0,
+            "truth": false,
+            "outcome": "correct_no"
+          },
+          {
+            "h": 0,
+            "reader": 0,
+            "truth": false,
+            "outcome": "correct_no"
+          },
+          {
+            "h": 0,
+            "reader": 1,
+            "truth": false,
+            "outcome": "correct_no"
+          },
+          {
+            "h": 3,
+            "reader": 0,
+            "truth": true,
+            "outcome": "correct_yes"
+          },
+          {
+            "h": 3,
+            "reader": 1,
+            "truth": true,
+            "outcome": "false_no"
+          },
+          {
+            "h": 4,
+            "reader": 0,
+            "truth": true,
+            "outcome": "correct_yes"
+          },
+          {
+            "h": 4,
+            "reader": 1,
+            "truth": true,
+            "outcome": "false_no"
+          },
+          {
+            "h": 9,
+            "reader": 0,
+            "truth": false,
+            "outcome": "false_yes"
+          },
+          {
+            "h": 9,
+            "reader": 1,
+            "truth": false,
+            "outcome": "correct_no"
+          },
+          {
+            "h": 10,
+            "reader": 0,
+            "truth": false,
+            "outcome": "false_yes"
+          },
+          {
+            "h": 10,
+            "reader": 1,
+            "truth": false,
+            "outcome": "correct_no"
+          },
+          {
+            "h": 17,
+            "reader": 0,
+            "truth": true,
+            "outcome": "correct_yes"
+          },
+          {
+            "h": 17,
+            "reader": 1,
+            "truth": true,
+            "outcome": "correct_yes"
+          },
+          {
+            "h": 21,
+            "reader": 0,
+            "truth": false,
+            "outcome": "correct_no"
+          },
+          {
+            "h": 21,
+            "reader": 1,
+            "truth": false,
+            "outcome": "correct_no"
+          },
+          {
+            "h": 27,
+            "reader": 1,
+            "truth": true,
+            "outcome": "correct_yes"
+          },
+          {
+            "h": 29,
+            "reader": 0,
+            "truth": true,
+            "outcome": "correct_yes"
+          }
+        ]
+      },
+      "scores": {
+        "reference_d2": {
+          "empty_correct": 2070,
+          "unknown": 315,
+          "false_yes": 194,
+          "false_no": 120,
+          "correct_no": 144,
+          "correct_yes": 97
+        },
+        "reference_d3": {
+          "empty_correct": 2056,
+          "correct_yes": 260,
+          "false_yes": 94,
+          "correct_no": 234,
+          "unknown": 144,
+          "false_no": 152
+        },
+        "impulse_d2": {
+          "empty_correct": 1496,
+          "unknown": 180,
+          "false_no": 88,
+          "false_yes": 119,
+          "correct_yes": 93,
+          "correct_no": 124
+        },
+        "impulse_d3": {
+          "empty_correct": 1500,
+          "correct_yes": 162,
+          "false_yes": 122,
+          "correct_no": 98,
+          "false_no": 158,
+          "unknown": 60
+        },
+        "spectator_d2": {
+          "empty_correct": 1810,
+          "unknown": 286,
+          "correct_yes": 91,
+          "false_no": 155,
+          "correct_no": 76,
+          "false_yes": 82
+        },
+        "spectator_d3": {
+          "empty_correct": 1836,
+          "correct_yes": 164,
+          "false_no": 106,
+          "unknown": 162,
+          "correct_no": 122,
+          "false_yes": 110
+        },
+        "energy_d2": {
+          "empty_correct": 812,
+          "unknown": 90,
+          "false_yes": 104,
+          "false_no": 73,
+          "correct_no": 58,
+          "correct_yes": 39
+        },
+        "energy_d3": {
+          "empty_correct": 804,
+          "correct_yes": 204,
+          "false_yes": 48,
+          "correct_no": 120
+        }
+      },
+      "subgroups": {
+        "reference_d2_word3": {
+          "unknown": 175,
+          "false_yes": 92,
+          "false_no": 85,
+          "correct_no": 87,
+          "correct_yes": 34
+        },
+        "reference_d2_word7": {
+          "false_yes": 51,
+          "unknown": 65,
+          "correct_yes": 25,
+          "false_no": 25,
+          "correct_no": 28
+        },
+        "reference_d2_word15": {
+          "correct_no": 7,
+          "unknown": 27,
+          "false_no": 2,
+          "correct_yes": 7,
+          "false_yes": 3
+        },
+        "reference_d2_word11": {
+          "false_no": 8,
+          "correct_yes": 31,
+          "unknown": 48,
+          "correct_no": 22,
+          "false_yes": 48
+        },
+        "reference_d2_charged_empty": {
+          "unknown": 6,
+          "correct_no": 6,
+          "correct_yes": 2
+        },
+        "reference_d3_word3": {
+          "correct_yes": 194,
+          "false_yes": 30,
+          "correct_no": 146,
+          "false_no": 54,
+          "unknown": 78
+        },
+        "reference_d3_word7": {
+          "correct_no": 44,
+          "correct_yes": 50,
+          "unknown": 54,
+          "false_no": 16,
+          "false_yes": 26
+        },
+        "reference_d3_charged_empty": {
+          "unknown": 26,
+          "false_no": 6,
+          "correct_yes": 12,
+          "correct_no": 12,
+          "false_yes": 4
+        },
+        "reference_d3_word11": {
+          "false_yes": 32,
+          "false_no": 64,
+          "correct_no": 38,
+          "correct_yes": 12,
+          "unknown": 8
+        },
+        "reference_d3_word15": {
+          "false_no": 18,
+          "false_yes": 6,
+          "correct_no": 6,
+          "correct_yes": 4,
+          "unknown": 4
+        },
+        "impulse_d2_word3": {
+          "unknown": 76,
+          "false_no": 70,
+          "false_yes": 65,
+          "correct_yes": 36,
+          "correct_no": 70
+        },
+        "impulse_d2_word7": {
+          "unknown": 41,
+          "false_no": 6,
+          "correct_yes": 9,
+          "false_yes": 22,
+          "correct_no": 18
+        },
+        "impulse_d2_word11": {
+          "correct_yes": 48,
+          "correct_no": 30,
+          "false_yes": 30,
+          "unknown": 24,
+          "false_no": 4
+        },
+        "impulse_d2_word15": {
+          "unknown": 39,
+          "correct_no": 6,
+          "false_no": 8,
+          "false_yes": 2
+        },
+        "impulse_d3_word3": {
+          "correct_yes": 112,
+          "false_yes": 78,
+          "correct_no": 60,
+          "false_no": 58,
+          "unknown": 44
+        },
+        "impulse_d3_word7": {
+          "correct_yes": 28,
+          "correct_no": 10,
+          "false_no": 24,
+          "unknown": 8,
+          "false_yes": 16
+        },
+        "impulse_d3_charged_empty": {
+          "false_no": 8,
+          "correct_no": 10,
+          "correct_yes": 12,
+          "false_yes": 8,
+          "unknown": 2
+        },
+        "impulse_d3_word11": {
+          "false_no": 56,
+          "false_yes": 24,
+          "correct_yes": 12,
+          "correct_no": 24,
+          "unknown": 4
+        },
+        "impulse_d3_word15": {
+          "unknown": 4,
+          "false_no": 20,
+          "correct_yes": 10,
+          "false_yes": 4,
+          "correct_no": 4
+        },
+        "spectator_d2_word3": {
+          "unknown": 154,
+          "correct_yes": 39,
+          "false_no": 85,
+          "false_yes": 28,
+          "correct_no": 40
+        },
+        "spectator_d2_word7": {
+          "correct_yes": 28,
+          "correct_no": 24,
+          "false_no": 62,
+          "unknown": 90,
+          "false_yes": 42
+        },
+        "spectator_d2_word11": {
+          "unknown": 14,
+          "correct_no": 6,
+          "correct_yes": 8,
+          "false_no": 8,
+          "false_yes": 12
+        },
+        "spectator_d2_charged_empty": {
+          "correct_yes": 4,
+          "correct_no": 4,
+          "false_yes": 2,
+          "false_no": 1
+        },
+        "spectator_d2_word15": {
+          "unknown": 28,
+          "correct_no": 6,
+          "correct_yes": 16
+        },
+        "spectator_d3_word3": {
+          "correct_yes": 90,
+          "false_no": 44,
+          "unknown": 66,
+          "false_yes": 52,
+          "correct_no": 78
+        },
+        "spectator_d3_word7": {
+          "unknown": 78,
+          "correct_no": 42,
+          "correct_yes": 58,
+          "false_yes": 50,
+          "false_no": 32
+        },
+        "spectator_d3_charged_empty": {
+          "false_no": 18,
+          "correct_no": 18,
+          "correct_yes": 20,
+          "false_yes": 22,
+          "unknown": 26
+        },
+        "spectator_d3_word15": {
+          "correct_yes": 16,
+          "false_yes": 4,
+          "unknown": 6,
+          "false_no": 14,
+          "correct_no": 2
+        },
+        "spectator_d3_word11": {
+          "false_no": 16,
+          "false_yes": 4,
+          "unknown": 12
+        },
+        "energy_d2_word3": {
+          "unknown": 70,
+          "false_yes": 92,
+          "false_no": 70,
+          "correct_no": 54,
+          "correct_yes": 32
+        },
+        "energy_d2_word7": {
+          "false_yes": 12,
+          "unknown": 20,
+          "correct_yes": 7,
+          "correct_no": 4,
+          "false_no": 3
+        },
+        "energy_d3_word3": {
+          "correct_yes": 192,
+          "false_yes": 48,
+          "correct_no": 108
+        },
+        "energy_d3_word7": {
+          "correct_no": 12,
+          "correct_yes": 12
+        }
+      },
+      "transitions_old_distance_primary": {
+        "reference_d2": {
+          "unknown/unknown/unknown": 266,
+          "false_yes/false_yes/false_yes": 122,
+          "false_no/false_no/false_no": 100,
+          "correct_no/correct_no/correct_no": 103,
+          "unknown/correct_yes/correct_yes": 11,
+          "unknown/false_no/false_no": 10,
+          "false_yes/correct_no/correct_no": 8,
+          "unknown/false_yes/false_yes": 19,
+          "correct_yes/correct_yes/correct_yes": 39,
+          "correct_no/unknown/unknown": 19,
+          "correct_yes/unknown/unknown": 10,
+          "false_no/correct_yes/correct_yes": 9,
+          "false_yes/false_yes/correct_no": 28,
+          "correct_yes/correct_yes/false_no": 10,
+          "unknown/correct_no/correct_no": 4,
+          "false_no/false_no/correct_yes": 20,
+          "false_yes/unknown/unknown": 12,
+          "false_no/unknown/unknown": 8,
+          "correct_no/false_yes/false_yes": 2,
+          "correct_no/false_yes/correct_no": 1,
+          "false_yes/correct_no/false_yes": 3,
+          "correct_no/correct_no/false_yes": 45,
+          "unknown/false_no/correct_yes": 14,
+          "unknown/correct_no/false_yes": 3,
+          "correct_yes/false_no/correct_yes": 4
+        },
+        "reference_d3": {
+          "correct_yes/correct_yes/correct_yes": 230,
+          "false_yes/false_yes/false_yes": 50,
+          "correct_no/correct_no/correct_no": 186,
+          "unknown/unknown/unknown": 110,
+          "false_no/false_no/false_no": 60,
+          "false_no/unknown/unknown": 12,
+          "unknown/correct_yes/correct_yes": 14,
+          "correct_no/unknown/unknown": 6,
+          "correct_no/correct_no/false_yes": 38,
+          "correct_yes/false_no/false_no": 8,
+          "correct_yes/correct_yes/false_no": 82,
+          "unknown/false_no/false_no": 2,
+          "correct_yes/unknown/unknown": 4,
+          "false_yes/false_yes/correct_no": 44,
+          "false_no/false_no/correct_yes": 16,
+          "correct_no/false_yes/false_yes": 6,
+          "false_yes/unknown/unknown": 12,
+          "unknown/correct_no/correct_no": 4
+        },
+        "impulse_d2": {
+          "unknown/unknown/unknown": 156,
+          "unknown/false_no/false_no": 30,
+          "false_yes/false_yes/false_yes": 82,
+          "unknown/correct_yes/correct_yes": 8,
+          "false_no/false_no/false_no": 45,
+          "correct_no/correct_no/correct_no": 76,
+          "unknown/false_yes/false_yes": 5,
+          "correct_yes/unknown/unknown": 1,
+          "unknown/correct_no/correct_no": 12,
+          "unknown/false_no/correct_yes": 20,
+          "false_yes/false_yes/correct_no": 36,
+          "false_no/false_no/correct_yes": 28,
+          "correct_no/correct_no/false_yes": 26,
+          "correct_yes/correct_yes/correct_yes": 37,
+          "false_yes/unknown/unknown": 11,
+          "unknown/correct_no/false_yes": 6,
+          "correct_no/unknown/unknown": 10,
+          "unknown/correct_yes/false_no": 4,
+          "correct_yes/false_no/false_no": 1,
+          "correct_yes/correct_yes/false_no": 4,
+          "false_no/unknown/unknown": 2,
+          "false_no/correct_yes/false_no": 4
+        },
+        "impulse_d3": {
+          "correct_yes/correct_yes/correct_yes": 140,
+          "false_yes/false_yes/false_yes": 88,
+          "correct_no/correct_no/correct_no": 68,
+          "false_no/false_no/false_no": 82,
+          "unknown/unknown/unknown": 54,
+          "unknown/correct_no/correct_no": 2,
+          "correct_yes/correct_yes/false_no": 76,
+          "correct_no/correct_no/false_yes": 28,
+          "false_no/false_no/correct_yes": 22,
+          "false_yes/false_yes/correct_no": 28,
+          "correct_no/false_yes/false_yes": 6,
+          "correct_no/unknown/unknown": 6
+        },
+        "spectator_d2": {
+          "unknown/unknown/unknown": 270,
+          "correct_yes/correct_yes/correct_yes": 58,
+          "false_no/false_no/false_no": 134,
+          "correct_no/correct_no/correct_no": 54,
+          "unknown/correct_yes/correct_yes": 8,
+          "unknown/false_yes/false_yes": 30,
+          "false_yes/false_yes/false_yes": 36,
+          "correct_yes/false_no/false_no": 9,
+          "false_yes/false_yes/correct_no": 12,
+          "unknown/correct_no/correct_no": 6,
+          "false_yes/correct_no/correct_no": 4,
+          "correct_no/unknown/unknown": 12,
+          "false_yes/unknown/unknown": 4,
+          "false_no/false_no/correct_yes": 24,
+          "false_no/correct_yes/correct_yes": 1,
+          "correct_yes/correct_yes/false_no": 8,
+          "correct_no/correct_no/false_yes": 12,
+          "unknown/false_no/false_no": 4,
+          "correct_no/false_yes/false_yes": 4
+        },
+        "spectator_d3": {
+          "correct_yes/correct_yes/correct_yes": 144,
+          "false_no/false_no/false_no": 62,
+          "unknown/unknown/unknown": 136,
+          "correct_no/correct_no/correct_no": 108,
+          "false_yes/false_yes/false_yes": 84,
+          "correct_no/false_yes/false_yes": 12,
+          "unknown/false_yes/false_yes": 6,
+          "unknown/correct_no/correct_no": 8,
+          "false_no/false_no/correct_yes": 14,
+          "correct_no/correct_no/false_yes": 8,
+          "correct_no/unknown/unknown": 4,
+          "correct_yes/unknown/unknown": 10,
+          "false_yes/correct_no/correct_no": 4,
+          "correct_yes/correct_yes/false_no": 26,
+          "false_no/unknown/unknown": 2,
+          "false_yes/unknown/unknown": 10,
+          "unknown/correct_yes/correct_yes": 4,
+          "unknown/false_no/false_no": 10,
+          "false_yes/false_yes/correct_no": 2,
+          "correct_yes/false_no/false_no": 4,
+          "correct_yes/false_no/correct_yes": 2,
+          "unknown/correct_yes/false_no": 4
+        },
+        "energy_d2": {
+          "unknown/unknown/unknown": 77,
+          "false_yes/false_yes/false_yes": 96,
+          "false_no/false_no/false_no": 61,
+          "correct_no/correct_no/correct_no": 54,
+          "correct_yes/correct_yes/correct_yes": 30,
+          "unknown/correct_yes/correct_yes": 9,
+          "unknown/false_no/false_no": 10,
+          "false_yes/correct_no/correct_no": 4,
+          "unknown/false_yes/false_yes": 8,
+          "correct_yes/false_no/false_no": 2,
+          "correct_no/unknown/unknown": 9,
+          "correct_yes/unknown/unknown": 2,
+          "false_no/unknown/unknown": 2
+        },
+        "energy_d3": {
+          "correct_yes/correct_yes/correct_yes": 204,
+          "false_yes/false_yes/false_yes": 48,
+          "correct_no/correct_no/correct_no": 120
+        }
+      },
+      "classes": {
+        "reference_d2": {
+          "keys": 334,
+          "mixed": 0,
+          "unavoidable_errors": 0,
+          "mixed_empty_second_b1_with_b2": 0
+        },
+        "reference": {
+          "keys": 527,
+          "mixed": 0,
+          "unavoidable_errors": 0,
+          "mixed_empty_second_b1_with_b2": 0
+        },
+        "union": {
+          "keys": 1260,
+          "mixed": 0,
+          "unavoidable_errors": 0,
+          "mixed_empty_second_b1_with_b2": 0
+        },
+        "reference_d3": {
+          "keys": 193,
+          "mixed": 0,
+          "unavoidable_errors": 0,
+          "mixed_empty_second_b1_with_b2": 0
+        },
+        "impulse_d2": {
+          "keys": 204,
+          "mixed": 0,
+          "unavoidable_errors": 0,
+          "mixed_empty_second_b1_with_b2": 0
+        },
+        "impulse": {
+          "keys": 337,
+          "mixed": 0,
+          "unavoidable_errors": 0,
+          "mixed_empty_second_b1_with_b2": 0
+        },
+        "impulse_d3": {
+          "keys": 133,
+          "mixed": 0,
+          "unavoidable_errors": 0,
+          "mixed_empty_second_b1_with_b2": 0
+        },
+        "spectator_d2": {
+          "keys": 175,
+          "mixed": 0,
+          "unavoidable_errors": 0,
+          "mixed_empty_second_b1_with_b2": 0
+        },
+        "spectator": {
+          "keys": 349,
+          "mixed": 0,
+          "unavoidable_errors": 0,
+          "mixed_empty_second_b1_with_b2": 0
+        },
+        "spectator_d3": {
+          "keys": 174,
+          "mixed": 0,
+          "unavoidable_errors": 0,
+          "mixed_empty_second_b1_with_b2": 0
+        },
+        "energy_d2": {
+          "keys": 99,
+          "mixed": 0,
+          "unavoidable_errors": 0,
+          "mixed_empty_second_b1_with_b2": 0
+        },
+        "energy": {
+          "keys": 141,
+          "mixed": 0,
+          "unavoidable_errors": 0,
+          "mixed_empty_second_b1_with_b2": 0
+        },
+        "energy_d3": {
+          "keys": 42,
+          "mixed": 0,
+          "unavoidable_errors": 0,
+          "mixed_empty_second_b1_with_b2": 0
+        }
+      },
+      "witnesses": []
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "000abb8935455b3f126308f20bf12b0fd3c507faf6bbc6b7d0ea835a32715879"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Проверить зафиксированные прогнозы на новых приготовлениях, их полноту и точность и существование конфликтов полного входа.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Два b₁ на шести исходных узлах. Калибровка не содержит слова 11 или 15 при занятом читателе. Физическая регистрация фокусировки остаётся открытой."
+    ],
+    "next_test": "По результату различить недостаточность входа и ограничения выбранного закона прогноза."
+  }
+}

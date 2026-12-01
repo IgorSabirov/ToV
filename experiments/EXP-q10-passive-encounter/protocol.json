@@ -1,0 +1,46 @@
+{
+  "id": "EXP-q10-passive-encounter",
+  "version": 1,
+  "question_ids": [
+    "Q-04",
+    "Q-07"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130",
+    "SRC-CONE-CLOCK"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q10-local-arrival/arrival.py",
+    "experiments/EXP-q10-lorentz/seams.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt",
+    "experiments/EXP-q10-profile-readout/readout.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-passive-encounter/PLAN.md",
+    "experiments/EXP-q10-profile-readout/transfer.json",
+    "experiments/EXP-q10-profile-readout/one_eighth.json",
+    "results/RUN-20261130-fe055dbb1d65/stdout.txt",
+    "results/RUN-20261130-b0d391119da4/stdout.txt"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Равенство полного именованного состояния на I₂, три плотности площади и четыре модельных тика при переносе калибровки.",
+  "criterion": "Равенство на дальнем пассивном I₂ при всех проверяемых представлениях, различие на двух контролях, проверка двух архивных пар площади и часов без новой подгонки и отказ на перекрёстной паре.",
+  "argument": "Совместить кольца по встречному порту, проверить имена двух траекторий и регистры на каждом узле, восстановить длительности из начальных срезов и пересечь множества совместимых прогнозов для двух показаний.",
+  "limit": "Стадия алгоритма, внешние часы и добавленная память исключены из ключа материального состояния. Обе архивные записи модельные, фон и калибровка условны.",
+  "next_test": "Связать с +x физический маркер длительности, зарегистрировать площадь на расхождении и четыре собственные отметки в независимом повторе с погрешностями."
+}

@@ -1,0 +1,52 @@
+{
+  "id": "EXP-q10-partner-b2-structure",
+  "version": 1,
+  "question_ids": [
+    "Q-04",
+    "Q-07"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130",
+    "SRC-CONE-CLOCK"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q10-meeting-pulse/native.py",
+    "experiments/EXP-q10-meeting-pulse/optics.py",
+    "experiments/EXP-q10-lorentz/axis.py",
+    "experiments/EXP-q10-local-arrival/arrival.py",
+    "experiments/EXP-q10-lorentz/seams.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt",
+    "experiments/EXP-q10-local-arrival/check.py",
+    "experiments/EXP-q10-partner-memory/check.py",
+    "experiments/EXP-q10-partner-neighborhood/reader.py",
+    "experiments/EXP-q10-partner-neighborhood/check.py",
+    "experiments/EXP-q10-partner-momentum/readout.py",
+    "experiments/EXP-q10-partner-second-port/second_port.py",
+    "experiments/EXP-q10-partner-b2-structure/structure.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-partner-b2-structure/PLAN.md",
+    "experiments/EXP-q10-partner-second-port/lookup.json"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Принадлежность b₁ по пяти деревьям, двум импульсам и b₂(+2) при новых исходных масках.",
+  "criterion": "Проверить прогноз после единственной калибровки на новых словах при d=2,3 и сравнить метки для полностью одинаковых входов.",
+  "argument": "Сопоставить признаки текущей структуры с одной отмеченной орбитой. Проверить инверсию по b₂, контроль без неё и предел любой функции на тех же полях.",
+  "limit": "Конечная двухносительная модель. Калибровка не содержит занятых примеров с b₂(+2)=1. Физическая фокусировка и показания независимого зонда открыты.",
+  "next_test": "Установить, какой реально доступный вход различает совпадающие срезы или обеспечивает перенос на ещё не проверенные приготовления."
+}

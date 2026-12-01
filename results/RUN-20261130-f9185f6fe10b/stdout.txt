@@ -1,0 +1,473 @@
+{
+  "profile": "deep",
+  "assertions": {
+    "training_reproduced": true,
+    "representations_checked": true,
+    "transfer_complete": true,
+    "lookup_unchanged": true,
+    "earlier_pair_replayed": true,
+    "collision_search_complete": true
+  },
+  "training": {
+    "period": [
+      0,
+      576
+    ],
+    "representations": 24,
+    "occupied": 180,
+    "positive": 90,
+    "keys_by_j": {
+      "0": 54,
+      "1": 72
+    }
+  },
+  "previous_pair": [
+    {
+      "h": 288,
+      "j": 1,
+      "truth": true,
+      "prediction": true
+    },
+    {
+      "h": 7,
+      "j": -2,
+      "truth": false,
+      "prediction": null
+    }
+  ],
+  "transfer": {
+    "samples": 80000,
+    "counts": {
+      "other_d2": {
+        "unknown": 12286,
+        "empty_correct": 27714
+      },
+      "other_d3": {
+        "unknown": 10488,
+        "empty_correct": 28400,
+        "correct": 980,
+        "false_positive": 32
+      },
+      "source": {
+        "correct": 28,
+        "empty_correct": 72
+      }
+    },
+    "occupied_old_to_new": {
+      "other_d2": {
+        "unknown_to_unknown": 12286
+      },
+      "other_d3": {
+        "correct_to_unknown": 3568,
+        "correct_to_correct": 980,
+        "unknown_to_unknown": 6696,
+        "false_positive_to_unknown": 224,
+        "false_positive_to_false_positive": 32
+      },
+      "source": {
+        "correct_to_correct": 28
+      }
+    },
+    "first_wrong": {
+      "distance": 3,
+      "masks": [
+        1,
+        3
+      ],
+      "initial_momenta": [
+        0,
+        -2
+      ],
+      "table": "A",
+      "reader_index": 0,
+      "h": 7,
+      "target": [
+        "atom",
+        5
+      ],
+      "ring": [
+        [
+          [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          3,
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            "atom",
+            0
+          ],
+          1,
+          null
+        ],
+        [
+          [
+            "v",
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          7,
+          [
+            4,
+            -3
+          ]
+        ],
+        [
+          [
+            "atom",
+            3
+          ],
+          1,
+          null
+        ]
+      ],
+      "truth": false,
+      "query": [
+        "v(1,2)/3/v(4,0)/5/v(1,2)",
+        1
+      ],
+      "prediction": true,
+      "actual_owner": [
+        "v",
+        [
+          "atom",
+          1
+        ],
+        [
+          "atom",
+          2
+        ]
+      ]
+    }
+  },
+  "collision_search": {
+    "extra_samples": 5820,
+    "occupied_with_source": 1914,
+    "observations": {
+      "five_names_j": {
+        "keys": 713,
+        "ambiguous": 1
+      },
+      "literal_ring_j_fixed_ports": {
+        "keys": 966,
+        "ambiguous": 1
+      }
+    },
+    "first_opposites": {
+      "five_names_j": [
+        {
+          "distance": 3,
+          "masks": [
+            1,
+            3
+          ],
+          "initial_momenta": [
+            0,
+            -1
+          ],
+          "table": "A",
+          "reader_index": 0,
+          "h": 7,
+          "target": [
+            "atom",
+            5
+          ],
+          "ring": [
+            [
+              [
+                "v",
+                [
+                  "atom",
+                  4
+                ],
+                [
+                  "atom",
+                  5
+                ]
+              ],
+              3,
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                "atom",
+                0
+              ],
+              1,
+              null
+            ],
+            [
+              [
+                "v",
+                [
+                  "atom",
+                  1
+                ],
+                [
+                  "atom",
+                  2
+                ]
+              ],
+              7,
+              [
+                4,
+                -2
+              ]
+            ],
+            [
+              [
+                "atom",
+                3
+              ],
+              1,
+              null
+            ]
+          ],
+          "truth": false
+        },
+        {
+          "distance": 3,
+          "masks": [
+            1,
+            1
+          ],
+          "initial_momenta": [
+            0,
+            0
+          ],
+          "table": "A",
+          "reader_index": 1,
+          "h": 288,
+          "target": [
+            "atom",
+            2
+          ],
+          "ring": [
+            [
+              [
+                "v",
+                [
+                  "atom",
+                  1
+                ],
+                [
+                  "atom",
+                  2
+                ]
+              ],
+              3,
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                "atom",
+                3
+              ],
+              1,
+              null
+            ],
+            [
+              [
+                "v",
+                [
+                  "atom",
+                  4
+                ],
+                [
+                  "atom",
+                  5
+                ]
+              ],
+              3,
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                "atom",
+                0
+              ],
+              1,
+              null
+            ]
+          ],
+          "truth": true
+        }
+      ],
+      "literal_ring_j_fixed_ports": [
+        {
+          "distance": 3,
+          "masks": [
+            3,
+            1
+          ],
+          "initial_momenta": [
+            -1,
+            0
+          ],
+          "table": "A",
+          "reader_index": 1,
+          "h": 7,
+          "target": [
+            "atom",
+            2
+          ],
+          "ring": [
+            [
+              [
+                "v",
+                [
+                  "atom",
+                  1
+                ],
+                [
+                  "atom",
+                  2
+                ]
+              ],
+              3,
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                "atom",
+                3
+              ],
+              1,
+              null
+            ],
+            [
+              [
+                "v",
+                [
+                  "atom",
+                  4
+                ],
+                [
+                  "atom",
+                  5
+                ]
+              ],
+              7,
+              [
+                4,
+                -2
+              ]
+            ],
+            [
+              [
+                "atom",
+                0
+              ],
+              1,
+              null
+            ]
+          ],
+          "truth": false
+        },
+        {
+          "distance": 3,
+          "masks": [
+            1,
+            1
+          ],
+          "initial_momenta": [
+            0,
+            0
+          ],
+          "table": "A",
+          "reader_index": 1,
+          "h": 288,
+          "target": [
+            "atom",
+            2
+          ],
+          "ring": [
+            [
+              [
+                "v",
+                [
+                  "atom",
+                  1
+                ],
+                [
+                  "atom",
+                  2
+                ]
+              ],
+              3,
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                "atom",
+                3
+              ],
+              1,
+              null
+            ],
+            [
+              [
+                "v",
+                [
+                  "atom",
+                  4
+                ],
+                [
+                  "atom",
+                  5
+                ]
+              ],
+              3,
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                "atom",
+                0
+              ],
+              1,
+              null
+            ]
+          ],
+          "truth": true
+        }
+      ]
+    }
+  }
+}
