@@ -1,0 +1,457 @@
+{
+  "run_id": "RUN-20261130-bccadedcc86a",
+  "experiment_id": "EXP-q09-sheet-feedback",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "a446494ea37b6e49c0b792343124480e81712b7b",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q09-sheet-feedback/protocol.json",
+        "sha256": "764eb3e5fb47d9c1b255b06a0677bb5e8d4face02408ac2ad1aa3cd63e160170"
+      },
+      {
+        "path": "experiments/EXP-q09-sheet-feedback/check.py",
+        "sha256": "c47201890f75013ac28cfa51c8957a7b258f9f553ff6ef4e4d809779d6fe8a04"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q09-sheet-feedback/dynamics.py",
+        "sha256": "166e62e337a4fbe30501e8009cec266c66b620ccb084bcf4e2a8c82d030c7389"
+      },
+      {
+        "path": "experiments/EXP-q09-sheet-area/mesh.py",
+        "sha256": "78e005176902ffc3f59c51846ff2b44baf0c13da36e6731fe76ddb1afa15be01"
+      },
+      {
+        "path": "experiments/EXP-q09-sheet-area/meter.py",
+        "sha256": "b9bdcb7c66dd89252c7ec65c1f73d2e4b01b75d1e7f85f52bcce065d6a655d8f"
+      },
+      {
+        "path": "experiments/EXP-q09-gauge-controls/sheets.py",
+        "sha256": "284ea013649fef1830feeb74c1d580e9af0890d303a6bf13679965509fedefcf"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "764eb3e5fb47d9c1b255b06a0677bb5e8d4face02408ac2ad1aa3cd63e160170",
+    "config_path": "experiments/EXP-q09-sheet-feedback/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q09-sheet-feedback/PROTOCOL.md",
+        "sha256": "e141bbdeb06184d64c2fc2b07ba2314464a6128d34b554d2e431b86353717522"
+      },
+      {
+        "path": "experiments/EXP-q09-sheet-feedback/forecast.json",
+        "sha256": "164d33076b28b61ac1e21e5598b0ad48fc698205285a64570b9c7a5573eccb4c"
+      },
+      {
+        "path": "closure/inputs/q09_sheet_area.json",
+        "sha256": "a66f2dcc6d6c58a3e4cd5ab824a6868d0a1d1976579f27e3d3557c2283e26295"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q09-sheet-feedback/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:46:54.895177+00:00",
+    "finished_at_utc": "2026-11-30T20:46:55.181917+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "metric": true,
+        "torus": true,
+        "positive": true,
+        "zero_momentum": true,
+        "other_diagonal": true,
+        "first_kick_matches_parent": true,
+        "first_cell_areas": true,
+        "first_rim": true,
+        "named_preparation": true,
+        "single_link_move": true,
+        "feedback_metric": true,
+        "feedback_torus": true,
+        "feedback_positive": true,
+        "feedback_zero_momentum": true,
+        "feedback_other_diagonal": true,
+        "feedback_forecast": true,
+        "feedback_controls": true,
+        "fixed_measure_metric": true,
+        "fixed_measure_torus": true,
+        "fixed_measure_positive": true,
+        "fixed_measure_zero_momentum": true,
+        "fixed_measure_other_diagonal": true,
+        "fixed_measure_forecast": true,
+        "fixed_measure_controls": true,
+        "same_snapshot_for_both": true,
+        "paired_uniform_contrast": true,
+        "previous_input_replayed": true,
+        "local_gauge": true,
+        "frozen_measure_balance": true
+      },
+      "outputs": {
+        "q09_sheet_feedback": {
+          "producer": "Q-09",
+          "recipient": "Q10",
+          "interface": "IF-Q09-Q10-GAUGE",
+          "g": "1/4",
+          "u": "9/10",
+          "initial_plus": [
+            0,
+            0
+          ],
+          "stationary_minus": [
+            2,
+            2
+          ],
+          "offered_plus_destination": [
+            1,
+            0
+          ],
+          "t1_areas": [
+            "25/16",
+            "63/64"
+          ],
+          "t1_rim_area": "163/64",
+          "branches": {
+            "feedback": {
+              "delta_action": "37/256",
+              "conditional_acceptance": 0.8654278673596753,
+              "move": false,
+              "field": {
+                "positive": [
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "negative": [
+                  [
+                    2,
+                    2
+                  ]
+                ],
+                "Re_W_left": "-1/2",
+                "Re_W_right": "1",
+                "Re_W_patch": "-1/2"
+              },
+              "t2_rim_area": "4219/1024",
+              "t2_area_from_lengths": "4219/1024",
+              "reverse_acceptance_same_geometry": 1.0,
+              "flat_acceptance": 1.0
+            },
+            "fixed_measure": {
+              "delta_action": "0",
+              "conditional_acceptance": 1.0,
+              "move": true,
+              "field": {
+                "positive": [
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                "negative": [
+                  [
+                    2,
+                    2
+                  ]
+                ],
+                "Re_W_left": "1",
+                "Re_W_right": "-1/2",
+                "Re_W_patch": "-1/2"
+              },
+              "t2_rim_area": "15165/4096",
+              "t2_area_from_lengths": "15165/4096",
+              "reverse_acceptance_same_geometry": 1.0,
+              "flat_acceptance": 1.0
+            }
+          },
+          "t2_area_contrast": "1711/4096",
+          "disagreement_probability_given_proposal_and_common_uniform_u": 0.13457213264032475,
+          "conditional_mean_paired_area_contrast": 0.05621409153994034,
+          "units": "squared initial edge; two model steps",
+          "physical_geometry_response": null
+        }
+      },
+      "diagnostics": {
+        "vertex_columns": "original_x original_y x y px py",
+        "common_t1": [
+          [
+            0,
+            0,
+            "-1/8",
+            "-1/8",
+            "-1/8",
+            "-1/8"
+          ],
+          [
+            0,
+            1,
+            "-1/8",
+            "9/8",
+            "-1/8",
+            "1/8"
+          ],
+          [
+            0,
+            2,
+            "0",
+            "2",
+            "0",
+            "0"
+          ],
+          [
+            1,
+            0,
+            "9/8",
+            "-1/8",
+            "1/8",
+            "-1/8"
+          ],
+          [
+            1,
+            1,
+            "9/8",
+            "9/8",
+            "1/8",
+            "1/8"
+          ],
+          [
+            1,
+            2,
+            "1",
+            "2",
+            "0",
+            "0"
+          ],
+          [
+            2,
+            0,
+            "2",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            2,
+            1,
+            "2",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            2,
+            2,
+            "2",
+            "2",
+            "0",
+            "0"
+          ]
+        ],
+        "t2": {
+          "feedback": [
+            [
+              0,
+              0,
+              "-13/32",
+              "-13/32",
+              "-9/32",
+              "-9/32"
+            ],
+            [
+              0,
+              1,
+              "-13/32",
+              "45/32",
+              "-9/32",
+              "9/32"
+            ],
+            [
+              0,
+              2,
+              "0",
+              "2",
+              "0",
+              "0"
+            ],
+            [
+              1,
+              0,
+              "45/32",
+              "-13/32",
+              "9/32",
+              "-9/32"
+            ],
+            [
+              1,
+              1,
+              "45/32",
+              "45/32",
+              "9/32",
+              "9/32"
+            ],
+            [
+              1,
+              2,
+              "1",
+              "2",
+              "0",
+              "0"
+            ],
+            [
+              2,
+              0,
+              "2",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              2,
+              1,
+              "2",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              2,
+              2,
+              "2",
+              "2",
+              "0",
+              "0"
+            ]
+          ],
+          "fixed_measure": [
+            [
+              0,
+              0,
+              "-1/4",
+              "-1/4",
+              "-1/8",
+              "-1/8"
+            ],
+            [
+              0,
+              1,
+              "-1/4",
+              "5/4",
+              "-1/8",
+              "1/8"
+            ],
+            [
+              0,
+              2,
+              "0",
+              "2",
+              "0",
+              "0"
+            ],
+            [
+              1,
+              0,
+              "71/64",
+              "-23/64",
+              "-1/64",
+              "-15/64"
+            ],
+            [
+              1,
+              1,
+              "71/64",
+              "87/64",
+              "-1/64",
+              "15/64"
+            ],
+            [
+              1,
+              2,
+              "1",
+              "2",
+              "0",
+              "0"
+            ],
+            [
+              2,
+              0,
+              "137/64",
+              "-7/64",
+              "9/64",
+              "-7/64"
+            ],
+            [
+              2,
+              1,
+              "137/64",
+              "71/64",
+              "9/64",
+              "7/64"
+            ],
+            [
+              2,
+              2,
+              "2",
+              "2",
+              "0",
+              "0"
+            ]
+          ]
+        },
+        "detailed_balance": {
+          "directed_proposals": 236196,
+          "worst_relative_error": 1.9367074660626616e-16
+        }
+      },
+      "dependencies": {
+        "numpy": "2.3.5"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "dc7f528d2ad60ed300a973910993f48b7b182ad21e1681c6b0d5f6a95e262878"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "На одном предложении и пороге 9/10 обе ветви воспроизводят зафиксированные решение, петли и площади. Метрические чтения совпадают точно.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Двухшаговая модель на одном предложении. Геометрический вес, время, поддержка давления и импульс заданы. Физический закон ToV и стационарная совместная мера открыты."
+    ],
+    "next_test": "Проверить устойчивость эффекта при свободном выборе связей и сравнить распределения совместных показаний до потери ориентации сетки."
+  }
+}

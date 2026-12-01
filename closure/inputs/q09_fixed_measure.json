@@ -1,0 +1,43 @@
+{
+  "producer": "Q-09",
+  "recipient": "Q10",
+  "interface": "IF-Q09-Q10-GAUGE",
+  "ring_sites": 6,
+  "units": "lattice units",
+  "mass_squared": 0.0625,
+  "shift_squared": 0.5,
+  "beta": 0.8,
+  "observable": "Re W = cos(6x)",
+  "exact_W": 0.1691287402787757,
+  "wrong_target_heavy_factor_only_W": 0.3612096577944553,
+  "trajectory": {
+    "leapfrog_steps": 6,
+    "step_size": 0.08
+  },
+  "hmc": {
+    "direct": {
+      "seed": 202609110,
+      "chains": 64,
+      "retained_per_chain": 2048,
+      "warmup_per_chain": 128,
+      "mean": 0.17052704719694467,
+      "se_between_chains": 0.002303810160706748,
+      "acceptance": 0.9904098510742188,
+      "effective_measurements": 87744.73766772755,
+      "factor_gradients_per_effective_W": 10.456513112779609
+    },
+    "hasenbusch": {
+      "seed": 202609111,
+      "chains": 64,
+      "retained_per_chain": 2048,
+      "warmup_per_chain": 128,
+      "mean": 0.1663889559889386,
+      "se_between_chains": 0.002148086310700322,
+      "acceptance": 0.9917831420898438,
+      "effective_measurements": 101466.68682187497,
+      "factor_gradients_per_effective_W": 18.08483215009633
+    }
+  },
+  "physical_time_per_trajectory": null,
+  "metric_response": null
+}

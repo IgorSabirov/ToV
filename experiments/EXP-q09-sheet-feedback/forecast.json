@@ -1,0 +1,29 @@
+{
+  "positive": [0, 0],
+  "negative": [2, 2],
+  "proposed_destination": [1, 0],
+  "g": "1/4",
+  "u": "9/10",
+  "t1_cell_areas": ["25/16", "63/64"],
+  "t1_rim_area": "163/64",
+  "branches": {
+    "feedback": {
+      "delta_action": "37/256",
+      "acceptance": 0.8654278673596753,
+      "move": false,
+      "positive": [0, 0],
+      "Re_W_left": "-1/2",
+      "Re_W_patch": "-1/2",
+      "t2_rim_area": "4219/1024"
+    },
+    "fixed_measure": {
+      "delta_action": "0",
+      "acceptance": 1.0,
+      "move": true,
+      "positive": [1, 0],
+      "Re_W_left": "1",
+      "Re_W_patch": "-1/2",
+      "t2_rim_area": "15165/4096"
+    }
+  }
+}

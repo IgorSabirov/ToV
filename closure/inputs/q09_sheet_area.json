@@ -1,0 +1,90 @@
+{
+  "producer": "Q-09",
+  "recipient": "Q10",
+  "interface": "IF-Q09-Q10-GAUGE",
+  "held_pair_ids": [
+    "+00 -10",
+    "+10 -00"
+  ],
+  "read_time": 1,
+  "impulse": "1/4",
+  "units": "squared initial lattice edge",
+  "signed_flux_coupling": "even",
+  "support": "pressure acts on the two marked cells only; sheets frozen until readout",
+  "control": "at (1,1) only, inverse x mass = 1/2",
+  "instruments": {
+    "uniform": {
+      "baseline": "2",
+      "single": "163/64",
+      "delta": "35/64",
+      "predicted_additive": "99/32",
+      "predicted_vertices": "99/32",
+      "measured": [
+        "99/32",
+        "99/32"
+      ],
+      "observed_minus_additive": "0",
+      "exact_area_additivity": true,
+      "half_dose_observed_minus_additive": "0",
+      "counts_by_hits_0_1_2": {
+        "axial_pair": [
+          22,
+          12,
+          2
+        ],
+        "diagonal_pair": [
+          20,
+          16,
+          0
+        ]
+      },
+      "mean_area": {
+        "axial_pair": "323/144",
+        "diagonal_pair": "323/144"
+      },
+      "variance_area": {
+        "axial_pair": "35525/331776",
+        "diagonal_pair": "6125/82944"
+      },
+      "variance_contrast_axial_minus_diagonal": "1225/36864",
+      "additive_prediction_variance_contrast": "1225/36864"
+    },
+    "anisotropic": {
+      "baseline": "2",
+      "single": "651/256",
+      "delta": "139/256",
+      "predicted_additive": "395/128",
+      "predicted_vertices": "99/32",
+      "measured": [
+        "99/32",
+        "99/32"
+      ],
+      "observed_minus_additive": "1/128",
+      "exact_area_additivity": false,
+      "half_dose_observed_minus_additive": "1/512",
+      "counts_by_hits_0_1_2": {
+        "axial_pair": [
+          22,
+          12,
+          2
+        ],
+        "diagonal_pair": [
+          20,
+          16,
+          0
+        ]
+      },
+      "mean_area": {
+        "axial_pair": "5165/2304",
+        "diagonal_pair": "1291/576"
+      },
+      "variance_area": {
+        "axial_pair": "282109/2654208",
+        "diagonal_pair": "96605/1327104"
+      },
+      "variance_contrast_axial_minus_diagonal": "29633/884736",
+      "additive_prediction_variance_contrast": "19321/589824"
+    }
+  },
+  "physical_geometry_response": null
+}

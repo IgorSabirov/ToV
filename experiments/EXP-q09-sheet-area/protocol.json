@@ -1,0 +1,36 @@
+{
+  "id": "EXP-q09-sheet-area",
+  "version": 2,
+  "question_ids": [
+    "Q-09"
+  ],
+  "package": "A",
+  "interfaces": [
+    "IF-Q09-Q10-GAUGE"
+  ],
+  "sources": [
+    "SRC-R149-Q09-SEAM"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q09-sheet-area/mesh.py",
+    "experiments/EXP-q09-sheet-area/meter.py",
+    "experiments/EXP-q09-sheet-area/calibrate.py",
+    "experiments/EXP-q09-gauge-controls/sheets.py",
+    "requirements-ci.txt"
+  ],
+  "data_paths": [
+    "experiments/EXP-q09-sheet-area/PROTOCOL.md",
+    "experiments/EXP-q09-sheet-area/forecast.json",
+    "closure/inputs/q09_centre_flux.json"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Площадь контура после локального импульса в 72 размещениях листов, их средние и дисперсии, два отложенных поля и контроль массы.",
+  "criterion": "Входной ансамбль и два отложенных поля воспроизводятся; координаты и длины дают одну площадь; сравнение двух прогнозов зафиксировано для каждого прибора.",
+  "argument": "Две калибровочные пары определяют исходную площадь и деформацию. Прогнозы сравниваются с координатами шести вершин общего контура и площадями по длинам сторон четырёх треугольников.",
+  "limit": "Закон давления, область связи, масса, длительность и замороженные листы заданы. Физическое обратное действие и связь с собственным правилом ToV открыты.",
+  "next_test": "Проверить, как перемещение листа в ответ на деформацию меняет следующее материальное и геометрическое чтение при одном законе."
+}

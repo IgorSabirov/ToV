@@ -1,0 +1,20 @@
+{
+  "id": "SRC-R149-Q09-SEAM",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "9f57d11a156bdccf9baeebb288989b3c75938ae1",
+  "path": "analysis/R149/seam/README.md",
+  "pr": null,
+  "sha256": "0311bb37c1a7cd69807e8c27b88e2a7434deeb42121cee3918ae2707431d646d",
+  "line_count": 48,
+  "excerpts": [
+    {
+      "lines": [
+        3,
+        16
+      ],
+      "file": "provenance/SRC-R149-Q09-SEAM/3-16.txt",
+      "sha256": "5a7ceaf658463a0fa9432c24507fb24db06002eead1e4a65e84092ffe52eae4c"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}

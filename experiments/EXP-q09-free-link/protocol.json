@@ -1,0 +1,37 @@
+{
+  "id": "EXP-q09-free-link",
+  "version": 1,
+  "question_ids": [
+    "Q-09"
+  ],
+  "package": "A",
+  "interfaces": [
+    "IF-Q09-Q10-GAUGE"
+  ],
+  "sources": [
+    "SRC-R149-Q09-SEAM"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q09-sheet-feedback/dynamics.py",
+    "experiments/EXP-q09-sheet-area/mesh.py",
+    "experiments/EXP-q09-sheet-area/meter.py",
+    "experiments/EXP-q09-gauge-controls/sheets.py",
+    "requirements-ci.txt"
+  ],
+  "data_paths": [
+    "experiments/EXP-q09-free-link/PROTOCOL.md",
+    "experiments/EXP-q09-free-link/forecast.json",
+    "closure/inputs/q09_sheet_feedback.json",
+    "results/RUN-20261130-bccadedcc86a/stdout.txt"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Вероятность разных решений при общем u, средние принятие, левая петля и площадь, совместные распределения.",
+  "criterion": "Для 36 действительных предложений воспроизводятся прогнозы двух ветвей, включая 11 изменённых вероятностей и положительную среднюю разность площадей. Два геометрических чтения совпадают.",
+  "argument": "Перебор ориентированных связей и точное разбиение интервала общего порога. Каждое фактическое поле приводит к следующему механическому чтению.",
+  "limit": "Один свободный выбор на одном снимке, заданный вес и импульс. Долговременный эффект и физический закон открыты.",
+  "next_test": "На тех же начальных данных продолжить совместный процесс ещё на один свободный выбор до границы ориентации и проверить сохранение знака среднего площадного контраста."
+}

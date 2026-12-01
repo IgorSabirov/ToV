@@ -1,0 +1,83 @@
+{
+  "producer": "Q-09",
+  "recipient": "Q10",
+  "interface": "IF-Q09-Q10-GAUGE",
+  "g": "1/4",
+  "u": "9/10",
+  "initial_plus": [
+    0,
+    0
+  ],
+  "stationary_minus": [
+    2,
+    2
+  ],
+  "offered_plus_destination": [
+    1,
+    0
+  ],
+  "t1_areas": [
+    "25/16",
+    "63/64"
+  ],
+  "t1_rim_area": "163/64",
+  "branches": {
+    "feedback": {
+      "delta_action": "37/256",
+      "conditional_acceptance": 0.8654278673596753,
+      "move": false,
+      "field": {
+        "positive": [
+          [
+            0,
+            0
+          ]
+        ],
+        "negative": [
+          [
+            2,
+            2
+          ]
+        ],
+        "Re_W_left": "-1/2",
+        "Re_W_right": "1",
+        "Re_W_patch": "-1/2"
+      },
+      "t2_rim_area": "4219/1024",
+      "t2_area_from_lengths": "4219/1024",
+      "reverse_acceptance_same_geometry": 1.0,
+      "flat_acceptance": 1.0
+    },
+    "fixed_measure": {
+      "delta_action": "0",
+      "conditional_acceptance": 1.0,
+      "move": true,
+      "field": {
+        "positive": [
+          [
+            1,
+            0
+          ]
+        ],
+        "negative": [
+          [
+            2,
+            2
+          ]
+        ],
+        "Re_W_left": "1",
+        "Re_W_right": "-1/2",
+        "Re_W_patch": "-1/2"
+      },
+      "t2_rim_area": "15165/4096",
+      "t2_area_from_lengths": "15165/4096",
+      "reverse_acceptance_same_geometry": 1.0,
+      "flat_acceptance": 1.0
+    }
+  },
+  "t2_area_contrast": "1711/4096",
+  "disagreement_probability_given_proposal_and_common_uniform_u": 0.13457213264032475,
+  "conditional_mean_paired_area_contrast": 0.05621409153994034,
+  "units": "squared initial edge; two model steps",
+  "physical_geometry_response": null
+}

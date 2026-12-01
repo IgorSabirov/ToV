@@ -1,0 +1,36 @@
+{
+  "id": "EXP-q09-sheet-feedback",
+  "version": 1,
+  "question_ids": [
+    "Q-09"
+  ],
+  "package": "A",
+  "interfaces": [
+    "IF-Q09-Q10-GAUGE"
+  ],
+  "sources": [
+    "SRC-R149-Q09-SEAM"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q09-sheet-feedback/dynamics.py",
+    "experiments/EXP-q09-sheet-area/mesh.py",
+    "experiments/EXP-q09-sheet-area/meter.py",
+    "experiments/EXP-q09-gauge-controls/sheets.py",
+    "requirements-ci.txt"
+  ],
+  "data_paths": [
+    "experiments/EXP-q09-sheet-feedback/PROTOCOL.md",
+    "experiments/EXP-q09-sheet-feedback/forecast.json",
+    "closure/inputs/q09_sheet_area.json"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Переход +1 через общую связь, петля левой клетки и площадь при t=2 в двух копиях общего снимка.",
+  "criterion": "На одном предложении и пороге 9/10 обе ветви воспроизводят зафиксированные решение, петли и площади. Метрические чтения совпадают точно.",
+  "argument": "Изменить единственную Z₃-связь, решить по условному весу поля на снимке, измерить фактические петли и независимо вычислить импульсы виртуальными сдвигами вершин.",
+  "limit": "Двухшаговая модель на одном предложении. Геометрический вес, время, поддержка давления и импульс заданы. Физический закон ToV и стационарная совместная мера открыты.",
+  "next_test": "Проверить устойчивость эффекта при свободном выборе связей и сравнить распределения совместных показаний до потери ориентации сетки."
+}

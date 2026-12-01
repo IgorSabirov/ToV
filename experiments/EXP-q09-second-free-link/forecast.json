@@ -1,0 +1,14 @@
+{
+  "source_snapshot": "RUN-20261130-bccadedcc86a",
+  "ordered_proposal_pairs": 1296,
+  "read_time": "17/8",
+  "geometry_impulse": "1/4",
+  "mean_area": {"feedback": 4.43730547049256, "fixed": 4.413993729269899},
+  "mean_area_contrast": 0.023311741222661,
+  "loss_probability_at_readout": {"feedback": 0, "fixed": 0},
+  "loss_probability_by_3": {"feedback": 0.9085123857680718, "fixed": 0.8939043209876714},
+  "first_loss_time": 2.155082579776,
+  "first_loss_cell": [2, 1],
+  "first_loss_occupancies": ["11", "11"],
+  "absolute_tolerance": 1e-12
+}
