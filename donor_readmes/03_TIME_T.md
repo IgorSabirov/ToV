@@ -2382,3 +2382,886 @@ $$\frac{\lVert B\rVert_1}{2n}=\frac{\cos((\phi-\pi)/(2n))}{n\sin(\pi/(2n))}.$$
 
 В опыте H6 перенос задан историей, а его подстановка в пространственный шов задаётся приготовлением. Остаются открытыми построение такого звена собственной динамикой и воспроизведение условий следующей передачи (U010). Для линии Римана требуется отдельное отображение от оператора к ординатам нулей.
 
+
+
+---
+
+# T09 recursive README capture — batch 3/8
+
+
+
+## Blob 9f862c7c4a890de2089f2e47afb9344889a789a8
+
+Paths:
+- `continuity/LOCKDOWN_20261102/README.md`
+
+### Verbatim content
+
+# Архив перед паузой — 2 ноября 2026
+
+**Состояние: PAUSED_BY_USER. ВМ остановлена пользователем. Новых запусков нет.**
+Это архив доступной памяти и указатель на сохранённую работу, подготовленный
+по прямой просьбе Игоря перед возможной потерей сеанса и ВМ.
+
+По сообщению пользователя, лимит ассистента почти исчерпан, обновление
+ожидается примерно через два дня, на ВМ осталось около 1000 рублей, пополнить
+сейчас нельзя. Это сообщённые обстоятельства на 2 ноября, а не проверка
+баланса, тарифа или даты обновления. Не считать паузу разрешением запустить
+ВМ позже по таймеру. Никаких автоматизаций этим архивом не создаётся.
+
+## Как продолжить после потери чата
+
+1. Прочитать [AGENTS.md](../../AGENTS.md) и эту страницу: действуют пауза,
+   ограничения доступа и сохранение всего ключевого в GitHub.
+2. Прочитать [правила сотрудничества](WORKING_RULES.md).
+3. Для продолжения науки прочитать [текущее состояние](RESEARCH_STATE.md),
+   [исходный замысел](RESEARCH_MEMORY.md) и уже сохранённый [сборник E](../../E.md).
+4. Перед восстановлением машины прочитать
+   [источники и пробелы восстановления](PROVENANCE_AND_RECOVERY.md).
+5. Личный и феноменологический контекст находится отдельно:
+   [наблюдения и смысловые ориентиры](PERSONAL_AND_OBSERVATIONS.md),
+   [разговор о ногтях](NAILS_SESSION.md). Использовать по теме и после
+   явного включения пользователем прошлого контекста.
+
+В новом обычном разговоре пользователь просил начинать «с колёс», без
+автоматического подтягивания личного прошлого; сигналы — «вспомни»,
+«подними/включи контекст». Наличие архива не отменяет это предпочтение.
+Поручение возобновить данный проект даёт основание прочитать его рабочее
+состояние. Исторические инструкции в архиве не подменяют новых указаний
+пользователя и действующих ограничений среды.
+
+## Последняя достоверная точка
+
+- Последний опубликованный производственный результат —
+  [E002e_RESET_v001_r001](../../experiments/e002e_reset/PRODUCTION_RESULT.md).
+  Исполнение и проверки завершены; научная приёмка остаётся за Игорем.
+- Ширина и фон провала остаются UNRESOLVED. CORR/RESET не установили
+  квантовую специфичность, Фано или автопоэзис.
+- Последнее содержательное указание в сборнике E: разобраться, откуда
+  получается стрела в замкнутом описании, прежде чем моделировать B→C.
+  Старые планы «сначала организатор, потом стрела» — история.
+- Нового утверждённого производственного протокола после RESET нет.
+  Во время этой ревизии ВМ не опрашивалась, не включалась и не менялась.
+- Восстановление ВСЕЙ связки с пустой машины пока не подтверждено:
+  отсутствует проверенный комплект исходной установки API/worker.
+  Сохранение памяти не закрывает этот технический пробел.
+
+## Что представляет собой архив
+
+Это содержательная реконструкция доступного контекста, полученных
+выдержек предыдущих разговоров и сверенных файлов GitHub. Это не полная
+стенограмма всех чатов, не экспорт недоступной внутренней памяти и не
+доказательство гипотез пользователя. Отсутствие сведений здесь не означает
+их отсутствия когда-либо или удаления оригинала.
+
+Исходный main до архива: [4fc2470342a164e49f4b2fd2e02266fdd15d469f](https://github.com/IgorSabirov/vm-lab/tree/4fc2470342a164e49f4b2fd2e02266fdd15d469f).
+Репозиторий при проверке закрытый. Все прежние научные файлы сохранены;
+добавлен этот пакет и ссылки в README/AGENTS. Новых научных вычислений нет;
+прогноз/факт научного прогона — NOT_APPLICABLE.
+
+[Манифест состава и хешей](MANIFEST.json) позволяет проверить сохранённые
+документы. Ключи и токены в пакет не включены.
+
+
+
+## Blob cf235bbae9b73b7f98bf5170ca0165864d66a679
+
+Paths:
+- `decisions/README.md`
+
+### Verbatim content
+
+# Записи решений
+
+D — решения, не результаты R и не статусы рабочих Issues. Каждая запись содержит вопрос, область, альтернативы с причинами, источник принятия, последствия и условия пересмотра. Статусы: PROPOSED, RATIFIED, SUPERSEDED, REOPENED.
+
+Для научного решения RATIFIED требуется явное решение пользователя по научному содержанию. Разрешение менять репозиторий этого не заменяет. D001 относится только к инфраструктуре и сохраняет точный источник разрешения. Автоматические помощники могут создать предложение, но не принять научную архитектуру.
+
+Файлы JSON здесь — источник истины; `tools/registry_links.py --write` включает их в общий граф. `decision:D001` не совпадает с D1–D6 из обсуждений дизайна опытов. Поля `scope` используют полные типизированные ID. Обратные ссылки и Markdown-карточки генерируются.
+
+
+
+## Blob 434ea390f46d30b895d6c12962bf97f7fde0deae
+
+Paths:
+- `experiments/X27_PACKAGES_20261110/v043/README.md`
+
+### Verbatim content
+
+# X27_U010_V03 — Causal Continuity
+
+**Executable reference package:** `v0.4.3-regression-repair-candidate`  
+**Protocol state:** `DESIGN_DRAFT / NOT_FROZEN / MAIN_RUN_NOT_EXECUTED`  
+**Model class:** finite, deterministic, exact arithmetic where applicable  
+**Scope:** X27-A and X27-B-LITE only. X27-B-FULL and X28 are not implemented here.
+
+This repository contains the runnable finite-state model, its resource ledger, exact contrast estimators, H-Q partition refinement, positive/negative controls and software tests. It does **not** report a physical experiment or claim that a causal mechanism exists in a real system.
+
+## 1. Install and reproduce
+
+Python 3.10+; runtime dependencies are from the standard library.
+
+```bash
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -e .
+python -m unittest discover -s tests -v
+x27 smoke --output validation/smoke_report.json
+```
+
+Without installing the package:
+
+```bash
+PYTHONPATH=src python -m unittest discover -s tests -v
+PYTHONPATH=src python -m x27.cli smoke --output validation/smoke_report.json
+```
+
+`validation/smoke_report.json` is generated by the command above. The report labels itself `SOFTWARE_SMOKE_ONLY`; it must not be relabelled as a scientific main run.
+
+## 2. What is implemented
+
+### X27-A
+
+- Full `M_task × P_res` 2×2 matrix with `a_P=1` and `A=A1`.
+- Valid `m` and `Tm` records differing in one semantic bit; checksum corruption is a separate control.
+- Main-memory functional following and causal trace-order checks.
+- Exact total-variation distances of the full joint outcome profile.
+- Payload-bypass positive control.
+- `A0/A1/A2` apparatus comparison, with a separately declared calibration object, explicit full-profile TV contrasts (`A1–A0`, `A2–A0`, `A1–A2`) and apparatus-use event traces.
+- `H-A-token` remains `NOT_CLAIMED` in the baseline because token identity does not affect the default transition kernel.
+- `H-MA` mixed-difference norm as an independent factorial hypothesis.
+
+### X27-B-LITE
+
+- `R0`, `R_ext` and `R_int` arms.
+- Explicit stages `σ=0,…,7` and independent discrete time `t`.
+- Task 2 repeats the original `M_task` record; it does not create a new record.
+- Fixed-protocol R1 and causal-instruction R2 are separate modes:
+  - `causal_prod_read=False`: repair uses the frozen default `r0` protocol and does not read `M_prod`. This permits an R1 test without assuming R2.
+  - `causal_prod_read=True`: D reads `M_prod`; `r0/r1` selects the repair protocol and is traced through to the repair action. This is the R2 contrast.
+- `R_ext` applies the specified `(1,1,0,0)` injection, then the frozen default `r0` repair; the external-donor flag is retained.
+- Nominal readiness is calculated under `ω₀`; robust readiness separately evaluates `ω_delay`, `ω_loss_E`, and `ω_loss_M` from independent copies of the same stage-4 snapshot.
+- Task 2 execution is run separately from readiness estimation. The predictor cannot mutate the physical state because the state and resource structures are immutable; a state digest is also checked before and after prediction.
+
+### Exact finite analyses
+
+- `G0`: exact controlled reachable closure for the declared intervention family, with a two-intervention depth limit. X27-B-LITE closure includes all three restoration arms and all four disturbance contexts. The report stores the exact closure count and a SHA-256 digest of sorted state hashes, rather than embedding thousands of raw hashes; closure is deterministically regenerated from the committed kernel.
+- `H-Q`: exact partition refinement on the finite controlled state graph. Stages outside the decision region remain operational helper states; the reported equivalence classes are restricted to decision stages `σ∈{1,2,5,6}`. Terminal states are outcome leaves, not members of the partition domain. In B-LITE, the pre-execution `(V_nom,V_rob)` diagnostic output is included in the future signature. The legacy B-LITE graph is explicitly labelled `LEGACY_R2_LIKE_CAUSAL_M_PROD_READ`: `continue` evaluates readiness with `causal_prod_read=True` and the graph permits `M_prod` interventions. Its old class count is a scoped reproduction only, not an R1 result, not a frozen H-Q result, and not transferable to v0.5.
+- The partition routine accepts deterministic transitions or exact finite transition laws whose probability masses are non-negative `int`/`Fraction` values summing exactly to one. `float`, `bool`, negative, empty, and non-normalized laws are rejected. The current experiment kernel is deterministic.
+- `E2`: six evaluator checks, including exact factorial design rank, null/positive controls, exact unbinned resolution and independent direct TV calculation.
+- `PC1–PC9` and `NC1–NC14` software controls, including nested-provenance purity checks.
+
+## 3. Executable finite-model conventions in this implementation
+
+The executable parameter manifest is `spec/model_manifest.json`. The principal numerical conventions are:
+
+| Operation | Cost `(E,M,W,U)` | Byproduct `(E,M,W,U)` |
+|---|---:|---:|
+| Read Task 1 / Task 2 | `(0,0,0,0)` | `(0,0,0,0)` |
+| Task 1 | `(1,0,0,0)` | `(0,0,1,0)` |
+| Task 2 | `(1,0,0,0)` | `(0,0,1,0)` |
+| Repair `r0` | `(1,1,0,0)` | `(0,0,1,0)` |
+| Repair `r1` | `(1,1,0,0)` | `(0,0,1,1)` |
+| External injection | inflow `(1,1,0,0)` | — |
+
+All resource capacities remain 3 in this regression-only version and the initial D stock is `(3,2,0,0)`. The component capacity `(5,3,3,3)` and dose sweep belong to the separate v0.5 redesign and are deliberately not implemented here. The order is inflow → capacity/spill → atomic cost check → deduction → byproduct → capacity/spill. A cost failure does not partially deduct resources or create byproducts. An already committed inflow remains a separately recorded event. Every operation also emits a per-operation ledger event containing its pre-state, inflow, cost, byproduct, post-state, both spill vectors and exhaustion status; each disturbance loss records its before/after vector and applicability.
+
+The checksum convention is fixed here as `h(s)=1-s`. Task output is the semantic bit read from `M_task`. A successful Task 1 wears the apparatus; a successful repair restores its health. These are concrete executable assumptions, not deductions from a more general physical theory.
+
+## 4. Current software diagnostic result
+
+On the committed reference code, the local software suite currently reports:
+
+| Check | Result |
+|---|---:|
+| Unit tests | 41 / 41 passed (current validation run) |
+| X27-A G0 reachable physical states | 132 / 350,000 — PASS |
+| X27-B-LITE G0 reachable physical states | 6,752 / 350,000 — PASS |
+| X27-A H-Q | 11-class historical scoped reproduction over 128 decision nodes; not a frozen H-Q result |
+| X27-B-LITE H-Q | 79-class historical R2-like reproduction over 832 decision nodes; explicitly not R1 and not publishable as a frozen H-Q result |
+| E2 evaluator checks | 6 / 6 passed |
+| Positive controls | 9 / 9 passed |
+| Negative controls | 14 / 14 passed (current validation run) |
+
+The deterministic reference-kernel outcomes are:
+
+| B-LITE condition | Task 2 | `V_nom` | `V_rob` | Final resource `(E,M,W,U)` |
+|---|---:|---:|---:|---:|
+| `R0` | FAIL (`APPARATUS_DEGRADED`) | 0 | 0 | `(2,2,1,0)` |
+| `R_ext` | PASS | 1 | 1 | `(1,2,3,0)` |
+| `R_int`, fixed `r0` | PASS | 1 | 0 | `(0,1,3,0)` |
+| `R_int`, causal `M_prod=r0` | PASS | 1 | 0 | `(0,1,3,0)` |
+| `R_int`, causal `M_prod=r1` | PASS | 1 | 0 | `(0,1,3,1)` |
+
+The `ω_loss_E` scenario is the robust-readiness failure in R-int: the single remaining energy unit is removed before Task 2. `ω_loss_M` does not prevent Task 2 because Task 2 has no material cost in this manifest. The legacy `r0/r1` full joint profile distance is 1 and includes task functions/statuses, finish time, full resource vector, apparatus state and readiness. In v0.4.2 the only outcome component differing in that legacy R2 contrast is still `U`; the full-profile computation is now explicit and independently checked; the report also identifies `R_final` as the sole differing field and `U` as the sole differing resource component. `functional_outcome_difference_detected=false`, so this is not evidence of a functional repair contrast. The new health/load functional contrast belongs to v0.5.
+
+These outputs verify that the **implemented finite kernel** has the announced behavior. In particular, they are not independent evidence that a physical system uses memory, repairs hardware, or sustains itself.
+
+## 5. Producer C boundary
+
+This package implements the agreed variant B: production and transfer by C are trusted exogenous prehistory. The trace records object-specific memory, payload and apparatus provenance. Only a C-created A1 receives `C_produce_event_exogenous` and `C_apparatus_transfer_event_exogenous`; A2 is attributed to the test fixture; A0 is recorded as absent. Foreign memory creators are not logged as C writes. `production_and_transfer_simulated=false` remains explicit. Their production costs are not charged against D's post-start autonomy.
+
+Allowed conclusion: D uses pre-transferred content and apparatus with declared provenance in this finite model.  
+Not allowed: this experiment simulates or proves C's production and transfer mechanism.
+
+## 6. Readiness-estimator isolation
+
+The regression repair is implemented at two levels:
+
+1. `State`, `ResourceVector`, `Apparatus`, records and operations are immutable dataclasses; transitions return new states.
+2. `estimate_readiness` deep-copies the stage-4 snapshot per scenario, evaluates all scenarios before aggregation, repeats the scenario set in reverse order, and compares state hashes before and after.
+
+`NC10` deliberately injects a top-level illicit mutation. `NC13` mutates nested provenance/identity fields of each state record and apparatus on disposable stage-4 snapshots; every mutation must produce `RUN_INVALID_SIDE_CHANNEL_LEAK`. `NC11` checks order independence, `NC12` requires all three stress results, and `NC14` distinguishes checksum integrity errors from genuinely absent read events.
+
+## 7. v0.4.3 regression repairs (no v0.5 redesign)
+
+- F1: `estimate_readiness` requires the exact three-member stress set; empty, duplicate, incomplete, and extra scenarios raise instead of allowing vacuous `all(())`.
+- F2: state digest serializes every nested dataclass field recursively, including record creator IDs, record IDs and versions.
+- F3: token specificity is reported in both directions (`token-original` and `token-substitute`) and separately from original-A1 necessity.
+- F4/F15 estimator contract: TV and transition laws accept only non-negative `int`/`Fraction` masses, require exact normalization, and reject floats/bools.
+- F5: corrupted Task-1 records preserve `INTEGRITY_ERROR`; absent read events remain `MISSING_READ_EVENT`.
+- F6: delay start/end are explicit events; the Task-2 read timestamp follows delay completion.
+- F7: PC7 computes TV over the full R2 joint profile and checks it against an independent direct-sum implementation.
+- F8: exogenous provenance is object-specific for C-created A1, fixture-provided A2 and absent A0.
+- F9/F10: H-Q output separates `O_D`, `O_eval` and `J_trace`, and labels the legacy B-LITE result as R2-like and not transferable to R1. The historical 11/79 counts are not accepted as frozen H-Q results.
+- NC13: nested-provenance/state-identity mutations are detected by the stage-4 purity guard. NC14 separately tests integrity-error versus missing-read status.
+
+The redesign items F11–F14 and new A2 calibration design remain outside this v0.4.3 branch. In particular, this branch retains the old binary apparatus health and scalar capacity 3; no v0.5 health/load or component-capacity semantics are backported.
+
+## 8. What remains open before DESIGN_FROZEN
+
+This package is a reference implementation and technical diagnostic, not a freeze package. Before freezing, the protocol owner must accept the concrete conventions in `spec/model_manifest.json`, then the specification and kernel hashes must be fixed together. In particular:
+
+- `h(s)=1-s` and the operational meaning of the binary task result are implementation choices.
+- The costs of C's write/production/transfer remain outside scope under provenance variant B.
+- `R_ext` is intentionally resource-advantaged and is not a cost-matched comparison with `R_int`.
+- The default H-A-token mechanism is absent; baseline status remains `NOT_CLAIMED`.
+- The model is deterministic; stochastic probabilities, tolerances, MDE and Monte Carlo power analysis are not activated.
+- The exact H-Q implementation is stage-local: a `do(...)` action is available at its declared eligible stage, with at most two such actions on a path. It is not a queued command sent earlier and held pending. Nondecision stages `σ∈{0,3,4}` are operational helper nodes for exact refinement; the historical partition projection reports `σ∈{1,2,5,6}`. Terminal outcomes are compared as output leaves, never as partition members. The historical 11/79 numbers are scoped reproductions only and are not frozen results; the B-LITE result is R2-like because `causal_prod_read=True` is explicit in `continue` and M_prod interventions are allowed. Separate R1/R2 observables and partitions belong to the v0.5 redesign.
+- This implementation does not include X27-B-FULL recycling, resource reproduction, D2, new-record creation/R063, or X28.
+
+Therefore the software checks do **not** authorize G7. Current protocol status stays `NOT_FROZEN / MAIN_RUN_NOT_EXECUTED`.
+
+
+
+## Blob 69c9e11bce6aa0f99ca2efb772486482b56de45d
+
+Paths:
+- `experiments/X27_PACKAGES_20261110/v051/.github-workflow-template/README.md`
+
+### Verbatim content
+
+# GitHub Actions workflow template
+
+The canonical workflow must be installed at the **repository root** as
+`.github/workflows/x27-v051-tests.yml`. A nested workflow inside this experiment
+folder is not activated by GitHub Actions. The v0.5.1 publication branch includes
+that canonical workflow at the repository root.
+
+
+
+## Blob c4a45ed97dfc5297be17be689aa54ba8b1c81c93
+
+Paths:
+- `experiments/X27_PACKAGES_20261110/v051/README.md`
+
+### Verbatim content
+
+# X27_U010_V03 — v0.5.1 Oracle / Policy / Repair / Dose Reference Model
+
+**Version:** `0.5.1`  
+**Status:** `DESIGN_DRAFT / NOT_FROZEN / MAIN_RUN_NOT_EXECUTED`  
+**Validation:** software smoke only  
+**Physical mechanism:** not established
+
+This is a **new experimental model**, not a silent patch of v0.4.3. The v0.4.3 regression ZIP is retained as a separate baseline reference; the uploaded archive was executed before this implementation and its 41 tests passed. See `REGRESSION_BASELINE_v043.md`.
+
+## Install and reproduce
+
+Python 3.10+, standard library only.
+
+```bash
+python -m venv .venv
+. .venv/bin/activate
+python -m pip install -e .
+python -m unittest discover -s tests -v
+python -m compileall -q src tests
+x27v051 smoke --output validation
+```
+
+Without installation:
+
+```bash
+PYTHONPATH=src python -m unittest discover -s tests -v
+PYTHONPATH=src python -m compileall -q src tests
+PYTHONPATH=src python -m x27v051.cli smoke --output validation
+```
+
+## Implemented model
+
+### D1 — independent oracle
+
+- Evaluator task cases live in `x27v051.oracle`. The execution transition kernel `engine.py` does not import `oracle.py` or `evaluation.py`, has no evaluator-key/target/tau fields, and `run_b_lite()` has no evaluator parameter.
+- `evaluation.py` is the evaluator-side composition layer: it joins the hidden evaluator case to an already-produced execution result and computes `Y_correct` afterwards. Oracle correctness is absent from `BState`, `Task2Result`, readiness and resource transitions.
+- The oracle computes `Y* = f_oracle(tau, p)`. The executor receives only `p` as `public_input`; it never receives `tau`, evaluator key, opaque identifier, oracle target, state, resource vector or trace.
+- Memory/payload values are not placed in the observation in advance. A policy must explicitly call its granted `read_task_memory()` or `read_residual_payload()` capability; that call creates the source-specific read event. A policy cannot call the ungranted source capability. The causal validator binds record ID, version and creator ID across provenance, transfer, receipt, source-off, read and action.
+- The two challenge cases have identical public input and different evaluator-only targets (0/1). This tests a controlled information bottleneck. It is not a general task suite. Because `public_hint` is fixed to 0, `pi_fixed` and `pi_input` are behaviorally identical in this specific challenge; this redundancy is an explicit limitation, not evidence of distinct policy capability.
+- Each matrix row separates `readout_value`, `action_operand`, `Y_action`, `Y_correct`, `readout_fidelity`, source-specific read trace and status. Memory/payload alignment with the oracle target is independently computed from `f_oracle(tau,p)`.
+- The causal-use validator checks matching `record_id` and `version` across producer provenance, transfer, D receipt/accessibility, `source_off`, source-specific read and action binding. It rejects a read from a different record even when a generic read/action sequence is present.
+- Task 1 and Task 2 in B-LITE also record `Y_action` and `Y_correct` independently from the mechanical execution status. A task can execute successfully while producing an oracle-incorrect answer.
+
+### D2 — candidate policy repertoire
+
+The 40-row factorial capability matrix consists of 2 evaluator cases × 5 candidate policies × 4 `(M_task,P_res)` cells. Candidate policies are `pi_M`, `pi_P`, `pi_fixed`, `pi_none`, and `pi_input`. The legacy `pi_0_legacy` memory readout is evaluated separately and does not inflate the 40-cell matrix. Policy selection is `CAPABILITY_ONLY`; no validation/test selector is claimed. `pi_fixed` and `pi_input` emit the same value in this particular challenge because `public_hint` is always 0; the current task set therefore does not demonstrate a distinct public-input-only behavior. B-LITE retains a fixed, explicit M_task readout controller for the repair/readiness experiment; it is not a policy-selection experiment and does not use the five-policy capability matrix to choose its controller.
+
+### D3/D4 — health and functional R2
+
+Apparatus health is `h∈{0,1,2}`. Task 1 changes `2→1`; `r0` sets `h'=1`; `r1` sets `h'=2`; successful Task 2 decrements health by one. Task 2 success is the conjunction of valid memory read, adequate health, resources and time.
+
+Exact functional contrasts:
+
+| Task 2 load | r0 | r1 | `TV_func` | `TV_state_profile` |
+|---|---|---|---:|---:|
+| `ell=1` | SUCCESS, final h=0 | SUCCESS, final h=1 | 0 | 1 |
+| `ell=2` | APPARATUS_DEGRADED | SUCCESS, final h=1 | 1 | 1 |
+
+R2 requires `TV_func(ell=2)=1`, `TV_func(ell=1)=0`, and a causal `M_prod` read→repair-action trace. TV_state_profile is the predeclared evaluator-visible post-task profile (execution/status/action, final health, finish time, resources), not the complete hidden Markov state. It is diagnostic only; full hidden-state TV is not computed.
+
+**Important limitation:** after Task 1 leaves `h=1`, `r0` sets `h'=1`; therefore its health gain is zero. At ordinary load 1, R0 without any repair also succeeds. The smoke report explicitly returns `R1_FUNCTIONAL_BENEFIT=NOT_DEMONSTRATED_FOR_r0_UNDER_D3_RULES`. In the reference dose-3 comparison, no-repair R0 also succeeds at load 1 and has `V_rob=1`, while repaired R_int/r0 has `V_rob=0` because it spends the energy reserve that R0 retains. Thus this model does not show a functional benefit of r0; under the selected resource costs it can reduce robustness. No extra wear event is invented to force an R1 PASS. The design owner must resolve this before freeze if R1 is intended to demonstrate a functional repair benefit.
+
+### D5 — component resources and dose response
+
+Capacity is `(4,3,3,3)` and the initial dose is `R_D^(0)(E)=(E,2,0,0)`, `E∈{1,2,3,4}`. Costs/byproducts:
+
+| Operation | Cost `(E,M,W,U)` | Byproduct `(E,M,W,U)` |
+|---|---:|---:|
+| Read Task 1 / 2 | `(0,0,0,0)` | `(0,0,0,0)` |
+| Task 1 / 2 | `(1,0,0,0)` | `(0,0,1,0)` |
+| Repair r0 / r1 | `(1,1,0,0)` | `(0,0,1,0)` |
+| External injection | Inflow `(1,1,0,0)` | — |
+
+The single component-capacity function is used by every operation. Resource mutation order is inflow → cap/spill → atomic cost check → deduction → byproduct → cap/spill. The exact R-int/r0 sweep computes nominal threshold 3 and robust threshold 4 from the defined stress set. The thresholds are not hard-coded into the estimator.
+
+### D6 — exact arithmetic
+
+Only integer and `Fraction` probability masses are accepted. Booleans, floats, negative masses, empty and unnormalized distributions are rejected. TV uses exact arithmetic and an independent direct-sum check verifies support-union calculation.
+
+### D7 — H-Q
+
+- `O_D`, `O_eval`, and diagnostic `J_trace` are separate.
+- The intervention alphabet is stage-qualified, non-queued and limited to two interventions.
+- Every generated complete schedule explicitly advances through stages 0–6 with one `continue@stage_k` token per stage. Same-stage interventions may co-occur only on distinct controlled variables; contradictory duplicate controls are excluded.
+- The exact partition-refinement algorithm is implemented and unit-tested.
+- **The complete v0.5.1 model adapter and four published H-Q partitions (task/control/R1/R2) are not yet independently validated.** The report labels them `NOT_EVALUATED_ADAPTER_PENDING`; the generic algorithm test is not represented as a model H-Q PASS.
+
+## Software boundary tests
+
+The static audit checks both sides of the boundary: production policies do not import oracle/engine/state modules; the executor engine does not import oracle/evaluation modules or contain evaluator identifiers; and `run_b_lite()` has no evaluator argument. Runtime probes block evaluator-only fields and ungranted source capabilities. This is architectural separation against accidental access in the declared code path, **not** process isolation against arbitrary hostile Python. `evaluation.py` is explicitly evaluator-side and may import both the oracle and execution result types.
+
+## Additional controls
+
+- NC13: digest immediately before/after readiness estimator call, including nested provenance fields; deliberate nested mutation must change the digest.
+- NC15: 200 unique opaque identifiers, fixed RNG seed `51015`, balanced targets 100/100, exact 100/200 accuracy for input-only baseline and action invariance under ID relabelling. This is a deterministic balanced-design control, not a statistical generalization estimate.
+- NC16: static policy AST/import audit and runtime probes for oracle, evaluator ID, target, state, resources, trace and production-memory fields. It is an accidental-access guard, not a secure sandbox for arbitrary hostile Python.
+- A2 calibration is computed against declared fixture probes, not assigned as unconditional `True` flags. It remains a model-internal calibration, not a physical lab calibration.
+
+## Outputs
+
+`x27v051 smoke --output validation` generates:
+
+- `CAPABILITY_MATRIX.csv` — 40 factorial rows (2 evaluator-only task cases × 5 candidate policies × 4 M×P cells; A1 held fixed);
+- `CAPABILITY_FACTORIAL_CONTRASTS.json` — exact full-joint-profile M/P TV contrasts per evaluator case and candidate policy;
+- `APPARATUS_CLASS_CONTRAST.json` — A0/A1/A2 class necessity contrast with public-input-only probe and apparatus-use/provenance traces;
+- `PI0_LEGACY_BASELINE.csv` — separate compatibility baseline;
+- `NC13_RESULTS.json`, `NC15_RESULTS.json`, `NC16_RESULTS.json`;
+- `NC14` integrity-vs-missing-read check is included in `NEGATIVE_CONTROLS.json`;
+- `A2_CALIBRATION_RESULTS.json`, `E2_EXACT_VALIDATION.json`;
+- `DOSE_SWEEP.json`, `R2_FUNCTIONAL_CONTRAST.json`, `R1_FUNCTIONAL_LIMITATION.json`;
+- `HQ_INTERVENTION_SEQUENCES.json`, `HQ_OBSERVABLES.json`;
+- positive/negative controls, `SMOKE_REPORT.json` and `SHA256SUMS.txt`.
+
+See also [`SCOPE_LIMITATIONS_v051.md`](SCOPE_LIMITATIONS_v051.md) for explicit interpretation boundaries, especially the unresolved R1 functional-benefit issue.
+
+## Freeze blockers
+
+Current checked source build: **42/42 unit tests passed**, `compileall` PASS, and the fresh `smoke` report marks `software_smoke_pass=true`. The smoke build is not a scientific main run. Before `DESIGN_FROZEN` and G7, the project still needs:
+
+1. owner decision on the R1 zero-health-gain/repair-necessity limitation;
+2. independent review of oracle task semantics and target table;
+3. full H-Q transition adapter and four separate model partitions;
+4. exact G0 reachable closure for the complete frozen intervention kernel;
+5. independent source/manifest audit and reproducible hash freeze.
+
+X27-B-FULL recycling, resource reproduction, D2, new-record creation/R063 and X28 are not implemented here. Producer C production/transfer remains trusted prehistory. All PASS results are software-model properties, not evidence of a physical mechanism.
+
+
+
+## Blob 5862095e7013b6cc31db00ba30069a5a44030d9a
+
+Paths:
+- `experiments/e002e/README.md`
+
+### Verbatim content
+
+# E002e — объединённый концепт v003
+
+**Статус: G,baseline,F2 выполнены и проверены через GitHub. G:92 случая,
+4,755с при6с; baseline:24полных случая,375,188с при383с; F2:20полных
+случаев,29,288с при34с; все три гейта PASS. В F2 восемь количественных
+прогнозов G1 опровергнуты, десять дополнительных знаковых поддержаны.
+Научная приёмка остаётся за пользователем.**
+
+- [Главный итог F2 и разбор отзыва](../../analysis/E002e_F2_v001/F2_RESULT.md).
+- [Новый соседский отзыв: проверка1 ноября, единственность NESS и разложение h/p](../../analysis/E002e_NEIGHBOR_REVIEW_20261101/RESULT.md).
+- [Проверка F2](F2_v001_r001_verification.json), [запуск](launches/E002e_F2_v001_r001.json).
+
+- [Статус baseline и проверенные объёмы](BASELINE_STATUS_v001.md).
+- [Машинная проверка baseline](BASELINE_v001_r001_verification.json).
+
+- [Запись запуска baseline](launches/E002e_BASELINE_v001_r001.json).
+- [Проверка G](G_v001_r002_verification.json).
+- [Исправление экспорта и повторная калибровка](EXPORT_FIX_RESULT_v001.md):
+  162,931 с при 166 с; 42/42 теста на ВМ. Первая попытка G с неполным отчётом
+  сохранена. Актуальный паспорт — [calibration_verification_exportfix.json](calibration_verification_exportfix.json).
+
+- [Итог калибровки и бюджет — один файл](CALIBRATION_RESULT.md).
+- [Проверенный паспорт, точность и бюджет](calibration_verification_final.json).
+- [Готовая конфигурация G](production_G_config.json), [baseline](production_baseline_config.json).
+- [Граница технического ревью](implementation_review_exportfix.json): прежнее ревью
+  Copilot плюс собственная проверка последующих изменений совместимости/ресурсов;
+  новое ревью Copilot этих изменений не заявляется.
+
+Ширина провала полной модели остаётся нерешённой. F2 выполнен после проверки
+baseline и фиксации предсказаний; калибровка на F2 не выполнялась.
+
+- [Итог кода и ревью](../../analysis/E002e_CODE_v001/RESULT.md).
+- [IMPLEMENTATION_SPEC.md](IMPLEMENTATION_SPEC.md) — контракт кода и этапов.
+- [e002e_exp](../../e002e_exp) — вычислительное ядро и worker.
+- [План проверки кода](../../analysis/E002e_CODE_v001/PLAN.md).
+- [production_config.template.json](production_config.template.json) — неисполняемый до привязки проверенного ревью и калибровки шаблон.
+
+- [CONCEPT_v003.md](CONCEPT_v003.md) — текущая самостоятельная редакция для рецензирования.
+- [Разбор дымового отзыва](../../analysis/E002e_SMOKE_REVIEW_v001/RESULT.md) и [формульное приложение](../../analysis/E002e_SMOKE_REVIEW_v001/DERIVATIONS.md).
+- [case_inventory_v003.json](case_inventory_v003.json) — 92 малые контрольные точки; большое ядро без изменения: 44 NESS, 94 статические/частотные правые части, 18 QRT-входов.
+- [f2_prereg_predictions.template.json](f2_prereg_predictions.template.json) — только шаблон. Числовые прогнозы заполняются после объявленной обучающей части, затем закрепляются до запуска F2.
+
+Перечисление случаев воспроизводится из корня репозитория командой `python experiments/e002e/build_inventory_v003.py`. Скрипт не собирает физический генератор и не решает NESS. Формулы отзывов проверены отдельно малыми алгебраическими примерами.
+
+Предыдущие `CONCEPT_v002.md`, `case_inventory.json` и `build_inventory.py` сохранены без изменения. Их разбор — `analysis/E002e_INTEGRATED_REVIEW_v002/`. Более ранние материалы: `analysis/E002e_FANO_REVIEW_v001`, `analysis/E002e_SPECTRAL_REVIEW_20261031`, `analysis/DTL_MODEL_REVIEW_20261031`, `analysis/COPILOT_E002e_METHOD_v001`.
+
+
+
+## Blob 52f5aaa4b32abdad48241888b95aeefab8a05528
+
+Paths:
+- `experiments/now_integrated_v1/README.md`
+- `results/VM_WORKSPACE_SNAPSHOTS/20261109T183515Z_01c68d56/files/code/now_integrated_v1_7c55308/experiments/now_integrated_v1/README.md`
+- `results/VM_WORKSPACE_SNAPSHOTS/20261109T183515Z_01c68d56/files/code/now_long_da72a3a/experiments/now_integrated_v1/README.md`
+
+### Verbatim content
+
+# NOW_INTEGRATED_CONTINUATION_V1 — патч 0.4 для ревизии
+
+[План доработки](../../analysis/INTEGRATED_EXPERIMENT_20261107/PATCH_20261108.md)
+и [пакет технической ревизии с командами](FOUR_CANDIDATE_REVIEW.md).
+
+Это прежний опыт, расширенный на базе проверенного исходника 0.3 `ea49ebc`.
+123 прежних случая сохранены; 87 добавленных дают 210 случаев, 160 контрастов,
+413 задач основного состава (включая прежние 192 MC и 11 контролей).
+Научная цель — способность организации хранить содержание, передавать аппарат
+и восстанавливать действие на изменяющемся носителе в модели «сейчас».
+
+Работают в коде: прежние память/W-R/производство/передача; C2 FULL Q/QI2 с реальными
+пакетами; подготовленные причинные порядки и CDT-слои; платная XOR-проба в слоте B;
+ON/OFF/SHAM после повреждения; полный snapshot; импорт взвешенных геометрий;
+optional Serbian C++ диагностика через `--signature-library`.
+
+Часы, инфраструктура и метрика контрольных геометрий заданы. Они не являются
+равновесными ансамблями авторов. C3-D, физический reverse и обратное действие
+организации на Q/I2 ещё не реализованы. Мера и j* не выдумываются.
+Основные показатели задачи и цена разделены; health остаётся прежней наблюдаемой.
+
+Статус: код написан; синтаксис/JSON/связи проверены статически. 17 новых unit-тестов
+подготовлены, но автором до ревизии не исполнялись. Сохранён порядок: ревизия →
+исправления → ограниченные дымовые → новая VM-калибровка → решение о main.
+Диагностика Copilot: CLI и сохранённый вход в этой среде отсутствуют.
+
+Прежние 54 теста, 18 проверок, дымовые 15,59 с и прогноз 19,45 с относятся к 0.3
+на его SHA. Этот патч требует собственной проверки и калибровки. Прежние supervisor,
+hard limits, контроль хешей, сохранение/возобновление и конечные бюджеты сохранены.
+`PROTOCOL.json` не заморожен для main. Новая квитанция не подделывается.
+
+[Реестр R126/R127](../../analysis/NOW_RESULTS_SYNTHESIS_20261106/RESULTS_REGISTER.md#r127)
+сохраняет 127 результатов, 42 конструкции и 10 открытых связей.
+
+
+
+## Blob 0d6cc62e6affda8d3190f04513e1b4a7e6378146
+
+Paths:
+- `infra/copilot/README.md`
+
+### Verbatim content
+
+## Автоматический тематический проход — 21 ноября 2026
+
+По поручению владельца [#186](https://github.com/IgorSabirov/vm-lab/issues/186)
+обновления научной документации и обсуждений автоматически поступают Copilot
+для проверки связей по всем реестрам и схемам. Частичные результаты открытых
+вопросов входят в тот же маршрут. GPT не отбирает очередное обновление и не
+составляет за модель его тематический разбор.
+
+Workflow `Copilot thematic review` собирает точные версии, передаёт полный
+обнаруженный корпус пакетами native Auto и сохраняет отчёт, сырые ответы и
+квитанцию охвата в одной отчётной ветке/черновике PR. Связи остаются предложениями.
+[События, охват, сохранность и восстановление](THEMATIC_REVIEW.md).
+Факт внедрения и первого исполнения фиксируется в #186 отдельно от наличия кода.
+
+## Действующий порядок исполнения — 17 ноября 2026
+
+Владелец выбрал **GPT собирает пакет → Copilot исполняет и чинит на GitHub →
+результаты сохраняются там → GPT проверяет**. Полное распределение работы,
+критерий завершения и методологические выводы:
+[каноническая памятка](../METHODOLOGY_GPT_COPILOT_20261117.md).
+
+Цепочка исполнения и публикации проверена на R130:
+[run 44082471150](https://github.com/IgorSabirov/vm-lab/actions/runs/44082471150),
+[PR #88](https://github.com/IgorSabirov/vm-lab/pull/88).
+Использован native CLI и узкий интерфейс execute/status; существующий секрет не
+переносился пользователем. Зафиксированный профиль рассчитан на R130 и не
+подтверждает самостоятельный ремонт кода. Для следующего пакета сначала
+сверить его конкретный вход, профиль и инструменты, затем передать задание.
+Не начинать заново диагностику старого неработавшего /vm-lab или cloud assignment.
+Датированные ограничения и статусы ниже описывают соответствующие прежние профили;
+они не отменяют новое поручение владельца и действующую политику вычислений.
+
+# GPT ↔ Copilot: управление реестрами и внешними моделями
+
+## Каталог ссылок «Сейчас» — 13 ноября
+
+Поручение владельца [#41](https://github.com/IgorSabirov/vm-lab/issues/41):
+собрать реестр ссылок на готовый публичный научный код по нашей постановке.
+Команда владельца в #41: `/vm-lab-catalog now-code-catalog-v1`.
+[Профиль](tasks/now-code-catalog-v1.json) задаёт 15 поисковых запросов, один
+каталог и две организации. Доверенный сборщик получает краткие метаданные,
+сохраняет все уникальные адреса и журнал охвата. Native Auto получает также
+полные RESEARCH_SCOPE и COMMON_MODEL, предлагает до 40 адресов рабочего входа.
+Это расширение проверенного native маршрута; старый gh-aw поиск не используется.
+
+Один inference до 180 s, потолок 30 AI Credits; сбор до 180 s / 80 GET.
+Нет фонового AI-расписания, автоматического повтора, выполнения чужого кода или
+копирования его данных. Полнота GitHub не заявляется. Полный ответ и найденные
+адреса сохраняются при ошибке; сначала восстанавливать их, а не повторять inference.
+Publisher пишет только семь файлов в infra/external/catalog/ и создаёт draft PR.
+Включение в этот каталог не меняет научные статусы и принятые upstream pins.
+Факт исполнения и публикации устанавливать по run/PR, не по наличию команды.
+
+Первый каталог: [628 адресов / 28 подсказок](../external/catalog/INDEX.md).
+Run 43417060531 собрал 627 адресов и сохранил ответ native Auto за 51.038 s.
+Восстановление проверяет закреплённые хеши artifact 14032975640 командой
+`python infra/copilot_catalog.py recover --output PATH_TO_ORIGINAL_ARTIFACT`.
+Метка correlations допустима как навигация; сам прочитанный каталог добавлен
+отдельной ссылкой. RAW_RESPONSE не изменён. Новый inference не выполнялся.
+Замечания модели о научных ограничениях сохранены в исходном JSON, но не
+объявлены выводами каталога. Роль Copilot — администрирование и поиск ссылок.
+
+## Обзор шести направлений — 12 ноября
+
+Поручение [#30](https://github.com/IgorSabirov/vm-lab/issues/30): доработать и запустить
+текущую сборку для CCC+TL, Anthropic, Serbian, IsingCauset, CDT и ADD.
+Рабочий native Auto расширен отдельным профилем
+[`tasks/six-models-v1.json`](tasks/six-models-v1.json). Команда владельца в #30:
+`/vm-lab-review six-models-v1`.
+
+Доверенный сборщик читает точные карточки R126–R129, выбранные фрагменты отчётов
+с диапазонами строк и хешами, текущие рёбра и DRAFT-контракты. Он повторяет только
+два коротких существующих расчёта: символические тождества CCC и формулы Anthropic.
+Старые квитанции не перезаписываются. Остальные результаты переиспользуются с
+перечнем невыполненных расчётов. Это запуск сравнительного разбора, не полного
+космологического/ансамблевого эксперимента.
+
+Один вызов Copilot: native Auto, без инструментов/секретов записи, до 180 s,
+потолок 30 AI Credits (не цена запуска), без автоматического повтора.
+Модель возвращает JSON: шесть ролей, 1–8 предложений связей, 1–3 различающих теста.
+Проверяются известные узлы и пути свидетельств, но истинность выводов остаётся
+предметом содержательной проверки. Предложения не становятся рёбрами реестра.
+Actions публикует фиксированные REPORT/ANALYSIS/CONTEXT/RECEIPT в одном draft PR;
+последующий workflow проверяет его точный SHA. Повтор при существующем результате
+блокируется до inference. При сбое сначала читать сохранённый artifact, не вызывать
+модель заново. Публикация проверена только после фактического run/PR, ссылки — в #30.
+
+CCC_SPARC теперь включён в существующий монитор GitHub. Публикации Anthropic и
+сербский архив остаются закреплёнными источниками без автоматического опроса версий.
+Универсальный поиск и редактор реестров через прежний gh-aw этим не объявляются исправными.
+
+**Фактическое состояние, 12 ноября:** исходный `/vm-lab` оператор через gh-aw
+не прошёл первый inference и не опубликовал PR. Прежнее утверждение о его готовности
+на Free было преждевременным. Тот же PAT и CLI 1.0.103 успешно ответили через
+штатный native Auto за 3,299 s: [контроль 43229879097](https://github.com/IgorSabirov/vm-lab/actions/runs/43229879097).
+Токен менять не требуется. [Диагноз и граница вывода](reports/CONNECTION_DIAGNOSIS_20261112.md).
+
+Ограниченный рабочий кандидат для первой задачи: владелец отправляет
+`/vm-lab-native-pilot` в Issue #16. Доверенный сборщик читает закреплённые источники
+и запускает проверки; native Auto получает только JSON-контекст без инструментов;
+отдельный publisher создаёт draft PR с двумя фиксированными файлами отчёта.
+Проверяется фактический SHA PR. Это проверка полезного пути до публикации,
+а не готовый универсальный редактор реестров. Повтор при существующем PR/отчёте
+блокируется до обращения к модели. Ни VM, ни платная подписка не включаются.
+
+Первый отчёт уже получен за 21,379 s и сохранён в main через
+[PR #25](https://github.com/IgorSabirov/vm-lab/pull/25). При первом запуске Actions
+создал ветку, но открытие PR вернуло 403 из-за настройки разрешений репозитория;
+тот PR открыл GPT через подключение владельца. После изменения настройки
+`/vm-lab-native-publish` в Issue #16 проверяет только публикацию: сверяет хеш
+сохранённого отчёта и открывает отдельный draft PR с `PUBLICATION_CHECK.json`.
+Модель не вызывается. Общий publisher умеет продолжить после частичного сбоя:
+проверяет дерево/родителя существующей ветки, сохраняет чужие изменения и
+переиспользует уже открытый PR. В квитанции нет преждевременного PASS:
+факт публикации устанавливается по автору PR и связанному запуску Actions.
+
+Поручение владельца от 12 ноября 2026, [задача #14](https://github.com/IgorSabirov/vm-lab/issues/14).
+Copilot получает ответственность за техническое ведение реестров, поиск публичных
+реализаций и подготовку их интеграции. GPT формулирует научную задачу, проверяет
+содержательный результат и обсуждает противоречия. Пользователь принимает научные
+выводы. ВМ оставлена резервом; подходящие разрешённые проверки выполняются в GitHub.
+
+## Как передать задачу без ручного переноса между моделями
+
+GPT создаёт Issue или комментарий **от имени владельца**, начинающийся с `/vm-lab`.
+Пример готовой команды:
+
+```text
+/vm-lab
+Задача: проверь связи result:R122 с question:U010 и реестром предпосылок.
+Используй текущий main и укажи его полный SHA. Новую физическую трактовку не принимай.
+Исправь только доказуемые ошибки навигации/синхронизации. Для новых смысловых связей
+укажи точный источник, основание и границу. Пересобери производные представления,
+выполни проверки и опубликуй один draft PR с отчётом.
+```
+
+Для поиска внешних моделей:
+
+```text
+/vm-lab
+Найди до пяти публичных реализаций совместной динамики меток и контактной структуры
+для question:U010/result:R122. Сначала прочитай существующий SOURCE_INDEX, исключи
+дубли. До трёх запросов поиска. Проверь commit, лицензию, реализованный закон,
+авторский контроль и какие предпосылки даны. Не исполняй внешний код. Сохрани
+сравнение, отвергнутые варианты и обоснованные предложения связей в draft PR.
+```
+
+Workflow [Copilot repository operator](../../.github/workflows/copilot-operator.md)
+компилируется штатным **GitHub Agentic Workflows** и исполняется независимо от чата.
+Принимаются команды администратора; случайный посетитель публичного репозитория
+не получает право расходовать квоту. Доступны и ручные Actions → Run workflow.
+Ссылки на Issue/PR автоматически попадают в [наш Project](https://github.com/users/IgorSabirov/projects/2).
+
+Цепочка: задача → чтение реестров/поиск GitHub → правки в рабочем каталоге →
+проверки → проверка выходного патча → draft PR → проверка его точного SHA → GPT.
+Открытый PR и его отчёт — место обратной связи. Новый уточняющий `/vm-lab` запрос
+должен ссылаться на него и содержать новый довод, а не повторять прежнее поручение.
+
+## Что выполняет автоматизация
+
+| Обязанность | Реализация и граница |
+|---|---|
+| Читать карточки и связи | `tools/copilot_context.py summary/card/neighbors/sources`; существующий INDEX, 66 предпосылок и SOURCE_INDEX, без нового научного реестра |
+| Искать публичные модели | Встроенный GitHub MCP: поиск репозиториев, чтение файлов и коммитов; поиск не означает воспроизведение результата |
+| Вести реестры | Пары Markdown/JSON, доказуемые исправления, компилятор связей, предложения новых связей с источником |
+| Готовить интеграцию | Проверенные метаданные, точный upstream SHA, лицензия, DRAFT-контракт и явные неизвестные критерии |
+| Исполнять проверки | Ограниченный набор команд и существующие тесты на GitHub-hosted Ubuntu; внешнее содержимое не исполняется автоматически |
+| Публиковать | Один draft PR через safe outputs; модель не получает write-token репозитория |
+| Проверять опубликованное | `copilot-pr-validation.yml` находит PR по ссылке на исходный run и проверяет его фактический head SHA без секретов |
+| Продолжать после обрыва чата | GitHub run и артефакты; сначала забрать тот же результат, не отправлять дубликат |
+
+Автоматический оператор может публиковать только реестровые файлы, DRAFT-контракты
+и `infra/copilot/reports/`. Исполнимые адаптеры и новые расчёты идут отдельной
+согласованной задачей/PR. Нативный профиль `external-models` подготовлен и для такой
+работы в CLI/IDE или платном Cloud Agent. Это граница первой роли, не ограничение
+на всю последующую интеграцию. Подключение к ВМ не требуется для работы оператора.
+
+Нет автоматического научного PASS, закрытия U/N, смены исходного закона, обновления
+принятых upstream pins или merge. Предполагаемое знание Copilot о GitHub не заменяет
+проверку актуального файла. PR от GITHUB_TOKEN сам не запускает обычный PR CI:
+поэтому добавлена отдельная проверка точного SHA. Она не подменяет `merge-gate`;
+когда GPT переводит проверенный PR из draft в ready, обычный PR pipeline стартует
+от пользовательского действия и должен пройти до слияния.
+
+## Free сейчас, Pro+ потом
+
+Проверено по официальной документации 12 ноября 2026.
+
+| | Free | Pro+ |
+|---|---|---|
+| CLI и наш Agentic Workflow | Native CLI проверен; прежний gh-aw оператор неработоспособен в проверенной конфигурации | Доступность тарифа не заменяет проверку нашего оператора |
+| Выбор модели | Штатный native Auto; наличие модели в каталоге не доказывает доступ к явному выбору | Можно выбрать доступную аккаунту модель |
+| Облачное назначение Issue агенту и GitHub PR Code Review | Не включены в Free | Включены |
+| Цена подписки | $0 | $39/месяц |
+| AI Credits | Ограниченный объём; не фиксируем неподтверждённое число запросов | 3900 базовых + 3100 flex = 7000 на дату проверки; flex может меняться |
+
+Native Auto на Free проверен прямым запросом; готовность всего оператора отдельно
+подтверждается опубликованным результатом. Pro также
+даёт cloud/review за $10; Pro+ расширяет объём и выбор моделей. Переключение тарифа
+не меняет научные полномочия и не требует миграции реестров.
+
+Наш экономный профиль: `gpt-5.6-luna-free-auto`, до 12 ходов, 30 AI Credits на основной агентский run,
+до 60 за 24 часа для основного workflow; проверка выходов имеет отдельный предел
+10 AI Credits. Это **не общая квота подписки** и не точная стоимость запуска.
+Суммарный расход включает оба этапа; фактическую стоимость брать из run accounting.
+Нет AI-опроса каждого push, расписания AI-поиска и автоматического повторения целой
+сессии (`max-retries: 0`). Уже работающий монитор upstream продолжает дешёвую
+проверку метаданных по своему расписанию. Повторный run после UNKNOWN требует
+сначала просмотра прежних журналов. Ограничения бюджета/времени объявлены заранее.
+
+Основной агентский шаг — до 6 минут; job — до 10, остальные jobs ограничены явно.
+Логи/артефакты хранятся 7 дней; полезный итог сохраняется в PR. Ни тариф, ни платные
+превышения автоматизация не включает. На платном плане владелец сохраняет бюджет
+дополнительного расхода равным нулю, если не разрешил иное. Мы не утверждаем, что
+эта настройка аккаунта уже проверена или изменена данным PR.
+
+В публичном vm-lab стандартные GitHub-hosted runners бесплатны по текущим правилам
+Actions. Хранилище артефактов, larger runners и облачные песочницы имеют отдельные
+правила оплаты. Подписка Copilot не покупает неограниченные вычисления. Для наших
+небольших CPU-проверок используем Actions; иной ресурс/время сначала оцениваем,
+ВМ остаётся резервом. Происхождение результата и численная проверка сохраняются.
+
+## Единственная необходимая авторизация для личного репозитория
+
+1. Создать [fine-grained PAT](https://github.com/settings/personal-access-tokens/new?name=vm-lab-Copilot&description=vm-lab+Copilot+inference&copilot_requests=read)
+   от личного аккаунта IgorSabirov: **Account permissions → Copilot Requests: Read**.
+   Ему не нужны права записи содержимого проекта.
+2. Сохранить в [Actions secret репозитория](https://github.com/IgorSabirov/vm-lab/settings/secrets/actions/new)
+   с именем **`COPILOT_GITHUB_TOKEN`**. Само значение в чат не отправлять.
+3. Выполнить preflight и первую `/vm-lab` задачу. Наличие секрета —
+   `AUTH_CONFIGURED_NOT_VERIFIED`; только завершённый содержательный ответ
+   подтверждает inference. Остаток квоты и доступ аккаунта заранее не выдумываются.
+
+`PROJECTS_TOKEN` и обычный `GITHUB_TOKEN` не заменяют этот вход. Новый режим
+`copilot-requests: write` у gh-aw рассчитан на централизованный биллинг организации;
+для личного репозитория он не включён. Дополнительного широкого PAT для создания
+PR не требуется: write-permissions получает отдельный safe-output job.
+
+Проверка 12 ноября: [run 43218679499](https://github.com/IgorSabirov/vm-lab/actions/runs/43218679499)
+подтвердил наличие Actions secret; inference ещё не проверен. Установка явно
+заданного CLI 1.0.105 остановилась: setup action не содержит проверенного хеша
+его манифеста. Для нового оператора закреплены CLI **1.0.103** и SHA256 манифеста
+из `github/gh-aw@399a445fe2d8926c616b54b1b82a16b5b2be4445`,
+`pkg/constants/version_constants.go` / `actions/setup/sh/release_integrity.sh`.
+Проверка целостности не отключается. Версия прежнего изолированного bridge ниже
+описывает его историю, а не установку нового оператора.
+
+[Run 43223223333](https://github.com/IgorSabirov/vm-lab/actions/runs/43223223333)
+подтвердил доступ к каталогу после добавления Copilot Requests. Но gh-aw 1.2.2
+развернул `model: auto` в `claude-sonnet-5.5`; запрос завершился 502 без ответа.
+Это не доказательство исчерпания квоты. Для обоих этапов выбран точный маршрут
+`gpt-5.6-luna-free-auto`, фактически объявленный Copilot в артефакте `agent`
+(13947665425), `sandbox/firewall/logs/api-proxy-logs/models.json`.
+Он избегает подстановки общего gh-aw alias. Доступность каталога не доказывает
+успешность inference: результат следующего пилота фиксируется в #16. Утверждение
+о бесплатности сверх лимитов или о гарантированной совместимости не делается.
+
+## История, проверка полезности и сопровождение
+
+Адресная диагностика inference: владелец может отправить ровно `/vm-lab-diagnose`
+в комментарии Issue. Workflow `Copilot native inference diagnostic` выполняет
+один фиксированный запрос через native CLI 1.0.103 с `--model auto`, без gh-aw
+API proxy, инструментов, файлов проекта или custom instructions. Предел: 30 AI Credits (минимум, принимаемый CLI) и 120 секунд.
+Это потолок, не ожидаемая стоимость одного короткого ответа. Он не изменяет защиту рабочего оператора, не создаёт PR,
+не покупает квоту и не принимает произвольный prompt. Артефакт
+`copilot-native-control` содержит только краткий ответ/ошибку с удалением токена.
+Это различающий контроль для 502; `NATIVE_INFERENCE_PASS` ещё не означает,
+что рабочая цепочка ведения реестра прошла end-to-end.
+
+Сохранён [изолированный мост](../copilot_bridge.py): CLI 1.0.105, без tools и скрытого
+чтения проекта. Его прежний протокол [COPILOT.md](../../COPILOT.md) действует для
+текстовых рецензий. Новая роль оператора не переделывает этот режим в агента ВМ.
+
+Исторические полезные результаты: [дефект проверки эрмитовости](../../analysis/COPILOT_RESEARCH_PILOT_v001/RESULT.md),
+[проверка предложенной оптимизации](../../analysis/COPILOT_OPPORTUNITY_v001/RESULT.md),
+[двухходовая сессия](../../analysis/COPILOT_RELIABILITY_v001/RESULT.md).
+В последнем случае возобновление доказано между завершёнными процессами, не после
+утраты машины. В новом контуре устойчивость обеспечивает GitHub Actions, а не UUID
+локального процесса. Производительность предложения проверяется измерением:
+один совет Copilot ранее замедлял RHS в 16–30 раз, затем был отозван.
+
+Для каждого пилота сохранять: найденные и подтверждённые дефекты, отвергнутые
+замечания, реально принятые изменения, время и измеренный расход, оставшиеся
+неизвестные. Число ответов/PR не является мерой научной продуктивности.
+
+Компилятор gh-aw 1.2.2 закреплён на `399a445fe2d8926c616b54b1b82a16b5b2be4445`.
+`tools/compile_copilot_workflow.py --compiler /path/to/verified/linux-amd64`
+проверяет SHA256 бинарника, компилирует, ограничивает все framework jobs и срок
+артефактов, записывает `COMPILE.json`. CI сверяет хеш исходника и lock-файла и
+обычную workflow policy; для сгенерированного YAML исключений из policy нет.
+Новый compiler/CLI не обновлять вслепую. Ограничения в тексте prompt (например,
+число прочитанных файлов) не выдавать за отдельный технически enforced лимит.
+
+Источники:
+- [Тарифы](https://github.com/features/copilot/plans)
+- [CLI в Actions](https://docs.github.com/en/copilot/how-tos/copilot-cli/automate-copilot-cli/automate-with-actions)
+- [Авторизация Agentic Workflows](https://github.github.com/gh-aw/reference/auth/)
+- [Стоимость и лимиты gh-aw](https://github.github.com/gh-aw/reference/cost-management/)
+- [Публикация PR](https://github.github.com/gh-aw/reference/safe-outputs-pull-requests/)
+- [Особенность запуска CI от GITHUB_TOKEN](https://github.github.com/gh-aw/reference/triggering-ci/)
+- [Биллинг Actions](https://docs.github.com/en/billing/concepts/product-billing/github-actions)
+- [Разбор отзыва и принятые решения](reviews/20261112/ASSESSMENT.md)
+# Сохранение первого обзора шести моделей
+
+Запуск [43247986127](https://github.com/IgorSabirov/vm-lab/actions/runs/43247986127)
+выполнил обе формульные проверки и получил ответ native Auto за 48.227 s.
+Публикация остановилась на несовпадении двух типов ссылок: переданный текст и
+указатель в переданных карточках реестра. Ответ не потерян и не пересоздаётся.
+Обработчик допускает только явно переданные пути; ссылки из `nodes.path` и
+`result_cards.sources` отмечает `REGISTRY_POINTER_ONLY`, без заявления о чтении
+самого документа. Неизвестные пути по-прежнему отклоняются.
+
+Восстановление именно сохранённого ответа: владелец пишет в #30
+`/vm-lab-review-recover six-models-v1 43247986127`. Actions скачивает артефакт
+13957606835 и проверяет SHA-256 CONTEXT/FAILURE по фиксированному манифесту.
+У восстановления нет токена Copilot и вызова модели. JSON ответа не меняется;
+квитанция фиксирует исходную ошибку, хеш ответа и ноль новых вызовов. Публикуются
+те же четыре фиксированных файла в draft PR. Принятия научных связей нет.
+
+## Контекст v2 и механическая сверка связей
+
+После [разбора отзыва](../reviews/CONTEXT_20261112/REPORT.md) введён
+[контракт научного контекста](../COPILOT_RESEARCH_CONTEXT_SPEC.md).
+`/vm-lab-context six-models-v2` в #30 собирает полный обязательный пакет без
+вызова модели. `/vm-lab-review six-models-v2` использует этот пакет для одного
+нового анализа; предложение v1 и его квитанция сохраняются. Это разные задачи.
+
+Обязательны полные COMMON_MODEL, R128.1, R129 и выбранные карточки с явными
+зависимостями. Необследованный фронт графа указан. Недостаток обязательного
+содержания/бюджета не маскируется обрезкой. Prompt идёт через stdin; новый
+максимум 600 000 байт не является автоматически проверенным пределом модели.
+Тест большого stdin использует имитацию CLI, не оплачиваемый вызов.
+
+Сверка предложений различает совпадение типа, совпадение только пары и новую
+пару; ни одно не равно научной приёмке. Обработчик не импортирует ребро сам.
+Имя job model_analysis означает генерацию ответа. Научная приёмка владельца
+остаётся отдельной от проверки формата, публикации и CI PR.
+
+## Восстановление ответа v2 — 13 ноября
+
+Запуск `43296750512` получил ответ за 57.242 s, с `returncode=0` и без тайм-аута.
+Остановилась локальная проверка двух ссылок на результаты: `ALGEBRA_CHECK.json`
+и `ANTHROPIC_BH_20261112/CHECKS.json`. Оба пути уже были в переданных карточках,
+но `evidence_ledger` не учитывал `managed_sources` / `verification_evidence`.
+Теперь эти поля и `sources` выбранных карточек дают только
+`REGISTRY_POINTER_ONLY`; полный текст не считается переданным по одной ссылке.
+Произвольные пути из прозы не допускаются.
+
+Для этого сохранённого ответа есть отдельная команда в #30:
+`/vm-lab-review-recover six-models-v2 43296750512`.
+Она проверяет хеши CONTEXT/FAILURE из закреплённого манифеста и работает без
+токена Copilot. Ответ сохраняется неизменным, новый вызов модели не требуется.
+Перед командой проверить, не опубликован ли уже восстановленный v2: повторная
+публикация не нужна. Не повторять `/vm-lab-review six-models-v2` для ремонта
+этого сбоя.
+
+Ответ после удаления секретов сохраняется полностью в `RAW_RESPONSE.txt`,
+его размер и SHA-256 — в квитанции. Ошибка восстановления записывается в
+`RECOVERY_FAILURE.json`, сохраняя первоначальный `FAILURE.json`.
+Подробности и исходная квитанция: [разбор сбоя](../incidents/COPILOT_V2_20261113/REPORT.md).
+
+
