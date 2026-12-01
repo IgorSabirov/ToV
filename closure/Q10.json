@@ -15,7 +15,8 @@
       "joint_state_geometry",
       "event_to_cut",
       "schwarzschild_shell_clock",
-      "named_tidal_clock"
+      "named_tidal_clock",
+      "bh1_two_energy_clock"
     ],
     "Q-07": [
       "metric_b",
@@ -28,7 +29,8 @@
       "background_register",
       "bounded_null_interval",
       "schwarzschild_shell_clock",
-      "named_tidal_clock"
+      "named_tidal_clock",
+      "bh1_two_energy_clock"
     ],
     "Q-07": [
       "orbit_spectrum",
