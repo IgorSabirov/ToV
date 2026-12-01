@@ -1,0 +1,83 @@
+{
+  "id": "q04_port_memory",
+  "producer": "Q-04",
+  "consumer": "Q10",
+  "experiment": "EXP-q04-port-memory",
+  "scope": "Фиксированная топология QD и отдельное шестиместное устройство на входе R130",
+  "report": "experiments/EXP-q04-port-memory/RESULT.md",
+  "two_cells": {
+    "A": 32,
+    "B": 29,
+    "operation": "9 -> 6",
+    "closed_ring_size": 96,
+    "example_gap": 3,
+    "order": [
+      "no inputs",
+      "first only",
+      "second only",
+      "both"
+    ],
+    "first_read_A": [
+      null,
+      1,
+      4,
+      1
+    ],
+    "first_read_B": [
+      null,
+      null,
+      null,
+      7
+    ],
+    "open_line": "right vacuum, finite-support preparation, no further inputs; all integer gaps >= 3",
+    "failed_short_gaps": [
+      1,
+      2
+    ],
+    "ring_first_wrong": [
+      278,
+      98,
+      188,
+      97
+    ],
+    "extra_b1_sites": [
+      19,
+      21,
+      23,
+      24
+    ],
+    "guarded_first_wrong": [
+      354,
+      177,
+      182,
+      183
+    ],
+    "data": "experiments/EXP-q04-port-memory/observations.json",
+    "generated_journal": "two-cells/result.json"
+  },
+  "six_cell_receiver": {
+    "capture": "added reversible local trap",
+    "complete": 192,
+    "single_omission": 576,
+    "pulses_complete": 192,
+    "pulses_omission": 0,
+    "ordinary": {
+      "mouth_Q": 17,
+      "actuator_I_cycle": 18
+    },
+    "delayed_first": {
+      "wait_Q": 17,
+      "mouth_Q": 39,
+      "actuator_I_cycle": 40
+    },
+    "split_phase": "I before transport in the indicated actuator cycle",
+    "restriction": "one original material packet per sender",
+    "data": "experiments/EXP-q04-port-memory/observations.json",
+    "generated_journal": "six-cell/split_cuts.json"
+  },
+  "unresolved": [
+    "native six-place construction and one original packet for each distinct face",
+    "actuator to independently measured areal radius",
+    "same proper clock on both BH1 mass branches"
+  ]
+}
