@@ -268,7 +268,7 @@ Contact <wjcunningham7@gmail.com> to report bugs or get help.
 ## T05 — Null-cone audit
 - Repository: https://github.com/PhantasticUniverse/solve-quantum-gravity
 - Branch: main
-- Commit: 1525ec721b3fa6fa006392790b6db4e94dcb35a6
+- Commit: d24cf9bb3cc8a68c16f04ef1b6e840fec8527f42
 - Retrieved: 2026-12-01
 - README: README.md
 
@@ -5006,3 +5006,172 @@ print(result["counts"])  # [[3, 1, 0]]
 
 [Результат, команда и предложения для общего опыта](../../analysis/SERBIAN_TIME_BRIDGE_20261108/RESULT.md).
 
+
+
+---
+
+# Additional recursive README files found in T inventory
+
+
+
+## T04 — `README.md`
+
+- Repository: https://github.com/wjcunningham7/causets
+- Pinned commit: `25f6f090f12da79f59c44b93738d90c2b0217c22`
+- Git blob SHA: `fd42db32e33ea57cd0a63584ff02ef992ed560f3`
+- Exact blob bytes: 13 UTF-8 characters (GitHub blob content)
+
+### Verbatim content
+
+doc/README.md
+
+
+## T05 — `campaigns/001-chandrasekaran-2611.34924/reviews/README.md`
+
+- Repository: https://github.com/PhantasticUniverse/solve-quantum-gravity
+- Pinned commit: `d24cf9bb3cc8a68c16f04ef1b6e840fec8527f42`
+- Git blob SHA: `d219f8d521a90e6f2b5353bd153b09b154c4cc66`
+- Exact blob bytes: 697 UTF-8 characters (GitHub blob content)
+
+### Verbatim content
+
+# Independent Specialist Layer 2 Reviews (Append-Only Ledger)
+
+Currently **0 signed independent external theoretical-physics reviews** are recorded for Campaign 001.
+
+Qualified external physicists wishing to submit a signed agreement, disagreement, or scope narrowing on any claim `C01`–`C11` may open [Issue Form 03](https://github.com/PhantasticUniverse/solve-quantum-gravity/issues/new?template=03-correction-or-scope-review.yml) or submit a single-file PR adding `R<nnn>.json` here with keys: `id`, `claim_id`, `reviewer`, `affiliation`, `date` (`YYYY-MM-DDTHH:MMZ`), `verdict` (`confirmed_faithful` | `scope_narrowed` | `flagged_mismatched` | `known_prior_art`), `scope`, `url`, `rationale`.
+
+
+
+## T06 — `profiling/README.txt`
+
+- Repository: https://github.com/nanograv/PINT
+- Pinned commit: `5ffea75593bc025968474ce542990288f88e95bc`
+- Git blob SHA: `59744b3dab04cf7b9a67551cc92e2dfe40e0239e`
+- Exact blob bytes: 3000 UTF-8 characters (GitHub blob content)
+
+### Verbatim content
+
+This directory contains a suite of benchmark codes for PINT. It only lives here and is not installed as part of
+any PINT packages.
+
+To run the codes, there are a couple of prerequisites, besides just a working PINT install.
+
+# Get .tim file needed from here (it is large so is not made part of PINT):
+curl -O https://data.nanograv.org/static/data/J0740+6620.cfr+19.tim
+
+# Also, a couple of other packages are required:
+# First, if you want to run `run_profile.py` you need the "dot" program,
+# which is part of the graphviz package (try your package manager to install this)
+# It also uses the python packages gprof2dot and py-cpuinfo
+# Those should be installed if you did `pip install -r requirements_dev.txt`
+
+# Then to run to the top level benchmark suite, just run
+python high_level_benchmark.py
+
+# To get useful output on an individual benchmarking script, do this to get
+# a list of the top 100 calls by execution time, as well as a PDF showing a tree of all the execution times.
+run_profile.py bench_MCMC.py
+
+# The available benchmarks are (though more can be added!)
+# bench_load_TOAs.py: Load a large number of TOAs
+# bench_chisq_grid.py: Run a 3x3 grid of fits over M2, SINI for J0740+6620, using the GLS fitter
+# bench_chisq_grid_WLSFitter.py: Run a 3x3 grid of fits over M2, SINI for J0740+6620, using the WLS fitter
+# bench_MCMC.py: Run an MCMC fit of NGC6440E
+
+# And example run of high_level_benchmark.py is below:
+
+ % python high_level_benchmark.py 
+python -m cProfile -o bench_load_TOAs_prof_summary bench_load_TOAs.py
+python -m cProfile -o bench_chisq_grid_prof_summary bench_chisq_grid.py
+python -m cProfile -o bench_chisq_grid_WLSFitter_prof_summary bench_chisq_grid_WLSFitter.py
+python -m cProfile -o bench_MCMC_prof_summary bench_MCMC.py
+
+Processor running this script: Intel(R) Core(TM) i7-6700K CPU @ 4.00GHz
+Python version: 3.9.7
+SciPy version: 1.7.1, AstroPy version: 4.3.1, NumPy version: 1.21.2
+PINT version: 0.8.4+166.g0d23b53c
+
+*******************************************************************
+OUTPUT FOR BENCH_LOAD_TOAS.PY:
+Total Time: 15.973 s
+               Function Time(s)
+   Construct TOA Object   0.030
+  Construct TOAs Object   2.766
+  toa.py:1248(__init__)   5.381
+Apply Clock Corrections   5.350
+           Compute TDBs   2.006
+        Compute Posvels   1.083
+
+*******************************************************************
+OUTPUT FOR BENCH_CHISQ_GRID.PY:
+Total Time: 181.281 s
+        Function Time(s)
+Get Designmatrix 123.870
+   Update Resids  21.085
+      Cho Factor   0.011
+       Cho Solve   0.018
+ Select TOA Mask  10.802
+
+*******************************************************************
+OUTPUT FOR BENCH_CHISQ_GRID_WLSFITTER.PY:
+Total Time: 176.437 s
+        Function Time(s)
+Get Designmatrix 121.546
+   Update Resids  21.527
+      Cho Factor   0.004
+       Cho Solve   0.005
+             svd   0.145
+ Select TOA Mask   8.598
+
+*******************************************************************
+OUTPUT FOR BENCH_MCMC.PY:
+Total Time: 12.974 s
+
+
+
+## T06 — `src/pint/data/examples/README.md`
+
+- Repository: https://github.com/nanograv/PINT
+- Pinned commit: `5ffea75593bc025968474ce542990288f88e95bc`
+- Git blob SHA: `1e4b34b78f80b1b7e1a712eb7df0d2784a2d6179`
+- Exact blob bytes: 1154 UTF-8 characters (GitHub blob content)
+
+### Verbatim content
+
+# Data file for running PINT examples
+These files are not needed at runtime (unlike the files in `datafiles/`) but are useful for testing and documenting code.
+
+* [`B1855+09_NANOGrav_9yv1.gls.par`](B1855+09_NANOGrav_9yv1.gls.par) / [`B1855+09_NANOGrav_9yv1.tim`](B1855+09_NANOGrav_9yv1.tim): [NANOGrav collaboration et al., ApJ, 813, 65](https://ui.adsabs.harvard.edu/abs/2015ApJ...813...65N/abstract)
+* [`B1855+09_NANOGrav_dfg+12_TAI.par`](B1855+09_NANOGrav_dfg+12_TAI.par) / [`B1855+09_NANOGrav_dfg+12.tim`](B1855+09_NANOGrav_dfg+12.tim)
+* [`J0613-sim.par`](J0613-sim.par) / [`J0613-sim.tim`](J0613-sim.tim)
+* [`J1614-2230_NANOGrav_12yv3.wb.gls.par`](J1614-2230_NANOGrav_12yv3.wb.gls.par) / [`J1614-2230_NANOGrav_12yv3.wb.tim`](J1614-2230_NANOGrav_12yv3.wb.tim): [Alam et al. 2021, ApJS, 252, 5](https://ui.adsabs.harvard.edu/abs/2021ApJS..252....5A/abstract)
+* [`NGC6440E.par`](NGC6440E.par) / [`NGC6440E.tim`](NGC6440E.tim): [Freire et al. 2008, ApJ, 675, 670](https://ui.adsabs.harvard.edu/abs/2008ApJ...675..670F/abstract)
+* [`PSRJ0030+0451_psrcat.par`](PSRJ0030+0451_psrcat.par)
+* [`waves.par`](waves.par) / [`waves_withpn.tim`](waves_withpn.tim)
+
+
+
+## T06 — `src/pint/data/runtime/README.md`
+
+- Repository: https://github.com/nanograv/PINT
+- Pinned commit: `5ffea75593bc025968474ce542990288f88e95bc`
+- Git blob SHA: `d038b42253b27ca3b1ed590b65c5adf9752a977b`
+- Exact blob bytes: 411 UTF-8 characters (GitHub blob content)
+
+### Verbatim content
+
+Observatories
+=============
+
+The observatory data are stored in `observatories.json`.  See https://nanograv-pint.readthedocs.io/en/latest/explanation.html#observatories for details and usage.
+
+Clock correction files
+======================
+
+The clock correction files are no longer stored within `PINT` but are accessed as needed via the [IPTA Clock Repository](https://ipta.github.io/pulsar-clock-corrections/).
+
+
+## T04 root README symlink target record
+
+The Git tree entry `README.md` has blob SHA `fd42db32e33ea57cd0a63584ff02ef992ed560f3`; fetching that blob returns the 13-byte symlink target `doc/README.md`. The previously captured full README text under T04 is the dereferenced target content, whose separate path is `doc/README.md` and blob SHA `e2763bb95d08a7300ed3dc4ffbdf62e9a1a15f99`. Both filesystem entry and dereferenced target are recorded distinctly in the inventory.
