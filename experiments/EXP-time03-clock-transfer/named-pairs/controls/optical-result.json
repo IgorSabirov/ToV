@@ -1,0 +1,10 @@
+{
+  "source_type": "synthetic_optical",
+  "measured_ticks": 929,
+  "observed_ratio": [
+    "309/472",
+    "931/1412"
+  ],
+  "optical": "COMPATIBLE",
+  "equal_step": "EXCLUDED"
+}

@@ -1,0 +1,227 @@
+{
+  "run_url": "https://github.com/IgorSabirov/ToV/actions/runs/46469669404/job/142027803366",
+  "protocol_commit": "fd014ca0e95e2ddc6ec8f43cec2375132b70de17",
+  "local": [
+    {
+      "run": 46469669404,
+      "attempt": 1,
+      "kind": "ready",
+      "clock": "CLOCK_MONOTONIC_RAW",
+      "resolution_s": 1e-09
+    },
+    {
+      "run": 46469669404,
+      "attempt": 1,
+      "kind": "send",
+      "event": "E01",
+      "cue": "5f3ca74e51f1bde6cac4d53f4b589bf8ed6a9b4f",
+      "raw_ns": 22039211188819
+    },
+    {
+      "run": 46469669404,
+      "attempt": 1,
+      "kind": "ack",
+      "event": "E01",
+      "cue": "5f3ca74e51f1bde6cac4d53f4b589bf8ed6a9b4f",
+      "raw_ns": 22048924216182,
+      "artifact_id": 15402927390,
+      "name": "time03r-46469669404-1-E01-5f3ca74e51f1bde6cac4d53f4b589bf8ed6a9b4f-68165079544",
+      "github_ns": 68165079544
+    },
+    {
+      "run": 46469669404,
+      "attempt": 1,
+      "kind": "send",
+      "event": "E02",
+      "cue": "d387b25b4243b6b8dcf76ab262db3d5c624a23fc",
+      "raw_ns": 22052150671945
+    },
+    {
+      "run": 46469669404,
+      "attempt": 1,
+      "kind": "ack",
+      "event": "E02",
+      "cue": "d387b25b4243b6b8dcf76ab262db3d5c624a23fc",
+      "raw_ns": 22060929867687,
+      "artifact_id": 15402932526,
+      "name": "time03r-46469669404-1-E02-d387b25b4243b6b8dcf76ab262db3d5c624a23fc-79655410028",
+      "github_ns": 79655410028
+    },
+    {
+      "run": 46469669404,
+      "attempt": 1,
+      "kind": "send",
+      "event": "E03",
+      "cue": "20ada7e5fba3545a6ad1d3988b6a7cb31d08bd0f",
+      "raw_ns": 22064151325004
+    },
+    {
+      "run": 46469669404,
+      "attempt": 1,
+      "kind": "ack",
+      "event": "E03",
+      "cue": "20ada7e5fba3545a6ad1d3988b6a7cb31d08bd0f",
+      "raw_ns": 22072975013670,
+      "artifact_id": 15402758003,
+      "name": "time03r-46469669404-1-E03-20ada7e5fba3545a6ad1d3988b6a7cb31d08bd0f-92092584932",
+      "github_ns": 92092584932
+    },
+    {
+      "run": 46469669404,
+      "attempt": 1,
+      "kind": "send",
+      "event": "E04",
+      "cue": "a3031b4e04f310ee35591342328321e21fb810a4",
+      "raw_ns": 22076198628641
+    },
+    {
+      "run": 46469669404,
+      "attempt": 1,
+      "kind": "ack",
+      "event": "E04",
+      "cue": "a3031b4e04f310ee35591342328321e21fb810a4",
+      "raw_ns": 22084138034160,
+      "artifact_id": 15403100863,
+      "name": "time03r-46469669404-1-E04-a3031b4e04f310ee35591342328321e21fb810a4-103134416933",
+      "github_ns": 103134416933
+    },
+    {
+      "run": 46469669404,
+      "attempt": 1,
+      "kind": "send",
+      "event": "E05",
+      "cue": "08dc2d1e9756bfda5312512516b69eec80f83fb7",
+      "raw_ns": 22087391246907
+    },
+    {
+      "run": 46469669404,
+      "attempt": 1,
+      "kind": "ack",
+      "event": "E05",
+      "cue": "08dc2d1e9756bfda5312512516b69eec80f83fb7",
+      "raw_ns": 22096272939806,
+      "artifact_id": 15403061027,
+      "name": "time03r-46469669404-1-E05-08dc2d1e9756bfda5312512516b69eec80f83fb7-115171045391",
+      "github_ns": 115171045391
+    },
+    {
+      "run": 46469669404,
+      "attempt": 1,
+      "kind": "gate",
+      "decision": "STOP",
+      "widths_ns": [
+        9713027363,
+        8779195742,
+        8823688666,
+        7939405519,
+        8881692899
+      ]
+    }
+  ],
+  "runner": [
+    {
+      "run": 46469669404,
+      "attempt": 1,
+      "clock": "CLOCK_MONOTONIC_RAW",
+      "clocksource": "tsc",
+      "resolution_s": 1e-09
+    },
+    {
+      "run": 46469669404,
+      "attempt": 1,
+      "event": "E01",
+      "cue": "5f3ca74e51f1bde6cac4d53f4b589bf8ed6a9b4f",
+      "github_ns": 68165079544,
+      "polls": 21
+    },
+    {
+      "run": 46469669404,
+      "attempt": 1,
+      "event": "E02",
+      "cue": "d387b25b4243b6b8dcf76ab262db3d5c624a23fc",
+      "github_ns": 79655410028,
+      "polls": 23
+    },
+    {
+      "run": 46469669404,
+      "attempt": 1,
+      "event": "E03",
+      "cue": "20ada7e5fba3545a6ad1d3988b6a7cb31d08bd0f",
+      "github_ns": 92092584932,
+      "polls": 25
+    },
+    {
+      "run": 46469669404,
+      "attempt": 1,
+      "event": "E04",
+      "cue": "a3031b4e04f310ee35591342328321e21fb810a4",
+      "github_ns": 103134416933,
+      "polls": 21
+    },
+    {
+      "run": 46469669404,
+      "attempt": 1,
+      "event": "E05",
+      "cue": "08dc2d1e9756bfda5312512516b69eec80f83fb7",
+      "github_ns": 115171045391,
+      "polls": 25
+    }
+  ],
+  "runner_gate": "STOP",
+  "artifacts": [
+    {
+      "id": 15403100863,
+      "name": "time03r-46469669404-1-E04-a3031b4e04f310ee35591342328321e21fb810a4-103134416933",
+      "digest": "sha256:114af51c0e6c7ccc3094f7e0b66c8bccd74b5e5677dcafd5cc35cbab754b6ac1",
+      "runner_record_logged_utc": "2026-11-30T17:08:10.8638171Z",
+      "artifact_finalized_logged_utc": "2026-11-30T17:08:12.2374765Z"
+    },
+    {
+      "id": 15403061027,
+      "name": "time03r-46469669404-1-E05-08dc2d1e9756bfda5312512516b69eec80f83fb7-115171045391",
+      "digest": "sha256:4c40d9a72489d55294780df102975240c03bd4f04c7c4721ad9059f911850e98",
+      "runner_record_logged_utc": "2026-11-30T17:08:22.9007443Z",
+      "artifact_finalized_logged_utc": "2026-11-30T17:08:24.2467976Z"
+    },
+    {
+      "id": 15402932526,
+      "name": "time03r-46469669404-1-E02-d387b25b4243b6b8dcf76ab262db3d5c624a23fc-79655410028",
+      "digest": "sha256:841cdf3d2611667a3d35865250fe39add7b9356b144ed0a62171c9e789ccf078",
+      "runner_record_logged_utc": "2026-11-30T17:07:47.3845165Z",
+      "artifact_finalized_logged_utc": "2026-11-30T17:07:48.8809739Z"
+    },
+    {
+      "id": 15402932451,
+      "name": "time03r-46469669404-1-READY",
+      "digest": "sha256:eb6739abef190a3994973fb949a96b98d2e8f7fab6a1173e4623149d24d12639",
+      "runner_record_logged_utc": "2026-11-30T17:07:25.1231945Z",
+      "artifact_finalized_logged_utc": "2026-11-30T17:07:26.8302441Z"
+    },
+    {
+      "id": 15402927390,
+      "name": "time03r-46469669404-1-E01-5f3ca74e51f1bde6cac4d53f4b589bf8ed6a9b4f-68165079544",
+      "digest": "sha256:434683f31721ce494082306aba57ced1dee0cb2a314079fb15f04617887d1a31",
+      "runner_record_logged_utc": "2026-11-30T17:07:35.8939908Z",
+      "artifact_finalized_logged_utc": "2026-11-30T17:07:37.2839479Z"
+    },
+    {
+      "id": 15402758003,
+      "name": "time03r-46469669404-1-E03-20ada7e5fba3545a6ad1d3988b6a7cb31d08bd0f-92092584932",
+      "digest": "sha256:123fc36eec3ab187f048ca94d6fc616cf16da195d366a81d844f4827784225a3",
+      "runner_record_logged_utc": "2026-11-30T17:07:59.8218364Z",
+      "artifact_finalized_logged_utc": "2026-11-30T17:08:01.2510197Z"
+    }
+  ],
+  "verification": {
+    "archive_sha256_and_json_checked": true,
+    "archives_checked": 6,
+    "matching_remote_readings": 5
+  },
+  "transport": {
+    "local_clock": "CLOCK_MONOTONIC_RAW",
+    "runner_poll_pause_s": 0.2,
+    "receipt_list_pause_after_miss_s": 0.16,
+    "marker_post_and_receipt_poll_concurrent": true,
+    "receipt_time_method": "local guest clock read after validating the receipt name and ID, before confirming the POST response"
+  }
+}

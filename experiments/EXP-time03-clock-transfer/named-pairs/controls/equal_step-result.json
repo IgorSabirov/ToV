@@ -1,0 +1,10 @@
+{
+  "source_type": "synthetic_equal_step",
+  "measured_ticks": 2450,
+  "observed_ratio": [
+    "612/613",
+    "613/612"
+  ],
+  "optical": "EXCLUDED",
+  "equal_step": "COMPATIBLE"
+}
