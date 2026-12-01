@@ -63,112 +63,260 @@ def _entropy(counts):
                 for n in counts.values() if n)
 
 
-def _local_readout_search(records, fixed):
-    classes = {0: [r for r in records if r["work_F"] == 0],
-               2: [r for r in records if r["work_F"] == 2]}
-    if not classes[0] or not classes[2]:
-        return dict(status="NO_GO_MISSING_WORK_CLASS",
-                    work_zero=len(classes[0]), work_two=len(classes[2]),
-                    minimum_points=None, separating_sets=[], assertions={
-                        "both_work_classes_present": False,
-                        "sensor_candidates_well_formed": False,
-                    })
-    winning = []
-    minimum = None
-    tested_by_size = {}
-    for size in range(1, len(fixed) + 1):
-        passing = []
-        tested = 0
-        for subset in combinations(fixed, size):
-            tested += 1
-            zero_signatures = {
-                tuple(r["local_masks"][fixed.index(site)] for site in subset)
-                for r in classes[0]
-            }
-            two_signatures = {
-                tuple(r["local_masks"][fixed.index(site)] for site in subset)
-                for r in classes[2]
-            }
-            if zero_signatures.isdisjoint(two_signatures):
-                passing.append(subset)
-        tested_by_size[str(size)] = dict(
-            tested=tested, separating=len(passing))
-        if passing:
-            minimum, winning = size, passing
-            break
-
-    if minimum is None:
-        return dict(
-            status="NO_GO_WITHIN_12_MARKED_POINTS",
-            work_zero=len(classes[0]), work_two=len(classes[2]),
-            minimum_points=None, tested_by_size=tested_by_size,
-            assertions={"both_work_classes_present": True,
-                        "sensor_candidates_well_formed": True},
-        )
-
-    point_positions = records[0]["marker_positions"]
-    position_by_site = dict(zip(fixed, point_positions, strict=True))
-    connected = [
-        list(subset) for subset in winning
-        if _contiguous_window([position_by_site[x] for x in subset],
-                              records[0]["F_nodes"])
-    ]
-    chosen = winning[0]
+def _conditional_entropy(features, labels):
     groups = {}
-    for row in records:
-        signature = tuple(row["local_masks"][fixed.index(site)] for site in chosen)
-        groups.setdefault(signature, []).append(row["work_F"])
-    conditional_entropy = sum(
-        len(values) / len(records) * _entropy(Counter(values))
+    for feature, label in zip(features, labels, strict=True):
+        groups.setdefault(tuple(feature), []).append(label)
+    total = len(labels)
+    return math.fsum(
+        len(values) / total * _entropy(Counter(values))
         for values in groups.values()
     )
-    work_hist = Counter(r["work_F"] for r in records)
-    density = []
-    for i, site in enumerate(fixed):
-        masks = [r["local_masks"][i] for r in records]
-        density.append(dict(
-            source_site=site,
-            mean_a1=float(np.mean([bool(mask & 1) for mask in masks])),
-            mean_b1=float(np.mean([bool(mask & 2) for mask in masks])),
-            mean_double=float(np.mean([mask == 3 for mask in masks])),
-        ))
-    candidate_count = math.comb(len(fixed), minimum)
-    assertions = dict(
-        both_work_classes_present=True,
-        sensor_candidates_well_formed=(candidate_count == tested_by_size[str(minimum)]["tested"]),
-        every_reported_set_separates_zero_from_two=all(
-            all(
-                tuple(r["local_masks"][fixed.index(site)] for site in subset)
-                not in {
-                    tuple(z["local_masks"][fixed.index(site)] for site in subset)
-                    for z in classes[2]
-                }
-                for r in classes[0]
+
+
+def _is_sufficient(features, labels):
+    groups = {}
+    for feature, label in zip(features, labels, strict=True):
+        key = tuple(feature)
+        if key in groups and groups[key] != label:
+            return False
+        groups[key] = label
+    return True
+
+
+def _initial_point_observability(records, candidate_sites):
+    """Reconstruct W_F from added one-point a1-occupation readings.
+
+    Candidate sites are the 12 positions where source words A and B differ.
+    A one-point reading is n_i = 1 for a1 and 0 for b1.
+    """
+    labels = [r["work_F"] for r in records]
+    words = [r["word"] for r in records]
+    n_vectors = [tuple(int(ch == "1") for ch in word) for word in words]
+    point_vectors = [tuple(row[i] for i in candidate_sites) for row in n_vectors]
+    work_hist = Counter(labels)
+    entropy_before = _entropy(work_hist)
+
+    tested_by_size = {}
+    sufficient_by_size = {}
+    for size in range(1, len(candidate_sites) + 1):
+        passing = []
+        tested = 0
+        for subset in combinations(range(len(candidate_sites)), size):
+            tested += 1
+            features = [tuple(row[i] for i in subset) for row in point_vectors]
+            if _is_sufficient(features, labels):
+                passing.append(subset)
+        tested_by_size[str(size)] = tested
+        sufficient_by_size[str(size)] = passing
+
+    minimum = next((k for k in range(1, len(candidate_sites) + 1)
+                    if sufficient_by_size[str(k)]), None)
+    if minimum is None:
+        raise ValueError("No sufficient point-readout set among the 12 candidate sites")
+    winners = sufficient_by_size[str(minimum)]
+    winning_sets = [tuple(candidate_sites[i] for i in subset) for subset in winners]
+
+    def is_connected_arc(sites):
+        selected = set(sites)
+        size = len(selected)
+        return any(
+            {(start + step) % len(words[0]) for step in range(size)} == selected
+            for start in range(len(words[0]))
+        )
+
+    single_entropy = {}
+    for idx, site in enumerate(candidate_sites):
+        features = [(row[idx],) for row in point_vectors]
+        single_entropy[site] = _conditional_entropy(features, labels)
+    best_single_site, best_single_entropy = min(
+        single_entropy.items(), key=lambda item: (item[1], item[0]))
+
+    pair_entropy = {}
+    for i, j in combinations(range(len(candidate_sites)), 2):
+        features = [(row[i], row[j]) for row in point_vectors]
+        pair_entropy[(candidate_sites[i], candidate_sites[j])] = (
+            _conditional_entropy(features, labels)
+        )
+    best_pair, best_pair_entropy = min(
+        pair_entropy.items(), key=lambda item: (item[1], item[0]))
+
+    zero_rows = [i for i, w in enumerate(labels) if w == 0]
+    two_rows = [i for i, w in enumerate(labels) if w == 2]
+    single_point_reconstructs = 0
+    single_point_separates_zero_two = 0
+    for idx in range(len(candidate_sites)):
+        features = [(row[idx],) for row in point_vectors]
+        single_point_reconstructs += int(_is_sufficient(features, labels))
+        zero_values = {point_vectors[i][idx] for i in zero_rows}
+        two_values = {point_vectors[i][idx] for i in two_rows}
+        single_point_separates_zero_two += int(zero_values.isdisjoint(two_values))
+
+    # Full circular sliding density profiles n_i+...+n_(i+m-1).
+    window_features = []
+    full_profiles = {}
+    for width in (2, 3, 4, 6):
+        profile = []
+        for row in n_vectors:
+            profile.append(tuple(
+                sum(row[(start + offset) % len(row)] for offset in range(width))
+                for start in range(len(row))
+            ))
+        full_profiles[str(width)] = dict(
+            sufficient=_is_sufficient(profile, labels),
+            unique_profiles=len(set(profile)),
+            conditional_entropy_bits=_conditional_entropy([(x,) for x in profile], labels),
+        )
+        for start in range(len(n_vectors[0])):
+            values = tuple(
+                sum(row[(start + offset) % len(row)] for offset in range(width))
+                for row in n_vectors
             )
-            for subset in winning
-        ),
+            window_features.append(dict(width=width, start=start, values=values))
+    single_window_sufficient = sum(
+        _is_sufficient([(x,) for x in item["values"]], labels)
+        for item in window_features
     )
-    return dict(
-        status="FOUND_MODEL_INTERNAL_POINT_READOUT",
-        observable="full local port mask at each selected material-line descendant after F",
-        work_zero=len(classes[0]), work_two=len(classes[2]),
-        minimum_points=minimum,
-        candidate_sets_at_minimum=candidate_count,
-        separating_sets_count=len(winning),
-        separating_sets=[list(x) for x in winning],
-        connected_separating_sets=connected,
-        all_minimal_sets_are_disconnected=(len(connected) == 0),
-        tested_by_size=tested_by_size,
+    pair_window_sufficient = 0
+    for i, j in combinations(range(len(window_features)), 2):
+        features = list(zip(window_features[i]["values"],
+                             window_features[j]["values"], strict=True))
+        pair_window_sufficient += int(_is_sufficient(features, labels))
+
+    # Test all one-, two-, and three-pair correlators n_i*n_j, then
+    # every combination of one point-density readout and one correlator.
+    point_pairs = list(combinations(range(len(n_vectors[0])), 2))
+    corr_vectors = [
+        tuple(row[i] * row[j] for i, j in point_pairs)
+        for row in n_vectors
+    ]
+    unlike_work_pairs = [
+        (i, j) for i, j in combinations(range(len(labels)), 2)
+        if labels[i] != labels[j]
+    ]
+    all_bad_pairs = (1 << len(unlike_work_pairs)) - 1
+    corr_masks = []
+    for col in range(len(point_pairs)):
+        mask = 0
+        for bit, (i, j) in enumerate(unlike_work_pairs):
+            if corr_vectors[i][col] != corr_vectors[j][col]:
+                mask |= 1 << bit
+        corr_masks.append(mask)
+    corr_one_sufficient = sum(mask == all_bad_pairs for mask in corr_masks)
+    corr_two_sufficient = 0
+    for i, j in combinations(range(len(corr_masks)), 2):
+        corr_two_sufficient += int((corr_masks[i] | corr_masks[j]) == all_bad_pairs)
+    corr_three_sufficient = 0
+    for i in range(len(corr_masks) - 2):
+        mi = corr_masks[i]
+        for j in range(i + 1, len(corr_masks) - 1):
+            mij = mi | corr_masks[j]
+            for k in range(j + 1, len(corr_masks)):
+                corr_three_sufficient += int((mij | corr_masks[k]) == all_bad_pairs)
+    point_masks = []
+    for col in range(len(n_vectors[0])):
+        mask = 0
+        for bit, (i, j) in enumerate(unlike_work_pairs):
+            if n_vectors[i][col] != n_vectors[j][col]:
+                mask |= 1 << bit
+        point_masks.append(mask)
+    point_plus_corr_sufficient = sum(
+        (pm | cm) == all_bad_pairs
+        for pm in point_masks for cm in corr_masks
+    )
+
+    example_set = (6, 7, 9, 10, 11, 19, 21, 22)
+    result = dict(
+        status="FOUND_MINIMAL_EIGHT_POINT_READOUT",
+        observable="one-point a1 occupation n_i at selected original ring sites",
+        candidate_sites=list(candidate_sites),
+        candidate_count=len(candidate_sites),
         work_histogram=dict(sorted(work_hist.items())),
-        work_entropy_bits=_entropy(work_hist),
-        conditional_work_entropy_bits=conditional_entropy,
-        density_profile=density,
-        interpretation_limit=(
-            "A symbolic local port-mask readout in this finite model; "
-            "not a demonstrated laboratory detector."
+        work_zero=len(zero_rows),
+        work_two=len(two_rows),
+        conditional_entropy_before_bits=entropy_before,
+        most_frequent_work=work_hist.most_common(1)[0][0],
+        most_frequent_work_fraction=work_hist.most_common(1)[0][1] / len(labels),
+        mean_work_h=math.fsum(labels) / len(labels),
+        tested_subsets_by_size=tested_by_size,
+        sufficient_sets_by_size={
+            key: len(value) for key, value in sufficient_by_size.items()
+        },
+        minimum_points=minimum,
+        number_of_minimal_sufficient_sets=len(winning_sets),
+        minimal_sufficient_sets=[list(x) for x in winning_sets],
+        connected_minimal_sets=[list(x) for x in winning_sets if is_connected_arc(x)],
+        all_minimal_sets_are_disconnected=all(
+            not is_connected_arc(x) for x in winning_sets
         ),
-        assertions=assertions,
+        example_set= list(example_set),
+        example_set_is_sufficient=example_set in winning_sets,
+        best_single_site=dict(
+            site=best_single_site,
+            residual_entropy_bits=best_single_entropy,
+        ),
+        best_pair=dict(
+            sites=list(best_pair),
+            residual_entropy_bits=best_pair_entropy,
+        ),
+        single_point_reconstructs_count=single_point_reconstructs,
+        single_point_separates_zero_from_two_count=single_point_separates_zero_two,
+        full_sliding_density_profiles=full_profiles,
+        single_sliding_window_sufficient_count=single_window_sufficient,
+        pair_sliding_windows_sufficient_count=pair_window_sufficient,
+        correlation_controls=dict(
+            candidate_correlators=len(point_pairs),
+            unlike_work_pairs=len(unlike_work_pairs),
+            one_correlator_sufficient=corr_one_sufficient,
+            two_correlators_sufficient=corr_two_sufficient,
+            three_correlators_sufficient=corr_three_sufficient,
+            one_point_plus_one_correlator_sufficient=point_plus_corr_sufficient,
+            tested_three_correlator_sets=math.comb(len(point_pairs), 3),
+        ),
+        interpretation_limit=(
+            "Finite one-point a1-density observations in the specified 42-word model; "
+            "not a proof of nonlocality and not a laboratory detector implementation."
+        ),
+        assertions=dict(
+            complete_subset_table=(
+                [sufficient_by_size[str(k)] and len(sufficient_by_size[str(k)])
+                 or 0 for k in range(1, 9)]
+                == [0, 0, 0, 0, 0, 0, 0, 10]
+            ),
+            exact_minimum_and_count=(minimum == 8 and len(winning_sets) == 10),
+            supplied_example_is_sufficient=example_set in winning_sets,
+            no_minimal_set_is_a_connected_window=all(
+                not is_connected_arc(x) for x in winning_sets
+            ),
+            entropy_and_best_readouts=(
+                abs(entropy_before - 2.1105961389266823) < 1e-12
+                and best_single_site == 22
+                and abs(best_single_entropy - 1.850189028753583) < 1e-12
+                and best_pair == (11, 21)
+                and abs(best_pair_entropy - 1.5264706975036604) < 1e-12
+                and work_hist.get(2, 0) == 14
+                and abs(math.fsum(labels) / len(labels) - 15/7) < 1e-12
+            ),
+            no_single_point_reconstructs_or_separates_zero_two=(
+                single_point_reconstructs == 0
+                and single_point_separates_zero_two == 0
+            ),
+            all_full_density_profiles_reconstruct_work=all(
+                item["sufficient"] and item["conditional_entropy_bits"] < 1e-12
+                for item in full_profiles.values()
+            ),
+            no_one_or_two_sliding_windows_suffice=(
+                single_window_sufficient == 0 and pair_window_sufficient == 0
+            ),
+            no_one_two_or_three_correlators_suffice=(
+                corr_one_sufficient == 0
+                and corr_two_sufficient == 0
+                and corr_three_sufficient == 0
+                and point_plus_corr_sufficient == 0
+            ),
+        ),
     )
+    return result
 
 
 def _full_42_after_F2():
@@ -228,11 +376,22 @@ def _full_42_after_F2():
         raise ValueError(f"Expected 42 controlled preparations, found {len(rows)}")
     work1 = Counter(r["work_F"] for r in rows)
     work2 = Counter(r["work_F2"] for r in rows)
-    f2_geometry_classes = Counter(
-        (r["F2_geometry"]["length"], tuple(r["F2_geometry"]["offsets"]))
-        for r in rows
+    f2_groups = {}
+    for row in rows:
+        key = (row["F2_geometry"]["length"],
+               tuple(row["F2_geometry"]["offsets"]))
+        f2_groups.setdefault(key, []).append(row)
+    f2_geometry_classes = Counter({key: len(value)
+                                   for key, value in f2_groups.items()})
+    f2_ambiguous_classes = {
+        key: value for key, value in f2_groups.items()
+        if len({r["work_F2"] for r in value}) > 1
+    }
+    f2_conditional_entropy = math.fsum(
+        len(value) / len(rows) * _entropy(Counter(r["work_F2"] for r in value))
+        for value in f2_groups.values()
     )
-    sensor = _local_readout_search(rows, fixed)
+    sensor = _initial_point_observability(rows, variable)
     return dict(
         control=dict(
             total_words=math.comb(len(variable), ones_needed),
@@ -249,6 +408,17 @@ def _full_42_after_F2():
             work_F2_histogram=dict(sorted(work2.items())),
             F2_geometry_class_count=len(f2_geometry_classes),
             F2_geometry_class_sizes=sorted(f2_geometry_classes.values()),
+            F2_geometry_classes=[
+                dict(length=key[0], offsets=list(key[1]), count=len(value),
+                     work_F2_histogram=dict(sorted(Counter(
+                         r["work_F2"] for r in value).items())))
+                for key, value in sorted(f2_groups.items())
+            ],
+            F2_conditional_entropy_bits=f2_conditional_entropy,
+            F2_geometry_determines_work=(len(f2_ambiguous_classes) == 0),
+            F2_additional_point_readouts_needed=(
+                0 if len(f2_ambiguous_classes) == 0 else None
+            ),
             rows=rows,
         ),
         local_readout=sensor,
@@ -259,16 +429,17 @@ def _full_42_after_F2():
                 dict(sorted(work1.items())) == {0: 2, 1: 12, 2: 14, 3: 6, 4: 8}
             ),
             second_step_histogram_accounts_for_all_42=(sum(work2.values()) == 42),
+            F2_observable_classes_reconstruct_work=(
+                len(f2_groups) == 20
+                and len(f2_ambiguous_classes) == 0
+                and f2_conditional_entropy < 1e-12
+                and sum(f2_geometry_classes.values()) == 42
+            ),
             local_readout_search_executed=(
-                sensor["work_zero"] > 0 and sensor["work_two"] > 0
-                and sensor["status"] in {
-                    "FOUND_MODEL_INTERNAL_POINT_READOUT",
-                    "NO_GO_WITHIN_12_MARKED_POINTS",
-                }
+                sensor["minimum_points"] == 8
+                and sensor["number_of_minimal_sufficient_sets"] == 10
             ),
-            local_readout_sets_are_valid=all(
-                sensor.get("assertions", {}).values()
-            ),
+            local_readout_sets_are_valid=all(sensor["assertions"].values()),
         ),
     )
 
