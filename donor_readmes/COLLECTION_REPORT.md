@@ -46,3 +46,10 @@ This is an initial source-capture pass, not a completed exhaustive recursive REA
 6. Reconcile all 54 IDs and repeated-project instances against the seven collections.
 
 No semantic/textual analysis has been performed in this corpus. Analysis begins only after the exhaustive source inventory and integrity pass are complete.
+
+
+## Block G — recursive README capture (2026-12-01)
+
+The G block was separately enumerated using recursive Git trees at pinned commits. The capture contains **33 README-prefixed files** across 10 repositories: G01 (5), G02 (9), G03 (1), G04 (1), G05 (4), G06 (1), G08 (1), G09 (1), G10 (9), and G11 (1). G07 (the `analysis/CCC_TL_REVIEW_20261112` project directory in vm-lab) has no README in that directory at the pinned commit; unrelated repository README files were not misattributed to G07.
+
+This completes recursive README discovery and text capture for the G block's recorded GitHub repositories. The capture does not claim that every README is semantically relevant to the matter-backreaction question: upstream dependency and bundled-library README files are retained verbatim to preserve the requested source corpus. Git blob SHAs identify upstream Git objects; they are not byte-level SHA-256 checksums. Independent SHA-256 verification remains a separate integrity task.
