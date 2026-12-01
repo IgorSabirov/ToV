@@ -1,0 +1,242 @@
+{
+  "calibration_branch": "large",
+  "calibration_outer": 0.046875,
+  "calibration_stamps": [
+    481230982,
+    7354925872
+  ],
+  "calibration_large_first_ticks": 6873694890,
+  "rows": [
+    {
+      "control": "common",
+      "branch": "large",
+      "outer": 0.046875,
+      "coupling": 0.01,
+      "forecast_ticks": [
+        6873694890,
+        27489535772
+      ],
+      "interval_bands": [
+        [
+          6873694679,
+          6873695101
+        ],
+        [
+          27489534937,
+          27489536607
+        ]
+      ],
+      "ratio": 3.9992371223535037
+    },
+    {
+      "control": "common",
+      "branch": "small",
+      "outer": 0.046875,
+      "coupling": 0.01,
+      "forecast_ticks": [
+        2720806669,
+        10869920696
+      ],
+      "interval_bands": [
+        [
+          2720806584,
+          2720806754
+        ],
+        [
+          10869920364,
+          10869921028
+        ]
+      ],
+      "ratio": 3.995109545616691
+    },
+    {
+      "control": "common",
+      "branch": "large",
+      "outer": 0.01171875,
+      "coupling": 0.01,
+      "forecast_ticks": [
+        109952907328,
+        439806395556
+      ],
+      "interval_bands": [
+        [
+          109952903995,
+          109952910661
+        ],
+        [
+          439806382231,
+          439806408881
+        ]
+      ],
+      "ratio": 3.999952400037408
+    },
+    {
+      "control": "common",
+      "branch": "small",
+      "outer": 0.01171875,
+      "coupling": 0.01,
+      "forecast_ticks": [
+        43466427265,
+        173852466100
+      ],
+      "interval_bands": [
+        [
+          43466425946,
+          43466428584
+        ],
+        [
+          173852460831,
+          173852471369
+        ]
+      ],
+      "ratio": 3.999695329037168
+    },
+    {
+      "control": "common",
+      "branch": "large",
+      "outer": 0.0029296875,
+      "coupling": 0.01,
+      "forecast_ticks": [
+        1759220348972,
+        7036876162762
+      ],
+      "interval_bands": [
+        [
+          1759220295681,
+          1759220402263
+        ],
+        [
+          7036875949606,
+          7036876375918
+        ]
+      ],
+      "ratio": 3.9999970253142214
+    },
+    {
+      "control": "common",
+      "branch": "small",
+      "outer": 0.0029296875,
+      "coupling": 0.01,
+      "forecast_ticks": [
+        695396624580,
+        2781573259281
+      ],
+      "interval_bands": [
+        [
+          695396603513,
+          695396645647
+        ],
+        [
+          2781573175022,
+          2781573343540
+        ]
+      ],
+      "ratio": 3.9999809618891864
+    },
+    {
+      "control": "common",
+      "branch": "large",
+      "outer": 0.0009765625,
+      "coupling": 0.01,
+      "forecast_ticks": [
+        15832969185756,
+        63331871509934
+      ],
+      "interval_bands": [
+        [
+          15832968706158,
+          15832969665354
+        ],
+        [
+          63331869591548,
+          63331873428320
+        ]
+      ],
+      "ratio": 3.999999669481411
+    },
+    {
+      "control": "common",
+      "branch": "small",
+      "outer": 0.0009765625,
+      "coupling": 0.01,
+      "forecast_ticks": [
+        6258534317195,
+        25034124029973
+      ],
+      "interval_bands": [
+        [
+          6258534127615,
+          6258534506775
+        ],
+        [
+          25034123271663,
+          25034124788283
+        ]
+      ],
+      "ratio": 3.9999978846795305
+    },
+    {
+      "control": "by_horizon",
+      "branch": "small",
+      "outer": 0.0234375,
+      "coupling": 0.01,
+      "forecast_ticks": [
+        10869920696,
+        43466427265
+      ],
+      "interval_bands": [
+        [
+          10869920364,
+          10869921028
+        ],
+        [
+          43466425946,
+          43466428584
+        ]
+      ],
+      "ratio": 3.9987805322506613
+    },
+    {
+      "control": "coupling_off",
+      "branch": "large",
+      "outer": 0.046875,
+      "coupling": 0.0,
+      "forecast_ticks": [
+        4882,
+        1222
+      ],
+      "interval_bands": [
+        [
+          4879,
+          4885
+        ],
+        [
+          1219,
+          1225
+        ]
+      ],
+      "ratio": 0.25019277708931464
+    },
+    {
+      "control": "coupling_off",
+      "branch": "small",
+      "outer": 0.046875,
+      "coupling": 0.0,
+      "forecast_ticks": [
+        12284,
+        3086
+      ],
+      "interval_bands": [
+        [
+          12281,
+          12287
+        ],
+        [
+          3083,
+          3089
+        ]
+      ],
+      "ratio": 0.25122630753330133
+    }
+  ]
+}
