@@ -1124,3 +1124,761 @@ https://www.netlib.org/slatec
 
 We include only routines that we use, not the entire library.
 
+
+
+---
+
+## G05 — additional README: bin/README
+
+- Repository: https://github.com/anderslogg/geco
+- Pinned commit: `2a11e1b0eebab5fcc59be7b03d8f58c2b0d84758`
+- Retrieved: 2026-12-01
+- README path: `bin/README`
+- Git blob SHA: `a256ae98a468d03cc9bbc93730cc500a9a84b62e`
+
+### Full README
+
+To run the program from within the source tree, update your Python
+path according to:
+
+  export PYTHONPATH="..:$PYTHONPATH"
+
+and type 
+  >> geco-postprocess-<operation>
+
+
+
+---
+
+## G05 — additional README: demos/README.rst
+
+- Repository: https://github.com/anderslogg/geco
+- Pinned commit: `2a11e1b0eebab5fcc59be7b03d8f58c2b0d84758`
+- Retrieved: 2026-12-01
+- README path: `demos/README.rst`
+- Git blob SHA: `aee5acb5cd5a28951e9acdbe67010ff53cf52d5c`
+
+### Full README
+
+==========
+GECo Demos
+==========
+
+This directory contains a collection of demo programs that solve the
+Vlasov-Poisson, Einstein-Vlasov and Rotating Einstein-Vlasov equations
+with axisymmetry using a variety of material model ansatses.
+
+Running the demos
+=================
+
+To run the demos, you must -- unless you have already installed the
+GECo library and have it in your path -- update the Python path by
+running the command
+
+    export PYTHONPATH="$PWD/..:$PYTHONPATH"
+
+Then demos can be run as illustrated by this example:
+
+    python vp_disk.py
+
+Computed solutions can then be found in the `solutions` directory.
+
+Advanced usage
+==============
+
+To run a demo using extra high resolution of the computational mesh,
+add the --hires flag:
+
+    python vp_disk.py --hires
+
+One may also use the run script provided in this directory to run
+demos with extra high resolution. This command will in addition store
+the computed solution in a directory named by the demo program and
+current timestamp. It will also store a log file from the computation
+to that same directory.
+
+
+
+---
+
+## G05 — additional README: tests/README
+
+- Repository: https://github.com/anderslogg/geco
+- Pinned commit: `2a11e1b0eebab5fcc59be7b03d8f58c2b0d84758`
+- Retrieved: 2026-12-01
+- README path: `tests/README`
+- Git blob SHA: `3a122288892b87c418ff1de1585646575eb036d9`
+
+### Full README
+
+To run these tests from within the source tree, update your Python
+path according to:
+
+  export PYTHONPATH="..:$PYTHONPATH"
+
+To run all tests, issue the following command:
+
+  py.test
+
+
+
+---
+
+## G10 — additional README: README.Developers.md
+
+- Repository: https://github.com/gyoto/Gyoto
+- Pinned commit: `6ae21dad7748662f46cb694698405b9358b1b993`
+- Retrieved: 2026-12-01
+- README path: `README.Developers.md`
+- Git blob SHA: `34c531ba186cda9de0b742465d8bfdac3966609d`
+
+### Full README
+
+Dear Gyoto developers,
+
+A few notes on maintenance:
+
+Before each commit:
+===================
+
+* If you touched `configure.ac` or any `Makefile.am` file, run `autoreconf`
+  and commit the regenerated files (`configure`, `Makefile*.in`)
+
+* Run `make check-all`. If possible, build the Python bindings first, so
+  that the test suite also runs the detailed Python regression tests.
+
+* Check that every file you are committing carries correct Copyright
+  information, including the years. If in doubt, run
+  `git blame <filename>` to see who modified the file and when.
+
+* Add a line to the `NEWS` file, in the section for the upcoming (not yet
+  released) version.
+
+* If this commit changes the user manual, update the date on the title
+  page.
+
+To add a new class:
+===================
+
+* Create `lib/NewClass.C` and `include/GyotoNewClass.h`, e.g. by copying an
+  existing file with a similar architecture and adapting it.
+  See "Coding rules and caveats" below.
+
+* Update `lib/Makefile.am` by adding your NewClass where it fits
+  (typically in the list `libgyoto_stdplug_la_SOURCES`)
+
+* Update `lib/StdPlug.C` (or the corresponding file of the plug-in in
+  which your class should appear): add the two lines that register your
+  class, copying what the neighbouring classes do.
+
+* Update `python/include/gyoto_std.i` and `python/include/gyoto_std_swig.h`
+  to declare your class, following the pattern used by similar classes.
+
+* Run `autoreconf`
+
+* Run `configure` and `make`
+
+* Test (run `make check-all!`), debug, add an XML example file in
+  `doc/examples/`, and consider adding a few lines to `python/example.py`
+  or a test case to `python/tests/test_std.py`
+
+* Push:
+  - `lib/Makefile.am`
+  - `lib/Makefile.in`
+  - your `NewClass.C`
+  - your `GyotoNewClass.h`
+  - `lib/StdPlug.C`
+  - `python/include/gyoto_std.i`
+  - `python/include/gyoto_std_swig.h`
+  - `doc/examples/example-newclass.xml`
+
+To make a new release:
+======================
+
+* Check with the team whether anyone has plans for this release.
+
+* Update the date in the user manual. Use the date of the last change
+  to the manual, as shown by `git log doc/user_guide`, and edit
+  `doc/user_guide/GyotoManual.tex` accordingly.
+
+* Choose a version number. The version is MAJOR.MINOR.MICRO. Bump MAJOR
+  when significant new features are added; bump MINOR for continued
+  development of existing features; bump MICRO for bugfix or packaging
+  releases.
+
+* Edit `configure.ac`
+  + update the version info in `AC_INIT`
+  + update `VERSINFO` according to
+    <http://www.gnu.org/software/libtool/manual/html_node/Updating-version-info.html>
+    Note that this `VERSINFO` is the libtool library version and has
+    nothing to do with the Gyoto version.
+  + run `autoreconf`.
+
+* Edit `NEWS`
+  + add a new entry (or edit the one that has not been released yet)
+  + mark the release as "ABI n" if the ABI changed, "BUG" if it is a
+    backwards-compatible bugfix release, "PKG" if only the packaging
+    changed.
+  + briefly document what changed in Gyoto: new features, significant
+    bug fixes...
+
+* Regenerate ChangeLog:
+  + run `git log --no-merges > ChangeLog`
+  + add an item on top corresponding to the log message you will use
+    for the *next* commit (the one that performs the release). Use
+    `unknown` as the commit identifier and the output of
+    `LANG=C date --rfc-822` as the date.
+
+* Clean rebuild and full test: `make distclean`, `./configure`, `make`,
+  `make check`.
+
+* Commit the changes.
+
+* If releasing a branch other than stable: merge this branch into
+  stable, make sure the two branches merge cleanly in both directions
+  and are identical, then merge stable into master.
+
+* Tag the release using the version number as the tag name, with a
+  signed tag: `git tag -s 1.0.0` (replace 1.0.0 with the actual
+  version; this requires a GPG key).
+
+* Take a coffee break.
+
+Coding rules and caveats:
+=========================
+
+Strings and numbers:
+--------------------
+Never use `std::atof`, `std::stod` or similar generic functions to convert
+between strings and doubles: they obey the user's locale (on a French
+system, "3.14" may fail to parse). Use `Gyoto::stringToDouble` and
+`Gyoto::doubleToString` instead: they always use "." as the decimal
+point and handle special values such as `DBL_MAX`.
+
+The same applies to output, especially XML files, which must always use
+"." as the decimal point whatever the user's locale is. If using
+C-style `sprintf()`, do:
+
+```cpp
+#include <clocale>
+std::string loc(setlocale(LC_NUMERIC, NULL));
+setlocale(LC_NUMERIC, "C");
+sprintf(txt, fmt, val);
+setlocale(LC_NUMERIC, loc.c_str());
+```
+
+If using C++ streams, do:
+
+```cpp
+#include <locale>
+std::ostringstream ss;
+ss.imbue(std::locale("C"));
+ss << val;
+```
+
+Overriding methods in a derived class (recipe):
+------------------------------------------------
+Gyoto is built on inheritance: a base class such as
+`Gyoto::Metric::Generic` (in `GyotoMetric.h`) declares methods that
+derived classes such as `Gyoto::Metric::KerrBL` redefine. Three C++
+terms are involved; you do not need to master them, just follow the
+recipe below:
+
+* "virtual" (written in the base class) marks a method that derived
+  classes may redefine.
+* "override" (written in your derived class) tells the compiler "this
+  method replaces a base-class method". If the argument list does not
+  match exactly, you get a compile-time error instead of a silent bug.
+* "overloaded" means the base class provides several methods with the
+  same name but different arguments, e.g. Metric Generic::gmunu exists
+  as both `gmunu(double const x[4], int mu, int nu)` and `gmunu(double
+  g[4][4], double const x[4])`. If you redefine only one of them, C++
+  hides the others: calls to the hidden versions will fail.
+
+The recipe, to be applied in your class declaration:
+
+```cpp
+class KerrBL: public Generic {
+  ...
+public:
+  // Rule 1: un-hide the overloads we don't redefine — but only if we
+  // don't redefine all of them;
+  using Generic::gmunu;
+  // Rule 2: mark the one we do redefine with 'override'
+  double gmunu(double const x[4], int mu, int nu) const override;
+};
+```
+
+Rule 1: add using `BaseClass::method;` if you redefine some but not
+all of the overloads of a base-class method. If you redefine all of
+them, do not add the using line at all.
+
+Rule 2: always end your redefined method with the `override` keyword.
+
+Explanation for rule 1: Gyoto builds with `-Woverloaded-virtual
+-Werror=overloaded-virtual` in `CXXFLAGS`, so breaking Rule 1 is a
+hard compile-time error: the compiler tells you exactly which method
+is hidden and where to add the "using" line. At the same time, adding
+the `using` directive is unnecessary when all of the overloads are
+redefined, and confuses Swig < 4.0 (`Error: '...' is multiply defined
+in the generated target language module`), which we still aim at
+supporting.
+
+Explanation for rule 2: marking override definitions as such ensures
+that a typo in the parameter list of a method meant to override a
+base-class method — or a change in the base class not yet reflected in
+the derived class — produces an explicit compile-time error instead of
+a hard-to-find bug.
+
+Documenting your class:
+-----------------------
+* Document the class and its non-inherited methods in the header file
+  (`include/GyotoNewClass.h`) with Doxygen comments. This text is
+  published on <https://gyoto.obspm.fr/> and in the Python help:
+  `help(gyoto.std.NewClass)` at the Python prompt.
+
+* Document each custom property with the `GYOTO_PROPERTY_*` macros in the
+  `.C` file. This description shows up in Python (`myinstance.help()`)
+  and when hovering widgets in graphical user interfaces.
+
+Regards, Thibaut.
+
+
+
+---
+
+## G10 — additional README: README.lorene
+
+- Repository: https://github.com/gyoto/Gyoto
+- Pinned commit: `6ae21dad7748662f46cb694698405b9358b1b993`
+- Retrieved: 2026-12-01
+- README path: `README.lorene`
+- Git blob SHA: `267fae8c36ac5e07c26f1cb018de49b5b908c793`
+
+### Full README
+
+                  *** Activating LORENE in Gyoto ***
+
+                 Building the libgyoto-lorene plug-in
+
+3+1 metrics support in Gyoto is implemented in the lorene plug-in,
+based on the LORENE library.
+
+I- BUILDING TOGETHER WITH GYOTO
+===============================
+
+To enable it at build time, download LORENE from
+http://www.lorene.obspm.fr/, compile liblorene.a with the -fPIC CFLAG
+(i.e. check that the CFLAG variable defined in LORENE's local_settings
+file contains "-fPIC"), and set the HOME_LORENE variable according to
+the LORENE manual.
+
+If HOME_LORENE is defined when compiling Gyoto, the lorene plug-in is
+automatically built and installed.
+
+II- TESTING LIBGYOTO-LORENE
+============================
+
+Two example files are provided in doc/examples/:
+example-*-rotstar3_1.xml.
+They allow to ray-trace a moving/motionless star orbiting in the space-time 
+of a relativistic rotating star.
+To run these examples:
+
+1- Run make in $HOME_LORENE/Codes/Nrotstar:
+   $ cd $HOME_LORENE/Codes/Nrotstar
+   $ make
+
+2- Prepare parameter files par_eos.d and par_rot.d, for instance
+   $ cp Parameters/GR/Kepler/*.d ./
+
+3- Run the executable nrotstar to obtain the result file resu.d
+   $ ./nrotstar
+
+4- Update the file location in example-*-rotstar3_1.xml or copy resu.d
+   to the Gyoto examples directory:
+   $ cd -
+   $ cp $HOME_LORENE/Codes/Nrotstar/resu.d doc/examples/
+
+5- Run GYOTO with example-*-rotstar3_1.xml. Assuming Gyoto is
+   installed:
+   $ gyoto doc/examples/example-fixedstar_rotstar3_1.xml out1.fits
+   $ gyoto doc/examples/example-movingstar_rotstar3_1.xml out2.fits
+
+   If gyoto is not installed replace "gyoto" above by:
+   - under Linux:
+     LD_LIBRARY_PATH=lib:$LD_LIBRARY_PATH bin/gyoto
+   - under Mac OS X:
+     DYLD_LIBRARY_PATH=lib:$DYLD_LIBRARY_PATH bin/gyoto
+
+
+---
+
+## G10 — additional README: doc/user_guide/README
+
+- Repository: https://github.com/gyoto/Gyoto
+- Pinned commit: `6ae21dad7748662f46cb694698405b9358b1b993`
+- Retrieved: 2026-12-01
+- README path: `doc/user_guide/README`
+- Git blob SHA: `a1083d93372142aed091c5020de33c76832ef923`
+
+### Full README
+
+To build the user guide, you need:
+ - pdflatex;
+ - bibtex;
+ - Harvard kluwer.bst.
+
+Simply type make.
+
+
+
+---
+
+## G10 — additional README: plugins/null/README
+
+- Repository: https://github.com/gyoto/Gyoto
+- Pinned commit: `6ae21dad7748662f46cb694698405b9358b1b993`
+- Retrieved: 2026-12-01
+- README path: `plugins/null/README`
+- Git blob SHA: `a739901496e4dd29e767c8cd45f0859ada12bce2`
+
+### Full README
+
+This is an example of a Gyoto plug-in.
+
+To make your own,
+
+1- choose a cool name;
+2- copy this directory (plugins/null/) somewhere;
+3- enter into this directory;
+4- edit configure.ac, lib/Makefile.am and lib/InitPlug.C: replace any
+   occurrence of "null" with your cool name;
+5- add new metrics and astrobjs as needed in lib/ and include/, the
+   gyoto source code is also full of examples;
+6- edit lib/InitPlug.C to register your new classes (rename it to
+   CoolPlug.C if you wish);
+7- add the name of the required C++ source files to the
+   libgyoto_null_la_SOURCES variable in lib/Makefile.am (this variable
+   should have been renamed to libgyoto_<cool-name>_la_SOURCES by
+   now);
+8- run autoreconf (whenever you edit any configure.ac or Makefile.am
+   file), then ./configure, make, make install...
+9- if installing to default directories (/usr/local/lib), you may need
+   to run 'sudo ldconfig'
+10- You can now start using your plug-in by loading it with any of the
+   available methods:
+     - In XML: <Astrobj plugin="null" kind="null"/>
+     - On the command line: gyoto -pstdplug,null ...
+     - In Python:
+          gyoto.requirePlugin('null')
+     - In all cases: export GYOTO_PLUGINS="stdplug,null".
+
+For further details, refer to the Gyoto user manual, section entitled
+`Writing a C++ plug-in' (as of writing, Sect. 8.2).
+
+
+
+---
+
+## G10 — additional README: plugins/python/README.md
+
+- Repository: https://github.com/gyoto/Gyoto
+- Pinned commit: `6ae21dad7748662f46cb694698405b9358b1b993`
+- Retrieved: 2026-12-01
+- README path: `plugins/python/README.md`
+- Git blob SHA: `a332a37c805067dfce891ba6a3f83621a59afa18`
+
+### Full README
+
+# Python plug-in for Gyoto
+
+## Purpose
+
+Files in this directory (plugins/python/ in the Gyoto source) allow
+building a Gyoto plug-in that embeds the Python interpreter to call
+Python routine from within Gyoto. This allows extending Gyoto with new
+Metric, Astrobj or Spectrum classes implemented in Python.
+
+This is different from, but complementary with, the files in the
+python/ directory, which allow extending Python to call Gyoto
+routines from Python.
+
+## Building and installing
+
+This directory is built and installed with the rest of Gyoto. See
+INSTALL.Gyoto.md in the top-most directory. Make sure the right Python
+interpreter is found at the "configure" step.
+
+## Caveats
+
+Coding your new Metric, Astrobj or Spectrum class in Python is
+efficient in terms of human resources, while coding it in C++ is much
+more efficient in terms of computing resources.
+
+## Usage
+
+It is possible to compile this plug-in for the several installations
+of Python that may coexist on the system. The name of the plug-in will
+be the same as the name of the python executable (e.g. python3,
+python3.9...) It the rest of this text, we will assume this is
+`python3'.
+
+This plug-in is not part of the plug-ins loaded by default in
+Gyoto. Several possibilities exist to load it explicitly:
+
+* set the GYOTO_PLUGINS environment variable, not forgetting to also
+  list the other desired default plugins, e.g.:
+  ```export GYOTO_PLUGINS=stdplug,python3,nowarn:lorene```
+
+* use the `--plugins' option of the gyoto command-line tool, e.g.:
+  ```gyoto --plugins=stdplug,python3,nowarn:lorene ...```
+
+* in Python, use ```gyoto.core.requirePlugin('python3')```
+
+* in XML, set the plugin property:
+  ```<Metric kind="Python" plugin="python3">```
+
+The content of plugins/python/doc/examples should give enough
+resources to get started. The gyoto_sample_*.py modules contain
+documentation about how to code a class in Python while the test*.py
+scripts give an idea of how to instantiate and use such classes using
+the Python bindings. One can also directly load the provided XML files
+into the stand-alone gyoto executable by using the --plugins
+option. Note that multi-threading is not efficient when using a Python
+metric in particular, but MPI parallelization works quite well, so the
+command line could look something like:
+
+```
+mpirun -np 4 gyoto --plugins=python3,stdplug -P-1 input.xml \!output.fits
+```
+
+For more information or for information on writing new classes in C++,
+please refer to Sect. 9 of the Gyoto manual, available as
+doc/user_guide/GyotoManual.pdf once Gyoto has been built on your
+system, or at https://gyoto.obspm.fr/GyotoManual.pdf
+
+## Copyright
+
+This is part of Gyoto and has the same license (GPL v3+). It is
+packaged in a sub-directory as an example for packaging Gyoto plug-ins.
+
+
+
+---
+
+## G10 — additional README: python/README.md
+
+- Repository: https://github.com/gyoto/Gyoto
+- Pinned commit: `6ae21dad7748662f46cb694698405b9358b1b993`
+- Retrieved: 2026-12-01
+- README path: `python/README.md`
+- Git blob SHA: `4d6cf03289aba09c369e39c8cd28596cbbcdd293`
+
+### Full README
+
+# Gyoto extension module for Python
+
+## Purpose
+
+Files in this directory (python/ in the Gyoto source tree) allow
+building a Python extension module to call Gyoto routines from
+Python. This allows implementing complex algorithms for instance for
+computing movies or for fitting data.
+
+This is different from, but complementary with, the files in the
+plugins/python/ directory, which allow extending Gyoto with new
+Metric, Astrobj and Spectrum classes implemented in Python.
+
+## Word of caution
+
+There are often several Python interpreters 
+
+## Building & installing
+
+This directory is built and installed with the rest of Gyoto. See
+INSTALL.Gyoto.md in the top-most directory. Make sure the right Python
+interpreter is found at the "configure" step. Beware that there is no
+universal convention to install a Python module under an arbitraty
+prefix. Gyoto provides two ways to specify where this module should be
+installed: the arguments --with-python-install-scheme and
+--with-pythondir options of the configure script. With
+--with-python-install-scheme, you can select one of the schemes
+provided by your system (see configure --help for a list of options
+available at your site). With --with-pythondir, you can specify a
+specific directory to install the module. If it is not already known
+to Python, set the PYTHONPATH environment variable accordingly.
+
+If you prefer, for instance if you want to install this module in a
+virtualenv, you can also tell Gyoto to not install the module at all
+and install it yourself with whatever tool you see fit (e.g. pip). At
+the configure stage, use --with-python-install-scheme=none (or
+--with-pythondir=nowhere). Then, running make without any argument
+will still produce a wheel file under python/dist/ that you can
+install with pip.
+
+## Testing
+
+Running 'make check' in the python/ directory will install the module
+in a temporary location (the testbed/ subfolder) and run the tests in
+the tests folder as well as the example*.py scripts.
+
+One the module is installed (with 'make install' or you rown tools),
+the same tests can be run from the python/ directory (assuming the
+PYTHON variable is set to your python interpreter):
+
+$PYTHON -m unittest discover -s tests -p "*.py"
+$PYTHON example.py
+$PYTHON example-patterndisk.py
+
+## Usage
+
+Once properly installed, import gyoto or its sub-modules: gyoto.core,
+gyoto.std, gyoto.lorene, gyoto.utils, gyoto.metric, gyoto.astrobj,
+gyoto.spectrum.
+
+The example*.py scripts contain plenty of examples. Since the modules
+expose most of the C++ API, the user and reference manuals apply, see
+the doc/ directory in the Gyoto source tree and
+https://gyoto.obspm.fr/
+https://gyoto.obspm.fr/GyotoManual.pdf
+https://gyoto.obspm.fr/namespaces.html
+
+
+
+---
+
+## G10 — additional README: yorick/README
+
+- Repository: https://github.com/gyoto/Gyoto
+- Pinned commit: `6ae21dad7748662f46cb694698405b9358b1b993`
+- Retrieved: 2026-12-01
+- README path: `yorick/README`
+- Git blob SHA: `3b194a3efb9b870213588203c188c8dff081dd15`
+
+### Full README
+
+
+
+                                Gyoto for Yorick
+
+
+This is a Yorick plug-in giving access to the Gyoto library. It comes
+with a (GTK) graphical interface.
+
+1- Prerequisites (see details below):
+_____________________________________
+
+Yorick
+______
+
+For direct access to Gyoto, only Yorick is required. Yorick comes
+precompiled with many distributions of linux and is present in the
+Macports. You can also find binaries and source code at
+http://yorick.sourceforge.net/
+
+Yorick >= 2.2 is needed.
+
+For the graphical user interface Gyotoy, you'll need a few additional
+pieces. First of all, I seriously doubt it will run under MS Windows,
+but please report any news on that front.
+
+
+Yutils
+______
+
+A collection of utilities for Yorick, distributed as yorick-yutils in
+many Linux distributions. Actually, only pyk.i is used in Gyotoy (so
+far).
+
+Either get yutils > 1.4.0 from e.g. http://www.maumae.net/yorick/packages/src/
+or fetch pyk.i from the CVS browser at
+http://yorick.cvs.sourceforge.net/viewvc/*checkout*/yorick/yorick-yutils/pyk.i
+
+
+Yorick-GY
+_________
+
+The graphical interface gyotoy needs an additional Yorick plug-in,
+plus the Gtk 3 library. Check README.gyotoy.
+
+2- Building
+___________
+
+Building the Gyoto plug-in is done the standard way:
+./configure
+make
+
+You can check the package by running
+make check
+or by trying out the graphical interface, if you have installed all
+the dependencies:
+./gyotoy.i
+
+3- Installing
+_____________
+
+make install
+
+
+4- Running
+__________
+
+Read gyoto.i and check.i for using Gyoto from within Yorick.
+
+The graphical interface, Gyotoy, can be run with
+yorick -i gyotoy.i
+
+If everything goes well,
+./gyotoy
+should do, too.
+
+
+5 June 2013, Thibaut Paumard.
+
+
+---
+
+## G10 — additional README: yorick/README.gyotoy
+
+- Repository: https://github.com/gyoto/Gyoto
+- Pinned commit: `6ae21dad7748662f46cb694698405b9358b1b993`
+- Retrieved: 2026-12-01
+- README path: `yorick/README.gyotoy`
+- Git blob SHA: `e9bfe117e0d3cfba0ed3da9b4093597eb1bcb744`
+
+### Full README
+
+Running gyotoy
+______________
+
+Gyotoy is a small graphical user interface (a.k.a. "a toy", or GUI) to
+vizualize a single geodesic (a star orbit or a photon trajectory) in a
+metric. It currently supports any metric with a spherical-like
+coordinate system: KerrBL spin can be set directly, and any GYOTO
+Metric can be loaded from an XML description file.
+
+The hard work is done by the Yorick GYOTO plug-in. In addition, the
+Yorick gy plug-in is needed, as well as the Gtk 3 GObject
+Instrospection files. For now, you will need to compile gy from
+source:
+ git clone git://github.com/paumard/yorick-gy.git
+ cd yorick-gy
+ yorick -batch make.i
+ make
+ make install
+
+The GObject Introspection files for Gtk 3 may have been packaged for
+your platform.
+
+Under Mac OS X using macports, try:
+   sudo port install gtk3
+
+Under a Debian or derivative GNU/Linux system:
+   sudo apt-get install gir1.2-gtk-3.0
+
+If you get an error message in the lines of "Glib: no schemas
+installed on the system", set the environment variable XDG_DATA_DIRS
+in your shell (for instance in $HOME/.profile):
+   export XDG_DATA_DIRS=/opt/local/share
+
