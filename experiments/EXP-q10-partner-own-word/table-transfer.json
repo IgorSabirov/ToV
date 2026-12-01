@@ -1,0 +1,24 @@
+{
+  "reference_keys": 20236,
+  "reference_sha256": "04ef8fd93c97f0b96a81ecdde7a8816566696986cde9dade231441e36adebf18",
+  "half_steps": [
+    0,
+    48
+  ],
+  "counts": {
+    "2": {
+      "empty_correct": 134284,
+      "unknown": 36604,
+      "correct": 17272
+    },
+    "3": {
+      "empty_correct": 135328,
+      "correct": 13832,
+      "unknown": 39000
+    }
+  },
+  "exact_table_on_64": {
+    "unknown": 36,
+    "correct": 28
+  }
+}
