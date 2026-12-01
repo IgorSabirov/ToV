@@ -34,7 +34,8 @@
     "unit": "bare spring inverse angular frequency",
     "mean_seconds_per_unit": null,
     "sum_diverges": true,
-    "adjacent_ratio": 1
+    "adjacent_ratio": 1,
+    "accumulated_time_vs_address_size": "T0*log2(s0/sN), dyadic cylinder size only"
   },
   "bh1": {
     "source": "closure/inputs/bh1_two_energy_clock.json",
