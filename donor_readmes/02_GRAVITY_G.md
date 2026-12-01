@@ -487,3 +487,209 @@ This repository contains materials related to the article: G. Czelusta, J. Mielc
 - **Functions.py** - additional functions
 - **Pentagram.ipynb** - example of construction and transfer of spin network as a quantum circuit
 - **BulkBoundaryMap.ipynb** - example of application our method to computations in the bulk-boundary map framework
+
+
+---
+
+## G10 — GYOTO
+- Repository: https://github.com/gyoto/Gyoto
+- Branch: master
+- Commit: 6ae21dad7748662f46cb694698405b9358b1b993
+- Retrieved: 2026-12-01
+- README: README.md
+
+### Full README
+
+# GYOTO: the General relativitY Orbit Tracer of Observatoire de Paris
+
+## What Gyoto is
+
+[Gyoto](http://gyoto.obspm.fr/) aims at providing a framework for
+computing orbits and ray-traced images in General relativity. It
+consists in a library (libgyoto), utility programs, and a plug-in for
+the Yorick programing language.
+
+We request that use of Gyoto in scientific publications be properly
+acknowledged. Please cite:
+
+    GYOTO: a new general relativistic ray-tracing code, F. H. Vincent,
+    T. Paumard, E. Gourgoulhon & G. Perrin, Classical and Quantum
+    Gravity 28, 225011 (2011) [arXiv:1109.4769]
+
+    GYOTO 2.0: a polarized relativistic ray-tracing code, N. Aimar,
+    T. Paumard, F. H.Vincent, É. Gourgoulhon, G. Perrin, Classical nd
+    Quantum Graviry, submitted (2024) [arXiv:2311.18802]
+
+    Gyoto, T. Paumard, F. H. Vincent, N. Aimar, O. Straub, F. Lamy,
+    I. Urso, É. Gourgoulhon & G. Perrin, Zenodo,
+    https://zenodo.org/doi/10.5281/zenodo.2540651 (2024) (or cite the
+    version you are using, see Zenodo ecord).
+
+We also request that Gyoto modifications, extensions or plug-ins
+leading to a scientific publication be made public as free software
+reasonably fast (within one year after publication of the scientific
+paper), for instance by contributing it directly to the Gyoto
+code base. Contributors will be listed in the relevant source files as
+well as in the AUTHORS file in the package.
+
+## Copyright information
+
+Gyoto is Copyright 2011-2024 Thibaut Paumard, Frédéric Vincent,
+Nicolas Aimar, Odele Straub, Frédéric Lamy and Irene Urso (To ease
+reading on non-UTF8 systems, French accents are omitted in file
+headers).
+
+Gyoto is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your
+option) any later version.
+
+Gyoto is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License
+for more details.
+
+You should have received a copy of the [GNU General Public
+License](COPYING) along with Gyoto.  If not, see
+<http://www.gnu.org/licenses/>.
+
+File python/doxyfile.py is Copyright 2008 Prabhu Ramachandran under
+BSD style license. File python/numpy.i is Copyright (c) 2005-2015,
+NumPy Developers under BSD 3-clause license. File bin/optionparser.h
+is Copyright (C) 2012 Matthias S. Benkmann. See each file for details.
+
+## Installation instructions
+
+Refer to the file [INSTALL.Gyoto.md](INSTALL.Gyoto.md) for building
+and installing Gyoto.
+
+Several sample files are provided in doc/examples. You can ray-trace
+those sceneries with:
+
+  gyoto <input-file.xml> <output-file.fits>
+
+FITS files can be read by a variety of free and proprietary
+software. See http://heasarc.gsfc.nasa.gov/docs/heasarc/fits.html.
+
+## Extending Gyoto
+
+Custom metrics and astronomical objects can be added fairly easily by
+implementing them as a Gyoto plug-in. This, of course, requires
+knowledge of the C++ language. The [user
+manual](http://gyoto.obspm.fr/GyotoManual.pdf) contains detailed
+instructions.
+                        -- Thibaut Paumard, Thu, 10 Jan 2019.
+
+
+
+---
+
+## G11 — Holographic EE and Wilson loops
+- Repository: https://github.com/vesofilev/holographic_ee_wl
+- Branch: main
+- Commit: d10f8a8c7a72b2e89de6ad0f840fb86a921f8ca4
+- Retrieved: 2026-12-01
+- README: README.md
+
+### Full README
+
+# Holographic Entanglement Entropy, Wilson Loops, and Neural Networks
+
+PyTorch code accompanying the paper:
+
+**"Holographic entanglement entropy, Wilson loops, and neural networks"**
+by Veselin G. Filev
+
+## Overview
+
+This repository contains the code for computing Ryu-Takayanagi minimal surfaces and reconstructing bulk geometry from boundary entanglement entropy and Wilson loop data using artificial neural networks.
+
+## Code Structure
+
+### Forward Problem
+- `ann_forward.py` — ANN with area-as-loss for single strip widths and conditional network z(x,l)
+- `utils.py` — Grid generation and common utilities
+- `pretrain_exact.py` — Pre-training on exact ODE solutions
+
+### ODE Benchmarks
+- `ode_benchmark.py` — ODE benchmark for AdS-Schwarzschild (`h=1`, `f=1-z^4`); generates `data/ode_benchmark.npz`
+- `ode_benchmark_gr.py` — ODE benchmark for AdS-Schwarzschild (AdS5)
+- `ode_benchmark_gr_d3.py` — ODE benchmark for AdS4 Gubser-Rocha
+- `gubser_rocha.py` — Gubser-Rocha metric functions (AdS5)
+- `gubser_rocha_d3.py` — Gubser-Rocha metric functions (AdS4)
+
+### Inverse Problem
+- `ann_inverse.py` — Inverse problem: recover f(z) from S_EE(l) (AdS-Schwarzschild)
+- `ann_inverse_gr_d3.py` — Inverse problem for Gubser-Rocha (S_EE only; unstable due to exact metric degeneracy — see paper)
+- `ann_inverse_gr_d3_wl.py` — Three-network inverse with Wilson loop data
+- `ann_inverse_noise.py` — Noise robustness tests
+
+### Robustness of the reconstruction (Sec. 5.3)
+Reproduces the multi-seed and observational-noise studies. All runs minimize
+**both** observables (entanglement entropy *and* Wilson loop) — the S_EE-only
+loss has an exact flat direction and must not be used alone.
+- `seed_study_wl.py` — three-network (S_EE + Wilson loop) inverse across random seeds; faithful checkpointing (model + optimizer + RNG) with resume
+- `seed_study_wl_extend.py` — driver to extend the seed ensemble to 500k epochs
+- `seed_study_wl_noise.py` — noise injected on the **observable data only** (S_EE and V(L)), σ = 0, 1%, 5%
+- `seed_study_noise_fresh.py` — noise runs launched from a clean initialization
+- `analyze_a_ci.py` — 95% confidence intervals for the boundary derivative `a` vs. noise level
+- `aggregate_seed_study.py` — aggregate ensemble statistics across all runs
+- `plot_paper_robustness.py` — figures `a_seed_convergence.pdf`, `noise_robustness_wl.pdf`
+
+### AdS-Schwarzschild validation inverse (Sec. 5.1)
+- `seed_study_h1v2.py` — `h=1` inverse with a well-conditioned structured encoding, boundary slope fixed by physics (`a=0`); multi-seed
+- `plot_h1v2_paper.py` — figures `inverse_metric.pdf`, `accuracy_summary.pdf`
+
+### Analytical Reconstruction (Bilson-Hashimoto)
+- `generate_data_hp.py` — High-precision data generation with theta-substitution
+- `full_reconstruction.py` — Complete non-circular Bilson-Hashimoto reconstruction
+- `reconstruct_chi.py` — Chi(r) reconstruction with AdS subtraction
+- `bilson_reconstruction_v3.py` — Non-circular Bilson inversion
+
+### Appendix verification (symbolic / numerical)
+- `verify_appendix_a.py` — Appendix A: flat-direction structure `g_n = f_n - n h_n + P_n` verified order-by-order through O(r^6), plus the Step-4 numerics
+- `verify_appendix_ops.py` — Appendix B: Einstein-Maxwell-dilaton field equations for the Gubser-Rocha background, dual operator dimension from the linearized scalar, and the free-vs-fixed near-boundary coefficient count
+- `check_bc_universality.py` — the encoded endpoint exponents (RT `1/d`, string `1/3`) and boundary values coincide with pure AdS for every geometry in the search class, i.e. they carry no interior information
+- `review_appendix_symbolic.py` — independent symbolic re-derivation of every step of Appendices A and C (Bilson map, horizon conditions, UV structure through O(r^6), Nambu-Goto identities)
+- `review_appendix_numeric.py` — end-to-end numerical check of the degeneracy theorem: deformed metrics reproduce (l, A_reg) to ~1e-13 while chi differs; Wilson-loop derivative identity verified
+
+### Plotting
+- `plot_a_drift.py` — Boundary derivative drift without Wilson loops
+- `plot_comparison.py` — Comparison plots
+
+## Requirements
+
+- Python 3.8+
+- PyTorch
+- NumPy, SciPy, Matplotlib
+- SymPy (for the Appendix A/B verification scripts)
+
+## Usage
+
+```bash
+# Forward problem: single strip width
+python code/ann_forward.py
+
+# Three-network inverse with Wilson loops
+python code/ann_inverse_gr_d3_wl.py
+
+# Multi-seed robustness study (both observables)
+python code/seed_study_wl.py --seed 2
+
+# AdS-Schwarzschild validation inverse (physics-fixed boundary slope)
+python code/seed_study_h1v2.py --seed 1 --encoding structured0
+
+# Analytical Bilson-Hashimoto reconstruction
+python code/generate_data_hp.py     # generate high-precision data
+python code/full_reconstruction.py  # run full reconstruction
+
+# Appendix verification (no data required)
+python code/verify_appendix_a.py
+python code/verify_appendix_ops.py
+python code/check_bc_universality.py
+```
+
+## License
+
+MIT
+
