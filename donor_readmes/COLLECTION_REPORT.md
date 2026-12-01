@@ -76,3 +76,18 @@ This completes recursive README discovery and text capture for the G block's rec
 - The 33 README texts are captured verbatim in `02_GRAVITY_G.md`; `G_README_INVENTORY.csv` records each exact source path, pinned commit, Git blob SHA, upstream byte size, and capture status.
 - Completeness claim is limited to README-prefixed files in the exact pinned Git trees and the exact G07 project directory listing. This does not claim that every non-README source/code/data file in all donor repositories has been inventoried.
 - Byte-level SHA-256 verification of the locally captured text remains pending. Git blob SHA and upstream size are recorded separately and must not be mislabeled as SHA-256.
+
+
+## Time block T — recursive README inventory closure (2026-12-01)
+
+- Exact inventory: `T_README_INVENTORY.csv` (98 rows: 96 README file entries plus two explicit no-README donor-scope records).
+- Source text: `03_TIME_T.md`. The T09 vm-lab collection contains 85 README-prefixed paths from the complete recursive tree at commit `9f57d11a156bdccf9baeebb288989b3c75938ae1`; 62 unique Git blobs are captured once, with every path-to-blob association listed in the text and inventory. Identical blobs are deduplicated without losing path records.
+- External donors T01–T06: 11 README-prefixed files across six repositories are inventoried. This includes nested `doc/README.md`, the Null-cone `reviews/README.md`, and all three additional PINT README files. T04's root `README.md` is a 13-byte symlink to `doc/README.md`; both the symlink blob and target content are recorded distinctly.
+- T07 (`vm-lab/analysis/CCC_TL_REVIEW_20261112`, pinned commit `9f57d11a156bdccf9baeebb288989b3c75938ae1`) has no README-prefixed file in its exact donor directory. This is a scoped negative finding, not a claim about the rest of vm-lab.
+- T08 (`ToV/experiments/EXP-r151-ring-readout`, commit `57d808d1d867847ce7782e756dcbb7d3271ab0d6`) has no README-prefixed file in its exact donor directory. Repository-root and other ToV README files are not misattributed to this experiment folder.
+- All nine recursive Git tree responses used for the donor scopes returned `truncated=false`. The vm-lab full tree contained 17,702 entries; its README paths were enumerated exhaustively. The T07 and T09 refs resolve to the same commit, so their tree contents are consistent.
+- All captured files have upstream Git blob SHA, path, pinned commit and reported byte size in the inventory. Git blob SHA is not SHA-256. A separate byte-level SHA-256 verification pass remains open.
+
+### T-block completion decision
+
+**RECURSIVE INVENTORY COMPLETE; BYTE-LEVEL INTEGRITY CHECK PENDING.** The README-path inventory and verbatim text capture are complete for the nine registered T donor scopes. No semantic or physical analysis of the newly captured donor texts has been performed. Do not begin donor interpretation until the separate SHA-256 integrity pass and final path/content reconciliation are complete.
