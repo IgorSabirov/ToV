@@ -166,11 +166,11 @@ The recursive Git trees were fetched at pinned commits for all six GitHub reposi
 ### Next required actions
 
 1. Retrieve the Zenodo ZIP through a working authorized endpoint or from the already pinned local archive; extract the three upstream README files exactly as archived.
-2. Reconcile all 14 expected README records (11 GitHub + 2 ToV-side QG05 + 3 upstream QG05; clearly distinguish upstream from vendored documentation) and all duplicate blob/path associations.
+2. Reconcile all 16 expected README records (11 GitHub + 2 ToV-side QG05 + 3 upstream QG05; clearly distinguish upstream from vendored documentation) and all duplicate blob/path associations.
 3. Calculate SHA-256 over exact captured bytes, verify QG05 archive/file hashes against `UPSTREAM.json`, and record pass/fail for each item.
 4. Close QG only after all payloads and checksums are reconciled. Until then, do not begin physical donor analysis.
 
-**QG STATUS: GITHUB RECURSIVE INVENTORY COMPLETE (11/11); QG05 UPSTREAM CONTENT PENDING (3 README FILES); BYTE-LEVEL SHA-256 PENDING.**
+**QG STATUS AT THIS REPORT ENTRY: GITHUB RECURSIVE INVENTORY COMPLETE (11/11); QG05 UPSTREAM CONTENT PENDING (3 README FILES); SHA-256 PASS STILL TO BE RUN.**
 
 ## QG byte-integrity register — 2026-12-01
 
@@ -182,3 +182,6 @@ The recursive Git trees were fetched at pinned commits for all six GitHub reposi
 
 **Current QG inventory status:** GitHub README inventory and text capture complete; QG05 source-archive README payloads pending; captured-text SHA-256 register populated. Overall QG closure remains OPEN until QG05 payload extraction and independent hash reconciliation are complete.
 
+
+
+Correction to the preceding QG status entry: the expected README count is 16, not 14. The later QG byte-integrity addendum supersedes the earlier blanket SHA-256-pending statement: SHA-256 is now calculated for all 13 captured README texts; only the three upstream QG05 archive README payloads remain unextracted and unverified.
