@@ -32,5 +32,7 @@
   "native_radius_readout": null,
   "native_tidal_coupling": null,
   "native_clock_packets": null,
-  "native_held_out_ratio": null
+  "native_held_out_ratio": null,
+  "named_ring_followup": "closure/inputs/named_tidal_clock.json",
+  "native_field_scope": "Original four nulls concern a verified physical identification with Schwarzschild shells. The followup supplies conditional ring cuts, local curvature, a synthetic clock packet and a held-out ratio."
 }

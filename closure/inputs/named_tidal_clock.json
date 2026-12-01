@@ -1,0 +1,95 @@
+{
+  "id": "named_tidal_clock",
+  "producer": "Q-04",
+  "consumer": "Q10",
+  "scope": "Held named recoil ring, candidate static metric and synthetic spring-release probe",
+  "experiment": "EXP-q04-tidal-clock",
+  "protocol": "experiments/EXP-q04-tidal-clock/protocol.json",
+  "forecast": "experiments/EXP-q04-tidal-clock/forecast.json",
+  "source_forecast_commit": "8cc45b05d1b4a2678dffc42c69f1f3f6e0f54c0c",
+  "registered_runs": [
+    "RUN-20261201-590e65b5e2d8",
+    "RUN-20261201-8c9cf28d3d80"
+  ],
+  "cuts": {
+    "distance": "first forward distance to named fiducial",
+    "unit": "half edge",
+    "values": [
+      4,
+      2,
+      1
+    ],
+    "names_in": "experiments/EXP-q04-tidal-clock/forecast.json"
+  },
+  "local_tidal_coupling": {
+    "metric": "ds^2=-N(x)^2 dt^2+dx^2",
+    "component": "E=N_xx/N",
+    "lapse": "periodic cubic B-spline of 1+occupied(a2)+occupied(b2)",
+    "response": "q_ddot=-(1+g*E)*q until first descending zero",
+    "A": [
+      "0",
+      "-24/95",
+      "-6/11"
+    ],
+    "B": [
+      "6/7",
+      "24/25",
+      "6/7"
+    ]
+  },
+  "calibration": {
+    "packet": [
+      0,
+      106538
+    ],
+    "fitted_parameter": "g",
+    "bounds": [
+      0.49974877585168487,
+      0.5001255988177014
+    ],
+    "tick_rate": 32768
+  },
+  "forecast_B": {
+    "intervals": [
+      [
+        85369,
+        85382
+      ],
+      [
+        43061,
+        43069
+      ]
+    ],
+    "ratio": [
+      0.5043334660701319,
+      0.5045039768534245
+    ]
+  },
+  "measured_B": {
+    "marks": [
+      0,
+      85374,
+      128438
+    ],
+    "ratio": 0.5044158643146626,
+    "lost_ticks": 0
+  },
+  "measured_A": [
+    0,
+    106538,
+    166895
+  ],
+  "measured_B_uncoupled": [
+    0,
+    102943,
+    154415
+  ],
+  "measured_B_flat": [
+    0,
+    102943,
+    154415
+  ],
+  "physical_metric_identified": false,
+  "schwarzschild_areal_radius_map": null,
+  "independent_free_mass_gradiometer": null
+}
