@@ -806,7 +806,7 @@ V(r)=-\lim_{T_E\to\infty}\frac1{T_E}\ln\langle W(r,T_E)\rangle.
 
 ### 12.7. Граница закрытия после рецензии
 
-1. **Baker profile:** источник/ancillary открыты; код пересчёта готов и протестирован на синтетической сетке. Численные \(w^2\), IPR и \(\sigma_{\rm eff}\) на EX_FULL-3d.dat не рассчитаны, потому что столбцы и raw bytes не были получены в читаемом виде.
+1. **Baker profile:** после второго review pass пользовательская проверка ancillary подтвердила 4-колоночную схему `x_l, x_t, E_x, ERR E_x`, 203 численные строки и сетку 7×29. Метаданные/terminal-reported SHA-256 записаны в `BAKER_EX_FULL-3d.DATASET.json`; raw bytes в этот commit не приложены. Старый общий Cartesian-интегратор не является корректным способом обработки этой схемы; добавлен отдельный Baker cylindrical-profile parser и синтетические тесты. Численные интегралы на реальном EX_FULL-3d.dat по-прежнему не заявлены.
 2. **H2:** условный \(S_*\) выводится только при \(\varepsilon_v>0,\Phi\ne0\). Параметры для ToV не заданы, профиль и backreaction не измерены.
 3. **Q07:** 1D спектральный зонд не является 2D поперечным Laplace operator для \(A_{\rm spec}\); \(g(a,c)\) сохраняет независимый контрпример.
 4. **Backreaction:** различены четыре физических класса; ни один не отображает порт R130 в полный \(T_{\mu\nu}\).
@@ -814,3 +814,51 @@ V(r)=-\lim_{T_E\to\infty}\frac1{T_E}\ln\langle W(r,T_E)\rangle.
 6. **Registry:** MILC включён; ADerrors/DataLad unpinned; Castagnini оставлен pending до уточнения полной ссылки.
 
 Три интерфейса ADD остаются открытыми: порт \(\to T_{\mu\nu}\), событие \(\to\) физический поперечный срез, шаг \(\to\) размерная секунда. Документарная правка не закрывает их и не регистрирует нового научного запуска ToV.
+
+
+### 12.8. Baker EX_FULL-3d.dat: schema recovered and a source-specific integrator added
+
+Последующая проверка ancillary-архива (terminal output пользователя) дала следующий паспорт EX_FULL-3d.dat:
+
+- header: x_l [fm] x_t [fm] E_x [GeV^2] ERR E_x [GeV^2];
+- 20,504 bytes, 204 lines including header, 203 numeric rows;
+- rectangular coordinate product 7 longitudinal slices × 29 signed transverse points;
+- reported SHA-256: 9a9951ddfee7cfd921f8b51a628698d0fa63163377cd8587b031aae2ab0ed87f;
+- x_l nodes: 0.076015, 0.228045, 0.380075, 0.532105, 0.684135, 0.836165, 0.988197 fm; x_t ∈ [-2.128424,+2.128424] fm with spacing about 0.15203 fm.
+
+**Coordinate correction.** x_l is the longitudinal displacement along the static Q–anti-Q axis; x_t is one signed transverse coordinate. These two columns are not a pair of Cartesian transverse coordinates. Applying the previous generic x-y area integral to them would be physically incorrect.
+
+For the Figure 4 point, the paper's label is β=6.3942, d=6a=0.91 fm (rounded). With the reported a=0.15203 fm:
+\[
+d=6a=0.91218\ {\rm fm},\qquad x_l^{mid}=d/2=0.45609\ {\rm fm}.
+\]
+The midplane lies halfway between x_l=0.380075 and 0.532105 fm. The implementation uses linear weights 1/2,1/2 and preserves the half-difference of the two longitudinal slices as a diagnostic.
+
+**Transverse reconstruction.** Before forming a radial profile, it records
+\[
+E_{\rm even}(r)=\frac{E(+r)+E(-r)}{2},\qquad
+E_{\rm odd}(r)=\frac{E(+r)-E(-r)}{2}.
+\]
+The 2-D measure d²x_t=2πr dr is conditional on transverse rotational symmetry. Agreement of the two sampled directions is a diagnostic, not proof of full 2-D symmetry. The code reports the odd part and does not erase the diagnostic.
+
+It computes separately:
+\[
+I_1=2\pi\int_0^R rE(r)\,dr,\quad
+I_2=2\pi\int_0^R rE(r)^2\,dr,\quad
+I_{r^2}=2\pi\int_0^R r^3E(r)\,dr,
+\]
+\[
+w^2=I_{r^2}/I_1,\qquad A_{\rm IPR}=I_1^2/I_2,\qquad I_2/2.
+\]
+Signed E_x is retained in I_1 and I_{r^2}; only I_2 squares it. The last term is explicitly named the half-I_2 functional of the **full** E_x profile. It is not silently relabelled as the paper's NP-only σ_eff, as geometric area, or as the full colour sum. With E_x in GeV² and r in fm, conversion of I_2/2 to GeV² divides by (ℏc)².
+
+The script reports tail-cutoff sensitivity without tail extrapolation. Pointwise ERR E_x is propagated with a diagonal/uncorrelated approximation; no cross-coordinate covariance matrix was available in the ancillary columns, so the resulting errors are not a full covariance-aware uncertainty.
+
+**Separate NP file.** The extracted ENP_1064_0532.agr annotation is β=6.3942, d=7a=1.064 fm, x_l=0.532 fm. It is a different NP data point and must not be mixed with the Figure 4 EX_FULL-3d.dat full-field profile at d=6a. Other extracted filenames reported by the user are width_from_integral.agr, sqrtstring_from_integral.agr, and Ex_NP_d1.0fm_scaling_normfact.agr; their raw contents and Grace data series were not included in this repository update.
+
+**New artifacts.**
+- donor_readmes/BAKER_EX_FULL-3d.DATASET.json — source identity, reported digest, column mapping, grid metadata, Figure 4 midpoint reconstruction, and separation of the distinct NP .agr record.
+- donor_readmes/tools/recompute_baker_ex_full_profile.py — Baker-native parser, longitudinal midpoint interpolation, signed transverse even/odd diagnostic, cylindrical moments, diagonal error propagation and tail-cutoff scan.
+- donor_readmes/tools/test_recompute_baker_ex_full_profile.py — six synthetic tests covering native schema, incomplete grid rejection, midpoint interpolation, odd/even transverse split, analytic Gaussian moments and full-vs-NP label boundary.
+
+The six tests pass locally and are synthetic only. The reported raw 20,504-byte EX_FULL-3d.dat was not present as an accessible attachment at commit time; its SHA-256 is recorded as terminal-reported metadata and was not re-hashed locally. Consequently no real Baker profile moment or ToV scientific result is claimed here.
