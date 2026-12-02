@@ -85,6 +85,11 @@ def check_links():
     for p in Path('.').rglob('*.md'):
         if any(part.startswith('.') or part=='build' for part in p.parts):
             continue
+        # These numbered files are provenance-preserved README snapshots.
+        # Their relative links are relative to the upstream donor repository,
+        # not to this ToV checkout; validate the snapshot source separately.
+        if p.parent == Path('closure/donor_readmes') and re.match(r'^\d{2}_', p.name):
+            continue
         for raw in re.findall(r'\[[^\]\n]*\]\(([^\s)]+)\)',p.read_text()):
             ref=urlsplit(raw.strip('<>'))
             if ref.scheme or not ref.path:

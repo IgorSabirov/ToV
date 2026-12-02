@@ -102,7 +102,7 @@ you can do using the following BibTeX entry:
 [![release](https://img.shields.io/badge/release-v2026.11.17-informational)](https://github.com/sxs-collaboration/spectre/releases/tag/v2026.11.17)
 [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.24326626.svg)](https://doi.org/10.5281/zenodo.24326626)
 
-![banner](https://raw.githubusercontent.com/sxs-collaboration/spectre/5645dcc105a6e7a024fe2b57b7b2244130ec81f3/docs/Images/banner.png)
+![banner](docs/Images/banner.png)
 
 ## What is SpECTRE?
 
