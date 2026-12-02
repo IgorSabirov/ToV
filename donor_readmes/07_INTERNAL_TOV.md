@@ -68,7 +68,7 @@ Belgrade. Источник: [Zenodo 23547326](https://doi.org/10.5281/zenodo.235
 лицензионные файлы компонентов, включая RapidXML, сохранены внутри снимка.
 Наши адаптеры также помечены GPL-3.0-or-later. Архив не содержит собранных бинарников.
 
-Сборка и применение: [vm-lab tools/piecewise_flat_qg](https://github.com/IgorSabirov/vm-lab/blob/9f57d11a156bdccf9baeebb288989b3c75938ae1/tools/piecewise_flat_qg/README.md).
+Сборка и применение: [tools/piecewise_flat_qg](../../tools/piecewise_flat_qg/README.md).
 
 
 ---
@@ -98,4 +98,4 @@ Belgrade. Источник: [Zenodo 23547326](https://doi.org/10.5281/zenodo.235
 лицензионные файлы компонентов, включая RapidXML, сохранены внутри снимка.
 Наши адаптеры также помечены GPL-3.0-or-later. Архив не содержит собранных бинарников.
 
-Сборка и применение: [vm-lab tools/piecewise_flat_qg](https://github.com/IgorSabirov/vm-lab/blob/9f57d11a156bdccf9baeebb288989b3c75938ae1/tools/piecewise_flat_qg/README.md).
+Сборка и применение: [tools/piecewise_flat_qg](../../tools/piecewise_flat_qg/README.md).
