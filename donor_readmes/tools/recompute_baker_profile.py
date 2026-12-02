@@ -87,6 +87,15 @@ def read_grid(args):
 
     if not rows:
         raise ValueError("no numeric rows matched the selected slice")
+    if z_idx is not None and args.slice_value is None:
+        z_values = sorted({row[3] for row in rows if row[3] is not None})
+        if len(z_values) != 1:
+            raise ValueError("multiple slices are present; set --slice-value explicitly")
+        selected_slice = z_values[0]
+        rows = [row for row in rows if math.isclose(row[3], selected_slice, rel_tol=0.0, abs_tol=args.slice_atol)]
+    else:
+        selected_slice = args.slice_value
+
     xs = np.array(sorted({row[0] for row in rows}), dtype=float)
     ys = np.array(sorted({row[1] for row in rows}), dtype=float)
     if len(xs) < 2 or len(ys) < 2:
@@ -101,13 +110,6 @@ def read_grid(args):
     if not np.isfinite(grid).all():
         missing = int((~np.isfinite(grid)).sum())
         raise ValueError(f"selected coordinates are not a complete rectangular grid ({missing} missing cells)")
-    if z_idx is not None and args.slice_value is None:
-        z_values = sorted({row[3] for row in rows if row[3] is not None})
-        if len(z_values) != 1:
-            raise ValueError("multiple slices are present; set --slice-value explicitly")
-        selected_slice = z_values[0]
-    else:
-        selected_slice = args.slice_value
     metadata = {
         "path": str(path), "sha256": digest, "numeric_rows_selected": len(rows),
         "nx": int(len(xs)), "ny": int(len(ys)), "x_min": float(xs[0]),
