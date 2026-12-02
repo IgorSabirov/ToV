@@ -256,3 +256,12 @@ Added artifacts:
 
 **Payload boundary (updated 2026-12-02):** the unmodified 20,504-byte EX_FULL-3d.dat is committed at `donor_readmes/ancillary/arxiv-2409.20168v1/EX_FULL-3d.dat`. It was taken from <https://arxiv.org/src/2409.20168v1>, archive member `anc/EX_FULL-3d.dat`, and its SHA-256 was recomputed locally: `9a9951ddfee7cfd921f8b51a628698d0fa63163377cd8587b031aae2ab0ed87f`. The related .agr contents are still not committed. Seven tests remain synthetic. One further test recomputes the committed table. Its cylindrical midplane integrals do not reproduce the arXiv full-field or NP rows for β=6.3942, d=6a; the record is `EX_FULL-3d.AUDIT.json`. Full covariance is closed as unavailable in this file, and tail extrapolation is closed as refused.  The full-field width 0.16(5) fm at d=0.912182 fm is the Grace point 0.158464±0.05371 in width_from_integral.agr, so it is not a PDF digit error; see section 12.10. No new ToV scientific run is claimed.
 
+
+
+## Baker ancillary integrated-output follow-up — 2026-12-02
+
+The current PR head includes two author Grace files: width_from_integral.agr and sqrtstring_from_integral.agr. Their SHA-256 values are recorded in the Baker follow-up and machine audit. Each contains separate full-field and NP integrated series. At d=0.912182 fm, the full and NP outputs reproduce the corresponding paper Tables 3 and 2.
+
+This supersedes earlier wording that all companion .agr files were absent. The two integrated-output files are committed and parsed; spatial profile candidates Ex_NP_d0.9fm_scaling_normfact.agr and Ex_FULL_d0.9fm_scaling_normfact.agr remain upstream-index-listed, not present/parsed in the ToV tree. ENP_1064_0532.agr is a different d=7a=1.064 fm setup.
+
+The comparison of the committed full-E_x EX_FULL-3d.dat reconstruction to the author-integrated full-E_x output remains open. The NP scalar output is verified but does not supply an NP spatial 7×29 table. No ToV scientific result is claimed.

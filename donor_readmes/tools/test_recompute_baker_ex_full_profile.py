@@ -1,5 +1,6 @@
 """Synthetic tests, plus one audit of the committed EX_FULL-3d.dat. Not a ToV run."""
 import json
+import hashlib
 import math
 import tempfile
 import unittest
@@ -127,11 +128,11 @@ class BakerExFullProfileTests(unittest.TestCase):
         self.assertAlmostEqual(sqrt_sigma, stored["sqrt_half_I2_GeV"], delta=1e-12)
         self.assertAlmostEqual(w, stored["w_fm"], delta=1e-12)
         full = published["paper_full_field"]
-        np_row = published["paper_nonperturbative_field"]
         self.assertGreater(abs(sqrt_sigma - full["sqrt_sigma_eff_GeV"]), full["sqrt_sigma_eff_uncertainty_GeV"])
         self.assertGreater(abs(w - full["w_fm"]), full["w_uncertainty_fm"])
-        self.assertGreater(abs(sqrt_sigma - np_row["sqrt_sigma_eff_GeV"]), np_row["sqrt_sigma_eff_uncertainty_GeV"])
-        self.assertGreater(abs(w - np_row["w_fm"]), np_row["w_uncertainty_fm"])
+        self.assertEqual(published["np_row_comparison"]["status"], "AUTHOR_INTEGRATED_ROW_VERIFIED; RAW_PROFILE_NOT_COMPARABLE")
+        self.assertEqual(published["author_grace_integrals"]["status"], "AUTHOR_OUTPUTS_VERIFIED_FROM_COMMITTED_GRACE_FILES")
+        self.assertEqual(set(published["outside_quoted_uncertainty"]), {"full_sqrt_sigma", "full_w"})
         self.assertTrue(all(published["outside_quoted_uncertainty"].values()))
 
     def test_width_dip_is_in_the_author_grace_file(self):
@@ -141,6 +142,9 @@ class BakerExFullProfileTests(unittest.TestCase):
         full_w = _grace_set(width, "G0.S2")
         np_w = _grace_set(width, "G0.S0")
         full_s = _grace_set(sigma, "G0.S2")
+        np_s = _grace_set(sigma, "G0.S0")
+        self.assertEqual(hashlib.sha256((anc / "width_from_integral.agr").read_bytes()).hexdigest(), "eb6cde15b32f2454c8a7dafdfd6f7f2cc9613c6fe81d3c51a1bab2cf7414ffc3")
+        self.assertEqual(hashlib.sha256((anc / "sqrtstring_from_integral.agr").read_bytes()).hexdigest(), "b9c775a7b754e7ff1d0ba8aeaebfea22a923a61304ad3f861e900ab4c2dd8ee6")
         self.assertIn("INTEGRALS_EVALUATION-ExFULL/width_from_integral.dat", width)
         self.assertIn("s2 symbol color 2", width)
         self.assertIn("s0 symbol color 4", width)
@@ -150,6 +154,8 @@ class BakerExFullProfileTests(unittest.TestCase):
         self.assertAlmostEqual(np_w[0.912182][0], 0.564672, delta=1e-9)
         self.assertAlmostEqual(full_s[0.912182][0], 0.464997, delta=1e-9)
         self.assertAlmostEqual(full_s[0.912182][1], 0.000124, delta=1e-9)
+        self.assertAlmostEqual(np_s[0.912182][0], 0.354552, delta=1e-9)
+        self.assertAlmostEqual(np_s[0.912182][1], 0.000319, delta=1e-9)
         # Table rounding 0.16(5) and 0.46500(12), not a one-digit PDF slip.
         self.assertEqual(round(row[0], 2), 0.16)
         self.assertEqual(round(row[1], 2), 0.05)

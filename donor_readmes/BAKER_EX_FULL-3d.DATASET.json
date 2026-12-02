@@ -52,7 +52,7 @@
     },
     "field_kind": "FULL_E_X_NOT_E_X_NP",
     "payload_committed": true,
-    "payload_note": "The unmodified 20,504-byte ancillary file is committed at repository_path. It was downloaded on 2026-12-02 from https://arxiv.org/src/2409.20168v1, member anc/EX_FULL-3d.dat. SHA-256 was recomputed locally over those exact bytes and equals the earlier terminal-reported digest. Companion .agr files are still not included. EX_FULL-3d.AUDIT.json records the cylindrical integrals and a negative comparison with arXiv Tables 2 and 3. That audit is not a new ToV scientific run."
+    "payload_note": "The unmodified 20,504-byte ancillary file is committed at repository_path. Its SHA-256 and native schema are recorded above. The raw-table audit is compared only with the full-E_x Table 3 row. Separate author-integrated Grace files now reproduce both full and NP table rows; they do not provide the NP spatial grid. Candidate profile .agr files remain unparsed. No new ToV scientific run is claimed."
   },
   "grid_metadata_reported_by_user": {
     "grid_shape": [
@@ -124,9 +124,104 @@
   },
   "audit_closure": {
     "path": "donor_readmes/ancillary/arxiv-2409.20168v1/EX_FULL-3d.AUDIT.json",
-    "table_comparison": "CLOSED_NOT_REPRODUCED",
+    "table_comparison": "CLOSED_NOT_REPRODUCED_FROM_RAW_EX_FULL_TABLE",
     "covariance": "CLOSED_NOT_AVAILABLE",
     "tail_extrapolation": "CLOSED_REFUSED",
-    "not_a_tov_scientific_run": true
+    "not_a_tov_scientific_run": true,
+    "author_integrated_outputs": "CLOSED_VERIFIED",
+    "np_raw_profile": "NOT_AVAILABLE_FROM_EX_FULL_TABLE"
+  },
+  "author_integral_outputs": {
+    "status": "AUTHOR_OUTPUTS_VERIFIED_FROM_COMMITTED_GRACE_FILES",
+    "separation_fm": 0.912182,
+    "width_file": {
+      "path": "donor_readmes/ancillary/arxiv-2409.20168v1/width_from_integral.agr",
+      "size_bytes": 10682,
+      "sha256": "eb6cde15b32f2454c8a7dafdfd6f7f2cc9613c6fe81d3c51a1bab2cf7414ffc3",
+      "git_blob_sha": "307763597ae28b365330afd459782b51d1f11aef",
+      "datasets": {
+        "G0.S2_full_E_x": {
+          "w_fm": 0.158464,
+          "error_fm": 0.05371,
+          "legend": "from E_x at midplane",
+          "author_comment_path": "INTEGRALS_EVALUATION-ExFULL/width_from_integral.dat"
+        },
+        "G0.S0_E_x_NP": {
+          "w_fm": 0.564672,
+          "error_fm": 0.143845,
+          "legend": "from E_x^NP at midplane",
+          "author_comment_path": "INTEGRALS_EVALUATION-ExNP/width_from_integral.dat"
+        }
+      }
+    },
+    "sqrt_sigma_file": {
+      "path": "donor_readmes/ancillary/arxiv-2409.20168v1/sqrtstring_from_integral.agr",
+      "size_bytes": 10706,
+      "sha256": "b9c775a7b754e7ff1d0ba8aeaebfea22a923a61304ad3f861e900ab4c2dd8ee6",
+      "git_blob_sha": "fc8e3211b7c0369fedd772d4232879ffa3cbee47",
+      "datasets": {
+        "G0.S2_full_E_x": {
+          "sqrt_sigma_eff_GeV": 0.464997,
+          "error_GeV": 0.000124,
+          "legend": "from E_x at midplane"
+        },
+        "G0.S0_E_x_NP": {
+          "sqrt_sigma_eff_GeV": 0.354552,
+          "error_GeV": 0.000319,
+          "legend": "from E_x^NP at midplane"
+        }
+      }
+    },
+    "table_rounding_check": {
+      "full_width": "0.158464 ± 0.05371 fm -> 0.16(5) fm",
+      "full_sqrt_sigma": "0.464997 ± 0.000124 GeV -> 0.46500(12) GeV",
+      "np_width": "0.564672 ± 0.143845 fm -> 0.56(14) fm",
+      "np_sqrt_sigma": "0.354552 ± 0.000319 GeV -> 0.35455(32) GeV",
+      "conclusion": "The table entries are reproduced by the author's integrated Grace output at the same d. A PDF digit/transcription error is not supported."
+    },
+    "important_limit": "These Grace files are integrated observable-versus-separation outputs. They confirm the scalar Table 2/3 values but do not provide the underlying E_x^NP(x_l,x_t) profile grid or its 2-D transverse data."
+  },
+  "followup_audit": {
+    "document": "donor_readmes/ancillary/arxiv-2409.20168v1/EX_FULL-3d.FOLLOWUP.md",
+    "machine_record": "donor_readmes/ancillary/arxiv-2409.20168v1/EX_FULL-3d.AUDIT.json",
+    "scope": "Literature-method audit, raw full-field reconstruction, and author-integrated Grace output cross-check; not a new ToV scientific result."
+  },
+  "ancillary_inventory_update": {
+    "index_url": "https://arxiv.org/src/2409.20168v1/anc",
+    "total_files": 19,
+    "author_integrated_outputs_committed": [
+      {
+        "file": "width_from_integral.agr",
+        "size_bytes": 10682,
+        "sha256": "eb6cde15b32f2454c8a7dafdfd6f7f2cc9613c6fe81d3c51a1bab2cf7414ffc3",
+        "path": "donor_readmes/ancillary/arxiv-2409.20168v1/width_from_integral.agr",
+        "status": "COMMITTED_PARSED"
+      },
+      {
+        "file": "sqrtstring_from_integral.agr",
+        "size_bytes": 10706,
+        "sha256": "b9c775a7b754e7ff1d0ba8aeaebfea22a923a61304ad3f861e900ab4c2dd8ee6",
+        "path": "donor_readmes/ancillary/arxiv-2409.20168v1/sqrtstring_from_integral.agr",
+        "status": "COMMITTED_PARSED"
+      }
+    ],
+    "profile_data_candidates_not_parsed": [
+      {
+        "file": "Ex_NP_d0.9fm_scaling_normfact.agr",
+        "size_kb": 19.083,
+        "status": "UPSTREAM_INDEX_LISTED_NOT_IN_REPOSITORY"
+      },
+      {
+        "file": "Ex_FULL_d0.9fm_scaling_normfact.agr",
+        "size_kb": 19.174,
+        "status": "UPSTREAM_INDEX_LISTED_NOT_IN_REPOSITORY"
+      },
+      {
+        "file": "ENP_1064_0532.agr",
+        "size_kb": 57.658,
+        "annotation": "beta=6.3942,d=7a=1.064 fm,x_l=0.532 fm; not the d=6a target"
+      }
+    ],
+    "note": "Integrated author observables and spatial field profiles are distinct data products. The former verify table values; they do not supply a full NP 7x29 map."
   }
 }

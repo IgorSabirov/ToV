@@ -903,3 +903,16 @@ The same row's \(\sqrt{\sigma_{\rm eff}}\) does not dip. Full-field values move 
 A descriptive uncorrelated constant fit of the other 19 red points gives \(0.4453\pm0.0107\) fm with \(\chi^2=18.4\) for 18 degrees of freedom. The omitted point lies 5.2 of its combined standard deviations below that mean, and it supplies 26 of the \(\chi^2=45.8\) (19 degrees of freedom) of the fit to all 20 red points. This is not a significance claim against the paper. Several distances share one ensemble, the published errors are treated here as independent, and the authors' own constant-fit remark \(w\approx0.5\) fm matches the blue series: its inverse-variance mean is \(0.481\pm0.016\) fm with \(\chi^2=13.0\) for 16 degrees of freedom. The red dip is real in their plot file and is not separately discussed in the text.
 
 The cylindrical integral of committed `EX_FULL-3d.dat` gave \(w=0.341\) fm, not \(0.158\) fm. Both numbers are now traced: \(0.158\) is the authors' full-field integral as plotted, and \(0.341\) is this repository's integral of the 3-D table. The cause of that difference remains open.
+
+
+### 12.11. Grace integrated outputs and correction of the raw-field comparison — 2026-12-02
+
+The current PR now contains the author's two integrated Grace files, width_from_integral.agr and sqrtstring_from_integral.agr. Their SHA-256 values are pinned in the follow-up audit. At \(d=0.912182\) fm, data set G0.S2 is full \(E_x\), and G0.S0 is \(E_x^{NP}\), as shown by each set's legend and author comment path.
+
+The extracted values reproduce both published rows:
+- full: \(w=0.158464\pm0.05371\) fm and \(\sqrt{\sigma_{\rm eff}}=0.464997\pm0.000124\) GeV;
+- NP: \(w=0.564672\pm0.143845\) fm and \(\sqrt{\sigma_{\rm eff}}=0.354552\pm0.000319\) GeV.
+
+**Correction:** the previous Section 12.9 phrase saying that the full-field reconstruction also failed the NP row is withdrawn. The NP row is independently verified by the author-integrated NP Grace series. It cannot be compared to the full-\(E_x\) reconstruction from EX_FULL-3d.dat, because those are different fields. The earlier Boolean NP “outside uncertainty” test is invalid and has been removed from the audit test.
+
+The raw full-field reconstruction still gives \(w=0.341202\) fm and \(\sqrt{I_2/2}=0.581685\) GeV, so the difference from the author's full-field integrated series remains unresolved. The Grace integrated files do not provide the underlying NP spatial profile on the 7×29 grid. Candidate scaling-profile files remain upstream-index-listed but unparsed. This is not a ToV scientific result.
