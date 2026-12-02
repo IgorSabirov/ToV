@@ -235,3 +235,24 @@ The first physical supplement was checked against the detailed review of profile
 - donor_readmes/tools/recompute_baker_profile.py and its synthetic test are added. The numerical kernel passed the two committed synthetic checks: analytic Gaussian profile moments and rejection of an incomplete grid. The actual EX_FULL-3d.dat was not available as readable raw bytes in this pass; the script does not guess its column layout and no Baker integral is claimed as executed.
 
 The supplemental register now contains 22 donor/source entries plus one explicitly pending bibliographic record. The original 54-entry donor source register and README-inventory SHA-256/reconciliation tasks are unchanged. No new ToV scientific run is claimed.
+
+## Baker EX_FULL ancillary follow-up — 2026-12-02
+
+A later terminal inspection supplied the column header and data inventory for Baker et al. EX_FULL-3d.dat. The PD01 register and physical analysis were updated with the following user-reported metadata:
+
+- raw file size 20,504 bytes; 204 lines including header; 203 numeric rows;
+- four columns: x_l [fm], x_t [fm], E_x [GeV^2], ERR E_x [GeV^2];
+- 7 longitudinal coordinates × 29 signed transverse points;
+- terminal-reported SHA-256 9a9951ddfee7cfd921f8b51a628698d0fa63163377cd8587b031aae2ab0ed87f.
+
+The coordinate roles were corrected in the analysis: x_l is longitudinal, and x_t is one signed transverse coordinate. The generic Cartesian x-y integration utility is not valid for this file. A Baker-specific script now interpolates the Figure 4 midplane, preserves longitudinal half-difference, computes transverse even/odd components, conditionally applies the cylindrical measure, reports signed profile moments and cutoff sensitivity, and clearly limits pointwise error propagation to the diagonal/uncorrelated approximation.
+
+For the Figure 4 annotation β=6.3942, d=6a, the reported a=0.15203 fm gives d=0.91218 fm and x_l(mid)=0.45609 fm, halfway between 0.380075 and 0.532105 fm. The separate ENP_1064_0532.agr annotation (d=7a=1.064 fm, x_l=0.532 fm) is explicitly not combined with the full-field table.
+
+Added artifacts:
+- BAKER_EX_FULL-3d.DATASET.json — metadata/provenance record, including the reported digest and explicit payload-availability status;
+- tools/recompute_baker_ex_full_profile.py — Baker-native cylindrical profile implementation;
+- tools/test_recompute_baker_ex_full_profile.py — six synthetic tests.
+
+**Payload boundary:** the raw 20,504-byte EX_FULL-3d.dat was not present as an accessible attachment during this change. Its digest is recorded as terminal-reported metadata, not a local re-hash; the raw data bytes and the related .agr contents are not committed. All six tests pass on synthetic inputs only. No real Baker profile moments and no new ToV scientific run are claimed.
+
