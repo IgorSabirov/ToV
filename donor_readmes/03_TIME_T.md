@@ -135,7 +135,7 @@ The class `EmbeddedCauset` extends `Causet` and is able to handle the coordinate
 Most of the implemented code has been tested in `unittest` modules, named `test_...`. Some of these modules also contain causet examples. 
 
 A simple demonstration is given in the file `demo.py`, which generates a sprinkle in 3-dimensional de Sitter space, for example, as shown by the following plot:
-![Example plot for a sprinkle in de Sitter spacetime](demo.png)
+![Example plot for a sprinkle in de Sitter spacetime](https://github.com/c-minz/Python-causets/blob/0bad894fc868e803f648165e89c26d088ce93d4f/demo.png)
 
 Using methods of `matplotlib`, the causet plotting functions may also be used to create animations. For example, I created an animation of a 2-simplex embedded in de Sitter spacetime. The source code of this example is not included in this repository, but the animation is available at my YouTube channel: 
 
