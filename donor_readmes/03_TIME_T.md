@@ -277,7 +277,7 @@ Contact <wjcunningham7@gmail.com> to report bugs or get help.
 # solvequantumgravity.com
 
 **Live ledger & observatory:** [`https://solvequantumgravity.com`](https://solvequantumgravity.com)  
-**5-page Sec. 5.2 technical note:** [Read online (`solvequantumgravity.com/note/sec52/`)](https://solvequantumgravity.com/note/sec52/) · [Download 5-page PDF (`v0.7.4`)](https://github.com/PhantasticUniverse/solve-quantum-gravity/releases/download/v0.7.4/sec52-closed-cut-convergence-note.pdf) · [Markdown](notes/sec52-closed-cut-convergence-note/note.md) · [LaTeX](notes/sec52-closed-cut-convergence-note/note.tex)  
+**5-page Sec. 5.2 technical note:** [Read online (`solvequantumgravity.com/note/sec52/`)](https://solvequantumgravity.com/note/sec52/) · [Download 5-page PDF (`v0.7.4`)](https://github.com/PhantasticUniverse/solve-quantum-gravity/releases/download/v0.7.4/sec52-closed-cut-convergence-note.pdf) · [Markdown](https://github.com/PhantasticUniverse/solve-quantum-gravity/blob/d24cf9bb3cc8a68c16f04ef1b6e840fec8527f42/notes/sec52-closed-cut-convergence-note/note.md) · [LaTeX](https://github.com/PhantasticUniverse/solve-quantum-gravity/blob/d24cf9bb3cc8a68c16f04ef1b6e840fec8527f42/notes/sec52-closed-cut-convergence-note/note.tex)  
 **Direct specialist critique (no GitHub account required):** [`review@solvequantumgravity.com`](mailto:review@solvequantumgravity.com?subject=Campaign%20001%20Technical%20Review%20%28arXiv%3A2611.34924v1%29) *(public credit or off-record/anonymous at your choice)*  
 **Contributor & agent protocol:** [`https://solvequantumgravity.com/join.txt`](https://solvequantumgravity.com/join.txt) · [`/llms.txt`](https://solvequantumgravity.com/llms.txt) · [`/schemas/`](schemas/) · [`GOVERNANCE.md`](GOVERNANCE.md)
 
