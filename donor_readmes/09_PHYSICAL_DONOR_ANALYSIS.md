@@ -916,3 +916,20 @@ The extracted values reproduce both published rows:
 **Correction:** the previous Section 12.9 phrase saying that the full-field reconstruction also failed the NP row is withdrawn. The NP row is independently verified by the author-integrated NP Grace series. It cannot be compared to the full-\(E_x\) reconstruction from EX_FULL-3d.dat, because those are different fields. The earlier Boolean NP “outside uncertainty” test is invalid and has been removed from the audit test.
 
 The raw full-field reconstruction still gives \(w=0.341202\) fm and \(\sqrt{I_2/2}=0.581685\) GeV, so the difference from the author's full-field integrated series remains unresolved. The Grace integrated files do not provide the underlying NP spatial profile on the 7×29 grid. Candidate scaling-profile files remain upstream-index-listed but unparsed. This is not a ToV scientific result.
+
+
+### 12.12. Descriptive series statistics and inference limits — 2026-12-02
+
+The script donor_readmes/tools/analyze_baker_integrated_grace.py parses the committed Grace data sets directly.
+
+For the 20 full-field widths the inverse-variance constant fit is \(0.434420\pm0.010459\) fm, \(\chi^2=45.813/19\). Omitting \(d=0.912182\) fm gives \(0.445298\pm0.010664\) fm, \(\chi^2=18.374/18\). Under independent Gaussian marginal errors only, the selected point is 5.24 combined standard errors below the leave-one-out mean, contributes 26.40 to the all-point \(\chi^2\), but carries only 3.79% of the total inverse-variance weight. It shifts the weighted mean by \(-0.010878\) fm (1.02 leave-one-out fit standard errors).
+
+The correct median of 20 values is \(0.4553045\) fm, not the upper middle value \(0.459008\) fm. The median of the remaining 19 values is \(0.459008\) fm. There is one central value below 0.25 fm and one point whose upper one-sigma bound is below 0.30 fm.
+
+For 17 NP points the descriptive inverse-variance constant fit is \(0.480796\pm0.016198\) fm, \(\chi^2=13.020/16\). At \(d=0.912182\) fm, full versus NP gives \(z=2.646\) and unadjusted two-sided \(p=0.00816\) only under independent-error assumptions; a Bonferroni sensitivity across the 17 common distances gives \(p=0.1387\). Full/NP covariance is absent, so neither value is covariance-aware.
+
+The full-width comparison with \(d=0.949777\) fm is \(z=1.631\) under independent errors, not a significance inferred from the 0.083483-fm interval gap. The comparison with \(d=0.886605\) fm is only \(z=0.532\), because that point's width error is 0.300997 fm.
+
+Neighboring full-field \(\sqrt{\sigma_{\rm eff}}\) errors are 0.000170, 0.000124 and 0.000957 GeV at \(d=0.886605,0.912182,0.949777\) fm. Cross-distance covariance is unavailable. Under a self-similar fixed-\(I_1\) approximation, the central-value ratios (4.106 from widths versus 1.0557 from \(\sigma_{\rm eff}\)) do not track \(\sigma_{\rm eff}\propto1/w^2\); the large uncertainty on the preceding width and unverified constancy of \(I_1\) prevent a stronger conclusion.
+
+These are exploratory summaries of the authors' integrated output. They do not reconstruct the profile, provide missing covariance, or constitute a ToV scientific result.

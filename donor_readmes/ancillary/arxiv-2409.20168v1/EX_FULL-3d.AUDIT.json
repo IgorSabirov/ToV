@@ -239,13 +239,93 @@
     },
     "author_integrated_outputs": {
       "status": "CLOSED_VERIFIED",
-      "statement": "width_from_integral.agr and sqrtstring_from_integral.agr contain separate NP and full-field datasets and reproduce Tables 2 and 3 at d=0.912182 fm."
+      "statement": "The Grace files reproduce the full and NP Tables 2 and 3 values at d=0.912182 fm. A separate descriptive series-diagnostics script is provided; inference is explicitly conditional on independence assumptions."
     },
     "transverse_rotational_symmetry": {
       "status": "NOT_TESTED",
       "closed_property": "Exact evenness under x_t -> -x_t on the single measured transverse line.",
       "missing_information": "No independent transverse angle or orthogonal transverse direction is present in EX_FULL-3d.dat.",
       "required_test": "A transverse 2-D map or measurements along multiple transverse directions, with angular-harmonic analysis and lattice fourfold-anisotropy controls."
+    },
+    "author_integrated_series_diagnostics": {
+      "status": "DESCRIPTIVE_DIAGNOSTICS_ONLY",
+      "script": "donor_readmes/tools/analyze_baker_integrated_grace.py",
+      "source": "Author integrated Grace data: G0.S2 full E_x, G0.S0 E_x^NP.",
+      "values": {
+        "full_width_all_20": {
+          "mean_fm": 0.43442010086855637,
+          "se_fm": 0.010459389531812555,
+          "chi2": 45.812755816611116,
+          "dof": 19
+        },
+        "full_width_leave_target_out_19": {
+          "mean_fm": 0.4452976868621384,
+          "se_fm": 0.010663540311844157,
+          "chi2": 18.37428837858797,
+          "dof": 18
+        },
+        "target": {
+          "d_fm": 0.912182,
+          "w_fm": 0.158464,
+          "error_fm": 0.05371,
+          "pull_vs_leave_one_out_if_independent": -5.2381740557204814,
+          "chi2_contribution": 26.397919194355218,
+          "weight_fraction": 0.037922972411570874
+        },
+        "medians": {
+          "all_20_fm": 0.4553045,
+          "without_target_19_fm": 0.459008
+        },
+        "np_width_17": {
+          "mean_fm": 0.48079614376821084,
+          "se_fm": 0.01619776696854041,
+          "chi2": 13.02002050662888,
+          "dof": 16
+        },
+        "full_vs_np_at_target": {
+          "z_if_independent": 2.6455260759935793,
+          "p_if_independent": 0.008156400030401488,
+          "n_common": 17,
+          "bonferroni_p_if_marginal_p_valid": 0.1386588005168253
+        },
+        "full_width_target_vs_next": {
+          "z_if_independent": 1.6313528319571984,
+          "one_sigma_interval_gap_fm": 0.08348299999999995
+        },
+        "full_width_previous_vs_target": {
+          "z_if_independent": 0.5319483921666212
+        },
+        "sqrt_sigma_eff": {
+          "previous": {
+            "d_fm": 0.886605,
+            "value_GeV": 0.452573,
+            "error_GeV": 0.00017
+          },
+          "target": {
+            "d_fm": 0.912182,
+            "value_GeV": 0.464997,
+            "error_GeV": 0.000124
+          },
+          "next": {
+            "d_fm": 0.949777,
+            "value_GeV": 0.427284,
+            "error_GeV": 0.000957
+          },
+          "z_previous_target_if_independent": 59.04420145262717,
+          "z_target_next_if_independent": 39.08082901554404
+        },
+        "fixed_flux_central_value_check": {
+          "width_ratio_squared": 4.106208735142711,
+          "sigma_eff_ratio": 1.0556574579454463
+        }
+      },
+      "caveats": [
+        "Weighted fits and pairwise z-values assume independent quoted marginal errors; no cross-distance or full/NP covariance is provided.",
+        "The 17-distance Bonferroni value is a sensitivity calculation based on marginal independent-error p-values, not a formal corrected result.",
+        "The width at d=0.886605 fm has a 0.300997 fm error; the fixed-flux scaling check is not decisive.",
+        "Grace files contain integrated author observables, not raw Monte Carlo samples."
+      ],
+      "correction": "Correct median for 20 points is (sorted[9]+sorted[10])/2 = 0.4553045 fm; selecting only sorted[10] gives the upper middle value."
     }
   },
   "still_open": [

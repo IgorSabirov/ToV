@@ -149,3 +149,26 @@ Do not confuse an integrated curve with a spatial field profile. A midplane prof
 ## 8. Scientific and repository boundary
 
 This follow-up updates the documentary audit only. It does not change ToV scientific status or claim a new ToV run. The author integrated outputs are now verified, while the origin of the difference between author full-field integrals and the cylindrical reconstruction of EX_FULL-3d.dat remains unresolved. Axial symmetry remains an assumption for this one-line data product, and the raw NP grid remains unavailable.
+
+
+## 9. Descriptive statistics of the author-integrated series
+
+The script donor_readmes/tools/analyze_baker_integrated_grace.py parses the committed Grace sets directly; it does not duplicate the arrays manually.
+
+For all 20 full-field widths, an inverse-variance weighted constant fit gives \(0.434420\pm0.010459\) fm and \(\chi^2=45.813\) for 19 degrees of freedom. Removing \(d=0.912182\) fm gives \(0.445298\pm0.010664\) fm and \(\chi^2=18.374\) for 18 degrees of freedom.
+
+Under independent Gaussian marginal errors, the selected point is 5.24 combined standard errors below the leave-one-out mean. It contributes 26.40 to the all-point \(\chi^2\), but carries only 3.79% of the total inverse-variance weight. Adding it shifts the weighted mean by \(-0.010878\) fm, about 1.02 leave-one-out fit standard errors. It is a conspicuous residual but does not dominate the weighted mean.
+
+The correct median of the 20 full-field central values is \(0.4553045\) fm; the median of the other 19 is \(0.459008\) fm. The earlier shortcut using only sorted position 11 (zero-based index 10) was not the median for an even-sized sample. There is one central value below 0.25 fm and exactly one point whose upper one-sigma bound is below 0.30 fm.
+
+The NP width series has 17 points. Its descriptive inverse-variance constant fit is \(0.480796\pm0.016198\) fm with \(\chi^2=13.020\) for 16 degrees of freedom. These fits are descriptive summaries, not evidence that the measurements are independent or that a constant-width model is established.
+
+At \(d=0.912182\) fm the full and NP author-integrated widths are \(0.158464\pm0.053710\) fm and \(0.564672\pm0.143845\) fm. If their errors are treated as independent, the difference is \(z=2.646\), with an unadjusted two-sided \(p=0.00816\). There are 17 common distances in the two width series; a Bonferroni sensitivity calculation gives \(p=0.1387\). Neither is a formal significance result: full/NP covariance is not published, and the 17-distance correction does not repair that missing covariance.
+
+For \(d=0.912182\) versus \(d=0.949777\) fm, the full-width central-value difference corresponds to \(z=1.631\) if quoted errors are independent. The geometric gap between the one-sigma intervals is 0.083483 fm, but that gap is not itself a significance. The comparison with \(d=0.886605\) fm is only \(z=0.532\) under the same approximation; that point's width error is 0.300997 fm.
+
+The neighboring full-field \(\sqrt{\sigma_{\rm eff}}\) values are 0.452573±0.000170, 0.464997±0.000124 and 0.427284±0.000957 GeV at \(d=0.886605,0.912182,0.949777\) fm. The third error is \(9.57\times10^{-4}\) GeV, not approximately \(3\times10^{-4}\) GeV. Central-value changes are large relative to the quoted marginal errors under an independence calculation, but cross-distance covariance and common systematics are unavailable.
+
+For a self-similar profile at fixed integrated field \(I_1=\int E\,d^2x\), one expects approximately \(\sigma_{\rm eff}\propto 1/w^2\). The squared width ratio between the previous and target points is 4.106, whereas the corresponding central-value ratio of \(\sigma_{\rm eff}\) is 1.0557. This is a shape/normalization diagnostic, not a contradiction: the earlier width has an uncertainty of 0.301 fm and constancy of \(I_1\) has not been demonstrated.
+
+All these results summarize author-integrated observables. They do not reconstruct spatial profiles, provide missing covariance, or constitute a ToV scientific result.

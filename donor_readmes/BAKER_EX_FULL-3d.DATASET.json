@@ -223,5 +223,10 @@
       }
     ],
     "note": "Integrated author observables and spatial field profiles are distinct data products. The former verify table values; they do not supply a full NP 7x29 map."
+  },
+  "author_integral_series_analysis": {
+    "script": "donor_readmes/tools/analyze_baker_integrated_grace.py",
+    "status": "DESCRIPTIVE_DIAGNOSTIC_SCRIPT",
+    "caveat": "Inverse-variance fits and pairwise z-values assume independent quoted marginal errors; the Grace files do not provide cross-distance or full/NP covariance."
   }
 }

@@ -265,3 +265,10 @@ The current PR head includes two author Grace files: width_from_integral.agr and
 This supersedes earlier wording that all companion .agr files were absent. The two integrated-output files are committed and parsed; spatial profile candidates Ex_NP_d0.9fm_scaling_normfact.agr and Ex_FULL_d0.9fm_scaling_normfact.agr remain upstream-index-listed, not present/parsed in the ToV tree. ENP_1064_0532.agr is a different d=7a=1.064 fm setup.
 
 The comparison of the committed full-E_x EX_FULL-3d.dat reconstruction to the author-integrated full-E_x output remains open. The NP scalar output is verified but does not supply an NP spatial 7×29 table. No ToV scientific result is claimed.
+
+
+## Baker integrated-series diagnostics — 2026-12-02
+
+Added tools/analyze_baker_integrated_grace.py, a parser-based summary of the author width and sqrt(sigma_eff) Grace series. It computes inverse-variance constant-fit diagnostics, leave-one-out residuals, medians, common-distance full/NP comparisons and neighboring quadratic-observable changes directly from the committed ancillary files.
+
+All inferential outputs are descriptive and conditional on independence approximations. The cross-distance and full/NP covariance matrices are unavailable. This analysis does not claim a new ToV scientific result.

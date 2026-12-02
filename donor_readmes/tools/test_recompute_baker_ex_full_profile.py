@@ -8,6 +8,8 @@ from pathlib import Path
 
 import numpy as np
 
+from analyze_baker_integrated_grace import summarize
+
 from recompute_baker_ex_full_profile import (
     interpolate_longitudinal_midplane,
     make_even_radial_profile,
@@ -187,3 +189,25 @@ def _grace_set(text, target):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+    def test_integrated_grace_series_diagnostics(self):
+        anc = Path(__file__).resolve().parents[1] / "ancillary/arxiv-2409.20168v1"
+        result = summarize(anc)
+        full = result["full_width"]
+        self.assertEqual(full["all_20"]["n"], 20)
+        self.assertAlmostEqual(full["all_20"]["weighted_mean_fm"], 0.43442010086855637, places=12)
+        self.assertAlmostEqual(full["leave_target_out_19"]["weighted_mean_fm"], 0.4452976868621384, places=12)
+        self.assertAlmostEqual(full["median_all_20_fm"], 0.4553045, places=12)
+        self.assertAlmostEqual(full["median_without_target_19_fm"], 0.459008, places=12)
+        self.assertAlmostEqual(full["target_vs_leave_one_out_pull_if_independent"], -5.2381740557204814, places=10)
+        self.assertAlmostEqual(full["target_inverse_variance_weight_fraction"], 0.037922972411570874, places=12)
+        self.assertEqual(result["np_width"]["all_17"]["n"], 17)
+        pair = result["full_vs_np_at_target"]
+        self.assertAlmostEqual(pair["independent_error_diagnostic"]["z_if_independent"], 2.6455260759935793, places=10)
+        self.assertAlmostEqual(pair["bonferroni_p_if_marginal_p_valid"], 0.1386588005168253, places=10)
+        sigma = result["sqrt_sigma_eff_neighbor_diagnostic"]
+        self.assertAlmostEqual(sigma["next"]["error_GeV"], 0.000957, places=12)
+        scale = result["fixed_flux_self_similar_check"]
+        self.assertAlmostEqual(scale["squared_width_ratio_previous_over_target"], 4.106208735142711, places=10)
+        self.assertAlmostEqual(scale["sigma_eff_ratio_target_over_previous"], 1.0556574579454463, places=10)
