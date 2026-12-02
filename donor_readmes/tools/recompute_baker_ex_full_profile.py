@@ -258,7 +258,16 @@ def tail_cutoff_sensitivity(r, e, err, cutoffs_fm):
         if np.count_nonzero(mask) < 2:
             results[format(cutoff, ".8g")] = {"status": "insufficient_radial_nodes"}
             continue
-        values = integrate_radial_profile(r[mask], e[mask], err[mask])
+        try:
+            values = integrate_radial_profile(r[mask], e[mask], err[mask])
+        except ValueError as exc:
+            results[format(cutoff, ".8g")] = {
+                "status": "undefined_for_signed_profile_at_cutoff",
+                "nodes_used": int(np.count_nonzero(mask)),
+                "actual_r_max_fm": float(r[mask][-1]),
+                "reason": str(exc),
+            }
+            continue
         results[format(cutoff, ".8g")] = {
             "status": "computed_on_nodes_r_le_cutoff",
             "nodes_used": int(np.count_nonzero(mask)),
