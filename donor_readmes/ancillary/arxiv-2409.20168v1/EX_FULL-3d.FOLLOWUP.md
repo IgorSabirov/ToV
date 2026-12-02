@@ -136,8 +136,8 @@ The arXiv ancillary index lists these possible spatial profile files:
 
 | Ancillary file | Listed size | Status |
 |---|---:|---|
-| Ex_NP_d0.9fm_scaling_normfact.agr | 19.083 KB | upstream index-listed; bytes not fetched/parsed |
-| Ex_FULL_d0.9fm_scaling_normfact.agr | 19.174 KB | upstream index-listed; bytes not fetched/parsed |
+| Ex_NP_d0.9fm_scaling_normfact.agr | 19,083 bytes | committed; see Section 10 |
+| Ex_FULL_d0.9fm_scaling_normfact.agr | 19,174 bytes | committed; see Section 10 |
 | ENP_1064_0532.agr | 57.658 KB | annotated \(\beta=6.3942,d=7a=1.064\) fm,\(x_l=0.532\) fm; not the \(d=6a\) target |
 | Ex_FULL_vs_smearing_xl0.148_beta7.158.agr | 18.995 KB | different \(\beta\)/longitudinal coordinate; method context only |
 | Ex_FULL-NP_beta7.158d10a.agr | 12.154 KB | different \(\beta\)/separation |
@@ -172,3 +172,15 @@ The neighboring full-field \(\sqrt{\sigma_{\rm eff}}\) values are 0.452573±0.00
 For a self-similar profile at fixed integrated field \(I_1=\int E\,d^2x\), one expects approximately \(\sigma_{\rm eff}\propto 1/w^2\). The squared width ratio between the previous and target points is 4.106, whereas the corresponding central-value ratio of \(\sigma_{\rm eff}\) is 1.0557. This is a shape/normalization diagnostic, not a contradiction: the earlier width has an uncertainty of 0.301 fm and constancy of \(I_1\) has not been demonstrated.
 
 All these results summarize author-integrated observables. They do not reconstruct spatial profiles, provide missing covariance, or constitute a ToV scientific result.
+
+
+## 10. Closure path for the 0.341 fm versus 0.158 fm discrepancy
+
+Section 6 compared the cylindrical integral of `EX_FULL-3d.dat` with the author-integrated full-field row. That comparison stays not reproduced. The input that does match the row is the midplane curve in `Ex_FULL_d0.9fm_scaling_normfact.agr`, set `G0.S0`, comment path `.../beta6.3942_al0.15203_dist6a_0.91fm_sm0-50-5/EX_FULL-midplane.dat-normalized`. SHA-256 `90faabfc5a243e840d7e3349488f0c814ed225b9c3aa9cb965bfd28457223d6a`, 19,174 bytes. The NP partner is `Ex_NP_d0.9fm_scaling_normfact.agr`, SHA-256 `68e4e9e879910ad339c73c4f4ce2e97af3786f1f7fb2820a055d28a5202e539e`, 19,083 bytes.
+
+Same quadrature, no added tail:
+
+- full: \(\sqrt{\sigma_{\rm eff}}=0.464985\) GeV against \(0.464997(12)\), and \(w=0.240\pm0.063\) fm against \(0.158(54)\) fm;
+- NP: \(\sqrt{\sigma_{\rm eff}}=0.354552\) GeV against \(0.35455(32)\), and \(w=0.575\pm0.045\) fm against \(0.56(14)\) fm.
+
+The same check on the other four curves in each file gives ten \(\sqrt{\sigma_{\rm eff}}\) pulls below \(0.5\) and ten width pulls below \(1.05\), using quoted marginal errors as if independent. Details are in Section 12.13. The \(1.25\) core factor between the 3-D midplane and this full scaling curve accounts for the string-tension mismatch of the 3-D file. It cannot account for the width, and the full-field width central values remain unequal. No ToV scientific result is claimed.

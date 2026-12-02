@@ -9,6 +9,7 @@ from pathlib import Path
 import numpy as np
 
 from analyze_baker_integrated_grace import summarize
+from integrate_baker_scaling_midplane import compare_scaling_directory
 
 from recompute_baker_ex_full_profile import (
     interpolate_longitudinal_midplane,
@@ -166,6 +167,54 @@ class BakerExFullProfileTests(unittest.TestCase):
         lows = [v + e for v, e in full_w.values() if v + e < 0.30]
         self.assertEqual(lows, [row[0] + row[1]])
 
+    def test_integrated_grace_series_diagnostics(self):
+        anc = Path(__file__).resolve().parents[1] / "ancillary/arxiv-2409.20168v1"
+        result = summarize(anc)
+        full = result["full_width"]
+        self.assertEqual(full["all_20"]["n"], 20)
+        self.assertAlmostEqual(full["all_20"]["weighted_mean_fm"], 0.43442010086855637, places=12)
+        self.assertAlmostEqual(full["leave_target_out_19"]["weighted_mean_fm"], 0.4452976868621384, places=12)
+        self.assertAlmostEqual(full["median_all_20_fm"], 0.4553045, places=12)
+        self.assertAlmostEqual(full["median_without_target_19_fm"], 0.459008, places=12)
+        self.assertAlmostEqual(full["target_vs_leave_one_out_pull_if_independent"], -5.2381740557204814, places=10)
+        self.assertAlmostEqual(full["target_inverse_variance_weight_fraction"], 0.037922972411570874, places=12)
+        self.assertEqual(result["np_width"]["all_17"]["n"], 17)
+        pair = result["full_vs_np_at_target"]
+        self.assertAlmostEqual(pair["independent_error_diagnostic"]["z_if_independent"], 2.6455260759935793, places=10)
+        self.assertAlmostEqual(pair["bonferroni_p_if_marginal_p_valid"], 0.1386588005168253, places=10)
+        sigma = result["sqrt_sigma_eff_neighbor_diagnostic"]
+        self.assertAlmostEqual(sigma["next"]["error_GeV"], 0.000957, places=12)
+        scale = result["fixed_flux_self_similar_check"]
+        self.assertAlmostEqual(scale["squared_width_ratio_previous_over_target"], 4.106208735142711, places=10)
+        self.assertAlmostEqual(scale["sigma_eff_ratio_target_over_previous"], 1.0556574579454463, places=10)
+
+    def test_scaling_midplane_reproduces_published_sigma(self):
+        anc = Path(__file__).resolve().parents[1] / "ancillary/arxiv-2409.20168v1"
+        report = compare_scaling_directory(anc)
+        full = report["fields"]["full"]["sets"]["G0.S0"]
+        nonperturbative = report["fields"]["np"]["sets"]["G0.S0"]
+        self.assertAlmostEqual(full["integrated"]["sqrt_sigma_eff_GeV"], 0.464997, delta=2e-5)
+        self.assertLess(abs(full["sqrt_sigma_pull_if_independent"]), 0.05)
+        self.assertGreater(abs(full["integrated"]["w_fm"] - full["published_w_fm"]), 0.05)
+        self.assertLess(abs(full["w_pull_if_independent"]), 1.05)
+        published_lo = full["published_w_fm"] - full["published_w_error_fm"]
+        published_hi = full["published_w_fm"] + full["published_w_error_fm"]
+        reconstructed_lo = full["integrated"]["w_fm"] - full["integrated"]["w_diagonal_error_fm"]
+        reconstructed_hi = full["integrated"]["w_fm"] + full["integrated"]["w_diagonal_error_fm"]
+        self.assertLess(reconstructed_lo, published_hi)
+        self.assertGreater(reconstructed_hi, published_lo)
+        self.assertAlmostEqual(nonperturbative["integrated"]["sqrt_sigma_eff_GeV"], 0.354552, delta=1e-6)
+        self.assertLess(abs(nonperturbative["w_pull_if_independent"]), 0.1)
+        for kind in ("full", "np"):
+            for row in report["fields"][kind]["sets"].values():
+                self.assertLess(abs(row["sqrt_sigma_pull_if_independent"]), 0.5)
+                self.assertLess(abs(row["w_pull_if_independent"]), 1.05)
+                self.assertEqual(row["integrated"]["odd_component_max_abs_GeV2"], 0.0)
+        self.assertLess(
+            report["ex_full_3d_versus_scaling_midplane"]["max_abs_relative_residual"],
+            0.002,
+        )
+
 
 def _grace_set(text, target):
     rows = {}
@@ -189,25 +238,3 @@ def _grace_set(text, target):
 
 if __name__ == "__main__":
     unittest.main()
-
-
-    def test_integrated_grace_series_diagnostics(self):
-        anc = Path(__file__).resolve().parents[1] / "ancillary/arxiv-2409.20168v1"
-        result = summarize(anc)
-        full = result["full_width"]
-        self.assertEqual(full["all_20"]["n"], 20)
-        self.assertAlmostEqual(full["all_20"]["weighted_mean_fm"], 0.43442010086855637, places=12)
-        self.assertAlmostEqual(full["leave_target_out_19"]["weighted_mean_fm"], 0.4452976868621384, places=12)
-        self.assertAlmostEqual(full["median_all_20_fm"], 0.4553045, places=12)
-        self.assertAlmostEqual(full["median_without_target_19_fm"], 0.459008, places=12)
-        self.assertAlmostEqual(full["target_vs_leave_one_out_pull_if_independent"], -5.2381740557204814, places=10)
-        self.assertAlmostEqual(full["target_inverse_variance_weight_fraction"], 0.037922972411570874, places=12)
-        self.assertEqual(result["np_width"]["all_17"]["n"], 17)
-        pair = result["full_vs_np_at_target"]
-        self.assertAlmostEqual(pair["independent_error_diagnostic"]["z_if_independent"], 2.6455260759935793, places=10)
-        self.assertAlmostEqual(pair["bonferroni_p_if_marginal_p_valid"], 0.1386588005168253, places=10)
-        sigma = result["sqrt_sigma_eff_neighbor_diagnostic"]
-        self.assertAlmostEqual(sigma["next"]["error_GeV"], 0.000957, places=12)
-        scale = result["fixed_flux_self_similar_check"]
-        self.assertAlmostEqual(scale["squared_width_ratio_previous_over_target"], 4.106208735142711, places=10)
-        self.assertAlmostEqual(scale["sigma_eff_ratio_target_over_previous"], 1.0556574579454463, places=10)

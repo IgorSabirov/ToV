@@ -262,9 +262,9 @@ Added artifacts:
 
 The current PR head includes two author Grace files: width_from_integral.agr and sqrtstring_from_integral.agr. Their SHA-256 values are recorded in the Baker follow-up and machine audit. Each contains separate full-field and NP integrated series. At d=0.912182 fm, the full and NP outputs reproduce the corresponding paper Tables 3 and 2.
 
-This supersedes earlier wording that all companion .agr files were absent. The two integrated-output files are committed and parsed; spatial profile candidates Ex_NP_d0.9fm_scaling_normfact.agr and Ex_FULL_d0.9fm_scaling_normfact.agr remain upstream-index-listed, not present/parsed in the ToV tree. ENP_1064_0532.agr is a different d=7a=1.064 fm setup.
+This supersedes earlier wording that all companion .agr files were absent. The two integrated-output files are committed and parsed. The d≈0.9 fm scaling midplanes are committed in the following section. ENP_1064_0532.agr is a different d=7a=1.064 fm setup.
 
-The comparison of the committed full-E_x EX_FULL-3d.dat reconstruction to the author-integrated full-E_x output remains open. The NP scalar output is verified but does not supply an NP spatial 7×29 table. No ToV scientific result is claimed.
+The comparison of the committed full-E_x EX_FULL-3d.dat reconstruction to the author-integrated full-E_x output remains not reproduced. The later scaling-midplane section identifies the input that does match sqrt(sigma_eff). The NP scalar output is verified but does not supply an NP spatial 7×29 table. No ToV scientific result is claimed.
 
 
 ## Baker integrated-series diagnostics — 2026-12-02
@@ -272,3 +272,8 @@ The comparison of the committed full-E_x EX_FULL-3d.dat reconstruction to the au
 Added tools/analyze_baker_integrated_grace.py, a parser-based summary of the author width and sqrt(sigma_eff) Grace series. It computes inverse-variance constant-fit diagnostics, leave-one-out residuals, medians, common-distance full/NP comparisons and neighboring quadratic-observable changes directly from the committed ancillary files.
 
 All inferential outputs are descriptive and conditional on independence approximations. The cross-distance and full/NP covariance matrices are unavailable. This analysis does not claim a new ToV scientific result.
+
+
+## Baker scaling-midplane integral — 2026-12-02
+
+The cylindrical integral of EX_FULL-3d.dat remains not equal to Table 3. The same integral of the author midplane curves in Ex_FULL_d0.9fm_scaling_normfact.agr and Ex_NP_d0.9fm_scaling_normfact.agr reproduces sqrt(sigma_eff) for all ten full and NP curves in that figure. At d=0.912182 fm the full-field width comes out 0.240±0.063 fm against the published 0.158±0.054 fm: the intervals overlap and the central values do not. The 3-D midplane core is 1.25 times the scaling midplane, which is why the 3-D file gives 0.582 GeV rather than 0.465 GeV. See section 12.13. The previously dead test_integrated_grace_series_diagnostics is now inside the test class; unittest.main no longer precedes it. No ToV scientific result is claimed.

@@ -933,3 +933,25 @@ The full-width comparison with \(d=0.949777\) fm is \(z=1.631\) under independen
 Neighboring full-field \(\sqrt{\sigma_{\rm eff}}\) errors are 0.000170, 0.000124 and 0.000957 GeV at \(d=0.886605,0.912182,0.949777\) fm. Cross-distance covariance is unavailable. Under a self-similar fixed-\(I_1\) approximation, the central-value ratios (4.106 from widths versus 1.0557 from \(\sigma_{\rm eff}\)) do not track \(\sigma_{\rm eff}\propto1/w^2\); the large uncertainty on the preceding width and unverified constancy of \(I_1\) prevent a stronger conclusion.
 
 These are exploratory summaries of the authors' integrated output. They do not reconstruct the profile, provide missing covariance, or constitute a ToV scientific result.
+
+
+### 12.13. How the table integral closes, and why EX_FULL-3d.dat does not — 2026-12-02
+
+The published integrals are not a cylindrical integral of `EX_FULL-3d.dat`. They match the cylindrical integral of the author midplane curves stored in `Ex_FULL_d0.9fm_scaling_normfact.agr` and `Ex_NP_d0.9fm_scaling_normfact.agr`. The script is `donor_readmes/tools/integrate_baker_scaling_midplane.py`. The measure is the same signed \(2\pi r\,dr\) already used for the 3-D table. No tail is added.
+
+For every one of the five ensembles in that \(d\approx0.9\) fm figure, both the full field and \(E_x^{NP}\), \(\sqrt{\sigma_{\rm eff}}\) agrees with the author-integrated Grace series. The largest independent-error pull among those ten comparisons is \(0.49\). At the target, \(\beta=6.3942\), \(d=6a=0.912182\) fm:
+
+| Input | \(\sqrt{\sigma_{\rm eff}}\) (GeV) | \(w\) (fm) |
+|---|---:|---:|
+| full scaling midplane, cylindrical | \(0.464985\pm0.000650\) | \(0.240329\pm0.063275\) |
+| published full row | \(0.464997\pm0.000124\) | \(0.158464\pm0.05371\) |
+| NP scaling midplane, cylindrical | \(0.354552\pm0.001919\) | \(0.574986\pm0.044581\) |
+| published NP row | \(0.354552\pm0.000319\) | \(0.564672\pm0.143845\) |
+
+The full-field string tension is reproduced at the central value (pull \(-0.018\)). The NP string tension agrees through the published digits. The NP width pull is \(0.07\). The full-field width central values do not agree: \(0.240\) against \(0.158\). Their one-sigma intervals overlap, and the independent-error pull is \(0.99\). That pull treats our diagonal midplane error and the published width error as independent, which they are not; both describe the same measurement. It is not a significance.
+
+The width is tail-dominated. On the full scaling curve, \(\sqrt{\sigma_{\rm eff}}\) has already reached \(0.4647\) by \(r=0.91\) fm, while \(w\) falls from \(0.458\) fm at the last positive node to \(0.240\) fm only because the outer nodes are slightly negative. A uniform \(1.21\) rescaling of those seven outer nodes hits \(w=0.158\) fm with \(\chi^2=1.82\) against their quoted errors and leaves \(\sqrt{\sigma_{\rm eff}}\) at \(0.465\). That rescaling is a sensitivity check. It is not a fit and it is not adopted as the author prescription.
+
+`EX_FULL-3d.dat` is a different normalization of the same transverse grid. On \(|x_t|\le0.456\) fm its interpolated midplane is \(1.25\) times the full scaling midplane, with a maximum relative residual of \(0.0016\). The angular factor cancels in \(w\), so this factor explains \(\sqrt{I_2/2}=0.582\) GeV against \(0.465\) GeV and does not explain the width. The 3-D wings are not a pure rescaling, which moves that file's width from \(0.240\) fm to \(0.341\) fm. The audit status of the 3-D table remains `CLOSED_NOT_REPRODUCED`.
+
+What is closed: the table's \(\sqrt{\sigma_{\rm eff}}\) is the cylindrical integral of the scaling midplane, not of the 3-D plot table. What is not closed: equality of the full-field width central values, the author tail rule that would make those central values identical, the NP field on the \(7\times29\) grid, and any ToV scientific result.
