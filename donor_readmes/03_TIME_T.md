@@ -159,7 +159,7 @@ If you wish to contribute to the project, please get in contact via email:
 christoph(dot)minz[at]gmail(dot)com
 
 # License information
-The source code is published under the BSD 3-Clause License, see [license file](LICENSE.md).
+The source code is published under the BSD 3-Clause License, see [license file](https://github.com/c-minz/Python-causets/blob/0bad894fc868e803f648165e89c26d088ce93d4f/LICENSE.md).
 
 Copyright (c) 2020-2026, Christoph Minz
 
