@@ -626,7 +626,7 @@ A_{\rm IPR}=\frac{1}{\int p(r)^2\,d^2x}.
 
 Ancillary позволяет пересчитать детерминированные функционалы опубликованной кривой. Он не предоставляет автоматически исходные Monte Carlo-конфигурации, статистическую совместную ковариацию профильных точек и автокорреляцию цепи. Следовательно, такой пересчёт проверит математику интегралов, но не заменит статистический анализ ансамбля.
 
-Добавлен модуль tools/recompute_baker_profile.py. Он намеренно не угадывает формат EX_FULL-3d.dat: пользователь явно задаёт столбцы, срез и центр. Код проверяет полный прямоугольный x-y-grid, дубликаты/пропуски, строит трапецеидальные веса и считает \(I_1,I_2,I_{r^2},A_{\rm IPR},w^2,\sigma_{\rm eff}\), доли хвоста на заданных радиусах и SHA-256 входа. На синтетическом гауссовом профиле проверены \(w^2=1\), \(A_{\rm IPR}=2\pi\), \(\sigma_{\rm eff}=\pi/4\). Это проверка алгоритма на контрольном массиве, не Baker-run. Сам EX_FULL-3d.dat в доступной среде не удалось получить в читаемом виде; mapping столбцов и численные интегралы Baker имеют статус NOT_RUN.
+Добавлен модуль tools/recompute_baker_profile.py. Он намеренно не угадывает формат EX_FULL-3d.dat: пользователь явно задаёт столбцы, срез и центр. Код проверяет полный прямоугольный x-y-grid, дубликаты/пропуски, строит трапецеидальные веса и считает \(I_1,I_2,I_{r^2},A_{\rm IPR},w^2,\sigma_{\rm eff}\), доли хвоста на заданных радиусах и SHA-256 входа. На синтетическом гауссовом профиле проверены \(w^2=1\), \(A_{\rm IPR}=2\pi\), \(\sigma_{\rm eff}=\pi/4\). Это проверка алгоритма на контрольном массиве, не Baker-run. Сам EX_FULL-3d.dat в доступной среде не удалось получить в читаемом виде; mapping столбцов и численные интегралы Baker имеют статус NOT_RUN. Это статус того прохода. Позднее неизменённые 20 504 байта были скачаны из ancillary-архива и зафиксированы в разделе 12.8; численные интегралы по-прежнему отдельно не заявлены.
 
 ### 12.2. H2: минимум \(e(S)\) условен, а текущий Sol-код не выбирает ширину
 
@@ -806,7 +806,7 @@ V(r)=-\lim_{T_E\to\infty}\frac1{T_E}\ln\langle W(r,T_E)\rangle.
 
 ### 12.7. Граница закрытия после рецензии
 
-1. **Baker profile:** после второго review pass пользовательская проверка ancillary подтвердила 4-колоночную схему `x_l, x_t, E_x, ERR E_x`, 203 численные строки и сетку 7×29. Метаданные/terminal-reported SHA-256 записаны в `BAKER_EX_FULL-3d.DATASET.json`; raw bytes в этот commit не приложены. Старый общий Cartesian-интегратор не является корректным способом обработки этой схемы; добавлен отдельный Baker cylindrical-profile parser и синтетические тесты. Численные интегралы на реальном EX_FULL-3d.dat по-прежнему не заявлены.
+1. **Baker profile:** после второго review pass пользовательская проверка ancillary подтвердила 4-колоночную схему `x_l, x_t, E_x, ERR E_x`, 203 численные строки и сетку 7×29. Неизменённые 20 504 байта `EX_FULL-3d.dat` теперь лежат в `donor_readmes/ancillary/arxiv-2409.20168v1/EX_FULL-3d.dat`; локально пересчитанный SHA-256 совпал с ранее сообщённым и записан в `BAKER_EX_FULL-3d.DATASET.json`. Старый общий Cartesian-интегратор не является корректным способом обработки этой схемы; добавлен отдельный Baker cylindrical-profile parser и синтетические тесты. Численные интегралы на реальном EX_FULL-3d.dat по-прежнему не заявлены как результат.
 2. **H2:** условный \(S_*\) выводится только при \(\varepsilon_v>0,\Phi\ne0\). Параметры для ToV не заданы, профиль и backreaction не измерены.
 3. **Q07:** 1D спектральный зонд не является 2D поперечным Laplace operator для \(A_{\rm spec}\); \(g(a,c)\) сохраняет независимый контрпример.
 4. **Backreaction:** различены четыре физических класса; ни один не отображает порт R130 в полный \(T_{\mu\nu}\).
@@ -823,7 +823,7 @@ V(r)=-\lim_{T_E\to\infty}\frac1{T_E}\ln\langle W(r,T_E)\rangle.
 - header: x_l [fm] x_t [fm] E_x [GeV^2] ERR E_x [GeV^2];
 - 20,504 bytes, 204 lines including header, 203 numeric rows;
 - rectangular coordinate product 7 longitudinal slices × 29 signed transverse points;
-- reported SHA-256: 9a9951ddfee7cfd921f8b51a628698d0fa63163377cd8587b031aae2ab0ed87f;
+- SHA-256, locally recomputed on the committed bytes and identical to the earlier terminal report: `9a9951ddfee7cfd921f8b51a628698d0fa63163377cd8587b031aae2ab0ed87f`;
 - x_l nodes: 0.076015, 0.228045, 0.380075, 0.532105, 0.684135, 0.836165, 0.988197 fm; x_t ∈ [-2.128424,+2.128424] fm with spacing about 0.15203 fm.
 
 **Coordinate correction.** x_l is the longitudinal displacement along the static Q–anti-Q axis; x_t is one signed transverse coordinate. These two columns are not a pair of Cartesian transverse coordinates. Applying the previous generic x-y area integral to them would be physically incorrect.
@@ -859,6 +859,6 @@ The script reports tail-cutoff sensitivity without tail extrapolation. Pointwise
 **New artifacts.**
 - donor_readmes/BAKER_EX_FULL-3d.DATASET.json — source identity, reported digest, column mapping, grid metadata, Figure 4 midpoint reconstruction, and separation of the distinct NP .agr record.
 - donor_readmes/tools/recompute_baker_ex_full_profile.py — Baker-native parser, longitudinal midpoint interpolation, signed transverse even/odd diagnostic, cylindrical moments, diagonal error propagation and tail-cutoff scan.
-- donor_readmes/tools/test_recompute_baker_ex_full_profile.py — six synthetic tests covering native schema, incomplete grid rejection, midpoint interpolation, odd/even transverse split, analytic Gaussian moments and full-vs-NP label boundary.
+- donor_readmes/tools/test_recompute_baker_ex_full_profile.py — seven synthetic tests covering native schema, incomplete grid rejection, midpoint interpolation, odd/even transverse split, analytic Gaussian moments and full-vs-NP label boundary.
 
-The six tests pass locally and are synthetic only. The reported raw 20,504-byte EX_FULL-3d.dat was not present as an accessible attachment at commit time; its SHA-256 is recorded as terminal-reported metadata and was not re-hashed locally. Consequently no real Baker profile moment or ToV scientific result is claimed here.
+The seven tests pass locally and are synthetic only. The unmodified raw file is now committed at `donor_readmes/ancillary/arxiv-2409.20168v1/EX_FULL-3d.dat`. It was downloaded on 2026-12-02 from the arXiv source archive <https://arxiv.org/src/2409.20168v1>, member `anc/EX_FULL-3d.dat`. Local SHA-256 of those exact 20,504 bytes is `9a9951ddfee7cfd921f8b51a628698d0fa63163377cd8587b031aae2ab0ed87f`, matching the earlier terminal-reported digest. Companion `.agr` files are still not included. This commit stores the published table and does not record a Baker profile moment or a new ToV scientific run.

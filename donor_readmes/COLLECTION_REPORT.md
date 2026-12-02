@@ -243,16 +243,16 @@ A later terminal inspection supplied the column header and data inventory for Ba
 - raw file size 20,504 bytes; 204 lines including header; 203 numeric rows;
 - four columns: x_l [fm], x_t [fm], E_x [GeV^2], ERR E_x [GeV^2];
 - 7 longitudinal coordinates × 29 signed transverse points;
-- terminal-reported SHA-256 9a9951ddfee7cfd921f8b51a628698d0fa63163377cd8587b031aae2ab0ed87f.
+- SHA-256 9a9951ddfee7cfd921f8b51a628698d0fa63163377cd8587b031aae2ab0ed87f, later recomputed locally on the committed bytes.
 
 The coordinate roles were corrected in the analysis: x_l is longitudinal, and x_t is one signed transverse coordinate. The generic Cartesian x-y integration utility is not valid for this file. A Baker-specific script now interpolates the Figure 4 midplane, preserves longitudinal half-difference, computes transverse even/odd components, conditionally applies the cylindrical measure, reports signed profile moments and cutoff sensitivity, and clearly limits pointwise error propagation to the diagonal/uncorrelated approximation.
 
 For the Figure 4 annotation β=6.3942, d=6a, the reported a=0.15203 fm gives d=0.91218 fm and x_l(mid)=0.45609 fm, halfway between 0.380075 and 0.532105 fm. The separate ENP_1064_0532.agr annotation (d=7a=1.064 fm, x_l=0.532 fm) is explicitly not combined with the full-field table.
 
 Added artifacts:
-- BAKER_EX_FULL-3d.DATASET.json — metadata/provenance record, including the reported digest and explicit payload-availability status;
+- BAKER_EX_FULL-3d.DATASET.json — metadata/provenance record, including the locally recomputed digest and the committed payload path;
 - tools/recompute_baker_ex_full_profile.py — Baker-native cylindrical profile implementation;
-- tools/test_recompute_baker_ex_full_profile.py — six synthetic tests.
+- tools/test_recompute_baker_ex_full_profile.py — seven synthetic tests.
 
-**Payload boundary:** the raw 20,504-byte EX_FULL-3d.dat was not present as an accessible attachment during this change. Its digest is recorded as terminal-reported metadata, not a local re-hash; the raw data bytes and the related .agr contents are not committed. All six tests pass on synthetic inputs only. No real Baker profile moments and no new ToV scientific run are claimed.
+**Payload boundary (updated 2026-12-02):** the unmodified 20,504-byte EX_FULL-3d.dat is committed at `donor_readmes/ancillary/arxiv-2409.20168v1/EX_FULL-3d.dat`. It was taken from <https://arxiv.org/src/2409.20168v1>, archive member `anc/EX_FULL-3d.dat`, and its SHA-256 was recomputed locally: `9a9951ddfee7cfd921f8b51a628698d0fa63163377cd8587b031aae2ab0ed87f`. The related .agr contents are still not committed. All seven tests pass on synthetic inputs only. No real Baker profile moments and no new ToV scientific run are claimed.
 

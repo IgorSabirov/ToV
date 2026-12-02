@@ -329,7 +329,7 @@ def main():
     parser.add_argument("--separation-fm", type=float, required=True,
                         help="Q--anti-Q separation d in fm; midplane is d/2")
     parser.add_argument("--expected-sha256", default=EXPECTED_SOURCE_SHA256,
-                        help="raw-file SHA-256 assertion (defaults to terminal-reported EX_FULL-3d.dat digest)")
+                        help="raw-file SHA-256 assertion (defaults to the committed EX_FULL-3d.dat digest, locally recomputed)")
     parser.add_argument("--tail-cutoffs-fm", default="0.5,1.0,1.5,2.0")
     parser.add_argument("--output", default="-", help="JSON output path or '-' for stdout")
     args = parser.parse_args()

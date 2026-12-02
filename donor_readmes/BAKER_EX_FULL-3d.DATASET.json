@@ -11,24 +11,63 @@
   },
   "file": {
     "name": "EX_FULL-3d.dat",
-    "sha256_reported_by_user_terminal": "9a9951ddfee7cfd921f8b51a628698d0fa63163377cd8587b031aae2ab0ed87f",
+    "repository_path": "donor_readmes/ancillary/arxiv-2409.20168v1/EX_FULL-3d.dat",
     "size_bytes": 20504,
     "line_count_including_header": 204,
     "numeric_rows": 203,
-    "header": "# x_l [fm] x_t [fm] E_x [GeV^2] ERR E_x [GeV^2]",
+    "sha256": "9a9951ddfee7cfd921f8b51a628698d0fa63163377cd8587b031aae2ab0ed87f",
+    "sha256_locally_recomputed": true,
+    "sha256_matches_prior_terminal_report": true,
+    "sha256_reported_by_user_terminal": "9a9951ddfee7cfd921f8b51a628698d0fa63163377cd8587b031aae2ab0ed87f",
+    "retrieved_on": "2026-12-02",
+    "retrieval": {
+      "method": "downloaded from the arXiv source archive and extracted without modification",
+      "archive_url": "https://arxiv.org/src/2409.20168v1",
+      "archive_member": "anc/EX_FULL-3d.dat",
+      "bytes_modified": false
+    },
+    "header": "# x_l [fm]\tx_t [fm]\tE_x [GeV^2]\tERR E_x [GeV^2]",
+    "header_separator": "tab",
     "column_mapping": {
-      "0": {"name": "x_l", "meaning": "longitudinal displacement along the Q--anti-Q axis", "unit": "fm"},
-      "1": {"name": "x_t", "meaning": "one signed transverse displacement coordinate", "unit": "fm"},
-      "2": {"name": "E_x", "meaning": "full longitudinal electric-field component", "unit": "GeV^2"},
-      "3": {"name": "ERR E_x", "meaning": "reported marginal pointwise error for E_x", "unit": "GeV^2"}
+      "0": {
+        "name": "x_l",
+        "meaning": "longitudinal displacement along the Q--anti-Q axis",
+        "unit": "fm"
+      },
+      "1": {
+        "name": "x_t",
+        "meaning": "one signed transverse displacement coordinate",
+        "unit": "fm"
+      },
+      "2": {
+        "name": "E_x",
+        "meaning": "full longitudinal electric-field component",
+        "unit": "GeV^2"
+      },
+      "3": {
+        "name": "ERR E_x",
+        "meaning": "reported marginal pointwise error for E_x",
+        "unit": "GeV^2"
+      }
     },
     "field_kind": "FULL_E_X_NOT_E_X_NP",
-    "payload_committed": false,
-    "payload_note": "Only the user's terminal-reported header, dimensions, coordinate ranges, SHA-256 and excerpts were available in this repository update. The 20,504 raw bytes were not attached to the conversation and were not committed. The digest is provenance metadata, not a local re-hash in this update."
+    "payload_committed": true,
+    "payload_note": "The unmodified 20,504-byte ancillary file is committed at repository_path. It was downloaded on 2026-12-02 from https://arxiv.org/src/2409.20168v1, member anc/EX_FULL-3d.dat. SHA-256 was recomputed locally over those exact bytes and equals the earlier terminal-reported digest. Companion .agr files are still not included. Committing this table does not by itself record a Baker profile moment or a new ToV scientific run."
   },
   "grid_metadata_reported_by_user": {
-    "grid_shape": [7, 29],
-    "x_l_values_fm": [0.076015, 0.228045, 0.380075, 0.532105, 0.684135, 0.836165, 0.988197],
+    "grid_shape": [
+      7,
+      29
+    ],
+    "x_l_values_fm": [
+      0.076015,
+      0.228045,
+      0.380075,
+      0.532105,
+      0.684135,
+      0.836165,
+      0.988197
+    ],
     "x_l_min_fm": 0.076015,
     "x_l_max_fm": 0.988197,
     "x_t_min_fm": -2.128424,
@@ -42,8 +81,14 @@
     "source_figure_separation_label": "d = 6a = 0.91 fm (rounded in the paper figure)",
     "separation_from_6a_fm": 0.91218,
     "longitudinal_midplane_x_l_fm": 0.45609,
-    "bracketing_x_l_slices_fm": [0.380075, 0.532105],
-    "interpolation_weights": [0.5, 0.5],
+    "bracketing_x_l_slices_fm": [
+      0.380075,
+      0.532105
+    ],
+    "interpolation_weights": [
+      0.5,
+      0.5
+    ],
     "method": "linear midpoint interpolation; preserve half-difference of the two bracketing profiles as a longitudinal-asymmetry diagnostic"
   },
   "separate_nonperturbative_agr_metadata": {
