@@ -12,6 +12,7 @@ from recompute_baker_ex_full_profile import (
     integrate_radial_profile,
     read_baker_table,
     recompute,
+    tail_cutoff_sensitivity,
     HBARC_GEV_FM,
 )
 
@@ -78,6 +79,18 @@ class BakerExFullProfileTests(unittest.TestCase):
             (math.pi / 4) / HBARC_GEV_FM**2,
             delta=2e-4,
         )
+
+
+    def test_tail_scan_reports_undefined_signed_moment(self):
+        r = np.array([0.0, 1.0, 2.0])
+        e = np.array([0.0, 1.0, -1.0])
+        err = np.zeros_like(r)
+        result = tail_cutoff_sensitivity(r, e, err, [2.0])
+        self.assertEqual(
+            result["2"]["status"],
+            "undefined_for_signed_profile_at_cutoff",
+        )
+        self.assertIn("zero", result["2"]["reason"])
 
     def test_recompute_keeps_full_field_label_and_tail_scan(self):
         with tempfile.TemporaryDirectory() as tmp:
