@@ -1,0 +1,596 @@
+{
+  "preparations": {
+    "1": {
+      "paragraph": "BH1 free SU(3) Haar integral on the sphere; R132/R133 transport, connection space and Haar embeddings; R139/R140 physical projector and quantum histories; R135/P3 Wilson–Metropolis and diagnostics; R136 and donor EOS/LLR; X/XB, BH1 and BBN thermodynamic outputs.",
+      "source": "https://github.com/IgorSabirov/ToV/blob/57d808d1d867847ce7782e756dcbb7d3271ab0d6/questions/Q-01.md"
+    },
+    "2": {
+      "paragraph": "R132 loop from links and spectral polynomial; R133 internal frames and matter transport; R139 exhaustive Q8 and norm-loss control 1/8; R149 three central SU(3) probes; R135 gauge/plaquette/Polyakov tests.",
+      "source": "https://github.com/IgorSabirov/ToV/blob/57d808d1d867847ce7782e756dcbb7d3271ab0d6/questions/Q-02.md"
+    },
+    "3": {
+      "paragraph": "R132 spectral action and scalar-sector correction; thermal limit at fixed particle number. R132/R133/R150 port, contact and hybridization with distinct powers of N. SCALE-05/06 nodal levels, multi-root expansion and Richardson checks. Lattice-donor extrapolations and BKT finite-size work.",
+      "source": "https://github.com/IgorSabirov/ToV/blob/57d808d1d867847ce7782e756dcbb7d3271ab0d6/questions/Q-03.md"
+    },
+    "4": {
+      "paragraph": "R133 frame changes and physical-clock/metric distinctions; R132/R139 gauge-covariant transport and projector controls; R143/R149/R150 phase, seam, spectral truncation and symmetry controls; NOW/ADD/Serbian/CDT/IsingCauset fixed versus generated geometry comparisons.",
+      "source": "https://github.com/IgorSabirov/ToV/blob/57d808d1d867847ce7782e756dcbb7d3271ab0d6/questions/Q-04.md"
+    },
+    "5": {
+      "paragraph": "R150 Floquet 0/π and Ginsparg–Wilson/sign-kernel checks; R143 rectangular Q, mass edges and chiral controls; R149/R132 determinant and spectral controls. Triangulene is a proposed index-2 carrier; its dedicated calculation is not established in the reviewed corpus.",
+      "source": "https://github.com/IgorSabirov/ToV/blob/57d808d1d867847ce7782e756dcbb7d3271ab0d6/questions/Q-05.md"
+    },
+    "6": {
+      "paragraph": "R132 free Fock/KMS entropy and finite-state enumeration; R130/R132 occupation transport and permutation signs; R133 fixed-number versus full Fock equilibrium; R149 determinant/combinatorial loop expansions.",
+      "source": "https://github.com/IgorSabirov/ToV/blob/57d808d1d867847ce7782e756dcbb7d3271ab0d6/questions/Q-06.md"
+    },
+    "7": {
+      "paragraph": "R141/R147/R148 masks 010111/011011, transfer matrix and finite spectra; R149 seam/cut theorem, SU(3) reconstruction, benzene/benzyl; R132/R133/R150 contact secular object, nodal/active levels and ground branch; R143 mass block and port interference.",
+      "source": "https://github.com/IgorSabirov/ToV/blob/57d808d1d867847ce7782e756dcbb7d3271ab0d6/questions/Q-07.md"
+    },
+    "8": {
+      "paragraph": "R143 electronic/photonic/molecular vocabulary and Hubbard–Lieb conditions; R150 Jackiw–Rebbi control with and without mass profile; R143 SSH-like winding and one-port ambiguity; SSH/Baeriswyl–Maki, Kekulé/Hou–Chamon–Mudry, Haldane and topological donors.",
+      "source": "https://github.com/IgorSabirov/ToV/blob/57d808d1d867847ce7782e756dcbb7d3271ab0d6/questions/Q-08.md"
+    },
+    "9": {
+      "paragraph": "R135 Wilson–Metropolis, checkpoint/RNG and statistics; R132/R133/R149 Schur–Feshbach and determinant factorizations; R149 centre probes; R141 centre symmetry and conditional confinement setup; R135/#185 monopole graphs as separate donor control.",
+      "source": "https://github.com/IgorSabirov/ToV/blob/57d808d1d867847ce7782e756dcbb7d3271ab0d6/questions/Q-09.md"
+    }
+  },
+  "registries": {
+    "61:37fbc4f8b9cdaad001c7549f753dd578933e4eaf": [
+      {
+        "id": "IF-C2-F",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C2-C4-J",
+        "source": "C2",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C4-Cobs",
+        "source": "C4",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C4-NO-M3",
+        "source": "C4",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C2-CHARGE",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C7-C8-FLRW",
+        "source": "C7",
+        "target": "C8"
+      },
+      {
+        "id": "IF-C2-U010",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C2-X27-HQ",
+        "source": "C2",
+        "target": "Q-04"
+      }
+    ],
+    "97:ae358b966725e838c1fd1da91d90e4830f779084": [
+      {
+        "id": "IF-C2-F",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C2-C4-J",
+        "source": "C2",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C4-Cobs",
+        "source": "C4",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C4-NO-M3",
+        "source": "C4",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C2-CHARGE",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C7-C8-FLRW",
+        "source": "C7",
+        "target": "C8"
+      },
+      {
+        "id": "IF-C2-U010",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C2-X27-HQ",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-Q02-Q10-TRANSPORT",
+        "source": "Q-02",
+        "target": "Q10"
+      }
+    ],
+    "64:307cd9a12f1ec175b15f4bba1fb1fb71fa494b54": [
+      {
+        "id": "IF-C2-F",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C2-C4-J",
+        "source": "C2",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C4-Cobs",
+        "source": "C4",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C4-NO-M3",
+        "source": "C4",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C2-CHARGE",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C7-C8-FLRW",
+        "source": "C7",
+        "target": "C8"
+      },
+      {
+        "id": "IF-C2-U010",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C2-X27-HQ",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-Q03-Q10-CIRCLE",
+        "source": "Q-03",
+        "target": "Q10"
+      }
+    ],
+    "62:482e6ddcaf4592b8d471cb3b95673a659bd7e5f4": [
+      {
+        "id": "IF-C2-F",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C2-C4-J",
+        "source": "C2",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C4-Cobs",
+        "source": "C4",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C4-NO-M3",
+        "source": "C4",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C2-CHARGE",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C7-C8-FLRW",
+        "source": "C7",
+        "target": "C8"
+      },
+      {
+        "id": "IF-C2-U010",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C2-X27-HQ",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-Q04-Q10-Sol",
+        "source": "Q-04",
+        "target": "Q10"
+      }
+    ],
+    "98:8516cab3c3c9f03a81a799704b2a6e48260308dc": [
+      {
+        "id": "IF-C2-F",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C2-C4-J",
+        "source": "C2",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C4-Cobs",
+        "source": "C4",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C4-NO-M3",
+        "source": "C4",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C2-CHARGE",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C7-C8-FLRW",
+        "source": "C7",
+        "target": "C8"
+      },
+      {
+        "id": "IF-C2-U010",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C2-X27-HQ",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-Q04-Q10-Sol",
+        "source": "Q-04",
+        "target": "Q10"
+      },
+      {
+        "id": "IF-Q04-Q10-MomentumCut",
+        "source": "Q-04",
+        "target": "Q10"
+      }
+    ],
+    "106:51bbede6ac5d7a19dc1b4f03617c1b7a04ad6d61": [
+      {
+        "id": "IF-C2-F",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C2-C4-J",
+        "source": "C2",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C4-Cobs",
+        "source": "C4",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C4-NO-M3",
+        "source": "C4",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C2-CHARGE",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C7-C8-FLRW",
+        "source": "C7",
+        "target": "C8"
+      },
+      {
+        "id": "IF-C2-U010",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C2-X27-HQ",
+        "source": "C2",
+        "target": "Q-04"
+      }
+    ],
+    "65:25c34c0ef89df5e63a26bc8e4c82a6cefaf289cc": [
+      {
+        "id": "IF-C2-F",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C2-C4-J",
+        "source": "C2",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C4-Cobs",
+        "source": "C4",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C4-NO-M3",
+        "source": "C4",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C2-CHARGE",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C7-C8-FLRW",
+        "source": "C7",
+        "target": "C8"
+      },
+      {
+        "id": "IF-C2-U010",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C2-X27-HQ",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-Q05-Q10-CHIRAL",
+        "source": "Q-05",
+        "target": "Q10"
+      }
+    ],
+    "78:ed9cff11710651f302d05587172544934cd7cb8a": [
+      {
+        "id": "IF-C2-F",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C2-C4-J",
+        "source": "C2",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C4-Cobs",
+        "source": "C4",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C4-NO-M3",
+        "source": "C4",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C2-CHARGE",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C7-C8-FLRW",
+        "source": "C7",
+        "target": "C8"
+      },
+      {
+        "id": "IF-C2-U010",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C2-X27-HQ",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-Q06-Q10-FOCK",
+        "source": "Q-06",
+        "target": "Q10"
+      }
+    ],
+    "76:bbc7f293ac020bd2c933d25ab6aec4d15f7bbd76": [
+      {
+        "id": "IF-C2-F",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C2-C4-J",
+        "source": "C2",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C4-Cobs",
+        "source": "C4",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C4-NO-M3",
+        "source": "C4",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C2-CHARGE",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C7-C8-FLRW",
+        "source": "C7",
+        "target": "C8"
+      },
+      {
+        "id": "IF-C2-U010",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C2-X27-HQ",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-Q07-Q10-Sol",
+        "source": "Q-07",
+        "target": "Q10"
+      }
+    ],
+    "86:470f1487abd2f843028c1dbf1c38caf93e5c9012": [
+      {
+        "id": "IF-C2-F",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C2-C4-J",
+        "source": "C2",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C4-Cobs",
+        "source": "C4",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C4-NO-M3",
+        "source": "C4",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C2-CHARGE",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C7-C8-FLRW",
+        "source": "C7",
+        "target": "C8"
+      },
+      {
+        "id": "IF-C2-U010",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C2-X27-HQ",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-Q08-Q10-WALL",
+        "source": "Q-08",
+        "target": "Q10"
+      }
+    ],
+    "84:d6e64dcdb2cfe3d9e9c16a106df13a3d9b49d1bc": [
+      {
+        "id": "IF-C2-F",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C2-C4-J",
+        "source": "C2",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C4-Cobs",
+        "source": "C4",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C4-NO-M3",
+        "source": "C4",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C2-CHARGE",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C7-C8-FLRW",
+        "source": "C7",
+        "target": "C8"
+      },
+      {
+        "id": "IF-C2-U010",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C2-X27-HQ",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-Q09-Q10-GAUGE",
+        "source": "Q-09",
+        "target": "Q10"
+      }
+    ],
+    "main:57d808d1d867847ce7782e756dcbb7d3271ab0d6": [
+      {
+        "id": "IF-C2-F",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C2-C4-J",
+        "source": "C2",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C4-Cobs",
+        "source": "C4",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C4-NO-M3",
+        "source": "C4",
+        "target": "C4"
+      },
+      {
+        "id": "IF-C2-CHARGE",
+        "source": "C2",
+        "target": "C2"
+      },
+      {
+        "id": "IF-C7-C8-FLRW",
+        "source": "C7",
+        "target": "C8"
+      },
+      {
+        "id": "IF-C2-U010",
+        "source": "C2",
+        "target": "Q-04"
+      },
+      {
+        "id": "IF-C2-X27-HQ",
+        "source": "C2",
+        "target": "Q-04"
+      }
+    ]
+  }
+}

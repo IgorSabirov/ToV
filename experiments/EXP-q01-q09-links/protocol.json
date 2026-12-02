@@ -1,0 +1,69 @@
+{
+  "id": "EXP-q01-q09-links",
+  "version": 4,
+  "question_ids": [
+    "Q-01",
+    "Q-02",
+    "Q-03",
+    "Q-04",
+    "Q-05",
+    "Q-06",
+    "Q-07",
+    "Q-08",
+    "Q-09"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C4-Cobs",
+    "IF-Q01-Q06-WORDS",
+    "IF-Q06-Q03-NAMED-PORTS",
+    "IF-Q03-Q01-WORK-NOGO",
+    "IF-Q05-Q06-OCCUPIED-PAIR",
+    "IF-Q05-Q08-EDGE-EXCESS",
+    "IF-Q02-Q09-LOOP-FRAMES",
+    "IF-Q07-Q09-GAUGE-DETERMINANT",
+    "IF-Q09-Q06-RING-INCIDENCE",
+    "IF-Q07-Q04-SOL-BEAT"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-SOL",
+    "SRC-Q01-Q09-LINKS"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Работа на двух срезах отмеченного кольца; вероятность сохранения пары и краевая плотность; петля и детерминант; время четверти биения; контраст линии в единицах опорной частоты; радиальные длины рукояток отдельно от трёх рядов часов. Полный профиль deep дополнительно перебирает F² на всём классе из 42 приготовлений, перебирает одноточечные чтения n_i=1_{a1} на 12 исходных различающихся позициях для восстановления всей W_F, проверяет неидентифицируемость размерного времени из шеститакта и повторяет Q10 на L=1.02, 1.06, 1.10. После F² дополнительно проверяется, определяет ли наблюдаемая геометрия (число узлов и 12 смещений фиксированных меток) накопленную работу; вычисляются H(W_F|O), минимальные наборы одноточечных чтений, профили плотности и корреляционные контроли.",
+  "criterion": "На 42 приготовлениях при G₀=28 и одной отмеченной геометрии возможны пять значений работы. Вероятность пары 9075/9269. Петля совпадает с эталоном Q09 до 1e-12; четверть биения после экстраполяции совпадает с прогнозом Q07 до 1e-8. Индекс ядра остаётся 2, краевой избыток меняется с ±10/11 на ±8417/9269. Контраст при длине 1.108459096875 равен 0.000352136275 в единицах опорной частоты. √174 и √108 — длины путей рукояток 00 и 11, а не протоколы часов. В deep должны быть выполнены все 42 вторых шага F² с проверкой обратимости, полный перебор точечных чтений n_i на 12 различающихся позициях с минимумом 8 и десятью достаточными наборами, шеститактовый тест размерной неидентифицируемости и Q10-контроль на трёх оптических длинах. Физическая размерная калибровка и совместное цвето-гравитационное закрытие остаются OPEN. После F² условная энтропия работы по геометрической наблюдаемой должна быть вычислена на всех 42 состояниях; deep также проверяет достаточность скользящих профилей плотности и недостаточность коротких наборов корреляций.",
+  "argument": "Независимый счёт по стягиванию и именованный шаг; обход и статическое поле; два рациональных вычисления внешней степени; локальные реперы и прямой детерминант; два независимых спектральных журнала Sol.",
+  "limit": "Конечные приготовления и указанная орбита. Использованы модельные энергии, метки, наблюдаемые и единицы времени. Архивные совпадения R сами по себе не устанавливают интерфейса. Профиль deep не заменяет открытые физические задачи результатами конечных модельных проверок: внешний частотный эталон, динамика S*(L), цветовая обратная реакция на Sol и выход массивного цветового зонда не заданы.",
+  "code_paths": [
+    "experiments/EXP-q01-q09-links/primary/experiments/EXP-r130-crosscheck/r130_reference.py",
+    "experiments/EXP-q01-q09-links/primary/experiments/EXP-q06-fock-exchange/check.py",
+    "experiments/EXP-q01-q09-links/primary/experiments/EXP-q03-paired-distance/check.py",
+    "experiments/EXP-q01-q09-links/primary/experiments/EXP-q03-two-point/check.py",
+    "experiments/EXP-q01-q09-links/primary/experiments/EXP-q03-marked-circle/check.py",
+    "experiments/EXP-q01-q09-links/primary/experiments/EXP-q01-electric-ring/model.py",
+    "experiments/EXP-q01-q09-links/audit_controls.py",
+    "experiments/EXP-q01-q09-links/shell_geometry.py",
+    "experiments/EXP-q01-q09-links/confinement/check_hypotheses.py",
+    "experiments/EXP-q01-q09-links/confinement/donors/photometer.py",
+    "experiments/EXP-q01-q09-links/confinement/donors/predict.py",
+    "experiments/EXP-q01-q09-links/confinement/donors/check.py",
+    "experiments/EXP-q01-q09-links/confinement/donors/q01.py",
+    "requirements-ci.txt",
+    "experiments/EXP-q01-q09-links/extended_research.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q01-q09-links/primary/closure/inputs/q05_chiral_sector.json",
+    "experiments/EXP-q01-q09-links/primary/closure/inputs/q09_fixed_measure.json",
+    "experiments/EXP-q01-q09-links/primary/results/RUN-20261130-b16829ba97a5/stdout.txt",
+    "experiments/EXP-q01-q09-links/primary/results/RUN-20261130-3bbe0a434a1a/stdout.txt",
+    "experiments/EXP-q01-q09-links/primary/SOURCES.json",
+    "experiments/EXP-q01-q09-links/primary/corpus.json"
+  ],
+  "next_test": "После полного перебора F² и локального сенсорного поиска получить внешний спектральный эталон на той же шеститактовой подготовке; затем выполнить совместный протокол Q01–Q04–Q10 с S*(L), color-on/off и массивным зондом."
+}

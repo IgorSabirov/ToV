@@ -28,4 +28,6 @@ if __name__ == '__main__':
         spec=json.loads(p.read_text())
         if affected(spec,paths):
             print('Testing '+spec['id'],flush=True)
-            subprocess.run([sys.executable,'tools/reproduce.py',spec['id'],'--profile','fast'],check=True)
+            # Q01-Q09 has registered deep-only closure tasks; run them on every PR.
+            profile = 'deep' if spec['id'] == 'EXP-q01-q09-links' else 'fast'
+            subprocess.run([sys.executable,'tools/reproduce.py',spec['id'],'--profile',profile],check=True)

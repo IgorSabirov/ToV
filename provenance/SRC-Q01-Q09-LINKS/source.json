@@ -1,0 +1,60 @@
+{
+  "id": "SRC-Q01-Q09-LINKS",
+  "repository": "IgorSabirov/ToV",
+  "commit": "653723425cd2cd3bbcee8f55a8bd8b4788234d2f",
+  "path": "experiments/EXP-q01-q09-links/REPORT.md",
+  "pr": null,
+  "sha256": "ede8762c522ff5205035d29ca1bf2bc71b11833ea7ee3f59644157ebe687f3f2",
+  "line_count": 148,
+  "excerpts": [
+    {
+      "lines": [
+        15,
+        25
+      ],
+      "file": "provenance/SRC-Q01-Q09-LINKS/15-25.txt",
+      "sha256": "80d857fd54fe0bef414ed10b937924a0f642fa9bd68d1ecb9ea1cdd57fdc6af0"
+    },
+    {
+      "lines": [
+        29,
+        40
+      ],
+      "file": "provenance/SRC-Q01-Q09-LINKS/29-40.txt",
+      "sha256": "997ea78cd8b77406022fdfc7c020dd84d937e4d63dbb4f25b7bd147da576b858"
+    },
+    {
+      "lines": [
+        44,
+        52
+      ],
+      "file": "provenance/SRC-Q01-Q09-LINKS/44-52.txt",
+      "sha256": "0708e98de5575a220e7362e43a04be79c2496d6d9721d9c5a5a7ac3ca65b7381"
+    },
+    {
+      "lines": [
+        54,
+        62
+      ],
+      "file": "provenance/SRC-Q01-Q09-LINKS/54-62.txt",
+      "sha256": "356eb2f2fd1f6562dfd15797f072c72ff2262b362675a1bb6bdb917260bbb615"
+    },
+    {
+      "lines": [
+        66,
+        68
+      ],
+      "file": "provenance/SRC-Q01-Q09-LINKS/66-68.txt",
+      "sha256": "a79a3a83618d1ecacac6ba8342616a976902d986bb0cd22dc109dc7ad2eb770b"
+    },
+    {
+      "lines": [
+        74,
+        76
+      ],
+      "file": "provenance/SRC-Q01-Q09-LINKS/74-76.txt",
+      "sha256": "54edba951aa5f89fa7953d728166c47f607713dcea78fc26dae662770c4e44a4"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}
