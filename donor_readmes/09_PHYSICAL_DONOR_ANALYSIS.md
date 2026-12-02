@@ -626,7 +626,7 @@ A_{\rm IPR}=\frac{1}{\int p(r)^2\,d^2x}.
 
 Ancillary позволяет пересчитать детерминированные функционалы опубликованной кривой. Он не предоставляет автоматически исходные Monte Carlo-конфигурации, статистическую совместную ковариацию профильных точек и автокорреляцию цепи. Следовательно, такой пересчёт проверит математику интегралов, но не заменит статистический анализ ансамбля.
 
-Добавлен модуль tools/recompute_baker_profile.py. Он намеренно не угадывает формат EX_FULL-3d.dat: пользователь явно задаёт столбцы, срез и центр. Код проверяет полный прямоугольный x-y-grid, дубликаты/пропуски, строит трапецеидальные веса и считает \(I_1,I_2,I_{r^2},A_{\rm IPR},w^2,\sigma_{\rm eff}\), доли хвоста на заданных радиусах и SHA-256 входа. На синтетическом гауссовом профиле проверены \(w^2=1\), \(A_{\rm IPR}=2\pi\), \(\sigma_{\rm eff}=\pi/4\). Это проверка алгоритма на контрольном массиве, не Baker-run. Сам EX_FULL-3d.dat в доступной среде не удалось получить в читаемом виде; mapping столбцов и численные интегралы Baker имеют статус NOT_RUN. Это статус того прохода. Позднее неизменённые 20 504 байта были скачаны из ancillary-архива и зафиксированы в разделе 12.8; численные интегралы по-прежнему отдельно не заявлены.
+Добавлен модуль tools/recompute_baker_profile.py. Он намеренно не угадывает формат EX_FULL-3d.dat: пользователь явно задаёт столбцы, срез и центр. Код проверяет полный прямоугольный x-y-grid, дубликаты/пропуски, строит трапецеидальные веса и считает \(I_1,I_2,I_{r^2},A_{\rm IPR},w^2,\sigma_{\rm eff}\), доли хвоста на заданных радиусах и SHA-256 входа. На синтетическом гауссовом профиле проверены \(w^2=1\), \(A_{\rm IPR}=2\pi\), \(\sigma_{\rm eff}=\pi/4\). Это проверка алгоритма на контрольном массиве, не Baker-run. Сам EX_FULL-3d.dat в доступной среде не удалось получить в читаемом виде; mapping столбцов и численные интегралы Baker имеют статус NOT_RUN. Это статус того прохода. Позднее неизменённые 20 504 байта были скачаны из ancillary-архива и зафиксированы в разделе 12.8. Раздел 12.9 записывает цилиндрические интегралы и сравнение с таблицами arXiv: они не воспроизведены.
 
 ### 12.2. H2: минимум \(e(S)\) условен, а текущий Sol-код не выбирает ширину
 
@@ -859,6 +859,32 @@ The script reports tail-cutoff sensitivity without tail extrapolation. Pointwise
 **New artifacts.**
 - donor_readmes/BAKER_EX_FULL-3d.DATASET.json — source identity, reported digest, column mapping, grid metadata, Figure 4 midpoint reconstruction, and separation of the distinct NP .agr record.
 - donor_readmes/tools/recompute_baker_ex_full_profile.py — Baker-native parser, longitudinal midpoint interpolation, signed transverse even/odd diagnostic, cylindrical moments, diagonal error propagation and tail-cutoff scan.
-- donor_readmes/tools/test_recompute_baker_ex_full_profile.py — seven synthetic tests covering native schema, incomplete grid rejection, midpoint interpolation, odd/even transverse split, analytic Gaussian moments and full-vs-NP label boundary.
+- donor_readmes/tools/test_recompute_baker_ex_full_profile.py — seven synthetic tests plus one committed-file audit test.
+- donor_readmes/ancillary/arxiv-2409.20168v1/EX_FULL-3d.AUDIT.json — closure record for the items that the committed bytes can actually decide.
 
-The seven tests pass locally and are synthetic only. The unmodified raw file is now committed at `donor_readmes/ancillary/arxiv-2409.20168v1/EX_FULL-3d.dat`. It was downloaded on 2026-12-02 from the arXiv source archive <https://arxiv.org/src/2409.20168v1>, member `anc/EX_FULL-3d.dat`. Local SHA-256 of those exact 20,504 bytes is `9a9951ddfee7cfd921f8b51a628698d0fa63163377cd8587b031aae2ab0ed87f`, matching the earlier terminal-reported digest. Companion `.agr` files are still not included. This commit stores the published table and does not record a Baker profile moment or a new ToV scientific run.
+The synthetic tests remain synthetic. The audit test recomputes the committed table. The unmodified raw file is now committed at `donor_readmes/ancillary/arxiv-2409.20168v1/EX_FULL-3d.dat`. It was downloaded on 2026-12-02 from the arXiv source archive <https://arxiv.org/src/2409.20168v1>, member `anc/EX_FULL-3d.dat`. Local SHA-256 of those exact 20,504 bytes is `9a9951ddfee7cfd921f8b51a628698d0fa63163377cd8587b031aae2ab0ed87f`, matching the earlier terminal-reported digest. Companion `.agr` files are still not included. This commit stores the published table. Section 12.9 records the cylindrical integrals of that table and the comparison with the arXiv full-field and NP rows. The comparison does not reproduce either row, and it is not a new ToV scientific run.
+
+
+### 12.9. What the committed EX_FULL table can close
+
+The closures below use only the committed 20,504 bytes and the arXiv:2409.20168v1 TeX tables. They do not admit a ToV scientific result.
+
+| Item | Status | Why |
+| --- | --- | --- |
+| Column meaning and field kind | CLOSED | Header, 7×29 grid, full E_x. x_l is longitudinal; x_t is one signed transverse coordinate. |
+| +/- x_t odd part of this table | CLOSED | Exactly zero on every stored slice and on the midplane. This does not prove 2-D rotational symmetry. |
+| Full covariance model | CLOSED_NOT_AVAILABLE | One marginal ERR column, no ensemble series. No covariance is invented. Diagonal errors stay an incomplete approximation. |
+| Tail extrapolation | CLOSED_REFUSED | Nothing is added beyond the last measured node. |
+| Cutoff sensitivity inside the grid | CLOSED_COMPUTED | w is non-monotonic: 0.291, 0.425, 0.457, 0.356 fm at r≤0.5, 1, 1.5, 2 fm, and 0.341 fm on the full grid. √(I₂/2) moves from 0.553 GeV to 0.582 GeV. |
+| Independent check of Tables 2 and 3 | CLOSED_NOT_REPRODUCED | See the numbers below. |
+| Physical identification with the confining tube | OPEN | The mismatch cause is not identified. |
+| E_x^NP on this grid | OPEN | Companion .agr files are not in the repository. |
+
+Cylindrical midplane integral of the committed full E_x, d=6a=0.91218 fm, measure 2πr dr:
+
+- w = 0.3412018405600552 fm
+- √(I₂/2) = 0.5816852009903865 GeV
+
+arXiv table `stringandwidth`, same ensemble, full field: √σ_eff = 0.46500(12) GeV, w = 0.16(5) fm. Both differences exceed the quoted uncertainties. The NP row, √σ_eff = 0.35455(32) GeV and w = 0.56(14) fm, is a different field and is also not reproduced. The two bracketing slices x_l = 0.380076 fm and 0.532106 fm give √(I₂/2) = 0.600 and 0.563 GeV, so the mismatch is not created by the midpoint interpolation.
+
+The paper says the integrals are trapezoidal in d²x_t and does not publish the radial window, the treatment of negative wings, or the angular factor. One transverse line cannot rebuild a 2-D lattice sum, and the ancillary file has no smearing-step column. Those limits stay open. They are not repaired by choosing a measure that hits the table.

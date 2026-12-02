@@ -1,4 +1,5 @@
-"""Synthetic tests only; these are not a run on Baker ancillary data."""
+"""Synthetic tests, plus one audit of the committed EX_FULL-3d.dat. Not a ToV run."""
+import json
 import math
 import tempfile
 import unittest
@@ -105,6 +106,33 @@ class BakerExFullProfileTests(unittest.TestCase):
             self.assertEqual(result["geometry"]["longitudinal_midplane_x_l_fm"], 0.5)
             self.assertIn("1", result["tail_cutoff_sensitivity"])
             self.assertIn("2", result["tail_cutoff_sensitivity"])
+
+    def test_committed_table_audit_does_not_reproduce_published_rows(self):
+        dat = Path(__file__).resolve().parents[1] / "ancillary/arxiv-2409.20168v1/EX_FULL-3d.dat"
+        audit_path = dat.with_name("EX_FULL-3d.AUDIT.json")
+        result = recompute(dat, 0.91218)
+        obs = result["observables_full_E_x"]
+        sqrt_sigma = math.sqrt(obs["sigma_half_I2_full_E_x_GeV2"])
+        w = obs["w_second_moment_fm"]
+        self.assertEqual(result["source"]["sha256"], "9a9951ddfee7cfd921f8b51a628698d0fa63163377cd8587b031aae2ab0ed87f")
+        self.assertEqual(result["source"]["source_bytes"], 20504)
+        self.assertEqual(result["transverse_symmetry_diagnostic"]["odd_component_max_abs_GeV2"], 0.0)
+        audit = json.loads(audit_path.read_text(encoding="utf-8"))
+        published = audit["closures"]["published_table_comparison"]
+        self.assertEqual(published["status"], "CLOSED_NOT_REPRODUCED")
+        self.assertEqual(audit["closures"]["full_covariance_model"]["status"], "CLOSED_NOT_AVAILABLE")
+        self.assertEqual(audit["closures"]["tail_extrapolation"]["status"], "CLOSED_REFUSED")
+        self.assertTrue(audit["not_a_tov_scientific_run"])
+        stored = published["computed_cylindrical_midplane_full_E_x"]
+        self.assertAlmostEqual(sqrt_sigma, stored["sqrt_half_I2_GeV"], delta=1e-12)
+        self.assertAlmostEqual(w, stored["w_fm"], delta=1e-12)
+        full = published["paper_full_field"]
+        np_row = published["paper_nonperturbative_field"]
+        self.assertGreater(abs(sqrt_sigma - full["sqrt_sigma_eff_GeV"]), full["sqrt_sigma_eff_uncertainty_GeV"])
+        self.assertGreater(abs(w - full["w_fm"]), full["w_uncertainty_fm"])
+        self.assertGreater(abs(sqrt_sigma - np_row["sqrt_sigma_eff_GeV"]), np_row["sqrt_sigma_eff_uncertainty_GeV"])
+        self.assertGreater(abs(w - np_row["w_fm"]), np_row["w_uncertainty_fm"])
+        self.assertTrue(all(published["outside_quoted_uncertainty"].values()))
 
 
 if __name__ == "__main__":

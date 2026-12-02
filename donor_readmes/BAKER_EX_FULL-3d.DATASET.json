@@ -52,7 +52,7 @@
     },
     "field_kind": "FULL_E_X_NOT_E_X_NP",
     "payload_committed": true,
-    "payload_note": "The unmodified 20,504-byte ancillary file is committed at repository_path. It was downloaded on 2026-12-02 from https://arxiv.org/src/2409.20168v1, member anc/EX_FULL-3d.dat. SHA-256 was recomputed locally over those exact bytes and equals the earlier terminal-reported digest. Companion .agr files are still not included. Committing this table does not by itself record a Baker profile moment or a new ToV scientific run."
+    "payload_note": "The unmodified 20,504-byte ancillary file is committed at repository_path. It was downloaded on 2026-12-02 from https://arxiv.org/src/2409.20168v1, member anc/EX_FULL-3d.dat. SHA-256 was recomputed locally over those exact bytes and equals the earlier terminal-reported digest. Companion .agr files are still not included. EX_FULL-3d.AUDIT.json records the cylindrical integrals and a negative comparison with arXiv Tables 2 and 3. That audit is not a new ToV scientific run."
   },
   "grid_metadata_reported_by_user": {
     "grid_shape": [
@@ -121,5 +121,12 @@
     "symmetry_controls": "Compare +x_t and -x_t before forming their even average; retain the odd half-difference as a diagnostic.",
     "error_limit": "ERR E_x supplies marginal pointwise errors only; cross-coordinate covariance is not present. Any propagated errors from the script are diagonal/uncorrelated approximations.",
     "tail_control": "Report cutoff sensitivity at declared radial radii; no unmeasured-tail extrapolation is applied."
+  },
+  "audit_closure": {
+    "path": "donor_readmes/ancillary/arxiv-2409.20168v1/EX_FULL-3d.AUDIT.json",
+    "table_comparison": "CLOSED_NOT_REPRODUCED",
+    "covariance": "CLOSED_NOT_AVAILABLE",
+    "tail_extrapolation": "CLOSED_REFUSED",
+    "not_a_tov_scientific_run": true
   }
 }

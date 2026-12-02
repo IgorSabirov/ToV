@@ -1,0 +1,129 @@
+{
+  "schema": "tov-baker-ex-full-audit-closure-v1",
+  "not_a_tov_scientific_run": true,
+  "scientific_status_change": "none",
+  "input": {
+    "path": "donor_readmes/ancillary/arxiv-2409.20168v1/EX_FULL-3d.dat",
+    "sha256": "9a9951ddfee7cfd921f8b51a628698d0fa63163377cd8587b031aae2ab0ed87f",
+    "size_bytes": 20504,
+    "separation_fm": 0.91218,
+    "separation_note": "6*a with a=0.15203 fm. arXiv table prints d=0.912182 fm for the same row; the 0.000002 fm difference is not the source of the mismatch below.",
+    "longitudinal_midplane": {
+      "method": "linear_interpolation_between_adjacent_longitudinal_slices",
+      "target_x_l_fm": 0.45609,
+      "bracketing_x_l_fm": [
+        0.380076,
+        0.532106
+      ],
+      "linear_weights": [
+        0.5000065776491482,
+        0.4999934223508518
+      ],
+      "bracketing_half_difference_rms_GeV2": 0.0038128061900788313,
+      "bracketing_half_difference_max_abs_GeV2": 0.012158499999999989
+    }
+  },
+  "closures": {
+    "coordinate_and_field_kind": {
+      "status": "CLOSED",
+      "statement": "The committed table is full E_x on a longitudinal x_l by one signed transverse x_t, grid 7x29. It is not E_x^NP and not a Cartesian transverse x-y grid."
+    },
+    "odd_transverse_component": {
+      "status": "CLOSED",
+      "max_abs_on_midplane_GeV2": 0.0,
+      "max_abs_on_every_stored_slice_GeV2": 0.0,
+      "statement": "Every stored +/- x_t pair is exactly even. This is a property of the published table, not evidence of full transverse rotational symmetry."
+    },
+    "full_covariance_model": {
+      "status": "CLOSED_NOT_AVAILABLE",
+      "statement": "EX_FULL-3d.dat has one marginal ERR column and no ensemble series. A cross-point covariance cannot be built from this file. The script's diagonal propagation stays an incomplete approximation and is not promoted to a covariance model."
+    },
+    "tail_extrapolation": {
+      "status": "CLOSED_REFUSED",
+      "statement": "No functional tail beyond the last measured node is implemented or fitted. Cutoff sensitivity is computed inside the measured grid only."
+    },
+    "tail_cutoff_sensitivity": {
+      "status": "CLOSED_COMPUTED",
+      "values": {
+        "0.5": {
+          "w_fm": 0.29077589807732496,
+          "sqrt_half_I2_GeV": 0.5530746863096969,
+          "actual_r_max_fm": 0.456091
+        },
+        "1": {
+          "w_fm": 0.4252442094399704,
+          "sqrt_half_I2_GeV": 0.5813070144910438,
+          "actual_r_max_fm": 0.912182
+        },
+        "1.5": {
+          "w_fm": 0.45691078172329896,
+          "sqrt_half_I2_GeV": 0.5816276732492593,
+          "actual_r_max_fm": 1.368273
+        },
+        "2": {
+          "w_fm": 0.35618566831170717,
+          "sqrt_half_I2_GeV": 0.5816822402633376,
+          "actual_r_max_fm": 1.976394
+        }
+      }
+    },
+    "published_table_comparison": {
+      "status": "CLOSED_NOT_REPRODUCED",
+      "source": "arXiv:2409.20168v1 paper.tex tables stringandwidth (full E_x) and stringandwidth_NP. Row: 32^4, beta=6.3942, a=0.15203 fm, d=6 lattice units, d=0.912182 fm.",
+      "computed_cylindrical_midplane_full_E_x": {
+        "w_fm": 0.3412018405600552,
+        "w_diagonal_error_fm2_on_w2": 0.021073009928528116,
+        "sqrt_half_I2_GeV": 0.5816852009903865,
+        "half_I2_GeV2": 0.3383576730512263,
+        "half_I2_diagonal_error_GeV2": 0.0006778235581548183,
+        "A_IPR_fm2": 1.0674230337690134,
+        "measure": "2*pi*r*dr on the even radial profile; signed E retained in the width numerator and denominator"
+      },
+      "paper_full_field": {
+        "sqrt_sigma_eff_GeV": 0.465,
+        "sqrt_sigma_eff_uncertainty_GeV": 0.00012,
+        "w_fm": 0.16,
+        "w_uncertainty_fm": 0.05
+      },
+      "paper_nonperturbative_field": {
+        "sqrt_sigma_eff_GeV": 0.35455,
+        "sqrt_sigma_eff_uncertainty_GeV": 0.00032,
+        "w_fm": 0.56,
+        "w_uncertainty_fm": 0.14
+      },
+      "outside_quoted_uncertainty": {
+        "full_sqrt_sigma": true,
+        "full_w": true,
+        "np_sqrt_sigma": true,
+        "np_w": true
+      },
+      "bracketing_slices_also_outside_full_table_uncertainty": [
+        {
+          "x_l_fm": 0.380076,
+          "odd_component_max_abs_GeV2": 0.0,
+          "w_fm": 0.24032941388657553,
+          "sqrt_half_I2_GeV": 0.6002929724427676
+        },
+        {
+          "x_l_fm": 0.532106,
+          "odd_component_max_abs_GeV2": 0.0,
+          "w_fm": 0.42027948808171506,
+          "sqrt_half_I2_GeV": 0.5631238458434741
+        }
+      ],
+      "not_identified_as_cause": [
+        "The paper states a trapezoidal d^2 x_t integral but does not publish the radial window, the sign treatment, or the angular factor.",
+        "One transverse line cannot reconstruct a 2D lattice sum.",
+        "The ancillary grid has no smearing-step column, so it is not proven to be the exact integrand of the table.",
+        "Neither bracketing longitudinal slice reproduces the full-field table row, so midpoint interpolation is not the mismatch."
+      ]
+    }
+  },
+  "still_open": [
+    "Physical identification of this cylindrical integral with the published confining flux tube.",
+    "The cause of the Table 2/3 mismatch.",
+    "Transverse rotational symmetry beyond the exact +/- evenness of this one line.",
+    "The Monte Carlo covariance, which is absent from the ancillary file.",
+    "E_x^NP on this same grid. The companion .agr files are not in the repository."
+  ]
+}
