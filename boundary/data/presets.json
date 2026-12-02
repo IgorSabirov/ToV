@@ -1,5 +1,142 @@
 [
   {
+    "id": "law",
+    "title": "Закон",
+    "hint": "Λ режет переход",
+    "scheme": {
+      "spaces": {
+        "I": [
+          {
+            "id": "a1",
+            "name": "α₁",
+            "mark": "Я"
+          },
+          {
+            "id": "a2",
+            "name": "α₂",
+            "mark": "Я"
+          }
+        ],
+        "V": [
+          {
+            "id": "v1",
+            "name": "v₁",
+            "mark": ""
+          }
+        ],
+        "M": [
+          {
+            "id": "m1",
+            "name": "m₁",
+            "mark": ""
+          }
+        ],
+        "S": [
+          {
+            "id": "s1",
+            "name": "s₁",
+            "mark": ""
+          }
+        ]
+      },
+      "rels": {
+        "IV": [
+          "a1|v1"
+        ],
+        "VM": [
+          "v1|m1"
+        ],
+        "MS": [
+          "m1|s1"
+        ],
+        "SI": [
+          "s1|a2"
+        ]
+      },
+      "law": [
+        "a1|a1",
+        "a2|a2"
+      ]
+    },
+    "report": {
+      "counts": {
+        "alive": 0,
+        "sameMark": 0,
+        "sameState": 0,
+        "total": 2
+      },
+      "domains": {
+        "D1": [
+          "a1"
+        ],
+        "D2": [
+          "v1"
+        ],
+        "D3": [
+          "m1"
+        ],
+        "D4": [
+          "s1"
+        ]
+      },
+      "chain": [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "excludedShare": 0.3333333333333333,
+      "anyPositiveExclusion": true,
+      "totalChain": false,
+      "implicationHolds": true,
+      "pullAgrees": true,
+      "cutByLaw": 1,
+      "lawTotal": false,
+      "alphas": [
+        {
+          "id": "a1",
+          "name": "α₁",
+          "mark": "Я",
+          "omega": [],
+          "admitted": [
+            "α₂"
+          ],
+          "alive": false,
+          "sameMark": false,
+          "sameState": false,
+          "localJoin": true,
+          "inDomain": true,
+          "kept": false,
+          "witness": [
+            "α₁",
+            "v₁",
+            "m₁",
+            "s₁",
+            "α₂"
+          ]
+        },
+        {
+          "id": "a2",
+          "name": "α₂",
+          "mark": "Я",
+          "omega": [],
+          "admitted": [],
+          "alive": false,
+          "sameMark": false,
+          "sameState": false,
+          "localJoin": false,
+          "inDomain": false,
+          "kept": false,
+          "witness": null
+        }
+      ]
+    }
+  },
+  {
     "id": "label",
     "title": "Та же метка",
     "hint": "(c) без (b)",
@@ -52,7 +189,13 @@
         "SI": [
           "s1|a2"
         ]
-      }
+      },
+      "law": [
+        "a1|a1",
+        "a1|a2",
+        "a2|a1",
+        "a2|a2"
+      ]
     },
     "report": {
       "counts": {
@@ -90,6 +233,8 @@
       "totalChain": false,
       "implicationHolds": true,
       "pullAgrees": true,
+      "cutByLaw": 0,
+      "lawTotal": true,
       "alphas": [
         {
           "id": "a1",
@@ -98,11 +243,15 @@
           "omega": [
             "α₂"
           ],
+          "admitted": [
+            "α₂"
+          ],
           "alive": true,
           "sameMark": true,
           "sameState": false,
           "localJoin": true,
           "inDomain": true,
+          "kept": true,
           "witness": [
             "α₁",
             "v₁",
@@ -116,11 +265,13 @@
           "name": "α₂",
           "mark": "Я",
           "omega": [],
+          "admitted": [],
           "alive": false,
           "sameMark": false,
           "sameState": false,
           "localJoin": false,
           "inDomain": false,
+          "kept": false,
           "witness": null
         }
       ]
@@ -179,7 +330,13 @@
         "SI": [
           "s1|a2"
         ]
-      }
+      },
+      "law": [
+        "a1|a1",
+        "a1|a2",
+        "a2|a1",
+        "a2|a2"
+      ]
     },
     "report": {
       "counts": {
@@ -217,6 +374,8 @@
       "totalChain": false,
       "implicationHolds": true,
       "pullAgrees": true,
+      "cutByLaw": 0,
+      "lawTotal": true,
       "alphas": [
         {
           "id": "a1",
@@ -225,11 +384,15 @@
           "omega": [
             "α₂"
           ],
+          "admitted": [
+            "α₂"
+          ],
           "alive": true,
           "sameMark": false,
           "sameState": false,
           "localJoin": true,
           "inDomain": true,
+          "kept": true,
           "witness": [
             "α₁",
             "v₁",
@@ -243,11 +406,13 @@
           "name": "α₂",
           "mark": "ω",
           "omega": [],
+          "admitted": [],
           "alive": false,
           "sameMark": false,
           "sameState": false,
           "localJoin": false,
           "inDomain": false,
+          "kept": false,
           "witness": null
         }
       ]
@@ -306,7 +471,13 @@
         "SI": [
           "s1|a1"
         ]
-      }
+      },
+      "law": [
+        "a1|a1",
+        "a1|a2",
+        "a2|a1",
+        "a2|a2"
+      ]
     },
     "report": {
       "counts": {
@@ -344,6 +515,8 @@
       "totalChain": false,
       "implicationHolds": true,
       "pullAgrees": true,
+      "cutByLaw": 0,
+      "lawTotal": true,
       "alphas": [
         {
           "id": "a1",
@@ -352,11 +525,15 @@
           "omega": [
             "α₁"
           ],
+          "admitted": [
+            "α₁"
+          ],
           "alive": true,
           "sameMark": true,
           "sameState": true,
           "localJoin": true,
           "inDomain": true,
+          "kept": true,
           "witness": [
             "α₁",
             "v₁",
@@ -370,11 +547,13 @@
           "name": "α₂",
           "mark": "Я",
           "omega": [],
+          "admitted": [],
           "alive": false,
           "sameMark": false,
           "sameState": false,
           "localJoin": false,
           "inDomain": false,
+          "kept": false,
           "witness": null
         }
       ]
@@ -445,7 +624,13 @@
         "SI": [
           "s1|a2"
         ]
-      }
+      },
+      "law": [
+        "a1|a1",
+        "a1|a2",
+        "a2|a1",
+        "a2|a2"
+      ]
     },
     "report": {
       "counts": {
@@ -483,6 +668,8 @@
       "totalChain": false,
       "implicationHolds": true,
       "pullAgrees": true,
+      "cutByLaw": 0,
+      "lawTotal": true,
       "alphas": [
         {
           "id": "a1",
@@ -491,11 +678,15 @@
           "omega": [
             "α₂"
           ],
+          "admitted": [
+            "α₂"
+          ],
           "alive": true,
           "sameMark": false,
           "sameState": false,
           "localJoin": true,
           "inDomain": true,
+          "kept": true,
           "witness": [
             "α₁",
             "v₁",
@@ -509,11 +700,13 @@
           "name": "α₂",
           "mark": "ω",
           "omega": [],
+          "admitted": [],
           "alive": false,
           "sameMark": false,
           "sameState": false,
           "localJoin": true,
           "inDomain": false,
+          "kept": false,
           "witness": null
         }
       ]
@@ -599,7 +792,13 @@
           "s2|a1",
           "s2|a2"
         ]
-      }
+      },
+      "law": [
+        "a1|a1",
+        "a1|a2",
+        "a2|a1",
+        "a2|a2"
+      ]
     },
     "report": {
       "counts": {
@@ -641,6 +840,8 @@
       "totalChain": true,
       "implicationHolds": true,
       "pullAgrees": true,
+      "cutByLaw": 0,
+      "lawTotal": true,
       "alphas": [
         {
           "id": "a1",
@@ -650,11 +851,16 @@
             "α₁",
             "α₂"
           ],
+          "admitted": [
+            "α₁",
+            "α₂"
+          ],
           "alive": true,
           "sameMark": true,
           "sameState": true,
           "localJoin": true,
           "inDomain": true,
+          "kept": true,
           "witness": [
             "α₁",
             "v₁",
@@ -671,11 +877,16 @@
             "α₁",
             "α₂"
           ],
+          "admitted": [
+            "α₁",
+            "α₂"
+          ],
           "alive": true,
           "sameMark": true,
           "sameState": true,
           "localJoin": true,
           "inDomain": true,
+          "kept": true,
           "witness": [
             "α₂",
             "v₁",

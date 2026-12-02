@@ -13,6 +13,7 @@ import {
   removeAtom,
   renameAtom,
   setMark,
+  toggleLaw,
   togglePair,
   transpositionHomogeneous,
   type LevelId,
@@ -33,8 +34,8 @@ function pct(n: number): string {
 }
 
 export function SchemeApp() {
-  const [scheme, setScheme] = useState<Scheme>(() => presetById("label"));
-  const [preset, setPreset] = useState<PresetId | "custom">("label");
+  const [scheme, setScheme] = useState<Scheme>(() => presetById("law"));
+  const [preset, setPreset] = useState<PresetId | "custom">("law");
   const [rel, setRel] = useState<RelId>("SI");
   const [selected, setSelected] = useState("a1");
   const [swapL, setSwapL] = useState("");
@@ -123,8 +124,8 @@ export function SchemeApp() {
           <span className="italic">Граница</span>
         </h1>
         <p className="mt-3 max-w-2xl text-base text-muted">
-          Не уровень производит следующий. Граничное — пара каналов и отношение
-          допустимости между ними. Стрелка ограничивает, а не толкает.
+          Четыре перехода только допускают пары соседних уровней. Пятый объект — не ещё одна стрелка:
+          закон Λ лежит на одном пространстве X<sub>Я</sub>. Реализация — это R_chain ∩ Λ.
         </p>
       </header>
 
@@ -167,7 +168,9 @@ export function SchemeApp() {
               ? "Хотя бы одно отношение исключает множество положительной считающей меры."
               : "Исключений нет."}
           {report.implicationHolds ? " Импликация (b) ⇒ (c) ⇒ (a) держится." : " Импликация нарушена — ошибка схемы."}
-          {report.pullAgrees ? " Протяжка совпала с dom R_chain." : " Протяжка разошлась с dom — ошибка схемы."}
+          {report.lawTotal
+            ? " Закон Λ тотален: он записан, но ничего не отличает от четырёх переходов."
+            : ` Закон срезает ${report.cutByLaw} ${report.cutByLaw === 1 ? "пару" : "пары"}, которые переходы допускают.`}
         </p>
       </section>
 
@@ -203,9 +206,11 @@ export function SchemeApp() {
         <p className="mt-3 max-w-3xl text-sm text-muted">
           Обе пластины Я — одно пространство X<sub>Я</sub>. Слева канал, который задаёт границу;
           справа — канал реализаций. Точка на V, M, S и на левом Я — состояние дожило при обратной
-          протяжке. На правом Я точка — элемент Ω выбранного α.
+          протяжке. На правом Я точка — элемент Ω после закона.
         </p>
       </section>
+
+      <LawMatrix scheme={scheme} cut={report.cutByLaw} total={report.lawTotal} onToggle={(from, to) => edit(toggleLaw(scheme, from, to))} />
 
       <div className="grid items-start gap-6 lg:grid-cols-2">
         <section aria-label="Редактор отношения" className="rounded-card border border-line bg-surface p-4 sm:p-5">
@@ -331,7 +336,9 @@ export function SchemeApp() {
                 <span className="font-mono text-xs text-muted">J = {a.mark || "—"}</span>
               </button>
               <p className="mt-2 font-mono text-sm text-fg">
-                Ω = {a.omega.length ? a.omega.map((i) => i.name).join(", ") : "∅"}
+                переходы {a.admitted.length ? a.admitted.map((i) => i.name).join(", ") : "∅"}
+                {" → Λ "}
+                {a.omega.length ? a.omega.map((i) => i.name).join(", ") : "∅"}
               </p>
               <div className="mt-3 flex flex-wrap gap-2">
                 <Flag on={a.alive} text="(a) цепь" />
@@ -341,6 +348,7 @@ export function SchemeApp() {
               {a.witness ? (
                 <p className="mt-3 font-mono text-xs leading-relaxed text-muted">
                   {a.name} → {a.witness.v.name} → {a.witness.m.name} → {a.witness.s.name} → {a.witness.i.name}
+                  {a.kept ? "" : " · закон не принимает"}
                 </p>
               ) : null}
               {a.localJoin && !a.inDomain ? (
@@ -355,7 +363,7 @@ export function SchemeApp() {
           ))}
 
           <div className="overflow-x-auto rounded-card border border-line bg-surface p-4">
-            <h3 className="mb-3 text-sm text-fg">Матрица R_chain</h3>
+            <h3 className="mb-3 text-sm text-fg">R_chain ∩ Λ</h3>
             <table className="border-separate border-spacing-1">
               <thead>
                 <tr>
@@ -372,18 +380,23 @@ export function SchemeApp() {
                   <tr key={row.id}>
                     <th className="pr-2 text-right font-mono text-xs font-normal text-muted">{row.name}</th>
                     {scheme.spaces.I.map((col, c) => {
-                      const on = report.chain[r][c];
+                      const admitted = report.chain[r][c];
+                      const kept = report.realized[r][c];
                       const diag = r === c;
                       return (
                         <td key={col.id}>
                           <span
                             className={
                               "flex size-11 items-center justify-center rounded-md font-mono text-xs " +
-                              (on ? "bg-brass text-ink" : "bg-raised text-faint") +
+                              (kept
+                                ? "bg-brass text-ink"
+                                : admitted
+                                  ? "bg-clay text-ink"
+                                  : "bg-raised text-faint") +
                               (diag ? " ring-1 ring-brass ring-inset" : "")
                             }
                           >
-                            {on ? "1" : "0"}
+                            {kept ? "1" : admitted ? "Λ" : "0"}
                           </span>
                         </td>
                       );
@@ -392,7 +405,9 @@ export function SchemeApp() {
                 ))}
               </tbody>
             </table>
-            <p className="mt-3 text-xs text-faint">Кольцо — диагональ. Единица на ней и есть (b).</p>
+            <p className="mt-3 text-xs text-faint">
+              Латунь — пара пережила закон. Глина — четыре перехода её допускают, Λ отказывает. Кольцо — диагональ.
+            </p>
           </div>
         </section>
       </div>
@@ -475,6 +490,78 @@ export function SchemeApp() {
         Граничное ≠ начальное условие ≠ динамический закон.
       </footer>
     </main>
+  );
+}
+
+function LawMatrix({
+  scheme,
+  cut,
+  total,
+  onToggle,
+}: {
+  scheme: Scheme;
+  cut: number;
+  total: boolean;
+  onToggle: (from: string, to: string) => void;
+}) {
+  const pairs = new Set(
+    scheme.law ??
+      scheme.spaces.I.flatMap((a) => scheme.spaces.I.map((b) => `${a.id}|${b.id}`)),
+  );
+  return (
+    <section aria-label="Закон" className="mb-6 rounded-card border border-line bg-surface p-4 sm:p-5">
+      <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2">
+        <h2 className="font-serif text-2xl text-fg">
+          Λ <span className="text-base text-muted">закон на X_Я</span>
+        </h2>
+        <p className="font-mono text-xs text-faint">{total ? "тотален" : `срезано ${cut}`}</p>
+      </div>
+      <p className="mb-4 max-w-3xl text-sm text-muted">
+        Это не пятый переход и не R_SI. Четыре R связывают разные уровни. Закон связывает два канала одного Я.
+        Пара композиции остаётся только если она есть и в Λ.
+      </p>
+      <div className="overflow-x-auto">
+        <table className="border-separate border-spacing-1">
+          <thead>
+            <tr>
+              <th className="w-16" />
+              {scheme.spaces.I.map((c) => (
+                <th key={c.id} className="px-1 pb-1 text-center font-mono text-xs font-normal text-muted">
+                  {c.name}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {scheme.spaces.I.map((row) => (
+              <tr key={row.id}>
+                <th className="pr-2 text-right font-mono text-xs font-normal text-muted">{row.name}</th>
+                {scheme.spaces.I.map((col) => {
+                  const on = pairs.has(`${row.id}|${col.id}`);
+                  return (
+                    <td key={col.id}>
+                      <button
+                        type="button"
+                        aria-pressed={on}
+                        aria-label={`закон ${row.name}, ${col.name}: ${on ? "принят" : "исключён"}`}
+                        onClick={() => onToggle(row.id, col.id)}
+                        className={
+                          "flex size-11 items-center justify-center rounded-md font-mono text-xs transition-colors " +
+                          (on ? "bg-brass text-ink" : "bg-raised text-faint") +
+                          (row.id === col.id ? " ring-1 ring-brass ring-inset" : "")
+                        }
+                      >
+                        {on ? "1" : "0"}
+                      </button>
+                    </td>
+                  );
+                })}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
   );
 }
 

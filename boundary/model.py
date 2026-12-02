@@ -71,20 +71,37 @@ def analyze(scheme: dict) -> dict:
         [_witness(scheme, row["id"], col["id"]) for col in eye]
         for row in eye
     ]
+    law = set(scheme["law"]) if isinstance(scheme.get("law"), list) else {
+        f"{a['id']}|{b['id']}" for a in eye for b in eye
+    }
+    realized = [
+        [bit and f"{row['id']}|{col['id']}" in law for col, bit in zip(eye, row_bits)]
+        for row, row_bits in zip(eye, chain)
+    ]
+    cut = sum(
+        1
+        for row_bits, kept in zip(chain, realized)
+        for bit, stay in zip(row_bits, kept)
+        if bit and not stay
+    )
     alphas = []
     for index, alpha in enumerate(eye):
-        omega = [atom["name"] for atom, bit in zip(eye, chain[index]) if bit]
+        admitted = [atom["name"] for atom, bit in zip(eye, chain[index]) if bit]
+        omega = [atom["name"] for atom, bit in zip(eye, realized[index]) if bit]
         image = [atom for atom in vacuum if _has(rels["IV"], alpha["id"], atom["id"])]
         alphas.append(
             {
                 "id": alpha["id"],
                 "name": alpha["name"],
                 "alive": bool(omega),
-                "sameMark": any(atom["mark"] == alpha["mark"] for atom, bit in zip(eye, chain[index]) if bit),
-                "sameState": chain[index][index],
+                "sameMark": any(
+                    atom["mark"] == alpha["mark"] for atom, bit in zip(eye, realized[index]) if bit
+                ),
+                "sameState": realized[index][index],
                 "localJoin": any(atom["id"] in dom_vm for atom in image),
                 "inDomain": alpha["id"] in d1_set,
                 "omega": omega,
+                "admitted": admitted,
             }
         )
 
@@ -109,6 +126,7 @@ def analyze(scheme: dict) -> dict:
         "alphas": alphas,
         "domains": {"D1": d1, "D2": d2, "D3": d3, "D4": d4},
         "chain": chain,
+        "cutByLaw": cut,
         "excludedShare": 0 if possible_pairs == 0 else excluded_pairs / possible_pairs,
         "totalChain": all(
             _density_excluded(scheme, rel_id) == 0 and _possible(scheme, rel_id) > 0

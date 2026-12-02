@@ -59,7 +59,14 @@ def main() -> None:
     # A total chain makes (a) true and statistically empty.
     assert total["totalChain"] and total["excludedShare"] == 0
     assert total["counts"]["alive"] == total["counts"]["total"]
-    print("boundary chain: 5 schemes agree")
+    assert total["cutByLaw"] == 0
+
+    ruled = analyze(by_id["law"]["scheme"])
+    # Four transitions reach α2. The diagonal law refuses that pair.
+    assert ruled["chain"] == [[False, True], [False, False]]
+    assert ruled["counts"] == {"alive": 0, "sameMark": 0, "sameState": 0, "total": 2}
+    assert ruled["cutByLaw"] == 1
+    print("boundary chain: schemes agree, and the law is not a fifth transition")
 
 
 if __name__ == "__main__":

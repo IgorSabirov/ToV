@@ -19,6 +19,12 @@ export type Scheme = {
   spaces: Record<LevelId, Atom[]>;
   /** Keys `${fromId}|${toId}`. Ids never contain "|". */
   rels: Record<RelId, string[]>;
+  /**
+   * Fifth object: a law on one space, Λ ⊆ X_Я × X_Я.
+   * Not a fifth transition. Realization is R_chain ∩ Λ.
+   * Missing law means the total relation (the law cuts nothing).
+   */
+  law?: string[];
 };
 
 export const LEVEL_ORDER: LevelId[] = ["I", "V", "M", "S"];
@@ -79,11 +85,16 @@ function atom(id: string, name: string, mark = ""): Atom {
   return { id, name, mark };
 }
 
+function totalLaw(eye: Atom[]): string[] {
+  return eye.flatMap((a) => eye.map((b) => pairKey(a.id, b.id)));
+}
+
 function scheme(
   spaces: Record<LevelId, Atom[]>,
   rels: Record<RelId, string[]>,
+  law?: string[],
 ): Scheme {
-  return { spaces, rels };
+  return { spaces, rels, law: law ?? totalLaw(spaces.I) };
 }
 
 /** (a) holds, (c) fails, (b) fails: the chain returns a different mark. */
@@ -177,9 +188,34 @@ export function presetTotal(): Scheme {
   );
 }
 
-export type PresetId = "label" | "foreign" | "diagonal" | "deadend" | "total";
+/** Transitions reach another state. The law is only the diagonal, so the path is refused. */
+export function presetLaw(): Scheme {
+  return scheme(
+    {
+      I: [atom("a1", "α₁", "Я"), atom("a2", "α₂", "Я")],
+      V: [atom("v1", "v₁")],
+      M: [atom("m1", "m₁")],
+      S: [atom("s1", "s₁")],
+    },
+    {
+      IV: ["a1|v1"],
+      VM: ["v1|m1"],
+      MS: ["m1|s1"],
+      SI: ["s1|a2"],
+    },
+    ["a1|a1", "a2|a2"],
+  );
+}
+
+export type PresetId = "law" | "label" | "foreign" | "diagonal" | "deadend" | "total";
 
 export const PRESETS: { id: PresetId; title: string; hint: string; build: () => Scheme }[] = [
+  {
+    id: "law",
+    title: "Закон",
+    hint: "Λ режет переход",
+    build: presetLaw,
+  },
   {
     id: "label",
     title: "Та же метка",
@@ -255,17 +291,22 @@ export type AlphaReport = {
   id: string;
   name: string;
   mark: string;
+  /** What the four transitions admit, before the law. */
+  admitted: Atom[];
+  /** R_chain ∩ Λ. */
   omega: Atom[];
-  /** (a) chain survives */
+  /** (a) after the law */
   alive: boolean;
-  /** (c) some realization carries the same mark */
+  /** (c) after the law */
   sameMark: boolean;
-  /** (b) (α, α) lies on the chain */
+  /** (b) after the law */
   sameState: boolean;
-  /** Ω_V(α) ∩ dom R_VM ≠ ∅ — first step only */
+  /** Ω_V(α) ∩ dom R_VM ≠ ∅ — first step only, transitions only */
   localJoin: boolean;
   inDomain: boolean;
   witness: Witness | null;
+  /** The shown transition path survives Λ. */
+  kept: boolean;
 };
 
 export type Density = {
@@ -283,6 +324,11 @@ export type Report = {
   reached: string[];
   /** Boolean matrix of R_chain over X_I, row-major, in space order. */
   chain: boolean[][];
+  /** R_chain ∩ Λ, same index order as chain. */
+  realized: boolean[][];
+  /** Pairs the transitions admit and the law refuses. */
+  cutByLaw: number;
+  lawTotal: boolean;
   density: Record<RelId, Density>;
   excludedShare: number;
   anyPositiveExclusion: boolean;
@@ -324,20 +370,33 @@ export function analyze(s: Scheme): Report {
   const chain: boolean[][] = I.map((row) =>
     I.map((col) => oneWitness(s, row.id, col) !== null),
   );
+  const law = new Set(s.law ?? totalLaw(I));
+  const realized: boolean[][] = I.map((row, r) =>
+    I.map((col, c) => chain[r][c] && law.has(pairKey(row.id, col.id))),
+  );
+  let cutByLaw = 0;
+  for (let r = 0; r < I.length; r++) {
+    for (let c = 0; c < I.length; c++) {
+      if (chain[r][c] && !realized[r][c]) cutByLaw += 1;
+    }
+  }
 
   const alphas: AlphaReport[] = I.map((alpha, row) => {
-    const omega = I.filter((_, col) => chain[row][col]);
+    const admitted = I.filter((_, col) => chain[row][col]);
+    const omega = I.filter((_, col) => realized[row][col]);
     const alive = omega.length > 0;
-    const sameState = chain[row][row];
+    const sameState = realized[row][row];
     const sameMark = omega.some((i) => i.mark === alpha.mark);
     const locals = imageOf(s.rels.IV, alpha.id, V);
     const localJoin = locals.some((v) => domVM.has(v.id));
-    const preferred = chain[row][row] ? alpha : omega[0];
+    const preferred = chain[row][row] ? alpha : admitted[0];
     const witness = preferred ? oneWitness(s, alpha.id, preferred) : null;
+    const kept = preferred ? omega.some((i) => i.id === preferred.id) : false;
     return {
       id: alpha.id,
       name: alpha.name,
       mark: alpha.mark,
+      admitted,
       omega,
       alive,
       sameMark,
@@ -345,6 +404,7 @@ export function analyze(s: Scheme): Report {
       localJoin,
       inDomain: d1set.has(alpha.id),
       witness,
+      kept,
     };
   });
 
@@ -382,6 +442,9 @@ export function analyze(s: Scheme): Report {
     domains: { D1: d1, D2: d2, D3: d3, D4: d4 },
     reached,
     chain,
+    realized,
+    cutByLaw,
+    lawTotal: I.every((row) => I.every((col) => law.has(pairKey(row.id, col.id)))),
     density,
     excludedShare: possiblePairs === 0 ? 0 : excludedPairs / possiblePairs,
     anyPositiveExclusion: REL_ORDER.some((id) => density[id].excluded > 0),
@@ -420,7 +483,11 @@ export function removeAtom(s: Scheme, level: LevelId, id: string): Scheme {
       return a !== id && b !== id;
     });
   }
-  return { spaces, rels };
+  const law = (s.law ?? totalLaw(s.spaces.I)).filter((key) => {
+    const [a, b] = key.split("|");
+    return a !== id && b !== id;
+  });
+  return { spaces, rels, law };
 }
 
 export function renameAtom(s: Scheme, level: LevelId, id: string, name: string): Scheme {
@@ -441,6 +508,13 @@ export function setMark(s: Scheme, id: string, mark: string): Scheme {
       I: s.spaces.I.map((a) => (a.id === id ? { ...a, mark } : a)),
     },
   };
+}
+
+export function toggleLaw(s: Scheme, from: string, to: string): Scheme {
+  const key = pairKey(from, to);
+  const cur = s.law ?? totalLaw(s.spaces.I);
+  const next = cur.includes(key) ? cur.filter((k) => k !== key) : [...cur, key];
+  return { ...s, law: next };
 }
 
 export function togglePair(s: Scheme, rel: RelId, from: string, to: string): Scheme {
@@ -482,6 +556,10 @@ export function isScheme(value: unknown): value is Scheme {
   for (const rel of REL_ORDER) {
     if (!Array.isArray(v.rels[rel])) return false;
     if (v.rels[rel].some((k) => typeof k !== "string" || !k.includes("|"))) return false;
+  }
+  if (v.law !== undefined) {
+    if (!Array.isArray(v.law)) return false;
+    if (v.law.some((k) => typeof k !== "string" || !k.includes("|"))) return false;
   }
   return true;
 }
