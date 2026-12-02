@@ -1,0 +1,6 @@
+Path,Git_blob_SHA,Size_bytes,Type
+"analysis/CCC_TL_REVIEW_20261112/ALGEBRA_CHECK.json","86bf7290eb5f1584ec5b49b3a67072628de6b641","715","file"
+"analysis/CCC_TL_REVIEW_20261112/NEIGHBOR_REVIEW.txt","aecee5f416741181decf0417bea8a6ac3a9cfc7f","83732","file"
+"analysis/CCC_TL_REVIEW_20261112/REPORT.md","cc93815ef32a48fc6da335a0f47e644f30985d86","20806","file"
+"analysis/CCC_TL_REVIEW_20261112/SOURCES.json","41eea31833bb61f41f364c8b5ca5350d8e606ca7","2406","file"
+"analysis/CCC_TL_REVIEW_20261112/verify_algebra.py","b667003b0442dbd6dd52ce0e20a3016b619da13e","2117","file"

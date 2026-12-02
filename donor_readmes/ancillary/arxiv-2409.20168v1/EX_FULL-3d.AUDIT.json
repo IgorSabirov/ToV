@@ -1,0 +1,340 @@
+{
+  "schema": "tov-baker-ex-full-audit-closure-v1",
+  "not_a_tov_scientific_run": true,
+  "scientific_status_change": "none",
+  "input": {
+    "path": "donor_readmes/ancillary/arxiv-2409.20168v1/EX_FULL-3d.dat",
+    "sha256": "9a9951ddfee7cfd921f8b51a628698d0fa63163377cd8587b031aae2ab0ed87f",
+    "size_bytes": 20504,
+    "separation_fm": 0.91218,
+    "separation_note": "6*a with a=0.15203 fm. arXiv table prints d=0.912182 fm for the same row; the 0.000002 fm difference is not the source of the mismatch below.",
+    "longitudinal_midplane": {
+      "method": "linear_interpolation_between_adjacent_longitudinal_slices",
+      "target_x_l_fm": 0.45609,
+      "bracketing_x_l_fm": [
+        0.380076,
+        0.532106
+      ],
+      "linear_weights": [
+        0.5000065776491482,
+        0.4999934223508518
+      ],
+      "bracketing_half_difference_rms_GeV2": 0.0038128061900788313,
+      "bracketing_half_difference_max_abs_GeV2": 0.012158499999999989
+    }
+  },
+  "closures": {
+    "coordinate_and_field_kind": {
+      "status": "CLOSED",
+      "statement": "The committed table is full E_x on a longitudinal x_l by one signed transverse x_t, grid 7x29. It is not E_x^NP and not a Cartesian transverse x-y grid."
+    },
+    "odd_transverse_component": {
+      "status": "CLOSED",
+      "max_abs_on_midplane_GeV2": 0,
+      "max_abs_on_every_stored_slice_GeV2": 0,
+      "statement": "Every stored +/- x_t pair is exactly even. This is a property of the published table, not evidence of full transverse rotational symmetry."
+    },
+    "full_covariance_model": {
+      "status": "CLOSED_NOT_AVAILABLE",
+      "statement": "EX_FULL-3d.dat has one marginal ERR column and no ensemble series. A cross-point covariance cannot be built from this file. The script's diagonal propagation stays an incomplete approximation and is not promoted to a covariance model."
+    },
+    "tail_extrapolation": {
+      "status": "CLOSED_REFUSED",
+      "statement": "No functional tail beyond the last measured node is implemented or fitted. Cutoff sensitivity is computed inside the measured grid only."
+    },
+    "tail_cutoff_sensitivity": {
+      "status": "CLOSED_COMPUTED",
+      "values": {
+        "1": {
+          "w_fm": 0.4252442094399704,
+          "sqrt_half_I2_GeV": 0.5813070144910438,
+          "actual_r_max_fm": 0.912182
+        },
+        "2": {
+          "w_fm": 0.35618566831170717,
+          "sqrt_half_I2_GeV": 0.5816822402633376,
+          "actual_r_max_fm": 1.976394
+        },
+        "0.5": {
+          "w_fm": 0.29077589807732496,
+          "sqrt_half_I2_GeV": 0.5530746863096969,
+          "actual_r_max_fm": 0.456091
+        },
+        "1.5": {
+          "w_fm": 0.45691078172329896,
+          "sqrt_half_I2_GeV": 0.5816276732492593,
+          "actual_r_max_fm": 1.368273
+        }
+      }
+    },
+    "published_table_comparison": {
+      "status": "CLOSED_NOT_REPRODUCED",
+      "source": "arXiv:2409.20168v1 paper.tex tables stringandwidth (full E_x) and stringandwidth_NP. Row: 32^4, beta=6.3942, a=0.15203 fm, d=6 lattice units, d=0.912182 fm.",
+      "computed_cylindrical_midplane_full_E_x": {
+        "w_fm": 0.3412018405600552,
+        "w_diagonal_error_fm2_on_w2": 0.021073009928528116,
+        "sqrt_half_I2_GeV": 0.5816852009903865,
+        "half_I2_GeV2": 0.3383576730512263,
+        "half_I2_diagonal_error_GeV2": 0.0006778235581548183,
+        "A_IPR_fm2": 1.0674230337690134,
+        "measure": "2*pi*r*dr on the even radial profile; signed E retained in the width numerator and denominator"
+      },
+      "paper_full_field": {
+        "sqrt_sigma_eff_GeV": 0.465,
+        "sqrt_sigma_eff_uncertainty_GeV": 0.00012,
+        "w_fm": 0.16,
+        "w_uncertainty_fm": 0.05
+      },
+      "paper_nonperturbative_field": {
+        "sqrt_sigma_eff_GeV": 0.35455,
+        "sqrt_sigma_eff_uncertainty_GeV": 0.00032,
+        "w_fm": 0.56,
+        "w_uncertainty_fm": 0.14
+      },
+      "outside_quoted_uncertainty": {
+        "full_sqrt_sigma": true,
+        "full_w": true
+      },
+      "bracketing_slices_also_outside_full_table_uncertainty": [
+        {
+          "x_l_fm": 0.380076,
+          "odd_component_max_abs_GeV2": 0,
+          "w_fm": 0.24032941388657553,
+          "sqrt_half_I2_GeV": 0.6002929724427676
+        },
+        {
+          "x_l_fm": 0.532106,
+          "odd_component_max_abs_GeV2": 0,
+          "w_fm": 0.42027948808171506,
+          "sqrt_half_I2_GeV": 0.5631238458434741
+        }
+      ],
+      "not_identified_as_cause": [
+        "The raw EX_FULL-3d.dat cylindrical reconstruction disagrees with the author-integrated full-E_x Grace result; the cause remains unidentified.",
+        "The exact finite radial window and endpoint convention used for the published integration are not specified in the inspected article text.",
+        "The 2*pi*r dr measure follows from the cylindrical-symmetry assumption; it is not a free adjustable coefficient. The 1/2 in sigma_eff yields pi*integral r E^2 dr, and the common angular factor cancels in w.",
+        "Negative outer values can strongly change w because the signed numerator has r^3 E(r); clipping or absolute value are diagnostics, not the inferred author prescription.",
+        "The 2025 paper chooses the HYP3d step count at the per-x_t maximum of E_x. The raw .dat does not store those per-coordinate step counts.",
+        "One transverse line does not reconstruct the full transverse angular dependence.",
+        "The NP scalar integrated outputs are now confirmed, but the NP spatial profile grid remains unavailable from EX_FULL-3d.dat and unparsed in the candidate profile ancillary files."
+      ],
+      "comparison_scope": "EX_FULL-3d.dat contains full E_x. Its cylindrical reconstruction can be compared only with the full-field Table 3 row. The NP Table 2 row is not a comparator for this input. The separate author Grace integrated outputs now independently reproduce both full and NP table rows.",
+      "author_grace_integrals": {
+        "status": "AUTHOR_OUTPUTS_VERIFIED_FROM_COMMITTED_GRACE_FILES",
+        "separation_fm": 0.912182,
+        "width_file": {
+          "path": "donor_readmes/ancillary/arxiv-2409.20168v1/width_from_integral.agr",
+          "size_bytes": 10682,
+          "sha256": "eb6cde15b32f2454c8a7dafdfd6f7f2cc9613c6fe81d3c51a1bab2cf7414ffc3",
+          "git_blob_sha": "307763597ae28b365330afd459782b51d1f11aef",
+          "datasets": {
+            "G0.S2_full_E_x": {
+              "w_fm": 0.158464,
+              "error_fm": 0.05371,
+              "legend": "from E_x at midplane",
+              "author_comment_path": "INTEGRALS_EVALUATION-ExFULL/width_from_integral.dat"
+            },
+            "G0.S0_E_x_NP": {
+              "w_fm": 0.564672,
+              "error_fm": 0.143845,
+              "legend": "from E_x^NP at midplane",
+              "author_comment_path": "INTEGRALS_EVALUATION-ExNP/width_from_integral.dat"
+            }
+          }
+        },
+        "sqrt_sigma_file": {
+          "path": "donor_readmes/ancillary/arxiv-2409.20168v1/sqrtstring_from_integral.agr",
+          "size_bytes": 10706,
+          "sha256": "b9c775a7b754e7ff1d0ba8aeaebfea22a923a61304ad3f861e900ab4c2dd8ee6",
+          "git_blob_sha": "fc8e3211b7c0369fedd772d4232879ffa3cbee47",
+          "datasets": {
+            "G0.S2_full_E_x": {
+              "sqrt_sigma_eff_GeV": 0.464997,
+              "error_GeV": 0.000124,
+              "legend": "from E_x at midplane"
+            },
+            "G0.S0_E_x_NP": {
+              "sqrt_sigma_eff_GeV": 0.354552,
+              "error_GeV": 0.000319,
+              "legend": "from E_x^NP at midplane"
+            }
+          }
+        },
+        "table_rounding_check": {
+          "full_width": "0.158464 ± 0.05371 fm -> 0.16(5) fm",
+          "full_sqrt_sigma": "0.464997 ± 0.000124 GeV -> 0.46500(12) GeV",
+          "np_width": "0.564672 ± 0.143845 fm -> 0.56(14) fm",
+          "np_sqrt_sigma": "0.354552 ± 0.000319 GeV -> 0.35455(32) GeV",
+          "conclusion": "The table entries are reproduced by the author's integrated Grace output at the same d. A PDF digit/transcription error is not supported."
+        },
+        "important_limit": "These Grace files are integrated observable-versus-separation outputs. They confirm the scalar Table 2/3 values but do not provide the underlying E_x^NP(x_l,x_t) profile grid or its 2-D transverse data."
+      },
+      "np_row_comparison": {
+        "status": "AUTHOR_INTEGRATED_ROW_VERIFIED; RAW_PROFILE_NOT_COMPARABLE",
+        "reason": "The author's integrated NP row is confirmed directly by G0.S0 in width_from_integral.agr and sqrtstring_from_integral.agr. The full-E_x reconstruction from EX_FULL-3d.dat cannot be compared to NP because it is a different field."
+      },
+      "full_field_raw_reconstruction_difference": {
+        "raw_EX_FULL_3d_dat": {
+          "w_fm": 0.3412018405600552,
+          "sqrt_sigma_eff_GeV": 0.5816852009903865
+        },
+        "author_integrated_Grace": {
+          "w_fm": 0.158464,
+          "w_error_fm": 0.05371,
+          "sqrt_sigma_eff_GeV": 0.464997,
+          "sqrt_sigma_error_GeV": 0.000124
+        },
+        "difference": {
+          "w_fm": 0.1827378405600552,
+          "sqrt_sigma_eff_GeV": 0.11668820099038646
+        },
+        "ratio_to_author_quoted_uncertainty": {
+          "w_difference_over_Grace_error": 3.402305726308978,
+          "sqrt_sigma_difference_over_Grace_error": 941.0338789547295
+        },
+        "interpretation": "Simple ratios to author-reported marginal errors only; not a formal combined significance. Raw-table propagated errors are diagonal approximations and cross-point covariance is unavailable."
+      },
+      "ancillary_agr_candidates": [
+        {
+          "file": "width_from_integral.agr",
+          "status": "COMMITTED_AND_PARSED_AUTHOR_INTEGRATED_OUTPUT",
+          "path": "donor_readmes/ancillary/arxiv-2409.20168v1/width_from_integral.agr",
+          "git_blob_sha": "307763597ae28b365330afd459782b51d1f11aef",
+          "sha256": "eb6cde15b32f2454c8a7dafdfd6f7f2cc9613c6fe81d3c51a1bab2cf7414ffc3"
+        },
+        {
+          "file": "sqrtstring_from_integral.agr",
+          "status": "COMMITTED_AND_PARSED_AUTHOR_INTEGRATED_OUTPUT",
+          "path": "donor_readmes/ancillary/arxiv-2409.20168v1/sqrtstring_from_integral.agr",
+          "git_blob_sha": "fc8e3211b7c0369fedd772d4232879ffa3cbee47",
+          "sha256": "b9c775a7b754e7ff1d0ba8aeaebfea22a923a61304ad3f861e900ab4c2dd8ee6"
+        },
+        {
+          "file": "Ex_NP_d0.9fm_scaling_normfact.agr",
+          "size_kb": 19.083,
+          "status": "UPSTREAM_INDEX_LISTED; NOT_IN_REPOSITORY_OR_PARSED"
+        },
+        {
+          "file": "Ex_FULL_d0.9fm_scaling_normfact.agr",
+          "size_kb": 19.174,
+          "status": "UPSTREAM_INDEX_LISTED; NOT_IN_REPOSITORY_OR_PARSED"
+        },
+        {
+          "file": "ENP_1064_0532.agr",
+          "size_kb": 57.658,
+          "status": "UPSTREAM_FILE_REPORTED; d=7a=1.064 fm; NOT_TARGET_D6A"
+        },
+        {
+          "file": "Ex_FULL_vs_smearing_xl0.148_beta7.158.agr",
+          "size_kb": 18.995,
+          "status": "UPSTREAM_INDEX_LISTED; DIFFERENT_SETUP"
+        },
+        {
+          "file": "Ex_FULL-NP_beta7.158d10a.agr",
+          "size_kb": 12.154,
+          "status": "UPSTREAM_INDEX_LISTED; DIFFERENT_SETUP"
+        }
+      ],
+      "ancillary_note": "The two integrated Grace result files are now committed in PR #112 and parsed. They reproduce the full and NP table rows at d=0.912182 fm. Profile-valued .agr candidates for the 0.9-fm scaling band remain upstream-index-listed but are not yet present/parsed in ToV."
+    },
+    "author_integrated_outputs": {
+      "status": "CLOSED_VERIFIED",
+      "statement": "The Grace files reproduce the full and NP Tables 2 and 3 values at d=0.912182 fm. A separate descriptive series-diagnostics script is provided; inference is explicitly conditional on independence assumptions."
+    },
+    "transverse_rotational_symmetry": {
+      "status": "NOT_TESTED",
+      "closed_property": "Exact evenness under x_t -> -x_t on the single measured transverse line.",
+      "missing_information": "No independent transverse angle or orthogonal transverse direction is present in EX_FULL-3d.dat.",
+      "required_test": "A transverse 2-D map or measurements along multiple transverse directions, with angular-harmonic analysis and lattice fourfold-anisotropy controls."
+    },
+    "author_integrated_series_diagnostics": {
+      "status": "DESCRIPTIVE_DIAGNOSTICS_ONLY",
+      "script": "donor_readmes/tools/analyze_baker_integrated_grace.py",
+      "source": "Author integrated Grace data: G0.S2 full E_x, G0.S0 E_x^NP.",
+      "values": {
+        "full_width_all_20": {
+          "mean_fm": 0.43442010086855637,
+          "se_fm": 0.010459389531812555,
+          "chi2": 45.812755816611116,
+          "dof": 19
+        },
+        "full_width_leave_target_out_19": {
+          "mean_fm": 0.4452976868621384,
+          "se_fm": 0.010663540311844157,
+          "chi2": 18.37428837858797,
+          "dof": 18
+        },
+        "target": {
+          "d_fm": 0.912182,
+          "w_fm": 0.158464,
+          "error_fm": 0.05371,
+          "pull_vs_leave_one_out_if_independent": -5.2381740557204814,
+          "chi2_contribution": 26.397919194355218,
+          "weight_fraction": 0.037922972411570874
+        },
+        "medians": {
+          "all_20_fm": 0.4553045,
+          "without_target_19_fm": 0.459008
+        },
+        "np_width_17": {
+          "mean_fm": 0.48079614376821084,
+          "se_fm": 0.01619776696854041,
+          "chi2": 13.02002050662888,
+          "dof": 16
+        },
+        "full_vs_np_at_target": {
+          "z_if_independent": 2.6455260759935793,
+          "p_if_independent": 0.008156400030401488,
+          "n_common": 17,
+          "bonferroni_p_if_marginal_p_valid": 0.1386588005168253
+        },
+        "full_width_target_vs_next": {
+          "z_if_independent": 1.6313528319571984,
+          "one_sigma_interval_gap_fm": 0.08348299999999995
+        },
+        "full_width_previous_vs_target": {
+          "z_if_independent": 0.5319483921666212
+        },
+        "sqrt_sigma_eff": {
+          "previous": {
+            "d_fm": 0.886605,
+            "value_GeV": 0.452573,
+            "error_GeV": 0.00017
+          },
+          "target": {
+            "d_fm": 0.912182,
+            "value_GeV": 0.464997,
+            "error_GeV": 0.000124
+          },
+          "next": {
+            "d_fm": 0.949777,
+            "value_GeV": 0.427284,
+            "error_GeV": 0.000957
+          },
+          "z_previous_target_if_independent": 59.04420145262717,
+          "z_target_next_if_independent": 39.08082901554404
+        },
+        "fixed_flux_central_value_check": {
+          "width_ratio_squared": 4.106208735142711,
+          "sigma_eff_ratio": 1.0556574579454463
+        }
+      },
+      "caveats": [
+        "Weighted fits and pairwise z-values assume independent quoted marginal errors; no cross-distance or full/NP covariance is provided.",
+        "The 17-distance Bonferroni value is a sensitivity calculation based on marginal independent-error p-values, not a formal corrected result.",
+        "The width at d=0.886605 fm has a 0.300997 fm error; the fixed-flux scaling check is not decisive.",
+        "Grace files contain integrated author observables, not raw Monte Carlo samples."
+      ],
+      "correction": "Correct median for 20 points is (sorted[9]+sorted[10])/2 = 0.4553045 fm; selecting only sorted[10] gives the upper middle value."
+    }
+  },
+  "still_open": [
+    "Cause of the discrepancy between the cylindrical reconstruction of EX_FULL-3d.dat and the author's integrated full-E_x Grace result.",
+    "Exact finite radial window and endpoint/sign prescription used for the published integrals.",
+    "Per-x_t HYP3d smearing-step history for beta=6.3942,d=6a.",
+    "Transverse rotational symmetry beyond exact +/- evenness on one line.",
+    "Monte Carlo cross-point covariance, absent from the ancillary table.",
+    "Parsing and curve-to-ensemble mapping of Ex_NP_d0.9fm_scaling_normfact.agr and Ex_FULL_d0.9fm_scaling_normfact.agr.",
+    "E_x^NP on the same 7x29 x_l-by-x_t grid; it is not derivable from EX_FULL-3d.dat alone."
+  ]
+}

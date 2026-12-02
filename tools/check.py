@@ -82,8 +82,24 @@ def validate_sources(rows, schema, online):
 
 
 def check_links():
+    # 01-08 are stitched source-README archives. Their relative links are
+    # intentionally relative to each donor repository/README path, not to
+    # the ToV checkout root. The source repository and immutable commit pins
+    # are recorded in the corresponding archive sections and inventory.
+    source_readme_archives = {
+        'donor_readmes/01_SPATIAL_S.md',
+        'donor_readmes/02_GRAVITY_G.md',
+        'donor_readmes/03_TIME_T.md',
+        'donor_readmes/04_QUANTUM_GEOMETRY.md',
+        'donor_readmes/05_MATTER.md',
+        'donor_readmes/06_ADDITIONAL.md',
+        'donor_readmes/07_INTERNAL_TOV.md',
+        'donor_readmes/08_TIME_T_NEEDS.md',
+    }
     for p in Path('.').rglob('*.md'):
         if any(part.startswith('.') or part=='build' for part in p.parts):
+            continue
+        if p.as_posix() in source_readme_archives:
             continue
         for raw in re.findall(r'\[[^\]\n]*\]\(([^\s)]+)\)',p.read_text()):
             ref=urlsplit(raw.strip('<>'))
