@@ -14,6 +14,8 @@ Branch: donor-readme-corpus-20261201
 - 06_ADDITIONAL.md
 - 07_INTERNAL_TOV.md
 - MANIFEST.csv
+- 09_PHYSICAL_DONOR_ANALYSIS.md
+- PHYSICAL_DONOR_SOURCES.csv
 
 ## Collection status
 
@@ -45,7 +47,7 @@ This is an initial source-capture pass, not a completed exhaustive recursive REA
 5. Calculate byte-level SHA-256 for each captured source text and update the manifest.
 6. Reconcile all 54 IDs and repeated-project instances against the seven collections.
 
-No semantic/textual analysis has been performed in this corpus. Analysis begins only after the exhaustive source inventory and integrity pass are complete.
+The README corpus itself is not a corpus-wide semantic/physical review. A targeted review of selected external sources was added separately in 09_PHYSICAL_DONOR_ANALYSIS.md. This supplement does not declare the full donor corpus semantically closed and does not replace the independent source-inventory and integrity steps.
 
 
 ## Block G — recursive README capture (2026-12-01)
@@ -199,3 +201,21 @@ Correction to the preceding QG status entry: the expected README count is 16, no
 **A-block inventory result:** 19 README-prefixed files captured across five resolvable repositories (A01=1, A02=1, A03=1, A05=6, A06=10); A04 remains unresolved by the supplied URL. Exact paths, pinned commits and Git blob SHAs are recorded in `MANIFEST.csv`. The full texts are in `06_ADDITIONAL.md`.
 
 This closes recursive README-path discovery and verbatim text capture for the five resolvable A repositories at the recorded commits. It does not establish semantic relevance of every nested README. Byte-level SHA-256 verification and byte-for-byte reconciliation remain pending. No semantic or physical donor analysis has been performed. Do not begin donor interpretation until the separate integrity pass and final path/content reconciliation are complete.
+
+
+## Targeted physical donor analysis supplement — 2026-12-02
+
+Added after a literature/code/data search focused on independent physical identification of area, transverse profile, material time and backreaction:
+
+- `09_PHYSICAL_DONOR_ANALYSIS.md` — full analytical supplement: QCD flux-tube profiles (Baker 2025 and finite-temperature follow-up 2026), local stress tensor around static Q–anti-Q (Yanagihara et al. 2019), gradient-flow operator matching (de la Cruz, Eller & Moore 2024), PBHVlasov and GECo Einstein–Vlasov blocks, Weyl spectral area and the invspec prototype, QCD software backends, open/JLDG ensembles, and independent ray-tracing tools. It maps each donor to H1–H6 and records transfer boundaries.
+- `PHYSICAL_DONOR_SOURCES.csv` — 21-row supplemental source register with exact repository commit pins (where code is involved), article/DOI/arXiv or dataset references, artifact type, ToV relevance, transfer limits and status.
+
+This is a **targeted** semantic/physical review of selected items, not a declaration that all 54 source-register rows or all vm-lab external links have been physically reviewed. It does not change the original README-capture manifest, recursive inventory statuses, or any outstanding byte-level SHA-256/reconciliation item.
+
+Review discipline:
+- Git blob SHAs and commit SHAs identify Git objects/revisions; they are not byte-level SHA-256 of downloaded files.
+- Source code was inspected statically for selected projects. The supplement does not claim that PBHVlasov, GECo, QCD packages, or ray-tracing tools were built or executed in this PR.
+- Published profile data and raw gauge configurations are distinguished: open gauge configurations still require a separately implemented measurement operator to obtain a flux-tube profile.
+- QCD/Einstein–Vlasov results are methodological donors and controls, not evidence that the ADD port state already determines a physical metric, full (T_{mu
+u}), or a dimensionful clock.
+- No new ToV scientific run is registered by this documentary supplement.
