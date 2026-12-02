@@ -134,6 +134,50 @@ class BakerExFullProfileTests(unittest.TestCase):
         self.assertGreater(abs(w - np_row["w_fm"]), np_row["w_uncertainty_fm"])
         self.assertTrue(all(published["outside_quoted_uncertainty"].values()))
 
+    def test_width_dip_is_in_the_author_grace_file(self):
+        anc = Path(__file__).resolve().parents[1] / "ancillary/arxiv-2409.20168v1"
+        width = (anc / "width_from_integral.agr").read_text(encoding="latin-1")
+        sigma = (anc / "sqrtstring_from_integral.agr").read_text(encoding="latin-1")
+        full_w = _grace_set(width, "G0.S2")
+        np_w = _grace_set(width, "G0.S0")
+        full_s = _grace_set(sigma, "G0.S2")
+        self.assertIn("INTEGRALS_EVALUATION-ExFULL/width_from_integral.dat", width)
+        self.assertIn("s2 symbol color 2", width)
+        self.assertIn("s0 symbol color 4", width)
+        row = full_w[0.912182]
+        self.assertAlmostEqual(row[0], 0.158464, delta=1e-9)
+        self.assertAlmostEqual(row[1], 0.05371, delta=1e-9)
+        self.assertAlmostEqual(np_w[0.912182][0], 0.564672, delta=1e-9)
+        self.assertAlmostEqual(full_s[0.912182][0], 0.464997, delta=1e-9)
+        self.assertAlmostEqual(full_s[0.912182][1], 0.000124, delta=1e-9)
+        # Table rounding 0.16(5) and 0.46500(12), not a one-digit PDF slip.
+        self.assertEqual(round(row[0], 2), 0.16)
+        self.assertEqual(round(row[1], 2), 0.05)
+        self.assertEqual(round(full_s[0.912182][0], 5), 0.46500)
+        # Only full-field width whose whole one-sigma interval is below 0.30 fm.
+        lows = [v + e for v, e in full_w.values() if v + e < 0.30]
+        self.assertEqual(lows, [row[0] + row[1]])
+
+
+def _grace_set(text, target):
+    rows = {}
+    capture = False
+    for line in text.splitlines():
+        if line.startswith("@target"):
+            capture = line.split()[-1] == target
+            continue
+        if not capture:
+            continue
+        if line.strip() == "&":
+            break
+        parts = line.split()
+        if len(parts) == 3:
+            x, y, dy = map(float, parts)
+            rows[round(x, 6)] = (y, dy)
+    if not rows:
+        raise AssertionError(f"no Grace rows for {target}")
+    return rows
+
 
 if __name__ == "__main__":
     unittest.main()
