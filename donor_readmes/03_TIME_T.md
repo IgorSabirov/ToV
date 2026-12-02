@@ -139,7 +139,7 @@ A simple demonstration is given in the file `demo.py`, which generates a sprinkl
 
 Using methods of `matplotlib`, the causet plotting functions may also be used to create animations. For example, I created an animation of a 2-simplex embedded in de Sitter spacetime. The source code of this example is not included in this repository, but the animation is available at my YouTube channel: 
 
-[![Example animation for a 2-simplex in de Sitter spacetime](demo_deSitter2simplex.png)](https://www.youtube.com/watch?v=MHfqVEsMl9k)
+[![Example animation for a 2-simplex in de Sitter spacetime](https://github.com/c-minz/Python-causets/blob/0bad894fc868e803f648165e89c26d088ce93d4f/demo_deSitter2simplex.png)](https://www.youtube.com/watch?v=MHfqVEsMl9k)
 
 # Progress of the source code development
 The original code was developed in MATLAB R2019a and R2020a as part of my PhD projects at the University of York (from 2017 to 2021). Most parts of the MATLAB source code are in separate repositories:
