@@ -92,7 +92,7 @@ This completes recursive README discovery and text capture for the G block's rec
 
 ### T-block completion decision
 
-**RECURSIVE INVENTORY COMPLETE; BYTE-LEVEL INTEGRITY CHECK PENDING.** The README-path inventory and verbatim text capture are complete for the nine registered T donor scopes. No semantic or physical analysis of the newly captured donor texts has been performed. Do not begin donor interpretation until the separate SHA-256 integrity pass and final path/content reconciliation are complete.
+**RECURSIVE INVENTORY COMPLETE; BYTE-LEVEL INTEGRITY CHECK PENDING.** At the time of this T-block status snapshot, the README-path inventory and verbatim text capture were complete for the nine registered T donor scopes. Semantic/physical analysis was outside that inventory pass; it was subsequently undertaken in a separate targeted supplement. The separate SHA-256 integrity pass and final path/content reconciliation remain open.
 
 ## Quantum-geometry block QG — recursive inventory follow-up (2026-12-01)
 
@@ -100,7 +100,7 @@ This completes recursive README discovery and text capture for the G block's rec
 - The QG collection includes the registered root README captures and explicit status records, plus three nested README files added in this update: QG06 `hilbert6/hilbert6/web/README.md`; QG07 `satfra/DiFfRG/containers/ci/README.md` and `containers/release/README.md`.
 - QG02 (`ThiagoLMGuedes/Canonical_LQG`) inspected repository listing contains only `GC_canonicalLQG.nb`; no root README was listed. This is a root-listing result, not a recursive no-README conclusion.
 - QG05 (Zenodo record `10.5281/zenodo.23547326`) remains `ARCHIVE_README_PENDING`: record/archive documentation could not be retrieved in this pass. It is not marked absent.
-- GitHub code search is discovery evidence, not a complete recursive Git-tree enumeration. Therefore QG recursive inventory is **NOT COMPLETE**; additional nested README files may remain undiscovered. Do not start semantic/physical donor analysis on the basis of this partial inventory.
+- GitHub code search is discovery evidence, not a complete recursive Git-tree enumeration. Therefore QG recursive inventory was **NOT COMPLETE at this report snapshot**; additional nested README files may have remained undiscovered. The later physical supplement is a separate selected-source review and does not close this QG inventory gap.
 - Git blob SHAs for the three newly captured files are recorded in `MANIFEST.csv`. Byte-level SHA-256 and final byte-for-byte reconciliation remain pending; Git blob SHA must not be mislabeled as SHA-256.
 
 ### QG completion requirements
@@ -119,7 +119,7 @@ This completes recursive README discovery and text capture for the G block's rec
 - The QG collection includes the registered root README captures and explicit status records, plus three nested README files added in this update: QG06 `hilbert6/hilbert6/web/README.md`; QG07 `satfra/DiFfRG/containers/ci/README.md` and `containers/release/README.md`.
 - QG02 (`ThiagoLMGuedes/Canonical_LQG`) inspected repository listing contains only `GC_canonicalLQG.nb`; no root README was listed. This is a root-listing result, not a recursive no-README conclusion.
 - QG05 (Zenodo record `10.5281/zenodo.23547326`) remains `ARCHIVE_README_PENDING`: record/archive documentation could not be retrieved in this pass. It is not marked absent.
-- GitHub code search is discovery evidence, not a complete recursive Git-tree enumeration. Therefore QG recursive inventory is **NOT COMPLETE**; additional nested README files may remain undiscovered. Do not start semantic/physical donor analysis on the basis of this partial inventory.
+- GitHub code search is discovery evidence, not a complete recursive Git-tree enumeration. Therefore QG recursive inventory was **NOT COMPLETE at this report snapshot**; additional nested README files may have remained undiscovered. The later physical supplement is a separate selected-source review and does not close this QG inventory gap.
 - Git blob SHAs for the three newly captured files are recorded in `MANIFEST.csv`. Byte-level SHA-256 and final byte-for-byte reconciliation remain pending; Git blob SHA must not be mislabeled as SHA-256.
 
 ### QG completion requirements
@@ -163,14 +163,14 @@ The recursive Git trees were fetched at pinned commits for all six GitHub reposi
 - All GitHub README texts in those six trees are now captured verbatim in `04_QUANTUM_GEOMETRY.md`; their upstream Git blob SHAs are in `MANIFEST.csv`.
 - QG05 has two ToV-side README texts captured; three README files inside the upstream Zenodo archive remain content-pending.
 - Byte-level SHA-256 of every captured README text and final byte-for-byte reconciliation remain **OPEN**. Git blob SHA-1 is not a substitute for SHA-256.
-- Therefore QG is **NOT YET CLOSED**: the GitHub sub-inventory is complete, but QG05 upstream README payload retrieval and corpus-wide byte-level integrity are outstanding. No semantic or physical donor analysis has been performed.
+- Therefore QG was **NOT YET CLOSED at this report snapshot**: the GitHub sub-inventory was complete, but QG05 upstream README payload retrieval and corpus-wide byte-level integrity were outstanding. Semantic/physical analysis of selected external donors was subsequently added separately; the outstanding QG payload and integrity work remains open.
 
 ### Next required actions
 
 1. Retrieve the Zenodo ZIP through a working authorized endpoint or from the already pinned local archive; extract the three upstream README files exactly as archived.
 2. Reconcile all 16 expected README records (11 GitHub + 2 ToV-side QG05 + 3 upstream QG05; clearly distinguish upstream from vendored documentation) and all duplicate blob/path associations.
 3. Calculate SHA-256 over exact captured bytes, verify QG05 archive/file hashes against `UPSTREAM.json`, and record pass/fail for each item.
-4. Close QG only after all payloads and checksums are reconciled. Until then, do not begin physical donor analysis.
+4. Close QG only after all payloads and checksums are reconciled. This was the scope boundary at the time of the QG inventory snapshot; the later targeted physical donor supplement does not alter that closure criterion.
 
 **QG STATUS AT THIS REPORT ENTRY: GITHUB RECURSIVE INVENTORY COMPLETE (11/11); QG05 UPSTREAM CONTENT PENDING (3 README FILES); SHA-256 PASS STILL TO BE RUN.**
 
@@ -208,7 +208,7 @@ This closes recursive README-path discovery and verbatim text capture for the fi
 Added after a literature/code/data search focused on independent physical identification of area, transverse profile, material time and backreaction:
 
 - `09_PHYSICAL_DONOR_ANALYSIS.md` — full analytical supplement: QCD flux-tube profiles (Baker 2025 and finite-temperature follow-up 2026), local stress tensor around static Q–anti-Q (Yanagihara et al. 2019), gradient-flow operator matching (de la Cruz, Eller & Moore 2024), PBHVlasov and GECo Einstein–Vlasov blocks, Weyl spectral area and the invspec prototype, QCD software backends, open/JLDG ensembles, and independent ray-tracing tools. It maps each donor to H1–H6 and records transfer boundaries.
-- `PHYSICAL_DONOR_SOURCES.csv` — 21-row supplemental source register with exact repository commit pins (where code is involved), article/DOI/arXiv or dataset references, artifact type, ToV relevance, transfer limits and status.
+- `PHYSICAL_DONOR_SOURCES.csv` — 23-record supplemental register: PD01–PD22 are donor/source entries and PD23 is an explicitly pending Castagnini bibliography record.
 
 This is a **targeted** semantic/physical review of selected items, not a declaration that all 54 source-register rows or all vm-lab external links have been physically reviewed. It does not change the original README-capture manifest, recursive inventory statuses, or any outstanding byte-level SHA-256/reconciliation item.
 
