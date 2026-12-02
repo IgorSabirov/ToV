@@ -200,7 +200,7 @@ Correction to the preceding QG status entry: the expected README count is 16, no
 
 **A-block inventory result:** 19 README-prefixed files captured across five resolvable repositories (A01=1, A02=1, A03=1, A05=6, A06=10); A04 remains unresolved by the supplied URL. Exact paths, pinned commits and Git blob SHAs are recorded in `MANIFEST.csv`. The full texts are in `06_ADDITIONAL.md`.
 
-This closes recursive README-path discovery and verbatim text capture for the five resolvable A repositories at the recorded commits. It does not establish semantic relevance of every nested README. Byte-level SHA-256 verification and byte-for-byte reconciliation remain pending. No semantic or physical donor analysis has been performed. Do not begin donor interpretation until the separate integrity pass and final path/content reconciliation are complete.
+This closes recursive README-path discovery and verbatim text capture for the five resolvable A repositories at the recorded commits. It does not establish semantic relevance of every nested README. Byte-level SHA-256 verification and byte-for-byte reconciliation remain pending. At the date of this A-block inventory (2026-12-01), semantic/physical interpretation was outside that inventory pass; a later, separate targeted donor analysis is recorded below. The inventory and integrity status itself is unchanged.
 
 
 ## Targeted physical donor analysis supplement — 2026-12-02
@@ -219,3 +219,19 @@ Review discipline:
 - QCD/Einstein–Vlasov results are methodological donors and controls, not evidence that the ADD port state already determines a physical metric, full (T_{mu
 u}), or a dimensionful clock.
 - No new ToV scientific run is registered by this documentary supplement.
+
+
+## Second physical-review pass — 2026-12-02
+
+The first physical supplement was checked against the detailed review of profile operators, H2/Sol, Q07 and gradient-flow matching. The following updates were committed:
+
+- 09_PHYSICAL_DONOR_ANALYSIS.md now distinguishes \(A_{\rm geom}\), \(A_{\rm IPR}\), Baker's second moment \(w^2\), and \(\sigma_{\rm eff}\). It records why \(\sigma_{\rm eff}\) is an energy-per-length profile functional for the measured Maxwell-like component, not an area and not the full sum over eight colour components.
+- The H2 minimum is stated conditionally: \(S_*=|\Phi|/\sqrt{2\varepsilon_v}\) exists as an interior minimum only for fixed nonzero \(\Phi\) and \(\varepsilon_v>0\). The current Sol calculation is explicitly classified as scalar-background evolution plus a passive colour/phase readout, not a colour-EMT backreaction closure.
+- Q07's one-dimensional \(w\)-operator is separated from the two-dimensional Laplace–Beltrami spectral-area estimator. The \(g(a,c)\) Sol metric counterexample is separated from the ring Gram non-embedding result; the limitations of invspec are preserved.
+- The five program examples are grouped into four physical backreaction classes. IsingCauset was checked at commit ebcca8bfd06ff61c11b8b84cc4abe9eb5a7dea17; it couples graph moves and spin flips through the combined action, but it does not provide a material worldline clock.
+- PD03 (Suzuki/Yanagihara EMT matching) and PD04 (de la Cruz–Eller–Moore field-strength correlator matching) are distinguished by operator, matching coefficients and target observable. Flow time is not physical time.
+- PD15 is no longer labelled METHOD_PUBLISHED as though ADerrors were a pinned method artifact: it is CODE_UNPINNED + DATASET_UNPINNED pending immutable package and DataLad identities.
+- PD22 explicitly registers the MILC upstream code family. The pin is a public repository snapshot, not a claim that it is the exact author-side Baker revision. PD23 records the unresolved Castagnini citation as REFERENCE_PENDING.
+- donor_readmes/tools/recompute_baker_profile.py and its synthetic test are added. The numerical kernel passed the two committed synthetic checks: analytic Gaussian profile moments and rejection of an incomplete grid. The actual EX_FULL-3d.dat was not available as readable raw bytes in this pass; the script does not guess its column layout and no Baker integral is claimed as executed.
+
+The supplemental register now contains 22 donor/source entries plus one explicitly pending bibliographic record. The original 54-entry donor source register and README-inventory SHA-256/reconciliation tasks are unchanged. No new ToV scientific run is claimed.
