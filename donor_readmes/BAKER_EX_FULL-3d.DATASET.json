@@ -1,0 +1,80 @@
+{
+  "schema": "tov-baker-ancillary-dataset-record-v1",
+  "donor_id": "PD01",
+  "publication": {
+    "authors": "M. Baker et al.",
+    "title": "Unveiling the flux tube structure in full QCD",
+    "journal": "European Physical Journal C 85, 29 (2025)",
+    "doi": "10.1140/epjc/s10052-024-13725-2",
+    "arxiv": "2409.20168v1",
+    "ancillary_source": "https://arxiv.org/src/2409.20168v1/anc"
+  },
+  "file": {
+    "name": "EX_FULL-3d.dat",
+    "sha256_reported_by_user_terminal": "9a9951ddfee7cfd921f8b51a628698d0fa63163377cd8587b031aae2ab0ed87f",
+    "size_bytes": 20504,
+    "line_count_including_header": 204,
+    "numeric_rows": 203,
+    "header": "# x_l [fm] x_t [fm] E_x [GeV^2] ERR E_x [GeV^2]",
+    "column_mapping": {
+      "0": {"name": "x_l", "meaning": "longitudinal displacement along the Q--anti-Q axis", "unit": "fm"},
+      "1": {"name": "x_t", "meaning": "one signed transverse displacement coordinate", "unit": "fm"},
+      "2": {"name": "E_x", "meaning": "full longitudinal electric-field component", "unit": "GeV^2"},
+      "3": {"name": "ERR E_x", "meaning": "reported marginal pointwise error for E_x", "unit": "GeV^2"}
+    },
+    "field_kind": "FULL_E_X_NOT_E_X_NP",
+    "payload_committed": false,
+    "payload_note": "Only the user's terminal-reported header, dimensions, coordinate ranges, SHA-256 and excerpts were available in this repository update. The 20,504 raw bytes were not attached to the conversation and were not committed. The digest is provenance metadata, not a local re-hash in this update."
+  },
+  "grid_metadata_reported_by_user": {
+    "grid_shape": [7, 29],
+    "x_l_values_fm": [0.076015, 0.228045, 0.380075, 0.532105, 0.684135, 0.836165, 0.988197],
+    "x_l_min_fm": 0.076015,
+    "x_l_max_fm": 0.988197,
+    "x_t_min_fm": -2.128424,
+    "x_t_max_fm": 2.128424,
+    "x_t_spacing_approx_fm": 0.15203,
+    "coordinate_interpretation": "7 longitudinal slices by 29 signed transverse points; not a 2-D Cartesian transverse x-y grid"
+  },
+  "figure_4_geometry_reconstruction": {
+    "beta": 6.3942,
+    "lattice_spacing_a_fm": 0.15203,
+    "source_figure_separation_label": "d = 6a = 0.91 fm (rounded in the paper figure)",
+    "separation_from_6a_fm": 0.91218,
+    "longitudinal_midplane_x_l_fm": 0.45609,
+    "bracketing_x_l_slices_fm": [0.380075, 0.532105],
+    "interpolation_weights": [0.5, 0.5],
+    "method": "linear midpoint interpolation; preserve half-difference of the two bracketing profiles as a longitudinal-asymmetry diagnostic"
+  },
+  "separate_nonperturbative_agr_metadata": {
+    "file": "ENP_1064_0532.agr",
+    "reported_annotation": {
+      "beta": 6.3942,
+      "separation": "d = 7a = 1.064 fm",
+      "x_l": "0.532 fm"
+    },
+    "warning": "This is a distinct d=7a nonperturbative profile record and must not be mixed with EX_FULL-3d.dat at d=6a."
+  },
+  "other_extracted_agr_filenames_reported": [
+    "width_from_integral.agr",
+    "sqrtstring_from_integral.agr",
+    "Ex_NP_d1.0fm_scaling_normfact.agr"
+  ],
+  "integration_contract": {
+    "radial_coordinate": "r = |x_t|",
+    "measure": "d^2x_t = 2*pi*r*dr under an explicit transverse-axisymmetry assumption",
+    "signed_field_policy": "retain signed E_x in I1 and Ir2; only I2 squares E_x",
+    "observables": {
+      "I1": "2*pi*integral_0^R r E(r) dr",
+      "I2": "2*pi*integral_0^R r E(r)^2 dr",
+      "Ir2": "2*pi*integral_0^R r^3 E(r) dr",
+      "w2": "Ir2/I1, a second radial moment in fm^2",
+      "A_IPR": "I1^2/I2, an effective profile area under the declared measure, not geometric area",
+      "sigma_half_I2_full_E_x": "I2/2 evaluated on the full E_x profile; report separately from the publication's NP-only sigma_eff and from the full colour sum"
+    },
+    "unit_conversion": "For E_x in GeV^2 and r in fm, convert I2/2 from GeV^4 fm^2 to GeV^2 by dividing by (hbar*c)^2 with hbar*c=0.1973269804 GeV fm.",
+    "symmetry_controls": "Compare +x_t and -x_t before forming their even average; retain the odd half-difference as a diagnostic.",
+    "error_limit": "ERR E_x supplies marginal pointwise errors only; cross-coordinate covariance is not present. Any propagated errors from the script are diagonal/uncorrelated approximations.",
+    "tail_control": "Report cutoff sensitivity at declared radial radii; no unmeasured-tail extrapolation is applied."
+  }
+}
