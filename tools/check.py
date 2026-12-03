@@ -81,9 +81,21 @@ def validate_sources(rows, schema, online):
                 require(data == ''.join(donor_lines[a-1:b]).encode('utf-8'), f'{key}: excerpt differs from origin')
 
 
+# Verbatim upstream README copies. Relative links address the donor repository;
+# those files are intentionally not vendored. The follow-up note stays checked.
+DONOR_README_CORPUS = {
+    Path('closure/donor_readmes') / name for name in (
+        '01_SPATIAL_S.md', '02_GRAVITY_G.md', '03_TIME_T.md',
+        '04_QUANTUM_GEOMETRY.md', '05_MATTER.md', '06_ADDITIONAL.md',
+    )
+}
+
+
 def check_links():
     for p in Path('.').rglob('*.md'):
         if any(part.startswith('.') or part=='build' for part in p.parts):
+            continue
+        if p in DONOR_README_CORPUS:
             continue
         for raw in re.findall(r'\[[^\]\n]*\]\(([^\s)]+)\)',p.read_text()):
             ref=urlsplit(raw.strip('<>'))
