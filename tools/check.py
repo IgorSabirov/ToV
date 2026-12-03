@@ -81,9 +81,24 @@ def validate_sources(rows, schema, online):
                 require(data == b''.join(donor_lines[a-1:b]), f'{key}: excerpt differs from origin')
 
 
+def is_verbatim_donor_readme(path):
+    """Numbered files in closure/donor_readmes are upstream README snapshots.
+
+    Relative links in them (docs/Images/banner.png, LICENSE, ./docs/…) resolve
+    in the donor repository. The corpus headers say other files are not
+    included or substituted, so those targets are not vendored into ToV and
+    the retrieved bytes are not rewritten into absolute URLs. ToV-authored
+    notes in the same directory stay on the local link graph.
+    """
+    return (path.parent.as_posix() == 'closure/donor_readmes'
+            and re.fullmatch(r'\d{2}_.+\.md', path.name) is not None)
+
+
 def check_links():
     for p in Path('.').rglob('*.md'):
         if any(part.startswith('.') or part=='build' for part in p.parts):
+            continue
+        if is_verbatim_donor_readme(p):
             continue
         for raw in re.findall(r'\[[^\]\n]*\]\(([^\s)]+)\)',p.read_text()):
             ref=urlsplit(raw.strip('<>'))
