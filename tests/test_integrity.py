@@ -22,6 +22,15 @@ class Corpus(unittest.TestCase):
             with self.assertRaisesRegex(Exception,pattern):
                 check.audit()
 
+    def test_donor_readme_corpus_links_are_upstream(self):
+        corpus = Path('closure/donor_readmes/03_TIME_T.md')
+        self.assertIn('](demo.png)', corpus.read_text())
+        self.assertIn(corpus, check.DONOR_README_CORPUS)
+        self.assertNotIn(
+            Path('closure/donor_readmes/README_GAPS_FOLLOWUP_20261201.md'),
+            check.DONOR_README_CORPUS)
+        check.check_links()
+
     def test_positive(self):
         with contextlib.redirect_stdout(io.StringIO()):
             self.assertEqual(len(check.audit()), len(check.read('architecture/interfaces.json')))

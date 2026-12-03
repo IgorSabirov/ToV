@@ -1,0 +1,20 @@
+{
+  "id": "SRC-BT",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "028f6018a2f8dab0518fad3e54133fc14aebc16d",
+  "path": "analysis/BT_20261203/БТ.txt",
+  "pr": 238,
+  "sha256": "1494497dcc93c1dcb051f6bea29f3bbd676326647c6576ced2347a429d19abcd",
+  "line_count": 4424,
+  "excerpts": [
+    {
+      "file": "provenance/SRC-BT/source.txt",
+      "lines": [
+        1,
+        4424
+      ],
+      "sha256": "1494497dcc93c1dcb051f6bea29f3bbd676326647c6576ced2347a429d19abcd"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}
