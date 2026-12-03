@@ -86,6 +86,16 @@ class Corpus(unittest.TestCase):
         self.assertTrue(affected.affected(spec,['questions/Q-04.md']))
         self.assertTrue(affected.affected(spec,['provenance/SRC-CHARGE/source.json']))
 
+    def test_verbatim_donor_readmes_are_not_local_link_graph(self):
+        banner = Path('closure/donor_readmes/02_GRAVITY_G.md')
+        self.assertIn('docs/Images/banner.png', banner.read_text())
+        self.assertFalse(Path('closure/donor_readmes/docs/Images/banner.png').exists())
+        self.assertTrue(check.is_verbatim_donor_readme(banner))
+        self.assertTrue(check.is_verbatim_donor_readme(Path('closure/donor_readmes/03_TIME_T.md')))
+        self.assertFalse(check.is_verbatim_donor_readme(Path('closure/donor_readmes/README_GAPS_FOLLOWUP_20261201.md')))
+        self.assertFalse(check.is_verbatim_donor_readme(Path('closure/qcd_de/BRIDGE.md')))
+        check.check_links()
+
     def test_duplicate_intake_retains_source(self):
         source=check.read('provenance/SRC-CHARGE/source.json')
         with tempfile.TemporaryDirectory() as tmp, patch.object(intake,'download',return_value=b'one\ntwo\n'):
