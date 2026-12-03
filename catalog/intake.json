@@ -847,5 +847,21 @@
     ],
     "unallocated": "Строки разбора/ревью и всё, что не стало CLM/EXP/H, остаются в источнике; уровень «асимметрия при заданном p0» не повышать до «наблюдаемый бариогенез».",
     "duplicates": []
+  },
+  {
+    "source": "SRC-BT",
+    "targets": [],
+    "state": "PARTIAL",
+    "coverage": [
+      {
+        "lines": [
+          1,
+          4424
+        ],
+        "targets": []
+      }
+    ],
+    "unallocated": "Весь источник 1–4424 остаётся в архиве. CLM, H, OP, EXP и RUN не регистрируются; нумерация — str.splitlines(), не bytes.splitlines() (3815).",
+    "duplicates": []
   }
 ]
