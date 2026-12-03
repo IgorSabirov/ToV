@@ -1,0 +1,16 @@
+{
+  "source": "SRC-PADIC-STRINGS",
+  "targets": [],
+  "state": "PARTIAL",
+  "coverage": [
+    {
+      "lines": [
+        1,
+        5196
+      ],
+      "targets": []
+    }
+  ],
+  "unallocated": "Весь источник 1–5196 остаётся в архиве. CLM, H, OP, EXP и RUN не регистрируются; нумерация — str.splitlines(), не bytes.splitlines() (4712). Мост R141–BT–BIC и физическое отождествление с вакуумом в этом поступлении не повышаются.",
+  "duplicates": []
+}
