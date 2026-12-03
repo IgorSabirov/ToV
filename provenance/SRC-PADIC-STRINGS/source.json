@@ -1,0 +1,20 @@
+{
+  "id": "SRC-PADIC-STRINGS",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "d0468ea3b7e73043cf11529769ff60329e2910b3",
+  "path": "analysis/PADIC_STRINGS_20261203/П-адика струны.txt",
+  "pr": 239,
+  "sha256": "fbc068ee9f4da02c8d7ba5e9295ae4968aedab4167005a44727f35616376ae3e",
+  "line_count": 5196,
+  "excerpts": [
+    {
+      "file": "provenance/SRC-PADIC-STRINGS/source.txt",
+      "lines": [
+        1,
+        5196
+      ],
+      "sha256": "fbc068ee9f4da02c8d7ba5e9295ae4968aedab4167005a44727f35616376ae3e"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}
