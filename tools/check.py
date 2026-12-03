@@ -11,7 +11,7 @@ from urllib.parse import unquote, urlsplit
 from jsonschema import Draft202012Validator, ValidationError
 import yaml
 
-from intake import digest, download, valid_path
+from intake import digest, download, valid_path, source_lines
 
 
 def require(condition, message):
@@ -67,7 +67,7 @@ def validate_sources(rows, schema, online):
         raw = download(source['repository'],source['commit'],source['path']) if online else None
         if raw is not None:
             require(digest(raw) == source['sha256'], f'{key}: donor SHA-256')
-            donor_lines = raw.splitlines(keepends=True)
+            donor_lines = source_lines(raw, keepends=True)
             require(len(donor_lines) == source['line_count'], f'{key}: donor length')
         previous = 0
         for part in source['excerpts']:
@@ -76,9 +76,9 @@ def validate_sources(rows, schema, online):
             previous = b
             require(part['file'].startswith('provenance/'+key+'/'), f'{key}: unrelated snapshot')
             data = local(part['file']).read_bytes()
-            require(digest(data) == part['sha256'] and len(data.splitlines()) == b-a+1, f'{key}: excerpt {a}-{b}')
+            require(digest(data) == part['sha256'] and len(source_lines(data)) == b-a+1, f'{key}: excerpt {a}-{b}')
             if raw is not None:
-                require(data == b''.join(donor_lines[a-1:b]), f'{key}: excerpt differs from origin')
+                require(data == ''.join(donor_lines[a-1:b]).encode('utf-8'), f'{key}: excerpt differs from origin')
 
 
 def check_links():
