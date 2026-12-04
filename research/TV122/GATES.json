@@ -9,7 +9,9 @@
     "raw_bytes": 132761,
     "logical_lines_str_splitlines": 1056,
     "u2028_count": 111,
-    "archive_sha256": "ef4403ca6be924e03e7ca74febad01a093b4860ad32fa34e959cfb0d1834444f"
+    "archive_sha256": "ef4403ca6be924e03e7ca74febad01a093b4860ad32fa34e959cfb0d1834444f",
+    "lf_count": 944,
+    "logical_lines_bytes_splitlines": 945
   },
   "gates": [
     {

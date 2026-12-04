@@ -14,7 +14,9 @@
     "u2028_count": 111,
     "u2029_count": 0,
     "crlf_count": 0,
-    "bom": false
+    "bom": false,
+    "lf_count": 944,
+    "logical_lines_bytes_splitlines": 945
   },
   "archive": {
     "format": "gzip",

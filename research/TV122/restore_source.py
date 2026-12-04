@@ -18,6 +18,8 @@ RAW_BYTES = 132_761
 RAW_SHA256 = "dbe7fd4a6b850415cfd7afb86f18f5daa8c598d7cec0375d2fa8173c94cd01be"
 RAW_GIT_BLOB_SHA1 = "0a5f3b0fa637683957085a80f5c68dbd89bbe6d1"
 LOGICAL_LINES = 1_056
+BYTE_LINES = 945
+LF_COUNT = 944
 U2028_COUNT = 111
 ARCHIVE_BYTES = 37_079
 ARCHIVE_SHA256 = "ef4403ca6be924e03e7ca74febad01a093b4860ad32fa34e959cfb0d1834444f"
@@ -54,6 +56,10 @@ def verify(raw: bytes, archive: bytes) -> list[str]:
         return errors
     if len(text.splitlines()) != LOGICAL_LINES:
         errors.append("Python str.splitlines() count mismatch")
+    if len(raw.splitlines()) != BYTE_LINES:
+        errors.append("Python bytes.splitlines() count mismatch")
+    if raw.count(bytes.fromhex("0a")) != LF_COUNT:
+        errors.append("LF byte count mismatch")
     if raw.count(b"\xe2\x80\xa8") != U2028_COUNT:
         errors.append("U+2028 count mismatch")
     if raw.count(b"\xe2\x80\xa9") != 0:
@@ -94,7 +100,7 @@ def main() -> int:
     print(f"archive_sha256={sha256(archive)}")
     print(f"raw_sha256={sha256(raw)}")
     print(f"raw_git_blob_sha1={git_blob_sha1(raw)}")
-    print(f"raw_bytes={len(raw)} logical_lines={len(raw.decode('utf-8').splitlines())}")
+    print(f"raw_bytes={len(raw)} logical_lines_str={len(raw.decode('utf-8').splitlines())} logical_lines_bytes={len(raw.splitlines())} LF={raw.count(bytes.fromhex('0a'))}")
     print(f"U+2028={raw.count(bytes.fromhex('e280a8'))}")
     if args.check_only:
         print("PASS: archive restores the exact submitted source bytes")

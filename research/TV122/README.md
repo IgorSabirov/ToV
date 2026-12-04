@@ -36,6 +36,7 @@
 - SHA-256: dbe7fd4a6b850415cfd7afb86f18f5daa8c598d7cec0375d2fa8173c94cd01be;
 - Git blob SHA-1 исходных несжатых байтов: 0a5f3b0fa637683957085a80f5c68dbd89bbe6d1;
 - логических строк str.splitlines(): 1 056;
+- строк bytes.splitlines(): 945 при 944 байтовых LF-разделителях;
 - последовательностей U+2028: 111; U+2029: 0; CRLF: 0.
 
 Хранимый gzip-архив:
