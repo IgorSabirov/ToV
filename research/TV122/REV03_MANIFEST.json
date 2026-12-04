@@ -42,5 +42,13 @@
       "preperiod": 1
     }
   },
-  "scope": "rational p-adic expansions only; no BT/Hecke/spectral/physical transfer is claimed"
+  "scope": "rational p-adic expansions only; no BT/Hecke/spectral/physical transfer is claimed",
+  "git_object_format": "sha1",
+  "source_blobs": {
+    "research/TV122/REV-03_EXACT_DENOMINATOR_RECOVERY.md": "0720429e60145b989884e8fb1133b0050033c0ca",
+    "research/TV122/rev03_exact_denominator.py": "de9e8e6b2c54263d7fe327241aded6a75a5fbe8a",
+    "tests/test_rev03_exact_denominator.py": "5902813e6611746283f4e98b6f29f9fdeaa88f19",
+    "research/TV122/REV03_EXHAUSTIVE_RESULTS.json": "a3bf5405d48fd1b64ac0898c495cb9f03b57b6fa"
+  },
+  "note": "Git blob SHA-1 values are immutable content identifiers for the listed files at the REV-03 integration commit; the manifest does not hash itself."
 }
