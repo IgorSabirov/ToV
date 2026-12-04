@@ -100,3 +100,4 @@ d_n = A_n*q^(-1) mod p, A_(n+1)=(A_n-q*d_n)/p
 
 Реестр не закрывает стадии `GATES.json` и не меняет статусы #120, #121 и vm-lab #240.
 
+\n\n## Полная инвентаризация репозиториев\n\n[REPOSITORY_WIDE_INDEX.md](REPOSITORY_WIDE_INDEX.md) фиксирует всё Git-дерево ToV на head этого PR, отличает его от main и отдельно объясняет, почему Stage 0 с 77 объектами остаётся индексом только одного архивного корпуса. Для vm-lab сделан companion [PR #241](https://github.com/IgorSabirov/vm-lab/pull/241): 17 073 файла, 629 каталогов, 32 проверяемых tree-shards и карта реестров.\n

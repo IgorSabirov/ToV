@@ -1,0 +1,147 @@
+{
+  "schema": "tov-repository-inventory-v1",
+  "repository": "IgorSabirov/ToV",
+  "snapshot": {
+    "branch": "research/padic-spectral-bridge-20261204",
+    "pull_request": 122,
+    "commit": "e0b89cca3c8ce6022c61707be59e1f9ccfafdb6d",
+    "tree": "62ff7ee9653c21694c9181fded584950841de078",
+    "retrieved_date": "2026-12-04",
+    "api_truncated": false
+  },
+  "counts": {
+    "tree_entries": 629,
+    "blobs": 506,
+    "directories": 123
+  },
+  "main_comparison": {
+    "main_tree": "c8922078b9d3b96eaa3d4d7b9c6dfe46d6db6bda",
+    "main_entries": 593,
+    "main_blobs": 475,
+    "main_directories": 118,
+    "pr_head_only_entries": 36,
+    "pr_head_only_blobs": 31,
+    "pr_head_only_directories": 5,
+    "note": "Tree diff only. PR #122 is based on intake/SRC-PADIC-STRINGS rather than main; do not attribute all branch-only paths to PR #122's own commits."
+  },
+  "blob_counts_by_root": {
+    ".github": 9,
+    ".gitignore": 1,
+    "ARCHITECTURE.md": 1,
+    "ARCHITECTURE_DECISIONS.md": 1,
+    "CONTRIBUTING.md": 1,
+    "GUEST_GUIDE.md": 1,
+    "IMPLEMENTATION_PLAN.md": 1,
+    "PROGRAMME_MAP.md": 1,
+    "README.md": 1,
+    "START_HERE.md": 1,
+    "architecture": 2,
+    "catalog": 3,
+    "closure": 20,
+    "examples": 1,
+    "experiments": 189,
+    "hypotheses": 1,
+    "provenance": 53,
+    "questions": 9,
+    "requirements-ci.txt": 1,
+    "research": 16,
+    "results": 174,
+    "schemas": 6,
+    "templates": 6,
+    "tests": 3,
+    "tools": 4
+  },
+  "record_catalog": {
+    "intake": {
+      "path": "catalog/intake.json",
+      "records": 16,
+      "status_counts": {
+        "PARTIAL": 16
+      },
+      "coverage_segments": 90,
+      "source_ids": [
+        "SRC-R151-RING",
+        "SRC-SOL",
+        "SRC-CHARGE",
+        "SRC-R130",
+        "SRC-CONE-CLOCK",
+        "SRC-R133-MARK",
+        "SRC-R133-SPINOR",
+        "SRC-CCC-FLRW",
+        "SRC-U010-PLAN",
+        "SRC-X27-SCOPE",
+        "SRC-CCC-DRIFT",
+        "SRC-ADD-HX",
+        "SRC-PAIRED-BBN",
+        "SRC-VACUUM-2",
+        "SRC-BT",
+        "SRC-PADIC-STRINGS"
+      ]
+    },
+    "questions": {
+      "path": "catalog/questions.json",
+      "records": 9
+    },
+    "hypotheses": {
+      "path": "hypotheses/index.json",
+      "records": 1,
+      "ids": [
+        "H-MIRROR"
+      ]
+    },
+    "interfaces": {
+      "path": "architecture/interfaces.json",
+      "records": 8
+    },
+    "program_clusters": {
+      "path": "architecture/program.json",
+      "records": 8
+    },
+    "provenance": {
+      "path": "provenance/",
+      "packages": 16,
+      "files": 53
+    },
+    "experiment_packages": {
+      "path": "experiments/",
+      "packages": 38,
+      "files": 189
+    },
+    "results": {
+      "path": "results/",
+      "files": 174,
+      "unique_runs_not_inferred": true
+    },
+    "closure": {
+      "path": "closure/",
+      "files": 20,
+      "donor_readme_files": 7
+    },
+    "stage0_archive": {
+      "path": "research/TV122/STAGE0_INVENTORY.json",
+      "objects": 77,
+      "merged_away": 18,
+      "excluded": 17,
+      "source_logical_lines": 1056,
+      "scope": "Only submission.txt.gz; not a whole-repository entity count."
+    }
+  },
+  "tree_manifest": {
+    "path": "research/TV122/REPOSITORY_TREE.jsonl",
+    "records": 629,
+    "git_blob_sha1": "e7aa0028ed9a9ba5da7b6a6417ec4a155df5fb00",
+    "record_shape": [
+      "path",
+      "type",
+      "mode",
+      "git_object_sha1",
+      "size_bytes_or_null"
+    ]
+  },
+  "interpretation_limits": [
+    "All 16 intake rows are PARTIAL; 90 coverage segments do not imply full source allocation.",
+    "Stage 0's 77 objects describe only the preserved 1,056-line conversation submission.",
+    "A Git path/SHA inventory is not semantic review or scientific acceptance.",
+    "Branch-vs-main differences are not attributable solely to PR #122 because its base is intake/SRC-PADIC-STRINGS."
+  ]
+}
