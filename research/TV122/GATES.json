@@ -131,7 +131,7 @@
   ],
   "invariants": [
     "ToV PR #119, #120 and #121 remain open and unchanged by this package.",
-    "No new SRC, CLM, H, OP, EXP, RUN, or result is created by this PR.",
+    "No new canonical SRC, CLM, H, OP, EXP, RUN, or experiment-result ledger record is created by this PR; REV-03 is documented only as a scoped local research result under research/TV122.",
     "architecture/program.json and catalog/intake.json are not modified.",
     "The attachment is archived byte-preservingly and does not enter the canonical vm-lab source-intake ledger.",
     "No current test PASS is inferred from a written plan or donor README.",
