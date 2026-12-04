@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "result_id": "REV-03-EXHAUSTIVE-2026-12-04",
+  "status": "FINITE_EXHAUSTIVE_REGRESSION_PASS",
+  "arithmetic": "exact Python integers; no floating-point operations",
+  "domain": {
+    "p": "all primes below 50",
+    "q": "2 <= q < 251, p does not divide q",
+    "a": "1 <= a < q, gcd(a,q)=1"
+  },
+  "case_count": 259736,
+  "counts_by_p": {
+    "2": 12632,
+    "3": 14213,
+    "5": 15791,
+    "7": 16659,
+    "11": 17503,
+    "13": 17571,
+    "17": 17999,
+    "19": 17979,
+    "23": 18319,
+    "29": 18407,
+    "31": 18363,
+    "37": 18591,
+    "41": 18543,
+    "43": 18603,
+    "47": 18563
+  },
+  "max_preperiod": {
+    "value": 8,
+    "witness": {
+      "p": 2,
+      "q": 129,
+      "a": 128,
+      "period": 14
+    }
+  },
+  "max_period": {
+    "value": 240,
+    "witness": {
+      "p": 7,
+      "q": 241,
+      "a": 1,
+      "preperiod": 1
+    }
+  },
+  "checks_per_case": [
+    "j=v_p(a)+1",
+    "r=ord_q(p)",
+    "cycle stays in (-q,0)",
+    "exact A_(j+r)=A_j",
+    "q*S=-(p^r-1)*A_j",
+    "recover q",
+    "recover A_j",
+    "recover a given v_p(a)"
+  ],
+  "scope": "rational p-adic expansions only; no BT/Hecke/spectral/physical transfer is claimed"
+}

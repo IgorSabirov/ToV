@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "result_id": "REV-03-MANIFEST-2026-12-04",
+  "as_of": "2026-12-04",
+  "status": "PROVED_AND_REGRESSION_TESTED",
+  "runtime": "Python 3.10+; standard library only",
+  "test_command": "python3 -m unittest discover -s tests -v",
+  "test_summary": {
+    "test_methods": 9,
+    "passed": 9,
+    "failed": 0,
+    "exhaustive_cases_in_test": 259736
+  },
+  "exhaustive_command": "python3 research/TV122/rev03_exact_denominator.py --exhaustive --json-out research/TV122/REV03_EXHAUSTIVE_RESULTS.json",
+  "files": {
+    "theorem": "research/TV122/REV-03_EXACT_DENOMINATOR_RECOVERY.md",
+    "implementation": "research/TV122/rev03_exact_denominator.py",
+    "tests": "tests/test_rev03_exact_denominator.py",
+    "results": "research/TV122/REV03_EXHAUSTIVE_RESULTS.json"
+  },
+  "domain": {
+    "p": "all primes below 50",
+    "q": "2 <= q < 251, p does not divide q",
+    "a": "1 <= a < q, gcd(a,q)=1"
+  },
+  "case_count": 259736,
+  "max_preperiod": {
+    "value": 8,
+    "witness": {
+      "p": 2,
+      "q": 129,
+      "a": 128,
+      "period": 14
+    }
+  },
+  "max_period": {
+    "value": 240,
+    "witness": {
+      "p": 7,
+      "q": 241,
+      "a": 1,
+      "preperiod": 1
+    }
+  },
+  "scope": "rational p-adic expansions only; no BT/Hecke/spectral/physical transfer is claimed"
+}

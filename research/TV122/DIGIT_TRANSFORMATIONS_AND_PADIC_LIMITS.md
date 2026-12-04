@@ -261,3 +261,8 @@ These checks are regression evidence for the formulas, not substitutes for the p
 5. None of these results alone constructs a BT-boundary map, a Hecke operator, or a spectral intertwiner. Such a bridge still requires an explicit map of symbolic states, transition structure, boundary cylinders, and the relevant operator, together with preservation tests.
 
 **Status discipline:** §§2, 3, 5 contain proofs under their stated assumptions; the tables in §§2, 3, 6 are finite computational checks. No new GATE is marked PASS by this document, and no existing GATES entry is modified.
+
+
+## 8. Rational p-adic denominator recovery — REV-03
+
+The rational p-adic digit recurrence, exact integer-state preperiod/period, and denominator recovery from a correctly oriented periodic block are documented separately in [REV-03_EXACT_DENOMINATOR_RECOVERY.md](REV-03_EXACT_DENOMINATOR_RECOVERY.md). The exact implementation and exhaustive regression data are kept in rev03_exact_denominator.py and REV03_EXHAUSTIVE_RESULTS.json. The distinction between the exact integer trajectory and the residue-only orbit is explicit: a shared multiplicative-order period does not make the residue labels the p-adic digit stream. This result concerns rational p-adic expansions only and does not itself provide a BT or spectral transfer.

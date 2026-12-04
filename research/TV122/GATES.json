@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "program_id": "ToV-122-PADIC-SPECTRAL-BRIDGE",
   "as_of": "2026-12-04",
-  "overall_status": "PROGRAMME_ONLY_NO_NEW_MATH_ADMITTED",
+  "overall_status": "LOCAL_ARITHMETIC_THEOREM_DOCUMENTED_BT_AND_SPECTRAL_GATES_OPEN",
   "source_archive": {
     "path": "research/TV122/submission.txt.gz",
     "raw_sha256": "dbe7fd4a6b850415cfd7afb86f18f5daa8c598d7cec0375d2fa8173c94cd01be",
@@ -134,7 +134,8 @@
     "No new SRC, CLM, H, OP, EXP, RUN, or result is created by this PR.",
     "architecture/program.json and catalog/intake.json are not modified.",
     "The attachment is archived byte-preservingly and does not enter the canonical vm-lab source-intake ledger.",
-    "No current test PASS is inferred from a written plan or donor README."
+    "No current test PASS is inferred from a written plan or donor README.",
+    "REV-03 is a local theorem for rational p-adic expansions; it does not satisfy any BT, Hecke, spectral, or transfer gate."
   ],
   "vm_lab_baseline": {
     "repository": "IgorSabirov/vm-lab",
@@ -158,5 +159,31 @@
       "Provenance of archived exponent 1.9944 is not independently reproduced; it is not a width or McKay pole-fit exponent."
     ],
     "source_note": "Exact scope and qualifications are detailed in BASELINE_240.md. The successful test-skvoznaya and merge-gate jobs do not imply the entire workflow had completed."
-  }
+  },
+  "local_results": [
+    {
+      "id": "REV-03-EXACT-DENOMINATOR-RECOVERY",
+      "status": "PROVED_AND_REGRESSION_TESTED",
+      "statement": "For p prime, q>=2, p∤q, 0<a<q, gcd(a,q)=1, exact p-adic digit recurrence has preperiod j=v_p(a)+1 and minimal period r=ord_q(p); the correctly oriented period block S=sum(d_(j+k)*p^k) recovers q=(p^r-1)/gcd(S,p^r-1).",
+      "implementation": "research/TV122/rev03_exact_denominator.py",
+      "theorem": "research/TV122/REV-03_EXACT_DENOMINATOR_RECOVERY.md",
+      "tests": "tests/test_rev03_exact_denominator.py",
+      "result_data": "research/TV122/REV03_EXHAUSTIVE_RESULTS.json",
+      "manifest": "research/TV122/REV03_MANIFEST.json",
+      "exhaustive_cases": 259736,
+      "domain": {
+        "p": "all primes below 50",
+        "q": "2<=q<251 and p∤q",
+        "a": "1<=a<q and gcd(a,q)=1"
+      },
+      "arithmetic": "Exact Python integers; no floating-point arithmetic.",
+      "qualifications": [
+        "Corrected invariant bound is -p*q < A_n-q*d_n < 0; the earlier -q*(p-1) lower bound is false.",
+        "A_j=(A_v-q*d_v)/p; omitting division by p is an error.",
+        "The period block recovers q and A_v=a/p^v, but not v_p(a); the preperiod length is required for full numerator recovery.",
+        "The modular residue orbit has the same multiplicative-order period but its representative-dependent digit labels are not automatically the exact p-adic digits.",
+        "This local arithmetic theorem does not construct a map to BT vertices/edges and does not close any Hecke, spectral, Galois-building, or physical-transfer gate."
+      ]
+    }
+  ]
 }
