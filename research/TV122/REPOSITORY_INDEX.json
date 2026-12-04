@@ -15,14 +15,17 @@
     "directories": 123
   },
   "main_comparison": {
-    "main_tree": "c8922078b9d3b96eaa3d4d7b9c6dfe46d6db6bda",
+    "main_tree": "498cf71e3efcb61b3dba777f6fc4db1713b99e13",
     "main_entries": 593,
     "main_blobs": 475,
     "main_directories": 118,
     "pr_head_only_entries": 36,
     "pr_head_only_blobs": 31,
     "pr_head_only_directories": 5,
-    "note": "Tree diff only. PR #122 is based on intake/SRC-PADIC-STRINGS rather than main; do not attribute all branch-only paths to PR #122's own commits."
+    "note": "Tree diff only. PR #122 is based on intake/SRC-PADIC-STRINGS rather than main; do not attribute all branch-only paths to PR #122's own commits.",
+    "main_commit": "c8922078b9d3b96eaa3d4d7b9c6dfe46d6db6bda",
+    "main_only_entries": 0,
+    "all_main_paths_in_pr_head": true
   },
   "blob_counts_by_root": {
     ".github": 9,

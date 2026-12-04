@@ -82,10 +82,10 @@ Git SHA-1 идентифицирует Git-объект; это не SHA-256 с�
 ## 4. Сравнение с ToV main
 
 На момент съёма:
-- `main`: 593 Git tree entries = 475 blobs + 118 каталога; tree `c8922078b9d3b96eaa3d4d7b9c6dfe46d6db6bda`;
-- head PR #122: 629 entries = 506 blobs + 123 каталога.
+- `main`: commit `c8922078b9d3b96eaa3d4d7b9c6dfe46d6db6bda`, root tree `498cf71e3efcb61b3dba777f6fc4db1713b99e13`, 593 Git tree entries = 475 blobs + 118 каталогов;
+- head PR #122: commit `e0b89cca3c8ce6022c61707be59e1f9ccfafdb6d`, root tree `62ff7ee9653c21694c9181fded584950841de078`, 629 entries = 506 blobs + 123 каталога.
 
-В дереве head PR #122 относительно main обнаружено **31 дополнительное blob-запись и 5 дополнительных каталогов**:
+Проверена полная разность множеств путей: **main-only = 0**. Все 593 записи `main` присутствуют в head PR #122. В head PR #122 относительно main обнаружено **31 дополнительное blob-запись и 5 дополнительных каталогов**:
 - `provenance/`: 13 файлов, в том числе SRC-BT, SRC-PADIC-STRINGS, SRC-VACUUM-2 и README;
 - `research/TV122/`: 16 файлов;
 - `tests/`: 2 файла.
