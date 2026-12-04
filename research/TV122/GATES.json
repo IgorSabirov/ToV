@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "program_id": "ToV-122-PADIC-SPECTRAL-BRIDGE",
+  "as_of": "2026-12-04",
+  "overall_status": "LOCAL_ARITHMETIC_THEOREM_DOCUMENTED_BT_AND_SPECTRAL_GATES_OPEN",
+  "source_archive": {
+    "path": "research/TV122/submission.txt.gz",
+    "raw_sha256": "dbe7fd4a6b850415cfd7afb86f18f5daa8c598d7cec0375d2fa8173c94cd01be",
+    "raw_bytes": 132761,
+    "logical_lines_str_splitlines": 1056,
+    "u2028_count": 111,
+    "archive_sha256": "ef4403ca6be924e03e7ca74febad01a093b4860ad32fa34e959cfb0d1834444f",
+    "lf_count": 944,
+    "logical_lines_bytes_splitlines": 945
+  },
+  "gates": [
+    {
+      "id": "G0-OBJECT-PASSPORT",
+      "stage": 0,
+      "name": "Типизация локальных объектов и операторов",
+      "status": "DOCUMENTED_NOT_EXECUTED",
+      "owner": "ToV#122",
+      "criterion": "Для каждого оператора заданы пространство, область, нормировка, источник и отдельный математический статус; K_theta, adjacency/Hecke, Hashimoto, Ihara, DtN, W и pair operator не смешаны.",
+      "evidence": [
+        "PROGRAMME.md",
+        "INTERFACES.md"
+      ],
+      "blocker": "Паспорта отдельных конечных реализаций должны быть привязаны к commit и исполняемому тесту."
+    },
+    {
+      "id": "G1-GALOIS-T5-T3",
+      "stage": 1,
+      "name": "Галуа-спуск T5 to T3 с маркированными уровнями",
+      "status": "PLANNED_NOT_RUN",
+      "owner": "vm-lab PR #240",
+      "next_check": "galois descent t5 t3 labeled levels",
+      "criterion": "Матрицы A и U_sigma строятся из фактического конечного конуса; проверяются U_sigma^2=I, [A,U_sigma]=0, базисы even/odd, E^T A O=0, поддержка odd на Fix, соседские типы, спектры трёх блоков L=3,4,5 и корневые нормы 2/2.",
+      "required_qualification": [
+        "finite cone, not V",
+        "phi-basis not identified"
+      ],
+      "acceptance": "Только один новый вычислимый check; существующие 58 имён и детали не меняются.",
+      "expected_result_is_not_fact": "n=59, failed=0, not_evaluated=2 было прогнозом исходного корпуса, не достигнутым исходом."
+    },
+    {
+      "id": "G2-ARITHMETIC-FACTOR",
+      "stage": 2,
+      "name": "Арифметический фактор не подменяется обычным регулярным графом",
+      "status": "NOT_CLOSED",
+      "owner": "vm-lab / ToV",
+      "criterion": "Предъявлены конкретная Gamma, генераторы или арифметическое определение, действие на T3/T5, конгруэнц-подгруппа, факторизация и связь фактор-графа с Hecke.",
+      "negative_control": "Призмы с универсальным накрытием T3 остаются графовыми контролями.",
+      "donor_context": "LPS Lean содержит арифметический факторный образец для Q_p; Sage Brandt modules — отдельную суперингулярную изогенную/Brandt-семью. Ни один из этих доноров не является реализацией заданного K2/Q2 T5-to-T3 cone; требуется явная идентификация Γ и локального действия именно для целевого носителя.",
+      "negative_controls": [
+        "Призмы с универсальным накрытием T3 остаются графовыми контролями.",
+        "LPS и Brandt — разные арифметические семьи; не переносить результат между ними по одному спектру."
+      ]
+    },
+    {
+      "id": "G3-SPECTRAL-DONORS",
+      "stage": 3,
+      "name": "Независимая сверка спектральных доноров",
+      "status": "DONOR_REVIEW_REQUIRED",
+      "owner": "ToV / vm-lab",
+      "criterion": "Pinned commit, license, clean build, независимый контроль Kesten/Ramanujan/Ihara-Bass, с учётом двух спектральных краёв, петель и кратных рёбер.",
+      "blocker": "В этом PR донорские репозитории не собирались; статусы SOURCE_ONLY/CODE_INSPECTED перенесены из исходного корпуса."
+    },
+    {
+      "id": "G4-CANTOR-AUTOMATON",
+      "stage": 4,
+      "name": "Автомат Кантора и меры",
+      "status": "PLANNED_NOT_RUN",
+      "owner": "vm-lab",
+      "criterion": "Стандартная презентация автомата, отсутствие переучёта путей, цилиндрические массы, нулевая ambient Haar-мера и dim_H=log(2)/log(3).",
+      "blocker": "Нужно явно связать метки автомата с цилиндрами в Z3."
+    },
+    {
+      "id": "G4-DTN-C3-RESTRICTION",
+      "stage": 4,
+      "name": "Реальное ограничение DtN s=1 на канторовы адреса",
+      "status": "NOT_CLOSED",
+      "owner": "vm-lab",
+      "criterion": "Сформировать конечную подматрицу из фактически вычисленного DtN s=1 на адресах {0,2}^n.",
+      "blocker": "Текстовая спецификация без вычисленной матрицы не проходит."
+    },
+    {
+      "id": "G4-SUN-DTN-S",
+      "stage": 4,
+      "name": "Sun-взвешенный DtN при s != 1",
+      "status": "NOT_CLOSED",
+      "owner": "vm-lab",
+      "criterion": "Явно заданы нормальная производная, kappa, ghost children и нормировка граничной меры; затем независимый численный тест.",
+      "blocker": "В vm-lab #240 данный пункт был отмечен незакрытым."
+    },
+    {
+      "id": "G5-SORKIN-PAIR",
+      "stage": 5,
+      "name": "Квантовая мера и парный оператор",
+      "status": "PLANNED_NOT_RUN",
+      "owner": "vm-lab / ToV",
+      "criterion": "На отдельных конечных носителях независимо вычисляются D(A,B), I2/I3 и Tr[(B tensor Bbar)^n]; заданы rho, E, class operators и event algebra.",
+      "negative_control": "Тривиальная Ihara-zeta на дереве не означает I2=0; равенство D и pair trace не предполагается."
+    },
+    {
+      "id": "G5-TRANSFER-V",
+      "stage": 5,
+      "name": "Перенос R140 to BT",
+      "status": "NOT_CLOSED",
+      "owner": "ToV",
+      "criterion": "Определено V или alpha между пространствами/событиями; проверяется перенос динамики и D_BT(alpha(A),alpha(B))=D_R140(A,B).",
+      "blocker": "V не построен; физический аппарат и правило регистрации на BT не предъявлены."
+    },
+    {
+      "id": "G6-CONNES-GLOBAL",
+      "stage": 6,
+      "name": "Глобализация и формула следа",
+      "status": "OPEN_RESEARCH_PROGRAMME",
+      "owner": "ToV",
+      "criterion": "Предъявлены глобальная группа, автоморфные представления, локальные компоненты/Hecke-факторы и конкретная следовая формула.",
+      "forbidden_inference": "Не выводить классическую RH из графовой RH Ихары или локальной темперированности."
+    },
+    {
+      "id": "G6-PHYSICAL-BIC",
+      "stage": 6,
+      "name": "Физическая идентификация BIC",
+      "status": "NOT_ESTABLISHED",
+      "owner": "ToV / physical model",
+      "criterion": "Нужны физические каналы, self-energy/lead/continuum, полюсная структура и независимый физический observable.",
+      "blocker": "Тёмный сектор конечной матрицы сам по себе не является физическим BIC."
+    }
+  ],
+  "invariants": [
+    "ToV PR #119, #120 and #121 remain open and unchanged by this package.",
+    "No new canonical SRC, CLM, H, OP, EXP, RUN, or experiment-result ledger record is created by this PR; REV-03 is documented only as a scoped local research result under research/TV122.",
+    "architecture/program.json and catalog/intake.json are not modified.",
+    "The attachment is archived byte-preservingly and does not enter the canonical vm-lab source-intake ledger.",
+    "No current test PASS is inferred from a written plan or donor README.",
+    "REV-03 is a local theorem for rational p-adic expansions; it does not satisfy any BT, Hecke, spectral, or transfer gate."
+  ],
+  "vm_lab_baseline": {
+    "repository": "IgorSabirov/vm-lab",
+    "pull_request": 240,
+    "observed_at": "2026-12-04",
+    "head": "e835d2de8361c7cf129366b4e76ca0b9837b6915",
+    "checks": {
+      "n": 58,
+      "failed": 0,
+      "not_evaluated": 2,
+      "passed": 56
+    },
+    "workflow_run": 47278715205,
+    "successful_jobs": [
+      "test-skvoznaya",
+      "merge-gate"
+    ],
+    "workflow_status_at_last_recorded_observation": "in_progress",
+    "not_closed": [
+      "Sun-weighted DtN for s != 1: boundary normalization, normal derivative, kappa and ghost children remain open.",
+      "Provenance of archived exponent 1.9944 is not independently reproduced; it is not a width or McKay pole-fit exponent."
+    ],
+    "source_note": "Exact scope and qualifications are detailed in BASELINE_240.md. The successful test-skvoznaya and merge-gate jobs do not imply the entire workflow had completed."
+  },
+  "local_results": [
+    {
+      "id": "REV-03-EXACT-DENOMINATOR-RECOVERY",
+      "status": "PROVED_AND_REGRESSION_TESTED",
+      "statement": "For p prime, q>=2, p∤q, 0<a<q, gcd(a,q)=1, exact p-adic digit recurrence has preperiod j=v_p(a)+1 and minimal period r=ord_q(p); the correctly oriented period block S=sum(d_(j+k)*p^k) recovers q=(p^r-1)/gcd(S,p^r-1).",
+      "implementation": "research/TV122/rev03_exact_denominator.py",
+      "theorem": "research/TV122/REV-03_EXACT_DENOMINATOR_RECOVERY.md",
+      "tests": "tests/test_rev03_exact_denominator.py",
+      "result_data": "research/TV122/REV03_EXHAUSTIVE_RESULTS.json",
+      "manifest": "research/TV122/REV03_MANIFEST.json",
+      "exhaustive_cases": 259736,
+      "domain": {
+        "p": "all primes below 50",
+        "q": "2<=q<251 and p∤q",
+        "a": "1<=a<q and gcd(a,q)=1"
+      },
+      "arithmetic": "Exact Python integers; no floating-point arithmetic.",
+      "qualifications": [
+        "Corrected invariant bound is -p*q < A_n-q*d_n < 0; the earlier -q*(p-1) lower bound is false.",
+        "A_j=(A_v-q*d_v)/p; omitting division by p is an error.",
+        "The period block recovers q and A_v=a/p^v, but not v_p(a); the preperiod length is required for full numerator recovery.",
+        "The modular residue orbit has the same multiplicative-order period but its representative-dependent digit labels are not automatically the exact p-adic digits.",
+        "This local arithmetic theorem does not construct a map to BT vertices/edges and does not close any Hecke, spectral, Galois-building, or physical-transfer gate."
+      ]
+    }
+  ]
+}

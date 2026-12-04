@@ -1,0 +1,85 @@
+{
+  "manifest_version": "1.0",
+  "source_id": "USER-SUBMISSION-TV122-20261204",
+  "origin": "Conversation attachment supplied on 2026-12-04",
+  "classification": "research_working_corpus_not_canonical_SRC_intake",
+  "original_filename": "Вставленный текст(20261204-074800).txt",
+  "archive_path": "research/TV122/submission.txt.gz",
+  "raw": {
+    "encoding": "UTF-8",
+    "bytes": 132761,
+    "sha256": "dbe7fd4a6b850415cfd7afb86f18f5daa8c598d7cec0375d2fa8173c94cd01be",
+    "git_blob_sha1": "0a5f3b0fa637683957085a80f5c68dbd89bbe6d1",
+    "logical_lines_python_str_splitlines": 1056,
+    "u2028_count": 111,
+    "u2029_count": 0,
+    "crlf_count": 0,
+    "bom": false,
+    "lf_count": 944,
+    "logical_lines_bytes_splitlines": 945
+  },
+  "archive": {
+    "format": "gzip",
+    "compression": "gzip level 9; mtime=0",
+    "bytes": 37079,
+    "sha256": "ef4403ca6be924e03e7ca74febad01a093b4860ad32fa34e959cfb0d1834444f",
+    "git_blob_sha1": "8aeccce86112e153e3268022cd5855c181aebea5",
+    "exact_decompression_verified": true
+  },
+  "preservation": {
+    "raw_bytes_unchanged": true,
+    "text_normalization_applied": false,
+    "archive_git_blob_verified": true,
+    "restore_script": "research/TV122/restore_source.py",
+    "note": "Gzip archive is stored as a Git binary blob. Its blob SHA-1 is checked independently of the raw source SHA-256."
+  },
+  "content_map": [
+    {
+      "lines": [
+        1,
+        360
+      ],
+      "topic": "Initial programme passport: vm-lab #240, local fields, Kesten-Ramanujan-Ihara, Galois descent, Cantor, Connes, Sorkin and staged plan."
+    },
+    {
+      "lines": [
+        361,
+        631
+      ],
+      "topic": "BT tree as local p-adic geometry: lattices, group action, boundary, Hecke, Drinfeld upper half-plane distinction and graph-only reduction limits."
+    },
+    {
+      "lines": [
+        632,
+        692
+      ],
+      "topic": "Donor map and the detailed LPS Lean chain from lattice vertices through arithmetic directions and quotient graph to weighted adjacency intertwining."
+    },
+    {
+      "lines": [
+        693,
+        876
+      ],
+      "topic": "Eight-branch architecture and detailed interfaces: BT, Galois, arithmetic quotient, Hecke/Hashimoto/Ihara, boundary/DtN, Cantor automata, quantum histories."
+    },
+    {
+      "lines": [
+        877,
+        920
+      ],
+      "topic": "Transfer V operator conditions, direct-conflation prohibitions and stage ordering."
+    },
+    {
+      "lines": [
+        921,
+        1056
+      ],
+      "topic": "Donor provenance schema, Sage p-adic boundary functions, Brandt/isogeny factors, further Lean details, false adelic-name match and remaining gaps."
+    }
+  ],
+  "handling": {
+    "canonical_provenance_entry_created": false,
+    "intake_catalog_modified": false,
+    "reason": "The file is a conversation-submitted research corpus, not a byte-preserved file from an immutable upstream repository commit/path. It must not be represented as SRC-BT or SRC-PADIC-STRINGS."
+  }
+}
