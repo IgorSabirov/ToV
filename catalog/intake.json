@@ -726,5 +726,77 @@
     ],
     "unallocated": "Остальные сценарии сети, CLASS и оконные производные в подготовку не входят.",
     "duplicates": []
+  },
+  {
+    "source": "SRC-MULTING-AUDIT",
+    "targets": [
+      "IF-C7-C8-MULTING-KINEMATIC",
+      "H-MULTING-KINEMATIC-MAP",
+      "Q-04"
+    ],
+    "state": "PARTIAL",
+    "coverage": [
+      {
+        "lines": [
+          1,
+          18
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          19,
+          35
+        ],
+        "targets": [
+          "IF-C7-C8-MULTING-KINEMATIC",
+          "H-MULTING-KINEMATIC-MAP",
+          "Q-04"
+        ]
+      },
+      {
+        "lines": [
+          36,
+          94
+        ],
+        "targets": []
+      }
+    ],
+    "unallocated": "Вне строк 19–35 остаются прочие разделы аудита: размерности и нормировки сил, обратная связь аккреции, ковариация/likelihood, Result 11 и общие ограничения. Они не поступают в этот интерфейс.",
+    "duplicates": []
+  },
+  {
+    "source": "SRC-MULTING-CODE",
+    "targets": [
+      "IF-C7-C8-MULTING-KINEMATIC"
+    ],
+    "state": "PARTIAL",
+    "coverage": [
+      {
+        "lines": [
+          1,
+          154
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          155,
+          188
+        ],
+        "targets": [
+          "IF-C7-C8-MULTING-KINEMATIC"
+        ]
+      },
+      {
+        "lines": [
+          189,
+          206
+        ],
+        "targets": []
+      }
+    ],
+    "unallocated": "В поступление включены только функции addot_over_a и H2_of_z. Остальные части авторского модуля не распределены этой карточкой.",
+    "duplicates": []
   }
 ]

@@ -1,0 +1,17 @@
+## 2. Kinematic bridge
+
+With \(H=\dot s/s\) and \(\dot z=-(1+z)H\):
+
+\[
+\frac{\ddot s}{s}=\dot H+H^2,\qquad
+\frac{dH^2}{dz}=\frac{2}{1+z}\left(H^2-\frac{\ddot s}{s}\right).
+\]
+
+The author code comments that its force-derived addot_over_a is \(-\dot H\), not \(\ddot s/s\), and integrates \(dH^2/dz=2A_{\rm code}/(1+z)\). The independent audit computed both branches without patching the donor.
+
+On the same hybrid source-precision data and suggested partial covariance:
+- code/archive \(-\dot H\) branch: \(\chi^2=15.932956\);
+- literal acceleration branch identifying \(A_{\rm force}=\ddot s/s\): \(\chi^2=25.971378\);
+- literal branch with diagonal errors: \(\chi^2=47.007685\).
+
+In the literal suggested-covariance fit, \(\beta_1/10^{10}=0.01257\) and \(\beta_2/10^{17}\simeq1.95\times10^{-28}\): the optimizer nearly eliminates the quadrupole term. This is a large change in fitted interpretation, not proof that the smaller-\(\chi^2\) branch is physically true. The missing step is a derivation connecting the relative Newtonian acceleration of \(s\) to \(-\dot H\), or an explicit statement that they are distinct dynamical variables.

@@ -1,0 +1,20 @@
+{
+  "id": "SRC-MULTING-CODE",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "7631cf65a14ca0b3eb4132e1ab82e2a7726552ff",
+  "path": "analysis/CCC_TL_EXTENSION_20261205/MULTING_v25/vendor/archive/code/multing_core.py",
+  "pr": 243,
+  "sha256": "72cd31926e3aad5577bd84825db0471ac7bf776c4fd6ce52d04ecf4c3d192bee",
+  "line_count": 206,
+  "excerpts": [
+    {
+      "lines": [
+        155,
+        188
+      ],
+      "file": "provenance/SRC-MULTING-CODE/155-188.txt",
+      "sha256": "df7c732f0c366d4e7c341909da1b4de81ff45beffdcdb2d6a261d9286674c399"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}

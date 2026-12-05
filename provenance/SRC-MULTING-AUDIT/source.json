@@ -1,0 +1,20 @@
+{
+  "id": "SRC-MULTING-AUDIT",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "1f94e3a576da2f1e019fbb15645fc9de48c910db",
+  "path": "analysis/CCC_TL_EXTENSION_20261205/MULTING_v25/physics_audit/RESULTS_SUMMARY.md",
+  "pr": 244,
+  "sha256": "deb9077a15e88182404fc6f178ef24b1b9c7531000a8f8b01d24942b7f8b7c43",
+  "line_count": 94,
+  "excerpts": [
+    {
+      "lines": [
+        19,
+        35
+      ],
+      "file": "provenance/SRC-MULTING-AUDIT/19-35.txt",
+      "sha256": "8947499a328143be07ceae33dfeeac939b40d15e0f91bcbac39945ddfe63b032"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}
