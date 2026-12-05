@@ -347,9 +347,9 @@ Gothenburg.
 
 ## Documentation
 
-* [Introduction](./docs/introduction.md)
-* [Installation](./docs/installation.md)
-* [Usage](./docs/usage.md)
+* [Introduction](https://github.com/sxs-collaboration/spectre/blob/develop/docs/Main.md)
+* [Installation](https://github.com/sxs-collaboration/spectre/blob/develop/docs/Installation/Installation.md)
+* [Usage](https://github.com/sxs-collaboration/spectre/blob/develop/docs/Tutorials/Tutorials.md)
 
 ## Authors
 
@@ -558,7 +558,7 @@ FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License
 for more details.
 
 You should have received a copy of the [GNU General Public
-License](COPYING) along with Gyoto.  If not, see
+License](https://github.com/gyoto/Gyoto/blob/master/COPYING) along with Gyoto.  If not, see
 <http://www.gnu.org/licenses/>.
 
 File python/doxyfile.py is Copyright 2008 Prabhu Ramachandran under
@@ -568,7 +568,7 @@ is Copyright (C) 2012 Matthias S. Benkmann. See each file for details.
 
 ## Installation instructions
 
-Refer to the file [INSTALL.Gyoto.md](INSTALL.Gyoto.md) for building
+Refer to the file [INSTALL.Gyoto.md](https://github.com/gyoto/Gyoto/blob/master/INSTALL.Gyoto.md) for building
 and installing Gyoto.
 
 Several sample files are provided in doc/examples. You can ray-trace
