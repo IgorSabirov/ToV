@@ -196,7 +196,7 @@ colors, and sizes here:
 - Status: README_RETRIEVED
 - Source: https://github.com/GRTLCollaboration/engrenage/blob/main/README.md
 
-![](papers/engrenage.png "")
+![](https://raw.githubusercontent.com/GRTLCollaboration/engrenage/main/papers/engrenage.png "")
 
 # Engrenage (the code formerly known as BabyGRChombo)
 
