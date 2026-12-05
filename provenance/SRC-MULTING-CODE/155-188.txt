@@ -1,0 +1,34 @@
+def addot_over_a(z, b1, b2):
+    """
+    Specific force term used to build H(z): (F_total / reduced_mass) / d(z).
+    Equal to -dH/dt (NOT ddot{s}/s -- see paper Sec. IV.R/five-lens-time
+    discussion for the distinction between this quantity and the true
+    ddot{s}/s = H^2 - addot_over_a).
+    """
+    F0, F1, F2 = forces(z, b1, b2)
+    F_total = F0 - F1 + F2 - F_accretion(z)
+    return (F_total / (M_of(z) / 2.0)) / d_of(z)
+
+
+# ---------------------------------------------------------------------------
+# H(z) construction
+# ---------------------------------------------------------------------------
+def H2_of_z(zgrid, H0_anchor_kms, b1, b2, zref):
+    """
+    Builds H(z)^2 (SI, (1/s)^2) on zgrid, anchored so that
+    H(zref) = H0_anchor_kms exactly.
+
+    zgrid : array of redshifts to evaluate on (any order; internally sorted)
+    H0_anchor_kms : the anchor value, in km/s/Mpc, at z=zref
+    b1, b2 : tier-1 (dipole-order) and tier-2 (quadrupole-order) coupling
+             constants (beta_1, beta_2)
+    zref : the redshift at which H0_anchor_kms is imposed exactly
+    """
+    zg = np.atleast_1d(np.asarray(zgrid, dtype=float))
+    order = np.argsort(zg)
+    zgs = zg[order]
+    aa = np.array([addot_over_a(zx, b1, b2) for zx in zgs])
+    integrand = aa / (1.0 + zgs)
+    ds_raw = np.concatenate(([0.0], cumulative_trapezoid(integrand, zgs)))
+    i0 = np.argmin(np.abs(zgs - zref))
+    ds = ds_raw - ds_raw[i0]
