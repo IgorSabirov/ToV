@@ -102,7 +102,7 @@ you can do using the following BibTeX entry:
 [![release](https://img.shields.io/badge/release-v2026.11.17-informational)](https://github.com/sxs-collaboration/spectre/releases/tag/v2026.11.17)
 [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.24326626.svg)](https://doi.org/10.5281/zenodo.24326626)
 
-![banner](https://raw.githubusercontent.com/sxs-collaboration/spectre/develop/docs/Images/banner.png)
+![banner](docs/Images/banner.png)
 
 ## What is SpECTRE?
 
@@ -196,7 +196,7 @@ colors, and sizes here:
 - Status: README_RETRIEVED
 - Source: https://github.com/GRTLCollaboration/engrenage/blob/main/README.md
 
-![](https://raw.githubusercontent.com/GRTLCollaboration/engrenage/main/papers/engrenage.png "")
+![](papers/engrenage.png "")
 
 # Engrenage (the code formerly known as BabyGRChombo)
 
@@ -347,9 +347,9 @@ Gothenburg.
 
 ## Documentation
 
-* [Introduction](https://github.com/sxs-collaboration/spectre/blob/develop/docs/Main.md)
-* [Installation](https://github.com/sxs-collaboration/spectre/blob/develop/docs/Installation/Installation.md)
-* [Usage](https://github.com/sxs-collaboration/spectre/blob/develop/docs/Tutorials/Tutorials.md)
+* [Introduction](./docs/introduction.md)
+* [Installation](./docs/installation.md)
+* [Usage](./docs/usage.md)
 
 ## Authors
 
@@ -558,7 +558,7 @@ FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License
 for more details.
 
 You should have received a copy of the [GNU General Public
-License](https://github.com/gyoto/Gyoto/blob/master/COPYING) along with Gyoto.  If not, see
+License](COPYING) along with Gyoto.  If not, see
 <http://www.gnu.org/licenses/>.
 
 File python/doxyfile.py is Copyright 2008 Prabhu Ramachandran under
@@ -568,7 +568,7 @@ is Copyright (C) 2012 Matthias S. Benkmann. See each file for details.
 
 ## Installation instructions
 
-Refer to the file [INSTALL.Gyoto.md](https://github.com/gyoto/Gyoto/blob/master/INSTALL.Gyoto.md) for building
+Refer to the file [INSTALL.Gyoto.md](INSTALL.Gyoto.md) for building
 and installing Gyoto.
 
 Several sample files are provided in doc/examples. You can ray-trace
