@@ -72,6 +72,76 @@ def count(w,p):
     n=len(w); k=len(p)
     return sum(tuple(w[(i+j)%n] for j in range(k))==tuple(p) for i in range(n))
 
+def cyclic_window_counts(word, width):
+    """Count every directed width-word window on a ring, including overlaps."""
+    w = tuple(int(x) for x in word)
+    if not w:
+        raise ValueError("R135 cyclic words must be non-empty")
+    if width < 1:
+        raise ValueError("Window width must be positive")
+    n = len(w)
+    return Counter(tuple(w[(i + j) % n] for j in range(width))
+                   for i in range(n))
+
+
+def r135_cyclic_word_observables(word):
+    """Implement the exact cyclic definitions printed in R135 §4.
+
+    Each of the L possible starting sites contributes one directed window.
+    Windows may overlap and wrap across the final/initial boundary.
+    """
+    w = tuple(int(x) for x in word)
+    if not w or any(x not in (0, 1, 2) for x in w):
+        raise ValueError("R135 word must be a non-empty word over {0,1,2}")
+    L0 = len(w)
+    pairs = cyclic_window_counts(w, 2)
+    triples = cyclic_window_counts(w, 3)
+    four = cyclic_window_counts(w, 4)
+
+    N12 = pairs[(1, 2)]
+    N21 = pairs[(2, 1)]
+    N212 = triples[(2, 1, 2)]
+    N121 = triples[(1, 2, 1)]
+    N2121 = four[(2, 1, 2, 1)]
+    N1212 = four[(1, 2, 1, 2)]
+
+    # R135: n_→ = sum_a N_(a,a+1,a,a+1), indices modulo 3.
+    n_right = sum(
+        four[(a, (a + 1) % 3, a, (a + 1) % 3)]
+        for a in range(3)
+    )
+    # R135: n_← = sum_a N_(a+1,a,a+1,a), indices modulo 3.
+    n_left = sum(
+        four[((a + 1) % 3, a, (a + 1) % 3, a)]
+        for a in range(3)
+    )
+    M_plus = n_right + n_left
+    M_minus = n_right - n_left
+
+    # Project's R135 length identity; all N's above use the same cyclic rule.
+    L2 = L0 - 2*N12 + N21 + N212 + N121 - N2121
+    return {
+        "L0": L0, "N12": N12, "N21": N21,
+        "N212": N212, "N121": N121,
+        "N2121": N2121, "N1212": N1212,
+        "n_right": n_right, "n_left": n_left,
+        "M_plus": M_plus, "M_minus": M_minus, "L2": L2,
+        "counting_rule": "cyclic; every start index once; overlaps retained",
+    }
+
+
+def r135_operator_trace_N2121(word):
+    """Independent projector/shift trace for the directed cyclic motif 2121."""
+    w = tuple(int(x) for x in word)
+    n = len(w)
+    S = np.roll(np.eye(n), 1, axis=0)
+    P = [np.diag(np.asarray(w) == j).astype(complex) for j in range(3)]
+    return np.trace(
+        P[1] @ S @ P[2] @ S @ P[1] @ S @ P[2]
+        @ np.linalg.matrix_power(S.T, 3)
+    )
+
+
 def r135_control(path):
     ref=json.loads(path.read_text(encoding="utf-8"))
     words=[tuple(map(int,row["word"])) for row in ref["R131_24"]["rows"]]
@@ -80,27 +150,29 @@ def r135_control(path):
       for d,e in product(range(n),repeat=2))
     contiguous_equal=all(samples(words[0],tuple(range(k)))==samples(words[1],tuple(range(k)))
       for k in (1,2,3))
-    rows=[]; traces=[]
+    rows=[]; traces=[]; trace_residuals=[]
     for w in words:
-        n12=count(w,(1,2)); n21=count(w,(2,1))
-        n212=count(w,(2,1,2)); n121=count(w,(1,2,1))
-        n2121=count(w,(2,1,2,1)); n1212=count(w,(1,2,1,2))
-        fw=sum(count(w,(a,(a+1)%3,a,(a+1)%3)) for a in range(3))
-        bw=sum(count(w,((a+1)%3,a,(a+1)%3,a)) for a in range(3))
-        rows.append({"word":"".join(map(str,w)),"N12":n12,"N21":n21,
-          "N212":n212,"N121":n121,"N2121":n2121,"N1212":n1212,
-          "M_plus":fw+bw,"M_minus":fw-bw,
-          "L2":n-2*n12+n21+n212+n121-n2121,
-          "N011_offsets_013":samples(w,(0,1,3))[(0,1,1)]})
-        S=np.roll(np.eye(n),1,axis=0)
-        P=[np.diag(np.asarray(w)==j).astype(complex) for j in range(3)]
-        tr=np.trace(P[1]@S@P[2]@S@P[1]@S@P[2]@np.linalg.matrix_power(S.T,3))
+        obs = r135_cyclic_word_observables(w)
+        tr = r135_operator_trace_N2121(w)
         traces.append(float(tr.real))
+        trace_residuals.append(float(abs(tr-obs["N2121"])))
+        rows.append({"word":"".join(map(str,w)),**obs,
+          "N011_offsets_013":samples(w,(0,1,3))[(0,1,1)]})
     lengths=[x["lengths"] for x in ref["R131_24"]["rows"]]
+    # R135's short mirror witness is an explicit sign control for n_→/n_←.
+    short_ref = ref.get("short_directional_control", {})
+    short_words = [tuple(map(int,row["word"])) for row in short_ref.get("rows",[])]
+    short_rows = []
+    for w in short_words:
+        obs = r135_cyclic_word_observables(w)
+        short_rows.append({"word":"".join(map(str,w)),**obs})
     return {"all_three_point_displacements_equal":triple_equal,
       "contiguous_1_2_3_gram_marginals_equal":contiguous_equal,
       "three_point_displacement_comparisons":n*n,"rows":rows,
-      "operator_trace_N2121":traces,"upstream_ADD_event_lengths":lengths,
+      "operator_trace_N2121":traces,
+      "operator_trace_N2121_max_abs_residual":max(trace_residuals,default=0.0),
+      "short_directional_control":short_rows,
+      "upstream_ADD_event_lengths":lengths,
       "upstream_ADD_event_lengths_status":"PINNED_UPSTREAM_REFERENCE_NOT_RERUN_BY_THIS_TOV_SCRIPT",
       "upstream_reference_record_valid":lengths==[[24,19,23],[24,19,24]]}
 
@@ -159,7 +231,19 @@ def run_projection_contracts(experiment_dir):
         [r["M_plus"] for r in r135["rows"]]==[4,2]
         and [r["M_minus"] for r in r135["rows"]]==[0,0]
         and [r["L2"] for r in r135["rows"]]==[23,24]
-        and r135["operator_trace_N2121"]==[2.0,1.0]),
+        and [r["N12"] for r in r135["rows"]]==[5,5]
+        and [r["N21"] for r in r135["rows"]]==[5,5]
+        and [r["N212"] for r in r135["rows"]]==[3,3]
+        and [r["N121"] for r in r135["rows"]]==[3,3]
+        and [r["N2121"] for r in r135["rows"]]==[2,1]),
+      "review_D_R135_n_right_left_definitions_reproduce_directional_pair":(
+        [r["n_right"] for r in r135["short_directional_control"]]==[1,0]
+        and [r["n_left"] for r in r135["short_directional_control"]]==[0,1]
+        and [r["M_plus"] for r in r135["short_directional_control"]]==[1,1]
+        and [r["M_minus"] for r in r135["short_directional_control"]]==[1,-1]),
+      "review_D_R135_projector_trace_equals_cyclic_N2121":(
+        r135["operator_trace_N2121"]==[2.0,1.0]
+        and r135["operator_trace_N2121_max_abs_residual"]<1e-12),
       "review_D_exact_cycle_state_only_clock_no_go":(
         abs(cycle["telescoping_increment_sum"])<1e-14
         and not cycle["strictly_positive_all_increments_possible"]),
@@ -169,6 +253,16 @@ def run_projection_contracts(experiment_dir):
       "MFPT_middle_population_and_solver":{"profiles_gamma_0p01":middle,"solver_gamma_1_profile_36":solver},
       "G9_same_Jeff_reversal_pairs":g9,"clock_endpoint_vs_path":clock,
       "R135_low_vs_four_point":r135,"exact_cycle":cycle,
+      "R135_counting_contract":{
+        "source":"vm-lab@008436d070a4fa31e43dc7e67975af12e8ad91b8:analysis/R135_PHYSICAL_SECTOR_X_20261120/REPORT.md §4",
+        "N_abab":"cyclic directed consecutive four-word count; each of L start sites contributes once",
+        "n_right":"sum_{a=0}^2 N_(a,a+1,a,a+1), labels modulo 3",
+        "n_left":"sum_{a=0}^2 N_(a+1,a,a+1,a), labels modulo 3",
+        "M_plus":"n_right+n_left",
+        "M_minus":"n_right-n_left",
+        "L2":"L0-2*N12+N21+N212+N121-N2121",
+        "overlap_and_wrap":"included"
+      },
       "non_conclusions":[
         "No shared physical mechanism among MFPT, ADD/Connes and geometric clock systems is inferred.",
         "R135 ADD event-length values are imported as pinned upstream references, not rerun by this ToV script.",
