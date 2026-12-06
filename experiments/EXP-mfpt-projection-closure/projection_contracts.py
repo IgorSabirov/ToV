@@ -8,6 +8,7 @@ import numpy as np
 from scipy.integrate import quad
 from scipy.linalg import solve as scipy_solve
 from r135_add_engine import run_lengths as r135_engine_run_lengths
+from r135_extended_audit import run_audit as run_r135_extended_audit
 
 J, KAPPA = 0.25, 1.0
 
@@ -218,6 +219,8 @@ def run_projection_contracts(experiment_dir):
     clock=clock_control(); cycle=cycle_control()
     g9=g9_control(root/"prior"/"G9"/"g9_heterogeneous_reversal_pairs.csv")
     r135=r135_control(root/"prior"/"R135_REFERENCE.json")
+    r135_extended=run_r135_extended_audit()
+    r135_extended_reference=json.loads((root/"R135_EXTENDED_AUDIT.json").read_text(encoding="utf-8"))
     assertions={
       "review_A_mfpt_hidden_middle_reproduced":(
         abs(middle["36"]["T_full"]-18600.737107126028)<2e-7
@@ -267,12 +270,36 @@ def run_projection_contracts(experiment_dir):
       "review_D_exact_cycle_state_only_clock_no_go":(
         abs(cycle["telescoping_increment_sum"])<1e-14
         and not cycle["strictly_positive_all_increments_possible"]),
-      "review_R135_upstream_dynamic_reference_pinned":r135["upstream_reference_record_valid"]}
+      "review_R135_upstream_dynamic_reference_pinned":r135["upstream_reference_record_valid"],
+      "review_R135_extended_receipt_matches_recomputation":r135_extended==r135_extended_reference,
+      "review_R135_second_step_event_identity_exhaustive":(
+        r135_extended["exhaustive"]["words_tested"]==3279
+        and r135_extended["exhaustive"]["event_count_mismatches"]==0
+        and r135_extended["exhaustive"]["second_interaction_length_mismatches"]==0),
+      "review_R135_two_channel_call_reduces_on_raw_ternary_domain":(
+        r135_extended["exhaustive"]["single_vs_two_channel_full_state_mismatches"]==0
+        and r135_extended["exhaustive"]["mask_support_violations"]==0
+        and r135_extended["exhaustive"]["maximum_mask_value_seen"]==3
+        and r135_extended["seeded_random"]["single_vs_two_channel_full_state_mismatches"]==0),
+      "review_R135_second_channel_positive_control_activates":(
+        r135_extended["channel2_activation_positive_control"]["distinguishes_second_channel"]
+        and r135_extended["channel2_activation_positive_control"]["two_channel_interaction_masks"]==[12]),
+      "review_R135_random_long_words_match_F2":(
+        r135_extended["seeded_random"]["words_tested"]==800
+        and r135_extended["seeded_random"]["formula_vs_F2_length_mismatches"]==0),
+      "review_R135_later_orbit_is_not_raw_word_recurrence":(
+        r135_extended["later_step_observation"]["A_B_equal_length_after_F3"]
+        and r135_extended["later_step_observation"]["A_B_different_length_after_F4"]),
+      "review_R135_21_21_bounded_search_is_nonidentifying":(
+        r135_extended["small_integer_21_21_search"]["cyclic"]["vectors_returning_21_21"]==406
+        and r135_extended["small_integer_21_21_search"]["linear_nonoverlap"]["vectors_returning_21_21"]==198
+        and r135_extended["small_integer_21_21_search"]["linear_overlap"]["vectors_returning_21_21"]==208)}
     return {"contract":"PROJECTION_CLOSURE_REVIEW_A_TO_D",
       "status":"EXECUTABLE_BOUNDED_MATHEMATICAL_CONTROLS","assertions":assertions,
       "MFPT_middle_population_and_solver":{"profiles_gamma_0p01":middle,"solver_gamma_1_profile_36":solver},
       "G9_same_Jeff_reversal_pairs":g9,"clock_endpoint_vs_path":clock,
       "R135_low_vs_four_point":r135,"exact_cycle":cycle,
+      "R135_extended_dynamics":r135_extended,
       "R135_counting_contract":{
         "source":"vm-lab@008436d070a4fa31e43dc7e67975af12e8ad91b8:analysis/R135_PHYSICAL_SECTOR_X_20261120/REPORT.md §4",
         "N_abab":"cyclic directed consecutive four-word count; each of L start sites contributes once",
