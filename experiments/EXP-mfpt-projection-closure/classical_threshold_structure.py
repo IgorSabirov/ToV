@@ -295,7 +295,16 @@ def run_classical_threshold_structure_audit(
       "quantum_sink_bare_factorization_closes":max(x["factorization_residual_at_gamma_thr"] for x in krows)<1e-9,
       "moderate_kappa_predicted_crossing_tracks_full_quantum_threshold":max(abs(next(x for x in krows if x["kappa"]==k)["gamma_thr_over_gamma_pred_0p9"]-1) for k in (.25,.5,1,2,4))<.15,
       "small_kappa_quantum_threshold_not_predicted_by_terminal_broadening":small_gap>500 and max(abs(x["small_kappa_finite_check"]["relative_difference_from_secular_c_star"]) for x in small)<2e-6,
-      "large_kappa_three_site_secular_limit_reproduces_full_lindblad":max(abs(x["large_kappa_finite_check"]["relative_difference_from_secular_c_inf"]) for x in large)<2e-4,
+      "large_kappa_three_site_secular_limit_reproduces_full_lindblad_lower_0p9_crossing":max(abs(x["large_kappa_finite_check"]["relative_difference_from_secular_c_inf"]) for x in large)<2e-4,
+      "large_kappa_persistent_full_quantum_tail_scales_as_2p5_kappa":(
+        abs(next(x for x in krows if x["kappa"]==1024)["gamma_thr_full_quantum_vs_bare"]/1024.0-2.5)<3e-5
+        and abs(next(x for x in krows if x["kappa"]==1024)["gamma_sink_model_persistent_10pct"]/1024.0-2.5)<3e-5
+      ),
+      "large_kappa_persistent_tail_is_upper_1p1_reentry":(
+        next(x for x in krows if x["kappa"]==1024)["sink_persistent_boundary"]=="ratio_equals_1.1"
+        and abs(next(x for x in krows if x["kappa"]==1024)["Tq_over_Tsink_at_gamma_thr"]-1.0)<1e-9
+        and abs(next(x for x in krows if x["kappa"]==1024)["Tsink_over_Tbare_at_gamma_thr"]-1.1)<1e-9
+      ),
       "small_kappa_four_site_secular_limit_reproduces_full_lindblad":max(abs(x["small_kappa_finite_check"]["relative_difference_from_secular_c_star"]) for x in small)<2e-6,
       "high_gamma_sink_broadening_asymptote_reproduced":abs(high[-1]["Tq_minus_Tbare"]-offset)<1e-5 and abs(high[-1]["Tq_minus_Tsink"])<1e-8,
       "sink_broadened_classical_tail_reentry_detected_for_large_kappa":
@@ -308,7 +317,13 @@ def run_classical_threshold_structure_audit(
       "symmetric_terminal_detuning_scale_scan":{"J":J0,"kappa":KAPPA0,"shape":"delta=(D3/2,D3/2,-D3)","rows":symmetric},
       "kappa_dependence_profile_36":{"profile":[3.,6.],"rows":krows},
       "small_kappa_secular_limit":{"scaling":"gamma=c*kappa; kappa*Tq -> 1^T[-(c(C-I)-diag(|U_sink,n|^2))]^-1 p_source","profiles":small},
-      "large_kappa_zeno_secular_limit":{"scaling":"gamma=c/kappa; eliminate sink site, effective loss 4*J^2/kappa on site 2","profiles":large},
+      "large_kappa_zeno_secular_limit":{"scaling":"gamma=c/kappa; eliminate sink site, effective loss 4*J^2/kappa on site 2","profiles":large,
+        "observable_scope":"The c_infinity coefficient describes the lower Tq/Tcl_bare=0.9 crossing, not the persistent-tail threshold when a later 1.1 crossing exists."},
+      "large_kappa_persistent_tail_asymptote":{
+        "scaling":"gamma_thr_persistent/kappa -> 2.5",
+        "derivation":"For gamma=c*kappa with kappa->infinity and fixed detunings, T_cl_sink/T_cl_bare -> 1+1/(4*c); the upper 1.1 crossing is c=2.5. At this scale Tq/T_cl_sink -> 1.",
+        "finite_check":next(x for x in krows if x["kappa"]==1024)
+      },
       "high_gamma_asymptote":{"profile":[3.,6.],"rows":high,"limit":"Tq-Tcl_bare -> 3*kappa/(4*J^2); Tq-Tcl_sink_broadened -> 0"},
       "assertions":assertions}
 
