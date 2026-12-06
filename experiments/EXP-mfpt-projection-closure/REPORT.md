@@ -564,4 +564,17 @@ Deep-профиль запускает 501-точечный логарифмич
 
 ## 14. Committed CI and retained run payload
 
-Commit `84347a08fe9b27281624d26c7394ce59b30afb69` completed GitHub Actions Research integrity run `47642346978` with conclusion `success`; all steps passed, including `Run affected experiments`, which selected the declared `deep` PR profile. The next PR-gate revision additionally asserts the numerical anchor values printed above and uploads `build/runs/` as a GitHub Actions artifact (14-day retention), so stdout, stderr and the immutable run manifest are retained alongside the commit-level CI result.
+Verified commit: `dd2910f56e6e1bd757d537a31c1ce68a2b7e4a54`.
+
+- GitHub Actions Research integrity run: [#47642691956](https://github.com/IgorSabirov/ToV/actions/runs/47642691956), conclusion `success`; both `integrity` and `research-integrity-gate` jobs succeeded.
+- Target run: `RUN-20261206-b821409d436f`, `EXP-mfpt-projection-closure`, profile `deep`, exit code 0, 25/25 assertions true; Python execution interval 1.6422 s; stderr is empty.
+- The same affected-experiments CI execution created 39 manifests: 39 passed, 0 failed (1 deep and 38 fast).
+- Retained GitHub Actions artifact: `research-runs-47642691956-1`, artifact ID `15984926825`, 335,788 bytes, 14-day retention. It includes the target run manifest, raw stdout and stderr as well as the other affected experiments.
+
+Target manifest SHA-256: `b4b54d0e53dda46a55f5b79afb6c8730ba1236eb6ab2fa141c42e65de5e426d8`.
+
+Target stdout SHA-256: `6b34a93b2e42f5ebe64918263ba077aa8f5d9597ae1c88dc849530b61e735df0`.
+
+Artifact ZIP SHA-256: `8af18da9890a56336397093aaebd3597fa8be0d24266455eafe9d98569b30982`.
+
+The archived stdout contains the full 1,006-row memory scan (503 gamma values per profile), the exact root diagnostics, the static-`Sigma(0)` cross-checks and all 25 true assertions. The manifest pins the commit, code/input SHA-256 values, Python/NumPy/SciPy versions and execution timestamps.

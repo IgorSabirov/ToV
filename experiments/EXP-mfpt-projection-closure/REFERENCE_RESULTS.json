@@ -2,7 +2,7 @@
   "schema_version": 1,
   "experiment": "EXP-mfpt-projection-closure",
   "execution_profile": "deep",
-  "execution_status": "PREVIOUS_COMMITTED_DEEP_CI_PASS; CURRENT_HEAD_REVERIFICATION_WITH_ARTIFACT_PENDING",
+  "execution_status": "COMMITTED_BRANCH_DEEP_CI_PASS; RAW_OUTPUT_ARCHIVED",
   "assertions": {
     "two_root_values_reproduced": true,
     "two_sign_changes_in_deep_scan": true,
@@ -25,6 +25,9 @@
     "review_D_R135_four_point_Mplus_distinguishes": true,
     "review_D_exact_cycle_state_only_clock_no_go": true,
     "review_R135_upstream_dynamic_reference_pinned": true,
+    "zero_frequency_static_Sigma0_preserves_MFPT_order_reversal": true,
+    "memory_kernel_is_negligible_at_second_MFPT_root": true,
+    "one_percent_memory_tail_bound_precedes_gamma_2_on_declared_scan": true,
     "memory_kernel_numeric_reference_values_reproduced": true
   },
   "roots": {
@@ -170,11 +173,40 @@
     },
     "authoritative_verification": "Exact updated branch blobs require a successful GitHub Actions PR gate.",
     "committed_branch_ci": {
-      "commit": "84347a08fe9b27281624d26c7394ce59b30afb69",
-      "workflow_run_id": 47642346978,
+      "commit": "dd2910f56e6e1bd757d537a31c1ce68a2b7e4a54",
+      "run_id": 47642691956,
+      "workflow": "Research integrity",
       "conclusion": "success",
-      "url": "https://github.com/IgorSabirov/ToV/actions/runs/47642346978",
-      "note": "This run executed the committed memory-kernel implementation and passed the deep experiment; detailed run output was not retained as an artifact. The next run uploads build/runs and checks the numerical anchor values explicitly."
+      "url": "https://github.com/IgorSabirov/ToV/actions/runs/47642691956",
+      "artifact": {
+        "id": 15984926825,
+        "name": "research-runs-47642691956-1",
+        "download_url": "https://github.com/IgorSabirov/ToV/actions/runs/47642691956",
+        "size_bytes": 335788,
+        "retention_days": 14,
+        "archive_sha256": "8af18da9890a56336397093aaebd3597fa8be0d24266455eafe9d98569b30982"
+      },
+      "target_experiment": {
+        "run_id": "RUN-20261206-b821409d436f",
+        "status": "passed",
+        "profile": "deep",
+        "exit_code": 0,
+        "runtime_seconds": 1.6422,
+        "assertion_count": 25,
+        "all_assertions_true": true,
+        "manifest_sha256": "b4b54d0e53dda46a55f5b79afb6c8730ba1236eb6ab2fa141c42e65de5e426d8",
+        "stdout_sha256": "6b34a93b2e42f5ebe64918263ba077aa8f5d9597ae1c88dc849530b61e735df0",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "full_affected_experiment_set": {
+        "manifest_count": 39,
+        "passed": 39,
+        "failed": 0,
+        "profiles": {
+          "deep": 1,
+          "fast": 38
+        }
+      }
     }
   },
   "review_addendum": {
@@ -235,7 +267,7 @@
     "scope": "Independent bounded mathematical controls; no shared physical mechanism or Q10 closure inferred."
   },
   "memory_kernel_audit": {
-    "status": "COMMITTED_BRANCH_DEEP_CI_PASS_ON_84347; NUMERIC_ANCHORS_AND_ARTIFACT_UPLOAD_PENDING_CURRENT_HEAD",
+    "status": "COMMITTED_BRANCH_DEEP_CI_PASS; ARTIFACT_RETAINED",
     "projection": {
       "P": "four diagonal populations",
       "Q": "twelve off-diagonal coherences"
@@ -319,6 +351,17 @@
       "supported": "The eliminated coherence sector contributes through the exact integrated self-energy Sigma(0).",
       "not_supported": "The second MFPT crossing is caused by a threshold of long-lived K(t) memory.",
       "caution": "A kernel norm threshold depends on the matrix norm and operational time scale; the 1% criterion above is explicitly conventional."
+    },
+    "execution": {
+      "commit": "dd2910f56e6e1bd757d537a31c1ce68a2b7e4a54",
+      "run_id": 47642691956,
+      "target_run_id": "RUN-20261206-b821409d436f",
+      "profile": "deep",
+      "status": "passed",
+      "assertions_passed": "25/25",
+      "artifact_id": 15984926825,
+      "manifest_sha256": "b4b54d0e53dda46a55f5b79afb6c8730ba1236eb6ab2fa141c42e65de5e426d8",
+      "stdout_sha256": "6b34a93b2e42f5ebe64918263ba077aa8f5d9597ae1c88dc849530b61e735df0"
     }
   }
 }
