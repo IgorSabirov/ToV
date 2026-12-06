@@ -1,0 +1,193 @@
+# Candidate partial map \(\Phi_{\rm spec}:X_{\rm MFPT}^{(4)}\rightharpoonup X_{\rm ADD}\)
+
+**Status: EXPLORATORY / NOT FROZEN / NOT A PHYSICAL IDENTIFICATION.**  
+This note records a first explicit construction and its controls. It is deliberately not added to the registered MFPT protocol, does not alter Q10, and does not claim that ADD iteration is Lindblad time evolution.
+
+## 1. Type-check the proposed map first
+
+For this attempt, \(X_{\rm MFPT}^{(4)}\) means the family of four-site transient Lindblad generators together with their fixed site basis and \(P/Q\) split:
+
+\[
+x_{\rm M}=(L;\ |0\rangle,\ldots,|3\rangle;\ P_{\rm pop},Q_{\rm coh}),
+\]
+
+with parameters \((d_1,d_2,J,\gamma,\kappa,\text{source},\text{sink})\). It does **not** mean the set of instantaneous density matrices \(\rho(t)\).
+
+The target \(X_{\rm ADD}\) is the raw initial-state subset of the pinned R135 engine:
+
+\[
+w=(a_0,\ldots,a_{L-1})\in\{0,1,2\}^L
+\quad\longmapsto\quad
+\operatorname{named}(w)
+=((({\rm atom},0),a_0),\ldots,(({\rm atom},L-1),a_{L-1})).
+\]
+
+This makes the type of the first candidate precise:
+
+\[
+\Phi_{\rm spec}:X_{\rm MFPT}^{(4)}\rightharpoonup X_{\rm ADD}^{\rm raw}.
+\]
+
+The arrow is partial: mode crossings, missing positive-frequency modes, or ambiguous grade assignments can make the map undefined. A map from \(\rho(t)\) itself remains a separate, unresolved problem.
+
+## 2. The natural \(\mathbb Z_3\) grading of the coherence sector
+
+Use the column-major Liouville basis \(|i\rangle\langle j|\), with \(i,j\in\{0,1,2,3\}\) and \(i\ne j\). Define
+
+\[
+\chi(|i\rangle\langle j|)=(i-j)\pmod 3.
+\]
+
+This choice has a structural reason. A nearest-neighbour Hamiltonian action on the ket index changes \(\chi\) by \(+1\) or \(-1\); the corresponding action on the bra index changes it with the opposite sign. The coherence space therefore has a natural three-sector grading compatible with the R135 alphabet. It is not yet a derivation of a physical ternary degree of freedom.
+
+Let \(Q=L_{QQ}\) be the exact \(12\times12\) coherence block. For a right eigenvector \(v_\alpha\),
+
+\[
+Qv_\alpha=\lambda_\alpha v_\alpha,
+\]
+
+define its normalized grade weights
+
+\[
+p_{\alpha,a}=
+\frac{
+\displaystyle\sum_{\substack{i\ne j\\i-j\equiv a\;({\rm mod}\;3)}}
+|v_{\alpha,ij}|^2
+}{
+\displaystyle\sum_{i\ne j}|v_{\alpha,ij}|^2
+},
+\qquad a=0,1,2.
+\]
+
+Take the six eigenvalues with \(\operatorname{Im}\lambda_\alpha>0\), sort them by increasing imaginary part, and encode each mode by its dominant grade:
+
+\[
+a_\alpha=\arg\max_{a\in\{0,1,2\}}p_{\alpha,a}.
+\]
+
+The six labels form a cyclic word \(w_{\rm spec}=(a_1,\ldots,a_6)\). The map is then
+
+\[
+\boxed{\Phi_{\rm spec}(x_{\rm M})=\operatorname{named}(w_{\rm spec}(L_{QQ})).}
+\]
+
+The source code implementing exactly this rule is **closure/phi_mfpt_add_candidate.py**. It calls the registered four-site builder, the existing \(P/Q\) decomposition, and the pinned R135 ADD forward operator; it does not reimplement either dynamics.
+
+## 3. Finite numerical witness
+
+For the current four-site setup \(J=0.25,\ \kappa=1\), with source 0 and sink 3, the mode code is:
+
+| MFPT onsite detunings \((d_1,d_2)\) | Spectral ADD word | Minimum dominant-grade weight | Minimum adjacent positive-frequency gap |
+|---|---:|---:|---:|
+| (3,6) | 022211 | 0.984574586 | 0.004484359 |
+| (6,3) | 011122 | 0.984742441 | 0.011107961 |
+
+Here the confidence is \(\min_\alpha\max_a p_{\alpha,a}\); it measures concentration of each mode in one grade, not a probability of a physical event. The two tested profiles are not related by a cyclic rotation of their words, nor by reversing the word. Their words are related by the label involution \(0\mapsto0,\ 1\leftrightarrow2\).
+
+The pinned R135 ADD engine gives different forward orbits:
+
+| Step | (3,6), start 022211 | Length | (6,3), start 011122 | Length |
+|---:|---|---:|---|---:|
+| 0 | 022211 | 6 | 011122 | 6 |
+| 1 | 022310 | 6 | 11122 | 5 |
+| 2 | 0230300 | 7 | 1123 | 4 |
+| 3 | 030210200 | 9 | 1303 | 4 |
+
+This is an actual distinction produced by the pinned ADD transition, not merely a difference in a hand-written counter. However, the initial R135 observables \(M_+\) and \(M_-\) are both zero on these two six-letter words. The discrimination here occurs in the subsequent ADD orbit, not in the initial \(M_\pm\) values.
+
+A small local detuning check at \((2.9,6),(3.1,6),(3,5.9),(3,6.1),(5.9,3),(6.1,3)\) retained the corresponding word and kept the minimum dominant-grade weight above 0.9840. This is only a small neighbourhood check, not a global stability result.
+
+## 4. Symmetry check
+
+For the **full** spatial reflection of the four-site setup, the site map is \(i\mapsto3-i\); the onsite profile is reversed and source and sink are exchanged. Then
+
+\[
+(i-j)\pmod3\mapsto -(i-j)\pmod3.
+\]
+
+Consequently the induced alphabet involution is
+
+\[
+\sigma(0)=0,\qquad \sigma(1)=2,\qquad \sigma(2)=1.
+\]
+
+The tested code satisfies
+
+\[
+\Phi_{\rm spec}(\mathcal R x_{\rm M})
+=\sigma(\Phi_{\rm spec}(x_{\rm M})),
+\]
+
+with 022211 mapping to 011122. This is the expected equivariance of the proposed grading under full reflection. It must not be confused with the MFPT comparison in which the detuning profile is reversed while source and sink remain fixed: that is not, by itself, the full reflection operation.
+
+## 5. A hard negative control: the code forgets \(\gamma\)
+
+For this model, the exact generator identity is
+
+\[
+L_{QQ}(\gamma)=L_{QQ}(0)-\gamma I_{12}.
+\]
+
+Therefore the eigenvectors, their grade weights, and the resulting raw ADD word are independent of \(\gamma\). This is not a numerical coincidence: it follows because site dephasing shifts every off-diagonal density-matrix component by the same \(-\gamma\).
+
+The code was checked at
+
+\[
+\gamma\in\{0,\gamma_1,0.01,\gamma_2,1,6.5\},
+\]
+
+where \(\gamma_1=3.0229904988\times10^{-6}\) and \(\gamma_2=0.2583111776\) are the two MFPT roots. The word remains 022211 for profile (3,6) and 011122 for profile (6,3).
+
+But the existing full-MFPT ratio \(T_{(6,3)}/T_{(3,6)}\) is strongly \(\gamma\)-dependent: it is about 2.05274 at \(\gamma=0.01\), and about 0.75104 at \(\gamma=1\); it equals one at the two reported crossings. Hence the unweighted map \(\Phi_{\rm spec}\) cannot preserve the MFPT observable or conjugate the complete MFPT parameter dynamics to the ADD orbit. All ADD iterates of a fixed raw word are also independent of \(\gamma\).
+
+This is the central limitation, not a detail to hide. The candidate currently extracts a **dephasing-independent coherence-mode skeleton**, not the full MFPT dynamics.
+
+## 6. What needs to be added for a stronger map
+
+A plausible next object is not the unweighted ADD state alone, but a weighted/marked extension:
+
+\[
+\widetilde X_{\rm ADD}
+=
+\left\{
+\left(w_{\rm spec},
+\{\,\lambda_\alpha,C_\alpha,p_{\alpha,\cdot}\,\}_{\alpha=1}^{6},
+\gamma\right)
+\right\}.
+\]
+
+For a biorthogonal eigensystem \(Qr_\alpha=\lambda_\alpha r_\alpha\),
+\(\ell_\alpha^\dagger Q=\lambda_\alpha\ell_\alpha^\dagger\),
+\(\ell_\alpha^\dagger r_\beta=\delta_{\alpha\beta}\), the modal residue entering the exact memory kernel is
+
+\[
+C_\alpha=L_{PQ}r_\alpha\ell_\alpha^\dagger L_{QP}.
+\]
+
+With all twelve modes included (or six representatives plus their conjugate partners where the Hermiticity pairing applies),
+
+\[
+K_\gamma(t)
+=
+\sum_\alpha e^{(\lambda_\alpha^{(0)}-\gamma)t}C_\alpha.
+\]
+
+This retains the pole locations and matrix residues that the raw word discards. The unresolved operation is how the ADD transport and interaction rules should act on these continuous matrix-valued marks. Simply carrying them along unchanged would be decoration, not a dynamical bridge. A proper extension must specify a weight-composition rule and then prove/test its compatibility with the ADD merge/split operations.
+
+There is a second route worth comparing: keep the three grade projectors \(\Pi_a\) and form the \(3\times3\) block-resolvent structure \(\Pi_a(sI-Q)^{-1}\Pi_b\). This produces weighted transitions between the three coherence grades without first hard-assigning each eigenmode to one symbol. It may be more stable near mode crossings, though the internal sector dimensions (2,4,4 for this four-site Q block) mean that a three-state Markov closure is not automatic.
+
+## 7. Required falsification gates before calling it a map
+
+1. **Basis covariance:** verify invariance under local site-phase gauge changes. Arbitrary unitary rotations of the Q basis will generally change the grade weights; either the site basis must be physically privileged or a basis-invariant construction must replace the current one.
+2. **Mode collisions:** scan detuning space for equal/near-equal imaginary parts and changes of dominant grade. Define how the map behaves at a degeneracy instead of silently relying on the eigensolver's ordering.
+3. **Full MFPT information:** attach the modal residues and pole shifts, then test whether weighted ADD observables reconstruct \(\Sigma(s)\), \(K(t)\), or at least a declared MFPT functional.
+4. **Dynamics compatibility:** only after defining a map on an actual MFPT state/history space should one test a commuting relation such as \(\Phi\circ\mathcal T_\tau=F_{\rm ADD}\circ\Phi\). At present there is no justified sampling interval \(\tau\), reset rule, or state map.
+5. **Generality:** test more detuning profiles, \(J,\kappa\), then \(N>4\). The six-symbol construction is tied to the six positive-frequency Q modes of this four-site example.
+
+## 8. Current conclusion
+
+There is a concrete, numerically concentrated, symmetry-compatible **partial spectral coding** from the four-site MFPT generator to a raw R135 ADD state. The pinned ADD transition distinguishes the two reversed detuning profiles at the level of their forward orbits.
+
+There is not yet a full map preserving MFPT observables or dynamics. The exact \(\gamma\)-blindness of the raw word proves why: the information responsible for the MFPT crossing is discarded. The next mathematical step should be a weighted \(\mathbb Z_3\)-graded ADD state whose weights are derived from the Schur/memory-kernel pole residues, not an attempt to identify the two existing unweighted evolutions by analogy.
+
+The exploratory source and its tests are intentionally outside the registered EXP protocol. No hypothesis, interface, Q10 status, or physical interpretation is promoted by this note.
