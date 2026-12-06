@@ -383,13 +383,124 @@ def run_classical_threshold_scan(
     }
 
 
+REFERENCE_FIELDS = (
+    "profile_index",
+    "theta_deg",
+    "d1",
+    "d2",
+    "delta1",
+    "delta2",
+    "delta3",
+    "delta1_over_delta2",
+    "bond_detuning_norm_squared",
+    "Tq_gamma_0p01",
+    "Tcl_bond_gamma_0p01",
+    "Tq_over_Tcl_bond_gamma_0p01",
+    "gamma_thr_bond",
+    "gamma_thr_bond_over_J",
+    "Tcl_sink_broadened_gamma_0p01",
+    "Tq_over_Tcl_sink_broadened_gamma_0p01",
+    "gamma_thr_sink_broadened",
+    "gamma_thr_sink_broadened_over_J",
+)
+
+
+def reference_payload(result: dict[str, Any]) -> dict[str, Any]:
+    """Compact stable dataset committed beside the executable audit."""
+    profiles = []
+    for row in result["profiles"]:
+        delta = row["bond_detunings"]
+        reduced = {
+            "profile_index": row["profile_index"],
+            "theta_deg": row["theta_deg"],
+            "d1": row["d1"],
+            "d2": row["d2"],
+            "delta1": delta[0],
+            "delta2": delta[1],
+            "delta3": delta[2],
+        }
+        for key in REFERENCE_FIELDS:
+            if key not in reduced:
+                reduced[key] = row[key]
+        profiles.append(reduced)
+    return {
+        "audit": result["audit"],
+        "primary_model": result["primary_model"],
+        "sensitivity_model": result["sensitivity_model"],
+        "profile_design": result["profile_design"],
+        "scan": result["scan"],
+        "summary": result["summary"],
+        "profiles": profiles,
+    }
+
+
+def validate_reference_files(
+    result: dict[str, Any],
+    json_path: Path,
+    csv_path: Path,
+) -> bool:
+    """Check the committed JSON/CSV data against a fresh solver execution.
+
+    The scan density may differ between fast and deep profiles; continuous
+    Brent-refined thresholds and anchor values must nevertheless agree.
+    """
+    try:
+        expected = json.loads(json_path.read_text(encoding="utf-8"))
+        actual = reference_payload(result)
+        if expected.get("audit") != actual["audit"]:
+            return False
+        if len(expected.get("profiles", [])) != PROFILE_COUNT:
+            return False
+        if len(actual["profiles"]) != PROFILE_COUNT:
+            return False
+        if expected.get("primary_model") != actual["primary_model"]:
+            return False
+        if expected.get("sensitivity_model") != actual["sensitivity_model"]:
+            return False
+        for key in ("count", "J", "kappa", "constraints", "anchor_theta_30", "anchor_theta_90"):
+            if expected["profile_design"].get(key) != actual["profile_design"].get(key):
+                return False
+        for key in ("gamma_min", "gamma_max", "grid", "root_refinement"):
+            if expected["scan"].get(key) != actual["scan"].get(key):
+                return False
+
+        def same_number(a: Any, b: Any) -> bool:
+            if a is None or b is None:
+                return a is b
+            try:
+                return math.isclose(float(a), float(b), rel_tol=2e-8, abs_tol=2e-10)
+            except (TypeError, ValueError):
+                return a == b
+
+        for key in actual["summary"]:
+            if not same_number(expected["summary"].get(key), actual["summary"].get(key)):
+                return False
+        for expected_row, actual_row in zip(expected["profiles"], actual["profiles"]):
+            for key in REFERENCE_FIELDS:
+                if not same_number(expected_row.get(key), actual_row.get(key)):
+                    return False
+
+        with csv_path.open("r", newline="", encoding="utf-8") as handle:
+            csv_rows = list(csv.DictReader(handle))
+        if len(csv_rows) != PROFILE_COUNT:
+            return False
+        for csv_row, expected_row in zip(csv_rows, expected["profiles"]):
+            for key in REFERENCE_FIELDS:
+                if not same_number(csv_row.get(key), expected_row.get(key)):
+                    return False
+        return True
+    except (OSError, ValueError, KeyError, TypeError):
+        return False
+
+
 def write_outputs(result: dict[str, Any], json_path: Path, csv_path: Path) -> None:
+    payload = reference_payload(result)
     json_path.parent.mkdir(parents=True, exist_ok=True)
     csv_path.parent.mkdir(parents=True, exist_ok=True)
-    json_path.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    rows = result["profiles"]
+    json_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    rows = payload["profiles"]
     with csv_path.open("w", newline="", encoding="utf-8") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(rows[0].keys()))
+        writer = csv.DictWriter(handle, fieldnames=list(REFERENCE_FIELDS))
         writer.writeheader()
         writer.writerows(rows)
 
