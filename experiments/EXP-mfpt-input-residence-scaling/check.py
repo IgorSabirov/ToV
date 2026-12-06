@@ -18,6 +18,7 @@ import time
 from typing import Any
 
 import numpy as np
+from gamma0_exact import run_audit as run_gamma0_exact_audit
 
 J_FIXED = 0.25
 DELTA_36 = (3.0, 6.0)
@@ -311,6 +312,25 @@ def run(profile: str) -> dict[str, Any]:
         ),
     }
     n4zero = next(x for x in coherent if x["family"] == "alternating" and x["N"] == 4)
+    gamma0_exact_audit = run_gamma0_exact_audit()
+    gamma0_float_crosscheck = []
+    max_gamma0_float_relative_error = 0.0
+    for case in gamma0_exact_audit["exact_cases"]:
+        for profile_key, energy_key, tau_key in (
+            ("A", "energies_36_or_A", "tau_A"),
+            ("B", "energies_63_or_B", "tau_B"),
+        ):
+            energies = case[energy_key]
+            exact_values = [float(x) for x in case[tau_key]]
+            numeric = exact_residence(energies, 0.0, J_FIXED, 1.0)["site_populations"]
+            errors = [abs(x-y)/max(abs(x),1.0) for x,y in zip(exact_values,numeric)]
+            worst = max(errors)
+            max_gamma0_float_relative_error = max(max_gamma0_float_relative_error,worst)
+            gamma0_float_crosscheck.append({
+                "case": case["name"], "profile": profile_key,
+                "max_relative_population_error": worst,
+            })
+    gamma0_crosscheck_pass = max_gamma0_float_relative_error < 1e-11
     assertions = {
         "all_linear_solve_backward_errors_below_1e-12": max_backward < 1e-12,
         "all_absorption_probabilities_equal_one": max_absorption < 1e-8,
@@ -327,6 +347,8 @@ def run(profile: str) -> dict[str, Any]:
             and math.isfinite(r["ratio_two_level_63_over_36"])
             and math.isfinite(r["ratio_error"]) for r in rows
         ),
+        "gamma0_exact_float_crosscheck_below_1e-11": gamma0_crosscheck_pass,
+        **{f"gamma0_{key}": value for key, value in gamma0_exact_audit["assertions"].items()},
     }
     return {
         "experiment": "EXP-mfpt-input-residence-scaling", "profile": profile,
@@ -355,6 +377,11 @@ def run(profile: str) -> dict[str, Any]:
         },
         "anchor_gamma_0p01_kappa_1": anchor,
         "coherent_limit_gamma_zero_kappa_one": coherent,
+        "gamma0_exact_rational_audit": gamma0_exact_audit,
+        "gamma0_exact_float_crosscheck": {
+            "max_relative_population_error": max_gamma0_float_relative_error,
+            "cases": gamma0_float_crosscheck,
+        },
         "summary_by_family_and_N": summaries, "grid_rows": rows,
         "diagnostics": {
             "max_linear_residual_inf": max_residual,
