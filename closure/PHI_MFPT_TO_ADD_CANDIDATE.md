@@ -97,6 +97,100 @@ This is an actual distinction produced by the pinned ADD transition, not merely 
 
 A small local detuning check at \((2.9,6),(3.1,6),(3,5.9),(3,6.1),(5.9,3),(6.1,3)\) retained the corresponding word and kept the minimum dominant-grade weight above 0.9840. This is only a small neighbourhood check, not a global stability result.
 
+## 3.1. Oriented Bohr-transition interpretation and its domain
+
+The finite witness admits a simpler zero-hopping reference construction. Let the four site energies be
+
+\[
+\epsilon=(0,a,b,0).
+\]
+
+For each of the six unordered site pairs \(\{i,j\}\), orient the pair from the lower onsite energy \(i_-\) to the higher onsite energy \(i_+\), and define
+
+\[
+\omega_{ij}^{(0)}=|\epsilon_i-\epsilon_j|,
+\qquad
+\ell_{ij}=(i_--i_+)\pmod3.
+\]
+
+Sort these six directed edges by increasing \(\omega_{ij}^{(0)}\), with a deterministic tie-break by site indices. Their labels give a bare oriented Bohr word. For the two profiles:
+
+\[
+(0,3,6,0)\longmapsto 0\,222\,11,\qquad
+(0,6,3,0)\longmapsto 0\,111\,22.
+\]
+
+This reproduces the signed-grade words extracted from the six positive-frequency eigenmodes of \(L_{QQ}\) at the tested well-separated profiles. Thus the numerical word is not an arbitrary six-letter classifier: in this regime it is the oriented transition-edge list of the four-level site graph, ordered by its Bohr frequencies. The low-frequency first edge is the endpoint pair \(\{0,3\}\); the five higher modes track the other site-pair transitions.
+
+There is an important distinction between two label conventions in the exploratory code. The initial absolute site-distance rule \(|i-j|-1\) creates an **unsigned site-distance word**. It gives 200101 for both reversed profiles and therefore loses the orientation signal. The useful code is the signed grade \((i-j)\bmod3\) of the dominant coherence pair, or the equivalent dominant grade-mass assignment. These give 022211 and 011122, respectively.
+
+The bare Bohr word is only a reference/asymptotic comparator, not an exact substitute for the open-system spectrum. At \((a,b)=(3,3.01)\), the bare code remains 022211, while the \(L_{QQ}\) grade-mass code is 022121; its minimum dominant-grade weight falls to about 0.5247. A single-symbol assignment is then ambiguous. The map must be partial and should return “unresolved” near mode mixing, rather than force a hard label.
+
+### Orientation carried by the R135 observables
+
+For the two length-six words, the cyclic R135 current is
+
+\[
+J_w=\frac{3\sqrt3}{2L}(N_{12}-N_{21})
+=
+\begin{cases}
+-\sqrt3/4,& w=022211,\\
++\sqrt3/4,& w=011122.
+\end{cases}
+\]
+
+The selected four-point period-two counters still give \(M_+=M_-=0\) for both words. Here it is \(J_w\), not \(M_\pm\), that detects the sign of the oriented transition ordering. The code distinguishes the orientation of the onsite profile, but this sign is independent of \(\gamma\) and therefore does not encode the \(\gamma\)-dependent MFPT reversal.
+
+### Origin of the small endpoint frequency: a Feshbach diagnostic
+
+The lowest positive frequency is associated with the pair of end sites, whose bare onsite energies are degenerate. A useful reference calculation is the Hamiltonian Feshbach reduction onto endpoint sites \(P=\{0,3\}\), eliminating inner sites \(Q=\{1,2\}\):
+
+\[
+H_{QQ}=\begin{pmatrix}a&J\\J&b\end{pmatrix},\qquad
+D(E)=(E-a)(E-b)-J^2.
+\]
+
+The endpoint self-energy is
+
+\[
+\Sigma_H(E)
+=J^2\begin{pmatrix}
+(E-b)/D(E)&J/D(E)\\
+J/D(E)&(E-a)/D(E)
+\end{pmatrix}.
+\]
+
+At \(E=0\), the difference of its diagonal shifts has magnitude
+
+\[
+\Delta_{\rm diag}^{(0)}
+=\frac{J^2|a-b|}{|ab-J^2|}.
+\]
+
+This is the differential endpoint self-energy (a diagonal level-shift difference), **not** the off-diagonal induced coupling. The latter is
+
+\[
+J_{\rm eff}^{(0)}=\frac{J^3}{|ab-J^2|}.
+\]
+
+For \(J=0.25\), \(a=3,b=6\), the first diagnostic is about \(0.010453\), close to the slow coherence-block frequency reported in the numerical experiment. This proximity is a useful explanation of the small first frequency in the detuning-dominated regime, but not an exact identity for the open Liouvillian eigenvalue: the Hamiltonian Feshbach operator is energy-dependent, and the \(L_{QQ}\) block also contains sink/dephasing effects and a different projection.
+
+### ADD orbit receipt: use the pinned engine, not an unverified transcription
+
+The exact r135_add_engine.py at the pinned R135 source generates
+
+\[
+022211\to022310\to0230300\to030210200
+\]
+
+and
+
+\[
+011122\to11122\to1123\to1303.
+\]
+
+A separate hand transcription in the exploratory scratch output produced 022230 as the first image of 022211. That value does **not** match the pinned transition primitive and must not be used as the R135 result. The regression test in this branch freezes the pinned result 022310.
+
 ## 4. Symmetry check
 
 For the **full** spatial reflection of the four-site setup, the site map is \(i\mapsto3-i\); the onsite profile is reversed and source and sink are exchanged. Then
