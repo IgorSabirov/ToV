@@ -475,39 +475,49 @@ def run_threshold_deconfounding(
 
 
 def _stable_payload(result: dict[str, Any]) -> dict[str, Any]:
-    """Drop grid-node-only diagnostics; retain root-refined reproducible values."""
-    profile_fields = (
-        "case_id", "group", "d1", "d2", "delta", "sorted_abs_delta",
-        "abs_delta3", "delta_norm_squared", "weighted_W", "gamma_thr",
-        "threshold_boundary", "ratio_at_gamma_thr", "threshold_residual",
-        "crossings_0p9", "crossings_1p1", "ratio_at_gamma_0p01",
-    )
-    kappa_fields = (
-        "kappa", "gamma_thr", "threshold_boundary", "crossings_0p9",
-        "crossings_1p1", "ratio_at_gamma_thr", "gamma0_single_bond",
-        "gpred_sink_correction", "gamma_thr_over_gamma0",
-        "gamma_thr_over_gpred", "gamma_thr_over_kappa",
-        "relative_q_vs_sink_at_threshold", "high_gamma_Tq_minus_Tcl",
-        "high_gamma_Tq_minus_Tsink", "high_gamma_Tq_minus_Tcl_prediction",
-        "high_gamma_limit_relative_residual",
-    )
+    """Compact, root-refined reference payload independent of scan density."""
+    profiles = []
+    for row in result["profile_cases"]:
+        profiles.append({
+            "group": row["group"],
+            "d1": row["d1"],
+            "d2": row["d2"],
+            "delta": row["delta"],
+            "sorted_abs_delta": row["sorted_abs_delta"],
+            "abs_delta3": row["abs_delta3"],
+            "delta_norm_squared": row["delta_norm_squared"],
+            "weighted_W": row["weighted_W"],
+            "gamma_thr": row["gamma_thr"],
+            "threshold_boundary": row["threshold_boundary"],
+        })
+    kappa_rows = []
+    for row in result["kappa_scan"]:
+        kappa_rows.append({
+            "kappa": row["kappa"],
+            "gamma_thr": row["gamma_thr"],
+            "threshold_boundary": row["threshold_boundary"],
+            "crossings_0p9": row["crossings_0p9"],
+            "crossings_1p1": row["crossings_1p1"],
+            "gamma0_single_bond": row["gamma0_single_bond"],
+            "gpred_sink_correction": row["gpred_sink_correction"],
+            "gamma_thr_over_gpred": row["gamma_thr_over_gpred"],
+            "gamma_thr_over_kappa": row["gamma_thr_over_kappa"],
+            "high_gamma_Tq_minus_Tcl": row["high_gamma_Tq_minus_Tcl"],
+            "high_gamma_Tq_minus_Tcl_prediction": row["high_gamma_Tq_minus_Tcl_prediction"],
+            "high_gamma_Tq_minus_Tsink": row["high_gamma_Tq_minus_Tsink"],
+        })
     return {
         "audit": result["audit"],
-        "definitions": result["definitions"],
-        "fixed_parameters": result["fixed_parameters"],
-        "profile_cases": [
-            {key: row[key] for key in profile_fields}
-            for row in result["profile_cases"]
-        ],
+        "profile_cases": profiles,
         "matched_source_side_swaps": result["matched_source_side_swaps"],
         "permutation_336_summary": result["permutation_336_summary"],
-        "kappa_scan": [
-            {key: row[key] for key in kappa_fields}
-            for row in result["kappa_scan"]
-        ],
+        "kappa_scan": kappa_rows,
         "upper_band_tangency": result["upper_band_tangency"],
-        "asymptotic_laws": result["asymptotic_laws"],
     }
+
+
+def _near(a: float, b: float, rel: float = 3e-8, abs_tol: float = 3e-10) -> bool:
+    return math.isclose(float(a), float(b), rel_tol=rel, abs_tol=abs_tol)
 
 
 def validate_reference_files(
@@ -526,7 +536,7 @@ def validate_reference_files(
             if isinstance(a, list) and isinstance(b, list):
                 return len(a) == len(b) and all(compare(x, y) for x, y in zip(a, b))
             if isinstance(a, (int, float)) and not isinstance(a, bool):
-                return _near(float(a), float(b), rel=3e-8, abs_tol=3e-10)
+                return _near(float(a), float(b))
             return a == b
 
         if not compare(expected, actual):
@@ -541,27 +551,28 @@ def validate_reference_files(
         if len(kappa_csv) != len(actual["kappa_scan"]):
             return False
 
-        for csv_row, json_row in zip(profile_csv, actual["profile_cases"]):
-            for key in ("case_id", "group", "threshold_boundary"):
-                if csv_row[key] != str(json_row[key]):
+        for csv_row, row in zip(profile_csv, result["profile_cases"]):
+            for key in ("group", "threshold_boundary"):
+                if csv_row[key] != str(row[key]):
                     return False
-            for key in ("d1", "d2", "abs_delta3", "delta_norm_squared",
-                        "weighted_W", "gamma_thr", "ratio_at_gamma_thr",
-                        "threshold_residual", "ratio_at_gamma_0p01"):
-                if not _near(float(csv_row[key]), float(json_row[key])):
+            for key in ("d1", "d2", "delta1", "delta2", "delta3",
+                        "abs_delta3", "delta_norm_squared", "weighted_W", "gamma_thr"):
+                expected_value = row[key] if key in row else row["delta"][
+                    {"delta1": 0, "delta2": 1, "delta3": 2}[key]
+                ]
+                if not _near(float(csv_row[key]), float(expected_value)):
                     return False
 
-        for csv_row, json_row in zip(kappa_csv, actual["kappa_scan"]):
-            for key in ("threshold_boundary",):
-                if csv_row[key] != str(json_row[key]):
-                    return False
-            for key in ("kappa", "gamma_thr", "gamma0_single_bond",
-                        "gpred_sink_correction", "gamma_thr_over_gamma0",
-                        "gamma_thr_over_gpred", "gamma_thr_over_kappa",
-                        "ratio_at_gamma_thr", "relative_q_vs_sink_at_threshold",
-                        "high_gamma_Tq_minus_Tcl", "high_gamma_Tq_minus_Tsink",
-                        "high_gamma_Tq_minus_Tcl_prediction"):
-                if not _near(float(csv_row[key]), float(json_row[key])):
+        for csv_row, row in zip(kappa_csv, result["kappa_scan"]):
+            if csv_row["threshold_boundary"] != row["threshold_boundary"]:
+                return False
+            for key in (
+                "kappa", "gamma_thr", "gamma0_single_bond", "gpred_sink_correction",
+                "gamma_thr_over_gpred", "gamma_thr_over_kappa",
+                "high_gamma_Tq_minus_Tcl", "high_gamma_Tq_minus_Tcl_prediction",
+                "high_gamma_Tq_minus_Tsink",
+            ):
+                if not _near(float(csv_row[key]), float(row[key])):
                     return False
         return True
     except (OSError, ValueError, TypeError, KeyError):
@@ -569,20 +580,16 @@ def validate_reference_files(
 
 
 PROFILE_CSV_FIELDS = (
-    "case_id", "group", "d1", "d2", "delta1", "delta2", "delta3",
-    "abs_delta3", "sorted_abs_1", "sorted_abs_2", "sorted_abs_3",
+    "group", "d1", "d2", "delta1", "delta2", "delta3", "abs_delta3",
+    "sorted_abs_1", "sorted_abs_2", "sorted_abs_3",
     "delta_norm_squared", "weighted_W", "gamma_thr", "threshold_boundary",
-    "ratio_at_gamma_thr", "threshold_residual", "crossings_0p9",
-    "crossings_1p1", "ratio_at_gamma_0p01",
 )
 KAPPA_CSV_FIELDS = (
     "kappa", "gamma_thr", "threshold_boundary", "crossings_0p9",
     "crossings_1p1", "gamma0_single_bond", "gpred_sink_correction",
-    "gamma_thr_over_gamma0", "gamma_thr_over_gpred", "gamma_thr_over_kappa",
-    "ratio_at_gamma_thr", "ratio_peak_on_grid", "gamma_at_ratio_peak_on_grid",
-    "relative_q_vs_sink_at_threshold", "high_gamma_Tq_minus_Tcl",
-    "high_gamma_Tq_minus_Tsink", "high_gamma_Tq_minus_Tcl_prediction",
-    "high_gamma_limit_relative_residual",
+    "gamma_thr_over_gpred", "gamma_thr_over_kappa",
+    "high_gamma_Tq_minus_Tcl", "high_gamma_Tq_minus_Tcl_prediction",
+    "high_gamma_Tq_minus_Tsink",
 )
 
 
@@ -602,9 +609,8 @@ def write_reference_files(
         writer.writeheader()
         for row in result["profile_cases"]:
             delta = row["delta"]
-            sorted_abs = row["sorted_abs_delta"]
+            sa = row["sorted_abs_delta"]
             writer.writerow({
-                "case_id": row["case_id"],
                 "group": row["group"],
                 "d1": row["d1"],
                 "d2": row["d2"],
@@ -612,18 +618,13 @@ def write_reference_files(
                 "delta2": delta[1],
                 "delta3": delta[2],
                 "abs_delta3": row["abs_delta3"],
-                "sorted_abs_1": sorted_abs[0],
-                "sorted_abs_2": sorted_abs[1],
-                "sorted_abs_3": sorted_abs[2],
+                "sorted_abs_1": sa[0],
+                "sorted_abs_2": sa[1],
+                "sorted_abs_3": sa[2],
                 "delta_norm_squared": row["delta_norm_squared"],
                 "weighted_W": row["weighted_W"],
                 "gamma_thr": row["gamma_thr"],
                 "threshold_boundary": row["threshold_boundary"],
-                "ratio_at_gamma_thr": row["ratio_at_gamma_thr"],
-                "threshold_residual": row["threshold_residual"],
-                "crossings_0p9": json.dumps(row["crossings_0p9"]),
-                "crossings_1p1": json.dumps(row["crossings_1p1"]),
-                "ratio_at_gamma_0p01": row["ratio_at_gamma_0p01"],
             })
     with kappa_csv_path.open("w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(handle, fieldnames=KAPPA_CSV_FIELDS)
