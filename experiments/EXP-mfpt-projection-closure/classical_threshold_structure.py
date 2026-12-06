@@ -886,6 +886,17 @@ def validate_reference_files(r: dict[str, Any], json_path: Path, csv_path: Path)
             if isinstance(a,dict) and isinstance(b,dict):
                 return a.keys()==b.keys() and all(same(a[k],b[k],k) for k in a)
             if isinstance(a,list) and isinstance(b,list):
+                if (key in {"full_quantum_vs_bare", "sink_broadened_vs_bare"}
+                        and len(a)==3 and len(b)==3
+                        and all(isinstance(x,(int,float)) for x in a)
+                        and all(isinstance(x,(int,float)) for x in b)):
+                    # reference_payload stores [kappa_critical, gamma_at_peak, peak_ratio].
+                    # Only the flat-peak coordinate gets the explicit absolute tolerance.
+                    return bool(
+                        np.isclose(a[0],b[0],rtol=2e-8,atol=1e-10)
+                        and np.isclose(a[1],b[1],rtol=0.0,atol=2e-6)
+                        and np.isclose(a[2],b[2],rtol=2e-8,atol=1e-10)
+                    )
                 return len(a)==len(b) and all(same(x,y,key) for x,y in zip(a,b))
             if isinstance(a,(int,float)) and isinstance(b,(int,float)):
                 # The peak location is a shallow, optimizer-selected coordinate.
