@@ -23,6 +23,9 @@ class PhiMfptAddCandidateTests(unittest.TestCase):
             ["011122"] * 6,
         )
 
+    def test_Z3_coherence_grade_dimensions_are_exact(self):
+        self.assertEqual(self.audit["coherence_grade_sector_dimensions"], [2, 5, 5])
+
     def test_word_is_confident_on_the_declared_profiles(self):
         for name in ("profile_36", "profile_63_fixed_boundary"):
             for record in self.audit[name]:
