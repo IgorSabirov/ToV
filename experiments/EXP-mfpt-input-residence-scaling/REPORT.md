@@ -104,3 +104,23 @@ From repository root:
     python tools/reproduce.py EXP-mfpt-input-residence-scaling --profile deep
 
 Full deep stdout is retained by the research-run artifact. The local full-grid output used for this report contains all 21,350 rows, with exact parameters and solver diagnostics.
+
+
+## Sitewise accounting at the parent N=4 anchor
+
+At gamma=0.01, kappa=1, the integrated population vectors are:
+
+- profile (3,6): [12,544.8649, 5,612.2446, 442.6276, 1.0000];
+- profile (6,3): [31,860.2031, 6,158.4217, 162.8566, 1.0000].
+
+The site-by-site differences (profile 63 minus profile 36) are:
+
+| Site | Difference in integrated population |
+|---:|---:|
+| source 0 | +19,315.3382 |
+| internal 1 | +546.1771 |
+| internal 2 | -279.7709 |
+| sink 3 | approximately 0 |
+| **sum = Delta MFPT** | **+19,581.7443** |
+
+This is an exact numerical accounting identity for the integrated density matrix. The source term contributes 98.64% of the total difference; the internal sites add a net 266.4062. The positive contribution at site 1 is partially cancelled by the negative contribution at site 2. This sharpens the localization but still does not supply a dynamical/causal mechanism for why the source occupation changes.
