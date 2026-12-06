@@ -335,9 +335,11 @@ def csv_content(r: dict[str, Any]) -> str:
     for x in r["kappa_dependence_profile_36"]["rows"]:
         w.writerow(["kappa_sweep","profile=(3,6)",3,6,3,3,-6,135,x["kappa"],x["gamma0_terminal_rate_1p1"],x["gamma_pred_sink_over_bare_0p9"],x["gamma_sink_model_persistent_10pct"],x["gamma_thr_full_quantum_vs_bare"],x["sink_persistent_boundary"]])
     for x in r["small_kappa_secular_limit"]["profiles"]:
-        w.writerow(["small_kappa_secular",str(tuple(x["dets"])),*x["dets"],"", "", "",x["weighted_W"],1e-8,"",x["secular_c_pred_sink_vs_bare"],"",x["secular_c_star_quantum"],f'c_star={x["small_kappa_finite_check"]["gamma_over_kappa_full"]}'])
+        ds=tuple(x["dets"]); delta=detuning_vector(ds)
+        w.writerow(["small_kappa_secular",str(ds),*ds,*delta,x["weighted_W"],1e-8,"",x["secular_c_pred_sink_vs_bare"],"",x["secular_c_star_quantum"],f'c_star={x["small_kappa_finite_check"]["gamma_over_kappa_full"]}'])
     for x in r["large_kappa_zeno_secular_limit"]["profiles"]:
-        w.writerow(["large_kappa_Zeno",str(tuple(x["dets"])),*x["dets"],"", "", "",x["weighted_W"],1024.0,"",x["classical_sink_broadening_c_inf_prediction"],"",x["secular_c_inf_quantum"],f'kappa_gamma={x["large_kappa_finite_check"]["kappa_gamma_full"]}'])
+        ds=tuple(x["dets"]); delta=detuning_vector(ds)
+        w.writerow(["large_kappa_Zeno",str(ds),*ds,*delta,x["weighted_W"],1024.0,"",x["classical_sink_broadening_c_inf_prediction"],"",x["secular_c_inf_quantum"],f'kappa_gamma={x["large_kappa_finite_check"]["kappa_gamma_full"]}'])
     for x in r["high_gamma_asymptote"]["rows"]:
         w.writerow(["high_gamma_asymptote","profile=(3,6)",3,6,3,3,-6,135,x["gamma"],"","","",x["Tq_minus_Tbare"],f'Tq_minus_Tsink={x["Tq_minus_Tsink"]}'])
     return f.getvalue()
