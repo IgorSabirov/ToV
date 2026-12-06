@@ -124,3 +124,28 @@ The site-by-site differences (profile 63 minus profile 36) are:
 | **sum = Delta MFPT** | **+19,581.7443** |
 
 This is an exact numerical accounting identity for the integrated density matrix. The source term contributes 98.64% of the total difference; the internal sites add a net 266.4062. The positive contribution at site 1 is partially cancelled by the negative contribution at site 2. This sharpens the localization but still does not supply a dynamical/causal mechanism for why the source occupation changes.
+
+
+## Exact coherent-limit extension (2026-12-06)
+
+A separate exact-arithmetic layer has been added in 'GAMMA0_EXACT_AUDIT.md'. It studies \(\gamma=0\), without floating-point approximations, through two independent rational implementations: the complete \(N^2\) complex Liouvillian over \(\mathbb Q(i)\), and a Hermitian real-coordinate system over \(\mathbb Q\). Both return identical fractions. The same populations agree with the parent NumPy solver to a maximum relative discrepancy \(3.607\times10^{-14}\) over eight profile instances.
+
+For the N=4 family with energies \((0,a,b,0)\), the exact coherent-limit solution is
+\[
+\begin{aligned}
+\tau_0&=\frac1\kappa+\frac{(a-b)^2}{J^2\kappa}
++\frac{\kappa}{4J^2}+\frac{b^2\kappa}{4J^4}
++\frac{a^2b^2\kappa}{4J^6},\\
+\tau_1&=\frac1\kappa+\frac{(a-b)^2}{J^2\kappa}
++\frac{\kappa}{4J^2}+\frac{b^2\kappa}{4J^4},\\
+\tau_2&=\frac1\kappa+\frac{\kappa}{4J^2},\qquad
+\tau_3=\frac1\kappa.
+\end{aligned}
+\]
+Under profile reversal, \(\Delta\tau_0=\Delta\tau_1=\kappa(a^2-b^2)/(4J^4)\), with zero difference on sites 2 and 3. Thus the signed source share is exactly \(1/2\) in this coherent four-site family. For N=3, by contrast, \((0,D,0)\) gives \(\tau_0=1/\kappa+\kappa/(4J^2)+D^2\kappa/(4J^4)\), and the profile change affects only the source.
+
+The exact N=4 reversal data for \((3,6)\), \((2,5)\) and \((1,4)\) are retained in 'GAMMA0_EXACT_DATA.csv' and 'GAMMA0_EXACT_RESULTS.json'. Five rational J values, two additional J/kappa controls, six N=4 parameter probes and five N=3 probes pass exact checks. The arbitrary-parameter formulas and reversal identity have also been derived symbolically; the SymPy 1.14.0 derivation has identically zero formula residuals and is stored in 'GAMMA0_SYMBOLIC_DERIVATION.json'.
+
+This does not conflict with the earlier \(\gamma=0.01\) anchor where the source contributes about 98.64%. Instead, it establishes that the spatial distribution of the signed MFPT difference depends on dephasing: at \(\gamma=0\), N=4 reversal splits it equally between the source and site 1; at \(\gamma=0.01\), the source dominates. These results are specific to the stated finite-chain model and do not prove a general N-law or a finite-\(\gamma\) causal mechanism.
+
+The exact module is now part of 'code_paths' in protocol version 2 and is called by 'check.py'. Accordingly, the registered experiment gate checks both exact rational solvers and cross-checks their outputs against the floating-point full-Liouvillian solver. The deep-reproduction workflow also stores standalone CSV/JSON receipts and runs the optional pinned symbolic derivation.
