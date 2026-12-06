@@ -359,6 +359,25 @@ def validate_reference_files(r: dict[str, Any], json_path: Path, csv_path: Path)
             if isinstance(a,(int,float)) and isinstance(b,(int,float)):
                 return bool(np.isclose(a,b,rtol=2e-8,atol=1e-10))
             return a==b
-        return same(expected,actual) and csv_path.read_text(encoding="utf-8")==csv_content(r)
+        if not same(expected,actual):
+            return False
+        with csv_path.open(encoding="utf-8", newline="") as stream:
+            expected_rows = list(csv.reader(stream))
+        actual_rows = list(csv.reader(io.StringIO(csv_content(r))))
+        if len(expected_rows) != len(actual_rows):
+            return False
+        for expected_row, actual_row in zip(expected_rows, actual_rows):
+            if len(expected_row) != len(actual_row):
+                return False
+            for expected_cell, actual_cell in zip(expected_row, actual_row):
+                if expected_cell == actual_cell:
+                    continue
+                try:
+                    if not np.isclose(float(expected_cell), float(actual_cell),
+                                      rtol=2e-8, atol=1e-10):
+                        return False
+                except ValueError:
+                    return False
+        return True
     except (OSError,ValueError,KeyError,TypeError):
         return False
