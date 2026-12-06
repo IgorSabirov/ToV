@@ -19,7 +19,7 @@ from scipy.linalg import eigvals
 from projection_contracts import run_projection_contracts
 from memory_kernel import memory_kernel, memory_kernel_diagnostics
 from channel_responsibility import (channel_responsibility, evaluate_memory_tail_envelope, generator_structure_audit, memory_envelope_scan, prepare_memory_kernel_spectrum, reconstruct_memory_kernel)
-from classical_threshold_scan import run_classical_threshold_scan
+from classical_threshold_scan import run_classical_threshold_scan, validate_reference_files
 
 HERE = Path(__file__).resolve().parent
 J0 = 0.25
@@ -698,6 +698,13 @@ def main(profile):
             ) < 1e-8
         ),
     }
+    classical_threshold_scan["assertions"]["committed_reference_json_csv_match"] = (
+        validate_reference_files(
+            classical_threshold_scan,
+            HERE / "CLASSICAL_THRESHOLD_SCAN.json",
+            HERE / "CLASSICAL_THRESHOLD_SCAN.csv",
+        )
+    )
     assertions.update(classical_threshold_scan["assertions"])
 
     review_contracts = run_projection_contracts(HERE)
