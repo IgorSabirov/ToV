@@ -13,6 +13,27 @@ class PhiMfptAddCandidateTests(unittest.TestCase):
     def setUpClass(cls):
         cls.audit = run_candidate_audit()
 
+    def test_signed_grade_word_matches_oriented_bare_bohr_word_in_split_regime(self):
+        comparison = self.audit["bare_bohr_comparison"]
+        c36 = comparison["profile_36"]
+        c63 = comparison["profile_63"]
+        self.assertEqual(c36["bare"]["word"], "022211")
+        self.assertEqual(c63["bare"]["word"], "011122")
+        self.assertEqual(c36["dominant_pair"]["signed_grade_word"], "022211")
+        self.assertEqual(c63["dominant_pair"]["signed_grade_word"], "011122")
+        self.assertEqual(c36["group_mass_word"], "022211")
+        self.assertEqual(c63["group_mass_word"], "011122")
+        # The unsigned |i-j| distance code from the initial sketch loses
+        # orientation and therefore cannot distinguish the reversed profiles.
+        self.assertEqual(c36["dominant_pair"]["unsigned_site_distance_word"], "200101")
+        self.assertEqual(c63["dominant_pair"]["unsigned_site_distance_word"], "200101")
+
+    def test_near_resonance_is_an_explicit_failure_of_hard_symbol_assignment(self):
+        control = self.audit["bare_bohr_comparison"]["near_resonance_3_3p01"]
+        self.assertEqual(control["bare"]["word"], "022211")
+        self.assertEqual(control["spectral_group_mass"]["word"], "022121")
+        self.assertLess(control["spectral_group_mass"]["minimum_grade_confidence"], 0.6)
+
     def test_spectral_words_distinguish_reversed_profiles(self):
         self.assertEqual(
             [x["word"] for x in self.audit["profile_36"]],
