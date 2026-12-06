@@ -2246,3 +2246,8 @@ For balanced truncation, the code solves both continuous-time Gramian equations,
 The near-cancelling pair uses poles \(-1\) and \(-1-\varepsilon\), residues \(+1/\varepsilon\) and \(-1/\varepsilon\), with \(\varepsilon=10^{-3}\). Its HSVs are approximately 0.60295042 and 0.10344992. Deleting one original pole produces an error of order \(10^3\) at zero frequency, whereas balanced truncation reduces the pair as a whole and checks the sampled imaginary-axis error against the \(2\sigma_2\) bound.
 
 The approximation audit is a controlled method example, not yet a balanced reduction of the 57 actual \(L_{QQ}\) cases from §31. The next step is to transfer these methods to the physical-parameter Liouvillian family, compare every reduced transfer directly with \(L_{\rm eff}(s)\), and map where the conditioning and error bounds remain resolved.
+
+
+## 34. v19 runner integration correction
+
+The first v19 deep invocation completed the numerical calculations but failed while serializing the result payload: one Boolean assertion was a NumPy bool_ scalar, which the standard JSON encoder does not accept. This was not a failed numerical assertion. The assertion is now explicitly converted to a native Python bool, and JSON-serializability tests are added for both new audit payloads. Protocol version is advanced to v20 so the serialization correction and its test are part of the reproducible input record.

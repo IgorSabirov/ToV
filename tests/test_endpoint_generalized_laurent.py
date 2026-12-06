@@ -1,6 +1,7 @@
 import sys
 from pathlib import Path
 import unittest
+import json
 import numpy as np
 from scipy.linalg import expm
 ROOT=Path(__file__).resolve().parents[1]
@@ -15,6 +16,8 @@ class GeneralizedLaurentTests(unittest.TestCase):
  def setUpClass(cls): cls.audit=run_generalized_laurent_audit()
  def test_registered_generalized_laurent_audit(self):
   self.assertTrue(all(self.audit["assertions"].values()),self.audit["assertions"])
+ def test_audit_payload_is_json_serializable(self):
+  json.dumps(self.audit,allow_nan=False)
  def test_jordan_three_and_simple_pole(self):
   A=np.zeros((4,4),complex); A[:3,:3]=[[-1,1,0],[0,-1,1],[0,0,-1]]; A[3,3]=-4
   m=build_generalized_laurent_representation(A,[(-1,.4),(-4,.4)])

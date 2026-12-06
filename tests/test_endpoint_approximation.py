@@ -1,6 +1,7 @@
 import sys
 from pathlib import Path
 import unittest
+import json
 import numpy as np
 ROOT=Path(__file__).resolve().parents[1]
 EXP=ROOT/"experiments"/"EXP-mfpt-projection-closure"
@@ -12,6 +13,8 @@ class EndpointApproximationTests(unittest.TestCase):
  def setUpClass(cls): cls.audit=run_endpoint_approximation_audit()
  def test_registered_error_audit(self):
   self.assertTrue(all(self.audit["assertions"].values()),self.audit["assertions"])
+ def test_audit_payload_is_json_serializable(self):
+  json.dumps(self.audit,allow_nan=False)
  def test_weak_residue_bound_and_instability_guard(self):
   p=np.array([-.4,-1.5,-6.],complex); r=np.array([[[1.]],[[.05]],[[1e-4]]],complex)
   self.assertAlmostEqual(weak_residue_imaginary_axis_bound(p,r,[False,False,True]),1e-4/6,places=15)

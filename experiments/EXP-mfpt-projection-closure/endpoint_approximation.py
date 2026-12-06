@@ -90,7 +90,7 @@ def run_endpoint_approximation_audit():
     assertions={
       "weak_residue_bound_is_valid_on_sampled_imaginary_axis":max(errors)<=bound*(1+1e-8),
       "weak_residue_bound_is_saturated_at_zero_frequency":abs(errors[0]-bound)<=1e-14 and abs(bound-1e-4/6)<1e-15,
-      "balanced_hsv_match_near_cancelling_pair":len(hsv)==2 and abs(hsv[0]-.60295042)<2e-7 and abs(hsv[1]-.10344992)<2e-7,
+      "balanced_hsv_match_near_cancelling_pair":bool(len(hsv)==2 and abs(hsv[0]-.60295042)<2e-7 and abs(hsv[1]-.10344992)<2e-7),
       "balanced_truncation_bound_controls_sampled_error":sampled<=bt.discarded_hsv_bound*(1+1e-8),
       "balanced_pair_is_reduced_as_a_whole":bt.retained_order==1 and abs(sampled-bt.discarded_hsv_bound)<2e-8,
       "deleting_one_large_residue_is_not_a_small_approximation":pair_bound>999 and one_mode_error>999 and bt.discarded_hsv_bound<.21,
