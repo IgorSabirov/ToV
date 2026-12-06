@@ -103,7 +103,7 @@ From repository root:
     python tools/reproduce.py EXP-mfpt-input-residence-scaling --profile fast
     python tools/reproduce.py EXP-mfpt-input-residence-scaling --profile deep
 
-Full deep stdout is retained by the research-run artifact. The local full-grid output used for this report contains all 21,350 rows, with exact parameters and solver diagnostics.
+A manual workflow_dispatch deep run stores stdout and its manifest as a GitHub Actions artifact. The 21,350-row deep scan documented here was executed locally; the complete local JSON/CSV grid and the N=4 heat map are supplied as companion output files. The Actions artifact currently verified for this PR is the fast-profile run; no deep Actions artifact is claimed yet.
 
 
 ## Sitewise accounting at the parent N=4 anchor
