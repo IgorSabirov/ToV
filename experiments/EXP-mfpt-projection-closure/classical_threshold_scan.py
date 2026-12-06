@@ -283,6 +283,16 @@ def run_classical_threshold_scan(
     bond_thresholds = [r["gamma_thr_bond"] for r in rows]
     sink_thresholds = [r["gamma_thr_sink_broadened"] for r in rows]
     threshold_spread = max(bond_thresholds) / min(bond_thresholds)
+    endpoint_abs_detunings_30 = sorted(abs(x) for x in rows[0]["bond_detunings"])
+    endpoint_abs_detunings_90 = sorted(abs(x) for x in rows[-1]["bond_detunings"])
+    endpoint_abs_multiset_match = bool(np.allclose(
+        endpoint_abs_detunings_30, endpoint_abs_detunings_90,
+        rtol=0.0, atol=1e-11
+    ))
+    endpoint_threshold_ratio = (
+        max(rows[0]["gamma_thr_bond"], rows[-1]["gamma_thr_bond"])
+        / min(rows[0]["gamma_thr_bond"], rows[-1]["gamma_thr_bond"])
+    )
     assertions = {
         "exact_anchor_profiles_reproduced": (
             abs(rows[0]["d1"] - 6.0) < 1e-12
@@ -310,6 +320,13 @@ def run_classical_threshold_scan(
         "threshold_changes_across_equal_norm_profiles": (
             threshold_spread > 2.4
             and max(bond_thresholds) - min(bond_thresholds) > 1.0
+        ),
+        "endpoint_profiles_have_same_sorted_absolute_bond_detunings": (
+            endpoint_abs_multiset_match
+            and max(abs(a - b) for a, b in zip(endpoint_abs_detunings_30, [3.0, 3.0, 6.0])) < 1e-11
+        ),
+        "threshold_differs_for_same_absolute_detuning_multiset": (
+            endpoint_abs_multiset_match and endpoint_threshold_ratio > 2.4
         ),
         "sink_broadening_is_separately_reported": (
             all(math.isfinite(x) and x > 0.0 for x in sink_thresholds)
