@@ -174,7 +174,42 @@ K_\gamma(t)
 
 This retains the pole locations and matrix residues that the raw word discards. The unresolved operation is how the ADD transport and interaction rules should act on these continuous matrix-valued marks. Simply carrying them along unchanged would be decoration, not a dynamical bridge. A proper extension must specify a weight-composition rule and then prove/test its compatibility with the ADD merge/split operations.
 
-There is a second route worth comparing: keep the three grade projectors \(\Pi_a\) and form the \(3\times3\) block-resolvent structure \(\Pi_a(sI-Q)^{-1}\Pi_b\). This produces weighted transitions between the three coherence grades without first hard-assigning each eigenmode to one symbol. It may be more stable near mode crossings, though the internal sector dimensions (2,5,5 for this four-site Q block) mean that a three-state Markov closure is not automatic.
+### 6.1. A direct weighted-word expansion from the Schur resolvent
+
+There is a less spectral, more operator-native route. Let \(\Pi_a\) project onto the three coherence grades, whose dimensions are \((2,5,5)\), and decompose
+
+\[
+Q=Q_{\rm diag}+V,\qquad
+Q_{\rm diag}=\sum_{a=0}^{2}\Pi_aQ\Pi_a,\qquad
+V=Q-Q_{\rm diag}.
+\]
+
+Set \(D_s=sI-Q_{\rm diag}\) and \(R_a(s)=(sI_{\mathcal H_a}-Q_{aa})^{-1}\). Wherever the Neumann series converges,
+
+\[
+(sI-Q)^{-1}
+=\sum_{n=0}^{\infty}(D_s^{-1}V)^nD_s^{-1}.
+\]
+
+Consequently,
+
+\[
+\Sigma(s)=
+\sum_{n=0}^{\infty}
+\sum_{a_0,\ldots,a_n}
+L_{PQ}\,
+R_{a_n}(s)V_{a_na_{n-1}}R_{a_{n-1}}(s)
+\cdots
+V_{a_1a_0}R_{a_0}(s)
+\,L_{QP}.
+\]
+
+The inner terms are matrix-valued weights of grade paths
+\(a_0\to a_1\to\cdots\to a_n\) over the ternary alphabet. This is a concrete bridge candidate: the MFPT Schur operator is a weighted sum over ternary paths, while R135 ADD supplies a rewriting dynamics on ternary cyclic words.
+
+Two gaps remain explicit. First, this expansion is directly convergent only where \(\rho(D_s^{-1}V)<1\); outside that region the exact resolvent still exists by analytic continuation, but this particular path series cannot be used naively. Second, the Schur contributions are open paths from the P-sector into Q and back, whereas R135 inputs are cyclic words. A closing/boundary map must be derived from the MFPT source/sink ports, not inserted silently. Only after this is specified does it make sense to ask whether ADD merge/split preserves the weighted resolvent sum.
+
+This route may be better than the six-mode hard coding because it retains internal sector structure and has an exact link to \(\Sigma(s)\). The spectral word above is still useful as a compact diagnostic and a finite witness, not yet as the primary physical map.
 
 ## 7. Required falsification gates before calling it a map
 
