@@ -1057,3 +1057,50 @@ T_q-T_{\rm cl,sink}\longrightarrow0.
 5. Никакой универсальный коэффициент, зависящий только от |delta3|, не установлен. Предложенное приближение gamma_thr≈0.913|delta3| не описывает ни нижний Zeno-корень c_0.9/kappa, ни persistent-tail порог 2.5*kappa.
 
 Секулярные пределы здесь проверены численно на трех профилях. Для профилей с вырожденными или близкими Bohr-разностями перед переносом формулы требуется отдельно проверить блоки вырожденных когерентностей; populations-only редукция не заявляется универсальной. Все reference values закреплены в CLASSICAL_THRESHOLD_STRUCTURE.json, сводная таблица — в CLASSICAL_THRESHOLD_STRUCTURE.csv, а вычисления и 16 новых assertions — в classical_threshold_structure.py.
+
+
+## 19. Matched source-side permutations and critical onset of the upper 1.1 exit (2026-12-06)
+
+### 19.1. Matched swaps with the terminal bond held fixed
+
+The earlier scans in §18 fix \(|\delta_3|\), but most of those rows also change the unordered set of all three detuning magnitudes. We therefore add three matched pairs in which both the terminal magnitude and the full sorted multiset \(\operatorname{sort}(|\delta_i|)\) are identical, while the first two bond detunings are interchanged:
+
+| Pair | Profile A: \(\delta\) | Profile B: \(\delta\) | Shared terminal / sorted magnitudes | \(\gamma_{\rm thr,A}\) | \(\gamma_{\rm thr,B}\) | max/min |
+|---|---|---|---|---:|---:|---:|
+| 1 | (1, 5, −6) | (5, 1, −6) | \(|\delta_3|=6,\ \{1,5,6\}\) | 2.211373 | 2.239790 | 1.01285 |
+| 2 | (2, 4, −6) | (4, 2, −6) | \(|\delta_3|=6,\ \{2,4,6\}\) | 2.263040 | 2.283684 | 1.00912 |
+| 3 | (1, 2, −3) | (2, 1, −3) | \(|\delta_3|=3,\ \{1,2,3\}\) | 1.539307 | 1.514554 | 1.01634 |
+
+These controls show a small but reproducible positional effect even after matching both the sink-bond detuning and the unordered detuning magnitudes. The strongest matched control remains the \(\{3,3,6\}\) permutation already considered in §18.3: \((6,-3,-3)\) and \((3,-6,3)\) both have \(|\delta_3|=3\) and sorted magnitudes \((3,3,6)\), but their persistent thresholds are 0.919705 and 0.824455, a factor 1.11553. Moving the magnitude 6 from bond 0 to bond 1 therefore changes the threshold by about 11.55% without changing the terminal detuning or the multiset of detuning magnitudes.
+
+This is a statement about the applicability boundary of the specified sequential-rate MFPT approximation on a directed source-to-sink chain. It does not establish an isolated quantum-only contribution, nor does it show that one scalar such as \(W\) or \(\delta_1/\delta_2\) is sufficient.
+
+### 19.2. Onset of the upper 1.1 crossing
+
+The \(\kappa\)-sweep in §18 samples values on both sides of the additional upper-band exit, but it did not locate the onset. We now maximize each ratio in the declared window \(\gamma\in[1,100]\), refine the local maximum in \(\log_{10}\gamma\), and solve the tangency condition \(\max_\gamma R(\gamma,\kappa)=1.1\) with Brent's method.
+
+| Compared curves, profile (3,6) | \(\kappa_{\rm crit}\) | \(\gamma\) at tangency | peak ratio |
+|---|---:|---:|---:|
+| Full Lindblad \(T_q/T_{\rm cl,bare}\) | 6.72033128 | 10.07706223 | 1.10000000 |
+| Pairwise sink-broadened \(T_{\rm cl,sink}/T_{\rm cl,bare}\) | 6.71440892 | 10.06416633 | 1.10000000 |
+
+At the tangency the ratio touches the upper edge of the 10% band. Above it, two 1.1 crossings appear: the first is the exit from the band and the second is the return to the persistent high-\(\gamma\) tail. Consequently the persistent threshold switches branch from the lower 0.9 crossing to the later 1.1 crossing. The numerical coincidence of the two critical \(\kappa\) values is specific to this profile and these two formulas; it is not an identity.
+
+The maximum search is explicitly restricted to \(\gamma\in[1,100]\), where the additional hump lies for this parameter interval. The tail classifier itself continues to use the full declared scan domain \([10^{-10},10^5]\). This finite-grid and bounded-window construction is an operational bifurcation diagnostic, not a continuum theorem and not a physical phase transition.
+
+### 19.3. Threshold branches must remain separate
+
+The following four quantities are not interchangeable:
+
+1. \(\gamma_0\): local terminal-rate root \(k_3^{\rm sink}/k_3^{\rm bare}=1.1\), given by the cubic in §18.4.
+2. \(\gamma_{\rm pred}\): lower 0.9 crossing of \(T_{\rm cl,sink}/T_{\rm cl,bare}\).
+3. \(\gamma_{0.9}^{q}\): lower 0.9 crossing of the full Lindblad \(T_q/T_{\rm cl,bare}\).
+4. \(\gamma_{\rm thr,persist}\): the first point of the final uninterrupted 10% tail, which is the lower 0.9 crossing below the upper-band tangency, but the later 1.1 crossing above it.
+
+The \(\kappa\to\infty\) asymptote \(\gamma_{\rm thr,persist}/\kappa\to 2.5\) belongs only to item 4. The lower quantum root instead follows the three-site Zeno scale \(\gamma_{0.9}^{q}\sim c_{0.9}/\kappa\). The local cubic root has yet another limit \(\gamma_0\sim20|\delta_3|^2/(11\kappa)\). The code and reference data preserve these branches independently.
+
+### 19.4. Reproduction and scope
+
+The added paired controls, two tangencies, and assertions live in \`classical_threshold_structure.py\`; no second Lindblad solver is introduced. Root-refined summaries are pinned in \`CLASSICAL_THRESHOLD_STRUCTURE.json\`; the per-profile and \(\kappa\)-sweep table remains in \`CLASSICAL_THRESHOLD_STRUCTURE.csv\`. The protocol is version 7.
+
+The new results sharpen the profile dependence and locate the onset of the upper-band exit. They do not enlarge the physical scope of the four-site model, close Q10, or establish that the same boundary law applies to larger chains or other choices of classical reduction.
