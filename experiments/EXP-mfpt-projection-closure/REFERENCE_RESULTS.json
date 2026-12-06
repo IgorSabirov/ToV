@@ -225,5 +225,92 @@
       "ADD_event_lengths": "pinned upstream reference only; not rerun by this ToV experiment"
     },
     "scope": "Independent bounded mathematical controls; no shared physical mechanism or Q10 closure inferred."
+  },
+  "memory_kernel_audit": {
+    "status": "PRECOMMIT_NUMERICAL_REFERENCE; COMMITTED_BRANCH_DEEP_CI_PENDING",
+    "projection": {
+      "P": "four diagonal populations",
+      "Q": "twelve off-diagonal coherences"
+    },
+    "definitions": {
+      "Sigma_s": "L_PQ (s I - L_QQ)^(-1) L_QP",
+      "L_eff_s": "L_PP + Sigma(s)",
+      "K_t": "L_PQ exp(t L_QQ) L_QP",
+      "full_decay_rate": "lambda_full = -max Re eig(L)",
+      "time_scale": "tau_full = 1/lambda_full",
+      "tail_norm": "||K(x*tau_full)||_2 / ||K(0)||_2",
+      "frequency_dependence": "||Sigma(lambda_full)-Sigma(0)||_2 / ||Sigma(0)||_2"
+    },
+    "roots": {
+      "gamma_1": 0.0000030229904988173044,
+      "gamma_2": 0.2583111776272543,
+      "gamma_1_profiles": {
+        "36": {
+          "lambda_full": 0.0000029922127197570823,
+          "lambda_coherence": 0.00034902420838598384,
+          "lambda_coherence_over_full": 116.6441831095213,
+          "epsilon_sigma_at_full_gap": 0.000037215728460737514,
+          "kernel_norm_ratio_at_1_tau_full": 1.1239115824185194e-51
+        },
+        "63": {
+          "lambda_full": 0.0000030075445218082067,
+          "lambda_coherence": 0.000008937600624925324,
+          "lambda_coherence_over_full": 2.971726789118928,
+          "epsilon_sigma_at_full_gap": 0.000009066126748472845,
+          "kernel_norm_ratio_at_1_tau_full": 0.027479334326685634
+        }
+      },
+      "gamma_2_profiles": {
+        "36": {
+          "lambda_full": 0.0005957441150175167,
+          "lambda_coherence": 0.2586571788451405,
+          "lambda_coherence_over_full": 434.1749625802601,
+          "epsilon_sigma_at_full_gap": 0.0021455946046004576,
+          "kernel_norm_ratio_at_1_tau_full": 5.947127902124388e-190
+        },
+        "63": {
+          "lambda_full": 0.0006202444765918317,
+          "lambda_coherence": 0.25831709223737764,
+          "lambda_coherence_over_full": 416.4762476512468,
+          "epsilon_sigma_at_full_gap": 0.001075209219600966,
+          "kernel_norm_ratio_at_1_tau_full": 7.283289816867362e-182
+        }
+      }
+    },
+    "deep_scan": {
+      "gamma_range": [
+        1e-12,
+        100000
+      ],
+      "log_grid_points": 501,
+      "extra_points": [
+        "gamma_1",
+        "gamma_2"
+      ],
+      "relative_tail_cutoff": 0.01,
+      "metric": "max over profiles of ||K(tau_full)||_2 / ||K(0)||_2",
+      "last_grid_gamma_at_or_above_cutoff": 0.00000583445104273746,
+      "first_grid_gamma_after_last_exceedance": 0.000006309573444801943,
+      "all_later_grid_points_below_cutoff": true,
+      "gamma_2_over_last_exceedance": 44273.433050533844,
+      "warning": "A finite-grid operational bound, not a unique or universal critical gamma."
+    },
+    "static_zero_frequency_control": {
+      "ratio_definition": "T_(6,3)/T_(3,6)",
+      "full_and_static_ratio_values": {
+        "1": 0.7510355601726716,
+        "1e-6": 0.9931414344701087,
+        "gamma_1": 1,
+        "0.01": 2.0527402331519795,
+        "gamma_2": 0.999999999999999
+      },
+      "max_abs_ratio_difference_full_vs_Sigma0": 2.3e-15,
+      "conclusion": "Both MFPT sign changes are retained by the exact constant zero-frequency Schur operator; time-dependent non-Markovian memory is not required to obtain the mean-MFPT order reversal."
+    },
+    "interpretation": {
+      "supported": "The eliminated coherence sector contributes through the exact integrated self-energy Sigma(0).",
+      "not_supported": "The second MFPT crossing is caused by a threshold of long-lived K(t) memory.",
+      "caution": "A kernel norm threshold depends on the matrix norm and operational time scale; the 1% criterion above is explicitly conventional."
+    }
   }
 }

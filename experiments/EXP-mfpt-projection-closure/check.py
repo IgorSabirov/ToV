@@ -17,6 +17,7 @@ import scipy
 from scipy.optimize import brentq, minimize_scalar
 from scipy.linalg import eigvals
 from projection_contracts import run_projection_contracts
+from memory_kernel import memory_kernel_diagnostics
 
 HERE = Path(__file__).resolve().parent
 J0 = 0.25
@@ -285,6 +286,78 @@ def main(profile):
         if scan_values[i] * scan_values[i + 1] < 0
     ]
 
+    # Exact P/Q memory-kernel audit on the same declared gamma grid,
+    # augmented with the two independently solved MFPT roots.
+    memory_gammas = sorted(set(
+        [float(g) for g in scan_gammas] + [float(root1), float(root2)]
+    ))
+    memory_scan = []
+    for g in memory_gammas:
+        for dets, label in [((3, 6), "36"), ((6, 3), "63")]:
+            _, L_mem = build(dets, g)
+            memory_scan.append({
+                "gamma": float(g),
+                "profile": label,
+                **memory_kernel_diagnostics(L_mem),
+            })
+
+    memory_by_gamma = {}
+    for row in memory_scan:
+        g = row["gamma"]
+        memory_by_gamma.setdefault(g, 0.0)
+        memory_by_gamma[g] = max(
+            memory_by_gamma[g], row["kernel_norm_ratio_at_1_tau_full"]
+        )
+    memory_cutoff = 1e-2
+    memory_exceedances = [
+        g for g, value in memory_by_gamma.items() if value >= memory_cutoff
+    ]
+    memory_last_exceedance = max(memory_exceedances)
+    memory_after = sorted(g for g in memory_by_gamma if g > memory_last_exceedance)
+    memory_first_after = memory_after[0] if memory_after else None
+    memory_sustained_below = bool(memory_after) and all(
+        memory_by_gamma[g] < memory_cutoff for g in memory_after
+    )
+    memory_tail_cutoff = {
+        "metric": "max_profiles ||K(1/lambda_full)||_2 / ||K(0)||_2",
+        "population_clock": "tau_full = 1 / lambda_full; lambda_full = -max Re eig(L)",
+        "relative_cutoff": memory_cutoff,
+        "last_grid_gamma_at_or_above_cutoff": memory_last_exceedance,
+        "first_grid_gamma_after_last_exceedance": memory_first_after,
+        "all_later_grid_points_below_cutoff": memory_sustained_below,
+        "gamma_2_over_last_exceedance": root2 / memory_last_exceedance,
+        "interpretation": "finite-grid operational bound, not a universal critical gamma",
+    }
+    memory_root_diagnostics = {}
+    for g, root_label in [(root1, "gamma_1"), (root2, "gamma_2")]:
+        for dets, profile_label in [((3, 6), "36"), ((6, 3), "63")]:
+            _, L_mem = build(dets, g)
+            memory_root_diagnostics[f"{root_label}_profile_{profile_label}"] = (
+                memory_kernel_diagnostics(L_mem)
+            )
+
+    static_ratio_controls = {}
+    for g in [1e-6, root1, 1e-2, root2, 1.0]:
+        t36_static = population_coherence_reduction((3, 6), g)["mfpt_reduced"]
+        t63_static = population_coherence_reduction((6, 3), g)["mfpt_reduced"]
+        t36_full = mfpt((3, 6), g)[0]
+        t63_full = mfpt((6, 3), g)[0]
+        static_ratio_controls[f"{g:.16g}"] = {
+            "ratio_from_static_Sigma0": t63_static / t36_static,
+            "ratio_from_full_Liouvillian": t63_full / t36_full,
+            "absolute_ratio_difference": abs(
+                t63_static / t36_static - t63_full / t36_full
+            ),
+        }
+    static_ratio_error = max(
+        row["absolute_ratio_difference"] for row in static_ratio_controls.values()
+    )
+    static_ratio_signs = (
+        static_ratio_controls["1e-06"]["ratio_from_static_Sigma0"] < 1.0
+        and static_ratio_controls["0.01"]["ratio_from_static_Sigma0"] > 1.0
+        and static_ratio_controls["1"]["ratio_from_static_Sigma0"] < 1.0
+    )
+
     t36_0 = mfpt((3, 6), 0.0)[0]
     t63_0 = mfpt((6, 3), 0.0)[0]
     reflection_gammas = [0.0, 1e-6, 1e-4, 1e-2, root2, 1.0, 10.0]
@@ -419,6 +492,40 @@ def main(profile):
             prior_observations["verification_status"]
             == "USER_REPORTED_NOT_RERUN_IN_THIS_EXPERIMENT"
         ),
+        "zero_frequency_static_Sigma0_preserves_MFPT_order_reversal": (
+            static_ratio_error < 2e-9 and static_ratio_signs
+        ),
+        "memory_kernel_is_negligible_at_second_MFPT_root": (
+            max(
+                memory_root_diagnostics["gamma_2_profile_36"][
+                    "kernel_norm_ratio_at_1_tau_full"
+                ],
+                memory_root_diagnostics["gamma_2_profile_63"][
+                    "kernel_norm_ratio_at_1_tau_full"
+                ],
+            ) < 1e-100
+            and min(
+                memory_root_diagnostics["gamma_2_profile_36"][
+                    "lambda_coherence_over_full"
+                ],
+                memory_root_diagnostics["gamma_2_profile_63"][
+                    "lambda_coherence_over_full"
+                ],
+            ) > 100.0
+            and max(
+                memory_root_diagnostics["gamma_2_profile_36"][
+                    "epsilon_sigma_at_full_gap"
+                ],
+                memory_root_diagnostics["gamma_2_profile_63"][
+                    "epsilon_sigma_at_full_gap"
+                ],
+            ) < 1e-2
+        ),
+        "one_percent_memory_tail_bound_precedes_gamma_2_on_declared_scan": (
+            memory_sustained_below
+            and memory_first_after is not None
+            and memory_first_after < root2 / 1000.0
+        ),
     }
 
     review_contracts = run_projection_contracts(HERE)
@@ -477,6 +584,27 @@ def main(profile):
         },
         "spectral_controls": spectral,
         "numerical_controls": numerical,
+        "memory_kernel_audit": {
+            "projection": "P = diagonal populations (4 components); Q = coherences (12 components)",
+            "Sigma_definition": "Sigma(s) = L_PQ (s I - L_QQ)^(-1) L_QP",
+            "effective_operator": "L_eff(s) = L_PP + Sigma(s)",
+            "kernel_definition": "K(t) = L_PQ exp(t L_QQ) L_QP",
+            "norm": "matrix spectral 2-norm; ratios are normalized to ||K(0)||_2",
+            "time_scale": "tau_full = 1 / (-max Re eig(L))",
+            "scan_points_per_profile": len(memory_gammas),
+            "scan": memory_scan,
+            "one_percent_tail_bound": memory_tail_cutoff,
+            "at_mfpt_roots": memory_root_diagnostics,
+            "static_Sigma0_ratio_controls": static_ratio_controls,
+            "max_static_vs_full_ratio_error": static_ratio_error,
+            "interpretation": (
+                "The mean MFPT ordering and both sign changes are already "
+                "reproduced by the exact frequency-independent zero-frequency "
+                "Schur operator. Long-lived non-Markovian memory is not required "
+                "to produce the MFPT sign reversal. The kernel tail is already "
+                "negligible at gamma_2 under the declared operational norm/time test."
+            ),
+        },
         "scope": {
             "status": "bounded mathematical/open-system toy-model result",
             "non_conclusions": [
