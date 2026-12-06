@@ -377,7 +377,18 @@ def validate_reference_files(r: dict[str, Any], json_path: Path, csv_path: Path)
                                       rtol=2e-8, atol=1e-10):
                         return False
                 except ValueError:
-                    return False
+                    if "=" not in expected_cell or "=" not in actual_cell:
+                        return False
+                    expected_label, expected_number = expected_cell.split("=", 1)
+                    actual_label, actual_number = actual_cell.split("=", 1)
+                    if expected_label != actual_label:
+                        return False
+                    try:
+                        if not np.isclose(float(expected_number), float(actual_number),
+                                          rtol=2e-8, atol=1e-10):
+                            return False
+                    except ValueError:
+                        return False
         return True
     except (OSError,ValueError,KeyError,TypeError):
         return False
