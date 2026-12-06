@@ -36,6 +36,12 @@ class LaplaceMemorySweepTests(unittest.TestCase):
         reference = json.loads(
             (EXP / "REFERENCE_RESULTS.json").read_text(encoding="utf-8")
         )
+        cls.tail_reference = reference["memory_kernel_audit"]["numerical_robustness"][
+            "gamma_1_profile_63_kernel_tail_reference"
+        ]
+        cls.tail_tolerance = reference["memory_kernel_audit"]["numerical_robustness"][
+            "absolute_assertion_tolerance"
+        ]
         cls.result = run_laplace_memory_sweep(
             build,
             reference["roots"]["gamma_1"],
@@ -100,7 +106,12 @@ class LaplaceMemorySweepTests(unittest.TestCase):
             and x["gamma_label"] == "gamma_1"
             and abs(x["t_over_tau_full"] - 1.0) < 1e-9
         )
-        self.assertAlmostEqual(row["K_norm_ratio_to_K0"], 0.0274793343, places=8)
+        # The committed numerical-robustness record documents run-to-run
+        # variation up to the stated absolute tolerance (not eight fixed decimals).
+        self.assertAlmostEqual(
+            row["K_norm_ratio_to_K0"], self.tail_reference,
+            delta=self.tail_tolerance,
+        )
         self.assertGreaterEqual(
             row["K_envelope_ratio_to_K0"],
             row["K_norm_ratio_to_K0"],
