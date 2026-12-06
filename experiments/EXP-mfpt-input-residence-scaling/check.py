@@ -110,7 +110,7 @@ def make_energies(n: int, deltas: tuple[float, float], family: str) -> list[floa
 def parameter_grid(profile: str) -> tuple[list[float], list[float]]:
     if profile == "fast":
         return (
-            np.logspace(-6, 1, 9).astype(float).tolist(),
+            sorted(set(np.logspace(-6, 1, 9).astype(float).tolist() + [1e-2])),
             np.logspace(-2, 2, 9).astype(float).tolist(),
         )
     if profile == "deep":
