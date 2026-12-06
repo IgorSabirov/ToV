@@ -151,6 +151,7 @@ def _small_kappa_limit(dets: tuple[float, float], J: float,
     kval = 1e-8
     gfull = brentq(lambda g: qsolve(dets, g, J, kval)/bare(dets, g, J, kval)-0.9,
                    0.5*cstar*kval, 2*cstar*kval, xtol=1e-14, rtol=1e-14)
+    persistent = _threshold(lambda g: qsolve(dets, g, J, kval)/bare(dets, g, J, kval))
     gamma0 = terminal_rate_gamma0(abs(delta[2]), kval)["gamma0"]
     return {"dets": list(map(float,dets)), "weighted_W": W,
             "secular_c_star_quantum": cstar,
@@ -159,6 +160,10 @@ def _small_kappa_limit(dets: tuple[float, float], J: float,
             "small_kappa_finite_check": {
                 "kappa": kval, "gamma_over_kappa_full": gfull/kval,
                 "relative_difference_from_secular_c_star": gfull/(kval*cstar)-1,
+                "persistent_tail_threshold": persistent["threshold"],
+                "persistent_tail_boundary": persistent["boundary"],
+                "persistent_tail_relative_difference_from_secular_c_star":
+                    persistent["threshold"]/(kval*cstar)-1,
                 "gamma0_over_kappa": gamma0/kval}}
 
 
@@ -295,6 +300,7 @@ def run_classical_threshold_structure_audit(
       "quantum_sink_bare_factorization_closes":max(x["factorization_residual_at_gamma_thr"] for x in krows)<1e-9,
       "moderate_kappa_predicted_crossing_tracks_full_quantum_threshold":max(abs(next(x for x in krows if x["kappa"]==k)["gamma_thr_over_gamma_pred_0p9"]-1) for k in (.25,.5,1,2,4))<.15,
       "small_kappa_quantum_threshold_not_predicted_by_terminal_broadening":small_gap>500 and max(abs(x["small_kappa_finite_check"]["relative_difference_from_secular_c_star"]) for x in small)<2e-6,
+      "small_kappa_persistent_tail_matches_four_site_secular_limit":max(abs(x["small_kappa_finite_check"]["persistent_tail_relative_difference_from_secular_c_star"]) for x in small)<2e-5 and all(x["small_kappa_finite_check"]["persistent_tail_boundary"]=="ratio_equals_0.9" for x in small),
       "large_kappa_three_site_secular_limit_reproduces_full_lindblad_lower_0p9_crossing":max(abs(x["large_kappa_finite_check"]["relative_difference_from_secular_c_inf"]) for x in large)<2e-4,
       "large_kappa_persistent_full_quantum_tail_scales_as_2p5_kappa":(
         abs(next(x for x in krows if x["kappa"]==1024)["gamma_thr_full_quantum_vs_bare"]/1024.0-2.5)<3e-5
