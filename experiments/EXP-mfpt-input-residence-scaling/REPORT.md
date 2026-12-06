@@ -149,3 +149,30 @@ The exact N=4 reversal data for \((3,6)\), \((2,5)\) and \((1,4)\) are retained 
 This does not conflict with the earlier \(\gamma=0.01\) anchor where the source contributes about 98.64%. Instead, it establishes that the spatial distribution of the signed MFPT difference depends on dephasing: at \(\gamma=0\), N=4 reversal splits it equally between the source and site 1; at \(\gamma=0.01\), the source dominates. These results are specific to the stated finite-chain model and do not prove a general N-law or a finite-\(\gamma\) causal mechanism.
 
 The exact module is now part of 'code_paths' in protocol version 2 and is called by 'check.py'. Accordingly, the registered experiment gate checks both exact rational solvers and cross-checks their outputs against the floating-point full-Liouvillian solver. The deep-reproduction workflow also stores standalone CSV/JSON receipts and runs the optional pinned symbolic derivation.
+
+
+## Exact execution receipt and reproducibility contract
+
+The full run-level rational output is preserved separately in `GAMMA0_EXECUTION_RECEIPT.txt`. Machine-readable sitewise fractions and the five-point J-scaling data remain in `GAMMA0_EXACT_DATA.csv`; assertion outcomes and parameter probes remain in `GAMMA0_EXACT_RESULTS.json`. The symbolic rational-function residuals are in `GAMMA0_SYMBOLIC_DERIVATION.json`.
+
+The exact audit is reproducible without third-party packages:
+
+```bash
+python experiments/EXP-mfpt-input-residence-scaling/gamma0_exact.py \
+  --json /tmp/gamma0_exact_results.json \
+  --csv /tmp/gamma0_exact_data.csv
+```
+
+The optional arbitrary-parameter symbolic derivation uses the pinned dependency:
+
+```bash
+python -m pip install -r experiments/EXP-mfpt-input-residence-scaling/requirements-symbolic.txt
+python experiments/EXP-mfpt-input-residence-scaling/derive_symbolic.py \
+  --json /tmp/gamma0_symbolic_derivation.json
+```
+
+The exact execution receipt explicitly records (i) all rational population vectors and their differences, (ii) N=3/N=4 results, (iii) J and kappa controls, (iv) the independent NumPy cross-check, (v) the five rational J points and float-fit residuals, and (vi) the two defects found and corrected in the initial Hermitian-reduced solver. The corrected solver in `gamma0_exact.py` uses separate real/imaginary index maps and the correct sink-diagonal anticommutator coefficient.
+
+### Interpretation boundary
+
+The identity `source_share = site1_share = 1/2` is an exact result for profile reversal in the stated N=4 chain at `gamma=0`; it is not a statement for arbitrary N, arbitrary site potentials, or positive dephasing. The `gamma=0.01` parent point remains a separate numerical result with source share approximately 98.64%. No interpolation between these endpoints is claimed. The exact formulas do not by themselves identify the finite-`gamma` mechanism.
