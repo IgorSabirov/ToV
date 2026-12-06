@@ -221,10 +221,15 @@ def run_candidate_audit() -> dict:
         (6.0, 3.0), 0.01, source=0, sink=3, confidence_floor=0.98
     )
 
+    grade_dimensions = [
+        sum(1 for j in range(4) for i in range(4) if i != j and (i - j) % 3 == a)
+        for a in range(3)
+    ]
     return {
         "audit": "PHI_MFPT_TO_ADD_SPECTRAL_CANDIDATE",
         "status": "EXPLORATORY_NOT_FROZEN",
         "gamma_values": gamma_values,
+        "coherence_grade_sector_dimensions": grade_dimensions,
         "profile_36": profile_36,
         "profile_63_fixed_boundary": profile_63,
         "full_reflection_of_profile_36": reflected_36,
