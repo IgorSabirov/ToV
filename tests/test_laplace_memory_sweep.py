@@ -1,3 +1,4 @@
+import importlib.util
 import json
 import sys
 from pathlib import Path
@@ -8,7 +9,20 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 EXP = ROOT / "experiments" / "EXP-mfpt-projection-closure"
 sys.path.insert(0, str(EXP))
-from check import build
+
+# Load the experiment's check.py by absolute path. A top-level module called
+# "check" is also used by tools/check.py, so importing by bare name can depend
+# on unittest discovery order and resolve to the wrong file.
+_spec = importlib.util.spec_from_file_location(
+    "mfpt_projection_closure_check", EXP / "check.py"
+)
+if _spec is None or _spec.loader is None:
+    raise ImportError(f"Cannot load experiment check.py from {EXP}")
+_check = importlib.util.module_from_spec(_spec)
+sys.modules[_spec.name] = _check
+_spec.loader.exec_module(_check)
+build = _check.build
+
 from memory_kernel import effective_population_operator
 from laplace_memory_sweep import (
     public_laplace_memory_summary,
