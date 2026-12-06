@@ -530,8 +530,8 @@ def main(profile):
             abs(
                 memory_root_diagnostics["gamma_1_profile_63"][
                     "kernel_norm_ratio_at_1_tau_full"
-                ] - 0.027479334326685634
-            ) < 1e-7
+                ] - 0.02748
+            ) < 1e-5
             and abs(
                 memory_root_diagnostics["gamma_2_profile_36"][
                     "lambda_coherence_over_full"

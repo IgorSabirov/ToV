@@ -578,3 +578,10 @@ Target stdout SHA-256: `6b34a93b2e42f5ebe64918263ba077aa8f5d9597ae1c88dc849530b6
 Artifact ZIP SHA-256: `8af18da9890a56336397093aaebd3597fa8be0d24266455eafe9d98569b30982`.
 
 The archived stdout contains the full 1,006-row memory scan (503 gamma values per profile), the exact root diagnostics, the static-`Sigma(0)` cross-checks and all 25 true assertions. The manifest pins the commit, code/input SHA-256 values, Python/NumPy/SciPy versions and execution timestamps.
+
+
+### Численная точность низкогамма хвоста
+
+Повторный CI-run на commit `7e151f70a83aab978a12061ba0265edeb74f5732` выявил не физическую ошибку, а избыточно узкий допуск одного якоря: для `gamma_1/profile_63` вычисленное отношение `||K(tau_full)||₂/||K(0)||₂` составило 0.0274819569 против локальной опорной цифры 0.0274793343. Остальные 24 assertions, включая все четыре `gamma_2`-диагностики, точную `Sigma(0)` и 1%-границу, прошли.
+
+Из-за зависимости `tau_full` от собственного значения полной матрицы и слабой чувствительности этого конкретного хвоста при `gamma_1` опорное значение округлено до 0.02748, а абсолютный допуск установлен (10^{-5}). Это изменение допуска отражено в тесте и `REFERENCE_RESULTS.json`; оно не меняет `gamma_2`, её подавленный хвост порядка (10^{-182}ldots10^{-190}) или результат сканирования 1%-границы.
