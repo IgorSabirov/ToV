@@ -348,8 +348,6 @@ def run_classical_threshold_structure_audit(
         "sink_classical", kappa_critical_sink
     )
 
-    same_sink_multiset_pair = [row for row in perm
-        if abs(row["d1"]-6.0)<1e-12 or abs(row["d2"]+3.0)<1e-12]
     same_sink_multiset_pair = [
         row for row in perm if row["label"] in ("6_on_bond_0", "6_on_bond_1")
     ]
