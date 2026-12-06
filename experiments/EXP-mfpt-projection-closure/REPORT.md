@@ -2079,7 +2079,7 @@ R_N(\gamma)=R_\infty+\frac{c_1}{\gamma}
 \quad c_1=\frac{B_1-R_\infty B_2}{A_2},\quad
 c_2=\frac{C_1-c_1B_2}{A_2}.
 \]
-The coefficients are computed from exact population/coherence blocks, including the terminal-population Schur complement; they are not fitted from sampled MFPT values. Direct Liouvillian solves at \(\gamma/J=10^3,10^4,10^5\) verify the expansion and the predicted decay of the next residual.
+The coefficients are computed from exact population/coherence blocks, including the terminal-population Schur complement; they are not fitted from sampled MFPT values. For the boundary control \(N=3\), \(R_\infty=0.9\), \(\kappa/J=1\), direct Liouvillian solves at \(\gamma/J=10^3,10^4,10^5\) verify the expansion and the predicted decay of the next residual.
 
 At the lower surface \(R_\infty=0.9\), \(c_1>0\) means approach from inside and \(c_1<0\) from outside. At the upper surface \(R_\infty=1.1\), the signs are reversed. When \(c_1=0\), \(c_2\) decides; when both vanish within tolerance, the code explicitly returns unresolved and requires a higher order.
 
@@ -2096,7 +2096,7 @@ For \(J=1\), the positive-detuning roots are:
 | 7 | 1.964627697 | 1.949451781 |
 | 8 | 1.973004295 | 1.961952622 |
 
-At each surface the \(1/\gamma\) coefficient has one positive zero as \(\kappa\) varies. The table gives \(\kappa_{c1=0}/J\) and the second-order coefficient there:
+On the scanned interval \(\kappa/J\in[10^{-4},10^4]\), using 400 logarithmically spaced samples and bracketed roots, the routine detects one positive zero of the \(1/\gamma\) coefficient on each surface. This is a scan-limited finding, not a proof of global uniqueness outside that interval or of absence of a narrower missed crossing. The table gives the detected \(\kappa_{c1=0}/J\) and the second-order coefficient there:
 
 | N | \(\kappa_{c1=0}/J\), 0.9 | \(c_2/J^2\) | \(\kappa_{c1=0}/J\), 1.1 | \(c_2/J^2\) |
 |---:|---:|---:|---:|---:|
