@@ -24,6 +24,7 @@ if str(EXPERIMENT) not in sys.path:
 
 from memory_kernel import split_blocks  # noqa: E402
 from r135_add_engine import forward, named  # noqa: E402
+from r135_counting_scope_audit import word_observables  # noqa: E402
 
 
 def _load_registered_builder():
@@ -119,6 +120,7 @@ def spectral_add_encoding(
         raise ValueError("Positive-frequency mode ordering is degenerate.")
 
     word = tuple(row["symbol"] for row in selected)
+    counts = word_observables(word)
     min_confidence = min(row["confidence"] for row in selected)
     if confidence_floor is not None and min_confidence < confidence_floor:
         raise ValueError(
@@ -157,8 +159,8 @@ def spectral_add_encoding(
         "minimum_grade_confidence": float(min_confidence),
         "minimum_adjacent_positive_frequency_gap": min_frequency_gap,
         "modes": selected,
-        "initial_M_plus": None,
-        "initial_M_minus": None,
+        "initial_M_plus": int(counts["M_plus"]),
+        "initial_M_minus": int(counts["M_minus"]),
         "add_orbit": orbit,
         "limitations": [
             "Maps a four-site Liouvillian model generator, not an individual density matrix.",
