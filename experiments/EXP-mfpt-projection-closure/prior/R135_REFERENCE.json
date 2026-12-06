@@ -18,7 +18,7 @@
       "neighbor_original": "a819d8a02d40b49feb5c332c296e803f6f6acea7aad59fbf4d5ee0e1714ec389",
       "ADD_named_engine": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
     },
-    "interpretation": "ToV independently recomputes cyclic word statistics, all 576 three-point displacements, four-point counts, M_plus, M_minus, L2 and operator trace. ADD event-length arrays are imported only as pinned upstream references and are not rerun by this ToV test.",
+    "interpretation": "ToV independently recomputes cyclic word statistics, all 576 three-point displacements, four-point counts, M_plus, M_minus, L2 and operator trace. Pinned ADD transition primitives are also locally rerun for the R131_24 and short directional witnesses and compared with pinned upstream lengths. The full upstream verify.py exhaustive campaign is not rerun.",
     "source_anchors": {
       "report_count_definitions": "REPORT.md §4 lines 68-79",
       "verify_cyclic_counter": "verify.py lines 19-20",
@@ -117,5 +117,11 @@
     ],
     "source": "R135 REPORT.md §4; upstream CHECKS.json short.rows",
     "purpose": "Verify the orientation/sign convention: reflection preserves M_plus and reverses M_minus."
+  },
+  "local_execution": {
+    "transition_primitives": "r135_add_engine.py transcribed from pinned upstream verify.py and rerun locally by ToV",
+    "two_step_identity": "L2 equals actual post-F2 ring length for raw words over {0,1,2}",
+    "extended_audit": "R135_EXTENDED_AUDIT.json; event counters, channel support, exhaustive/random checks and later orbit",
+    "scope_limit": "The second channel is inactive for raw masks {0,1,2}; see REPORT.md §23."
   }
 }
