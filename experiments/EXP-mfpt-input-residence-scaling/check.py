@@ -70,6 +70,7 @@ def exact_residence(energies: list[float], gamma: float, J: float, kappa: float)
     return {
         "tau_source": float(pops[0]),
         "mfpt_total": float(np.trace(rho).real),
+        "site_populations": [float(x) for x in pops],
         "absorption_probability": float(kappa * pops[-1]),
         "linear_residual_inf": residual,
         "relative_backward_error": float(backward),
@@ -240,6 +241,9 @@ def run(profile: str) -> dict[str, Any]:
                             "ratio_source_63_over_36": exact_ratio,
                             "mfpt_36": r36["mfpt_total"], "mfpt_63": r63["mfpt_total"],
                             "delta_mfpt": r63["mfpt_total"] - r36["mfpt_total"],
+                            "site_populations_36": r36["site_populations"],
+                            "site_populations_63": r63["site_populations"],
+                            "site_population_differences": [b-a for a,b in zip(r36["site_populations"], r63["site_populations"])],
                             "source_fraction_of_delta_mfpt": (
                                 (r63["tau_source"] - r36["tau_source"])
                                 / (r63["mfpt_total"] - r36["mfpt_total"])
@@ -298,6 +302,12 @@ def run(profile: str) -> dict[str, Any]:
         "N4_profile_families_identical_at_anchor": (
             a36["profile_energies_36"] == ar["profile_energies_36"]
             and a36["profile_energies_63"] == ar["profile_energies_63"]
+        ),
+        "N4_sitewise_population_differences_sum_to_delta_mfpt": abs(
+            sum(a36["site_population_differences"]) - a36["delta_mfpt"]
+        ) < 1e-7,
+        "N4_source_site_accounts_for_more_than_98pct_of_delta_mfpt": (
+            0.98 < a36["source_fraction_of_delta_mfpt"] < 0.99
         ),
     }
     n4zero = next(x for x in coherent if x["family"] == "alternating" and x["N"] == 4)
