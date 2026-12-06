@@ -1,0 +1,81 @@
+import sys
+from pathlib import Path
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+from closure.phi_mfpt_add_candidate import run_candidate_audit  # noqa: E402
+
+
+class PhiMfptAddCandidateTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.audit = run_candidate_audit()
+
+    def test_spectral_words_distinguish_reversed_profiles(self):
+        self.assertEqual(
+            [x["word"] for x in self.audit["profile_36"]],
+            ["022211"] * 6,
+        )
+        self.assertEqual(
+            [x["word"] for x in self.audit["profile_63_fixed_boundary"]],
+            ["011122"] * 6,
+        )
+
+    def test_word_is_confident_on_the_declared_profiles(self):
+        for name in ("profile_36", "profile_63_fixed_boundary"):
+            for record in self.audit[name]:
+                self.assertGreaterEqual(record["minimum_grade_confidence"], 0.98)
+                self.assertGreater(record["minimum_adjacent_positive_frequency_gap"], 1e-9)
+
+    def test_exact_gamma_shift_makes_the_word_gamma_independent(self):
+        self.assertTrue(self.audit["gamma_invariance"]["profile_36_word_constant"])
+        self.assertTrue(self.audit["gamma_invariance"]["profile_63_word_constant"])
+        self.assertLess(self.audit["gamma_shift_identity_max_residual"], 1e-12)
+
+    def test_full_reflection_is_equivariant_under_grade_involution(self):
+        result = self.audit["reflection_equivariance"]
+        self.assertTrue(result["holds"])
+        self.assertEqual(result["profile_36_word"], "022211")
+        self.assertEqual(result["full_reflection_word"], "011122")
+
+    def test_actual_pinned_ADD_engine_separates_the_orbits(self):
+        orbit_36 = self.audit["profile_36"][2]["add_orbit"]
+        orbit_63 = self.audit["profile_63_fixed_boundary"][2]["add_orbit"]
+        self.assertEqual(
+            [x["word"] for x in orbit_36],
+            ["022211", "022310", "0230300", "030210200"],
+        )
+        self.assertEqual(
+            [x["word"] for x in orbit_63],
+            ["011122", "11122", "1123", "1303"],
+        )
+        self.assertEqual([x["length"] for x in orbit_36], [6, 6, 7, 9])
+        self.assertEqual([x["length"] for x in orbit_63], [6, 5, 4, 4])
+
+    def test_initial_R135_four_motif_counts_do_not_yet_carry_the_signal(self):
+        for name in ("profile_36", "profile_63_fixed_boundary"):
+            record = self.audit[name][2]
+            self.assertEqual(record["initial_M_plus"], 0)
+            self.assertEqual(record["initial_M_minus"], 0)
+
+    def test_local_detuning_perturbations_keep_the_mode_code(self):
+        robustness = self.audit["local_detuning_robustness"]
+        self.assertEqual(
+            [x["word"] for x in robustness],
+            ["022211", "022211", "022211", "022211", "011122", "011122"],
+        )
+        self.assertGreaterEqual(
+            min(x["minimum_grade_confidence"] for x in robustness), 0.98
+        )
+
+    def test_same_ADD_word_cannot_represent_gamma_dependent_MFPT_ratio(self):
+        values = self.audit["existing_MFPT_ratio_T63_over_T36"]
+        self.assertEqual(values["gamma_0p01"], 2.0527402331519795)
+        self.assertEqual(values["gamma_1"], 0.7510355601726716)
+        self.assertNotAlmostEqual(values["gamma_0p01"], values["gamma_1"])
+
+
+if __name__ == "__main__":
+    unittest.main()
