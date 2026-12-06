@@ -22,6 +22,7 @@ from channel_responsibility import (channel_responsibility, evaluate_memory_tail
 from classical_threshold_scan import run_classical_threshold_scan, validate_reference_files
 from classical_threshold_structure import (run_classical_threshold_structure_audit, validate_reference_files as validate_structure_reference_files)
 from schur_series import run_schur_series_audit
+from laplace_memory_sweep import run_laplace_memory_sweep, public_laplace_memory_summary
 
 HERE = Path(__file__).resolve().parent
 J0 = 0.25
@@ -362,6 +363,13 @@ def main(profile):
     ))
     envelope_at_root = float(envelope_max(gamma_memory_envelope_1pct))
     envelope_at_6p36e6 = float(envelope_max(6.36e-6))
+
+    laplace_memory_sweep_result = run_laplace_memory_sweep(
+        build,
+        root1,
+        root2,
+        envelope_gamma=gamma_memory_envelope_1pct,
+    )
 
     spectral_expm_errors = {}
     for dets, label, spectrum in [
@@ -732,6 +740,12 @@ def main(profile):
     schur_series_audit = run_schur_series_audit()
     assertions.update({f"schur_series_{key}": value for key, value in schur_series_audit["assertions"].items()})
 
+    laplace_memory_audit = public_laplace_memory_summary(laplace_memory_sweep_result)
+    assertions.update({
+        f"laplace_memory_{key}": value
+        for key, value in laplace_memory_sweep_result["assertions"].items()
+    })
+
     review_contracts = run_projection_contracts(HERE)
     assertions.update(review_contracts['assertions'])
 
@@ -823,6 +837,7 @@ def main(profile):
                 "neither identifies one uniquely causal coherence."
             ),
         },
+        "laplace_memory_sweep_audit": laplace_memory_audit,
         "memory_kernel_audit": {
             "projection": "P = diagonal populations (4 components); Q = coherences (12 components)",
             "Sigma_definition": "Sigma(s) = L_PQ (s I - L_QQ)^(-1) L_QP",

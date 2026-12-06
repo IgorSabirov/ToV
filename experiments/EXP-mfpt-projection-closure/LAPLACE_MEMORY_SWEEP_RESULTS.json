@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "audit": "frequency_resolved_L_eff_and_time_resolved_K_v1",
+  "status": "locally_reproduced; CI is required for final repository verification",
+  "model": {
+    "sites": 4,
+    "P_dimension": 4,
+    "Q_dimension": 12,
+    "J": 0.25,
+    "kappa": 1,
+    "profiles": {
+      "36": [
+        3,
+        6
+      ],
+      "63": [
+        6,
+        3
+      ]
+    },
+    "projection": "P=populations; Q=coherences; column-major Liouville vectorization"
+  },
+  "definitions": {
+    "Sigma_s": "L_PQ (s I_Q - L_QQ)^(-1) L_QP",
+    "L_eff_s": "L_PP + Sigma(s)",
+    "K_t": "L_PQ exp(t L_QQ) L_QP",
+    "Laplace_identity": "Sigma(s)=integral_0^infinity exp(-s t) K(t) dt for Re(s)>=0"
+  },
+  "roots": {
+    "gamma_1": 0.0000030229904988173044,
+    "gamma_envelope_1pct": 0.000006360534699,
+    "gamma_middle": 0.01,
+    "gamma_2": 0.2583111776272543
+  },
+  "frequency_scan": {
+    "axes": [
+      "positive_real",
+      "positive_imaginary"
+    ],
+    "u": "s/lambda_full, 0 plus 61 log points from 1e-3 to 1e9",
+    "rows": 984,
+    "positive_real_rows": 496,
+    "positive_imaginary_rows": 488,
+    "full_4x4_complex_matrix_entries": true,
+    "csv_output": "L_EFF_LAPLACE_SWEEP.csv"
+  },
+  "time_scan": {
+    "linear_early_mesh": "t=0..20 step 0.05",
+    "logarithmic_mesh": "x=t/tau_full from 1e-7 to 1e2, 181 points, plus x=0.1,1,3",
+    "rows": 4664,
+    "norm": "||K(t)||_2 / ||K(0)||_2",
+    "phase_independent_modal_triangle_envelope": true,
+    "caveat": "Logarithmic clock points do not resolve every fast phase oscillation; the modal envelope bounds the norm between sampled phases.",
+    "csv_output": "KERNEL_TIME_SWEEP.csv"
+  },
+  "anchors": [
+    {
+      "profile": "36",
+      "gamma": 0.0000030229904988173044,
+      "x1": 1.123911582506552e-51,
+      "x0p1": 0.000005544821603567697,
+      "x3": 8.593635950195994e-153
+    },
+    {
+      "profile": "63",
+      "gamma": 0.0000030229904988173044,
+      "x1": 0.02747933431357826,
+      "x0p1": 0.01741867417978796,
+      "x3": 0.000027887762917886623
+    },
+    {
+      "profile": "36",
+      "gamma": 0.000006360534699,
+      "x1": 7.031472751631887e-52,
+      "x0p1": 0.000005442449550440644,
+      "x3": 3.472856364830781e-152
+    },
+    {
+      "profile": "63",
+      "gamma": 0.000006360534699,
+      "x1": 0.004673937182236128,
+      "x0p1": 0.07931414263041564,
+      "x3": 0.0000029228466407891755
+    },
+    {
+      "profile": "36",
+      "gamma": 0.2583111776272543,
+      "x1": 5.947127902129489e-190,
+      "x0p1": 5.494908660048397e-20,
+      "x3": 0
+    },
+    {
+      "profile": "63",
+      "gamma": 0.2583111776272543,
+      "x1": 7.283289839796909e-182,
+      "x0p1": 4.815586843341212e-19,
+      "x3": 0
+    }
+  ],
+  "frequency_dependence": {
+    "epsilon_sigma_at_lambda_full": {
+      "gamma_1_profile_36": 0.000037215728460737514,
+      "gamma_1_profile_63": 0.000009066126748472845,
+      "gamma_2_profile_36": 0.0021455946046004576,
+      "gamma_2_profile_63": 0.001075209219600966
+    }
+  },
+  "validation": {
+    "max_Laplace_integral_matrix_error": 7.230207025553725e-12,
+    "max_direct_expm_vs_spectral_K_error_normalized_by_K0": 2.376322610047151e-11,
+    "max_gamma_shift_Sigma_error": 1.4037550426970605e-16,
+    "max_gamma_shift_K_error": 4.017693689935446e-13,
+    "max_L_eff_conjugacy_error": 2.772659800820316e-16,
+    "high_frequency_s_Sigma_to_K0_relative_error": 0.00010038183806193907,
+    "max_phase_independent_envelope_violation": 0,
+    "max_generator_block_identity_residual": 0,
+    "assertions": {
+      "L_eff_zero_frequency_matches_exact_static_Schur": true,
+      "L_eff_conjugate_frequency_symmetry": true,
+      "high_frequency_s_Sigma_approaches_K0": true,
+      "gamma_shift_identity_for_Sigma": true,
+      "gamma_shift_identity_for_K": true,
+      "direct_expm_matches_spectral_K_scan": true,
+      "Laplace_transform_of_K_matches_Sigma": true,
+      "phase_independent_modal_envelope_bounds_every_sampled_K_norm": true,
+      "gamma_block_structure_is_exact": true
+    }
+  },
+  "interpretation": [
+    "At gamma_1 the profile (6,3) retains a non-monotone oscillatory kernel tail: the norm ratio is 1.742% at 0.1 tau_full and 2.748% at tau_full.",
+    "At gamma_2 both profile tails are below 1e-181 at tau_full on the declared normalized spectral-norm test.",
+    "These are norm/time-scale diagnostics for this finite four-site Lindblad model, not probability fractions, universal critical thresholds, or evidence of a cross-domain physical mechanism."
+  ]
+}
