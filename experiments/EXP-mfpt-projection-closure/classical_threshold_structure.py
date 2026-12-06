@@ -148,23 +148,40 @@ def _small_kappa_limit(dets: tuple[float, float], J: float,
                             3*delta[2]**2/(2*J*J*(c+0.5)) + 4.0)
     bare_limit = lambda c: W/(2*J*J*c) + 4.0
     cpred = _first_scalar_root(lambda c: sink_limit(c)/bare_limit(c), 0.9)
+    finite_checks = []
+    for kval in (1e-8, 1e-9, 1e-11):
+        gfull = brentq(
+            lambda g: qsolve(dets, g, J, kval)/bare(dets, g, J, kval)-0.9,
+            0.5*cstar*kval, 2*cstar*kval, xtol=1e-14, rtol=1e-14
+        )
+        finite_checks.append({
+            "kappa": float(kval),
+            "gamma_over_kappa_full": float(gfull/kval),
+            "relative_difference_from_secular_c_star": float(gfull/(kval*cstar)-1),
+        })
     kval = 1e-8
-    gfull = brentq(lambda g: qsolve(dets, g, J, kval)/bare(dets, g, J, kval)-0.9,
-                   0.5*cstar*kval, 2*cstar*kval, xtol=1e-14, rtol=1e-14)
     persistent = _threshold(lambda g: qsolve(dets, g, J, kval)/bare(dets, g, J, kval))
     gamma0 = terminal_rate_gamma0(abs(delta[2]), kval)["gamma0"]
+    diagnostics = _secular_mode_diagnostics(
+        data, cstar, _secular_mfpt(data, cstar),
+        2.25*W/(2*J*J)
+    )
     return {"dets": list(map(float,dets)), "weighted_W": W,
             "secular_c_star_quantum": cstar,
             "secular_c_pred_sink_vs_bare": cpred,
             "small_kappa_gamma0_over_kappa_limit": 5.0,
+            "secular_mode_diagnostics": diagnostics,
             "small_kappa_finite_check": {
-                "kappa": kval, "gamma_over_kappa_full": gfull/kval,
-                "relative_difference_from_secular_c_star": gfull/(kval*cstar)-1,
+                "kappa": kval,
+                "gamma_over_kappa_full": finite_checks[0]["gamma_over_kappa_full"],
+                "relative_difference_from_secular_c_star":
+                    finite_checks[0]["relative_difference_from_secular_c_star"],
                 "persistent_tail_threshold": persistent["threshold"],
                 "persistent_tail_boundary": persistent["boundary"],
                 "persistent_tail_relative_difference_from_secular_c_star":
                     persistent["threshold"]/(kval*cstar)-1,
-                "gamma0_over_kappa": gamma0/kval}}
+                "gamma0_over_kappa": gamma0/kval},
+            "small_kappa_finite_checks": finite_checks}
 
 
 def _first_scalar_root(fn: Callable[[float], float], level: float) -> float:
@@ -185,19 +202,66 @@ def _large_kappa_limit(dets: tuple[float, float], J: float,
     W = weighted_detuning(dets)
     cq = lambda c: _secular_mfpt(data, c, sink_factor=4*J*J)
     cstar = _first_scalar_root(lambda c: cq(c)/(W/(2*J*J*c)), 0.9)
-    kval = 1024.0
-    gfull = brentq(lambda g: qsolve(dets, g, J, kval)/bare(dets, g, J, kval)-0.9,
-                   0.5*cstar/kval, 2*cstar/kval, xtol=1e-14, rtol=1e-14)
+    finite_checks = []
+    for kval in (1024.0, 2048.0, 4096.0):
+        gfull = brentq(
+            lambda g: qsolve(dets, g, J, kval)/bare(dets, g, J, kval)-0.9,
+            0.5*cstar/kval, 2*cstar/kval, xtol=1e-14, rtol=1e-14
+        )
+        finite_checks.append({
+            "kappa": float(kval),
+            "kappa_gamma_full": float(kval*gfull),
+            "relative_difference_from_secular_c_inf": float(kval*gfull/cstar-1),
+        })
     delta = detuning_vector(dets)
     wsrc = delta[0]**2 + 2*delta[1]**2
     cpred = 1.8*delta[2]**2 - wsrc/15.0
+    diagnostics = _secular_mode_diagnostics(
+        data, cstar, cq(cstar), 0.6*W
+    )
     return {"dets": list(map(float,dets)), "weighted_W": W,
             "secular_c_inf_quantum": cstar,
             "classical_sink_broadening_c_inf_prediction": cpred,
             "terminal_rate_gamma0_kappa_gamma0_coefficient": 20*delta[2]**2/11,
-            "large_kappa_finite_check": {
-                "kappa": kval, "kappa_gamma_full": kval*gfull,
-                "relative_difference_from_secular_c_inf": kval*gfull/cstar-1}}
+            "secular_mode_diagnostics": diagnostics,
+            "large_kappa_finite_check": finite_checks[0],
+            "large_kappa_finite_checks": finite_checks}
+
+
+def _secular_mode_diagnostics(data: dict[str, Any], cstar: float,
+                               mfpt_at_root: float,
+                               uniform_mixing_c: float) -> dict[str, float]:
+    """Mode-overlap diagnostics for a population secular generator."""
+    q = np.asarray(data["q"], dtype=float)
+    p = np.asarray(data["p"], dtype=float)
+    dark = int(np.argmin(q))
+    decay_eigenvalues = np.linalg.eigvalsh(-np.asarray(data["D"], dtype=float))
+    positive = decay_eigenvalues[decay_eigenvalues > 1e-10]
+    if not len(positive):
+        raise ArithmeticError("Secular mixing generator has no positive relaxation gap")
+    return {
+        "minimum_sink_overlap": float(q[dark]),
+        "source_overlap_of_min_sink_mode": float(p[dark]),
+        "secular_relaxation_gap": float(np.min(positive)),
+        "mfpt_at_c_star": float(mfpt_at_root),
+        "uniform_mixing_c_prediction": float(uniform_mixing_c),
+        "uniform_mixing_relative_error": float(uniform_mixing_c/cstar-1.0),
+    }
+
+
+def _profile_36_exact_three_site_zeno_S(c: float) -> float:
+    """Exact rational secular MFPT for J=1/4 and onsite profile (0,3,6)."""
+    c = float(c)
+    return float(
+        12.0*(36992.0*c*c + 670488.0*c + 28033.0)
+        / ((8.0*c + 1.0)*(4624.0*c + 1.0))
+    )
+
+
+def _profile_36_exact_three_site_zeno_polynomial(c: float) -> float:
+    """Numerator of S(c)*c/1080 - 0.9 for the profile (3,6)."""
+    c = float(c)
+    return float(((36992.0*c - 2325864.0)*c - 347159.0)*c - 81.0)
 
 
 def run_classical_threshold_structure_audit(
@@ -302,6 +366,53 @@ def run_classical_threshold_structure_audit(
     large=[_large_kappa_limit(x,J0,
              lambda d,g,j,k:ratio("q",d,g,j,k),
              lambda d,g,j,k:ratio("bare",d,g,j,k)) for x in profiles]
+
+    # Exact algebraic closure for the (3,6) three-site Zeno secular branch.
+    exact_c_36 = float(brentq(
+        _profile_36_exact_three_site_zeno_polynomial, 60.0, 70.0,
+        xtol=1e-13, rtol=1e-14
+    ))
+    data36_3 = _secular_data((3.0, 6.0), 3, J0, 0, 2)
+    exact_test_c = (0.1, 1.0, 10.0, exact_c_36, 100.0, 1000.0)
+    exact_residuals = [
+        abs(_profile_36_exact_three_site_zeno_S(c)
+            / _secular_mfpt(data36_3, c, sink_factor=4*J0*J0) - 1.0)
+        for c in exact_test_c
+    ]
+    classical_c_36 = float(large[0]["classical_sink_broadening_c_inf_prediction"])
+    secular_root_refinement = {
+        "profile_36_exact_three_site_zeno": {
+            "rational_S": (
+                "12*(36992*c^2+670488*c+28033)/((8*c+1)*(4624*c+1))"
+            ),
+            "condition": "S(c)*c/1080 = 0.9",
+            "cubic_coefficients_descending": [36992, -2325864, -347159, -81],
+            "root": exact_c_36,
+            "classical_sink_broadened_prediction": classical_c_36,
+            "relative_quantum_classical_difference": exact_c_36/classical_c_36-1.0,
+            "max_relative_error_against_eigenbasis_secular_solve": float(max(exact_residuals)),
+            "test_points": list(exact_test_c),
+        },
+        "small_kappa_four_site": [
+            {
+                "dets": x["dets"],
+                "c_star": x["secular_c_star_quantum"],
+                "mode_diagnostics": x["secular_mode_diagnostics"],
+                "finite_kappa_checks": x["small_kappa_finite_checks"],
+            }
+            for x in small
+        ],
+        "large_kappa_three_site": [
+            {
+                "dets": x["dets"],
+                "c_star": x["secular_c_inf_quantum"],
+                "classical_prediction": x["classical_sink_broadening_c_inf_prediction"],
+                "mode_diagnostics": x["secular_mode_diagnostics"],
+                "finite_kappa_checks": x["large_kappa_finite_checks"],
+            }
+            for x in large
+        ],
+    }
 
     high=[]
     offset=3*KAPPA0/(4*J0*J0)
@@ -571,6 +682,22 @@ def run_classical_threshold_structure_audit(
         and abs(next(x for x in krows if x["kappa"]==1024)["Tsink_over_Tbare_at_gamma_thr"]-1.1)<1e-9
       ),
       "small_kappa_four_site_secular_limit_reproduces_full_lindblad":max(abs(x["small_kappa_finite_check"]["relative_difference_from_secular_c_star"]) for x in small)<2e-6,
+      "small_kappa_full_lindblad_converges_at_1e9_and_1e11":all(
+        abs(fc["relative_difference_from_secular_c_star"])<1e-6
+        for x in small for fc in x["small_kappa_finite_checks"] if fc["kappa"] in (1e-9,1e-11)
+      ),
+      "large_kappa_three_site_secular_limit_converges_through_4096":all(
+        abs(x["large_kappa_finite_checks"][-1]["relative_difference_from_secular_c_inf"])<2e-5
+        and abs(x["large_kappa_finite_checks"][-1]["relative_difference_from_secular_c_inf"])
+            < abs(x["large_kappa_finite_checks"][0]["relative_difference_from_secular_c_inf"])
+        for x in large
+      ),
+      "profile_36_exact_rational_matches_eigenbasis_secular_resolvent":
+        max(exact_residuals)<1e-9,
+      "profile_36_exact_cubic_root_matches_numerical_three_site_root":
+        abs(exact_c_36-large[0]["secular_c_inf_quantum"])<1e-9,
+      "profile_36_classical_63_is_not_the_quantum_secular_root":
+        abs(classical_c_36-63.0)<1e-12 and abs(exact_c_36-classical_c_36)>0.02,
       "high_gamma_sink_broadening_asymptote_reproduced":abs(high[-1]["Tq_minus_Tbare"]-offset)<1e-5 and abs(high[-1]["Tq_minus_Tsink"])<1e-8,
       "sink_broadened_classical_tail_reentry_detected_for_large_kappa":
         next(x for x in krows if x["kappa"]==8)["sink_persistent_boundary"]=="ratio_equals_1.1" and
@@ -624,6 +751,7 @@ def run_classical_threshold_structure_audit(
         "finite_check":next(x for x in krows if x["kappa"]==1024)
       },
       "high_gamma_asymptote":{"profile":[3.,6.],"rows":high,"limit":"Tq-Tcl_bare -> 3*kappa/(4*J^2); Tq-Tcl_sink_broadened -> 0"},
+      "secular_root_refinement":secular_root_refinement,
       "assertions":assertions}
 
 
@@ -673,6 +801,40 @@ def reference_payload(r: dict[str, Any]) -> dict[str, Any]:
       "kappa_dependence_profile_36":[[x["kappa"],x["gamma0_terminal_rate_1p1"],x["gamma_pred_sink_over_bare_0p9"],x["gamma_sink_model_persistent_10pct"],x["gamma_thr_full_quantum_vs_bare"],x["sink_persistent_boundary"]] for x in r["kappa_dependence_profile_36"]["rows"]],
       "small_kappa_limits":[[*x["dets"],x["secular_c_star_quantum"],x["secular_c_pred_sink_vs_bare"],x["small_kappa_finite_check"]["gamma_over_kappa_full"]] for x in r["small_kappa_secular_limit"]["profiles"]],
       "large_kappa_limits":[[*x["dets"],x["secular_c_inf_quantum"],x["classical_sink_broadening_c_inf_prediction"],x["large_kappa_finite_check"]["kappa_gamma_full"]] for x in r["large_kappa_zeno_secular_limit"]["profiles"]],
+      "secular_root_refinement":{
+        "profile_36_exact_three_site_zeno":[
+          r["secular_root_refinement"]["profile_36_exact_three_site_zeno"]["root"],
+          r["secular_root_refinement"]["profile_36_exact_three_site_zeno"]["classical_sink_broadened_prediction"],
+          r["secular_root_refinement"]["profile_36_exact_three_site_zeno"]["relative_quantum_classical_difference"],
+          r["secular_root_refinement"]["profile_36_exact_three_site_zeno"]["max_relative_error_against_eigenbasis_secular_solve"]
+        ],
+        "small_kappa_four_site":[
+          [
+            *x["dets"], x["c_star"],
+            x["mode_diagnostics"]["uniform_mixing_c_prediction"],
+            x["mode_diagnostics"]["minimum_sink_overlap"],
+            x["mode_diagnostics"]["source_overlap_of_min_sink_mode"],
+            x["mode_diagnostics"]["secular_relaxation_gap"],
+            x["mode_diagnostics"]["mfpt_at_c_star"],
+            [[fc["kappa"],fc["gamma_over_kappa_full"],fc["relative_difference_from_secular_c_star"]]
+             for fc in x["finite_kappa_checks"]]
+          ]
+          for x in r["secular_root_refinement"]["small_kappa_four_site"]
+        ],
+        "large_kappa_three_site":[
+          [
+            *x["dets"], x["c_star"], x["classical_prediction"],
+            x["mode_diagnostics"]["uniform_mixing_c_prediction"],
+            x["mode_diagnostics"]["minimum_sink_overlap"],
+            x["mode_diagnostics"]["source_overlap_of_min_sink_mode"],
+            x["mode_diagnostics"]["secular_relaxation_gap"],
+            x["mode_diagnostics"]["mfpt_at_c_star"],
+            [[fc["kappa"],fc["kappa_gamma_full"],fc["relative_difference_from_secular_c_inf"]]
+             for fc in x["finite_kappa_checks"]]
+          ]
+          for x in r["secular_root_refinement"]["large_kappa_three_site"]
+        ]
+      },
       "high_gamma_asymptote":[[x["gamma"],x["Tq_minus_Tbare"],x["Tq_minus_Tsink"]] for x in r["high_gamma_asymptote"]["rows"]]}
 
 
@@ -693,6 +855,24 @@ def csv_content(r: dict[str, Any]) -> str:
     for x in r["large_kappa_zeno_secular_limit"]["profiles"]:
         ds=tuple(x["dets"]); delta=detuning_vector(ds)
         w.writerow(["large_kappa_Zeno",str(ds),*ds,*delta,x["weighted_W"],1024.0,"",x["classical_sink_broadening_c_inf_prediction"],"",x["secular_c_inf_quantum"],f'kappa_gamma={x["large_kappa_finite_check"]["kappa_gamma_full"]}'])
+    for x in r["small_kappa_secular_limit"]["profiles"]:
+        ds=tuple(x["dets"]); delta=detuning_vector(ds)
+        for fc in x["small_kappa_finite_checks"]:
+            w.writerow([
+                "small_kappa_secular_full_lindblad", f"profile_{ds[0]}_{ds[1]}",
+                *ds, *delta, x["weighted_W"], fc["kappa"], "",
+                x["secular_c_star_quantum"]*fc["kappa"], "",
+                fc["gamma_over_kappa_full"]*fc["kappa"], "ratio_equals_0.9"
+            ])
+    for x in r["large_kappa_zeno_secular_limit"]["profiles"]:
+        ds=tuple(x["dets"]); delta=detuning_vector(ds)
+        for fc in x["large_kappa_finite_checks"]:
+            w.writerow([
+                "large_kappa_zeno_full_lindblad", f"profile_{ds[0]}_{ds[1]}",
+                *ds, *delta, x["weighted_W"], fc["kappa"], "",
+                x["secular_c_inf_quantum"]/fc["kappa"], "",
+                fc["kappa_gamma_full"]/fc["kappa"], "ratio_equals_0.9"
+            ])
     for x in r["high_gamma_asymptote"]["rows"]:
         w.writerow(["high_gamma_asymptote","profile=(3,6)",3,6,3,3,-6,135,x["gamma"],"","","",x["Tq_minus_Tbare"],f'Tq_minus_Tsink={x["Tq_minus_Tsink"]}'])
     return f.getvalue()
