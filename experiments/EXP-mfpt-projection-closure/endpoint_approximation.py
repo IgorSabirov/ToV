@@ -97,7 +97,7 @@ def run_endpoint_approximation_audit():
       "gramian_equations_and_balance_transform_close":bt.controllability_gramian_residual<5e-10 and bt.observability_gramian_residual<5e-10}
     return {
       "record":"MFPT_ENDPOINT_APPROXIMATION_ERROR_AUDIT",
-      "weak_residue_truncation":{"poles":poles.tolist(),"residue_norms":[1.,.05,1e-4],
+      "weak_residue_truncation":{"poles":[[float(p.real),float(p.imag)] for p in poles],"residue_norms":[1.,.05,1e-4],
         "discarded_index":2,"imaginary_axis_bound":bound,"sampled_maximum_error":max(errors),"sampled_errors":errors},
       "near_cancelling_pair":{"epsilon":eps,"poles":[-1.,-1.-eps],"residues":[1/eps,-1/eps],
         "single_mode_deletion_bound":pair_bound,"single_mode_deletion_error_at_zero_frequency":one_mode_error,

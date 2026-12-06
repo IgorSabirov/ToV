@@ -2251,3 +2251,8 @@ The approximation audit is a controlled method example, not yet a balanced reduc
 ## 34. v19 runner integration correction
 
 The first v19 deep invocation completed the numerical calculations but failed while serializing the result payload: one Boolean assertion was a NumPy bool_ scalar, which the standard JSON encoder does not accept. This was not a failed numerical assertion. The assertion is now explicitly converted to a native Python bool, and JSON-serializability tests are added for both new audit payloads. Protocol version is advanced to v20 so the serialization correction and its test are part of the reproducible input record.
+
+
+## 35. v20 audit JSON representation correction
+
+The new JSON-serializability regression test then identified the second payload-format issue: the weak-pole control serialized NumPy complex pole values directly. The audit now stores every pole as an explicit pair `[Re(lambda), Im(lambda)]`, avoiding loss of imaginary parts while remaining valid JSON. This update is protocol v21; it does not alter any numerical calculation, bound, or reduction.
