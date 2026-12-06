@@ -174,7 +174,9 @@ def persistent_gamma_threshold(
         "high_dephasing_band": [lower, upper],
         "high_dephasing_condition": bool(lower < r_inf < upper),
     }
-    if r_inf < lower or r_inf > upper:
+    on_lower_boundary = math.isclose(r_inf, lower, rel_tol=0.0, abs_tol=1e-12)
+    on_upper_boundary = math.isclose(r_inf, upper, rel_tol=0.0, abs_tol=1e-12)
+    if (r_inf < lower and not on_lower_boundary) or (r_inf > upper and not on_upper_boundary):
         return {
             **result_base,
             "status": "NO_FINITE_PERSISTENT_THRESHOLD_ASYMPTOTIC_MISMATCH",
