@@ -317,8 +317,8 @@ def run(profile: str) -> dict[str, Any]:
     max_gamma0_float_relative_error = 0.0
     for case in gamma0_exact_audit["exact_cases"]:
         for profile_key, energy_key, tau_key in (
-            ("A", "energies_36_or_A", "tau_A"),
-            ("B", "energies_63_or_B", "tau_B"),
+            ("A", "energies_A", "tau_A"),
+            ("B", "energies_B", "tau_B"),
         ):
             energies = case[energy_key]
             exact_values = [float(x) for x in case[tau_key]]
