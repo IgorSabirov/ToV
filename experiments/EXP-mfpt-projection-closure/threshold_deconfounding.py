@@ -475,46 +475,29 @@ def run_threshold_deconfounding(
 
 
 def _stable_payload(result: dict[str, Any]) -> dict[str, Any]:
-    """Compact, root-refined reference payload independent of scan density."""
-    profiles = []
-    for row in result["profile_cases"]:
-        profiles.append({
-            "group": row["group"],
-            "d1": row["d1"],
-            "d2": row["d2"],
-            "delta": row["delta"],
-            "sorted_abs_delta": row["sorted_abs_delta"],
-            "abs_delta3": row["abs_delta3"],
-            "delta_norm_squared": row["delta_norm_squared"],
-            "weighted_W": row["weighted_W"],
-            "gamma_thr": row["gamma_thr"],
-            "threshold_boundary": row["threshold_boundary"],
-        })
-    kappa_rows = []
-    for row in result["kappa_scan"]:
-        kappa_rows.append({
-            "kappa": row["kappa"],
-            "gamma_thr": row["gamma_thr"],
-            "threshold_boundary": row["threshold_boundary"],
-            "crossings_0p9": row["crossings_0p9"],
-            "crossings_1p1": row["crossings_1p1"],
-            "gamma0_single_bond": row["gamma0_single_bond"],
-            "gpred_sink_correction": row["gpred_sink_correction"],
-            "gamma_thr_over_gpred": row["gamma_thr_over_gpred"],
-            "gamma_thr_over_kappa": row["gamma_thr_over_kappa"],
-            "high_gamma_Tq_minus_Tcl": row["high_gamma_Tq_minus_Tcl"],
-            "high_gamma_Tq_minus_Tcl_prediction": row["high_gamma_Tq_minus_Tcl_prediction"],
-            "high_gamma_Tq_minus_Tsink": row["high_gamma_Tq_minus_Tsink"],
-        })
+    """Compact root-refined summary; the two CSV files carry row-level values."""
     return {
         "audit": result["audit"],
-        "profile_cases": profiles,
+        "profile_thresholds": [
+            [
+                row["group"], row["d1"], row["d2"], row["gamma_thr"],
+                row["threshold_boundary"],
+            ]
+            for row in result["profile_cases"]
+        ],
         "matched_source_side_swaps": result["matched_source_side_swaps"],
         "permutation_336_summary": result["permutation_336_summary"],
-        "kappa_scan": kappa_rows,
+        "kappa_thresholds": [
+            [
+                row["kappa"], row["gamma_thr"], row["threshold_boundary"],
+                len(row["crossings_0p9"]), len(row["crossings_1p1"]),
+                row["gamma0_single_bond"], row["gpred_sink_correction"],
+                row["gamma_thr_over_gpred"], row["gamma_thr_over_kappa"],
+            ]
+            for row in result["kappa_scan"]
+        ],
         "upper_band_tangency": result["upper_band_tangency"],
     }
-
 
 def _near(a: float, b: float, rel: float = 3e-8, abs_tol: float = 3e-10) -> bool:
     return math.isclose(float(a), float(b), rel_tol=rel, abs_tol=abs_tol)
