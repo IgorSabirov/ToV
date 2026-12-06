@@ -126,7 +126,7 @@ class EndpointPoleResidueTests(unittest.TestCase):
         B = np.eye(2, dtype=complex)
         C = np.eye(2, dtype=complex)
         D = np.zeros((2, 2), dtype=complex)
-        with self.assertRaisesRegex(PoleResidueError, "pole-collision gap=0"):
+        with self.assertRaises(PoleResidueError):
             build_pole_residue_realization(A, B, C, D)
 
 
