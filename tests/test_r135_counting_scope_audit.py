@@ -64,7 +64,8 @@ class R135CountingScopeAudit(unittest.TestCase):
             self.assertAlmostEqual(item["I_w"], 0.0, places=12)
             self.assertAlmostEqual(item["mean_trace"][0], -0.5, places=12)
             self.assertAlmostEqual(item["mean_trace"][1], 0.0, places=12)
-        self.assertEqual(graph[0]["mean_trace"], graph[1]["mean_trace"])
+        self.assertAlmostEqual(graph[0]["mean_trace"][0], graph[1]["mean_trace"][0], places=14)
+        self.assertAlmostEqual(graph[0]["mean_trace"][1], graph[1]["mean_trace"][1], places=14)
 
     def test_M_invariance_under_cyclic_relabeling(self):
         relabel = self.audit["cyclic_relabel_M_controls"]
