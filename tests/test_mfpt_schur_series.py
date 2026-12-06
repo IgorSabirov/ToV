@@ -1,3 +1,4 @@
+import json
 import sys
 from pathlib import Path
 import unittest
@@ -18,6 +19,10 @@ class SchurSeriesAudit(unittest.TestCase):
 
     def test_all_registered_assertions_pass(self):
         self.assertEqual([k for k, v in self.result["assertions"].items() if not v], [])
+
+    def test_audit_payload_is_json_serializable(self):
+        self.assertTrue(all(type(value) is bool for value in self.result["assertions"].values()))
+        json.dumps(self.result, ensure_ascii=False, sort_keys=True)
 
     def test_reference_rational_coefficients(self):
         x = self.result["reference_case"]["exact_rational_coefficients"]

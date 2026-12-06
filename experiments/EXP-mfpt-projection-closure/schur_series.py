@@ -315,6 +315,8 @@ def run_schur_series_audit():
             > abs(endpoint_controls[0]["relative_MFPT_error"])
         ),
     }
+    # NumPy comparisons can produce np.bool_; normalize before JSON serialization.
+    assertions = {key: bool(value) for key, value in assertions.items()}
     return {
         "schema_version": 1,
         "audit": "four_site_schur_series_order_J4_v1",
