@@ -182,12 +182,64 @@ def persistent_gamma_threshold(
             "reason": "The exact gamma->infinity MFPT ratio is outside the declared accuracy band.",
             "crossings": [],
         }
+    boundary_asymptotic = None
     if math.isclose(r_inf, lower, rel_tol=0.0, abs_tol=1e-12) or math.isclose(
         r_inf, upper, rel_tol=0.0, abs_tol=1e-12
     ):
-        boundary_status = "ASYMPTOTIC_BOUNDARY_REQUIRES_SUBLEADING_ANALYSIS"
+        from asymptotic_boundary_frequency_audit import (
+            boundary_tail_side,
+            ratio_high_gamma_coefficients,
+        )
+
+        boundary_target = lower if math.isclose(
+            r_inf, lower, rel_tol=0.0, abs_tol=1e-12
+        ) else upper
+        coeff = ratio_high_gamma_coefficients(n, delta, J, kappa)
+        tail_side = boundary_tail_side(
+            boundary_target, coeff["c1_over_J"], coeff["c2_over_J2"]
+        )
+        boundary_asymptotic = {
+            "target": boundary_target,
+            "c1_over_J": coeff["c1_over_J"],
+            "c2_over_J2": coeff["c2_over_J2"],
+            "tail_side": tail_side,
+        }
+        if tail_side.startswith("OUTSIDE"):
+            return {
+                **result_base,
+                "high_dephasing_tail_exists": False,
+                "boundary_asymptotic": boundary_asymptotic,
+                "status": "NO_FINITE_PERSISTENT_THRESHOLD_BOUNDARY_ASYMPTOTIC_MISMATCH",
+                "gamma_thr": math.inf,
+                "reason": (
+                    "The leading limit lies on a tolerance boundary, but the "
+                    "first nonzero correction approaches from outside."
+                ),
+                "crossings": [],
+            }
+        if tail_side.startswith("UNRESOLVED"):
+            return {
+                **result_base,
+                "high_dephasing_tail_exists": None,
+                "boundary_asymptotic": boundary_asymptotic,
+                "status": "BOUNDARY_ASYMPTOTIC_UNRESOLVED_HIGHER_ORDER_REQUIRED",
+                "gamma_thr": math.nan,
+                "reason": "Both c1 and c2 vanish; higher asymptotic order is required.",
+                "crossings": [],
+            }
+        boundary_status = "BOUNDARY_ASYMPTOTIC_APPROACH_FROM_INSIDE"
+        result_base = {
+            **result_base,
+            "high_dephasing_tail_exists": True,
+            "boundary_asymptotic": boundary_asymptotic,
+        }
     else:
         boundary_status = "NUMERICAL_PERSISTENT_TAIL_ESTIMATE"
+        result_base = {
+            **result_base,
+            "high_dephasing_tail_exists": True,
+            "boundary_asymptotic": None,
+        }
 
     scale = max(abs(delta), J, kappa)
     lo = float(gamma_min if gamma_min is not None else scale * 1e-8)
@@ -269,5 +321,5 @@ def threshold_asymptotic_audit() -> dict[str, Any]:
             {"N": 4, "Delta_over_J": math.sqrt(1.0 + math.sqrt(6.0))},
         ],
         "definition": "inf{g>=0: for every gamma>=g, abs(T_N/T_2F-1)<=epsilon}",
-        "caveat": "A finite persistent threshold requires the exact high-gamma limit to be strictly inside the tolerance band.",
+        "caveat": "At exact R_inf=1±epsilon boundaries, c1/gamma decides the one-sided approach; if c1=0, c2/gamma^2 decides. If both vanish, higher order is required.",
     }

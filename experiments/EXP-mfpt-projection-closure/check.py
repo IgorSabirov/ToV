@@ -25,6 +25,7 @@ from schur_series import run_schur_series_audit
 from laplace_memory_sweep import run_laplace_memory_sweep, public_laplace_memory_summary
 from two_level_limit_scan import run_two_level_limit_scan
 from two_level_threshold import threshold_asymptotic_audit
+from asymptotic_boundary_frequency_audit import run_boundary_frequency_audit
 
 HERE = Path(__file__).resolve().parent
 J0 = 0.25
@@ -768,6 +769,13 @@ def main(profile):
         ] == list(range(2, 9)),
     })
 
+
+    boundary_frequency_audit = run_boundary_frequency_audit(profile)
+    assertions.update({
+        f"rinf_boundary_frequency_{key}": value
+        for key, value in boundary_frequency_audit["assertions"].items()
+    })
+
     review_contracts = run_projection_contracts(HERE)
     assertions.update(review_contracts['assertions'])
 
@@ -859,6 +867,7 @@ def main(profile):
                 "neither identifies one uniquely causal coherence."
             ),
         },
+        "asymptotic_boundary_frequency_audit": boundary_frequency_audit,
         "two_level_threshold_audit": two_level_threshold_audit,
         "two_level_limit_scan_audit": {
             "record": two_level_limit_scan_result["record"],

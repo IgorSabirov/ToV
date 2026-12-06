@@ -2043,3 +2043,97 @@ has net displacement \(+4\). Its diagonal can be nonzero only when \(4=0\pmod L\
 \texttt{r135\_counting\_scope\_audit.py} independently recomputes the selected displaced-window histograms, graph invariants, period-two and binary negative controls, cyclic relabelings, and four-forward-shift trace. \texttt{tests/test\_r135\_counting\_scope\_audit.py} freezes seven focused regression checks. The audit is included in the integrated \texttt{projection\_contracts.py} output and is part of protocol version 16.
 
 This supplement does not rerun the upstream 9,840-word \texttt{verify.py} exhaustive campaign, does not reproduce the entire upstream physics workflow, and does not measure a physical SU(3) ensemble. It narrows the mathematical interpretation of the finite-word counters only. The pinned upstream R135 provenance and existing ToV/ADD transition rerun remain separately identified. No physical status or Q10 conclusion is changed.
+
+
+## 30. Boundary asymptotics at R_inf=0.9/1.1 and frequency-dependent Feshbach lift (2026-12-07)
+
+### 30.1. Equality cases left open by the strict leading-limit criterion
+
+Section 28 gives
+\[
+R_N(\gamma)=\frac{T_N}{T_{2F}}\longrightarrow
+R_\infty=\frac{N(N-1)}{2U_{N-2}(\Delta/2J)^2}.
+\]
+The strict criterion \(0.9<R_\infty<1.1\) settles the open interior of the 10% tolerance band, but not its boundary surfaces. At \(R_\infty=0.9\) or \(1.1\), the first nonzero correction determines whether the tail approaches the closed band from the inside or outside.
+
+For fixed \(\kappa>0\), write
+\[
+L_{QQ}(\gamma)=A-\gamma I,\qquad
+L_{\rm eff}^{(P)}(0;\gamma)=L_{PP}
+ +L_{PQ}(\gamma I-A)^{-1}L_{QP}.
+\]
+Let \(B_r=L_{PQ}A^{r-1}L_{QP}\). Expansion through \(\gamma^{-3}\), followed by Schur elimination of the terminal sink population, gives
+\[
+T_N=A_1\gamma+B_1+\frac{C_1}{\gamma}+O(\gamma^{-2}).
+\]
+For the static \(E=0\) two-level comparator,
+\[
+T_{2F}=A_2\gamma+B_2,\qquad
+A_2=\frac{1}{2J_F^2},\quad
+B_2=\frac{\kappa}{4J_F^2}+\frac{2}{\kappa}.
+\]
+Thus
+\[
+R_N(\gamma)=R_\infty+\frac{c_1}{\gamma}
+ +\frac{c_2}{\gamma^2}+O(\gamma^{-3}),
+\quad c_1=\frac{B_1-R_\infty B_2}{A_2},\quad
+c_2=\frac{C_1-c_1B_2}{A_2}.
+\]
+The coefficients are computed from exact population/coherence blocks, including the terminal-population Schur complement; they are not fitted from sampled MFPT values. Direct Liouvillian solves at \(\gamma/J=10^3,10^4,10^5\) verify the expansion and the predicted decay of the next residual.
+
+At the lower surface \(R_\infty=0.9\), \(c_1>0\) means approach from inside and \(c_1<0\) from outside. At the upper surface \(R_\infty=1.1\), the signs are reversed. When \(c_1=0\), \(c_2\) decides; when both vanish within tolerance, the code explicitly returns unresolved and requires a higher order.
+
+### 30.2. Boundary surfaces and critical sink strengths
+
+For \(J=1\), the positive-detuning roots are:
+
+| N | \(\Delta/J\), 0.9 surface | \(\Delta/J\), 1.1 surface |
+|---:|---:|---:|
+| 3 | 1.825741858 | 1.651445648 |
+| 4 | 1.892614302 | 1.826334261 |
+| 5 | 1.930465964 | 1.895013800 |
+| 6 | 1.951721534 | 1.929566907 |
+| 7 | 1.964627697 | 1.949451781 |
+| 8 | 1.973004295 | 1.961952622 |
+
+At each surface the \(1/\gamma\) coefficient has one positive zero as \(\kappa\) varies. The table gives \(\kappa_{c1=0}/J\) and the second-order coefficient there:
+
+| N | \(\kappa_{c1=0}/J\), 0.9 | \(c_2/J^2\) | \(\kappa_{c1=0}/J\), 1.1 | \(c_2/J^2\) |
+|---:|---:|---:|---:|---:|
+| 3 | 2.190890230 | 3.000000 | 1.788854382 | 3.000000 |
+| 4 | 1.712697677 | 2.149193 | 1.549193338 | 2.446031 |
+| 5 | 1.460593487 | 1.677014 | 1.366260102 | 1.975093 |
+| 6 | 1.296148140 | 1.371318 | 1.232882801 | 1.638221 |
+| 7 | 1.177568116 | 1.157929 | 1.131370850 | 1.393466 |
+| 8 | 1.086716330 | 1.000992 | 1.051076546 | 1.209767 |
+
+The deep audit evaluates 48 boundary coefficient rows and 12 critical-\(\kappa\) points, including \(\kappa/J\in\{0.1,1,10\}\). At all 12 points where \(c_1=0\), \(c_2>0\): the 0.9 surface approaches from inside, while the 1.1 surface approaches from outside. If both first coefficients vanish at any new parameter point, no classification is forced.
+
+### 30.3. Frequency-dependent Hilbert Feshbach versus the exact open-system endpoint operator
+
+The comparison keeps two resolvent variables distinct:
+\[
+H_F(E)=H_{PP}+H_{PQ}(E I-H_{QQ})^{-1}H_{QP},
+\]
+where \(E\) is a Hilbert-space energy, and
+\[
+L_{\rm eff}^{(N)}(s)=L_{PP}
+ +L_{PQ}(sI-L_{QQ})^{-1}L_{QP},
+\]
+where \(s\) is the Laplace variable of the open-system Liouvillian. No \(E=s\) mapping is assumed.
+
+For each real pole-free \(E\), the Hermitian \(H_F(E)\) is lifted to a two-site Lindbladian with the same endpoint dephasing and sink. Its endpoint-population \(L_{\rm eff}^{(2F(E))}(s)\) is compared to the exact N-site endpoint-population operator at independent \(s/J\in\{0,0.2,1,0.2i,i\}\). This is a test of that specific memoryless two-site lift, not exact dissipative elimination.
+
+The Hilbert-space resolvent identity
+\[
+[(E I-H)^{-1}]_{PP}=(E I-H_F(E))^{-1}
+\]
+holds to a maximum relative residual \(2.87\times10^{-16}\). The \(N=2\) open-system control is exact. For \(N=3,\ldots,8\) the relative operator mismatch on the sampled points ranges from \(2.1268\%\) to \(168.64\%\). This falsifies the tested memoryless lift as an exact reduction for these cases; it does not rule out reductions retaining Liouville poles and matrix residues.
+
+### 30.4. Reproducibility and scope
+
+Five new local regression tests pass. The deep profile adds ten structural/numerical assertions to the existing Q-04 PR gate. The readable audit source is stored in the adjacent compressed file asymptotic_boundary_frequency_audit.source.gz. The Python module loader verifies the compressed-payload SHA-256 (13ee4249...) and the decompressed source SHA-256 (f696bc55...) before importing it. To recover the readable source from this directory, run:
+
+    python -c "import gzip,pathlib; p=pathlib.Path('asymptotic_boundary_frequency_audit.source.gz'); pathlib.Path('asymptotic_boundary_frequency_audit.readable.py').write_bytes(gzip.decompress(p.read_bytes()))"
+
+This closes the registered Q-04 boundary-asymptotic and frequency-lift tests for the stated uniform-detuning N-site family and fixed static comparator. It does not prove an N-to-infinity theorem or create a bridge to ADD, biology, cosmology or vacuum. The exploratory MFPT-to-ADD candidate remains not frozen and is not a physical identification. The next target is an open-system reduced representation retaining Liouville poles and matrix residues, not a further symbolic-word identification.

@@ -7,6 +7,8 @@ ROOT = Path(__file__).resolve().parents[1]
 EXP = ROOT / "experiments" / "EXP-mfpt-projection-closure"
 sys.path.insert(0, str(EXP))
 
+from asymptotic_boundary_frequency_audit import boundary_detunings
+
 from two_level_threshold import (
     chebyshev_u,
     feshbach_endpoint_coupling,
@@ -56,6 +58,27 @@ class TwoLevelThresholdTests(unittest.TestCase):
         self.assertAlmostEqual(result["gamma_thr"], 7.0777936758, places=6)
         self.assertTrue(result["grid_tail_inside_band"])
 
+
+    def test_exact_Rinf_boundary_is_resolved_by_subleading_terms(self):
+        delta_lower = boundary_detunings(4, 0.9)[0]
+        inside = persistent_gamma_threshold(
+            4, delta_lower, 1.0, 1.0, grid_points=601
+        )
+        self.assertEqual(inside["status"], "BOUNDARY_ASYMPTOTIC_APPROACH_FROM_INSIDE")
+        self.assertTrue(inside["high_dephasing_tail_exists"])
+        self.assertTrue(inside["boundary_asymptotic"]["tail_side"].startswith("INSIDE"))
+        self.assertTrue(math.isfinite(inside["gamma_thr"]))
+
+        delta_upper = boundary_detunings(4, 1.1)[0]
+        outside = persistent_gamma_threshold(
+            4, delta_upper, 1.0, 1.0, grid_points=601
+        )
+        self.assertEqual(
+            outside["status"],
+            "NO_FINITE_PERSISTENT_THRESHOLD_BOUNDARY_ASYMPTOTIC_MISMATCH",
+        )
+        self.assertFalse(outside["high_dephasing_tail_exists"])
+        self.assertTrue(math.isinf(outside["gamma_thr"]))
 
 if __name__ == "__main__":
     unittest.main()
