@@ -370,7 +370,22 @@ def _audit_case(n: int, delta: float, gamma: float, J: float) -> dict[str, Any]:
             if model.residue_norms else 0.0
         ),
         "maximum_residue_rank": max(ranks, default=0),
-        "all_residues_rank_one": bool(ranks) and all(rank == 1 for rank in ranks),
+        "all_simple_pole_residues_rank_one": all(
+            rank == 1 for rank, multiplicity in zip(ranks, model.clustered_multiplicities)
+            if multiplicity == 1
+        ),
+        "residue_ranks_within_pole_multiplicity": all(
+            rank <= multiplicity for rank, multiplicity in zip(ranks, model.clustered_multiplicities)
+        ),
+        "N2_double_pole_rank_one_control": bool(
+            n != 2 or (
+                len(model.poles) == 1
+                and model.clustered_multiplicities == (2,)
+                and model.residue_ranks == (1,)
+                and model.realization_A.shape[0] == 1
+                and qdim == 2
+            )
+        ),
         "clustered_multiplicities": list(model.clustered_multiplicities),
         "maximum_transfer_relative_error": max(transfer_errors, default=0.0),
         "maximum_minimal_realization_relative_error": max(factor_errors, default=0.0),
@@ -421,11 +436,17 @@ def run_endpoint_pole_residue_audit(profile: str = "deep") -> dict[str, Any]:
             and row["minimum_residue_norm_over_maximum"] > 1e-14
             for row in rows
         ),
-        "all_generic_pole_residues_are_rank_one": all(row["all_residues_rank_one"] for row in rows),
-        "minimal_realization_preserves_every_Q_pole": all(
-            row["McMillan_degree"] == row["Q_dimension"]
-            and row["minimal_realization_order"] == row["Q_dimension"]
+        "all_generic_pole_residues_are_rank_one": all(row["all_simple_pole_residues_rank_one"] for row in rows),
+        "grouped_residue_ranks_respect_multiplicity": all(row["residue_ranks_within_pole_multiplicity"] for row in rows),
+        "minimal_realization_order_equals_McMillan_degree": all(
+            row["minimal_realization_order"] == row["McMillan_degree"]
             for row in rows
+        ),
+        "generic_N_ge_3_has_no_order_reduction": all(
+            row["McMillan_degree"] == row["Q_dimension"] for row in rows if row["N"] >= 3
+        ),
+        "N2_double_pole_has_one_dark_internal_direction": all(
+            row["N2_double_pole_rank_one_control"] for row in rows if row["N"] == 2
         ),
         "complex_frequency_transfer_matches_direct_schur_solve": max_transfer < 1e-9,
         "factorized_minimal_realization_matches_direct_schur_solve": max_factor < 1e-9,

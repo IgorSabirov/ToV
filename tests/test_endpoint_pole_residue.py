@@ -58,6 +58,16 @@ class EndpointPoleResidueTests(unittest.TestCase):
                 1e-9 * max(np.linalg.norm(direct, 2), 1.0),
             )
 
+
+    def test_N2_double_pole_has_one_unobservable_direction(self):
+        _, L = build_chain_liouvillian(2, 6.0, 0.2, 0.1)
+        model = endpoint_pole_residue_realization(L, 2)
+        self.assertEqual(model.source_dimension, 2)
+        self.assertEqual(len(model.poles), 1)
+        self.assertEqual(model.clustered_multiplicities, (2,))
+        self.assertEqual(model.residue_ranks, (1,))
+        self.assertEqual(model.realization_A.shape, (1, 1))
+
     def test_exact_repeated_semisimple_pole_is_grouped(self):
         A = np.diag([-1.0, -1.0]).astype(complex)
         B = np.eye(2, dtype=complex)
@@ -92,6 +102,24 @@ class EndpointPoleResidueTests(unittest.TestCase):
                 - 1.0 / (0.7 + 0.2j + 1.0)),
             1e-12,
         )
+
+
+    def test_defective_jordan_pole_is_rejected_not_misreported_as_simple(self):
+        A = np.array([[-1.0, 1.0], [0.0, -1.0]], dtype=complex)
+        B = np.eye(2, dtype=complex)
+        C = np.eye(2, dtype=complex)
+        D = np.zeros((2, 2), dtype=complex)
+        with self.assertRaises(PoleResidueError):
+            build_pole_residue_realization(A, B, C, D)
+
+
+    def test_defective_jordan_pole_is_rejected_not_misreported_as_simple(self):
+        A = np.array([[-1.0, 1.0], [0.0, -1.0]], dtype=complex)
+        B = np.eye(2, dtype=complex)
+        C = np.eye(2, dtype=complex)
+        D = np.zeros((2, 2), dtype=complex)
+        with self.assertRaises(PoleResidueError):
+            build_pole_residue_realization(A, B, C, D)
 
     def test_nearby_distinct_poles_are_not_merged(self):
         A = np.diag([-1.0, -1.0 + 1e-13]).astype(complex)

@@ -2180,7 +2180,7 @@ n_{\rm McM}=\sum_\alpha\operatorname{rank}R_\alpha.
 \]
 For a rational matrix with simple poles, this is its McMillan degree; no smaller finite-dimensional realization can preserve the complete transfer function. Numerically zero residues are removed from the minimal realization, but the audit records their size and the transfer reconstruction error rather than silently discarding a weak pole.
 
-This distinction is important. The endpoint map has only two inputs and outputs, but it need not have a low-order exact realization. In the generic parameter family scanned here, every \(Q\)-pole is visible at the endpoint boundary and every residue has rank one. Therefore the exact minimal realization has the full dimension \(N^2-2\). The pole/residue form is an exact weighted representation of the reduced endpoint dynamics, not a compression to two or a few internal modes. A small residue is weak coupling, not a dark mode.
+This distinction is important. The endpoint map has only two inputs and outputs, but it need not have a low-order exact realization. The \(N=2\) exact control has one semisimple pole of algebraic multiplicity two. Its grouped endpoint residue has rank one, so the minimal realization has order 1 rather than \(\dim Q=2\): one internal coherence combination is dark to the endpoint input/output map. For every tested \(N\ge3\) case the poles are simple, every residue is rank one and nonzero, and the exact minimal realization has the full dimension \(N^2-2\). Thus the two-site control is the special rank-deficient exception; generic longer chains do not admit an exact order reduction through the endpoint population channel. A small nonzero residue is weak coupling, not a dark mode.
 
 ### 31.3. Independent identities used as checks
 
