@@ -1,6 +1,6 @@
 {
   "id": "EXP-mfpt-projection-closure",
-  "version": 2,
+  "version": 3,
   "question_ids": [
     "Q-04"
   ],
@@ -29,7 +29,9 @@
     "experiments/EXP-mfpt-projection-closure/prior/G9/gates.json",
     "experiments/EXP-mfpt-projection-closure/prior/G9/SHA256SUMS.txt",
     "experiments/EXP-mfpt-projection-closure/prior/G9/requirements-prior.txt",
-    "experiments/EXP-mfpt-projection-closure/prior/R135_REFERENCE.json"
+    "experiments/EXP-mfpt-projection-closure/prior/R135_REFERENCE.json",
+    "experiments/EXP-mfpt-projection-closure/CLASSICAL_THRESHOLD_SCAN.json",
+    "experiments/EXP-mfpt-projection-closure/CLASSICAL_THRESHOLD_SCAN.csv"
   ],
   "next_test": "Расширить профильный gamma_thr скан по безразмерным координатам ||delta||/J и kappa/J, проверить другие сечения пространства профилей и аналитические асимптотики gamma/J -> 0 и infinity; отдельно сопоставить полные MFPT-пороги с source-residence порогами и моментами распределения первого прохождения.",
   "code_paths": [
