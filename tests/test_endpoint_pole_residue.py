@@ -109,7 +109,7 @@ class EndpointPoleResidueTests(unittest.TestCase):
         B = np.eye(2, dtype=complex)
         C = np.eye(2, dtype=complex)
         D = np.zeros((2, 2), dtype=complex)
-        with self.assertRaises(PoleResidueError):
+        with self.assertRaisesRegex(PoleResidueError, "pole-collision gap=0"):
             build_pole_residue_realization(A, B, C, D)
 
 
@@ -118,7 +118,7 @@ class EndpointPoleResidueTests(unittest.TestCase):
         B = np.eye(2, dtype=complex)
         C = np.eye(2, dtype=complex)
         D = np.zeros((2, 2), dtype=complex)
-        with self.assertRaises(PoleResidueError):
+        with self.assertRaisesRegex(PoleResidueError, "pole-collision gap=0"):
             build_pole_residue_realization(A, B, C, D)
 
     def test_nearby_distinct_poles_are_not_merged(self):
@@ -126,7 +126,7 @@ class EndpointPoleResidueTests(unittest.TestCase):
         B = np.eye(2, dtype=complex)
         C = np.eye(2, dtype=complex)
         D = np.zeros((2, 2), dtype=complex)
-        with self.assertRaises(PoleResidueError):
+        with self.assertRaisesRegex(PoleResidueError, "pole-collision gap=0"):
             build_pole_residue_realization(A, B, C, D)
 
 

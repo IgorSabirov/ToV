@@ -2209,3 +2209,40 @@ The current tested scope is diagonalizable \(L_{QQ}\) with separated poles. A ne
 and corresponding \(t^{k-1}e^{\lambda t}P_{\lambda,k}/(k-1)!\) terms in \(K(t)\). They are not forced into the simple-pole formula. This is now the next registered test.
 
 This layer is a mathematically exact endpoint reduction for the tested diagonalizable cases. It does not establish a lower-order approximate model, a uniformly stable realization near exceptional points, or any bridge to ADD, biology, cosmology or vacuum.
+
+
+## 32. Generalized Laurent/Jordan representation at a pole collision
+
+A separate implementation, \`endpoint_generalized_laurent.py\`, obtains the matrix coefficients from Riesz contour integrals
+\[
+P_{\lambda,k}=\frac{1}{2\pi i}\oint_{\Gamma_\lambda}
+(z-\lambda)^{k-1}(zI-A)^{-1}\,dz.
+\]
+It uses direct dense resolvent solves and does not construct \(V^{-1}\) or a Jordan eigenvector basis. Each declared contour must isolate one distinct spectral value with its full algebraic multiplicity; the contours must be disjoint and exhaust the spectrum. Near-but-distinct poles require separate contours and are not replaced by one fictitious Jordan pole.
+
+The Laurent order is the numerically resolved nilpotent index. The implementation checks \(P_1^2=P_1\), \([A,P_1]=0\), mutual annihilation and completeness of distinct spectral projectors, the recurrence \(P_{k+1}=(A-\lambda I)P_k\), and termination. The same coefficients reconstruct the full resolvent, the endpoint transfer \(D+\sum C P_{\lambda,k}B/(s-\lambda)^k\), the time kernel, \(e^{At}\), and the matrix moments.
+
+The exact-defect control is \(A=J_3(-1)\oplus[-4]\), with contour radius 0.4 and 1024 trapezoid nodes. It distinguishes an order-three Jordan pole from the simple pole at -4. A separate semisimple double-eigenvalue control gives algebraic multiplicity two but Laurent order one and vanishing \(P_2\). Thus the order is not the algebraic multiplicity.
+
+The conditioning sweep uses \(A_\varepsilon=\begin{pmatrix}-1&1\\0&-1+\varepsilon\end{pmatrix}\). The §31 simple-pole builder now distinguishes semisimple repeated eigenvalues from defective ones using geometric multiplicity. Exact defect is rejected with zero collision-gap and eigenbasis-condition diagnostics. At nonzero \(\varepsilon\), the gap and eigenvector-condition predicates are evaluated separately; close distinct poles remain distinct.
+
+## 33. Approximate endpoint reduction is a separate operation
+
+The module \`endpoint_approximation.py\` keeps two bounds separate.
+
+For deleting selected stable simple-pole residues on the imaginary axis,
+\[
+\sup_{\omega\in\mathbb R}\left\|
+\sum_{i\in W}\frac{R_i}{i\omega-\lambda_i}
+\right\|_2
+\leq \sum_{i\in W}\frac{\|R_i\|_2}{|\operatorname{Re}\lambda_i|}.
+\]
+The three-pole control \((-0.4,-1.5,-6)\), with residues \((1,0.05,10^{-4})\), deletes only the weak last residue and checks saturation at zero frequency.
+
+For balanced truncation, the code solves both continuous-time Gramian equations, computes Hankel singular values through a square-root factorization, and truncates the dominant balanced coordinates while retaining \(D\). For a stable minimal realization it records the standard \(\mathcal H_\infty\) bound
+\[
+\|G-G_r\|_{\mathcal H_\infty}\leq2\sum_{j>r}\sigma_j.
+\]
+The near-cancelling pair uses poles \(-1\) and \(-1-\varepsilon\), residues \(+1/\varepsilon\) and \(-1/\varepsilon\), with \(\varepsilon=10^{-3}\). Its HSVs are approximately 0.60295042 and 0.10344992. Deleting one original pole produces an error of order \(10^3\) at zero frequency, whereas balanced truncation reduces the pair as a whole and checks the sampled imaginary-axis error against the \(2\sigma_2\) bound.
+
+The approximation audit is a controlled method example, not yet a balanced reduction of the 57 actual \(L_{QQ}\) cases from §31. The next step is to transfer these methods to the physical-parameter Liouvillian family, compare every reduced transfer directly with \(L_{\rm eff}(s)\), and map where the conditioning and error bounds remain resolved.

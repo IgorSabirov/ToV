@@ -27,6 +27,8 @@ from two_level_limit_scan import run_two_level_limit_scan
 from two_level_threshold import threshold_asymptotic_audit
 from asymptotic_boundary_frequency_audit import run_boundary_frequency_audit
 from endpoint_pole_residue import run_endpoint_pole_residue_audit
+from endpoint_generalized_laurent import run_generalized_laurent_audit
+from endpoint_approximation import run_endpoint_approximation_audit
 
 HERE = Path(__file__).resolve().parent
 J0 = 0.25
@@ -784,6 +786,18 @@ def main(profile):
         for key, value in endpoint_pole_residue_audit["assertions"].items()
     })
 
+    endpoint_generalized_laurent_audit = run_generalized_laurent_audit()
+    assertions.update({
+        f"endpoint_generalized_laurent_{key}": value
+        for key, value in endpoint_generalized_laurent_audit["assertions"].items()
+    })
+
+    endpoint_approximation_audit = run_endpoint_approximation_audit()
+    assertions.update({
+        f"endpoint_approximation_{key}": value
+        for key, value in endpoint_approximation_audit["assertions"].items()
+    })
+
     review_contracts = run_projection_contracts(HERE)
     assertions.update(review_contracts['assertions'])
 
@@ -877,6 +891,8 @@ def main(profile):
         },
         "asymptotic_boundary_frequency_audit": boundary_frequency_audit,
         "endpoint_pole_residue_audit": endpoint_pole_residue_audit,
+        "endpoint_generalized_laurent_audit": endpoint_generalized_laurent_audit,
+        "endpoint_approximation_audit": endpoint_approximation_audit,
         "two_level_threshold_audit": two_level_threshold_audit,
         "two_level_limit_scan_audit": {
             "record": two_level_limit_scan_result["record"],

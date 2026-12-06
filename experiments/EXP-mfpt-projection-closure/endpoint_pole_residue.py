@@ -83,13 +83,6 @@ def build_pole_residue_realization(
 
     values, right_vectors = eig(A)
     condition = float(np.linalg.cond(right_vectors))
-    if not np.isfinite(condition) or condition > condition_limit:
-        raise PoleResidueError(
-            f"Q eigenbasis is not resolved: condition={condition:.6g}"
-        )
-    inverse_vectors = np.linalg.solve(
-        right_vectors, np.eye(n, dtype=complex)
-    )
     eig_residual = float(
         np.linalg.norm(A @ right_vectors - right_vectors * values[None, :], 2)
         / max(np.linalg.norm(A, 2) * np.linalg.norm(right_vectors, 2), 1e-300)
@@ -104,6 +97,22 @@ def build_pole_residue_realization(
     grouped: dict[complex, list[int]] = {}
     for index, value in enumerate(values):
         grouped.setdefault(complex(value), []).append(index)
+
+    # Repeated algebraic poles can be semisimple (N=2 control) or defective.
+    # Detect the latter by geometric multiplicity, without a Jordan basis.
+    identity = np.eye(n, dtype=complex)
+    for pole, indices in grouped.items():
+        if len(indices) > 1:
+            singular_values = np.linalg.svd(A - pole * identity, compute_uv=False)
+            rank_tol = 1e-10 * max(1.0, float(np.linalg.norm(A - pole * identity, 2)))
+            geometric_multiplicity = int(np.count_nonzero(singular_values <= rank_tol))
+            if geometric_multiplicity < len(indices):
+                raise PoleResidueError(
+                    "Defective Q pole: pole-collision gap=0, "
+                    f"algebraic multiplicity={len(indices)}, "
+                    f"geometric multiplicity={geometric_multiplicity}, "
+                    f"eigenbasis condition={condition:.6g}; use generalized Laurent residues."
+                )
     distinct_poles = np.asarray(list(grouped.keys()), dtype=complex)
     if len(distinct_poles) > 1:
         gaps = np.abs(
@@ -119,8 +128,11 @@ def build_pole_residue_realization(
         raise PoleResidueError(
             "Distinct Q poles are too close to separate robustly: "
             f"gap={min_separation:.6g}, threshold={separation_tolerance:.6g}. "
-            "Use a generalized-pole/Jordan-residue representation."
+            f"eigenbasis condition={condition:.6g}; use a generalized-pole/Jordan-residue representation."
         )
+    if not np.isfinite(condition) or condition > condition_limit:
+        raise PoleResidueError(f"Q eigenbasis is not resolved: condition={condition:.6g}")
+    inverse_vectors = np.linalg.solve(right_vectors, np.eye(n, dtype=complex))
 
     pole_records: list[tuple[complex, np.ndarray, int]] = []
     for pole, indices in grouped.items():
