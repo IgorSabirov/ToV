@@ -1104,3 +1104,73 @@ The \(\kappa\to\infty\) asymptote \(\gamma_{\rm thr,persist}/\kappa\to 2.5\) bel
 The added paired controls, two tangencies, and assertions live in \`classical_threshold_structure.py\`; no second Lindblad solver is introduced. Root-refined summaries are pinned in \`CLASSICAL_THRESHOLD_STRUCTURE.json\`; the per-profile and \(\kappa\)-sweep table remains in \`CLASSICAL_THRESHOLD_STRUCTURE.csv\`. The protocol is version 7.
 
 The new results sharpen the profile dependence and locate the onset of the upper-band exit. They do not enlarge the physical scope of the four-site model, close Q10, or establish that the same boundary law applies to larger chains or other choices of classical reduction.
+
+
+## 20. The classical formula as an exact Pauli-chain MFPT; coordinate and symmetry controls (2026-12-06)
+
+### 20.1. What is exact, and relative to which model
+
+The expression
+\[
+T_{\rm cl}=\sum_{i=0}^{2}\frac{i+1}{k_i}+\frac{4}{\kappa}
+\]
+is not an uncontrolled approximation to the *classical chain*. It is the exact mean first-passage time of the four-state birth-death Pauli generator whose symmetric nearest-neighbour rates are the specified \(k_i\), with killing rate \(\kappa\) at site 3.
+
+For each profile, construct the \(4\times4\) generator \(Q\), put \(Q_{i,i+1}=Q_{i+1,i}=k_i\), set the diagonal to minus the total outgoing rate (including \(\kappa\) at the terminal site), and solve the occupation equation
+\[
+(-Q)x=e_0,\qquad T_{\rm Pauli}=\mathbf 1^T x.
+\]
+The closed expression and this matrix solve agree in 12 controls: three profiles \(\theta=30^\circ,60^\circ,90^\circ\), \(\gamma=0.01,1\), and both bare and sink-broadened rates. The largest relative residual is \(4.81\times10^{-12}\); the other cases are at floating-point roundoff.
+
+This sharpens the interpretation of every earlier ratio. \(T_q/T_{\rm cl}\) measures the error of the Pauli-rate reduction relative to the full Lindblad model. It is not an error of the algebraic MFPT formula relative to its own rate generator. The sink-broadened \(T_{\rm cl,sink}\) is likewise the exact MFPT of a *different* Pauli generator, where the last rate uses \(\Gamma_3=\gamma+\kappa/2\); it remains an approximation to the full quantum dynamics at finite parameters.
+
+### 20.2. The low-\(\gamma\) coefficient is \(W\)
+
+At fixed \(J,\kappa\), for \(\gamma\to0^+\),
+\[
+k_i=\frac{2J^2\gamma}{\gamma^2+\delta_i^2}
+\quad\Longrightarrow\quad
+2J^2\gamma\,T_{\rm cl}\longrightarrow
+W:=\sum_{i=0}^{2}(i+1)\delta_i^2.
+\]
+For the constant-norm angular family, \(W=81,108,135\) at \(\theta=30^\circ,60^\circ,90^\circ\). Direct evaluation at \(\gamma=10^{-6}\) differs from \(W\) by at most \(6.18\times10^{-9}\) relatively. Thus \(W\) is the leading small-\(\gamma\) coefficient of this particular classical MFPT, not a demonstrated sufficient statistic for the quantum threshold.
+
+### 20.3. The pole in \(\delta_1/\delta_2\) is a coordinate singularity
+
+On the same angular profile, \(\delta_2=0\) at \(\theta=60^\circ\), and \(\delta_1/\delta_2\) diverges. The quantum MFPT does not diverge. At \(\gamma=0.01\):
+
+| \(\theta\) | \(\delta_1/\delta_2\) | \(T_q\) |
+|---:|---:|---:|
+| \(59.0^\circ\) | −50.115 | 22641.856 |
+| \(59.9^\circ\) | −496.696 | 22282.739 |
+| \(60.0^\circ\) | undefined | 22243.798 |
+| \(60.1^\circ\) | +495.696 | 22205.052 |
+| \(61.0^\circ\) | +49.115 | 21865.129 |
+
+All five MFPT values are finite; the maximum relative change between adjacent listed angles is 1.60%. This does not prove differentiability from a finite sample, but it rules out interpreting the pole of this ratio as a physical singularity in the tested \(T_q\). Consequently \(\delta_1/\delta_2\) is a poor global coordinate for classifying profiles across \(\delta_2=0\).
+
+### 20.4. Sign reversal
+
+For the tested profile \((d_1,d_2)=(1,1.5)\), global energy reversal gives
+\[
+T_q(1,1.5)=T_q(-1,-1.5)=779.745259
+\]
+to numerical precision. By contrast, the transformation \(d_2\mapsto2d_1-d_2\), which reverses the middle onsite difference while retaining \(d_1\), changes the profile to \((1,0.5)\) and gives \(T_q=248.309656\). This is a distinct profile, not a symmetry operation. The result supports only the global sign-reversal symmetry; it does not establish independent sign-flip invariance of the full quantum chain.
+
+### 20.5. Terminal broadening accounts for an exact part of the classical error
+
+At \((d_1,d_2)=(3,6)\), \(J=0.25,\kappa=1,\gamma=0.01\), the terminal detuning is \(\delta_3=-6\). Changing only the terminal *rate width* from \(\gamma\) to \(\gamma+\kappa/2\) changes that rate by a factor
+\[
+\frac{k_3^{\rm sink}}{k_3^{\rm bare}}=50.634309.
+\]
+The corresponding reduction in the terminal contribution \(3/k_3\) is \(84693.882353\), exactly equal, within \(1.72\times10^{-16}\) relative residual, to
+\[
+T_{\rm cl,bare}-T_{\rm cl,sink}.
+\]
+This is an exact algebraic decomposition inside the two Pauli models. It does not make the broadened Pauli model exact for the Lindblad dynamics. In particular, at this same low-\(\gamma\) point the full quantum MFPT remains about 20.2% below \(T_{\rm cl,sink}\); near the primary persistent 10% threshold the residual against the sink-broadened model falls below 1%.
+
+### 20.6. New executable controls
+
+The module classical_threshold_structure.py now checks: (i) the closed Pauli MFPT against the explicit \(4\times4\) generator; (ii) the small-\(\gamma\) weighted coefficient \(W\); (iii) finite and smoothly varying \(T_q\) across the \(\delta_1/\delta_2\) coordinate pole; (iv) global sign reversal and a distinct-profile negative control; and (v) exact decomposition of the terminal broadening contribution. Numeric reference summaries are pinned in CLASSICAL_THRESHOLD_STRUCTURE.json. The protocol is version 8.
+
+These additions constrain the interpretation of the earlier threshold scan. The original bond-rate formula is exact for its own Pauli chain, but its \(T_q/T_{\rm cl}\) discrepancy is predominantly attributable to the omitted terminal \(\kappa/2\) broadening over the tested angular family. The remaining quantum-versus-sink-Pauli difference is separately measurable and must not be relabelled as the same effect.
