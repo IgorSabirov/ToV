@@ -211,6 +211,43 @@ Two gaps remain explicit. First, this expansion is directly convergent only wher
 
 This route may be better than the six-mode hard coding because it retains internal sector structure and has an exact link to \(\Sigma(s)\). The spectral word above is still useful as a compact diagnostic and a finite witness, not yet as the primary physical map.
 
+### 6.2. The P/Q boundary already selects two of the three grades
+
+For the four-site chain, the grade-sector dimensions are exactly
+
+\[
+(\dim\mathcal H_0,\dim\mathcal H_1,\dim\mathcal H_2)=(2,5,5).
+\]
+
+All four retained populations lie in grade 0, while the two grade-0 Q coordinates are the endpoint coherences \(|0\rangle\langle3|\) and \(|3\rangle\langle0|\). Yet the direct P/Q coupling has no component into that Q grade:
+
+\[
+L_{PQ}\Pi_0=0,\qquad \Pi_0L_{QP}=0.
+\]
+
+For the nearest-neighbour Hamiltonian with coupling J, the Frobenius norms of the P/Q port blocks are
+
+\[
+(\|L_{PQ}\Pi_0\|_F,\|L_{PQ}\Pi_1\|_F,\|L_{PQ}\Pi_2\|_F)
+=(0,\sqrt6J,\sqrt6J).
+\]
+
+Likewise, with \(V=Q-\sum_a\Pi_aQ\Pi_a\), the off-grade block Frobenius norms are
+
+\[
+\frac{1}{J}(\|V_{ab}\|_F)_{a,b=0}^2
+=
+\begin{pmatrix}
+0&\sqrt2&\sqrt2\\
+\sqrt2&0&2\sqrt2\\
+\sqrt2&2\sqrt2&0
+\end{pmatrix}.
+\]
+
+These incidence norms come only from the hopping term; changing \(d_1,d_2,\gamma,\kappa\) does not change them. Thus every Q excursion entering from P starts in grade 1 or 2 and exits to P from grade 1 or 2. Grade 0 is an internal sector reached only after Q-sector transitions.
+
+This is a useful boundary fact for the next construction: the ternary path is not an unrooted arbitrary cycle. It is a **boundary-marked excursion** with input/output ports in grades 1 or 2 and an internal grade-0 channel. The four retained population coordinates still distinguish source, sink, and mediator sites, so collapsing the P boundary to one unmarked symbol 0 would lose information. A candidate lift into ADD should encode those boundary ports in its tree/port component and reserve the three masks for the internal grade path. Whether the existing ADD join/split algebra can do this while preserving the weighted Schur contribution is the next concrete test.
+
 ## 7. Required falsification gates before calling it a map
 
 1. **Basis covariance:** verify invariance under local site-phase gauge changes. Arbitrary unitary rotations of the Q basis will generally change the grade weights; either the site basis must be physically privileged or a basis-invariant construction must replace the current one.
