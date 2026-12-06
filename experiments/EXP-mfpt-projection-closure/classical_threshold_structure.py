@@ -216,15 +216,16 @@ def run_classical_threshold_structure_audit(
     fixed = []
     for d2, values in ((6.0,(1,2,3,4,5,5.5)),(3.0,(1,2,3,4,6))):
         for d1 in values:
-            ds=(float(d1),d2); th=threshold_ratio("q","bare",ds,J0,KAPPA0)
+            ds=(float(d1),float(d2)); th=threshold_ratio("q","bare",ds,J0,KAPPA0)
             delta=detuning_vector(ds)
-            fixed.append({"d1":d1,"d2":d2,"bond_detunings":list(delta),
+            fixed.append({"d1":float(d1),"d2":float(d2),"bond_detunings":list(delta),
                           "abs_delta3":abs(delta[2]),"weighted_W":weighted_detuning(ds),
                           "gamma_thr":th["threshold"],"threshold_boundary":th["boundary"],
                           "grid_tail_pass":th["grid_tail_pass"]})
 
     perm=[]
-    for label,ds in (("6_on_bond_0",(6,3)),("6_on_bond_1",(3,-3)),("6_on_bond_2",(3,6))):
+    for label,ds0 in (("6_on_bond_0",(6,3)),("6_on_bond_1",(3,-3)),("6_on_bond_2",(3,6))):
+        ds=tuple(map(float,ds0))
         delta=detuning_vector(ds); th=threshold_ratio("q","bare",ds,J0,KAPPA0)
         perm.append({"label":label,"d1":ds[0],"d2":ds[1],"bond_detunings":list(delta),
                      "sorted_abs_bond_detunings":sorted(abs(x) for x in delta),
@@ -241,7 +242,8 @@ def run_classical_threshold_structure_audit(
     kappas=(1e-4,1e-3,1e-2,.05,.25,.5,1,2,4,8,16,32,64,128,256,512,1024)
     krows=[]
     ds=(3.0,6.0)
-    for k in kappas:
+    for k0 in kappas:
+        k=float(k0)
         q_bare=threshold_ratio("q","bare",ds,J0,k)
         sink_bare=threshold_ratio("sink","bare",ds,J0,k)
         gamma_pred=_first_root(lambda g: ratio("sink",ds,g,J0,k)/ratio("bare",ds,g,J0,k),.9)
