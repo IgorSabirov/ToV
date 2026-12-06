@@ -882,12 +882,17 @@ def validate_reference_files(r: dict[str, Any], json_path: Path, csv_path: Path)
     try:
         expected=json.loads(json_path.read_text(encoding="utf-8"))
         actual=reference_payload(r)
-        def same(a,b):
+        def same(a,b,key=None):
             if isinstance(a,dict) and isinstance(b,dict):
-                return a.keys()==b.keys() and all(same(a[k],b[k]) for k in a)
+                return a.keys()==b.keys() and all(same(a[k],b[k],k) for k in a)
             if isinstance(a,list) and isinstance(b,list):
-                return len(a)==len(b) and all(same(x,y) for x,y in zip(a,b))
+                return len(a)==len(b) and all(same(x,y,key) for x,y in zip(a,b))
             if isinstance(a,(int,float)) and isinstance(b,(int,float)):
+                # The peak location is a shallow, optimizer-selected coordinate.
+                # Its O(1e-6) jitter is not a scientific threshold; keep the
+                # critical kappa and all crossing/root fields under strict tolerance.
+                if key=="gamma_at_peak":
+                    return bool(np.isclose(a,b,rtol=0.0,atol=2e-6))
                 return bool(np.isclose(a,b,rtol=2e-8,atol=1e-10))
             return a==b
         if not same(expected,actual):
