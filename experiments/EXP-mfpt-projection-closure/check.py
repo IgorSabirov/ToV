@@ -17,7 +17,8 @@ import scipy
 from scipy.optimize import brentq, minimize_scalar
 from scipy.linalg import eigvals
 from projection_contracts import run_projection_contracts
-from memory_kernel import memory_kernel_diagnostics
+from memory_kernel import memory_kernel, memory_kernel_diagnostics
+from channel_responsibility import (channel_responsibility, evaluate_memory_tail_envelope, generator_structure_audit, memory_envelope_scan, prepare_memory_kernel_spectrum, reconstruct_memory_kernel)
 
 HERE = Path(__file__).resolve().parent
 J0 = 0.25
@@ -336,6 +337,80 @@ def main(profile):
                 memory_kernel_diagnostics(L_mem)
             )
 
+    # Exact structural identities, spectral memory envelope and six-channel audit.
+    structure_audit = generator_structure_audit(
+        build, [0.0, 1e-6, root1, 1e-2, root2, 1.0], kappa=KAPPA0
+    )
+    L36_zero = build((3, 6), 0.0)[1]
+    L63_zero = build((6, 3), 0.0)[1]
+    envelope_scan = memory_envelope_scan(L36_zero, L63_zero, profile)
+    spectrum36 = prepare_memory_kernel_spectrum(L36_zero)
+    spectrum63 = prepare_memory_kernel_spectrum(L63_zero)
+
+    def envelope_max(gamma):
+        return max(
+            evaluate_memory_tail_envelope(spectrum36, gamma)["phase_independent_envelope"],
+            evaluate_memory_tail_envelope(spectrum63, gamma)["phase_independent_envelope"],
+        )
+
+    gamma_memory_envelope_1pct = float(10.0 ** brentq(
+        lambda logg: envelope_max(10.0 ** logg) - 1e-2,
+        math.log10(5e-6), math.log10(7e-6), xtol=1e-13
+    ))
+    envelope_at_root = float(envelope_max(gamma_memory_envelope_1pct))
+    envelope_at_6p36e6 = float(envelope_max(6.36e-6))
+
+    spectral_expm_errors = {}
+    for dets, label, spectrum in [
+        ((3, 6), "36", spectrum36), ((6, 3), "63", spectrum63)
+    ]:
+        for gamma in [1e-6, root1, 6.36e-6, 1e-4]:
+            _, L_direct = build(dets, gamma)
+            lambda_full_direct = -float(np.max(eigvals(L_direct).real))
+            tau_direct = 1.0 / lambda_full_direct
+            K_direct = memory_kernel(L_direct, tau_direct)
+            K_spectral = reconstruct_memory_kernel(spectrum, gamma, tau_direct)
+            spectral_expm_errors[f"{label}:{gamma:.16g}"] = float(
+                np.linalg.norm(K_direct - K_spectral, 2)
+                / max(np.linalg.norm(K_direct, 2), 1e-300)
+            )
+    max_spectral_expm_error = max(spectral_expm_errors.values())
+
+    channel_snapshots = {}
+    for channel_key, gamma, ablate in [
+        ("gamma_1e-6", 1e-6, True),
+        ("gamma_1", root1, False),
+        ("gamma_0p01", 1e-2, True),
+        ("gamma_2", root2, False),
+        ("gamma_1p0", 1.0, True),
+    ]:
+        channel_snapshots[channel_key] = channel_responsibility(
+            build((3, 6), gamma)[1], build((6, 3), gamma)[1],
+            gamma, compute_ablations=ablate
+        )
+    channel_sum_error = max(
+        v["linear_channel_sum_relative_to_total_variation"]
+        for v in channel_snapshots.values()
+    )
+    channel_sigma_sum_error = max(
+        v["profiles"][p]["sigma_sum_relative_error"]
+        for v in channel_snapshots.values() for p in ("36", "63")
+    )
+    channel_condition_max = max(
+        v["profiles"][p]["eigenbasis_condition_number"]
+        for v in channel_snapshots.values() for p in ("36", "63")
+    )
+    rho01_live = channel_snapshots["gamma_1"]["profiles"]["63"]["modes"]["01"]
+    expected_ablation_flips = {
+        "gamma_1e-6": ["01", "02", "03", "12"],
+        "gamma_0p01": ["23"],
+        "gamma_1p0": ["01"],
+    }
+    ablation_flips_match = all(
+        channel_snapshots[k]["sign_flip_channels"] == expected
+        for k, expected in expected_ablation_flips.items()
+    )
+
     static_ratio_controls = {}
     for g in [1e-6, root1, 1e-2, root2, 1.0]:
         t36_static = population_coherence_reduction((3, 6), g)["mfpt_reduced"]
@@ -526,6 +601,40 @@ def main(profile):
             and memory_first_after is not None
             and memory_first_after < root2 / 1000.0
         ),
+        "generator_block_structure_lemmas_reproduced": max(
+            structure_audit["max_residuals"].values()
+        ) < 1e-12,
+        "phase_independent_memory_envelope_root_reproduced": (
+            abs(gamma_memory_envelope_1pct / 6.360534699e-6 - 1.0) < 2e-7
+            and abs(envelope_at_root / 1e-2 - 1.0) < 2e-8
+        ),
+        "phase_independent_envelope_bounds_dense_tail": (
+            envelope_scan["all_dense_grid_tails_below_phase_independent_envelope"]
+        ),
+        "dense_oscillatory_tail_scan_reproduced": (
+            profile != "deep"
+            or (
+                envelope_scan["dense_grid_points"] == 4000
+                and envelope_scan["strict_adjacent_sample_crossing_count"] > 500
+                and envelope_scan["max_tail_after_gamma_6p30957e-6"] < 1e-2
+            )
+        ),
+        "spectral_kernel_reconstruction_matches_expm": max_spectral_expm_error < 2e-8,
+        "six_channel_spectral_sum_reproduces_Sigma0": (
+            channel_sigma_sum_error < 1e-10 and channel_condition_max < 1.2
+        ),
+        "linear_channel_responsibility_identity_closes": channel_sum_error < 1e-10,
+        "nonlinear_channel_ablation_sets_reproduced": ablation_flips_match,
+        "gamma1_profile63_rho01_is_live_but_Sigma_dark": (
+            rho01_live["dominant_coherence_weight"] > 0.99
+            and abs(rho01_live["lambda_real"] + 8.9376006267e-6) < 1e-12
+            and abs(rho01_live["lambda_imag_abs"] - 6.0208087345) < 1e-8
+            and abs(rho01_live["single_mode_sigma_term_norm2"] - 0.0206658738) < 1e-8
+            and rho01_live["pair_to_single_sigma_norm_ratio"] < 2e-5
+            and memory_root_diagnostics["gamma_1_profile_63"][
+                "kernel_norm_ratio_at_1_tau_full"
+            ] > 0.02
+        ),
         "memory_kernel_numeric_reference_values_reproduced": (
             abs(
                 memory_root_diagnostics["gamma_1_profile_63"][
@@ -631,6 +740,38 @@ def main(profile):
         },
         "spectral_controls": spectral,
         "numerical_controls": numerical,
+        "generator_structure_audit": structure_audit,
+        "memory_envelope_audit": {
+            **envelope_scan,
+            "phase_independent_1pct_crossing_gamma": gamma_memory_envelope_1pct,
+            "phase_independent_envelope_at_crossing": envelope_at_root,
+            "phase_independent_envelope_at_6p36e-6": envelope_at_6p36e6,
+            "gamma_2_over_envelope_crossing": root2 / gamma_memory_envelope_1pct,
+            "spectral_vs_expm_relative_errors": spectral_expm_errors,
+            "max_spectral_vs_expm_relative_error": max_spectral_expm_error,
+            "interpretation": (
+                "The oscillatory 1% tail crossings are phase- and grid-dependent. "
+                "The smooth phase-independent envelope supplies the operational "
+                "1% bound; it is not a physical critical constant."
+            ),
+        },
+        "channel_responsibility_audit": {
+            "method": {
+                "sigma_mode_residue": "R_k=L_PQ v_k (V^-1)_k L_QP",
+                "channel_matrix": "A_c=R_k/(-lambda_k)+R_kbar/(-lambda_kbar)",
+                "linear_identity": "d_c=1^T M_63^-1 (A_c^63-A_c^36) M_36^-1 p0",
+                "delta_T": "T_63-T_36=sum_c d_c",
+                "labels": "six Q mode pairs assigned to coherence labels by one-to-one maximum overlap",
+                "ablation": "remove A_c from both Sigma(0) matrices and recompute inverses; nonlinear algebraic counterfactual only",
+            },
+            "snapshots": channel_snapshots,
+            "rho01_live_sigma_dark_at_gamma1_profile63": rho01_live,
+            "interpretation": (
+                "The exact additive balance is collective and cancellation-dominated. "
+                "The nonlinear ablation test is not the additive d_c decomposition; "
+                "neither identifies one uniquely causal coherence."
+            ),
+        },
         "memory_kernel_audit": {
             "projection": "P = diagonal populations (4 components); Q = coherences (12 components)",
             "Sigma_definition": "Sigma(s) = L_PQ (s I - L_QQ)^(-1) L_QP",
