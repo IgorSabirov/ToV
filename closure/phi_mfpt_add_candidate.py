@@ -262,6 +262,17 @@ def run_candidate_audit() -> dict:
         for gamma in gamma_values
     ]
 
+    bohr_36 = bare_bohr_encoding((3.0, 6.0))
+    bohr_63 = bare_bohr_encoding((6.0, 3.0))
+    pair_36 = dominant_pair_encodings((3.0, 6.0), 0.01)
+    pair_63 = dominant_pair_encodings((6.0, 3.0), 0.01)
+
+    # A near-resonant control: the dominant-grade code is no longer a reliable
+    # single-valued hard assignment and need not equal the bare Bohr word.
+    near_resonance = spectral_add_encoding((3.0, 3.01), 0.01)
+    near_bohr = bare_bohr_encoding((3.0, 3.01))
+    near_pair = dominant_pair_encodings((3.0, 3.01), 0.01)
+
     # Exact geometric reflection of the full setup: reverse the onsite profile
     # and exchange source/sink, as well as reflecting the site labels.
     reflected_36 = spectral_add_encoding(
@@ -350,6 +361,11 @@ def run_candidate_audit() -> dict:
         "profile_63_fixed_boundary": profile_63,
         "full_reflection_of_profile_36": reflected_36,
         "fixed_boundary_reverse_profile": fixed_boundary_63,
+        "bare_bohr_comparison": {
+            "profile_36": {"bare": bohr_36, "dominant_pair": pair_36, "group_mass_word": profile_36[2]["word"]},
+            "profile_63": {"bare": bohr_63, "dominant_pair": pair_63, "group_mass_word": profile_63[2]["word"]},
+            "near_resonance_3_3p01": {"bare": near_bohr, "spectral_group_mass": near_resonance, "dominant_pair": near_pair},
+        },
         "local_detuning_robustness": local_robustness,
         "gamma_shift_identity_max_residual": shift_residual,
         "gamma_invariance": {
