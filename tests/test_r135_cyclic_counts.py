@@ -12,6 +12,7 @@ from projection_contracts import (  # noqa: E402
     r135_cyclic_word_observables,
     r135_operator_trace_N2121,
 )
+from r135_add_engine import run_lengths as r135_engine_run_lengths  # noqa: E402
 
 
 REFERENCE = json.loads(
@@ -50,6 +51,23 @@ class R135CyclicCounting(unittest.TestCase):
                 trace = r135_operator_trace_N2121(row["word"])
                 self.assertAlmostEqual(trace.real, obs["N2121"], places=12)
                 self.assertAlmostEqual(trace.imag, 0.0, places=12)
+
+    def test_pinned_add_engine_reproduces_second_step_L2(self):
+        for row in REFERENCE["R131_24"]["rows"]:
+            with self.subTest(word=row["word"]):
+                observed = r135_engine_run_lengths(
+                    row["word"], eps=(1, -1), steps=2
+                )
+                self.assertEqual(observed, row["lengths"])
+                self.assertEqual(observed[2], r135_cyclic_word_observables(row["word"])["L2"])
+
+    def test_pinned_add_engine_reproduces_short_directional_paths(self):
+        for row in REFERENCE["short_directional_control"]["rows"]:
+            with self.subTest(word=row["word"]):
+                observed = r135_engine_run_lengths(
+                    row["word"], eps=(1,), steps=4
+                )
+                self.assertEqual(observed, row["lengths"])
 
     def test_cyclic_rotation_preserves_all_word_statistics(self):
         for row in REFERENCE["R131_24"]["rows"]:
