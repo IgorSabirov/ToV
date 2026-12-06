@@ -243,7 +243,7 @@ def run_classical_threshold_structure_audit(
             sorted(abs(x) for x in dl), sorted(abs(x) for x in dr),
             rtol=0.0, atol=1e-12
         )
-        ratio = max(left["gamma_thr"], right["gamma_thr"]) / min(
+        threshold_ratio_value = max(left["gamma_thr"], right["gamma_thr"]) / min(
             left["gamma_thr"], right["gamma_thr"]
         )
         matched_source_side_swaps.append({
@@ -251,7 +251,7 @@ def run_classical_threshold_structure_audit(
             "same_terminal_abs_detuning": abs(abs(dl[2])-abs(dr[2])) < 1e-12,
             "same_sorted_absolute_bond_detunings": bool(same_abs_set),
             "thresholds": [left["gamma_thr"], right["gamma_thr"]],
-            "threshold_ratio_max_over_min": float(ratio),
+            "threshold_ratio_max_over_min": float(threshold_ratio_value),
         })
 
     perm=[]
