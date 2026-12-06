@@ -15,7 +15,7 @@ from pathlib import Path
 from typing import Any, Callable
 
 import numpy as np
-from scipy.optimize import brentq
+from scipy.optimize import brentq, minimize_scalar
 
 J0 = 0.25
 KAPPA0 = 1.0
@@ -228,6 +228,32 @@ def run_classical_threshold_structure_audit(
                           "gamma_thr":th["threshold"],"threshold_boundary":th["boundary"],
                           "grid_tail_pass":th["grid_tail_pass"]})
 
+    fixed_by_profile = {
+        (round(row["d1"], 10), round(row["d2"], 10)): row for row in fixed
+    }
+    matched_source_side_swaps = []
+    for first, second in (
+        ((1.0, 6.0), (5.0, 6.0)),
+        ((2.0, 6.0), (4.0, 6.0)),
+        ((1.0, 3.0), (2.0, 3.0)),
+    ):
+        left, right = fixed_by_profile[first], fixed_by_profile[second]
+        dl, dr = left["bond_detunings"], right["bond_detunings"]
+        same_abs_set = np.allclose(
+            sorted(abs(x) for x in dl), sorted(abs(x) for x in dr),
+            rtol=0.0, atol=1e-12
+        )
+        ratio = max(left["gamma_thr"], right["gamma_thr"]) / min(
+            left["gamma_thr"], right["gamma_thr"]
+        )
+        matched_source_side_swaps.append({
+            "profiles": [list(first), list(second)],
+            "same_terminal_abs_detuning": abs(abs(dl[2])-abs(dr[2])) < 1e-12,
+            "same_sorted_absolute_bond_detunings": bool(same_abs_set),
+            "thresholds": [left["gamma_thr"], right["gamma_thr"]],
+            "threshold_ratio_max_over_min": float(ratio),
+        })
+
     perm=[]
     for label,ds0 in (("6_on_bond_0",(6,3)),("6_on_bond_1",(3,-3)),("6_on_bond_2",(3,6))):
         ds=tuple(map(float,ds0))
@@ -286,8 +312,69 @@ def run_classical_threshold_structure_audit(
           "Tq_minus_Tsink":tq-ratio("sink",ds,g,J0,KAPPA0),
           "predicted_Tq_minus_Tbare_limit":offset})
 
+    def upper_band_peak(kind: str, kappa: float) -> tuple[float, float]:
+        # The transition is an interior tangency near gamma~10. Use a log grid
+        # to bracket the local maximum, then refine its location continuously.
+        if kind == "quantum":
+            value = lambda g: qsolve(ds, g, J0, kappa) / bare(ds, g, J0, kappa)
+        elif kind == "sink_classical":
+            value = lambda g: sink(ds, g, J0, kappa) / bare(ds, g, J0, kappa)
+        else:
+            raise ValueError("kind must be quantum or sink_classical")
+        zgrid = np.linspace(0.0, 2.0, 121)
+        vals = np.asarray([value(10.0**float(z)) for z in zgrid])
+        i = int(np.argmax(vals))
+        lo = float(zgrid[max(0, i-1)])
+        hi = float(zgrid[min(len(zgrid)-1, i+1)])
+        opt = minimize_scalar(
+            lambda z: -value(10.0**float(z)),
+            bounds=(lo, hi), method="bounded",
+            options={"xatol": 1e-12},
+        )
+        return float(-opt.fun), float(10.0**opt.x)
+
+    kappa_critical_quantum = float(brentq(
+        lambda k: upper_band_peak("quantum", float(k))[0] - 1.1,
+        6.5, 7.0, xtol=1e-10, rtol=1e-12
+    ))
+    peak_quantum, gamma_peak_quantum = upper_band_peak(
+        "quantum", kappa_critical_quantum
+    )
+    kappa_critical_sink = float(brentq(
+        lambda k: upper_band_peak("sink_classical", float(k))[0] - 1.1,
+        6.5, 7.0, xtol=1e-10, rtol=1e-12
+    ))
+    peak_sink, gamma_peak_sink = upper_band_peak(
+        "sink_classical", kappa_critical_sink
+    )
+
+    same_sink_multiset_pair = [row for row in perm
+        if abs(row["d1"]-6.0)<1e-12 or abs(row["d2"]+3.0)<1e-12]
+    same_sink_multiset_pair = [
+        row for row in perm if row["label"] in ("6_on_bond_0", "6_on_bond_1")
+    ]
+    same_sink_permutation_ratio = (
+        max(row["gamma_thr"] for row in same_sink_multiset_pair)
+        / min(row["gamma_thr"] for row in same_sink_multiset_pair)
+    )
+
     small_gap=small[0]["secular_c_star_quantum"]/small[0]["secular_c_pred_sink_vs_bare"]
     assertions={
+      "matched_source_side_swaps_preserve_terminal_and_unordered_detunings":all(
+        x["same_terminal_abs_detuning"] and x["same_sorted_absolute_bond_detunings"]
+        for x in matched_source_side_swaps),
+      "matched_source_side_swaps_change_persistent_threshold":all(
+        x["threshold_ratio_max_over_min"] > 1.005
+        for x in matched_source_side_swaps),
+      "same_terminal_bond_position_permutation_changes_threshold_by_over_10pct":
+        same_sink_permutation_ratio > 1.10,
+      "upper_1p1_band_tangencies_reproduced":(
+        abs(kappa_critical_quantum-6.72033128)<2e-6
+        and abs(gamma_peak_quantum-10.0770620)<2e-4
+        and abs(peak_quantum-1.1)<1e-9
+        and abs(kappa_critical_sink-6.71440892)<2e-6
+        and abs(gamma_peak_sink-10.0641663)<2e-4
+        and abs(peak_sink-1.1)<1e-9),
       "fixed_terminal_bond_controls_keep_abs_delta3_exact":all(abs(x["abs_delta3"]-abs(x["d2"]))<1e-12 for x in fixed),
       "fixed_terminal_bond_source_side_scan_has_nonzero_threshold_spread":
         max(x["gamma_thr"] for x in fixed[:6])/min(x["gamma_thr"] for x in fixed[:6])>1.03 and
@@ -317,8 +404,23 @@ def run_classical_threshold_structure_audit(
         next(x for x in krows if x["kappa"]==8)["sink_persistent_boundary"]=="ratio_equals_1.1" and
         next(x for x in krows if x["kappa"]==1)["sink_persistent_boundary"]=="ratio_equals_0.9"
     }
-    return {"audit":"classical-threshold-deconfounding-and-singular-limits-v1",
+    return {"audit":"classical-threshold-deconfounding-and-singular-limits-v2",
       "fixed_terminal_bond_source_side_scan":{"J":J0,"kappa":KAPPA0,"rows":fixed},
+      "matched_source_side_swaps":matched_source_side_swaps,
+      "same_terminal_same_multiset_permutation_ratio":float(same_sink_permutation_ratio),
+      "upper_band_tangencies":{
+        "full_quantum_vs_bare":{
+          "kappa_critical":kappa_critical_quantum,
+          "gamma_at_peak":gamma_peak_quantum,
+          "peak_ratio":peak_quantum,
+        },
+        "sink_broadened_vs_bare":{
+          "kappa_critical":kappa_critical_sink,
+          "gamma_at_peak":gamma_peak_sink,
+          "peak_ratio":peak_sink,
+        },
+        "interpretation":"At the critical kappa the ratio only touches the upper 1.1 tolerance boundary. Above it, two upper-band crossings appear; the persistent threshold is the later crossing.",
+      },
       "same_absolute_detuning_multiset_permutations":{"multiset":[3.,3.,6.],"rows":perm},
       "symmetric_terminal_detuning_scale_scan":{"J":J0,"kappa":KAPPA0,"shape":"delta=(D3/2,D3/2,-D3)","rows":symmetric},
       "kappa_dependence_profile_36":{"profile":[3.,6.],"rows":krows},
@@ -337,6 +439,16 @@ def run_classical_threshold_structure_audit(
 def reference_payload(r: dict[str, Any]) -> dict[str, Any]:
     return {
       "audit":r["audit"],
+      "matched_source_side_swaps":[
+        [*x["profiles"][0],*x["profiles"][1],x["threshold_ratio_max_over_min"]]
+        for x in r["matched_source_side_swaps"]
+      ],
+      "same_terminal_same_multiset_permutation_ratio":r["same_terminal_same_multiset_permutation_ratio"],
+      "upper_band_tangencies":{
+        key:[value["kappa_critical"],value["gamma_at_peak"],value["peak_ratio"]]
+        for key,value in r["upper_band_tangencies"].items()
+        if isinstance(value,dict)
+      },
       "fixed_terminal_bond_source_side_scan":[[x["d1"],x["d2"],x["weighted_W"],x["gamma_thr"]] for x in r["fixed_terminal_bond_source_side_scan"]["rows"]],
       "same_absolute_detuning_multiset_permutations":[[x["d1"],x["d2"],*x["bond_detunings"],x["weighted_W"],x["gamma_thr"]] for x in r["same_absolute_detuning_multiset_permutations"]["rows"]],
       "symmetric_terminal_detuning_scale_scan":[[x["abs_delta3"],x["weighted_W"],x["gamma_thr"]] for x in r["symmetric_terminal_detuning_scale_scan"]["rows"]],
