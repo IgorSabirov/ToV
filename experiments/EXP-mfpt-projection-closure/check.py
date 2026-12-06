@@ -21,6 +21,7 @@ from memory_kernel import memory_kernel, memory_kernel_diagnostics
 from channel_responsibility import (channel_responsibility, evaluate_memory_tail_envelope, generator_structure_audit, memory_envelope_scan, prepare_memory_kernel_spectrum, reconstruct_memory_kernel)
 from classical_threshold_scan import run_classical_threshold_scan, validate_reference_files
 from classical_threshold_structure import (run_classical_threshold_structure_audit, validate_reference_files as validate_structure_reference_files)
+from schur_series import run_schur_series_audit
 
 HERE = Path(__file__).resolve().parent
 J0 = 0.25
@@ -728,6 +729,9 @@ def main(profile):
     assertions.update(classical_threshold_structure["assertions"])
 
 
+    schur_series_audit = run_schur_series_audit()
+    assertions.update({f"schur_series_{key}": value for key, value in schur_series_audit["assertions"].items()})
+
     review_contracts = run_projection_contracts(HERE)
     assertions.update(review_contracts['assertions'])
 
@@ -753,6 +757,7 @@ def main(profile):
         "projection_contracts": review_contracts,
         "classical_threshold_scan_audit": classical_threshold_scan,
         "classical_threshold_structure_audit": classical_threshold_structure,
+        "schur_series_audit": schur_series_audit,
         "gamma_table": table,
         "prior_observations": prior_observations,
         "roots": {
