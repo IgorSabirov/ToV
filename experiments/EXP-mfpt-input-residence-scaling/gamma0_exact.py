@@ -267,8 +267,11 @@ def write_csv(path: Path, audit: dict):
             for site,value in enumerate(c[key]):
                 records.append({"case":c["name"],"profile":profile,"site":site,"tau_integrated_exact":value})
     for x in audit["J_scaling"]:
-        for profile,key in [("36","tau_source_36"),("63","tau_source_63")]:
-            records.append({"case":"J_scaling","profile":profile,"site":0,
+        for profile,key,case_name in [
+            ("A","tau_source_36","J_scaling_36"),
+            ("B","tau_source_63","J_scaling_63"),
+        ]:
+            records.append({"case":case_name,"profile":profile,"site":0,
                             "tau_integrated_exact":x[key],"J":x["J"],"kappa":"1"})
     with path.open("w",newline="",encoding="utf-8") as f:
         fields=["case","profile","site","tau_integrated_exact","J","kappa"]
