@@ -2,7 +2,7 @@
   "schema_version": 1,
   "experiment": "EXP-mfpt-projection-closure",
   "execution_profile": "deep",
-  "execution_status": "COMMITTED_BRANCH_DEEP_CI_PASS; RAW_OUTPUT_ARCHIVED; LOW_GAMMA_NUMERICAL_TOLERANCE_CALIBRATED",
+  "execution_status": "CODE_IMPLEMENTATION_DEEP_CI_PASS; FINAL_PROTOCOL_PROVENANCE_PIN_CI_PENDING",
   "assertions": {
     "two_root_values_reproduced": true,
     "two_sign_changes_in_deep_scan": true,
@@ -28,7 +28,15 @@
     "zero_frequency_static_Sigma0_preserves_MFPT_order_reversal": true,
     "memory_kernel_is_negligible_at_second_MFPT_root": true,
     "one_percent_memory_tail_bound_precedes_gamma_2_on_declared_scan": true,
-    "memory_kernel_numeric_reference_values_reproduced": true
+    "memory_kernel_numeric_reference_values_reproduced": true,
+    "generator_block_structure_lemmas_reproduced": true,
+    "phase_independent_memory_envelope_root_reproduced": true,
+    "dense_oscillatory_tail_reproduced": true,
+    "spectral_kernel_reconstruction_matches_expm": true,
+    "six_channel_spectral_sum_reproduces_Sigma0": true,
+    "linear_channel_resolvent_identity_closes": true,
+    "nonlinear_channel_ablation_sets_reproduced": true,
+    "gamma1_profile63_rho01_is_live_but_Sigma_dark": true
   },
   "roots": {
     "gamma_1": 0.0000030229904988173044,
@@ -378,6 +386,172 @@
       ],
       "absolute_assertion_tolerance": 0.00001,
       "note": "The low-gamma profile-63 tail is mildly sensitive to small changes in the full spectral gap used to define tau_full; report precision is therefore rounded. This does not affect the gamma_2 diagnostics or the 1% tail-bound grid result."
+    }
+  },
+  "review_F": {
+    "status": "COMMITTED_CODE_DEEP_CI_PASS; PROTOCOL_CODE_PATH_PIN_AND_DOCUMENTED_COMMIT_CI_PENDING",
+    "generator_structure": {
+      "identities": {
+        "L_PP": "diag(0,0,0,-kappa)",
+        "L_PQ_L_QP": "identical under profile reversal and gamma-independent",
+        "L_QQ": "L_QQ(0)-gamma*I",
+        "Sigma": "Sigma(s;gamma)=Sigma_0(s+gamma)",
+        "K": "K(t;gamma)=exp(-gamma*t)*K_0(t)"
+      },
+      "max_residuals": {
+        "Lpp_expected_diagonal": 0,
+        "Lpq_gamma_independence": 0,
+        "Lqp_gamma_independence": 0,
+        "Lqq_uniform_gamma_shift": 0,
+        "Lpp_profile_invariance": 0,
+        "Lpq_profile_invariance": 0,
+        "Lqp_profile_invariance": 0,
+        "sigma_shift_identity": 0,
+        "kernel_shift_identity": 1.2608724488547887e-16,
+        "eigenbasis_condition_gamma_variation": 4.596323321948148e-14
+      },
+      "eigenbasis_condition_numbers": {
+        "36": 1.0208256540368088,
+        "63": 1.090383205659782
+      },
+      "K0_norm2": {
+        "36": 0.42677669529663675,
+        "63": 0.42677669529663675
+      }
+    },
+    "memory_envelope": {
+      "phase_independent_1pct_crossing_gamma": 0.000006360534698865044,
+      "phase_independent_envelope_at_crossing": 0.009999999999981891,
+      "phase_independent_envelope_at_6p36e6": 0.010001746169969019,
+      "gamma2_over_envelope_crossing": 40611.550735403835,
+      "dense_grid": {
+        "range": [
+          0.000001,
+          0.0001
+        ],
+        "points": 4000,
+        "strict_adjacent_sample_crossings": 523,
+        "review_reported_crossings": 522,
+        "note": "Endpoint/interval convention; not a physical observable."
+      },
+      "max_tail_at_gamma_1e-6": 0.051411959912738996,
+      "max_tail_after_gamma_6p309573e6": 0.009885710439903795,
+      "tail_at_gamma_1e4": 9.233725747035847e-15,
+      "shifted_501_grid_last_exceedance": {
+        "0.0000": 0.00000583445104273746,
+        "0.0085": 0.000005087448196446911,
+        "0.0170": 0.000005610479760324712,
+        "0.0255": 0.0000057213695465232676
+      },
+      "K0_norm2_profiles": {
+        "36": 0.42677669529663675,
+        "63": 0.42677669529663675
+      },
+      "eigenbasis_condition_numbers": {
+        "36": 1.020825654036834,
+        "63": 1.0903832056597822
+      },
+      "spectral_vs_expm_max_relative_error": 5.196330783362111e-9
+    },
+    "channel_responsibility": {
+      "method": {
+        "sigma_decomposition": "Sigma(0)=sum_c A_c; A_c=R_k/(-lambda_k)+R_kbar/(-lambda_kbar)",
+        "linear_identity": "DeltaT=sum_c 1^T M63^-1(A_c63-A_c36)M36^-1 p0",
+        "labels": "one-to-one maximum overlap of six positive-imaginary Q eigenmodes with six coherence pairs"
+      },
+      "gamma_1e6": {
+        "delta_T": -2299.279998313694,
+        "d_c": {
+          "12": 34698308.33672541,
+          "13": -7685.8116709458955,
+          "23": -596.9022410276242,
+          "01": -34666880.97158929,
+          "02": -25195.496701163465,
+          "03": -248.4345215636516
+        },
+        "ablation_sign_flip_channels": [
+          "01",
+          "02",
+          "03",
+          "12"
+        ],
+        "relative_sum_residual": 3.893412368278256e-15
+      },
+      "gamma_0p01": {
+        "delta_T": 19581.744318954527,
+        "d_c": {
+          "12": 101503.23364837414,
+          "13": -1404.488814251945,
+          "23": -13568.860015737317,
+          "01": -66558.65698586554,
+          "02": -408.84742154221414,
+          "03": 19.36390797607382
+        },
+        "ablation_sign_flip_channels": [
+          "23"
+        ],
+        "relative_sum_residual": 7.257577668112557e-15
+      },
+      "gamma_1": {
+        "delta_T": -210.79753147886015,
+        "d_c": {
+          "12": 341.4646997066379,
+          "13": 8.030035856038575,
+          "23": -495.6566999049383,
+          "01": -60.81930425205755,
+          "02": -3.817411908008247,
+          "03": 0.0011490234678505722
+        },
+        "ablation_sign_flip_channels": [
+          "01"
+        ],
+        "relative_sum_residual": 3.7487857124803125e-16
+      },
+      "gamma1_profile63_rho01": {
+        "lambda_real": -0.000008937600624925324,
+        "lambda_imag_abs": 6.020808734478203,
+        "dominant_coherence_weight": 0.9931026013655093,
+        "single_mode_sigma_term_norm2": 0.02066587382766071,
+        "conjugate_pair_sigma_norm2": 2.731785792954719e-7,
+        "pair_to_single_sigma_norm_ratio": 0.000013218825469157263,
+        "tail_ratio_at_tau_full": 0.027479334326685634
+      },
+      "interpretive_limits": [
+        "Collective signed balance with severe cancellation, not only adjacent coherences.",
+        "Ablation is nonlinear and distinct from d_c; no unique guilty channel.",
+        "Modal coherence labels depend on the selected Q basis and overlap convention."
+      ]
+    },
+    "committed_code_ci": {
+      "commit": "8b2e153b9e05e777df1c9b3b6b8f569901faa9d1",
+      "run_id": 47647683419,
+      "url": "https://github.com/IgorSabirov/ToV/actions/runs/47647683419",
+      "conclusion": "success",
+      "target_run_id": "RUN-20261206-47edb5671664",
+      "profile": "deep",
+      "assertions": "34/34 true",
+      "memory_rows": 1006,
+      "manifest_sha256": "70b9616cdc601737e9f388cf39b671e54663525969217b81c0341929f88be634",
+      "stdout_sha256": "80757fb3ff9c8d8a55f5f4055c6890f8a74946fff02acea1a97d25e0dfc000cb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifact_id": 15986444474,
+      "artifact_name": "research-runs-47647683419-1",
+      "artifact_size_bytes": 361488,
+      "artifact_zip_sha256": "58e19f50ef36b33a47f3319bde0384625ee42146365375fb151a9bc97a7fa601",
+      "affected_experiment_manifests": {
+        "total": 39,
+        "passed": 39,
+        "failed": 0
+      }
+    },
+    "unpacked_previous_ci": {
+      "commit": "52b6e3e93edbc5bae82de45011e27edb0d1fdb79",
+      "run_id": 47643218380,
+      "manifest_count": 39,
+      "all_passed": true,
+      "target_assertions": "25/25",
+      "target_memory_rows": 1006,
+      "archive_sha256": "30979ce2875bb32ca3cb0d06791cb922dd742fa72ea609e1c07a0597648f4c5c"
     }
   }
 }
