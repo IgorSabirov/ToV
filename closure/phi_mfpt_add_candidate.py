@@ -363,6 +363,11 @@ def run_candidate_audit() -> dict:
         "profile_63_fixed_boundary": profile_63,
         "full_reflection_of_profile_36": reflected_36,
         "fixed_boundary_reverse_profile": fixed_boundary_63,
+        "endpoint_feshbach_E0_diagonal_mismatch": {
+            "profile_36": endpoint_feshbach_diagonal_mismatch((3.0, 6.0)),
+            "profile_63": endpoint_feshbach_diagonal_mismatch((6.0, 3.0)),
+            "interpretation": "difference of endpoint diagonal self-energy shifts, not off-diagonal J_eff",
+        },
         "bare_bohr_comparison": {
             "profile_36": {"bare": bohr_36, "dominant_pair": pair_36, "group_mass_word": profile_36[2]["word"]},
             "profile_63": {"bare": bohr_63, "dominant_pair": pair_63, "group_mass_word": profile_63[2]["word"]},
