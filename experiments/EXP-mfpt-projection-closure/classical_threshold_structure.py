@@ -312,6 +312,159 @@ def run_classical_threshold_structure_audit(
           "Tq_minus_Tsink":tq-ratio("sink",ds,g,J0,KAPPA0),
           "predicted_Tq_minus_Tbare_limit":offset})
 
+    # Independent classical-generator check: the closed Tcl expression must
+    # equal the MFPT of the corresponding four-state Pauli birth-death chain.
+    def pauli_mfpt(dets: tuple[float, float], gamma: float, J: float,
+                   kappa: float, broaden_sink: bool) -> float:
+        delta = detuning_vector(dets)
+        widths = (gamma, gamma, gamma + (kappa / 2.0 if broaden_sink else 0.0))
+        rates = [
+            2.0 * J * J * width / (width * width + d * d)
+            for width, d in zip(widths, delta)
+        ]
+        generator = np.zeros((4, 4), dtype=float)
+        for site in range(4):
+            outgoing = 0.0
+            if site > 0:
+                generator[site, site - 1] = rates[site - 1]
+                outgoing += rates[site - 1]
+            if site < 3:
+                generator[site, site + 1] = rates[site]
+                outgoing += rates[site]
+            if site == 3:
+                outgoing += kappa
+            generator[site, site] = -outgoing
+        source = np.zeros(4, dtype=float)
+        source[0] = 1.0
+        occupation = np.linalg.solve(-generator, source)
+        return float(np.sum(occupation))
+
+    pauli_rows = []
+    for theta in (30.0, 60.0, 90.0):
+        angle = math.radians(theta)
+        norm = math.sqrt(54.0)
+        e1 = np.asarray((1.0, -1.0, 0.0)) / math.sqrt(2.0)
+        e2 = np.asarray((1.0, 1.0, -2.0)) / math.sqrt(6.0)
+        delta = norm * (math.cos(angle) * e1 + math.sin(angle) * e2)
+        dets = (float(delta[0]), float(delta[0] + delta[1]))
+        for gamma in (0.01, 1.0):
+            for broaden_sink in (False, True):
+                formula = ratio(
+                    "sink" if broaden_sink else "bare",
+                    dets, gamma, J0, KAPPA0
+                )
+                matrix = pauli_mfpt(dets, gamma, J0, KAPPA0, broaden_sink)
+                pauli_rows.append({
+                    "theta_deg": theta,
+                    "dets": [float(x) for x in dets],
+                    "gamma": gamma,
+                    "sink_broadened": broaden_sink,
+                    "formula_mfpt": formula,
+                    "pauli_matrix_mfpt": matrix,
+                    "relative_residual": abs(matrix - formula) / abs(formula),
+                })
+
+    # The small-gamma coefficient is the weighted quadratic detuning W.
+    small_gamma_rows = []
+    for theta in (30.0, 60.0, 90.0):
+        angle = math.radians(theta)
+        norm = math.sqrt(54.0)
+        e1 = np.asarray((1.0, -1.0, 0.0)) / math.sqrt(2.0)
+        e2 = np.asarray((1.0, 1.0, -2.0)) / math.sqrt(6.0)
+        delta = norm * (math.cos(angle) * e1 + math.sin(angle) * e2)
+        dets = (float(delta[0]), float(delta[0] + delta[1]))
+        W = weighted_detuning(dets)
+        scaled_classical = (
+            2.0 * J0 * J0 * 1e-6 * ratio("bare", dets, 1e-6, J0, KAPPA0)
+        )
+        small_gamma_rows.append({
+            "theta_deg": theta,
+            "bond_detunings": [float(x) for x in delta],
+            "weighted_W": W,
+            "scaled_Tcl": float(scaled_classical),
+            "relative_difference_from_W": abs(scaled_classical - W) / W,
+        })
+
+    # delta1/delta2 has a coordinate pole at theta=60 degrees; the physical
+    # Hamiltonian and full MFPT remain finite and smooth through that point.
+    pole_rows = []
+    for theta in (59.0, 59.9, 60.0, 60.1, 61.0):
+        angle = math.radians(theta)
+        norm = math.sqrt(54.0)
+        e1 = np.asarray((1.0, -1.0, 0.0)) / math.sqrt(2.0)
+        e2 = np.asarray((1.0, 1.0, -2.0)) / math.sqrt(6.0)
+        delta = norm * (math.cos(angle) * e1 + math.sin(angle) * e2)
+        dets = (float(delta[0]), float(delta[0] + delta[1]))
+        q_coordinate = (
+            float(delta[0] / delta[1]) if abs(float(delta[1])) > 1e-12
+            else None
+        )
+        pole_rows.append({
+            "theta_deg": theta,
+            "bond_detunings": [float(x) for x in delta],
+            "delta1_over_delta2": q_coordinate,
+            "Tq_gamma_0p01": float(qsolve(dets, 0.01, J0, KAPPA0)),
+        })
+    pole_mfpts = [row["Tq_gamma_0p01"] for row in pole_rows]
+    pole_adjacent_relative_jumps = [
+        abs(pole_mfpts[i + 1] - pole_mfpts[i])
+        / (0.5 * (pole_mfpts[i + 1] + pole_mfpts[i]))
+        for i in range(len(pole_mfpts) - 1)
+    ]
+
+    # Global energy reversal H -> -H is a symmetry of the full MFPT.
+    # Reflecting only the middle bond difference is a different profile and
+    # is retained as a negative control, not called a symmetry.
+    sign_profile = (float(1.0), float(1.5))
+    sign_reversed = (-sign_profile[0], -sign_profile[1])
+    middle_reflected = (
+        sign_profile[0], 2.0 * sign_profile[0] - sign_profile[1]
+    )
+    sign_t = float(qsolve(sign_profile, 0.01, J0, KAPPA0))
+    sign_t_reversed = float(qsolve(sign_reversed, 0.01, J0, KAPPA0))
+    middle_reflected_t = float(qsolve(middle_reflected, 0.01, J0, KAPPA0))
+    global_sign_relative_residual = (
+        abs(sign_t - sign_t_reversed) / abs(sign_t)
+    )
+    middle_reflection_relative_change = (
+        abs(middle_reflected_t - sign_t) / abs(sign_t)
+    )
+
+    # At (d1,d2)=(3,6), broadening the terminal bond by kappa/2 changes
+    # its contribution to the classical MFPT by an amount that is exactly
+    # the full bare-vs-broadened classical MFPT difference.
+    sink_test_dets = (3.0, 6.0)
+    sink_test_gamma = 0.01
+    bare_rates = (
+        2.0 * J0 * J0 * sink_test_gamma
+        / (sink_test_gamma**2 + 6.0**2)
+    )
+    broadened_width = sink_test_gamma + KAPPA0 / 2.0
+    broadened_rate = (
+        2.0 * J0 * J0 * broadened_width
+        / (broadened_width**2 + 6.0**2)
+    )
+    last_bond_wait_reduction = 3.0 * (
+        1.0 / bare_rates - 1.0 / broadened_rate
+    )
+    classical_broadening_difference = (
+        ratio("bare", sink_test_dets, sink_test_gamma, J0, KAPPA0)
+        - ratio("sink", sink_test_dets, sink_test_gamma, J0, KAPPA0)
+    )
+    sink_broadening_diagnostic = {
+        "profile": list(sink_test_dets),
+        "gamma": sink_test_gamma,
+        "delta3": -6.0,
+        "bare_terminal_rate": bare_rates,
+        "sink_broadened_terminal_rate": broadened_rate,
+        "terminal_rate_ratio_sink_over_bare": broadened_rate / bare_rates,
+        "terminal_bond_wait_reduction": last_bond_wait_reduction,
+        "classical_MFPT_bare_minus_sink": classical_broadening_difference,
+        "relative_decomposition_residual": abs(
+            last_bond_wait_reduction - classical_broadening_difference
+        ) / abs(classical_broadening_difference),
+    }
+
     def upper_band_peak(kind: str, kappa: float) -> tuple[float, float]:
         # The transition is an interior tangency near gamma~10. Use a log grid
         # to bracket the local maximum, then refine its location continuously.
@@ -358,6 +511,27 @@ def run_classical_threshold_structure_audit(
 
     small_gap=small[0]["secular_c_star_quantum"]/small[0]["secular_c_pred_sink_vs_bare"]
     assertions={
+      "classical_bond_formula_equals_pauli_generator_MFPT":(
+        max(row["relative_residual"] for row in pauli_rows) < 1e-10
+      ),
+      "small_gamma_classical_coefficient_equals_weighted_W":(
+        max(row["relative_difference_from_W"] for row in small_gamma_rows) < 1e-8
+      ),
+      "delta1_over_delta2_pole_is_not_a_MFPT_singularity":(
+        all(math.isfinite(value) for value in pole_mfpts)
+        and max(pole_adjacent_relative_jumps) < 0.02
+        and pole_rows[2]["delta1_over_delta2"] is None
+      ),
+      "full_MFPT_is_invariant_under_global_energy_reversal":(
+        global_sign_relative_residual < 1e-12
+      ),
+      "middle_difference_reflection_is_a_distinct_profile":(
+        middle_reflection_relative_change > 0.01
+      ),
+      "terminal_sink_broadening_decomposes_classical_MFPT_exactly":(
+        sink_broadening_diagnostic["terminal_rate_ratio_sink_over_bare"] > 50.0
+        and sink_broadening_diagnostic["relative_decomposition_residual"] < 1e-10
+      ),
       "matched_source_side_swaps_preserve_terminal_and_unordered_detunings":all(
         x["same_terminal_abs_detuning"] and x["same_sorted_absolute_bond_detunings"]
         for x in matched_source_side_swaps),
@@ -403,6 +577,25 @@ def run_classical_threshold_structure_audit(
         next(x for x in krows if x["kappa"]==1)["sink_persistent_boundary"]=="ratio_equals_0.9"
     }
     return {"audit":"classical-threshold-deconfounding-and-singular-limits-v2",
+      "classical_model_invariants":{
+        "pauli_generator_crosscheck":pauli_rows,
+        "small_gamma_weighted_W":small_gamma_rows,
+        "smooth_MFPT_through_delta_ratio_pole":{
+          "rows":pole_rows,
+          "max_adjacent_relative_jump":float(max(pole_adjacent_relative_jumps)),
+        },
+        "global_sign_symmetry":{
+          "profile":list(sign_profile),
+          "global_reversal":list(sign_reversed),
+          "Tq":sign_t,
+          "Tq_global_reversal":sign_t_reversed,
+          "relative_residual":global_sign_relative_residual,
+          "middle_difference_reflection":list(middle_reflected),
+          "Tq_middle_difference_reflection":middle_reflected_t,
+          "relative_change_under_middle_difference_reflection":middle_reflection_relative_change,
+        },
+        "terminal_sink_broadening":sink_broadening_diagnostic,
+      },
       "fixed_terminal_bond_source_side_scan":{"J":J0,"kappa":KAPPA0,"rows":fixed},
       "matched_source_side_swaps":matched_source_side_swaps,
       "same_terminal_same_multiset_permutation_ratio":float(same_sink_permutation_ratio),
@@ -437,6 +630,33 @@ def run_classical_threshold_structure_audit(
 def reference_payload(r: dict[str, Any]) -> dict[str, Any]:
     return {
       "audit":r["audit"],
+      "classical_model_invariants":{
+        "pauli_generator_crosscheck":[
+          [x["theta_deg"],x["gamma"],x["sink_broadened"],x["relative_residual"]]
+          for x in r["classical_model_invariants"]["pauli_generator_crosscheck"]
+        ],
+        "small_gamma_weighted_W":[
+          [x["theta_deg"],x["weighted_W"],x["scaled_Tcl"],x["relative_difference_from_W"]]
+          for x in r["classical_model_invariants"]["small_gamma_weighted_W"]
+        ],
+        "smooth_MFPT_through_delta_ratio_pole":{
+          "max_adjacent_relative_jump":r["classical_model_invariants"]["smooth_MFPT_through_delta_ratio_pole"]["max_adjacent_relative_jump"],
+          "rows":[
+            [x["theta_deg"],x["delta1_over_delta2"],x["Tq_gamma_0p01"]]
+            for x in r["classical_model_invariants"]["smooth_MFPT_through_delta_ratio_pole"]["rows"]
+          ],
+        },
+        "global_sign_symmetry":{
+          "relative_residual":r["classical_model_invariants"]["global_sign_symmetry"]["relative_residual"],
+          "relative_change_under_middle_difference_reflection":r["classical_model_invariants"]["global_sign_symmetry"]["relative_change_under_middle_difference_reflection"],
+        },
+        "terminal_sink_broadening":{
+          "terminal_rate_ratio_sink_over_bare":r["classical_model_invariants"]["terminal_sink_broadening"]["terminal_rate_ratio_sink_over_bare"],
+          "terminal_bond_wait_reduction":r["classical_model_invariants"]["terminal_sink_broadening"]["terminal_bond_wait_reduction"],
+          "classical_MFPT_bare_minus_sink":r["classical_model_invariants"]["terminal_sink_broadening"]["classical_MFPT_bare_minus_sink"],
+          "relative_decomposition_residual":r["classical_model_invariants"]["terminal_sink_broadening"]["relative_decomposition_residual"],
+        },
+      },
       "matched_source_side_swaps":[
         [*x["profiles"][0],*x["profiles"][1],x["threshold_ratio_max_over_min"]]
         for x in r["matched_source_side_swaps"]
