@@ -23,6 +23,7 @@ from classical_threshold_scan import run_classical_threshold_scan, validate_refe
 from classical_threshold_structure import (run_classical_threshold_structure_audit, validate_reference_files as validate_structure_reference_files)
 from schur_series import run_schur_series_audit
 from laplace_memory_sweep import run_laplace_memory_sweep, public_laplace_memory_summary
+from two_level_limit_scan import run_two_level_limit_scan
 
 HERE = Path(__file__).resolve().parent
 J0 = 0.25
@@ -746,6 +747,12 @@ def main(profile):
         for key, value in laplace_memory_sweep_result["assertions"].items()
     })
 
+    two_level_limit_scan_result = run_two_level_limit_scan(profile, include_raw=False)
+    assertions.update({
+        f"two_level_limit_{key}": value
+        for key, value in two_level_limit_scan_result["assertions"].items()
+    })
+
     review_contracts = run_projection_contracts(HERE)
     assertions.update(review_contracts['assertions'])
 
@@ -837,6 +844,19 @@ def main(profile):
                 "neither identifies one uniquely causal coherence."
             ),
         },
+        "two_level_limit_scan_audit": {
+            "record": two_level_limit_scan_result["record"],
+            "model": two_level_limit_scan_result["model"],
+            "two_level_reference": two_level_limit_scan_result["two_level_reference"],
+            "scan_grid": two_level_limit_scan_result["scan_grid"],
+            "max_errors": two_level_limit_scan_result["max_errors"],
+            "assertions": two_level_limit_scan_result["assertions"],
+            "case_summaries": [
+                {key: value for key, value in row.items()
+                 if key not in ("frequency_anchors", "kernel_anchors")}
+                for row in two_level_limit_scan_result["case_summaries"]
+            ],
+        },
         "laplace_memory_sweep_audit": laplace_memory_audit,
         "memory_kernel_audit": {
             "projection": "P = diagonal populations (4 components); Q = coherences (12 components)",
@@ -866,6 +886,7 @@ def main(profile):
                 "does not establish a phase transition at either MFPT crossing",
                 "does not identify the toy chain with a biological, cosmological or vacuum system",
                 "large-N scaling and mediator exponents from prior notes are user-reported, not rerun here",
+                "the N=2..8 comparison uses a static E=0 Hilbert Feshbach surrogate; it is not exact elimination of dissipative mediators and does not prove an N-to-infinity limit",
                 "the sink-broadened classical model is an approximation, not exact Liouvillian elimination",
             ],
         },

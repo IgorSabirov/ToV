@@ -1779,3 +1779,44 @@ E(t)=\sum_j\|R_j\|_2e^{\Re(\lambda_j)t},\qquad
 На первом MFPT-корне профиль (6,3) сохраняет измеримый хвост в выбранной норме и на шкале полного спектрального затухания; зеркальный профиль (3,6) на той же шкале уже имеет практически исчезнувший хвост. На втором MFPT-корне оба хвоста практически исчезают. Следовательно, «величина памяти» зависит не только от γ, но и от порядка детюнингов по позициям цепочки и выбранной операционной временной шкалы.
 
 Это не превращает 1%-ную огибающую в универсальную критическую γ, а (\|K(t)\|_2) — в вероятность или строгую оценку ошибки MFPT. Уже установленный факт сохранения среднего MFPT оператором (L_{\rm eff}(0)) остаётся отдельным утверждением: здесь добавлена динамика (L_{\rm eff}(s)) и (K(t)), но не заявляется, что длительная память необходима для двух MFPT-пересечений. Объект остаётся конечной четырёхузловой безразмерной открытой квантовой моделью; выводы не переносятся автоматически на биологию, космологию, ADD или ToV.
+
+
+## 27. Endpoint projection and two-level limit scan (2026-12-06)
+
+### 27.1. Fixed projection and comparator
+
+To compare different chain lengths with the same reduced dimension, the retained sector is now
+\[
+P=\{|0\rangle\langle0|,\ |N-1\rangle\langle N-1|\},
+\]
+so \(P\) contains only the two endpoint populations. The complementary sector \(Q\) contains all other \(N^2-2\) Liouville components: mediator populations and every coherence. Thus each exact projected operator and kernel is \(2\times2\):
+\[
+L_{\rm eff}^{(N)}(s)=L_{PP}+L_{PQ}(sI_Q-L_{QQ})^{-1}L_{QP},
+\qquad
+K_N(t)=L_{PQ}e^{tL_{QQ}}L_{QP}.
+\]
+The generator is the full single-excitation nearest-neighbour Lindbladian on \(N\) sites, with onsite profile \((0,\Delta,\ldots,\Delta,0)\), uniform \(J=1\), site-basis dephasing \(\gamma\) on every site and a terminal sink \(\kappa=\gamma/2\).
+
+The comparator is not another exact Liouville projection. It is the static Hilbert-space Feshbach matrix at energy \(E=0\),
+\[
+H_F(0)=H_{PP}+H_{PQ}(0-H_{QQ})^{-1}H_{QP},
+\]
+followed by adding endpoint dephasing and the terminal sink to the resulting two-site Hamiltonian. This construction is a transparent static two-level surrogate; it does not exactly eliminate the dissipative dynamics of internal sites. At \(N=2\) there are no internal sites and the comparison is exact.
+
+### 27.2. Scan design and reproducibility
+
+The deep grid covers \(N=2,\ldots,8\), \(\Delta\in\{2,3,4,5,6,8,10\}\), \(\gamma\in\{10^{-4},10^{-2},0.05,0.2,1\}\), \(J=1\), \(\kappa=\gamma/2\). For \(N=2\), the first \(\Delta\) entry is used because detuning is absent. This gives 215 parameter cases. Frequency scans use \(s/J=u\), \(u=0\) plus 37 logarithmic points on each of the positive real and positive imaginary axes, for 16,340 rows. Time scans combine \(Jt\in[0,20]\) at step 0.05 with 101 logarithmic points in \(t/\tau_{\rm full}\in[10^{-6},10^2]\) and anchors at 0.1, 1 and 3, yielding 108,360 kernel rows.
+
+For frequency dependence the report stores the full complex \(2\times2\) matrices of \(L_{\rm eff}^{(N)}(s)\) and the two-level comparator. For the memory scan it stores the absolute norms, each norm divided by its own \(||K(0)||_2\), the normalized matrix distance, and the sum-of-modal-norms envelope. The exact spectral reconstruction is checked against direct matrix exponentiation. The checked-in compact overview is \`TWO_LEVEL_LIMIT_SCAN_OVERVIEW.json\`; the runnable raw exporter is \`two_level_limit_scan.py\`.
+
+### 27.3. Numerical results
+
+All eight registered controls pass. The maximum condition number of the \(Q\)-block eigenvector matrix is 17.2875; the largest discrepancy between spectral \(K_N(t)\) and direct \(e^{tL_{QQ}}\), normalized by \(||K(0)||_2\), is \(7.20\times10^{-14}\). The greatest sampled violation of the modal triangle envelope is below \(8\times10^{-16}\). The \(N=2\) full and surrogate \(L_{\rm eff}(s)\), \(K(t)\), and initial kernel norms agree to zero reported double-precision error.
+
+At \(\Delta=6,\gamma=0.01\), the static \(s=0\) relative errors for \(N=3,\ldots,8\) are 4.7543%, 9.8149%, 4.8949%, 10.8445%, 11.8661% and 11.9018%. At \(\Delta=10\), the errors for the same sizes are 1.7601%, 2.8277%, 3.8901%, 4.3825%, 4.3889% and 4.3890%: the sequence approaches a nonzero plateau over the scanned range, not zero. At \(\Delta=2\), it instead rises from 31.03% at \(N=3\) to 99.13% at \(N=8\). Therefore no uniform convergence to this static two-level surrogate is supported across the tested detunings.
+
+For \(\Delta=6,\gamma=0.01\), the static Feshbach coupling shrinks from \(J_{\rm eff}=1/6\) at \(N=3\) to \(2.476\times10^{-5}\) at \(N=8\). In contrast, the exact endpoint-projected \(||K_N(0)||_2\) remains tied to the bare endpoint-to-mediator bond. Its ratio to the surrogate \(||K_2(0)||_2\) grows from 18 at \(N=3\) to \(8.157\times10^8\) at \(N=8\). The maximum normalized kernel-shape distance over the declared time grid remains about 1.87–1.92 for \(N=3,\ldots,8\). These are complementary diagnostics: normalization does not remove the enormous absolute-scale mismatch.
+
+### 27.4. Interpretation boundary
+
+The present result is a finite-size comparison between an exact open-system endpoint Schur projection and a static Hamiltonian Feshbach surrogate. Its conclusion is negative but bounded: over \(N=2,\ldots,8\), the surrogate does not uniformly reproduce the frequency-dependent endpoint operator or its memory kernel, and the zero-frequency discrepancy does not generally vanish with N in the tested grid. This does not establish a theorem about \(N\to\infty\), nor does it rule out a better frequency-dependent or dissipative two-level effective model. The comparator is deliberately limited to \(E=0\); its mismatch must not be reported as a failure of every possible two-level reduction.
