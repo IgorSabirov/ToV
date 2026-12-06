@@ -9,6 +9,7 @@ from scipy.integrate import quad
 from scipy.linalg import solve as scipy_solve
 from r135_add_engine import run_lengths as r135_engine_run_lengths
 from r135_extended_audit import run_audit as run_r135_extended_audit
+from r135_counting_scope_audit import run_audit as run_r135_counting_scope_audit
 
 J, KAPPA = 0.25, 1.0
 
@@ -221,6 +222,7 @@ def run_projection_contracts(experiment_dir):
     r135=r135_control(root/"prior"/"R135_REFERENCE.json")
     r135_extended=run_r135_extended_audit()
     r135_extended_reference=json.loads((root/"R135_EXTENDED_AUDIT.json").read_text(encoding="utf-8"))
+    r135_scope=run_r135_counting_scope_audit(root/"prior"/"R135_REFERENCE.json")
     assertions={
       "review_A_mfpt_hidden_middle_reproduced":(
         abs(middle["36"]["T_full"]-18600.737107126028)<2e-7
@@ -293,13 +295,39 @@ def run_projection_contracts(experiment_dir):
       "review_R135_21_21_bounded_search_is_nonidentifying":(
         r135_extended["small_integer_21_21_search"]["cyclic"]["vectors_returning_21_21"]==406
         and r135_extended["small_integer_21_21_search"]["linear_nonoverlap"]["vectors_returning_21_21"]==198
-        and r135_extended["small_integer_21_21_search"]["linear_overlap"]["vectors_returning_21_21"]==208)}
+        and r135_extended["small_integer_21_21_search"]["linear_overlap"]["vectors_returning_21_21"]==208),
+      "review_R135_scope_long_displaced_counts":(
+        r135_scope["long_pair"]["displaced_three_point"]=={"equal":576,"total":576,"all_equal":True}
+        and r135_scope["long_pair"]["displaced_four_point"]=={"equal":10272,"total":13824,"all_equal":False}
+        and r135_scope["long_pair"]["contiguous_kgram_equality"]=={"1":True,"2":True,"3":True,"4":False}),
+      "review_R135_scope_short_pair_is_not_full_displaced_triple_match":(
+        r135_scope["short_pair"]["displaced_three_point"]=={"equal":22,"total":64,"all_equal":False}
+        and r135_scope["short_pair"]["N011_offsets_013"]==[1,0]),
+      "review_R135_scope_binary_Mminus_counterexample":(
+        r135_scope["binary_Mminus_counterexample"]["observables"]["N1212"]==2
+        and r135_scope["binary_Mminus_counterexample"]["observables"]["N2121"]==1
+        and r135_scope["binary_Mminus_counterexample"]["observables"]["M_minus"]==1),
+      "review_R135_scope_Mplus_period_two_not_generic_alternation":(
+        r135_scope["Mplus_period_two_scope_control"]["observables"]["M_plus"]==0
+        and abs(r135_scope["Mplus_period_two_scope_control"]["graph_invariants"]["J_w"]-math.sqrt(3)/2)<1e-12),
+      "review_R135_scope_J_and_I_structural_blindness":(
+        all(abs(x["J_w"])<1e-12 and abs(x["I_w"])<1e-12
+            for x in r135_scope["long_pair"]["graph_invariants"])
+        and all(abs(x["mean_trace"][0]+0.5)<1e-12
+                for x in r135_scope["long_pair"]["graph_invariants"])),
+      "review_R135_scope_cyclic_relabel_M_invariance":(
+        r135_scope["cyclic_relabel_M_controls"]["all_three_relabels_equal"]
+        and r135_scope["cyclic_relabel_M_controls"]["relabelled_Mplus_Mminus"]==[[4,0],[4,0],[4,0]]),
+      "review_R135_scope_four_positive_shift_length_control":(
+        r135_scope["four_forward_shift_trace_without_closure"]==
+        {"L4_word_2121":2.0,"L8_word_21210000":0.0,"L24_first_witness":0.0})}
     return {"contract":"PROJECTION_CLOSURE_REVIEW_A_TO_D",
       "status":"EXECUTABLE_BOUNDED_MATHEMATICAL_CONTROLS","assertions":assertions,
       "MFPT_middle_population_and_solver":{"profiles_gamma_0p01":middle,"solver_gamma_1_profile_36":solver},
       "G9_same_Jeff_reversal_pairs":g9,"clock_endpoint_vs_path":clock,
       "R135_low_vs_four_point":r135,"exact_cycle":cycle,
       "R135_extended_dynamics":r135_extended,
+      "R135_counting_scope_audit":r135_scope,
       "R135_counting_contract":{
         "source":"vm-lab@008436d070a4fa31e43dc7e67975af12e8ad91b8:analysis/R135_PHYSICAL_SECTOR_X_20261120/REPORT.md §4",
         "N_abab":"cyclic directed consecutive four-word count; each of L start sites contributes once",
