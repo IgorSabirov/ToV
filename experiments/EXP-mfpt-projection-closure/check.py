@@ -526,6 +526,53 @@ def main(profile):
             and memory_first_after is not None
             and memory_first_after < root2 / 1000.0
         ),
+        "memory_kernel_numeric_reference_values_reproduced": (
+            abs(
+                memory_root_diagnostics["gamma_1_profile_63"][
+                    "kernel_norm_ratio_at_1_tau_full"
+                ] - 0.027479334326685634
+            ) < 1e-7
+            and abs(
+                memory_root_diagnostics["gamma_2_profile_36"][
+                    "lambda_coherence_over_full"
+                ] - 434.1749625802601
+            ) < 1e-5
+            and abs(
+                memory_root_diagnostics["gamma_2_profile_63"][
+                    "lambda_coherence_over_full"
+                ] - 416.4762476512468
+            ) < 1e-5
+            and abs(
+                memory_root_diagnostics["gamma_2_profile_36"][
+                    "epsilon_sigma_at_full_gap"
+                ] - 0.0021455946046004576
+            ) < 1e-9
+            and abs(
+                memory_root_diagnostics["gamma_2_profile_63"][
+                    "epsilon_sigma_at_full_gap"
+                ] - 0.001075209219600966
+            ) < 1e-9
+            and abs(
+                math.log10(
+                    memory_root_diagnostics["gamma_2_profile_36"][
+                        "kernel_norm_ratio_at_1_tau_full"
+                    ]
+                ) - math.log10(5.947127902124388e-190)
+            ) < 1e-5
+            and abs(
+                math.log10(
+                    memory_root_diagnostics["gamma_2_profile_63"][
+                        "kernel_norm_ratio_at_1_tau_full"
+                    ]
+                ) - math.log10(7.283289816867362e-182)
+            ) < 1e-5
+            and abs(
+                memory_last_exceedance / 5.83445104273746e-6 - 1.0
+            ) < 1e-8
+            and abs(
+                memory_first_after / 6.309573444801943e-6 - 1.0
+            ) < 1e-8
+        ),
     }
 
     review_contracts = run_projection_contracts(HERE)

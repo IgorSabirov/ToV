@@ -560,3 +560,8 @@ Deep-профиль запускает 501-точечный логарифмич
 Поэтому **длительная не-марковская память не является необходимым объяснением изменения знака среднего MFPT**. Скрытые когерентности по-прежнему существенны: их интегральный вклад `Sigma(0)` задаёт точный эффективный оператор населённостей. Но это статический zero-frequency вклад исключённого сектора, а не доказательство того, что медленно затухающий хвост `K(t)` вызывает второе пересечение.
 
 Итог: этот конкретный фальсификатор отвергает совпадение `gamma_c2` с порогом затухания динамической памяти при заявленной норме и шкале. Он не опровергает вклад когерентностей в `Sigma(0)` и не устанавливает альтернативный микроскопический механизм профильной зависимости.
+
+
+## 14. Committed CI and retained run payload
+
+Commit `84347a08fe9b27281624d26c7394ce59b30afb69` completed GitHub Actions Research integrity run `47642346978` with conclusion `success`; all steps passed, including `Run affected experiments`, which selected the declared `deep` PR profile. The next PR-gate revision additionally asserts the numerical anchor values printed above and uploads `build/runs/` as a GitHub Actions artifact (14-day retention), so stdout, stderr and the immutable run manifest are retained alongside the commit-level CI result.

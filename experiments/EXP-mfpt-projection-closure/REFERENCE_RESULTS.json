@@ -2,7 +2,7 @@
   "schema_version": 1,
   "experiment": "EXP-mfpt-projection-closure",
   "execution_profile": "deep",
-  "execution_status": "LOCAL_REFERENCE_PASS; COMMITTED_BRANCH_CI_PENDING",
+  "execution_status": "PREVIOUS_COMMITTED_DEEP_CI_PASS; CURRENT_HEAD_REVERIFICATION_WITH_ARTIFACT_PENDING",
   "assertions": {
     "two_root_values_reproduced": true,
     "two_sign_changes_in_deep_scan": true,
@@ -24,7 +24,8 @@
     "review_D_R135_all_three_point_displacements_equal": true,
     "review_D_R135_four_point_Mplus_distinguishes": true,
     "review_D_exact_cycle_state_only_clock_no_go": true,
-    "review_R135_upstream_dynamic_reference_pinned": true
+    "review_R135_upstream_dynamic_reference_pinned": true,
+    "memory_kernel_numeric_reference_values_reproduced": true
   },
   "roots": {
     "gamma_1": 0.0000030229904988173044,
@@ -167,7 +168,14 @@
       "assertions": "9/9 true",
       "byte_identical_to_new_committed_entry_script": "not asserted"
     },
-    "authoritative_verification": "Exact updated branch blobs require a successful GitHub Actions PR gate."
+    "authoritative_verification": "Exact updated branch blobs require a successful GitHub Actions PR gate.",
+    "committed_branch_ci": {
+      "commit": "84347a08fe9b27281624d26c7394ce59b30afb69",
+      "workflow_run_id": 47642346978,
+      "conclusion": "success",
+      "url": "https://github.com/IgorSabirov/ToV/actions/runs/47642346978",
+      "note": "This run executed the committed memory-kernel implementation and passed the deep experiment; detailed run output was not retained as an artifact. The next run uploads build/runs and checks the numerical anchor values explicitly."
+    }
   },
   "review_addendum": {
     "contract": "PROJECTION_CLOSURE_REVIEW_A_TO_D",
@@ -227,7 +235,7 @@
     "scope": "Independent bounded mathematical controls; no shared physical mechanism or Q10 closure inferred."
   },
   "memory_kernel_audit": {
-    "status": "PRECOMMIT_NUMERICAL_REFERENCE; COMMITTED_BRANCH_DEEP_CI_PENDING",
+    "status": "COMMITTED_BRANCH_DEEP_CI_PASS_ON_84347; NUMERIC_ANCHORS_AND_ARTIFACT_UPLOAD_PENDING_CURRENT_HEAD",
     "projection": {
       "P": "four diagonal populations",
       "Q": "twelve off-diagonal coherences"
