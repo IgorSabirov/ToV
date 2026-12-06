@@ -32,6 +32,15 @@ jobs:
       - name: Install readers for the original figure files
         if: inputs.experiment == 'EXP-figure16-raster' && inputs.profile == 'deep'
         run: python3 -m pip install -r experiments/EXP-figure16-raster/requirements-deep.txt
+      - name: Install SymPy for exact coherent-limit derivation
+        if: inputs.experiment == 'EXP-mfpt-input-residence-scaling'
+        run: python3 -m pip install -r experiments/EXP-mfpt-input-residence-scaling/requirements-symbolic.txt
+      - name: Run exact gamma-zero rational and symbolic receipts
+        if: inputs.experiment == 'EXP-mfpt-input-residence-scaling'
+        run: |
+          mkdir -p build/runs
+          python3 experiments/EXP-mfpt-input-residence-scaling/gamma0_exact.py --json build/runs/gamma0_exact_results.json --csv build/runs/gamma0_exact_data.csv
+          python3 experiments/EXP-mfpt-input-residence-scaling/derive_symbolic.py --json build/runs/gamma0_symbolic_derivation.json
       - env:
           EXP: ${{ inputs.experiment }}
           PROFILE: ${{ inputs.profile }}
