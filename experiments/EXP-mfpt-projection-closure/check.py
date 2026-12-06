@@ -19,6 +19,7 @@ from scipy.linalg import eigvals
 from projection_contracts import run_projection_contracts
 from memory_kernel import memory_kernel, memory_kernel_diagnostics
 from channel_responsibility import (channel_responsibility, evaluate_memory_tail_envelope, generator_structure_audit, memory_envelope_scan, prepare_memory_kernel_spectrum, reconstruct_memory_kernel)
+from classical_threshold_scan import run_classical_threshold_scan
 
 HERE = Path(__file__).resolve().parent
 J0 = 0.25
@@ -519,6 +520,20 @@ def main(profile):
         (HERE / "prior_observations.json").read_text(encoding="utf-8")
     )
 
+    # Ten fixed-norm profile shapes; the primary classical formula is the
+    # unbroadened bond-rate model from this experiment. The sink-broadened
+    # variant is evaluated separately as a sensitivity control.
+    classical_threshold_scan = run_classical_threshold_scan(
+        quantum_solver=lambda dets, gamma, J, kappa: mfpt(dets, gamma, J, kappa)[0],
+        bond_classical_solver=lambda dets, gamma, J, kappa: classical_mfpt(
+            dets, gamma, J, kappa, mode="bond"
+        ),
+        sink_broadened_solver=lambda dets, gamma, J, kappa: (
+            classical_mfpt_sink_broadened(dets, gamma, J, kappa)
+        ),
+        profile=profile,
+    )
+
     assertions = {
         "two_root_values_reproduced": (
             abs(root1 / 3.022990498817267e-6 - 1) < 2e-8
@@ -683,6 +698,7 @@ def main(profile):
             ) < 1e-8
         ),
     }
+    assertions.update(classical_threshold_scan["assertions"])
 
     review_contracts = run_projection_contracts(HERE)
     assertions.update(review_contracts['assertions'])
@@ -707,6 +723,7 @@ def main(profile):
         },
         "assertions": assertions,
         "projection_contracts": review_contracts,
+        "classical_threshold_scan_audit": classical_threshold_scan,
         "gamma_table": table,
         "prior_observations": prior_observations,
         "roots": {
