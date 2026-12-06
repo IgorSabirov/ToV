@@ -24,7 +24,7 @@ jobs:
           persist-credentials: false
       - name: Install dependencies for numerical experiments
         if: >-
-          contains(fromJSON('["EXP-add-contact-law","EXP-bbn-binding-feedback","EXP-bbn-binding-response","EXP-port-null-projection","EXP-figure16-raster","EXP-contact-recoil","EXP-contact-shell-comparison","EXP-total-source-delay","EXP-source-jump-delay","EXP-registered-contact"]'), inputs.experiment)
+          contains(fromJSON('["EXP-add-contact-law","EXP-bbn-binding-feedback","EXP-bbn-binding-response","EXP-port-null-projection","EXP-figure16-raster","EXP-contact-recoil","EXP-mfpt-projection-closure","EXP-contact-shell-comparison","EXP-total-source-delay","EXP-source-jump-delay","EXP-registered-contact"]'), inputs.experiment)
         run: |
           python3 -m venv "$RUNNER_TEMP/tov-numerics"
           "$RUNNER_TEMP/tov-numerics/bin/pip" install -r requirements-ci.txt
