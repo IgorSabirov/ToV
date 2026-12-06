@@ -7,6 +7,7 @@ from pathlib import Path
 import numpy as np
 from scipy.integrate import quad
 from scipy.linalg import solve as scipy_solve
+from r135_add_engine import run_lengths as r135_engine_run_lengths
 
 J, KAPPA = 0.25, 1.0
 
@@ -159,13 +160,18 @@ def r135_control(path):
         rows.append({"word":"".join(map(str,w)),**obs,
           "N011_offsets_013":samples(w,(0,1,3))[(0,1,1)]})
     lengths=[x["lengths"] for x in ref["R131_24"]["rows"]]
+    engine_lengths = [
+        r135_engine_run_lengths(w, eps=(1,-1), steps=2) for w in words
+    ]
     # R135's short mirror witness is an explicit sign control for n_→/n_←.
     short_ref = ref.get("short_directional_control", {})
     short_words = [tuple(map(int,row["word"])) for row in short_ref.get("rows",[])]
     short_rows = []
     for w in short_words:
         obs = r135_cyclic_word_observables(w)
-        short_rows.append({"word":"".join(map(str,w)),**obs})
+        engine_path = r135_engine_run_lengths(w, eps=(1,), steps=4)
+        short_rows.append({"word":"".join(map(str,w)),**obs,
+                           "engine_lengths":engine_path})
     return {"all_three_point_displacements_equal":triple_equal,
       "contiguous_1_2_3_gram_marginals_equal":contiguous_equal,
       "three_point_displacement_comparisons":n*n,"rows":rows,
@@ -173,7 +179,16 @@ def r135_control(path):
       "operator_trace_N2121_max_abs_residual":max(trace_residuals,default=0.0),
       "short_directional_control":short_rows,
       "upstream_ADD_event_lengths":lengths,
-      "upstream_ADD_event_lengths_status":"PINNED_UPSTREAM_REFERENCE_NOT_RERUN_BY_THIS_TOV_SCRIPT",
+      "rerun_ADD_event_lengths":engine_lengths,
+      "ADD_event_lengths_rerun_matches_pinned_reference":engine_lengths==lengths,
+      "ADD_engine_source":{
+        "repository":"IgorSabirov/vm-lab",
+        "commit":"008436d070a4fa31e43dc7e67975af12e8ad91b8",
+        "path":"analysis/ADD_NEIGHBOR_SYNTHESIS_20261117/verify.py",
+        "git_blob_sha1":"f60f2f07bdedaac5ecd8557bb4b85b08d9d7b951",
+        "sha256":"d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      "upstream_ADD_event_lengths_status":"RERUN_FROM_PINNED_UPSTREAM_TRANSITION_PRIMITIVES",
       "upstream_reference_record_valid":lengths==[[24,19,23],[24,19,24]]}
 
 def g9_control(path):
@@ -241,6 +256,11 @@ def run_projection_contracts(experiment_dir):
         and [r["n_left"] for r in r135["short_directional_control"]]==[0,1]
         and [r["M_plus"] for r in r135["short_directional_control"]]==[1,1]
         and [r["M_minus"] for r in r135["short_directional_control"]]==[1,-1]),
+      "review_D_R135_add_engine_reproduces_L2_event_lengths":(
+        r135["rerun_ADD_event_lengths"]==[[24,19,23],[24,19,24]]
+        and r135["rerun_ADD_event_lengths"]==r135["upstream_ADD_event_lengths"]
+        and [r["engine_lengths"] for r in r135["short_directional_control"]]
+            ==[[8,6,8,9,10],[8,6,7,9,9]]),
       "review_D_R135_projector_trace_equals_cyclic_N2121":(
         r135["operator_trace_N2121"]==[2.0,1.0]
         and r135["operator_trace_N2121_max_abs_residual"]<1e-12),
@@ -265,6 +285,6 @@ def run_projection_contracts(experiment_dir):
       },
       "non_conclusions":[
         "No shared physical mechanism among MFPT, ADD/Connes and geometric clock systems is inferred.",
-        "R135 ADD event-length values are imported as pinned upstream references, not rerun by this ToV script.",
+        "R135 ADD event-length values are rerun locally from the pinned upstream transition primitives; the full upstream verification suite is not executed.",
         "No Q10 residual or physical hypothesis status is changed."]}
 
