@@ -1,6 +1,6 @@
 {
   "id": "EXP-mfpt-projection-closure",
-  "version": 17,
+  "version": 18,
   "question_ids": [
     "Q-04"
   ],
@@ -42,7 +42,7 @@
     "experiments/EXP-mfpt-projection-closure/TWO_LEVEL_THRESHOLD_RESULTS.json",
     "experiments/EXP-mfpt-projection-closure/asymptotic_boundary_frequency_audit.source.gz"
   ],
-  "next_test": "Следующий шаг: построить открыто-системное редуцированное описание, сохраняющее Liouville-полюса и матричные остатки, и проверять его против L_eff(s). Энергия E в H_F(E) и лапласовская частота s остаются независимыми до вывода отдельного отображения.",
+  "next_test": "Проверить исключительные точки и полюсные столкновения: построить generalized Laurent-residue/Jordan-chain представление для L_QQ, сверить коэффициенты всех порядков полюса с прямой резольвентой и определить, на каких параметрических поверхностях exact simple-pole realization перестаёт быть численно обусловленной. Затем отдельно проверить, существует ли устойчивое приближённое сокращение с контролируемой ошибкой.",
   "code_paths": [
     "experiments/EXP-mfpt-projection-closure/projection_contracts.py",
     "experiments/EXP-mfpt-projection-closure/prior/G9/run_audit.py",
@@ -65,7 +65,9 @@
     "experiments/EXP-mfpt-projection-closure/r135_counting_scope_audit.py",
     "tests/test_r135_counting_scope_audit.py",
     "experiments/EXP-mfpt-projection-closure/asymptotic_boundary_frequency_audit.py",
-    "tests/test_asymptotic_boundary_frequency_audit.py"
+    "tests/test_asymptotic_boundary_frequency_audit.py",
+    "experiments/EXP-mfpt-projection-closure/endpoint_pole_residue.py",
+    "tests/test_endpoint_pole_residue.py"
   ],
   "pr_profile": "deep"
 }

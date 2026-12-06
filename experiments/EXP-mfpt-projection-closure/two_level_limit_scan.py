@@ -51,7 +51,8 @@ def split_endpoint_blocks(L,n):
 
 def endpoint_effective_operator(L,n,s):
     lpp,lpq,lqp,lqq = split_endpoint_blocks(L,n)
-    return lpp + lpq @ solve(complex(s)*np.eye(len(lqq))-lqq,lqp)
+    matrix = complex(s) * np.eye(len(lqq), dtype=complex) - lqq
+    return lpp + lpq @ np.linalg.solve(matrix, lqp)
 
 
 def endpoint_memory_kernel(L,n,t):

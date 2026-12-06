@@ -48,7 +48,7 @@ class EndpointTwoLevelLimitTests(unittest.TestCase):
         n, delta, gamma = 8, 6.0, 0.01
         _, L = build_chain_liouvillian(n, delta, gamma, gamma / 2.0)
         spectrum = _kernel_spectrum(L, n)
-        for s in (0.0, 0.2 + 0.7j, 3.0j):
+        for s in (0.0, 0.2 + 0.7j, 3.0j, 5.0 + 1.1j):
             direct = endpoint_effective_operator(L, n, s)
             spectral = _effective_from_spectrum(L, n, spectrum, s)
             self.assertLess(np.linalg.norm(direct - spectral, 2), 1e-10)

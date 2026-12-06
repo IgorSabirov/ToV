@@ -26,6 +26,7 @@ from laplace_memory_sweep import run_laplace_memory_sweep, public_laplace_memory
 from two_level_limit_scan import run_two_level_limit_scan
 from two_level_threshold import threshold_asymptotic_audit
 from asymptotic_boundary_frequency_audit import run_boundary_frequency_audit
+from endpoint_pole_residue import run_endpoint_pole_residue_audit
 
 HERE = Path(__file__).resolve().parent
 J0 = 0.25
@@ -776,6 +777,13 @@ def main(profile):
         for key, value in boundary_frequency_audit["assertions"].items()
     })
 
+
+    endpoint_pole_residue_audit = run_endpoint_pole_residue_audit(profile)
+    assertions.update({
+        f"endpoint_pole_residue_{key}": value
+        for key, value in endpoint_pole_residue_audit["assertions"].items()
+    })
+
     review_contracts = run_projection_contracts(HERE)
     assertions.update(review_contracts['assertions'])
 
@@ -868,6 +876,7 @@ def main(profile):
             ),
         },
         "asymptotic_boundary_frequency_audit": boundary_frequency_audit,
+        "endpoint_pole_residue_audit": endpoint_pole_residue_audit,
         "two_level_threshold_audit": two_level_threshold_audit,
         "two_level_limit_scan_audit": {
             "record": two_level_limit_scan_result["record"],

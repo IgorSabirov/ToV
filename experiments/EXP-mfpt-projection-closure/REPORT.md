@@ -2137,3 +2137,75 @@ Five new local regression tests pass. The deep profile adds ten structural/numer
     python -c "import gzip,pathlib; p=pathlib.Path('asymptotic_boundary_frequency_audit.source.gz'); pathlib.Path('asymptotic_boundary_frequency_audit.readable.py').write_bytes(gzip.decompress(p.read_bytes()))"
 
 This closes the registered Q-04 boundary-asymptotic and frequency-lift tests for the stated uniform-detuning N-site family and fixed static comparator. It does not prove an N-to-infinity theorem or create a bridge to ADD, biology, cosmology or vacuum. The exploratory MFPT-to-ADD candidate remains not frozen and is not a physical identification. The next target is an open-system reduced representation retaining Liouville poles and matrix residues, not a further symbolic-word identification.
+
+
+## 31. Exact open-system endpoint reduction by Liouville poles and matrix residues (2026-12-07)
+
+### 31.1. The target is a MIMO transfer function, not a static Hamiltonian
+
+For the endpoint-population projection \(P=\{|0\rangle\langle0|,|N-1\rangle\langle N-1|\}\) and its complement \(Q\), define
+\[
+A=L_{QQ},\quad B=L_{QP},\quad C=L_{PQ},\quad D=L_{PP}.
+\]
+The exact open-system object is
+\[
+L_{\rm eff}(s)=D+C(sI-A)^{-1}B,\qquad
+K(t)=Ce^{At}B.
+\]
+This is a \(2\times2\) matrix-valued transfer function. It is not obtained by substituting a Hilbert-space energy \(E\) into a static Feshbach Hamiltonian.
+
+For a diagonalizable \(A\) with simple poles \(\lambda_\alpha\), let \(r_\alpha\) and \(\ell_\alpha\) be right and left eigenvectors normalized by \(\ell_\alpha^\dagger r_\alpha=1\). The matrix residue is
+\[
+R_\alpha=C r_\alpha\ell_\alpha^\dagger B.
+\]
+Consequently
+\[
+L_{\rm eff}(s)=D+\sum_\alpha\frac{R_\alpha}{s-\lambda_\alpha},
+\qquad
+K(t)=\sum_\alpha e^{\lambda_\alpha t}R_\alpha.
+\]
+The implementation computes the biorthogonal left dual through \(V^{-1}\), rather than independently normalizing numerically unstable left/right eigenvectors. Exactly repeated semisimple poles are grouped through the sum of their spectral-projector contributions.
+
+### 31.2. Minimal weighted realization and what “reduction” means here
+
+Every residue matrix is SVD-factorized,
+\[
+R_\alpha=U_\alpha S_\alpha V_\alpha^\dagger
+=C_\alpha B_\alpha,
+\]
+and replaced by a pole block \(\lambda_\alpha I_{r_\alpha}\), where
+\(r_\alpha=\operatorname{rank}R_\alpha\). The resulting state-space realization has dimension
+\[
+n_{\rm McM}=\sum_\alpha\operatorname{rank}R_\alpha.
+\]
+For a rational matrix with simple poles, this is its McMillan degree; no smaller finite-dimensional realization can preserve the complete transfer function. Numerically zero residues are removed from the minimal realization, but the audit records their size and the transfer reconstruction error rather than silently discarding a weak pole.
+
+This distinction is important. The endpoint map has only two inputs and outputs, but it need not have a low-order exact realization. In the generic parameter family scanned here, every \(Q\)-pole is visible at the endpoint boundary and every residue has rank one. Therefore the exact minimal realization has the full dimension \(N^2-2\). The pole/residue form is an exact weighted representation of the reduced endpoint dynamics, not a compression to two or a few internal modes. A small residue is weak coupling, not a dark mode.
+
+### 31.3. Independent identities used as checks
+
+The implementation compares the residue sum with the zero-time kernel,
+\[
+\sum_\alpha R_\alpha=CB=K(0),
+\]
+and compares the first four Markov parameters,
+\[
+\sum_\alpha\lambda_\alpha^m R_\alpha=CA^mB,\qquad m=0,1,2,3.
+\]
+It also checks the full complex \(2\times2\) \(L_{\rm eff}(s)\) against an independent dense general solve at six complex frequencies, checks \(K(t)\) against the direct matrix exponential, verifies realness on the real \(s\)-axis, and tests conjugate pairing of poles and residues. The factorized minimal realization is independently evaluated and compared to the same direct Schur solve.
+
+The direct endpoint solver was changed to numpy.linalg.solve for the complex resolvent. An additional regression point \(s/J=5+1.1i\) catches the unreliable automatic structure-selection path that had passed the former, smaller complex-frequency set. This correction affects the direct evaluation helper; the exact Liouvillian blocks and the previously stored spectral scan are unchanged.
+
+### 31.4. Parameter scan and current conclusion
+
+The deep audit scans \(N=2,\ldots,8\), \(\Delta/J\in\{2,6,10\}\) (one redundant detuning choice for \(N=2\)), and \(\gamma/J\in\{0.01,0.2,1\}\), with \(\kappa=\gamma/2\). This gives 57 cases. For each case it retains the \(Q\)-pole list, all \(2\times2\) residues, residue ranks/norms, eigenbasis condition, pole separation, transfer and kernel errors, and minimal realization order in the CI artifact.
+
+The current tested scope is diagonalizable \(L_{QQ}\) with separated poles. A near-collision below the declared numerical separation, or an ill-conditioned eigenbasis, is rejected explicitly. Defective/Jordan points require higher-order Laurent coefficients,
+\[
+(sI-A)^{-1}=
+\sum_{\lambda}\sum_{k=1}^{m_\lambda}
+\frac{P_{\lambda,k}}{(s-\lambda)^k},
+\]
+and corresponding \(t^{k-1}e^{\lambda t}P_{\lambda,k}/(k-1)!\) terms in \(K(t)\). They are not forced into the simple-pole formula. This is now the next registered test.
+
+This layer is a mathematically exact endpoint reduction for the tested diagonalizable cases. It does not establish a lower-order approximate model, a uniformly stable realization near exceptional points, or any bridge to ADD, biology, cosmology or vacuum.
