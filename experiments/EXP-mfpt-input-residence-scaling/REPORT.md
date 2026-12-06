@@ -148,7 +148,7 @@ The exact N=4 reversal data for \((3,6)\), \((2,5)\) and \((1,4)\) are retained 
 
 This does not conflict with the earlier \(\gamma=0.01\) anchor where the source contributes about 98.64%. Instead, it establishes that the spatial distribution of the signed MFPT difference depends on dephasing: at \(\gamma=0\), N=4 reversal splits it equally between the source and site 1; at \(\gamma=0.01\), the source dominates. These results are specific to the stated finite-chain model and do not prove a general N-law or a finite-\(\gamma\) causal mechanism.
 
-The exact module is now part of 'code_paths' in protocol version 2 and is called by 'check.py'. Accordingly, the registered experiment gate checks both exact rational solvers and cross-checks their outputs against the floating-point full-Liouvillian solver. The deep-reproduction workflow also stores standalone CSV/JSON receipts and runs the optional pinned symbolic derivation.
+The exact module is now part of 'code_paths' in protocol version 3 and is called by 'check.py'. Accordingly, the registered experiment gate checks both exact rational solvers and cross-checks their outputs against the floating-point full-Liouvillian solver. The deep-reproduction workflow also stores standalone CSV/JSON receipts and runs the optional pinned symbolic derivation.
 
 
 ## Exact execution receipt and reproducibility contract
