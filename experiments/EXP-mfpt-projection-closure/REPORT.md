@@ -660,3 +660,17 @@ The archived stdout contains the full 1,006-row memory scan (503 gamma values pe
 ### 15.6. Итоговая формулировка
 
 Когерентный сектор изменяет порядок средних времён через точное нулечастотное дополнение Sigma(0); для первого момента это блочное тождество. Частотно-зависимая память нужна для высших моментов и распределения первого прохождения. При первом корне профиль (6,3) всё ещё имеет живой хвост, но доминирующая rho01-пара почти Sigma-тёмная. Второй корень не совпадает с порогом затухания памяти. Профильная разность средних MFPT — коллективный спектральный баланс с компенсацией, а не доказательство одной причинно привилегированной когерентности.
+
+## 16. Final provenance-pinned CI receipt
+
+The final protocol/code-provenance commit is a8451fb7cdcd34477fd7a6ab9b1c85e517e5472f. GitHub Actions Research integrity run [#47648115446](https://github.com/IgorSabirov/ToV/actions/runs/47648115446) completed with conclusion success; both mandatory jobs passed.
+
+- Target run: RUN-20261206-b472f5827cbb, profile deep, exit code 0.
+- Target experiment assertions: 34/34 true; memory scan: 1006 rows; stderr empty.
+- The immutable run manifest pins channel_responsibility.py explicitly as a code dependency; its SHA-256 is 861337809cdbcd7a9521c876990b3e4ec1bd161940870000bc5bab1530195256.
+- The affected experiment set contains 39 manifests: 39 passed, 0 failed.
+- Artifact research-runs-47648115446-1, ID 15987247156, 362113 bytes, 14-day retention; ZIP SHA-256 712072eac68b2e2201416693467f04af62708a38685635dc9c74da70a1c7e48e.
+
+Target manifest SHA-256: 6a6f0640f0d8c9210fb628cc0d920475de5f98fa9f471c3258e33abb5fe614c9.
+
+Target stdout SHA-256: 80757fb3ff9c8d8a55f5f4055c6890f8a74946fff02acea1a97d25e0dfc000cb.

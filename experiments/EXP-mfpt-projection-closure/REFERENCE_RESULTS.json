@@ -2,7 +2,7 @@
   "schema_version": 1,
   "experiment": "EXP-mfpt-projection-closure",
   "execution_profile": "deep",
-  "execution_status": "CODE_IMPLEMENTATION_DEEP_CI_PASS; FINAL_PROTOCOL_PROVENANCE_PIN_CI_PENDING",
+  "execution_status": "FINAL_PROTOCOL_PROVENANCE_PIN_DEEP_CI_PASS; RAW_OUTPUT_ARCHIVED_AND_INSPECTED",
   "assertions": {
     "two_root_values_reproduced": true,
     "two_sign_changes_in_deep_scan": true,
@@ -222,6 +222,47 @@
       "sole_false_assertion": "memory_kernel_numeric_reference_values_reproduced",
       "cause": "Overly tight 1e-7 absolute tolerance on gamma_1/profile_63 kernel tail; observed 0.0274819569 versus rounded reference 0.02748.",
       "correction": "Round low-gamma tail reference to 0.02748 and use 1e-5 absolute tolerance; all gamma_2 and cutoff anchors already passed unchanged."
+    },
+    "final_protocol_pin_ci": {
+      "commit": "a8451fb7cdcd34477fd7a6ab9b1c85e517e5472f",
+      "workflow": "Research integrity",
+      "run_id": 47648115446,
+      "url": "https://github.com/IgorSabirov/ToV/actions/runs/47648115446",
+      "conclusion": "success",
+      "jobs": {
+        "integrity": "success",
+        "research_integrity_gate": "success"
+      },
+      "target_experiment": {
+        "run_id": "RUN-20261206-b472f5827cbb",
+        "experiment_id": "EXP-mfpt-projection-closure",
+        "profile": "deep",
+        "status": "passed",
+        "exit_code": 0,
+        "assertion_count": 34,
+        "all_assertions_true": true,
+        "memory_scan_rows": 1006,
+        "manifest_sha256": "6a6f0640f0d8c9210fb628cc0d920475de5f98fa9f471c3258e33abb5fe614c9",
+        "stdout_sha256": "80757fb3ff9c8d8a55f5f4055c6890f8a74946fff02acea1a97d25e0dfc000cb",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "provenance": {
+        "module": "experiments/EXP-mfpt-projection-closure/channel_responsibility.py",
+        "module_sha256": "861337809cdbcd7a9521c876990b3e4ec1bd161940870000bc5bab1530195256",
+        "protocol_code_path_pinned": true
+      },
+      "affected_experiments": {
+        "manifest_count": 39,
+        "passed": 39,
+        "failed": 0
+      },
+      "artifact": {
+        "id": 15987247156,
+        "name": "research-runs-47648115446-1",
+        "size_bytes": 362113,
+        "retention_days": 14,
+        "zip_sha256": "712072eac68b2e2201416693467f04af62708a38685635dc9c74da70a1c7e48e"
+      }
     }
   },
   "review_addendum": {
@@ -389,7 +430,7 @@
     }
   },
   "review_F": {
-    "status": "COMMITTED_CODE_DEEP_CI_PASS; PROTOCOL_CODE_PATH_PIN_AND_DOCUMENTED_COMMIT_CI_PENDING",
+    "status": "FINAL_PROTOCOL_PROVENANCE_PIN_DEEP_CI_PASS; RAW_OUTPUT_ARCHIVED_AND_INSPECTED",
     "generator_structure": {
       "identities": {
         "L_PP": "diag(0,0,0,-kappa)",
@@ -542,7 +583,9 @@
         "total": 39,
         "passed": 39,
         "failed": 0
-      }
+      },
+      "protocol_pin_verified": true,
+      "pinned_channel_module_sha256": "861337809cdbcd7a9521c876990b3e4ec1bd161940870000bc5bab1530195256"
     },
     "unpacked_previous_ci": {
       "commit": "52b6e3e93edbc5bae82de45011e27edb0d1fdb79",
@@ -552,6 +595,47 @@
       "target_assertions": "25/25",
       "target_memory_rows": 1006,
       "archive_sha256": "30979ce2875bb32ca3cb0d06791cb922dd742fa72ea609e1c07a0597648f4c5c"
+    },
+    "final_protocol_pin_ci": {
+      "commit": "a8451fb7cdcd34477fd7a6ab9b1c85e517e5472f",
+      "workflow": "Research integrity",
+      "run_id": 47648115446,
+      "url": "https://github.com/IgorSabirov/ToV/actions/runs/47648115446",
+      "conclusion": "success",
+      "jobs": {
+        "integrity": "success",
+        "research_integrity_gate": "success"
+      },
+      "target_experiment": {
+        "run_id": "RUN-20261206-b472f5827cbb",
+        "experiment_id": "EXP-mfpt-projection-closure",
+        "profile": "deep",
+        "status": "passed",
+        "exit_code": 0,
+        "assertion_count": 34,
+        "all_assertions_true": true,
+        "memory_scan_rows": 1006,
+        "manifest_sha256": "6a6f0640f0d8c9210fb628cc0d920475de5f98fa9f471c3258e33abb5fe614c9",
+        "stdout_sha256": "80757fb3ff9c8d8a55f5f4055c6890f8a74946fff02acea1a97d25e0dfc000cb",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "provenance": {
+        "module": "experiments/EXP-mfpt-projection-closure/channel_responsibility.py",
+        "module_sha256": "861337809cdbcd7a9521c876990b3e4ec1bd161940870000bc5bab1530195256",
+        "protocol_code_path_pinned": true
+      },
+      "affected_experiments": {
+        "manifest_count": 39,
+        "passed": 39,
+        "failed": 0
+      },
+      "artifact": {
+        "id": 15987247156,
+        "name": "research-runs-47648115446-1",
+        "size_bytes": 362113,
+        "retention_days": 14,
+        "zip_sha256": "712072eac68b2e2201416693467f04af62708a38685635dc9c74da70a1c7e48e"
+      }
     }
   }
 }

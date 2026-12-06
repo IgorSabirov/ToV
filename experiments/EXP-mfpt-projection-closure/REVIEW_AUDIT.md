@@ -112,3 +112,7 @@ projection_contracts.py включён в check.py и fast-gate. Проверк�
 ### F7. Предыдущий CI artifact перепроверен
 
 Архив run 47643218380 был распакован и проверен: 39 manifests, все 39 status=passed; target stdout содержит 25/25 true assertions и 1006 memory rows. ZIP SHA-256: 30979ce2875bb32ca3cb0d06791cb922dd742fa72ea609e1c07a0597648f4c5c. Оговорка о том, что прежний artifact не распаковывался, больше не действует.
+
+### F8. Final commit and code provenance
+
+Final protocol/code-provenance commit a8451fb7cdcd34477fd7a6ab9b1c85e517e5472f passed GitHub Actions run 47648115446. Target run RUN-20261206-b472f5827cbb: deep, 34/34 assertions, 1006 memory rows, 0 stderr bytes. The final run manifest lists channel_responsibility.py as a code dependency with SHA-256 861337809cdbcd7a9521c876990b3e4ec1bd161940870000bc5bab1530195256. The complete affected-experiment set has 39/39 passed manifests. Artifact ZIP SHA-256: 712072eac68b2e2201416693467f04af62708a38685635dc9c74da70a1c7e48e.
