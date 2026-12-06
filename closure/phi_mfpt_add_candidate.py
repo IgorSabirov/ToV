@@ -225,11 +225,54 @@ def run_candidate_audit() -> dict:
         sum(1 for j in range(4) for i in range(4) if i != j and (i - j) % 3 == a)
         for a in range(3)
     ]
+    # Exact grade-sector dimensions and the P/Q boundary incidence.
+    _, L_port = _BUILD((3.0, 6.0), 0.01)
+    Lpp, Lpq, Lqp, Lqq = split_blocks(L_port)
+    coh_indices = np.array(
+        [idx for idx in range(16) if idx not in {0, 5, 10, 15}], dtype=int
+    )
+    grade_positions = [
+        [
+            q for q, idx in enumerate(coh_indices)
+            if (divmod(int(idx), 4)[1] - divmod(int(idx), 4)[0]) % 3 == a
+        ]
+        for a in range(3)
+    ]
+    grade_dimensions = [len(x) for x in grade_positions]
+    pq_port_frobenius = [
+        float(np.linalg.norm(Lpq[:, positions], ord="fro"))
+        for positions in grade_positions
+    ]
+    qp_port_frobenius = [
+        float(np.linalg.norm(Lqp[positions, :], ord="fro"))
+        for positions in grade_positions
+    ]
+    Q_diagonal_grades = np.zeros_like(Lqq)
+    for positions in grade_positions:
+        Q_diagonal_grades[np.ix_(positions, positions)] = Lqq[
+            np.ix_(positions, positions)
+        ]
+    V = Lqq - Q_diagonal_grades
+    offgrade_frobenius = [
+        [
+            float(np.linalg.norm(V[np.ix_(grade_positions[a], grade_positions[b])], ord="fro"))
+            for b in range(3)
+        ]
+        for a in range(3)
+    ]
+
     return {
         "audit": "PHI_MFPT_TO_ADD_SPECTRAL_CANDIDATE",
         "status": "EXPLORATORY_NOT_FROZEN",
         "gamma_values": gamma_values,
         "coherence_grade_sector_dimensions": grade_dimensions,
+        "P_Q_boundary_incidence": {
+            "L_PQ_grade_frobenius": pq_port_frobenius,
+            "L_QP_grade_frobenius": qp_port_frobenius,
+            "Q_offgrade_frobenius_matrix": offgrade_frobenius,
+            "offgrade_definition": "V = L_QQ - sum_a Pi_a L_QQ Pi_a",
+            "norm": "Frobenius norm",
+        },
         "profile_36": profile_36,
         "profile_63_fixed_boundary": profile_63,
         "full_reflection_of_profile_36": reflected_36,
