@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "experiment": "EXP-mfpt-projection-closure",
+  "execution_profile": "deep",
+  "execution_status": "PASS",
+  "assertions": {
+    "two_root_values_reproduced": true,
+    "two_sign_changes_in_deep_scan": true,
+    "root_residuals_small": true,
+    "zero_dephasing_finite": true,
+    "max_and_min_reproduced": true,
+    "reflection_with_source_sink_exchange": true,
+    "exact_Sigma0_reproduces_MFPT": true,
+    "M0_column_sum_loss_is_sink_kappa": true,
+    "Feshbach_offdiagonal_is_reversal_invariant": true,
+    "Feshbach_diagonal_shifts_reverse": true,
+    "strong_gamma_sink_broadening_removes_plus_12": true,
+    "prior_observations_loaded_and_marked_unrerun": true
+  },
+  "roots": {
+    "gamma_1": 0.0000030229904988173044,
+    "gamma_2": 0.2583111776272543,
+    "residuals": [
+      0,
+      -7.771561172376096e-16
+    ],
+    "deep_scan_range": [
+      1e-12,
+      100000
+    ],
+    "deep_scan_points": 501,
+    "sign_change_brackets": [
+      [
+        0.000002884031503126612,
+        0.0000031188895840939417
+      ],
+      [
+        0.24547089156850335,
+        0.2654605561975547
+      ]
+    ]
+  },
+  "extrema": {
+    "max_ratio": 2.3061588287994175,
+    "gamma_at_max": 0.002191334920342412,
+    "min_ratio": 0.7308229762588666,
+    "gamma_at_min": 1.628798562450679
+  },
+  "zero_dephasing": {
+    "T36": 336687.9999999999,
+    "T63": 333232,
+    "ratio": 0.9897353039015353
+  },
+  "hilbert_feshbach": {
+    "J_eff_36": 0.0008710801393728222,
+    "J_eff_63": 0.0008710801393728222,
+    "H_eff_36": [
+      [
+        -0.020905923344947733,
+        0.0008710801393728222
+      ],
+      [
+        0.0008710801393728222,
+        -0.010452961672473867
+      ]
+    ],
+    "H_eff_63": [
+      [
+        -0.010452961672473867,
+        0.0008710801393728222
+      ],
+      [
+        0.0008710801393728222,
+        -0.020905923344947733
+      ]
+    ]
+  },
+  "metzler_thresholds_M0": {
+    "profile_36": 6.706360271113266,
+    "profile_63": 6.3653454400640035,
+    "caveat": "Numerically located sign threshold for structurally nonzero off-diagonal entries; not a phase transition."
+  },
+  "schur_diagnostics": {
+    "method": "Sigma(s)=L_PC (sI-L_CC)^(-1) L_CP; all solves use numpy.linalg.solve.",
+    "mfpt_identity": "T_MFPT = 1^T[-(L_PP+Sigma(0))]^-1 p0",
+    "maximum_relative_difference_full_vs_reduced_MFPT": "<2e-9",
+    "sample": {
+      "gamma_root1_profile36": {
+        "epsilon_sigma": 0.00003772820976089748,
+        "lambda_population": 0.000003033417154884926,
+        "lambda_coherence": 0.00034902420838598384,
+        "moment2_relative_error": -0.0127071225,
+        "moment3_relative_error": -0.0260619112
+      },
+      "gamma_root1_profile63": {
+        "epsilon_sigma": 0.000009097765936648783,
+        "lambda_population": 0.000003018040325672185,
+        "lambda_coherence": 0.000008937600624925324,
+        "moment2_relative_error": -0.0026030626,
+        "moment3_relative_error": -0.0058491839
+      },
+      "gamma_root2_profile36": {
+        "epsilon_sigma": 0.0021483432469684483,
+        "lambda_population": 0.0005965073407823263,
+        "lambda_coherence": 0.2586571788451405,
+        "moment2_relative_error": -0.0013435802,
+        "moment3_relative_error": -0.0026634099
+      },
+      "gamma_root2_profile63": {
+        "epsilon_sigma": 0.00107756279096172,
+        "lambda_population": 0.0006216022832368798,
+        "lambda_coherence": 0.25831709223737764,
+        "moment2_relative_error": -0.0020428916,
+        "moment3_relative_error": -0.0042448672
+      },
+      "gamma10_profile36": {
+        "epsilon_sigma": 0.00015594253968222933,
+        "moment2_relative_error": 0.000121771,
+        "moment3_relative_error": 0.0002450715
+      },
+      "gamma10_profile63": {
+        "epsilon_sigma": 0.00016765172581466168,
+        "moment2_relative_error": 0.0001561615,
+        "moment3_relative_error": 0.0003229542
+      }
+    }
+  },
+  "numerical_notes": {
+    "max_linear_residual_at_tested_points": "<2e-11",
+    "full_absorption_probability": "kappa*X[3,3] = 1 within numerical precision",
+    "ill_conditioned_low_gamma": "cond2(-L) about 2.05e6 near gamma=0",
+    "solver": "numpy.linalg.solve; SciPy solve auto-structure detection can misclassify some complex coherence blocks unless assume_a='gen'."
+  },
+  "previous_results": {
+    "file": "prior_observations.json",
+    "status": "USER_REPORTED_NOT_RERUN_IN_THIS_EXPERIMENT",
+    "contents": [
+      "uniform-chain finite-window exponents",
+      "weak-bridge and wide-barrier finite-size observations",
+      "multi-mediator finite-window exponents",
+      "separate N=25 q_star calculation"
+    ]
+  },
+  "scope": [
+    "finite four-site Lindblad toy model only",
+    "no phase transition inferred from smooth MFPT crossings",
+    "no common physical mechanism with ADD/Connes or ToV clocks established",
+    "sink-broadened classical comparison is an approximation"
+  ]
+}
