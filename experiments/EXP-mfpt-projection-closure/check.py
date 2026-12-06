@@ -24,6 +24,7 @@ from classical_threshold_structure import (run_classical_threshold_structure_aud
 from schur_series import run_schur_series_audit
 from laplace_memory_sweep import run_laplace_memory_sweep, public_laplace_memory_summary
 from two_level_limit_scan import run_two_level_limit_scan
+from two_level_threshold import threshold_asymptotic_audit
 
 HERE = Path(__file__).resolve().parent
 J0 = 0.25
@@ -753,6 +754,20 @@ def main(profile):
         for key, value in two_level_limit_scan_result["assertions"].items()
     })
 
+    two_level_threshold_audit = threshold_asymptotic_audit()
+    threshold_no_go_rows = two_level_threshold_audit["high_dephasing_no_go_cases_Delta_over_J_6"]
+    assertions.update({
+        "two_level_threshold_exact_N2_limit": abs(
+            threshold_no_go_rows[0]["high_dephasing_ratio"] - 1.0
+        ) < 1e-14,
+        "two_level_threshold_Delta6_N3_to_N8_asymptotic_no_go": all(
+            not row["within_10pct_tail_band"] for row in threshold_no_go_rows[1:]
+        ),
+        "two_level_threshold_N2_to_N8_asymptotic_table_complete": [
+            row["N"] for row in threshold_no_go_rows
+        ] == list(range(2, 9)),
+    })
+
     review_contracts = run_projection_contracts(HERE)
     assertions.update(review_contracts['assertions'])
 
@@ -844,6 +859,7 @@ def main(profile):
                 "neither identifies one uniquely causal coherence."
             ),
         },
+        "two_level_threshold_audit": two_level_threshold_audit,
         "two_level_limit_scan_audit": {
             "record": two_level_limit_scan_result["record"],
             "model": two_level_limit_scan_result["model"],
@@ -887,6 +903,7 @@ def main(profile):
                 "does not identify the toy chain with a biological, cosmological or vacuum system",
                 "large-N scaling and mediator exponents from prior notes are user-reported, not rerun here",
                 "the N=2..8 comparison uses a static E=0 Hilbert Feshbach surrogate; it is not exact elimination of dissipative mediators and does not prove an N-to-infinity limit",
+                "the two-level persistent MFPT threshold is distinct from the existing four-site sequential-Pauli gamma_thr; it is N- and tolerance-indexed",
                 "the sink-broadened classical model is an approximation, not exact Liouvillian elimination",
             ],
         },

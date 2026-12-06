@@ -1,0 +1,118 @@
+{
+  "record": "MFPT_TWO_LEVEL_PERSISTENT_THRESHOLD_FORMAL",
+  "definition": "gamma_thr = inf{g>=0 : for every gamma>=g, abs(T_N/T_2F-1)<=epsilon}",
+  "epsilon": 0.1,
+  "model": "single excitation; onsite [0,Delta,...,Delta,0]; uniform nearest-neighbour J; local site-basis dephasing gamma; terminal sink kappa; comparator is static E=0 Hilbert Feshbach endpoint Hamiltonian with endpoint dephasing and sink added after projection",
+  "formal_high_dephasing_limit": "R_inf = N(N-1)/(2*U_(N-2)(Delta/(2J))^2)",
+  "strict_existence_condition": "0.9 < R_inf < 1.1; outside the band gamma_thr=+infinity; boundary values require subleading asymptotic analysis",
+  "scaling_law": "gamma_thr(N,Delta,J,kappa;epsilon)=J*g_thr(N,Delta/J,kappa/J;epsilon)",
+  "high_dephasing_no_go_cases_Delta_over_J_6": [
+    {
+      "N": 2,
+      "Delta_over_J": 6,
+      "high_dephasing_ratio": 1,
+      "within_10pct_tail_band": true
+    },
+    {
+      "N": 3,
+      "Delta_over_J": 6,
+      "high_dephasing_ratio": 0.08333333333333333,
+      "within_10pct_tail_band": false
+    },
+    {
+      "N": 4,
+      "Delta_over_J": 6,
+      "high_dephasing_ratio": 0.004897959183673469,
+      "within_10pct_tail_band": false
+    },
+    {
+      "N": 5,
+      "Delta_over_J": 6,
+      "high_dephasing_ratio": 0.00024029219530949635,
+      "within_10pct_tail_band": false
+    },
+    {
+      "N": 6,
+      "Delta_over_J": 6,
+      "high_dephasing_ratio": 0.000010610297222719334,
+      "within_10pct_tail_band": false
+    },
+    {
+      "N": 7,
+      "Delta_over_J": 6,
+      "high_dephasing_ratio": 4.372731645458918e-7,
+      "within_10pct_tail_band": false
+    },
+    {
+      "N": 8,
+      "Delta_over_J": 6,
+      "high_dephasing_ratio": 1.7162826816900475e-8,
+      "within_10pct_tail_band": false
+    }
+  ],
+  "threshold_values": [
+    {
+      "N": 3,
+      "Delta": 1.7320508075688772,
+      "J": 1,
+      "kappa": 0.1,
+      "gamma_thr": 53.67485387481779,
+      "level_crossing": 1.1,
+      "status": "NUMERICAL_PERSISTENT_TAIL_ESTIMATE"
+    },
+    {
+      "N": 3,
+      "Delta": 1.7320508075688772,
+      "J": 1,
+      "kappa": 1,
+      "gamma_thr": 7.077793675768365,
+      "level_crossing": 1.1,
+      "status": "NUMERICAL_PERSISTENT_TAIL_ESTIMATE"
+    },
+    {
+      "N": 3,
+      "Delta": 1.7320508075688772,
+      "J": 1,
+      "kappa": 10,
+      "gamma_thr": 8.162977334221099,
+      "all_crossings": [
+        {
+          "gamma": 0.3234216004669598,
+          "level": 1.1
+        },
+        {
+          "gamma": 1.2741315888914273,
+          "level": 0.9
+        },
+        {
+          "gamma": 8.162977334221099,
+          "level": 0.9
+        }
+      ],
+      "status": "NUMERICAL_PERSISTENT_TAIL_ESTIMATE"
+    },
+    {
+      "N": 4,
+      "Delta": 1.8572802003960462,
+      "J": 1,
+      "kappa": 1,
+      "gamma_thr": 6.354913086903282,
+      "level_crossing": 1.1,
+      "status": "NUMERICAL_PERSISTENT_TAIL_ESTIMATE"
+    },
+    {
+      "N": 4,
+      "Delta": 6,
+      "J": 1,
+      "kappa": 1,
+      "gamma_thr": "INF",
+      "status": "NO_FINITE_PERSISTENT_THRESHOLD_ASYMPTOTIC_MISMATCH"
+    }
+  ],
+  "notes": [
+    "For fixed finite kappa, kappa cancels from R_inf but affects finite threshold location.",
+    "N=2 is the exact two-level system: gamma_thr=0.",
+    "Finite root estimates use 1201 logarithmic points and Brent refinement; asymptotic no-go is analytic.",
+    "This threshold is distinct from the existing sequential-Pauli threshold gamma_thr^cl."
+  ]
+}

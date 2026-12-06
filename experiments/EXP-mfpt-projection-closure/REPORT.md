@@ -1820,3 +1820,135 @@ For \(\Delta=6,\gamma=0.01\), the static Feshbach coupling shrinks from \(J_{\rm
 ### 27.4. Interpretation boundary
 
 The present result is a finite-size comparison between an exact open-system endpoint Schur projection and a static Hamiltonian Feshbach surrogate. Its conclusion is negative but bounded: over \(N=2,\ldots,8\), the surrogate does not uniformly reproduce the frequency-dependent endpoint operator or its memory kernel, and the zero-frequency discrepancy does not generally vanish with N in the tested grid. This does not establish a theorem about \(N\to\infty\), nor does it rule out a better frequency-dependent or dissipative two-level effective model. The comparator is deliberately limited to \(E=0\); its mismatch must not be reported as a failure of every possible two-level reduction.
+
+
+## 28. Formal persistent threshold for the static two-level Feshbach comparator (2026-12-06)
+
+### 28.1. Model and what is being thresholded
+
+This section defines a new threshold for the endpoint two-level comparison from §27. It is not the earlier \(\gamma_{\rm thr}\) in \`classical_threshold_scan.py\), which compares the four-site Lindblad MFPT with a sequential Pauli-chain MFPT.
+
+The full model is the \(N\)-site single-excitation chain
+\[
+H_N=J\sum_{j=0}^{N-2}(|j\rangle\langle j+1|+\mathrm{h.c.})
++\Delta\sum_{j=1}^{N-2}|j\rangle\langle j|,
+\]
+with local site-projector dephasing rate \(\gamma\) on every site and a terminal absorbing sink of rate \(\kappa\) on site \(N-1\). We keep \(J>0\), \(\kappa>0\) fixed while varying \(\gamma\). The transient generator is
+\[
+\mathcal L_N(\rho)=-i[H_N,\rho]
++\gamma\sum_{j=0}^{N-1}\left(P_j\rho P_j-\tfrac12\{P_j,\rho\}\right)
+-\tfrac{\kappa}{2}\{|N-1\rangle\langle N-1|,\rho\}.
+\]
+The exact full-model MFPT from site zero is
+\[
+T_N(\Delta,J,\gamma,\kappa)
+=\operatorname{Tr}\!\left[(-\mathcal L_N)^{-1}|0\rangle\langle0|\right].
+\]
+
+The comparator is fixed, not an arbitrary two-level fit: first eliminate the \(N-2\) internal Hamiltonian sites at energy \(E=0\),
+\[
+H_F(0)=H_{PP}+H_{PQ}(0-H_{QQ})^{-1}H_{QP},
+\qquad P=\operatorname{span}\{|0\rangle,|N-1\rangle\},
+\]
+then apply endpoint dephasing \(\gamma\) and the terminal sink \(\kappa\) to that two-site Hamiltonian. Reflection symmetry makes its two diagonal entries equal, so only the effective coupling \(J_F=|(H_F)_{0,N-1}|\) controls its MFPT. The two-site model is solved exactly:
+\[
+T_{2F}(\Delta,J,\gamma,\kappa)
+=\frac{\gamma+\kappa/2}{2J_F^2}+\frac{2}{\kappa}.
+\]
+The \(\kappa/2\) term is the sink-induced damping of the endpoint coherence. This is a precise static Hamiltonian Feshbach comparator, not exact dissipative elimination of the mediators.
+
+### 28.2. Definition of the threshold
+
+Fix an accuracy tolerance \(0<\varepsilon<1\), set here to \(\varepsilon=0.10\), and form
+\[
+R_N(\gamma;\Delta,J,\kappa)=\frac{T_N(\Delta,J,\gamma,\kappa)}
+{T_{2F}(\Delta,J,\gamma,\kappa)}.
+\]
+The *persistent two-level MFPT threshold* is
+\[
+\boxed{\displaystyle
+\gamma_{\rm thr}^{(N,2L)}(\Delta,J,\kappa;\varepsilon)
+=\inf\left\{g\ge0:\ 
+\forall\gamma\ge g,\quad |R_N(\gamma;\Delta,J,\kappa)-1|\le\varepsilon
+\right\}.}
+\]
+If the set is empty, the threshold is \(+\infty\). If the two models coincide for all \(\gamma\), it is zero. The word persistent is essential: the first entry into the accuracy band is not necessarily the last entry. At finite \(N\), matrix inversion makes \(T_N\) rational in \(\gamma\); the boundary equations are \(R_N(\gamma)=1-\varepsilon\) and \(R_N(\gamma)=1+\varepsilon\). When the final tail exists and crossings are simple, \(\gamma_{\rm thr}\) is the largest positive boundary root after which the ratio stays in the band.
+
+This definition is explicitly indexed by \(N\) and \(\varepsilon\). A function of \((\Delta,J,\kappa)\) alone would hide both dependencies and would be ambiguous about the reference reduction.
+
+### 28.3. Exact high-dephasing existence criterion
+
+Let \(m=N-2\) and \(A_m\) be the adjacency matrix of the \(m\)-site mediator chain. Its zero-energy determinant satisfies
+\[
+D_0=1,\quad D_1=\Delta,\quad
+D_m=\Delta D_{m-1}-J^2D_{m-2}
+=J^m U_m\!\left(\frac{\Delta}{2J}\right),
+\]
+where \(U_m\) is the Chebyshev polynomial of the second kind. The static Feshbach endpoint coupling is therefore
+\[
+J_F=\frac{J^{m+1}}{|D_m|}
+=\frac{J}{\left|U_{N-2}(\Delta/(2J))\right|}.
+\]
+The formula is singular when \(U_{N-2}(\Delta/(2J))=0\), i.e. when \(E=0\) belongs to the mediator spectrum; the static \(E=0\) comparator is then undefined.
+
+For fixed finite \(\kappa>0\), high dephasing makes the full chain's leading dynamics a nearest-neighbour Pauli chain with \(k=2J^2/\gamma+o(\gamma^{-1})\) on every bond. Hence
+\[
+T_N=\frac{N(N-1)}{4J^2}\gamma+O(1),
+\qquad
+T_{2F}=\frac{1}{2J_F^2}\gamma+O(1),
+\]
+and the exact leading ratio is
+\[
+\boxed{\displaystyle
+R_\infty
+=\lim_{\gamma\to\infty}R_N(\gamma)
+=\frac{N(N-1)J_F^2}{2J^2}
+=\frac{N(N-1)}
+{2\,U_{N-2}(\Delta/(2J))^2}.}
+\]
+Consequently, a finite persistent threshold exists whenever
+\[
+1-\varepsilon<R_\infty<1+\varepsilon.
+\]
+If \(R_\infty<1-\varepsilon\) or \(R_\infty>1+\varepsilon\), no finite high-\(\gamma\) persistent threshold exists and \(\gamma_{\rm thr}=+\infty\). At the boundary \(R_\infty=1\pm\varepsilon\), the next term in the \(1/\gamma\) expansion decides the outcome and must be evaluated separately.
+
+For the chosen 10% band, the strict existence region is equivalently
+\[
+\boxed{\displaystyle
+\sqrt{\frac{N(N-1)}{2(1+\varepsilon)}}
+<
+\left|U_{N-2}\!\left(\frac{\Delta}{2J}\right)\right|
+<
+\sqrt{\frac{N(N-1)}{2(1-\varepsilon)}}.}
+\]
+This is the analytical part of the threshold determination. It depends on \(N\) and \(\Delta/J\), but not on \(\kappa\). The finite root position still depends on \(\kappa/J\). Dimensional scaling gives
+\[
+\gamma_{\rm thr}^{(N,2L)}
+=J\,g_{\rm thr}^{(N,2L)}\!\left(\frac{\Delta}{J},\frac{\kappa}{J};\varepsilon\right).
+\]
+
+### 28.4. Numerical root checks and a no-go slice
+
+At \(\Delta/J=6\), the asymptotic ratios for \(N=2,\ldots,8\) are:
+\[
+1,\quad 8.3333\!\times10^{-2},\quad
+4.8980\!\times10^{-3},\quad
+2.4029\!\times10^{-4},\quad
+1.0610\!\times10^{-5},\quad
+4.3727\!\times10^{-7},\quad
+1.7163\!\times10^{-8}.
+\]
+Thus \(N=2\) is the exact two-level control, whereas for every \(N=3,\ldots,8\) the high-dephasing ratio is far outside the 10% band. For that slice,
+\[
+\gamma_{\rm thr}^{(N,2L)}(6,J,\kappa;0.1)=+\infty,
+\qquad N=3,\ldots,8,
+\]
+for every fixed finite positive \(\kappa\). This is an analytic no-go, not a failure to find a crossing numerically.
+
+Finite thresholds do occur on tuned detuning slices. With \(J=1\), \(N=3\), and \(\Delta=\sqrt3\), the exact high-dephasing ratio is one. Brent-refined final thresholds are \(53.6748539\), \(7.07779368\), and \(8.16297733\) for \(\kappa=0.1,1,10\), respectively. At \(\kappa=10\), the ratio crosses the band three times (levels 1.1, 0.9, 0.9); the persistent threshold is the *last* root, \(8.16297733\), not the first crossing. For \(N=4\), \(\Delta/J=\sqrt{1+\sqrt6}\), and \(\kappa/J=1\), the final root is \(6.35491309J\). The values were obtained from a 1201-point logarithmic bracket followed by Brent refinement; the high-\(\gamma\) existence/no-go statement comes from the analytic limit above.
+
+### 28.5. Interpretation boundary
+
+This \(\gamma_{\rm thr}^{(N,2L)}\) is not the existing \(\gamma_{\rm thr}^{\rm cl}\) in \`classical_threshold_scan.py\). The latter compares the four-site Lindblad MFPT with the sequential Pauli-chain MFPT and has its own profile-dependent tolerance-tail definition. Here the comparator is the static E=0 two-level Feshbach Hamiltonian. The two thresholds can differ and must remain separately named.
+
+The finite root estimates are numerical; the high-\(\gamma\) existence test is analytic. The result is bounded to the stated uniform-detuning chain and this one static Feshbach comparator. It does not rule out energy-dependent \(H_F(E)\), a dissipative two-level model obtained by eliminating the full Liouvillian, or a different observable-based threshold. It also does not prove an \(N\to\infty\) theorem.
