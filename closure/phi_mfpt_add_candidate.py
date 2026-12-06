@@ -58,6 +58,79 @@ def _coherence_grade_masses(vector: np.ndarray, coherence_indices: np.ndarray) -
     return masses / total
 
 
+def bare_bohr_encoding(detunings: tuple[float, float]) -> dict:
+    """Zero-hopping oriented site-pair code, sorted by bare Bohr frequency."""
+    energies = (0.0, float(detunings[0]), float(detunings[1]), 0.0)
+    edges = []
+    for i in range(4):
+        for j in range(i + 1, 4):
+            delta = energies[j] - energies[i]
+            if delta >= 0.0:
+                lower, upper = i, j
+            else:
+                lower, upper = j, i
+            edges.append({
+                "frequency": abs(float(delta)),
+                "lower_site": lower,
+                "upper_site": upper,
+                "symbol": (lower - upper) % 3,
+            })
+    edges.sort(key=lambda x: (
+        x["frequency"], x["lower_site"], x["upper_site"]
+    ))
+    return {
+        "word": "".join(str(x["symbol"]) for x in edges),
+        "edges": edges,
+        "scope": "bare onsite energies; not the full H spectrum",
+    }
+
+
+def dominant_pair_encodings(detunings: tuple[float, float], gamma: float) -> dict:
+    """Compare signed-grade and unsigned-distance coding of dominant Q basis pairs."""
+    _, L = _BUILD(detunings, gamma)
+    _, _, _, Lqq = split_blocks(L)
+    coherence_indices = np.array(
+        [idx for idx in range(16) if idx not in {0, 5, 10, 15}],
+        dtype=int,
+    )
+    vals, vecs = np.linalg.eig(Lqq)
+    positive = [k for k, value in enumerate(vals) if value.imag > 1e-9]
+    positive.sort(key=lambda k: float(vals[k].imag))
+    signed, unsigned, pairs = [], [], []
+    for k in positive:
+        local = int(np.argmax(np.abs(vecs[:, k])))
+        flat_index = int(coherence_indices[local])
+        j, i = divmod(flat_index, 4)
+        signed.append((i - j) % 3)
+        unsigned.append(abs(i - j) - 1)
+        pairs.append({
+            "eigenvalue_real": float(vals[k].real),
+            "eigenvalue_imag": float(vals[k].imag),
+            "dominant_pair_i_j": [int(i), int(j)],
+            "site_distance": abs(i - j),
+            "signed_grade": (i - j) % 3,
+        })
+    return {
+        "signed_grade_word": "".join(map(str, signed)),
+        "unsigned_site_distance_word": "".join(map(str, unsigned)),
+        "dominant_pairs": pairs,
+    }
+
+
+def endpoint_feshbach_diagonal_mismatch(
+    detunings: tuple[float, float], J: float = 0.25
+) -> float:
+    """Magnitude of the E=0 difference between endpoint Feshbach diagonal shifts.
+
+    This is not the endpoint off-diagonal coupling and not an exact Q eigenvalue.
+    """
+    a, b = map(float, detunings)
+    denominator = a * b - J * J
+    if abs(denominator) < 1e-15:
+        raise ZeroDivisionError("Endpoint Feshbach denominator is singular.")
+    return float(J * J * abs(a - b) / abs(denominator))
+
+
 def spectral_add_encoding(
     detunings: tuple[float, float],
     gamma: float,
