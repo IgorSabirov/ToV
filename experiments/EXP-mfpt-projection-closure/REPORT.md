@@ -1174,3 +1174,162 @@ This is an exact algebraic decomposition inside the two Pauli models. It does no
 The module classical_threshold_structure.py now checks: (i) the closed Pauli MFPT against the explicit \(4\times4\) generator; (ii) the small-\(\gamma\) weighted coefficient \(W\); (iii) finite and smoothly varying \(T_q\) across the \(\delta_1/\delta_2\) coordinate pole; (iv) global sign reversal and a distinct-profile negative control; and (v) exact decomposition of the terminal broadening contribution. Numeric reference summaries are pinned in CLASSICAL_THRESHOLD_STRUCTURE.json. The protocol is version 8.
 
 These additions constrain the interpretation of the earlier threshold scan. The original bond-rate formula is exact for its own Pauli chain, but its \(T_q/T_{\rm cl}\) discrepancy is predominantly attributable to the omitted terminal \(\kappa/2\) broadening over the tested angular family. The remaining quantum-versus-sink-Pauli difference is separately measurable and must not be relabelled as the same effect.
+
+
+## 21. Secular endpoint roots: weak-sink four-site limit and strong-sink Zeno limit (2026-12-06)
+
+### 21.1. Why the two roots belong to different asymptotic problems
+
+The finite-\(\kappa\) scan contains several distinct crossing branches. This section isolates the two singular endpoints of the same four-site Lindblad model. They use different rescaled dephasing variables and different effective graphs; neither endpoint is a replacement for the finite-\(\kappa\) table.
+
+Let
+\[
+H_N=\sum_{j=0}^{N-1}\epsilon_j|j\rangle\langle j|
++J\sum_{j=0}^{N-2}(|j\rangle\langle j+1|+\mathrm{h.c.}),
+\]
+with local pure dephasing chosen so that every off-diagonal site-basis matrix element decays at rate \(\gamma\). For a non-degenerate energy spectrum, let \(U_{jn}=\langle j|n\rangle\) be a real orthonormal eigenbasis and define
+\[
+C_{mn}=\sum_j |U_{jm}|^2|U_{jn}|^2,\quad D=C-I,\quad
+p_n=|U_{0n}|^2,\quad q_n=|U_{N-1,n}|^2.
+\]
+The population-transfer generator induced by secularized pure dephasing is \(\gamma D\). The source and sink become the vectors \(p\) and \(q\) in this energy basis. The constructions below are the leading generators in their respective singular limits; they are not the exact finite-\(\kappa\) Liouvillian.
+
+### 21.2. Weak sink: retain all four energy modes
+
+For \(\kappa\to0^+\), put \(\gamma=c\kappa\) and keep all four sites, including the absorbing site, in the Hamiltonian diagonalization. Dividing the secular population generator by \(\kappa\) gives
+\[
+G_4(c)=c(C_4-I)-\operatorname{diag}(q_0,q_1,q_2,q_3),
+\qquad
+S_4(c)=\mathbf 1^\mathsf T[-G_4(c)]^{-1}p.
+\]
+Thus the leading quantum MFPT is \(T_q\sim S_4(c)/\kappa\). For the bare bond-rate Pauli chain, with
+\[
+\delta=(d_1,d_2-d_1,-d_2),\qquad
+W=\sum_{i=0}^{2}(i+1)\delta_i^2,
+\]
+the corresponding leading classical MFPT is
+\[
+T_{\rm cl,bare}\sim\frac{1}{\kappa}
+\left(\frac{W}{2J^2c}+4\right).
+\]
+The weak-sink secular root \(c_4\) is therefore defined by
+\[
+\frac{S_4(c_4)}{W/(2J^2c_4)+4}=0.9,\qquad
+\gamma_{0.9}^{q}\sim c_4\kappa.
+\]
+
+| Onsite profile \((d_1,d_2)\) | \(W\) | \(c_4\) | Full Lindblad \(c=\gamma/\kappa\), \(\kappa=10^{-9}\) | \(\kappa=10^{-11}\) |
+|---|---:|---:|---:|---:|
+| (3, 6) | 135 | 2043.93333768 | 2043.93332480 | 2043.93333765 |
+| (6, 3) | 81 | 1228.94201332 | 1228.94201050 | 1228.94201331 |
+| (3, −3) | 108 | 1080.29980119 | 1080.29980081 | 1080.29980116 |
+
+The largest absolute relative discrepancy at \(\kappa=10^{-9}\) is below \(7\times10^{-9}\); at \(10^{-11}\) it is below \(3\times10^{-11}\). The extra \(\kappa=10^{-8}\) comparison is also retained in the CSV. The finite-\(\kappa\) checks are roots of the full 16×16 transient Lindblad solve, not of the secular matrix itself.
+
+For the least sink-overlapping energy mode, the mode-resolved diagnostics are:
+
+| Profile | \(q_{\min}=\min_n|U_{3n}|^2\) | Source overlap \(p_n\) of that same mode | Smallest positive eigenvalue of \(I-C_4\) |
+|---|---:|---:|---:|
+| (3, 6) | \(4.6913\times10^{-5}\) | 0.0068490 | 0.0136981 |
+| (6, 3) | \(1.1669\times10^{-5}\) | 0.0017037 | 0.0136981 |
+| (3, −3) | \(1.1670\times10^{-5}\) | 0.0067454 | 0.00689655 |
+
+The small \(q_{\min}\) is a *small overlap of an energy eigenmode with the sink site*, not a large sink occupation. The corresponding source overlap is also small in this four-site limit. It is therefore incorrect to attribute the coefficient \(c_4\) to \(q_{\min}\) alone: both boundary overlaps and the full mode-mixing matrix \(C_4\) enter the resolvent \(S_4(c)\).
+
+A useful but incomplete control is the infinite-mixing estimate. Since \(S_4(c)\to4\) as \(c\to\infty\), replacing the secular MFPT by this limit gives
+\[
+c_{4,\mathrm{uniform}}=\frac{9}{8}\frac{W}{J^2}
+=2.25\,\frac{W}{2J^2}.
+\]
+It predicts 2430, 1458 and 1944 for the three profiles, respectively. Relative to the actual \(c_4\), these overestimates are about 18.9%, 18.6% and 80.0%. Uniform energy-mode mixing is thus a rough check for the first two profiles, but it is not a controlled substitute for the resolvent and fails badly for the third profile.
+
+### 21.3. Strong sink: eliminate the terminal site first
+
+For \(\kappa\to\infty\), put \(\gamma=c/\kappa\). The terminal site is rapidly damped and is eliminated before secularizing the remaining three-site Hamiltonian
+\[
+H_3=
+\begin{pmatrix}
+0&J&0\\ J&d_1&J\\0&J&d_2
+\end{pmatrix}.
+\]
+The non-Hermitian amplitude self-energy generated by the eliminated terminal site is, to leading order, \(-2iJ^2/\kappa\) on site 2. The associated population loss rate is \(4J^2/\kappa\). With \(C_3,D_3,p,q\) constructed from the eigenvectors of \(H_3\), the scaled secular generator and MFPT are
+\[
+G_3(c)=c(C_3-I)-4J^2\operatorname{diag}(q),\qquad
+S_3(c)=\mathbf 1^\mathsf T[-G_3(c)]^{-1}p.
+\]
+Here \(T_q\sim\kappa S_3(c)\), whereas the bare classical chain gives
+\[
+T_{\rm cl,bare}\sim\kappa\frac{W}{2J^2c}.
+\]
+The lower quantum 0.9 crossing is governed by
+\[
+\frac{S_3(c_3)}{W/(2J^2c_3)}=0.9,\qquad
+\gamma_{0.9}^{q}\sim\frac{c_3}{\kappa}.
+\]
+
+| Onsite profile | \(c_3\) | Full Lindblad \(\kappa\gamma\), \(\kappa=1024\) | \(\kappa=2048\) | \(\kappa=4096\) |
+|---|---:|---:|---:|---:|
+| (3, 6) | 63.0236918582 | 63.01353843 | 63.02115295 | 63.02305710 |
+| (6, 3) | 13.0845742482 | 13.08402933 | 13.08443801 | 13.08454019 |
+| (3, −3) | 12.0295178876 | 12.02904074 | 12.02939860 | 12.02948806 |
+
+All three finite-Lindblad sequences approach the three-site secular roots monotonically over the tested \(\kappa\) values. At \(\kappa=4096\), the largest relative discrepancy is about \(1.01\times10^{-5}\). This is a direct convergence check of the full four-site model to the reduced three-site secular endpoint.
+
+The mode overlaps explain why the reduced three-site roots differ so strongly by profile:
+
+| Profile | \(q_{\min}\) in the three-site basis | Source overlap \(p_n\) of that mode | Smallest positive eigenvalue of \(I-C_3\) |
+|---|---:|---:|---:|
+| (3, 6) | \(1.1809\times10^{-5}\) | 0.993139 | 0.0136986 |
+| (6, 3) | \(1.1993\times10^{-5}\) | 0.998249 | 0.00488594 |
+| (3, −3) | \(4.7245\times10^{-5}\) | 0.993242 | 0.00488594 |
+
+This is a qualitatively different overlap geometry from the weak-sink four-site limit: the least sink-overlapping mode is already populated by the source with probability above 0.993 in all three listed strong-sink profiles. The \(c_3\) coefficient still depends on the full matrix \(C_3\), all source/sink overlaps and the resolvent, rather than on one small \(q_n\).
+
+For this three-site family \(S_3(c)\to3/(4J^2)\) at large \(c\). The corresponding uniform-mixing estimate is \(c_{3,\mathrm{uniform}}=0.6W\), giving 81, 48.6 and 64.8. These are substantially above the actual roots 63.02, 13.08 and 12.03. In particular, a single “infinite-temperature” estimate cannot account for the profile ordering.
+
+### 21.4. Exact algebraic closure for profile (3, 6)
+
+For \(J=1/4\) and \(H_3=\operatorname{tridiag}(J;0,3,6)\), symbolic diagonalization and exact rational simplification give
+\[
+S_3(c)=
+\frac{12(36992c^2+670488c+28033)}
+{(8c+1)(4624c+1)}.
+\]
+Here \(W=135\), hence \(W/(2J^2)=1080\). Setting \(S_3(c)c/1080=9/10\) and clearing the positive denominator yields
+\[
+36992c^3-2325864c^2-347159c-81=0.
+\]
+The unique positive real root is
+\[
+\boxed{c_3=63.02369185820563994\ldots}.
+\]
+The rational expression is also compared against the independent numerical eigenbasis resolvent at six test values \(c=0.1,1,10,c_3,100,1000\); the maximum relative discrepancy is below \(10^{-11}\). The full Lindblad sequence at \(\kappa=1024,2048,4096\) then provides a second, independent endpoint check.
+
+The sink-broadened classical asymptote for this profile gives \(c_{\rm cl}=63\). Its relative difference from the exact three-site quantum secular root is \(3.76\times10^{-4}\). This substantiates “almost classical” for this particular branch and profile, but not exact equality: the remaining \(0.0236919\) in the coefficient is resolved by the secular quantum calculation.
+
+### 21.5. Do not merge endpoint roots with the persistent-tail threshold
+
+The two endpoint laws have opposite \(\kappa\)-scalings:
+\[
+\boxed{\gamma_{0.9}^{q}\sim c_4\kappa\quad(\kappa\to0^+),}
+\qquad
+\boxed{\gamma_{0.9}^{q}\sim c_3/\kappa\quad(\kappa\to\infty).}
+\]
+They describe the *lower* full-quantum crossing \(T_q/T_{\rm cl,bare}=0.9\), but in different singular limits. They do not describe the persistent-tail threshold once the upper 1.1 exit/re-entry exists. The latter has the separate strong-sink behavior
+\[
+\gamma_{\rm thr,persist}/\kappa\to2.5,
+\]
+as already derived in §18–§19 from the sink-broadened/bare upper crossing. It is possible for the lower crossing to scale as \(1/\kappa\) while the persistent threshold scales as \(\kappa\); these are not contradictory because they are different roots of the same tolerance-band problem.
+
+At the working point \(\kappa=1\), neither singular expansion is quantitatively useful: \(c_4\kappa\) is about \(2.04\times10^3\), \(c_3/\kappa\) is about \(63.0\), while the measured lower full-Lindblad crossing is \(2.28879212\). The finite-\(\kappa\) curve and its crossing topology must therefore remain the source of truth at intermediate \(\kappa\); interpolating between endpoint coefficients without a controlled uniform approximation is not justified.
+
+### 21.6. Reproduction, assertions and scope
+
+The existing classical_threshold_structure.py was extended rather than adding another Lindblad implementation. It now:
+1. evaluates the four-site and three-site secular population resolvents;
+2. records source overlap, sink overlap and the population-mixing spectral gap for the least sink-overlapping mode;
+3. solves the full 16×16 Lindblad MFPT at three weak-sink and three strong-sink values for each profile;
+4. checks the exact (3,6) rational function and cubic against the numerical eigenbasis resolvent;
+5. checks uniform-mixing estimates without promoting them to formulas for the true roots.
+
+The new values are pinned in CLASSICAL_THRESHOLD_STRUCTURE.json; 18 additional finite-Lindblad convergence rows are in CLASSICAL_THRESHOLD_STRUCTURE.csv. All assertions compare the committed numerical output with those references. The conclusions remain limited to the stated four-site nearest-neighbour model, J=1/4, the three profiles listed above, local pure dephasing, and the specified 10% crossing convention. Ordinary secularization assumes that non-degenerate energy populations can be separated from coherences; near-degenerate Bohr frequencies require a degenerate-block treatment before using these endpoint formulas. No universal coefficient for arbitrary profiles or chain lengths is asserted.
