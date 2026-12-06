@@ -15,7 +15,16 @@
     "Feshbach_offdiagonal_is_reversal_invariant": true,
     "Feshbach_diagonal_shifts_reverse": true,
     "strong_gamma_sink_broadening_removes_plus_12": true,
-    "prior_observations_loaded_and_marked_unrerun": true
+    "prior_observations_loaded_and_marked_unrerun": true,
+    "review_A_mfpt_hidden_middle_reproduced": true,
+    "review_A_scipy_default_solver_failure_frozen": true,
+    "review_A_scipy_general_solver_control_pass": true,
+    "review_B_g9_eight_same_Jeff_different_MFPT_pairs": true,
+    "review_C_clock_same_endpoints_different_duration": true,
+    "review_D_R135_all_three_point_displacements_equal": true,
+    "review_D_R135_four_point_Mplus_distinguishes": true,
+    "review_D_exact_cycle_state_only_clock_no_go": true,
+    "review_R135_upstream_dynamic_reference_pinned": true
   },
   "roots": {
     "gamma_1": 0.0000030229904988173044,
@@ -148,11 +157,73 @@
     "sink-broadened classical comparison is an approximation"
   ],
   "execution_provenance": {
-    "local_validation": "A local working copy of the experiment implementation completed its deep profile with 12/12 assertions true.",
-    "local_copy_sha256": "b7169b82c7aae72f80fb69c9a95bab25ce033537e1d620edb2275a143cf20cf3",
-    "local_copy_git_blob_sha1": "618b2d76022f816aaf40dab8f16415ba14ac19ce",
-    "committed_check_py_git_blob_sha1": "2f5db13e67f47bbf64a6ab547979781e1f91ef77",
-    "byte_identical_to_committed_check_py": false,
-    "authoritative_verification": "GitHub Actions Research integrity PR run #502; queued at snapshot update time. The exact committed check.py must pass tools/affected.py before the experiment is treated as verified at the registered revision."
+    "historical_initial_snapshot": {
+      "local_copy_sha256": "b7169b82c7aae72f80fb69c9a95bab25ce033537e1d620edb2275a143cf20cf3",
+      "local_copy_git_blob_sha1": "618b2d76022f816aaf40dab8f16415ba14ac19ce",
+      "initial_committed_check_py_git_blob_sha1": "2f5db13e67f47bbf64a6ab547979781e1f91ef77",
+      "byte_identical": false
+    },
+    "review_contract_local_validation": {
+      "assertions": "9/9 true",
+      "byte_identical_to_new_committed_entry_script": "not asserted"
+    },
+    "authoritative_verification": "Exact updated branch blobs require a successful GitHub Actions PR gate."
+  },
+  "review_addendum": {
+    "contract": "PROJECTION_CLOSURE_REVIEW_A_TO_D",
+    "local_validation": "9/9 added assertions passed by direct local execution of projection_contracts.py",
+    "four_site_hidden_middle_gamma_0p01": {
+      "profile_36": {
+        "mfpt": 18600.737107126028,
+        "integrated_middle_population": 6054.872182154543
+      },
+      "profile_63": {
+        "mfpt": 38182.481426080536,
+        "integrated_middle_population": 6321.278336903203
+      }
+    },
+    "scipy_solver_negative_control_gamma_1_profile_36": {
+      "default_auto_mfpt": 57.19402985074625,
+      "default_auto_block_residual": 3.187068851036934,
+      "assume_a_gen_mfpt": 846.6973501318532,
+      "assume_a_gen_block_residual": 1.524155392213887e-16,
+      "full_liouvillian_mfpt": 846.6973501318529
+    },
+    "G9": {
+      "model": "Separate single-excitation chain; J=1; local dephasing gamma; terminal sink kappa=gamma/2",
+      "reversed_profile_pairs": 8,
+      "same_J_eff": true,
+      "delta_T_ratio_range": [
+        1.50935759952282,
+        2.84446154483844
+      ],
+      "sparse_dense_cases": 27,
+      "max_abs_sparse_dense_MFPT_difference": 5.966285243630409e-10,
+      "original_run_audit_sha256": "75f422570ffdfb90ef6e868f4886955525d2a4ce1b34c0faf04ea6177670491d"
+    },
+    "geometric_clock": {
+      "flat_profile_D": 1,
+      "sin_squared_profile_D": 2.756959032756226,
+      "outer_quadrature_error_estimate": 3.0608366228232946e-14
+    },
+    "R135": {
+      "upstream_repository": "IgorSabirov/vm-lab",
+      "upstream_commit": "008436d070a4fa31e43dc7e67975af12e8ad91b8",
+      "three_point_displacement_comparisons": 576,
+      "M_plus": [
+        4,
+        2
+      ],
+      "M_minus": [
+        0,
+        0
+      ],
+      "L2": [
+        23,
+        24
+      ],
+      "ADD_event_lengths": "pinned upstream reference only; not rerun by this ToV experiment"
+    },
+    "scope": "Independent bounded mathematical controls; no shared physical mechanism or Q10 closure inferred."
   }
 }

@@ -16,6 +16,7 @@ import numpy as np
 import scipy
 from scipy.optimize import brentq, minimize_scalar
 from scipy.linalg import eigvals
+from projection_contracts import run_projection_contracts
 
 HERE = Path(__file__).resolve().parent
 J0 = 0.25
@@ -420,6 +421,9 @@ def main(profile):
         ),
     }
 
+    review_contracts = run_projection_contracts(HERE)
+    assertions.update(review_contracts['assertions'])
+
     return {
         "experiment": "EXP-mfpt-projection-closure",
         "profile": profile,
@@ -439,6 +443,7 @@ def main(profile):
             "scipy": scipy.__version__,
         },
         "assertions": assertions,
+        "projection_contracts": review_contracts,
         "gamma_table": table,
         "prior_observations": prior_observations,
         "roots": {

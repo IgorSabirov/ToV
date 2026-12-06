@@ -1,0 +1,43 @@
+{
+  "upstream": {
+    "repository": "IgorSabirov/vm-lab",
+    "commit": "008436d070a4fa31e43dc7e67975af12e8ad91b8",
+    "paths": {
+      "report": "analysis/R135_PHYSICAL_SECTOR_X_20261120/REPORT.md",
+      "verify_py": "analysis/R135_PHYSICAL_SECTOR_X_20261120/verify.py",
+      "checks_json": "analysis/R135_PHYSICAL_SECTOR_X_20261120/CHECKS.json",
+      "neighbor_original": "analysis/R135_PHYSICAL_SECTOR_X_20261120/NEIGHBOR_ORIGINAL.txt"
+    },
+    "git_blob_sha1": {
+      "verify_py": "648acd2e635530fbfba957620ea94d2d88aee7ab",
+      "checks_json": "5cfd9d5b10a9e7428be5a577f1b6118f239ed20a",
+      "neighbor_original": "fb83af468b79f3191f442eb9f18021c553082b46"
+    },
+    "embedded_sha256": {
+      "neighbor_original": "a819d8a02d40b49feb5c332c296e803f6f6acea7aad59fbf4d5ee0e1714ec389",
+      "ADD_named_engine": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+    },
+    "interpretation": "ToV independently recomputes cyclic word statistics, all 576 three-point displacements, four-point counts, M_plus, M_minus, L2 and operator trace. ADD event-length arrays are imported only as pinned upstream references and are not rerun by this ToV test."
+  },
+  "R131_24": {
+    "rows": [
+      {
+        "word": "111111221212222222112121",
+        "lengths": [
+          24,
+          19,
+          23
+        ]
+      },
+      {
+        "word": "111112111121222221222212",
+        "lengths": [
+          24,
+          19,
+          24
+        ]
+      }
+    ],
+    "equal_triples_all_offsets": true
+  }
+}
