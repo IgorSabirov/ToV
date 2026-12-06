@@ -1952,3 +1952,94 @@ Finite thresholds do occur on tuned detuning slices. With \(J=1\), \(N=3\), and 
 This \(\gamma_{\rm thr}^{(N,2L)}\) is not the existing \(\gamma_{\rm thr}^{\rm cl}\) in \`classical_threshold_scan.py\). The latter compares the four-site Lindblad MFPT with the sequential Pauli-chain MFPT and has its own profile-dependent tolerance-tail definition. Here the comparator is the static E=0 two-level Feshbach Hamiltonian. The two thresholds can differ and must remain separately named.
 
 The finite root estimates are numerical; the high-\(\gamma\) existence test is analytic. The result is bounded to the stated uniform-detuning chain and this one static Feshbach comparator. It does not rule out energy-dependent \(H_F(E)\), a dissipative two-level model obtained by eliminating the full Liouvillian, or a different observable-based threshold. It also does not prove an \(N\to\infty\) theorem.
+
+
+## 29. R135 counting scope and structural null controls (2026-12-06)
+
+This section records a supplementary audit of the exact finite-word definitions imported from the pinned R135 source. The cyclic convention remains unchanged: every one of the \(L\) starting positions contributes once, overlaps are retained, and indices wrap modulo \(L\). The audit narrows several interpretations that would otherwise be broader than the counters themselves.
+
+### 29.1. The two-point trace is an identity with a structural blind spot
+
+For \(A_w=\operatorname{diag}(\omega^{w_j})\), \(S|j\rangle=|j+1\rangle\), and \(\omega=e^{2\pi i/3}\),
+
+\[
+\operatorname{Tr}(A_wSA_w^{-1}S^{-1})
+=\sum_{j=0}^{L-1}\omega^{w_j-w_{j-1}}.
+\]
+
+The imaginary part receives \(+\sqrt3/2\) from a \(+1\pmod3\) step and \(-\sqrt3/2\) from a \(-1\pmod3\) step. On a closed word, the number of entries into every label equals the number of exits. Therefore
+
+\[
+N_{01}-N_{10}=N_{12}-N_{21}=N_{20}-N_{02}=\Delta,
+\]
+
+and
+
+\[
+J_w=\frac{3\sqrt3}{2L}(N_{12}-N_{21}).
+\]
+
+This is an exact combinatorial identity; the upstream 9,840-word sweep is a regression of it, not its proof. If any one of the three labels is absent, \(\Delta=0\), so \(J_w=0\). Both \(L=24\) R131 witnesses use only labels \(\{1,2\}\), hence their \(J_w=0\) is structurally forced and does not test their ordering.
+
+The occupation invariant \(I_w=\operatorname{Im}[(\operatorname{Tr}A_w/L)^3]\) is blind for a different reason: it depends only on label occupations, not their order. Both long witnesses contain 12 ones and 12 twos, so \(\operatorname{Tr}A_w/L=-1/2\) and \(I_w=0\) identically.
+
+### 29.2. Exact scope of \(M_+\) and \(M_-\)
+
+The definitions are the orbit sums
+
+\[
+n_{\rightarrow}=N_{0101}+N_{1212}+N_{2020},\qquad
+n_{\leftarrow}=N_{1010}+N_{2121}+N_{0202},
+\]
+
+\[
+M_+=n_{\rightarrow}+n_{\leftarrow},\qquad
+M_-=n_{\rightarrow}-n_{\leftarrow}.
+\]
+
+Thus \(M_+\) counts only the selected period-two windows \(abab\), with \(b=a\pm1\pmod3\). It does not count arbitrary alternation. The control word \(\texttt{012012}\) has \(J_w=\sqrt3/2\) but \(M_+=0\), because it contains no such period-two window.
+
+For words over \(\{1,2\}\), the orbit sums reduce to
+
+\[
+M_+=N_{1212}+N_{2121},\qquad
+M_-=N_{1212}-N_{2121}.
+\]
+
+Binary support does not force \(M_-=0\). The negative control \(\texttt{11212122}\) has \(N_{1212}=2\), \(N_{2121}=1\), and therefore \(M_+=3\), \(M_-=1\). The values \(M_-=0\) on both R131-24 witnesses are specific to those words: each has equal counts of the two reciprocal motifs.
+
+Invariance of \(M_\pm\) under the global cyclic relabeling \(0\to1\to2\to0\) follows by permutation of the three summands. The supplementary regression now checks all three relabelings explicitly.
+
+### 29.3. \(L_2\) and \(M_+\) are not interchangeable
+
+The two-step length functional remains
+
+\[
+L_2=L_0-2N_{12}+N_{21}+N_{212}+N_{121}-N_{2121}.
+\]
+
+It is a specific linear combination of cyclic counters representing the length after \(F^2\) on the declared raw-word domain; it is not another local counter and is not a recurrence on arbitrary post-\(F\) states.
+
+On the long pair, all terms other than \(N_{2121}\) agree, so \(L_2=23,24\) differs by one, whereas \(M_+=4,2\) differs by two because it includes both reciprocal four-word motifs. On the short pair \(M_+=1\) for both words while \(L_2=8,7\). Neither functional totally orders the witnesses relative to the other.
+
+### 29.4. Displaced correlations and the meaning of the two witness pairs
+
+For the length-24 pair, all \(24^2=576\) three-point histograms at offsets \((0,d,e)\) agree. For the binary active alphabet, the report's 4,608 component count is \(576\times 2^3\); entries involving label 0 are identically zero. Among the \(24^3=13,824\) four-point histograms at offsets \((0,d,e,f)\), 10,272 agree and 3,552 differ. Contiguous \(k\)-gram marginals agree for \(k=1,2,3\) and differ at \(k=4\).
+
+For the length-8 mirror/rotation pair, the contiguous pair and triple marginals agree, but only 22 of 64 displaced three-point histogram comparisons agree. In particular \(N_{011}^{(1,3)}=1\) versus \(0\). This pair is a directional-sign and \(M_+\)-versus-\(L_2\) control; it is not a witness that all third-order displaced statistics are insufficient.
+
+### 29.5. Four forward shifts and the closing factor
+
+With \(S|j\rangle=|j+1\rangle\), the trace
+
+\[
+W_4=\operatorname{Tr}(P_1SP_2SP_1SP_2S)
+\]
+
+has net displacement \(+4\). Its diagonal can be nonzero only when \(4=0\pmod L\), i.e. \(L\) divides 4. It is therefore structurally zero at \(L=8\) and \(L=24\), but not an unconditional zero: on \(\texttt{2121}\) of length 4, \(W_4=2\). The closing expression with \(S^{-3}\) is the distinct cyclic four-point counter; the length condition must not be omitted when describing the unclosed trace.
+
+### 29.6. Supplemental executable controls and limits
+
+\texttt{r135\_counting\_scope\_audit.py} independently recomputes the selected displaced-window histograms, graph invariants, period-two and binary negative controls, cyclic relabelings, and four-forward-shift trace. \texttt{tests/test\_r135\_counting\_scope\_audit.py} freezes seven focused regression checks. The audit is included in the integrated \texttt{projection\_contracts.py} output and is part of protocol version 16.
+
+This supplement does not rerun the upstream 9,840-word \texttt{verify.py} exhaustive campaign, does not reproduce the entire upstream physics workflow, and does not measure a physical SU(3) ensemble. It narrows the mathematical interpretation of the finite-word counters only. The pinned upstream R135 provenance and existing ToV/ADD transition rerun remain separately identified. No physical status or Q10 conclusion is changed.
