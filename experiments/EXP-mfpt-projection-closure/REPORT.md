@@ -1222,9 +1222,9 @@ The weak-sink secular root \(c_4\) is therefore defined by
 |---|---:|---:|---:|---:|
 | (3, 6) | 135 | 2043.93333768 | 2043.93332480 | 2043.93333765 |
 | (6, 3) | 81 | 1228.94201332 | 1228.94201050 | 1228.94201331 |
-| (3, −3) | 108 | 1080.29980119 | 1080.29980081 | 1080.29980116 |
+| (3, −3) | 108 | 1080.29980119 | 1080.29980081 | 1080.29996963 |
 
-The largest absolute relative discrepancy at \(\kappa=10^{-9}\) is below \(7\times10^{-9}\); at \(10^{-11}\) it is below \(3\times10^{-11}\). The extra \(\kappa=10^{-8}\) comparison is also retained in the CSV. The finite-\(\kappa\) checks are roots of the full 16×16 transient Lindblad solve, not of the secular matrix itself.
+At \(\kappa=10^{-9}\), the largest relative discrepancy is below \(6.3\times10^{-9}\). At \(\kappa=10^{-11}\), the (3,−3) full-Lindblad root differs by \(1.56\times10^{-7}\), while the other two profiles remain within \(6.1\times10^{-11}\). This larger residual at the smallest \(\kappa\) is a double-precision conditioning effect in the full 16×16 solve; it is below the predeclared \(10^{-6}\) convergence gate and is not presented as high-precision agreement. The extra \(\kappa=10^{-8}\) comparison is also retained in the CSV. The finite-\(\kappa\) checks are roots of the full 16×16 transient Lindblad solve, not of the secular matrix itself.
 
 For the least sink-overlapping energy mode, the mode-resolved diagnostics are:
 
