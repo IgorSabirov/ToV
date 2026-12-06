@@ -1003,6 +1003,13 @@
         "next_test": {
           "type": "string",
           "minLength": 1
+        },
+        "pr_profile": {
+          "type": "string",
+          "enum": [
+            "fast",
+            "deep"
+          ]
         }
       },
       "required": [
