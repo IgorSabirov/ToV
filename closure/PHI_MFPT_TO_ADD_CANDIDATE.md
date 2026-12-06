@@ -174,7 +174,7 @@ K_\gamma(t)
 
 This retains the pole locations and matrix residues that the raw word discards. The unresolved operation is how the ADD transport and interaction rules should act on these continuous matrix-valued marks. Simply carrying them along unchanged would be decoration, not a dynamical bridge. A proper extension must specify a weight-composition rule and then prove/test its compatibility with the ADD merge/split operations.
 
-There is a second route worth comparing: keep the three grade projectors \(\Pi_a\) and form the \(3\times3\) block-resolvent structure \(\Pi_a(sI-Q)^{-1}\Pi_b\). This produces weighted transitions between the three coherence grades without first hard-assigning each eigenmode to one symbol. It may be more stable near mode crossings, though the internal sector dimensions (2,4,4 for this four-site Q block) mean that a three-state Markov closure is not automatic.
+There is a second route worth comparing: keep the three grade projectors \(\Pi_a\) and form the \(3\times3\) block-resolvent structure \(\Pi_a(sI-Q)^{-1}\Pi_b\). This produces weighted transitions between the three coherence grades without first hard-assigning each eigenmode to one symbol. It may be more stable near mode crossings, though the internal sector dimensions (2,5,5 for this four-site Q block) mean that a three-state Markov closure is not automatic.
 
 ## 7. Required falsification gates before calling it a map
 
