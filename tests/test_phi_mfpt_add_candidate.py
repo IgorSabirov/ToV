@@ -26,6 +26,23 @@ class PhiMfptAddCandidateTests(unittest.TestCase):
     def test_Z3_coherence_grade_dimensions_are_exact(self):
         self.assertEqual(self.audit["coherence_grade_sector_dimensions"], [2, 5, 5])
 
+    def test_PQ_boundary_enters_and_exits_only_grades_one_and_two(self):
+        incidence = self.audit["P_Q_boundary_incidence"]
+        expected_ports = [0.0, (6 ** 0.5) * 0.25, (6 ** 0.5) * 0.25]
+        for actual, expected in zip(incidence["L_PQ_grade_frobenius"], expected_ports):
+            self.assertAlmostEqual(actual, expected, places=12)
+        for actual, expected in zip(incidence["L_QP_grade_frobenius"], expected_ports):
+            self.assertAlmostEqual(actual, expected, places=12)
+        root2J = (2 ** 0.5) * 0.25
+        expected_V = [
+            [0.0, root2J, root2J],
+            [root2J, 0.0, 2.0 * root2J],
+            [root2J, 2.0 * root2J, 0.0],
+        ]
+        for row, expected_row in zip(incidence["Q_offgrade_frobenius_matrix"], expected_V):
+            for actual, expected in zip(row, expected_row):
+                self.assertAlmostEqual(actual, expected, places=12)
+
     def test_word_is_confident_on_the_declared_profiles(self):
         for name in ("profile_36", "profile_63_fixed_boundary"):
             for record in self.audit[name]:
