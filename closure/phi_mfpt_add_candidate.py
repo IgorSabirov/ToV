@@ -195,6 +195,27 @@ def run_candidate_audit() -> dict:
         (6.0, 3.0), 0.01, source=3, sink=0, confidence_floor=0.98
     )
 
+    perturbations = [
+        (2.9, 6.0), (3.1, 6.0), (3.0, 5.9), (3.0, 6.1),
+        (5.9, 3.0), (6.1, 3.0),
+    ]
+    local_robustness = [
+        spectral_add_encoding(pair, 0.01, confidence_floor=0.98)
+        for pair in perturbations
+    ]
+
+    # Verify the exact gamma-shift identity on the registered builder.
+    _, L_zero = _BUILD((3.0, 6.0), 0.0)
+    Q_zero = split_blocks(L_zero)[3]
+    shift_residual = 0.0
+    for gamma in gamma_values:
+        _, L_gamma = _BUILD((3.0, 6.0), gamma)
+        Q_gamma = split_blocks(L_gamma)[3]
+        shift_residual = max(
+            shift_residual,
+            float(np.linalg.norm(Q_gamma - (Q_zero - gamma * np.eye(12)), 2)),
+        )
+
     # The comparison used in the existing MFPT report holds source/sink fixed.
     fixed_boundary_63 = spectral_add_encoding(
         (6.0, 3.0), 0.01, source=0, sink=3, confidence_floor=0.98
@@ -208,6 +229,8 @@ def run_candidate_audit() -> dict:
         "profile_63_fixed_boundary": profile_63,
         "full_reflection_of_profile_36": reflected_36,
         "fixed_boundary_reverse_profile": fixed_boundary_63,
+        "local_detuning_robustness": local_robustness,
+        "gamma_shift_identity_max_residual": shift_residual,
         "gamma_invariance": {
             "profile_36_word_constant": len({x["word"] for x in profile_36}) == 1,
             "profile_63_word_constant": len({x["word"] for x in profile_63}) == 1,
