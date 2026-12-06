@@ -2256,3 +2256,8 @@ The first v19 deep invocation completed the numerical calculations but failed wh
 ## 35. v20 audit JSON representation correction
 
 The new JSON-serializability regression test then identified the second payload-format issue: the weak-pole control serialized NumPy complex pole values directly. The audit now stores every pole as an explicit pair `[Re(lambda), Im(lambda)]`, avoiding loss of imaginary parts while remaining valid JSON. This update is protocol v21; it does not alter any numerical calculation, bound, or reduction.
+
+
+## 36. Exact 2x2 defective-pole protocol control
+
+The precise matrix from the original task, (A=\begin{pmatrix}-1&1\\0&-1\end{pmatrix}=-I+N), is now also passed through the generalized contour implementation itself (not merely rejected by the simple-pole builder). With one radius-0.4 contour and 1024 trapezoid nodes, it resolves algebraic multiplicity 2 and Laurent order 2, (P_1=I), (P_2=N), and reconstructs the direct resolvent at three test frequencies. Two additional deep assertions and one direct unit test pin these identities. This is an explicit synthetic defect control; it is not evidence of a defective pole in the physical N=2…8 Liouvillian scan.

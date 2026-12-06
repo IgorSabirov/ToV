@@ -27,6 +27,16 @@ class GeneralizedLaurentTests(unittest.TestCase):
   self.assertLess(np.linalg.norm(p1@p1-p1,2),1e-12)
   self.assertLess(np.linalg.norm(p2-(A+np.eye(4))@p1,2),1e-12)
   self.assertLess(np.linalg.norm(p3-(A+np.eye(4))@p2,2),1e-12)
+ def test_original_two_by_two_defective_control(self):
+  A=np.array([[-1.,1.],[0.,-1.]],complex)
+  m=build_generalized_laurent_representation(A,[(-1.,.4)],quadrature_order=1024)
+  p=m.poles[0]
+  self.assertEqual((p.algebraic_multiplicity,p.order),(2,2))
+  self.assertLess(np.linalg.norm(p.coefficients[0]-np.eye(2),2),1e-12)
+  N=np.array([[0.,1.],[0.,0.]],complex)
+  self.assertLess(np.linalg.norm(p.coefficients[1]-N,2),1e-12)
+  for s in (8.,-3.2,.4+.7j):
+   self.assertLess(np.linalg.norm(np.linalg.solve(s*np.eye(2)-A,np.eye(2))-resolvent_from_laurent(m,s),2),1e-12)
  def test_semisimple_double_has_no_second_order_term(self):
   A=np.diag([-1.,-1.]).astype(complex); m=build_generalized_laurent_representation(A,[(-1,.4)])
   self.assertEqual((m.poles[0].algebraic_multiplicity,m.poles[0].order),(2,1))

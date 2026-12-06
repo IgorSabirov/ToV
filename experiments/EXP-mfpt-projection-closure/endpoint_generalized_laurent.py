@@ -201,6 +201,19 @@ def _jordan_example_audit():
         me.append(_rel(C@np.linalg.matrix_power(A,m)@B,C@matrix_moment_from_laurent(model,m)@B))
     Ps=[p.coefficients[0] for p in model.poles]
     cross=max(_nrm(x@y) for i,x in enumerate(Ps) for y in Ps[i+1:])
+    # The original 2x2 defective control from the protocol:
+    # A=-I+N, P_1=I, P_2=N, Laurent order 2.
+    J2=np.array([[-1.,1.],[0.,-1.]],complex)
+    jordan2=build_generalized_laurent_representation(
+        J2,[(-1.,.4)],quadrature_order=1024
+    )
+    j2=jordan2.poles[0]
+    j2_P1_error=_rel(j2.coefficients[0],np.eye(2))
+    j2_P2_error=_rel(j2.coefficients[1],np.array([[0.,1.],[0.,0.]],complex))
+    j2_resolvent_error=max(
+        _rel(np.linalg.solve(s*np.eye(2)-J2,np.eye(2)),resolvent_from_laurent(jordan2,s))
+        for s in (8.,-3.2,.4+.7j)
+    )
     S=np.diag([-1.,-1.]).astype(complex)
     sem=build_generalized_laurent_representation(S,[(-1,.4)],quadrature_order=1024)
     return {
@@ -213,6 +226,10 @@ def _jordan_example_audit():
       "maximum_resolvent_relative_error":max(re),"maximum_effective_operator_relative_error":max(ee),
       "maximum_exponential_relative_error":max(xe),"maximum_kernel_relative_error":max(ke),
       "maximum_six_moment_relative_error":max(me),
+      "jordan2_control":{"algebraic_multiplicity":j2.algebraic_multiplicity,
+        "laurent_order":j2.order,"P1_identity_relative_error":j2_P1_error,
+        "P2_nilpotent_relative_error":j2_P2_error,
+        "maximum_resolvent_relative_error":j2_resolvent_error},
       "semisimple_double_eigenvalue":{"algebraic_multiplicity":sem.poles[0].algebraic_multiplicity,
         "laurent_order":sem.poles[0].order,"P2_norm":_nrm((S+np.eye(2))@sem.poles[0].coefficients[0])}}
 
@@ -245,6 +262,8 @@ def run_generalized_laurent_audit():
     assertions={
       "Jordan3_has_laurent_order_3":j["jordan_block"]["laurent_order"]==3,
       "separate_simple_pole_has_order_1":j["simple_control"]["laurent_order"]==1,
+      "jordan2_exact_protocol_control_has_order_2":j["jordan2_control"]["algebraic_multiplicity"]==2 and j["jordan2_control"]["laurent_order"]==2,
+      "jordan2_P1_identity_P2_equals_N_and_resolvent_match":j["jordan2_control"]["P1_identity_relative_error"]<1e-12 and j["jordan2_control"]["P2_nilpotent_relative_error"]<1e-12 and j["jordan2_control"]["maximum_resolvent_relative_error"]<1e-12,
       "semisimple_double_eigenvalue_has_order_1":s["algebraic_multiplicity"]==2 and s["laurent_order"]==1 and s["P2_norm"]<1e-12,
       "projector_idempotence_sum_and_orthogonality_hold":j["maximum_projector_idempotence_error"]<1e-12 and j["projector_sum_relative_error"]<1e-12 and j["cross_projector_error"]<1e-12,
       "jordan_chain_and_nilpotent_termination_hold":j["maximum_chain_recurrence_error"]<1e-12 and j["maximum_nilpotent_termination_error"]<1e-12,
