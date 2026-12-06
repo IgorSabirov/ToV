@@ -1333,3 +1333,111 @@ The existing classical_threshold_structure.py was extended rather than adding an
 5. checks uniform-mixing estimates without promoting them to formulas for the true roots.
 
 The new values are pinned in CLASSICAL_THRESHOLD_STRUCTURE.json; 18 additional finite-Lindblad convergence rows are in CLASSICAL_THRESHOLD_STRUCTURE.csv. All assertions compare the committed numerical output with those references. The conclusions remain limited to the stated four-site nearest-neighbour model, J=1/4, the three profiles listed above, local pure dephasing, and the specified 10% crossing convention. Ordinary secularization assumes that non-degenerate energy populations can be separated from coherences; near-degenerate Bohr frequencies require a degenerate-block treatment before using these endpoint formulas. No universal coefficient for arbitrary profiles or chain lengths is asserted.
+
+
+## 22. R135 exact cyclic counters and the \(L_2=23/24\) falsifier (2026-12-06)
+
+### 22.1. Source definition, not an informal substring convention
+
+The authoritative definition was read from the pinned upstream source:
+
+- Repository/commit: IgorSabirov/vm-lab@008436d070a4fa31e43dc7e67975af12e8ad91b8
+- analysis/R135_PHYSICAL_SECTOR_X_20261120/REPORT.md, §4, lines 68–79
+- analysis/R135_PHYSICAL_SECTOR_X_20261120/verify.py, lines 19–20 and 39–51
+- The expected word/length records are in CHECKS.json, key R131_24.
+
+R135 defines \(N_{abab}\) as the count of **directed consecutive four-symbol windows on a ring**. Every one of the \(L\) positions is used as a start exactly once. The next symbols are read modulo \(L\), so windows crossing the last/first boundary count, and overlapping windows are not discarded.
+
+With labels modulo three:
+\[
+n_{\rightarrow}=\sum_{a=0}^{2}N_{a,a+1,a,a+1},\qquad
+n_{\leftarrow}=\sum_{a=0}^{2}N_{a+1,a,a+1,a},
+\]
+\[
+M_+=n_{\rightarrow}+n_{\leftarrow},\qquad
+M_-=n_{\rightarrow}-n_{\leftarrow}.
+\]
+These are not two calls to a linear string.count. The orientation labels are part of the pattern; sorting symbols or treating a four-word as an unordered set changes the observable.
+
+R135 separately reports the length identity
+\[
+L_2=L_0-2N_{12}+N_{21}+N_{212}+N_{121}-N_{2121}.
+\]
+For this check, every \(N\) in that identity is evaluated by the same cyclic, overlapping window convention.
+
+### 22.2. Explicit recalculation for the two 24-symbol witnesses
+
+The rewritten ToV implementation constructs cyclic 2-, 3- and 4-window histograms and evaluates the displayed definitions literally:
+
+| Quantity | Word A: 111111221212222222112121 | Word B: 111112111121222221222212 |
+|---|---:|---:|
+| \(L_0\) | 24 | 24 |
+| \(N_{12}\) | 5 | 5 |
+| \(N_{21}\) | 5 | 5 |
+| \(N_{212}\) | 3 | 3 |
+| \(N_{121}\) | 3 | 3 |
+| \(N_{2121}\) | 2 | 1 |
+| \(N_{1212}\) | 2 | 1 |
+| \(n_{\rightarrow}\) | 2 | 1 |
+| \(n_{\leftarrow}\) | 2 | 1 |
+| \(M_+\) | 4 | 2 |
+| \(M_-\) | 0 | 0 |
+| \(L_2\) | **23** | **24** |
+
+The arithmetic is explicit:
+\[
+L_2(A)=24-2(5)+5+3+3-2=23,
+\]
+\[
+L_2(B)=24-2(5)+5+3+3-1=24.
+\]
+Thus the R135 formula distinguishes the two witnesses even though their \(N_{12},N_{21},N_{212},N_{121}\) are identical. \(M_+\) distinguishes them as \(4\) versus \(2\); \(M_-\) is zero for both and is not the distinguishing statistic on this pair.
+
+### 22.3. Direction/sign control and independent operator trace
+
+The short mirror pair in the same R135 report is retained as a sign control:
+
+| Word | \(n_{\rightarrow}\) | \(n_{\leftarrow}\) | \(M_+\) | \(M_-\) |
+|---|---:|---:|---:|---:|
+| 00121221 | 1 | 0 | 1 | +1 |
+| 22121001 | 0 | 1 | 1 | −1 |
+
+This checks the stated rule: reflection preserves \(M_+\) and reverses \(M_-\). Separate metamorphic tests check that cyclic rotation preserves the full set of word statistics.
+
+The directed \(N_{2121}\) count is also checked independently using the R135 projector/shift trace with \(S|j\rangle=|j+1\rangle\):
+\[
+N_{2121}=\operatorname{Tr}(P_1SP_2SP_1SP_2S^{-3}).
+\]
+For the two 24-symbol words the trace gives \(2\) and \(1\), respectively, with residual below the numerical tolerance. This fixes the direction convention rather than merely reproducing a histogram with the same label.
+
+### 22.4. The ADD length sequence is now rerun, not only imported
+
+Previously ToV checked the \(L_2\) identity against a pinned upstream length array but did not locally execute the ADD transition. Version 10 adds r135_add_engine.py, containing the R135 upstream transition primitives (left, right, join, named, interact, transport, forward) pinned to the source repository, commit and hashes recorded in prior/R135_REFERENCE.json.
+
+The two-step eps=(1,-1) rerun is required to produce:
+\[
+A:\quad 24\to19\to23,\qquad
+B:\quad 24\to19\to24.
+\]
+The four values in the R135 short-pair control are rerun as well:
+\[
+00121221:\ 8\to6\to8\to9\to10,\qquad
+22121001:\ 8\to6\to7\to9\to9.
+\]
+The test compares the independently counted \(L_2\) against the actual third length in the locally rerun transition sequence. The full upstream verify.py exhaustive campaign is not rerun; only the exact transition primitives needed for these witnesses are rerun.
+
+### 22.5. What this says about the reported 21/21
+
+The earlier ToV v9 source already had a generic count(w,p) that iterated all \(L\) start indices and applied modulo \(L\). That implementation was semantically cyclic; it was not Python's non-overlapping linear str.count. The new code replaces that implicit convention in the R135 path with named, explicit cyclic-window functions and separate unit tests, so the convention is visible and machine-checked.
+
+The specific external routine reported to return 21/21 was not included with this task. Therefore this experiment does **not** claim to have reproduced that routine or identified its exact coding error. It establishes something narrower and falsifiable: when the R135 §4 definitions and its published \(L_2\) identity are applied as written, the two words give 23/24, and the pinned ADD transition primitives independently give the same two-step lengths. A 21/21 result is not an implementation of this documented R135 counting contract; its precise source must be compared separately before assigning the bug to a particular line or definition.
+
+### 22.6. New code, data and gates
+
+- projection_contracts.py now exposes cyclic_window_counts, r135_cyclic_word_observables and r135_operator_trace_N2121; the r135_control gate uses these explicit definitions.
+- r135_add_engine.py reruns the pinned upstream transition primitives for the R135 witnesses.
+- prior/R135_REFERENCE.json pins the report/source hashes, line anchors, exact definitions, witness words and expected counts.
+- tests/test_r135_cyclic_counts.py checks the two \(L_2\) values, all published pair/triple/four-word counts, the short orientation control, the projector trace, cyclic-rotation invariance, reflection parity and the local ADD F² lengths.
+- protocol.json is version 10; both formula output and the local transition sequence are explicit acceptance criteria.
+
+This closes the narrow \(L_2=23/24\) reproducibility flag for the R135-defined witness calculation when the version-10 gate passes. It does not infer why the separate, unsupplied 21/21 routine produced its result, nor promote any physical status in Q10 or elsewhere.
