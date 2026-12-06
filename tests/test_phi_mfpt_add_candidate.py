@@ -95,6 +95,20 @@ class PhiMfptAddCandidateTests(unittest.TestCase):
         self.assertEqual([x["length"] for x in orbit_36], [6, 6, 7, 9])
         self.assertEqual([x["length"] for x in orbit_63], [6, 5, 4, 4])
 
+    def test_R135_current_carries_orientation_while_Mplus_Mminus_do_not(self):
+        x36 = self.audit["profile_36"][2]
+        x63 = self.audit["profile_63_fixed_boundary"][2]
+        self.assertEqual((x36["initial_M_plus"], x36["initial_M_minus"]), (0, 0))
+        self.assertEqual((x63["initial_M_plus"], x63["initial_M_minus"]), (0, 0))
+        self.assertAlmostEqual(x36["initial_J_w"], -(3 ** 0.5) / 4, places=12)
+        self.assertAlmostEqual(x63["initial_J_w"], +(3 ** 0.5) / 4, places=12)
+
+    def test_endpoint_Feshbach_E0_is_diagonal_shift_not_J_eff(self):
+        values = self.audit["endpoint_feshbach_E0_diagonal_mismatch"]
+        expected = (0.25 ** 2) * 3.0 / (3.0 * 6.0 - 0.25 ** 2)
+        self.assertAlmostEqual(values["profile_36"], expected, places=14)
+        self.assertAlmostEqual(values["profile_63"], expected, places=14)
+
     def test_initial_R135_four_motif_counts_do_not_yet_carry_the_signal(self):
         for name in ("profile_36", "profile_63_fixed_boundary"):
             record = self.audit[name][2]
