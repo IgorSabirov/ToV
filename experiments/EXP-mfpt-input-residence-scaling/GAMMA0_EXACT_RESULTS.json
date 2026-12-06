@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "experiment": "EXP-mfpt-input-residence-scaling",
+  "scope": "gamma=0 exact rational audit",
+  "arithmetic": "fractions.Fraction over Q and Q(i); no floating-point arithmetic in the exact solvers",
+  "N4_closed_form": {
+    "tau0": "1/kappa+(a-b)^2/(J^2*kappa)+kappa/(4*J^2)+b^2*kappa/(4*J^4)+a^2*b^2*kappa/(4*J^6)",
+    "tau1": "1/kappa+(a-b)^2/(J^2*kappa)+kappa/(4*J^2)+b^2*kappa/(4*J^4)",
+    "tau2": "1/kappa+kappa/(4*J^2)",
+    "tau3": "1/kappa",
+    "reversal_delta_tau0_tau1": "kappa*(a^2-b^2)/(4*J^4)",
+    "reversal_delta_tau2_tau3": "0",
+    "reversal_delta_MFPT": "kappa*(a^2-b^2)/(2*J^4)",
+    "small_J_ratio": "1-tau0(b,a)/tau0(a,b) ~ ((b^2-a^2)/(a^2*b^2))*J^2"
+  },
+  "N3_closed_form": {
+    "tau0": "1/kappa+kappa/(4*J^2)+D^2*kappa/(4*J^4)",
+    "tau1": "1/kappa+kappa/(4*J^2)",
+    "tau2": "1/kappa"
+  },
+  "exact_cases": [
+    {"name":"N4_3_6_reversal","energies_A":[0,3,6,0],"energies_B":[0,6,3,0],"tau_A":["334229","2453","5","1"],"tau_B":["332501","725","5","1"],"delta_tau_B_minus_A":["-1728","-1728","0","0"],"delta_MFPT":"-3456","source_share":"1/2","site1_share":"1/2"},
+    {"name":"N4_2_5_reversal","energies_A":[0,2,5,0],"energies_B":[0,5,2,0],"tau_A":["104149","1749","5","1"],"tau_B":["102805","405","5","1"],"delta_tau_B_minus_A":["-1344","-1344","0","0"],"delta_MFPT":"-2688","source_share":"1/2","site1_share":"1/2"},
+    {"name":"N4_1_4_reversal","energies_A":[0,1,4,0],"energies_B":[0,4,1,0],"tau_A":["17557","1173","5","1"],"tau_B":["16597","213","5","1"],"delta_tau_B_minus_A":["-960","-960","0","0"],"delta_MFPT":"-1920","source_share":"1/2","site1_share":"1/2"},
+    {"name":"N3_3_6","energies_A":[0,3,0],"energies_B":[0,6,0],"tau_A":["581","5","1"],"tau_B":["2309","5","1"],"delta_tau_B_minus_A":["1728","0","0"],"delta_MFPT":"1728","source_share":"1","site1_share":"0"}
+  ],
+  "J_scaling_kappa_1_a3_b6": [
+    {"J":"1/4","tau_source_36":"334229","tau_source_63":"332501","delta_source":"-1728","delta_site1":"-1728","delta_MFPT":"-3456"},
+    {"J":"1/8","tau_source_36":"21271121","tau_source_63":"21243473","delta_source":"-27648","delta_site1":"-27648","delta_MFPT":"-55296"},
+    {"J":"1/16","tau_source_36":"1359546689","tau_source_63":"1359104321","delta_source":"-442368","delta_site1":"-442368","delta_MFPT":"-884736"},
+    {"J":"1/32","tau_source_36":"86982534401","tau_source_63":"86975456513","delta_source":"-7077888","delta_site1":"-7077888","delta_MFPT":"-14155776"},
+    {"J":"1/64","tau_source_36":"5566428648449","tau_source_63":"5566315402241","delta_source":"-113246208","delta_site1":"-113246208","delta_MFPT":"-226492416"}
+  ],
+  "control_J_quadrature": [
+    {"J":"1/4","kappa":"2","delta_tau":["-3456","-3456","0","0"],"delta_MFPT":"-6912","source_share":"1/2"},
+    {"J":"1/8","kappa":"1","delta_tau":["-27648","-27648","0","0"],"delta_MFPT":"-55296","source_share":"1/2"}
+  ],
+  "symbolic_derivation": {
+    "engine":"SymPy 1.14.0",
+    "N3_formula_residuals":["0","0","0"],
+    "N4_formula_residuals":["0","0","0","0"],
+    "N4_reversal_identity_residuals":["0","0","0","0"],
+    "all_symbolic_identities_exact":true
+  },
+  "independent_float_crosscheck": {
+    "max_relative_population_discrepancy":3.607e-14,
+    "reference_solver":"NumPy full transient Liouvillian in check.py"
+  },
+  "assertions": {
+    "two_independent_exact_solvers_agree":true,
+    "N4_closed_form_matches_6_rational_probes":true,
+    "N3_closed_form_matches_5_rational_probes":true,
+    "N4_profile_reversal_identity_matches_4_rational_probes":true,
+    "all_5_J_scaling_points_match_exact_identity":true,
+    "N4_gamma0_source_share_equals_one_half":true,
+    "N4_gamma0_site1_share_equals_one_half":true,
+    "N3_gamma0_difference_is_source_only":true
+  }
+}
