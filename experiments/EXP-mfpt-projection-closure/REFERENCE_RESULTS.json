@@ -2,7 +2,7 @@
   "schema_version": 1,
   "experiment": "EXP-mfpt-projection-closure",
   "execution_profile": "deep",
-  "execution_status": "PASS",
+  "execution_status": "LOCAL_REFERENCE_PASS; COMMITTED_BRANCH_CI_PENDING",
   "assertions": {
     "two_root_values_reproduced": true,
     "two_sign_changes_in_deep_scan": true,
@@ -146,5 +146,13 @@
     "no phase transition inferred from smooth MFPT crossings",
     "no common physical mechanism with ADD/Connes or ToV clocks established",
     "sink-broadened classical comparison is an approximation"
-  ]
+  ],
+  "execution_provenance": {
+    "local_validation": "A local working copy of the experiment implementation completed its deep profile with 12/12 assertions true.",
+    "local_copy_sha256": "b7169b82c7aae72f80fb69c9a95bab25ce033537e1d620edb2275a143cf20cf3",
+    "local_copy_git_blob_sha1": "618b2d76022f816aaf40dab8f16415ba14ac19ce",
+    "committed_check_py_git_blob_sha1": "2f5db13e67f47bbf64a6ab547979781e1f91ef77",
+    "byte_identical_to_committed_check_py": false,
+    "authoritative_verification": "GitHub Actions Research integrity PR run #502; queued at snapshot update time. The exact committed check.py must pass tools/affected.py before the experiment is treated as verified at the registered revision."
+  }
 }
