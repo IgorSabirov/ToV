@@ -50,7 +50,7 @@ small_kappa_secular_full_lindblad,profile_6.0_3.0,6,3,6,-3,-3,81,1e-9,,0.0000012
 small_kappa_secular_full_lindblad,profile_6.0_3.0,6,3,6,-3,-3,81,1e-11,,1.228942013321351e-8,,1.2289420133100286e-8,ratio_equals_0.9
 small_kappa_secular_full_lindblad,profile_3.0_-3.0,3,-3,3,-6,3,108,1e-8,,0.00001080299801187917,,0.000010802997658099633,ratio_equals_0.9
 small_kappa_secular_full_lindblad,profile_3.0_-3.0,3,-3,3,-6,3,108,1e-9,,0.000001080299801187917,,0.000001080299800805658,ratio_equals_0.9
-small_kappa_secular_full_lindblad,profile_3.0_-3.0,3,-3,3,-6,3,108,1e-11,,1.0802998011879169e-8,,1.0802998011591247e-8,ratio_equals_0.9
+small_kappa_secular_full_lindblad,profile_3.0_-3.0,3,-3,3,-6,3,108,1e-11,,1.0802998011879169e-8,,1.0802999696290951e-8,ratio_equals_0.9
 large_kappa_zeno_full_lindblad,profile_3.0_6.0,3,6,3,3,-6,135,1024,,0.06154657408031139,,0.06153665862188057,ratio_equals_0.9
 large_kappa_zeno_full_lindblad,profile_3.0_6.0,3,6,3,3,-6,135,2048,,0.030773287040155695,,0.030772047340444218,ratio_equals_0.9
 large_kappa_zeno_full_lindblad,profile_3.0_6.0,3,6,3,3,-6,135,4096,,0.015386643520077847,,0.015386488549248937,ratio_equals_0.9
