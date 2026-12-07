@@ -1,0 +1,310 @@
+{
+  "run_id": "RUN-20261201-98aa09e1db72",
+  "experiment_id": "EXP-q04-schwarzschild-clock",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "c787d1184b7fdf14f5b8f3da089693b650e4a432",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q04-schwarzschild-clock/protocol.json",
+        "sha256": "d5e47a72df40599d6ff3ff522e76577e3ce627d49e859813698ba263c4012404"
+      },
+      {
+        "path": "experiments/EXP-q04-schwarzschild-clock/check.py",
+        "sha256": "7fdd26cf131d715ada1b52e634931379dcceecb718fd27b65e4d92703086c487"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q04-schwarzschild-clock/clock.py",
+        "sha256": "a063ae860784ae0583c5f1ccc7eb9989fe5eb954dc6ed7dec45a5b91e990cbb3"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "d5e47a72df40599d6ff3ff522e76577e3ce627d49e859813698ba263c4012404",
+    "config_path": "experiments/EXP-q04-schwarzschild-clock/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q04-schwarzschild-clock/lock.json",
+        "sha256": "a4423f2fde6c65c715c495603e211981a02ec3978d6ad0b8c963701bb1f5fb80"
+      },
+      {
+        "path": "experiments/EXP-q04-schwarzschild-clock/ring-control.json",
+        "sha256": "fc6a80ffae3a08a40b55c4218062cfb2cb37452ff5107a5bb73d659951c9bf01"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q04-schwarzschild-clock/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-12-01T01:36:09.299721+00:00",
+    "finished_at_utc": "2026-12-01T01:36:09.343523+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "profile": "fast",
+      "dependencies": {},
+      "assertions": {
+        "every_three_stamp_packet_selects_its_generated_profile": true,
+        "two_time_integrals_agree": true,
+        "exact_classical_fall": true,
+        "dressed_sphere_area_ratios": true,
+        "clock_origin_and_tick_unit_cancel": true,
+        "off_band_and_unresolved_packets_rejected": true,
+        "finite_extension_matches_every_observed_n6_packet": true,
+        "bounded_inner_tail": true,
+        "same_null_ricci_different_tidal_invariant": true,
+        "archived_ring_two_metric_controls": true
+      },
+      "packets": [
+        {
+          "n": 0,
+          "E": 1,
+          "C": 1,
+          "outer": 0.015625,
+          "proper_intervals": [
+            0.00084172735599393,
+            0.0002975955606667655
+          ],
+          "stamps": [
+            100003,
+            925589018,
+            1252798798
+          ],
+          "ratio": 0.353553391446791,
+          "classes": [
+            "0"
+          ]
+        },
+        {
+          "n": 0,
+          "E": 1,
+          "C": 1,
+          "outer": 0.00390625,
+          "proper_intervals": [
+            0.00010521591949924125,
+            3.719944508334569e-05
+          ],
+          "stamps": [
+            100003,
+            115786130,
+            156687352
+          ],
+          "ratio": 0.3535533867427336,
+          "classes": [
+            "0"
+          ]
+        },
+        {
+          "n": 0,
+          "E": 1,
+          "C": 1,
+          "outer": 0.0009765625,
+          "proper_intervals": [
+            1.3151989937405156e-05,
+            4.649930635418211e-06
+          ],
+          "stamps": [
+            100003,
+            14560769,
+            19673422
+          ],
+          "ratio": 0.3535534009747478,
+          "classes": [
+            "0"
+          ]
+        },
+        {
+          "n": 3,
+          "E": 1,
+          "C": 1,
+          "outer": 0.015625,
+          "proper_intervals": [
+            0.697088107387798,
+            0.6951089320062273
+          ],
+          "stamps": [
+            100003,
+            766456579660,
+            1530736932972
+          ],
+          "ratio": 0.9971607959450303,
+          "classes": [
+            "3"
+          ]
+        },
+        {
+          "n": 3,
+          "E": 1,
+          "C": 1,
+          "outer": 0.00390625,
+          "proper_intervals": [
+            0.6941258943638172,
+            0.6936359990464597
+          ],
+          "stamps": [
+            100003,
+            763199591996,
+            1525860438392
+          ],
+          "ratio": 0.9992942269974612,
+          "classes": [
+            "3"
+          ]
+        },
+        {
+          "n": 3,
+          "E": 1,
+          "C": 1,
+          "outer": 0.0009765625,
+          "proper_intervals": [
+            0.6933914554966315,
+            0.6932692845270633
+          ],
+          "stamps": [
+            100003,
+            762392067922,
+            1524649707440
+          ],
+          "ratio": 0.9998238066419212,
+          "classes": [
+            "3"
+          ]
+        },
+        {
+          "n": 6,
+          "E": 1,
+          "C": 1,
+          "outer": 0.015625,
+          "proper_intervals": [
+            627.4445594586656,
+            1769.9360126007816
+          ],
+          "stamps": [
+            100003,
+            689882589009596,
+            2635947815283644
+          ],
+          "ratio": 2.8208643870110395,
+          "classes": [
+            "6"
+          ]
+        },
+        {
+          "n": 6,
+          "E": 1,
+          "C": 1,
+          "outer": 0.00390625,
+          "proper_intervals": [
+            4999.466190540058,
+            14131.22399357558
+          ],
+          "stamps": [
+            100003,
+            5496971209271780,
+            21034416304915335
+          ],
+          "ratio": 2.8265465661743145,
+          "classes": [
+            "6"
+          ]
+        },
+        {
+          "n": 6,
+          "E": 1,
+          "C": 1,
+          "outer": 0.0009765625,
+          "proper_intervals": [
+            39955.861792426804,
+            112993.48354792311
+          ],
+          "stamps": [
+            100003,
+            43931934638684083,
+            168169583662541699
+          ],
+          "ratio": 2.82795761320157,
+          "classes": [
+            "6"
+          ]
+        }
+      ],
+      "max_quadrature_relative_difference": 1.8493948594766607e-09,
+      "max_classical_relative_error": 5.241140854650439e-12,
+      "max_clock_target_error": 0.007562737735150815,
+      "background_radius_ratio": 0.5,
+      "dressed_area_ratio": {
+        "0": 0.25,
+        "3": 2.0,
+        "6": 16.0
+      },
+      "finite_tail": [
+        {
+          "C": 1,
+          "E": 1,
+          "cap": 0.0001220703125,
+          "inner_time_upper_bound": 494333.63944472437,
+          "inner_partial": 494321.54044716054,
+          "remaining_upper_bound": 0.029462782576878833
+        }
+      ],
+      "schwarzschild_control": {
+        "r_over_rs": [
+          0.125,
+          0.0625
+        ],
+        "Rkk": [
+          0,
+          0
+        ],
+        "K_times_rs4": [
+          3145728.0,
+          201326592.0
+        ]
+      },
+      "ring_fractional_contrasts": {
+        "after_relay": "2/3",
+        "vacuum_equal_edge": "1/2",
+        "vacuum_inherited": "0"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "925134eef4b0ee516acf5be2d46f671338cca10e6a6ba164f21d12be869ebabb"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "На всей объявленной сетке классификатор трёх целых отметок правильно различает n=0,3,6 с абсолютным допуском 0,015. Две квадратуры согласны с относительным допуском 2e-8. Порог, классическое решение, подмена отметки и продолжение с конечным временем до центра проверяются отдельно.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Проверка аналитического предела и синтетического прибора на заданной метрике. Отображение в фоновые сферы, приливный сигнал и часы из собственной динамики 9+1 открыты."
+    ],
+    "next_test": "Q04 регистрирует независимое чтение трёх срезов и отдельные часы на одном приготовлении. Локальное правило фиксирует прогноз для второго приготовления до чтения его отметок."
+  }
+}
