@@ -102,7 +102,7 @@ you can do using the following BibTeX entry:
 [![release](https://img.shields.io/badge/release-v2026.11.17-informational)](https://github.com/sxs-collaboration/spectre/releases/tag/v2026.11.17)
 [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.24326626.svg)](https://doi.org/10.5281/zenodo.24326626)
 
-![banner](docs/Images/banner.png)
+![banner](https://raw.githubusercontent.com/sxs-collaboration/spectre/e11d217ffb0a6b570eaeb8f9205f489cd6522528/docs/Images/banner.png)
 
 ## What is SpECTRE?
 
@@ -347,9 +347,9 @@ Gothenburg.
 
 ## Documentation
 
-* [Introduction](./docs/introduction.md)
-* [Installation](./docs/installation.md)
-* [Usage](./docs/usage.md)
+* [Introduction](https://github.com/anderslogg/geco/blob/2a11e1b0eebab5fcc59be7b03d8f58c2b0d84758/docs/introduction.md)
+* [Installation](https://github.com/anderslogg/geco/blob/2a11e1b0eebab5fcc59be7b03d8f58c2b0d84758/docs/installation.md)
+* [Usage](https://github.com/anderslogg/geco/blob/2a11e1b0eebab5fcc59be7b03d8f58c2b0d84758/docs/usage.md)
 
 ## Authors
 
@@ -568,7 +568,7 @@ is Copyright (C) 2012 Matthias S. Benkmann. See each file for details.
 
 ## Installation instructions
 
-Refer to the file [INSTALL.Gyoto.md](INSTALL.Gyoto.md) for building
+Refer to the file [INSTALL.Gyoto.md](https://github.com/gyoto/Gyoto/blob/6ae21dad7748662f46cb694698405b9358b1b993/INSTALL.Gyoto.md) for building
 and installing Gyoto.
 
 Several sample files are provided in doc/examples. You can ray-trace
