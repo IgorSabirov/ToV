@@ -57,7 +57,7 @@ QuSpin wraps Scipy, Numpy, and custom C++/Cython libraries together to offer sta
 
 ### **automatic install**
 
-The latest version of the package has the compiled modules written in [Cython](cython.org) which has made the code far more portable across different platforms. We will support precompiled version of the package for Linux, OS X and Windows 64-bit systems. The automatic installation of QuSpin requires the [pip](https://pypi.org/project/pip/) package manager for Python. Once pip has been installed, all one has to do to install QuSpin is run:
+The latest version of the package has the compiled modules written in [Cython](https://cython.org/) which has made the code far more portable across different platforms. We will support precompiled version of the package for Linux, OS X and Windows 64-bit systems. The automatic installation of QuSpin requires the [pip](https://pypi.org/project/pip/) package manager for Python. Once pip has been installed, all one has to do to install QuSpin is run:
 ```
 $ pip install quspin
 ```
