@@ -6,6 +6,10 @@
 
 Для появления поперечного хода сравниваются Quantum Graphity и лабораторные синтетические измерения. Конн и причинные множества дают независимые процедуры определения расстояния. Редже и квантовые многогранники задают тест общей грани, CDT и Sol — масштаб и кривизну, радар и нулевая оптика — показание прибора. [18 карточек с исходными предпосылками, первоисточниками и проверками переноса](SPACE_DONORS.md) · [Авторские репозитории, независимые расчёты и данные](SPACE_DONOR_REPOSITORIES.md).
 
+## Зеркальный сектор и космология
+
+[Mirror Twin Higgs / CLASS_TWIN](MIRROR_TWIN_HIGGS.md) — скалярный сектор как физический образец для H-MIRROR, авторский CLASS для зеркальной рекомбинации и контроль видимого BBN → CMB. В карточке приведены параметры модели, пять инженерных запусков и открытые условия переноса.
+
 ## Legacy preparation families
 LQG spin networks/intertwiners, canonical constraints and volume operators; covariant spin-foam amplitudes and sl2cfoam-next; IsingCauset joint measure of matter and causal order; 2D CDT ensembles; Serbian piecewise-flat geometry; ADD/R130 graph rewrites and R132/R133 transport; BH1/Hawking–Page thermodynamics and finite-SU(3) sphere integral; CCC+TL clocks and tensor transformations; Weinberg neutrino damping and GW response; BBN/CMB/FIRAS and PTA/LVK interfaces.
 

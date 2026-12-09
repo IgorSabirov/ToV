@@ -1,0 +1,1760 @@
+{
+  "run_id": "RUN-20261130-aa25279b6c56",
+  "experiment_id": "EXP-q01-permission",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "63390cdab80cea5798731a7cb9ec5408a4f7f58d",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q01-permission/protocol.json",
+        "sha256": "451b204890086c1f886fe431a61cbb12241ef5cd04028e7bc4e752d44ce7e5a2"
+      },
+      {
+        "path": "experiments/EXP-q01-permission/audit.py",
+        "sha256": "d5deddff0569057fcfe8516e13af7a95ae711eb238be0223e126fb71b51a8181"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q01-permission/permission.py",
+        "sha256": "7749aba2b09c00f2f2e3b86b166d0cb48fdc23ef0003f516989c75adf90dcad7"
+      },
+      {
+        "path": "experiments/EXP-q01-signal/signal_trace.py",
+        "sha256": "f3b6dadfec584f3dbb6a14727aea549a1764f352dfb9a6815fb2d4f313923029"
+      },
+      {
+        "path": "experiments/EXP-q01-exchange/exchange.py",
+        "sha256": "51c7ad6cd13b3ca6fea374e1fc823bbace5e09a6ec9200a9dd309ab4132a39a9"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "451b204890086c1f886fe431a61cbb12241ef5cd04028e7bc4e752d44ce7e5a2",
+    "config_path": "experiments/EXP-q01-permission/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q01-permission/PROTOCOL.md",
+        "sha256": "7f7eb81d77a90bae298a2c90abd1fb87e69c26a93d7c6de7774adc4f07e8c6b4"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "python": "3.12.14"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q01-permission/audit.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T19:45:54.215818+00:00",
+    "finished_at_utc": "2026-11-30T19:45:56.216576+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "profile": "deep",
+      "contact_after_Q": 240,
+      "results": {
+        "A": {
+          "native_first": {
+            "3": 3,
+            "1": 7,
+            "2": 2
+          },
+          "native_at_meetings": {
+            "correct": 1,
+            "receipts": [
+              {
+                "t": 1,
+                "origin": 1,
+                "mask": 3,
+                "read": 1,
+                "expected": 1
+              },
+              {
+                "t": 2,
+                "origin": 3,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 4,
+                "origin": 4,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 6,
+                "origin": 5,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 8,
+                "origin": 6,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 10,
+                "origin": 7,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 12,
+                "origin": 8,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 14,
+                "origin": 9,
+                "mask": 0,
+                "read": null,
+                "expected": 2
+              },
+              {
+                "t": 16,
+                "origin": 12,
+                "mask": 0,
+                "read": null,
+                "expected": 1
+              },
+              {
+                "t": 20,
+                "origin": 14,
+                "mask": 0,
+                "read": null,
+                "expected": 2
+              },
+              {
+                "t": 31,
+                "origin": 22,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 43,
+                "origin": 23,
+                "mask": 0,
+                "read": null,
+                "expected": 1
+              }
+            ]
+          },
+          "initial_word": "212111111122121222222211",
+          "ordinary": {
+            "q": 2,
+            "seam_rows": {
+              "0": {
+                "sightings": {
+                  "offer": [
+                    73,
+                    97
+                  ],
+                  "grant": [
+                    145,
+                    169
+                  ]
+                },
+                "reads": {
+                  "offer": [
+                    73,
+                    97
+                  ],
+                  "grant": [
+                    145,
+                    169
+                  ]
+                },
+                "offered": true,
+                "granted": true
+              },
+              "2": {
+                "sightings": {
+                  "offer": [
+                    71,
+                    95
+                  ],
+                  "grant": [
+                    143,
+                    167
+                  ]
+                },
+                "reads": {
+                  "offer": [
+                    71,
+                    95
+                  ],
+                  "grant": [
+                    143,
+                    167
+                  ]
+                },
+                "offered": true,
+                "granted": true
+              },
+              "10": {
+                "sightings": {
+                  "offer": [
+                    63,
+                    87
+                  ],
+                  "grant": [
+                    135,
+                    159
+                  ]
+                },
+                "reads": {
+                  "offer": [
+                    63,
+                    87
+                  ],
+                  "grant": [
+                    135,
+                    159
+                  ]
+                },
+                "offered": true,
+                "granted": true
+              },
+              "13": {
+                "sightings": {
+                  "offer": [
+                    60,
+                    84
+                  ],
+                  "grant": [
+                    132,
+                    156
+                  ]
+                },
+                "reads": {
+                  "offer": [
+                    60,
+                    84
+                  ],
+                  "grant": [
+                    132,
+                    156
+                  ]
+                },
+                "offered": true,
+                "granted": true
+              },
+              "15": {
+                "sightings": {
+                  "offer": [
+                    58,
+                    82
+                  ],
+                  "grant": [
+                    130,
+                    154
+                  ]
+                },
+                "reads": {
+                  "offer": [
+                    58,
+                    82
+                  ],
+                  "grant": [
+                    130,
+                    154
+                  ]
+                },
+                "offered": true,
+                "granted": true
+              }
+            },
+            "changes": [
+              {
+                "t": 24,
+                "site": 0,
+                "action": "send",
+                "edge": [
+                  [
+                    "atom",
+                    12
+                  ],
+                  [
+                    "atom",
+                    13
+                  ]
+                ]
+              },
+              {
+                "t": 192,
+                "site": 0,
+                "action": "restore",
+                "edge": [
+                  [
+                    "atom",
+                    0
+                  ],
+                  [
+                    "atom",
+                    1
+                  ]
+                ]
+              }
+            ],
+            "ready": 5,
+            "length": 19,
+            "photons": [
+              1,
+              1
+            ],
+            "graph_energy_residual": 0,
+            "named_contact_matches_reference": true,
+            "named_hold_matches_reference": false,
+            "payer_output": [
+              4,
+              0
+            ]
+          },
+          "veto_sender": {
+            "q": 2,
+            "ready": 0,
+            "length": 24,
+            "photons": [
+              0,
+              0
+            ],
+            "graph_energy_residual": 0,
+            "named_contact_matches_reference": false,
+            "named_hold_matches_reference": true
+          },
+          "controls": [
+            {
+              "site": 0,
+              "withdrawn_at": 120,
+              "missed_both_final": {
+                "q": 2,
+                "ready": 4,
+                "length": 20,
+                "photons": [
+                  0,
+                  0
+                ],
+                "graph_energy_residual": -3,
+                "named_contact_matches_reference": false,
+                "named_hold_matches_reference": false
+              }
+            },
+            {
+              "site": 2,
+              "withdrawn_at": 118,
+              "missed_both_final": {
+                "q": 2,
+                "ready": 4,
+                "length": 20,
+                "photons": [
+                  1,
+                  1
+                ],
+                "graph_energy_residual": -2,
+                "named_contact_matches_reference": false,
+                "named_hold_matches_reference": false
+              }
+            },
+            {
+              "site": 10,
+              "withdrawn_at": 110,
+              "missed_both_final": {
+                "q": 2,
+                "ready": 4,
+                "length": 20,
+                "photons": [
+                  1,
+                  1
+                ],
+                "graph_energy_residual": 1,
+                "named_contact_matches_reference": false,
+                "named_hold_matches_reference": false
+              }
+            },
+            {
+              "site": 13,
+              "withdrawn_at": 107,
+              "missed_both_final": {
+                "q": 2,
+                "ready": 4,
+                "length": 20,
+                "photons": [
+                  1,
+                  1
+                ],
+                "graph_energy_residual": 1,
+                "named_contact_matches_reference": false,
+                "named_hold_matches_reference": false
+              }
+            },
+            {
+              "site": 15,
+              "withdrawn_at": 105,
+              "missed_both_final": {
+                "q": 2,
+                "ready": 4,
+                "length": 20,
+                "photons": [
+                  1,
+                  1
+                ],
+                "graph_energy_residual": 1,
+                "named_contact_matches_reference": false,
+                "named_hold_matches_reference": false
+              }
+            }
+          ]
+        },
+        "A′": {
+          "native_first": {
+            "3": 3,
+            "1": 7,
+            "2": 2
+          },
+          "native_at_meetings": {
+            "correct": 1,
+            "receipts": [
+              {
+                "t": 1,
+                "origin": 1,
+                "mask": 3,
+                "read": 1,
+                "expected": 1
+              },
+              {
+                "t": 2,
+                "origin": 3,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 4,
+                "origin": 4,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 6,
+                "origin": 5,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 8,
+                "origin": 6,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 10,
+                "origin": 7,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 12,
+                "origin": 8,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 14,
+                "origin": 9,
+                "mask": 0,
+                "read": null,
+                "expected": 1
+              },
+              {
+                "t": 16,
+                "origin": 11,
+                "mask": 0,
+                "read": null,
+                "expected": 2
+              },
+              {
+                "t": 20,
+                "origin": 14,
+                "mask": 0,
+                "read": null,
+                "expected": 2
+              },
+              {
+                "t": 31,
+                "origin": 22,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 43,
+                "origin": 23,
+                "mask": 0,
+                "read": null,
+                "expected": 1
+              }
+            ]
+          },
+          "initial_word": "212111111121221222222211",
+          "ordinary": {
+            "q": 1,
+            "seam_rows": {
+              "0": {
+                "sightings": {
+                  "offer": [
+                    73,
+                    97
+                  ],
+                  "grant": [
+                    145,
+                    169
+                  ]
+                },
+                "reads": {
+                  "offer": [
+                    73,
+                    97
+                  ],
+                  "grant": [
+                    145,
+                    169
+                  ]
+                },
+                "offered": true,
+                "granted": true
+              },
+              "2": {
+                "sightings": {
+                  "offer": [
+                    71,
+                    95
+                  ],
+                  "grant": [
+                    143,
+                    167
+                  ]
+                },
+                "reads": {
+                  "offer": [
+                    71,
+                    95
+                  ],
+                  "grant": [
+                    143,
+                    167
+                  ]
+                },
+                "offered": true,
+                "granted": true
+              },
+              "10": {
+                "sightings": {
+                  "offer": [
+                    63,
+                    87
+                  ],
+                  "grant": [
+                    135,
+                    159
+                  ]
+                },
+                "reads": {
+                  "offer": [
+                    63,
+                    87
+                  ],
+                  "grant": [
+                    135,
+                    159
+                  ]
+                },
+                "offered": true,
+                "granted": true
+              },
+              "12": {
+                "sightings": {
+                  "offer": [
+                    61,
+                    85
+                  ],
+                  "grant": [
+                    133,
+                    157
+                  ]
+                },
+                "reads": {
+                  "offer": [
+                    61,
+                    85
+                  ],
+                  "grant": [
+                    133,
+                    157
+                  ]
+                },
+                "offered": true,
+                "granted": true
+              },
+              "15": {
+                "sightings": {
+                  "offer": [
+                    58,
+                    82
+                  ],
+                  "grant": [
+                    130,
+                    154
+                  ]
+                },
+                "reads": {
+                  "offer": [
+                    58,
+                    82
+                  ],
+                  "grant": [
+                    130,
+                    154
+                  ]
+                },
+                "offered": true,
+                "granted": true
+              }
+            },
+            "changes": [
+              {
+                "t": 24,
+                "site": 0,
+                "action": "send",
+                "edge": [
+                  [
+                    "atom",
+                    12
+                  ],
+                  [
+                    "atom",
+                    13
+                  ]
+                ]
+              },
+              {
+                "t": 192,
+                "site": 0,
+                "action": "restore",
+                "edge": [
+                  [
+                    "atom",
+                    0
+                  ],
+                  [
+                    "atom",
+                    1
+                  ]
+                ]
+              }
+            ],
+            "ready": 5,
+            "length": 19,
+            "photons": [
+              0,
+              1
+            ],
+            "graph_energy_residual": 0,
+            "named_contact_matches_reference": true,
+            "named_hold_matches_reference": false,
+            "payer_output": [
+              5,
+              1
+            ]
+          },
+          "veto_sender": {
+            "q": 1,
+            "ready": 0,
+            "length": 24,
+            "photons": [
+              0,
+              0
+            ],
+            "graph_energy_residual": 0,
+            "named_contact_matches_reference": false,
+            "named_hold_matches_reference": true
+          },
+          "controls": [
+            {
+              "site": 0,
+              "withdrawn_at": 120,
+              "missed_both_final": {
+                "q": 1,
+                "ready": 4,
+                "length": 20,
+                "photons": [
+                  0,
+                  0
+                ],
+                "graph_energy_residual": -2,
+                "named_contact_matches_reference": false,
+                "named_hold_matches_reference": false
+              }
+            },
+            {
+              "site": 2,
+              "withdrawn_at": 118,
+              "missed_both_final": {
+                "q": 1,
+                "ready": 4,
+                "length": 20,
+                "photons": [
+                  0,
+                  1
+                ],
+                "graph_energy_residual": -2,
+                "named_contact_matches_reference": false,
+                "named_hold_matches_reference": false
+              }
+            },
+            {
+              "site": 10,
+              "withdrawn_at": 110,
+              "missed_both_final": {
+                "q": 1,
+                "ready": 4,
+                "length": 20,
+                "photons": [
+                  0,
+                  1
+                ],
+                "graph_energy_residual": 0,
+                "named_contact_matches_reference": false,
+                "named_hold_matches_reference": false
+              }
+            },
+            {
+              "site": 12,
+              "withdrawn_at": 108,
+              "missed_both_final": {
+                "q": 1,
+                "ready": 4,
+                "length": 20,
+                "photons": [
+                  0,
+                  1
+                ],
+                "graph_energy_residual": 1,
+                "named_contact_matches_reference": false,
+                "named_hold_matches_reference": false
+              }
+            },
+            {
+              "site": 15,
+              "withdrawn_at": 105,
+              "missed_both_final": {
+                "q": 1,
+                "ready": 4,
+                "length": 20,
+                "photons": [
+                  0,
+                  1
+                ],
+                "graph_energy_residual": 1,
+                "named_contact_matches_reference": false,
+                "named_hold_matches_reference": false
+              }
+            }
+          ]
+        },
+        "B": {
+          "native_first": {
+            "2": 2,
+            "3": 3,
+            "1": 7
+          },
+          "native_at_meetings": {
+            "correct": 1,
+            "receipts": [
+              {
+                "t": 1,
+                "origin": 1,
+                "mask": 2,
+                "read": 2,
+                "expected": 2
+              },
+              {
+                "t": 6,
+                "origin": 7,
+                "mask": 0,
+                "read": null,
+                "expected": 2
+              },
+              {
+                "t": 15,
+                "origin": 12,
+                "mask": 0,
+                "read": null,
+                "expected": 1
+              },
+              {
+                "t": 25,
+                "origin": 14,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 36,
+                "origin": 15,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 47,
+                "origin": 16,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 58,
+                "origin": 17,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 69,
+                "origin": 18,
+                "mask": 0,
+                "read": null,
+                "expected": 1
+              },
+              {
+                "t": 80,
+                "origin": 20,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 92,
+                "origin": 21,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 104,
+                "origin": 22,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 116,
+                "origin": 23,
+                "mask": 0,
+                "read": null,
+                "expected": 1
+              }
+            ]
+          },
+          "initial_word": "212222212222121111121111",
+          "ordinary": {
+            "q": 0,
+            "seam_rows": {
+              "0": {
+                "sightings": {
+                  "offer": [
+                    72,
+                    96
+                  ],
+                  "grant": [
+                    144,
+                    168
+                  ]
+                },
+                "reads": {
+                  "offer": [
+                    72,
+                    96
+                  ],
+                  "grant": [
+                    144,
+                    168
+                  ]
+                },
+                "offered": true,
+                "granted": true
+              },
+              "2": {
+                "sightings": {
+                  "offer": [
+                    70,
+                    94
+                  ],
+                  "grant": [
+                    142,
+                    166
+                  ]
+                },
+                "reads": {
+                  "offer": [
+                    70,
+                    94
+                  ],
+                  "grant": [
+                    142,
+                    166
+                  ]
+                },
+                "offered": true,
+                "granted": true
+              },
+              "8": {
+                "sightings": {
+                  "offer": [
+                    64,
+                    88
+                  ],
+                  "grant": [
+                    136,
+                    160
+                  ]
+                },
+                "reads": {
+                  "offer": [
+                    64,
+                    88
+                  ],
+                  "grant": [
+                    136,
+                    160
+                  ]
+                },
+                "offered": true,
+                "granted": true
+              },
+              "13": {
+                "sightings": {
+                  "offer": [
+                    59,
+                    83
+                  ],
+                  "grant": [
+                    131,
+                    155
+                  ]
+                },
+                "reads": {
+                  "offer": [
+                    59,
+                    83
+                  ],
+                  "grant": [
+                    131,
+                    155
+                  ]
+                },
+                "offered": true,
+                "granted": true
+              },
+              "19": {
+                "sightings": {
+                  "offer": [
+                    53,
+                    77
+                  ],
+                  "grant": [
+                    149,
+                    173
+                  ]
+                },
+                "reads": {
+                  "offer": [
+                    53,
+                    77
+                  ],
+                  "grant": [
+                    149,
+                    173
+                  ]
+                },
+                "offered": true,
+                "granted": true
+              }
+            },
+            "changes": [
+              {
+                "t": 43,
+                "site": 0,
+                "action": "send",
+                "edge": [
+                  [
+                    "v",
+                    [
+                      "r",
+                      [
+                        "atom",
+                        21
+                      ]
+                    ],
+                    [
+                      "l",
+                      [
+                        "atom",
+                        22
+                      ]
+                    ]
+                  ],
+                  [
+                    "v",
+                    [
+                      "r",
+                      [
+                        "atom",
+                        22
+                      ]
+                    ],
+                    [
+                      "l",
+                      [
+                        "atom",
+                        23
+                      ]
+                    ]
+                  ]
+                ]
+              },
+              {
+                "t": 187,
+                "site": 0,
+                "action": "restore",
+                "edge": [
+                  [
+                    "v",
+                    [
+                      "r",
+                      [
+                        "atom",
+                        21
+                      ]
+                    ],
+                    [
+                      "l",
+                      [
+                        "atom",
+                        22
+                      ]
+                    ]
+                  ],
+                  [
+                    "v",
+                    [
+                      "r",
+                      [
+                        "atom",
+                        22
+                      ]
+                    ],
+                    [
+                      "l",
+                      [
+                        "atom",
+                        23
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "ready": 5,
+            "length": 19,
+            "photons": [
+              0,
+              0
+            ],
+            "graph_energy_residual": 0,
+            "named_contact_matches_reference": true,
+            "named_hold_matches_reference": false,
+            "payer_output": [
+              6,
+              0
+            ]
+          },
+          "veto_sender": {
+            "q": 0,
+            "ready": 0,
+            "length": 24,
+            "photons": [
+              0,
+              0
+            ],
+            "graph_energy_residual": 0,
+            "named_contact_matches_reference": false,
+            "named_hold_matches_reference": true
+          },
+          "controls": [
+            {
+              "site": 0,
+              "withdrawn_at": 115,
+              "missed_both_final": {
+                "q": 0,
+                "ready": 4,
+                "length": 20,
+                "photons": [
+                  0,
+                  0
+                ],
+                "graph_energy_residual": 0,
+                "named_contact_matches_reference": false,
+                "named_hold_matches_reference": false
+              }
+            },
+            {
+              "site": 2,
+              "withdrawn_at": 113,
+              "missed_both_final": {
+                "q": 0,
+                "ready": 4,
+                "length": 20,
+                "photons": [
+                  0,
+                  0
+                ],
+                "graph_energy_residual": 1,
+                "named_contact_matches_reference": false,
+                "named_hold_matches_reference": false
+              }
+            },
+            {
+              "site": 8,
+              "withdrawn_at": 107,
+              "missed_both_final": {
+                "q": 0,
+                "ready": 4,
+                "length": 20,
+                "photons": [
+                  0,
+                  0
+                ],
+                "graph_energy_residual": 1,
+                "named_contact_matches_reference": false,
+                "named_hold_matches_reference": false
+              }
+            },
+            {
+              "site": 13,
+              "withdrawn_at": 102,
+              "missed_both_final": {
+                "q": 0,
+                "ready": 4,
+                "length": 20,
+                "photons": [
+                  0,
+                  0
+                ],
+                "graph_energy_residual": 0,
+                "named_contact_matches_reference": false,
+                "named_hold_matches_reference": false
+              }
+            },
+            {
+              "site": 19,
+              "withdrawn_at": 120,
+              "missed_both_final": {
+                "q": 0,
+                "ready": 4,
+                "length": 20,
+                "photons": [
+                  0,
+                  0
+                ],
+                "graph_energy_residual": -2,
+                "named_contact_matches_reference": false,
+                "named_hold_matches_reference": false
+              }
+            }
+          ]
+        },
+        "B′": {
+          "native_first": {
+            "2": 3,
+            "1": 7,
+            "3": 2
+          },
+          "native_at_meetings": {
+            "correct": 1,
+            "receipts": [
+              {
+                "t": 1,
+                "origin": 1,
+                "mask": 2,
+                "read": 2,
+                "expected": 2
+              },
+              {
+                "t": 6,
+                "origin": 7,
+                "mask": 0,
+                "read": null,
+                "expected": 2
+              },
+              {
+                "t": 14,
+                "origin": 11,
+                "mask": 0,
+                "read": null,
+                "expected": 2
+              },
+              {
+                "t": 24,
+                "origin": 14,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 35,
+                "origin": 15,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 46,
+                "origin": 16,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 57,
+                "origin": 17,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 68,
+                "origin": 18,
+                "mask": 0,
+                "read": null,
+                "expected": 1
+              },
+              {
+                "t": 79,
+                "origin": 20,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 91,
+                "origin": 21,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 103,
+                "origin": 22,
+                "mask": 0,
+                "read": null,
+                "expected": 0
+              },
+              {
+                "t": 115,
+                "origin": 23,
+                "mask": 0,
+                "read": null,
+                "expected": 1
+              }
+            ]
+          },
+          "initial_word": "212222212221221111121111",
+          "ordinary": {
+            "q": 1,
+            "seam_rows": {
+              "0": {
+                "sightings": {
+                  "offer": [
+                    72,
+                    96
+                  ],
+                  "grant": [
+                    144,
+                    168
+                  ]
+                },
+                "reads": {
+                  "offer": [
+                    72,
+                    96
+                  ],
+                  "grant": [
+                    144,
+                    168
+                  ]
+                },
+                "offered": true,
+                "granted": true
+              },
+              "2": {
+                "sightings": {
+                  "offer": [
+                    70,
+                    94
+                  ],
+                  "grant": [
+                    142,
+                    166
+                  ]
+                },
+                "reads": {
+                  "offer": [
+                    70,
+                    94
+                  ],
+                  "grant": [
+                    142,
+                    166
+                  ]
+                },
+                "offered": true,
+                "granted": true
+              },
+              "8": {
+                "sightings": {
+                  "offer": [
+                    64,
+                    88
+                  ],
+                  "grant": [
+                    136,
+                    160
+                  ]
+                },
+                "reads": {
+                  "offer": [
+                    64,
+                    88
+                  ],
+                  "grant": [
+                    136,
+                    160
+                  ]
+                },
+                "offered": true,
+                "granted": true
+              },
+              "12": {
+                "sightings": {
+                  "offer": [
+                    60,
+                    84
+                  ],
+                  "grant": [
+                    132,
+                    156
+                  ]
+                },
+                "reads": {
+                  "offer": [
+                    60,
+                    84
+                  ],
+                  "grant": [
+                    132,
+                    156
+                  ]
+                },
+                "offered": true,
+                "granted": true
+              },
+              "19": {
+                "sightings": {
+                  "offer": [
+                    53,
+                    77
+                  ],
+                  "grant": [
+                    149,
+                    173
+                  ]
+                },
+                "reads": {
+                  "offer": [
+                    53,
+                    77
+                  ],
+                  "grant": [
+                    149,
+                    173
+                  ]
+                },
+                "offered": true,
+                "granted": true
+              }
+            },
+            "changes": [
+              {
+                "t": 43,
+                "site": 0,
+                "action": "send",
+                "edge": [
+                  [
+                    "v",
+                    [
+                      "r",
+                      [
+                        "atom",
+                        21
+                      ]
+                    ],
+                    [
+                      "l",
+                      [
+                        "atom",
+                        22
+                      ]
+                    ]
+                  ],
+                  [
+                    "v",
+                    [
+                      "r",
+                      [
+                        "atom",
+                        22
+                      ]
+                    ],
+                    [
+                      "l",
+                      [
+                        "atom",
+                        23
+                      ]
+                    ]
+                  ]
+                ]
+              },
+              {
+                "t": 187,
+                "site": 0,
+                "action": "restore",
+                "edge": [
+                  [
+                    "v",
+                    [
+                      "r",
+                      [
+                        "atom",
+                        21
+                      ]
+                    ],
+                    [
+                      "l",
+                      [
+                        "atom",
+                        22
+                      ]
+                    ]
+                  ],
+                  [
+                    "v",
+                    [
+                      "r",
+                      [
+                        "atom",
+                        22
+                      ]
+                    ],
+                    [
+                      "l",
+                      [
+                        "atom",
+                        23
+                      ]
+                    ]
+                  ]
+                ]
+              }
+            ],
+            "ready": 5,
+            "length": 19,
+            "photons": [
+              0,
+              1
+            ],
+            "graph_energy_residual": 0,
+            "named_contact_matches_reference": true,
+            "named_hold_matches_reference": false,
+            "payer_output": [
+              5,
+              1
+            ]
+          },
+          "veto_sender": {
+            "q": 1,
+            "ready": 0,
+            "length": 24,
+            "photons": [
+              0,
+              0
+            ],
+            "graph_energy_residual": 0,
+            "named_contact_matches_reference": false,
+            "named_hold_matches_reference": true
+          },
+          "controls": [
+            {
+              "site": 0,
+              "withdrawn_at": 115,
+              "missed_both_final": {
+                "q": 1,
+                "ready": 4,
+                "length": 20,
+                "photons": [
+                  0,
+                  0
+                ],
+                "graph_energy_residual": -1,
+                "named_contact_matches_reference": false,
+                "named_hold_matches_reference": false
+              }
+            },
+            {
+              "site": 2,
+              "withdrawn_at": 113,
+              "missed_both_final": {
+                "q": 1,
+                "ready": 4,
+                "length": 20,
+                "photons": [
+                  0,
+                  1
+                ],
+                "graph_energy_residual": 1,
+                "named_contact_matches_reference": false,
+                "named_hold_matches_reference": false
+              }
+            },
+            {
+              "site": 8,
+              "withdrawn_at": 107,
+              "missed_both_final": {
+                "q": 1,
+                "ready": 4,
+                "length": 20,
+                "photons": [
+                  0,
+                  1
+                ],
+                "graph_energy_residual": 1,
+                "named_contact_matches_reference": false,
+                "named_hold_matches_reference": false
+              }
+            },
+            {
+              "site": 12,
+              "withdrawn_at": 103,
+              "missed_both_final": {
+                "q": 1,
+                "ready": 4,
+                "length": 20,
+                "photons": [
+                  0,
+                  1
+                ],
+                "graph_energy_residual": 1,
+                "named_contact_matches_reference": false,
+                "named_hold_matches_reference": false
+              }
+            },
+            {
+              "site": 19,
+              "withdrawn_at": 120,
+              "missed_both_final": {
+                "q": 1,
+                "ready": 4,
+                "length": 20,
+                "photons": [
+                  0,
+                  1
+                ],
+                "graph_energy_residual": -2,
+                "named_contact_matches_reference": false,
+                "named_hold_matches_reference": false
+              }
+            }
+          ]
+        }
+      },
+      "counts": {
+        "baseline": 4,
+        "miss_one": 40,
+        "miss_offers": 20,
+        "late_blackout": 20,
+        "sender_veto": 4
+      },
+      "native_first": {
+        "words": 1266,
+        "mask_counts": {
+          "1": 3224,
+          "2": 1960,
+          "3": 1960
+        }
+      },
+      "held_out": {
+        "seed": 73041,
+        "results": {
+          "contact": 51,
+          "no_neutral_write": 13
+        },
+        "words": {
+          "211222212222112211111121": "contact",
+          "222221111121222211112121": "no_neutral_write",
+          "222211121222221212111111": "contact",
+          "222212221212221111112111": "contact",
+          "222122221222111121211111": "no_neutral_write",
+          "212112222221111112221121": "contact",
+          "211111122212121222222111": "contact",
+          "211211111122222112221221": "contact",
+          "211212222221211222111111": "contact",
+          "211222112111111222222121": "contact",
+          "211111121121222221122221": "contact",
+          "222222121212111111222111": "contact",
+          "221122222221121111112121": "no_neutral_write",
+          "211222122222122121111111": "no_neutral_write",
+          "221222222211211212111111": "contact",
+          "222221211211111112212221": "contact",
+          "211111122112221222221211": "contact",
+          "212222212111111121122221": "no_neutral_write",
+          "222222111121111122212121": "contact",
+          "222221111121211112222121": "no_neutral_write",
+          "222221111112121112221221": "contact",
+          "212111111222222121122211": "contact",
+          "212111111122221222122211": "contact",
+          "222221221221111211111221": "contact",
+          "221122222111111212112221": "contact",
+          "222212122212221111211111": "contact",
+          "212222212212221112111111": "contact",
+          "221222111111211212222211": "contact",
+          "212111111122222212221211": "contact",
+          "221222222211111121121211": "contact",
+          "211122221221222122111111": "contact",
+          "211212211222122222111111": "contact",
+          "222222111212111111212221": "contact",
+          "211221222212222112111111": "no_neutral_write",
+          "222212112111111222221211": "contact",
+          "221212222222111112121111": "no_neutral_write",
+          "211211111122212212222211": "contact",
+          "222222212121111112111221": "contact",
+          "211121111112212212222221": "contact",
+          "222212211111121112222121": "contact",
+          "211111112122222221221121": "contact",
+          "211111122222221122112121": "contact",
+          "211121221222212222111111": "contact",
+          "211111121221222122222111": "contact",
+          "212122222112222111111121": "no_neutral_write",
+          "211112111112222212222121": "contact",
+          "221121211212222222111111": "contact",
+          "222222211212122112111111": "contact",
+          "221121111112122222211221": "no_neutral_write",
+          "221211211111121122222221": "contact",
+          "222222122112212111111211": "no_neutral_write",
+          "222221112121222211111121": "contact",
+          "211212111111122122222221": "contact",
+          "222221211111212222111121": "no_neutral_write",
+          "211111212222222121221111": "contact",
+          "212212222112222111111211": "contact",
+          "222112211111121211222221": "contact",
+          "211221122222122211111121": "contact",
+          "221222122211112111112221": "contact",
+          "221221111211111221222221": "contact",
+          "211222211222122212111111": "no_neutral_write",
+          "222222121111121111221221": "contact",
+          "212221211111122222212111": "contact",
+          "222211212111111212222211": "contact"
+        }
+      },
+      "assertions": {
+        "native_local_code": true,
+        "held_out_words": true,
+        "prices": true,
+        "checked_controls": true
+      },
+      "dependencies": {
+        "python": "3.12.14"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "d431595ebc213e9b3574e1384a3c8e78782179cd3c3a6ac6386f6186f169ff32"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Штатная выходная маска декодирует начальный промежуток. При отложенном I цены 2,1,0,1 и полные выходы совпадают с эталоном. Контроли отличают единичный пропуск, общий отзыв и частичный контакт при потере последнего извещения.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Синхронный контроллер ожидания и записи добавлен. Проверено семейство двоичных входов, пустые радиационные порты и заданная шкала h. Двойной отказ последнего чтения допускает частичный выход."
+    ],
+    "next_test": "Испытать подтверждение получения финального разрешения при отказе одного приёмника и найти штатную реализацию местного контроллера ожидания."
+  }
+}

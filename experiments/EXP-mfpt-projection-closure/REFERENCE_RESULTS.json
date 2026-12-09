@@ -1,0 +1,641 @@
+{
+  "schema_version": 1,
+  "experiment": "EXP-mfpt-projection-closure",
+  "execution_profile": "deep",
+  "execution_status": "FINAL_PROTOCOL_PROVENANCE_PIN_DEEP_CI_PASS; RAW_OUTPUT_ARCHIVED_AND_INSPECTED",
+  "assertions": {
+    "two_root_values_reproduced": true,
+    "two_sign_changes_in_deep_scan": true,
+    "root_residuals_small": true,
+    "zero_dephasing_finite": true,
+    "max_and_min_reproduced": true,
+    "reflection_with_source_sink_exchange": true,
+    "exact_Sigma0_reproduces_MFPT": true,
+    "M0_column_sum_loss_is_sink_kappa": true,
+    "Feshbach_offdiagonal_is_reversal_invariant": true,
+    "Feshbach_diagonal_shifts_reverse": true,
+    "strong_gamma_sink_broadening_removes_plus_12": true,
+    "prior_observations_loaded_and_marked_unrerun": true,
+    "review_A_mfpt_hidden_middle_reproduced": true,
+    "review_A_scipy_default_solver_failure_frozen": true,
+    "review_A_scipy_general_solver_control_pass": true,
+    "review_B_g9_eight_same_Jeff_different_MFPT_pairs": true,
+    "review_C_clock_same_endpoints_different_duration": true,
+    "review_D_R135_all_three_point_displacements_equal": true,
+    "review_D_R135_four_point_Mplus_distinguishes": true,
+    "review_D_exact_cycle_state_only_clock_no_go": true,
+    "review_R135_upstream_dynamic_reference_pinned": true,
+    "zero_frequency_static_Sigma0_preserves_MFPT_order_reversal": true,
+    "memory_kernel_is_negligible_at_second_MFPT_root": true,
+    "one_percent_memory_tail_bound_precedes_gamma_2_on_declared_scan": true,
+    "memory_kernel_numeric_reference_values_reproduced": true,
+    "generator_block_structure_lemmas_reproduced": true,
+    "phase_independent_memory_envelope_root_reproduced": true,
+    "dense_oscillatory_tail_reproduced": true,
+    "spectral_kernel_reconstruction_matches_expm": true,
+    "six_channel_spectral_sum_reproduces_Sigma0": true,
+    "linear_channel_resolvent_identity_closes": true,
+    "nonlinear_channel_ablation_sets_reproduced": true,
+    "gamma1_profile63_rho01_is_live_but_Sigma_dark": true
+  },
+  "roots": {
+    "gamma_1": 0.0000030229904988173044,
+    "gamma_2": 0.2583111776272543,
+    "residuals": [
+      0,
+      -7.771561172376096e-16
+    ],
+    "deep_scan_range": [
+      1e-12,
+      100000
+    ],
+    "deep_scan_points": 501,
+    "sign_change_brackets": [
+      [
+        0.000002884031503126612,
+        0.0000031188895840939417
+      ],
+      [
+        0.24547089156850335,
+        0.2654605561975547
+      ]
+    ]
+  },
+  "extrema": {
+    "max_ratio": 2.3061588287994175,
+    "gamma_at_max": 0.002191334920342412,
+    "min_ratio": 0.7308229762588666,
+    "gamma_at_min": 1.628798562450679
+  },
+  "zero_dephasing": {
+    "T36": 336687.9999999999,
+    "T63": 333232,
+    "ratio": 0.9897353039015353
+  },
+  "hilbert_feshbach": {
+    "J_eff_36": 0.0008710801393728222,
+    "J_eff_63": 0.0008710801393728222,
+    "H_eff_36": [
+      [
+        -0.020905923344947733,
+        0.0008710801393728222
+      ],
+      [
+        0.0008710801393728222,
+        -0.010452961672473867
+      ]
+    ],
+    "H_eff_63": [
+      [
+        -0.010452961672473867,
+        0.0008710801393728222
+      ],
+      [
+        0.0008710801393728222,
+        -0.020905923344947733
+      ]
+    ]
+  },
+  "metzler_thresholds_M0": {
+    "profile_36": 6.706360271113266,
+    "profile_63": 6.3653454400640035,
+    "caveat": "Numerically located sign threshold for structurally nonzero off-diagonal entries; not a phase transition."
+  },
+  "schur_diagnostics": {
+    "method": "Sigma(s)=L_PC (sI-L_CC)^(-1) L_CP; all solves use numpy.linalg.solve.",
+    "mfpt_identity": "T_MFPT = 1^T[-(L_PP+Sigma(0))]^-1 p0",
+    "maximum_relative_difference_full_vs_reduced_MFPT": "<2e-9",
+    "sample": {
+      "gamma_root1_profile36": {
+        "epsilon_sigma": 0.00003772820976089748,
+        "lambda_population": 0.000003033417154884926,
+        "lambda_coherence": 0.00034902420838598384,
+        "moment2_relative_error": -0.0127071225,
+        "moment3_relative_error": -0.0260619112
+      },
+      "gamma_root1_profile63": {
+        "epsilon_sigma": 0.000009097765936648783,
+        "lambda_population": 0.000003018040325672185,
+        "lambda_coherence": 0.000008937600624925324,
+        "moment2_relative_error": -0.0026030626,
+        "moment3_relative_error": -0.0058491839
+      },
+      "gamma_root2_profile36": {
+        "epsilon_sigma": 0.0021483432469684483,
+        "lambda_population": 0.0005965073407823263,
+        "lambda_coherence": 0.2586571788451405,
+        "moment2_relative_error": -0.0013435802,
+        "moment3_relative_error": -0.0026634099
+      },
+      "gamma_root2_profile63": {
+        "epsilon_sigma": 0.00107756279096172,
+        "lambda_population": 0.0006216022832368798,
+        "lambda_coherence": 0.25831709223737764,
+        "moment2_relative_error": -0.0020428916,
+        "moment3_relative_error": -0.0042448672
+      },
+      "gamma10_profile36": {
+        "epsilon_sigma": 0.00015594253968222933,
+        "moment2_relative_error": 0.000121771,
+        "moment3_relative_error": 0.0002450715
+      },
+      "gamma10_profile63": {
+        "epsilon_sigma": 0.00016765172581466168,
+        "moment2_relative_error": 0.0001561615,
+        "moment3_relative_error": 0.0003229542
+      }
+    }
+  },
+  "numerical_notes": {
+    "max_linear_residual_at_tested_points": "<2e-11",
+    "full_absorption_probability": "kappa*X[3,3] = 1 within numerical precision",
+    "ill_conditioned_low_gamma": "cond2(-L) about 2.05e6 near gamma=0",
+    "solver": "numpy.linalg.solve; SciPy solve auto-structure detection can misclassify some complex coherence blocks unless assume_a='gen'."
+  },
+  "previous_results": {
+    "file": "prior_observations.json",
+    "status": "USER_REPORTED_NOT_RERUN_IN_THIS_EXPERIMENT",
+    "contents": [
+      "uniform-chain finite-window exponents",
+      "weak-bridge and wide-barrier finite-size observations",
+      "multi-mediator finite-window exponents",
+      "separate N=25 q_star calculation"
+    ]
+  },
+  "scope": [
+    "finite four-site Lindblad toy model only",
+    "no phase transition inferred from smooth MFPT crossings",
+    "no common physical mechanism with ADD/Connes or ToV clocks established",
+    "sink-broadened classical comparison is an approximation"
+  ],
+  "execution_provenance": {
+    "historical_initial_snapshot": {
+      "local_copy_sha256": "b7169b82c7aae72f80fb69c9a95bab25ce033537e1d620edb2275a143cf20cf3",
+      "local_copy_git_blob_sha1": "618b2d76022f816aaf40dab8f16415ba14ac19ce",
+      "initial_committed_check_py_git_blob_sha1": "2f5db13e67f47bbf64a6ab547979781e1f91ef77",
+      "byte_identical": false
+    },
+    "review_contract_local_validation": {
+      "assertions": "9/9 true",
+      "byte_identical_to_new_committed_entry_script": "not asserted"
+    },
+    "authoritative_verification": "Exact updated branch blobs require a successful GitHub Actions PR gate.",
+    "committed_branch_ci": {
+      "commit": "dd2910f56e6e1bd757d537a31c1ce68a2b7e4a54",
+      "run_id": 47642691956,
+      "workflow": "Research integrity",
+      "conclusion": "success",
+      "url": "https://github.com/IgorSabirov/ToV/actions/runs/47642691956",
+      "artifact": {
+        "id": 15984926825,
+        "name": "research-runs-47642691956-1",
+        "download_url": "https://github.com/IgorSabirov/ToV/actions/runs/47642691956",
+        "size_bytes": 335788,
+        "retention_days": 14,
+        "archive_sha256": "8af18da9890a56336397093aaebd3597fa8be0d24266455eafe9d98569b30982"
+      },
+      "target_experiment": {
+        "run_id": "RUN-20261206-b821409d436f",
+        "status": "passed",
+        "profile": "deep",
+        "exit_code": 0,
+        "runtime_seconds": 1.6422,
+        "assertion_count": 25,
+        "all_assertions_true": true,
+        "manifest_sha256": "b4b54d0e53dda46a55f5b79afb6c8730ba1236eb6ab2fa141c42e65de5e426d8",
+        "stdout_sha256": "6b34a93b2e42f5ebe64918263ba077aa8f5d9597ae1c88dc849530b61e735df0",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "full_affected_experiment_set": {
+        "manifest_count": 39,
+        "passed": 39,
+        "failed": 0,
+        "profiles": {
+          "deep": 1,
+          "fast": 38
+        }
+      }
+    },
+    "tolerance_calibration": {
+      "failed_recheck_run_id": 47642998767,
+      "failed_commit": "7e151f70a83aab978a12061ba0265edeb74f5732",
+      "sole_false_assertion": "memory_kernel_numeric_reference_values_reproduced",
+      "cause": "Overly tight 1e-7 absolute tolerance on gamma_1/profile_63 kernel tail; observed 0.0274819569 versus rounded reference 0.02748.",
+      "correction": "Round low-gamma tail reference to 0.02748 and use 1e-5 absolute tolerance; all gamma_2 and cutoff anchors already passed unchanged."
+    },
+    "final_protocol_pin_ci": {
+      "commit": "a8451fb7cdcd34477fd7a6ab9b1c85e517e5472f",
+      "workflow": "Research integrity",
+      "run_id": 47648115446,
+      "url": "https://github.com/IgorSabirov/ToV/actions/runs/47648115446",
+      "conclusion": "success",
+      "jobs": {
+        "integrity": "success",
+        "research_integrity_gate": "success"
+      },
+      "target_experiment": {
+        "run_id": "RUN-20261206-b472f5827cbb",
+        "experiment_id": "EXP-mfpt-projection-closure",
+        "profile": "deep",
+        "status": "passed",
+        "exit_code": 0,
+        "assertion_count": 34,
+        "all_assertions_true": true,
+        "memory_scan_rows": 1006,
+        "manifest_sha256": "6a6f0640f0d8c9210fb628cc0d920475de5f98fa9f471c3258e33abb5fe614c9",
+        "stdout_sha256": "80757fb3ff9c8d8a55f5f4055c6890f8a74946fff02acea1a97d25e0dfc000cb",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "provenance": {
+        "module": "experiments/EXP-mfpt-projection-closure/channel_responsibility.py",
+        "module_sha256": "861337809cdbcd7a9521c876990b3e4ec1bd161940870000bc5bab1530195256",
+        "protocol_code_path_pinned": true
+      },
+      "affected_experiments": {
+        "manifest_count": 39,
+        "passed": 39,
+        "failed": 0
+      },
+      "artifact": {
+        "id": 15987247156,
+        "name": "research-runs-47648115446-1",
+        "size_bytes": 362113,
+        "retention_days": 14,
+        "zip_sha256": "712072eac68b2e2201416693467f04af62708a38685635dc9c74da70a1c7e48e"
+      }
+    }
+  },
+  "review_addendum": {
+    "contract": "PROJECTION_CLOSURE_REVIEW_A_TO_D",
+    "local_validation": "9/9 added assertions passed by direct local execution of projection_contracts.py",
+    "four_site_hidden_middle_gamma_0p01": {
+      "profile_36": {
+        "mfpt": 18600.737107126028,
+        "integrated_middle_population": 6054.872182154543
+      },
+      "profile_63": {
+        "mfpt": 38182.481426080536,
+        "integrated_middle_population": 6321.278336903203
+      }
+    },
+    "scipy_solver_negative_control_gamma_1_profile_36": {
+      "default_auto_mfpt": 57.19402985074625,
+      "default_auto_block_residual": 3.187068851036934,
+      "assume_a_gen_mfpt": 846.6973501318532,
+      "assume_a_gen_block_residual": 1.524155392213887e-16,
+      "full_liouvillian_mfpt": 846.6973501318529
+    },
+    "G9": {
+      "model": "Separate single-excitation chain; J=1; local dephasing gamma; terminal sink kappa=gamma/2",
+      "reversed_profile_pairs": 8,
+      "same_J_eff": true,
+      "delta_T_ratio_range": [
+        1.50935759952282,
+        2.84446154483844
+      ],
+      "sparse_dense_cases": 27,
+      "max_abs_sparse_dense_MFPT_difference": 5.966285243630409e-10,
+      "original_run_audit_sha256": "75f422570ffdfb90ef6e868f4886955525d2a4ce1b34c0faf04ea6177670491d"
+    },
+    "geometric_clock": {
+      "flat_profile_D": 1,
+      "sin_squared_profile_D": 2.756959032756226,
+      "outer_quadrature_error_estimate": 3.0608366228232946e-14
+    },
+    "R135": {
+      "upstream_repository": "IgorSabirov/vm-lab",
+      "upstream_commit": "008436d070a4fa31e43dc7e67975af12e8ad91b8",
+      "three_point_displacement_comparisons": 576,
+      "M_plus": [
+        4,
+        2
+      ],
+      "M_minus": [
+        0,
+        0
+      ],
+      "L2": [
+        23,
+        24
+      ],
+      "ADD_event_lengths": "pinned upstream reference only; not rerun by this ToV experiment"
+    },
+    "scope": "Independent bounded mathematical controls; no shared physical mechanism or Q10 closure inferred."
+  },
+  "memory_kernel_audit": {
+    "status": "COMMITTED_BRANCH_DEEP_CI_PASS; ARTIFACT_RETAINED",
+    "projection": {
+      "P": "four diagonal populations",
+      "Q": "twelve off-diagonal coherences"
+    },
+    "definitions": {
+      "Sigma_s": "L_PQ (s I - L_QQ)^(-1) L_QP",
+      "L_eff_s": "L_PP + Sigma(s)",
+      "K_t": "L_PQ exp(t L_QQ) L_QP",
+      "full_decay_rate": "lambda_full = -max Re eig(L)",
+      "time_scale": "tau_full = 1/lambda_full",
+      "tail_norm": "||K(x*tau_full)||_2 / ||K(0)||_2",
+      "frequency_dependence": "||Sigma(lambda_full)-Sigma(0)||_2 / ||Sigma(0)||_2"
+    },
+    "roots": {
+      "gamma_1": 0.0000030229904988173044,
+      "gamma_2": 0.2583111776272543,
+      "gamma_1_profiles": {
+        "36": {
+          "lambda_full": 0.0000029922127197570823,
+          "lambda_coherence": 0.00034902420838598384,
+          "lambda_coherence_over_full": 116.6441831095213,
+          "epsilon_sigma_at_full_gap": 0.000037215728460737514,
+          "kernel_norm_ratio_at_1_tau_full": 1.1239115824185194e-51
+        },
+        "63": {
+          "lambda_full": 0.0000030075445218082067,
+          "lambda_coherence": 0.000008937600624925324,
+          "lambda_coherence_over_full": 2.971726789118928,
+          "epsilon_sigma_at_full_gap": 0.000009066126748472845,
+          "kernel_norm_ratio_at_1_tau_full": 0.02748
+        }
+      },
+      "gamma_2_profiles": {
+        "36": {
+          "lambda_full": 0.0005957441150175167,
+          "lambda_coherence": 0.2586571788451405,
+          "lambda_coherence_over_full": 434.1749625802601,
+          "epsilon_sigma_at_full_gap": 0.0021455946046004576,
+          "kernel_norm_ratio_at_1_tau_full": 5.947127902124388e-190
+        },
+        "63": {
+          "lambda_full": 0.0006202444765918317,
+          "lambda_coherence": 0.25831709223737764,
+          "lambda_coherence_over_full": 416.4762476512468,
+          "epsilon_sigma_at_full_gap": 0.001075209219600966,
+          "kernel_norm_ratio_at_1_tau_full": 7.283289816867362e-182
+        }
+      }
+    },
+    "deep_scan": {
+      "gamma_range": [
+        1e-12,
+        100000
+      ],
+      "log_grid_points": 501,
+      "extra_points": [
+        "gamma_1",
+        "gamma_2"
+      ],
+      "relative_tail_cutoff": 0.01,
+      "metric": "max over profiles of ||K(tau_full)||_2 / ||K(0)||_2",
+      "last_grid_gamma_at_or_above_cutoff": 0.00000583445104273746,
+      "first_grid_gamma_after_last_exceedance": 0.000006309573444801943,
+      "all_later_grid_points_below_cutoff": true,
+      "gamma_2_over_last_exceedance": 44273.433050533844,
+      "warning": "A finite-grid operational bound, not a unique or universal critical gamma."
+    },
+    "static_zero_frequency_control": {
+      "ratio_definition": "T_(6,3)/T_(3,6)",
+      "full_and_static_ratio_values": {
+        "1": 0.7510355601726716,
+        "1e-6": 0.9931414344701087,
+        "gamma_1": 1,
+        "0.01": 2.0527402331519795,
+        "gamma_2": 0.999999999999999
+      },
+      "max_abs_ratio_difference_full_vs_Sigma0": 2.3e-15,
+      "conclusion": "Both MFPT sign changes are retained by the exact constant zero-frequency Schur operator; time-dependent non-Markovian memory is not required to obtain the mean-MFPT order reversal."
+    },
+    "interpretation": {
+      "supported": "The eliminated coherence sector contributes through the exact integrated self-energy Sigma(0).",
+      "not_supported": "The second MFPT crossing is caused by a threshold of long-lived K(t) memory.",
+      "caution": "A kernel norm threshold depends on the matrix norm and operational time scale; the 1% criterion above is explicitly conventional."
+    },
+    "execution": {
+      "commit": "dd2910f56e6e1bd757d537a31c1ce68a2b7e4a54",
+      "run_id": 47642691956,
+      "target_run_id": "RUN-20261206-b821409d436f",
+      "profile": "deep",
+      "status": "passed",
+      "assertions_passed": "25/25",
+      "artifact_id": 15984926825,
+      "manifest_sha256": "b4b54d0e53dda46a55f5b79afb6c8730ba1236eb6ab2fa141c42e65de5e426d8",
+      "stdout_sha256": "6b34a93b2e42f5ebe64918263ba077aa8f5d9597ae1c88dc849530b61e735df0"
+    },
+    "numerical_robustness": {
+      "gamma_1_profile_63_kernel_tail_reference": 0.02748,
+      "observed_across_committed_runs": [
+        0.027479334326685634,
+        0.02748195689954897
+      ],
+      "absolute_assertion_tolerance": 0.00001,
+      "note": "The low-gamma profile-63 tail is mildly sensitive to small changes in the full spectral gap used to define tau_full; report precision is therefore rounded. This does not affect the gamma_2 diagnostics or the 1% tail-bound grid result."
+    }
+  },
+  "review_F": {
+    "status": "FINAL_PROTOCOL_PROVENANCE_PIN_DEEP_CI_PASS; RAW_OUTPUT_ARCHIVED_AND_INSPECTED",
+    "generator_structure": {
+      "identities": {
+        "L_PP": "diag(0,0,0,-kappa)",
+        "L_PQ_L_QP": "identical under profile reversal and gamma-independent",
+        "L_QQ": "L_QQ(0)-gamma*I",
+        "Sigma": "Sigma(s;gamma)=Sigma_0(s+gamma)",
+        "K": "K(t;gamma)=exp(-gamma*t)*K_0(t)"
+      },
+      "max_residuals": {
+        "Lpp_expected_diagonal": 0,
+        "Lpq_gamma_independence": 0,
+        "Lqp_gamma_independence": 0,
+        "Lqq_uniform_gamma_shift": 0,
+        "Lpp_profile_invariance": 0,
+        "Lpq_profile_invariance": 0,
+        "Lqp_profile_invariance": 0,
+        "sigma_shift_identity": 0,
+        "kernel_shift_identity": 1.2608724488547887e-16,
+        "eigenbasis_condition_gamma_variation": 4.596323321948148e-14
+      },
+      "eigenbasis_condition_numbers": {
+        "36": 1.0208256540368088,
+        "63": 1.090383205659782
+      },
+      "K0_norm2": {
+        "36": 0.42677669529663675,
+        "63": 0.42677669529663675
+      }
+    },
+    "memory_envelope": {
+      "phase_independent_1pct_crossing_gamma": 0.000006360534698865044,
+      "phase_independent_envelope_at_crossing": 0.009999999999981891,
+      "phase_independent_envelope_at_6p36e6": 0.010001746169969019,
+      "gamma2_over_envelope_crossing": 40611.550735403835,
+      "dense_grid": {
+        "range": [
+          0.000001,
+          0.0001
+        ],
+        "points": 4000,
+        "strict_adjacent_sample_crossings": 523,
+        "review_reported_crossings": 522,
+        "note": "Endpoint/interval convention; not a physical observable."
+      },
+      "max_tail_at_gamma_1e-6": 0.051411959912738996,
+      "max_tail_after_gamma_6p309573e6": 0.009885710439903795,
+      "tail_at_gamma_1e4": 9.233725747035847e-15,
+      "shifted_501_grid_last_exceedance": {
+        "0.0000": 0.00000583445104273746,
+        "0.0085": 0.000005087448196446911,
+        "0.0170": 0.000005610479760324712,
+        "0.0255": 0.0000057213695465232676
+      },
+      "K0_norm2_profiles": {
+        "36": 0.42677669529663675,
+        "63": 0.42677669529663675
+      },
+      "eigenbasis_condition_numbers": {
+        "36": 1.020825654036834,
+        "63": 1.0903832056597822
+      },
+      "spectral_vs_expm_max_relative_error": 5.196330783362111e-9
+    },
+    "channel_responsibility": {
+      "method": {
+        "sigma_decomposition": "Sigma(0)=sum_c A_c; A_c=R_k/(-lambda_k)+R_kbar/(-lambda_kbar)",
+        "linear_identity": "DeltaT=sum_c 1^T M63^-1(A_c63-A_c36)M36^-1 p0",
+        "labels": "one-to-one maximum overlap of six positive-imaginary Q eigenmodes with six coherence pairs"
+      },
+      "gamma_1e6": {
+        "delta_T": -2299.279998313694,
+        "d_c": {
+          "12": 34698308.33672541,
+          "13": -7685.8116709458955,
+          "23": -596.9022410276242,
+          "01": -34666880.97158929,
+          "02": -25195.496701163465,
+          "03": -248.4345215636516
+        },
+        "ablation_sign_flip_channels": [
+          "01",
+          "02",
+          "03",
+          "12"
+        ],
+        "relative_sum_residual": 3.893412368278256e-15
+      },
+      "gamma_0p01": {
+        "delta_T": 19581.744318954527,
+        "d_c": {
+          "12": 101503.23364837414,
+          "13": -1404.488814251945,
+          "23": -13568.860015737317,
+          "01": -66558.65698586554,
+          "02": -408.84742154221414,
+          "03": 19.36390797607382
+        },
+        "ablation_sign_flip_channels": [
+          "23"
+        ],
+        "relative_sum_residual": 7.257577668112557e-15
+      },
+      "gamma_1": {
+        "delta_T": -210.79753147886015,
+        "d_c": {
+          "12": 341.4646997066379,
+          "13": 8.030035856038575,
+          "23": -495.6566999049383,
+          "01": -60.81930425205755,
+          "02": -3.817411908008247,
+          "03": 0.0011490234678505722
+        },
+        "ablation_sign_flip_channels": [
+          "01"
+        ],
+        "relative_sum_residual": 3.7487857124803125e-16
+      },
+      "gamma1_profile63_rho01": {
+        "lambda_real": -0.000008937600624925324,
+        "lambda_imag_abs": 6.020808734478203,
+        "dominant_coherence_weight": 0.9931026013655093,
+        "single_mode_sigma_term_norm2": 0.02066587382766071,
+        "conjugate_pair_sigma_norm2": 2.731785792954719e-7,
+        "pair_to_single_sigma_norm_ratio": 0.000013218825469157263,
+        "tail_ratio_at_tau_full": 0.027479334326685634
+      },
+      "interpretive_limits": [
+        "Collective signed balance with severe cancellation, not only adjacent coherences.",
+        "Ablation is nonlinear and distinct from d_c; no unique guilty channel.",
+        "Modal coherence labels depend on the selected Q basis and overlap convention."
+      ]
+    },
+    "committed_code_ci": {
+      "commit": "8b2e153b9e05e777df1c9b3b6b8f569901faa9d1",
+      "run_id": 47647683419,
+      "url": "https://github.com/IgorSabirov/ToV/actions/runs/47647683419",
+      "conclusion": "success",
+      "target_run_id": "RUN-20261206-47edb5671664",
+      "profile": "deep",
+      "assertions": "34/34 true",
+      "memory_rows": 1006,
+      "manifest_sha256": "70b9616cdc601737e9f388cf39b671e54663525969217b81c0341929f88be634",
+      "stdout_sha256": "80757fb3ff9c8d8a55f5f4055c6890f8a74946fff02acea1a97d25e0dfc000cb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifact_id": 15986444474,
+      "artifact_name": "research-runs-47647683419-1",
+      "artifact_size_bytes": 361488,
+      "artifact_zip_sha256": "58e19f50ef36b33a47f3319bde0384625ee42146365375fb151a9bc97a7fa601",
+      "affected_experiment_manifests": {
+        "total": 39,
+        "passed": 39,
+        "failed": 0
+      },
+      "protocol_pin_verified": true,
+      "pinned_channel_module_sha256": "861337809cdbcd7a9521c876990b3e4ec1bd161940870000bc5bab1530195256"
+    },
+    "unpacked_previous_ci": {
+      "commit": "52b6e3e93edbc5bae82de45011e27edb0d1fdb79",
+      "run_id": 47643218380,
+      "manifest_count": 39,
+      "all_passed": true,
+      "target_assertions": "25/25",
+      "target_memory_rows": 1006,
+      "archive_sha256": "30979ce2875bb32ca3cb0d06791cb922dd742fa72ea609e1c07a0597648f4c5c"
+    },
+    "final_protocol_pin_ci": {
+      "commit": "a8451fb7cdcd34477fd7a6ab9b1c85e517e5472f",
+      "workflow": "Research integrity",
+      "run_id": 47648115446,
+      "url": "https://github.com/IgorSabirov/ToV/actions/runs/47648115446",
+      "conclusion": "success",
+      "jobs": {
+        "integrity": "success",
+        "research_integrity_gate": "success"
+      },
+      "target_experiment": {
+        "run_id": "RUN-20261206-b472f5827cbb",
+        "experiment_id": "EXP-mfpt-projection-closure",
+        "profile": "deep",
+        "status": "passed",
+        "exit_code": 0,
+        "assertion_count": 34,
+        "all_assertions_true": true,
+        "memory_scan_rows": 1006,
+        "manifest_sha256": "6a6f0640f0d8c9210fb628cc0d920475de5f98fa9f471c3258e33abb5fe614c9",
+        "stdout_sha256": "80757fb3ff9c8d8a55f5f4055c6890f8a74946fff02acea1a97d25e0dfc000cb",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "provenance": {
+        "module": "experiments/EXP-mfpt-projection-closure/channel_responsibility.py",
+        "module_sha256": "861337809cdbcd7a9521c876990b3e4ec1bd161940870000bc5bab1530195256",
+        "protocol_code_path_pinned": true
+      },
+      "affected_experiments": {
+        "manifest_count": 39,
+        "passed": 39,
+        "failed": 0
+      },
+      "artifact": {
+        "id": 15987247156,
+        "name": "research-runs-47648115446-1",
+        "size_bytes": 362113,
+        "retention_days": 14,
+        "zip_sha256": "712072eac68b2e2201416693467f04af62708a38685635dc9c74da70a1c7e48e"
+      }
+    }
+  }
+}

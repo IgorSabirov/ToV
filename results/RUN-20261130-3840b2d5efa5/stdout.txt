@@ -1,0 +1,1098 @@
+{
+  "profile": "fast",
+  "assertions": {
+    "calibrated_both_origins": true,
+    "both_margins_23": true,
+    "named_contacts": true,
+    "no_contact_without_grants": true,
+    "matched_prefix": true,
+    "controls": true
+  },
+  "results": {
+    "grant13": {
+      "early": {
+        "payer_origin": 816,
+        "source13_failed": false,
+        "additional_erasures": [],
+        "latency": {
+          "201": {
+            "mark": [
+              178,
+              "swapped"
+            ],
+            "measured_delay": null
+          },
+          "202": {
+            "mark": [
+              202,
+              "clean"
+            ],
+            "measured_delay": 202
+          }
+        },
+        "choices": [
+          [
+            1018,
+            816
+          ]
+        ],
+        "margin": 23,
+        "at_15": {
+          "897": [
+            1,
+            0
+          ],
+          "1017": [
+            0,
+            1
+          ],
+          "1041": [
+            0,
+            0
+          ],
+          "1065": [
+            1,
+            0
+          ]
+        },
+        "snapshots": {
+          "897": {
+            "origin": null,
+            "candidates": [],
+            "records": {},
+            "previous_pair": [
+              850,
+              null
+            ],
+            "current_pair": [
+              874,
+              null
+            ],
+            "offered": false,
+            "armed": false,
+            "granted": false,
+            "offers": [],
+            "grants": []
+          },
+          "898": {
+            "origin": null,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {
+              "816": {
+                "offers": [
+                  897
+                ],
+                "grants": []
+              },
+              "864": {
+                "offers": [],
+                "grants": []
+              }
+            },
+            "previous_pair": [
+              874,
+              null
+            ],
+            "current_pair": [
+              898,
+              "swapped"
+            ],
+            "offered": false,
+            "armed": false,
+            "granted": false,
+            "offers": [],
+            "grants": []
+          },
+          "1017": {
+            "origin": null,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {
+              "816": {
+                "offers": [
+                  897
+                ],
+                "grants": [
+                  945,
+                  969
+                ]
+              },
+              "864": {
+                "offers": [
+                  921,
+                  945
+                ],
+                "grants": [
+                  993
+                ]
+              }
+            },
+            "previous_pair": [
+              970,
+              "swapped"
+            ],
+            "current_pair": [
+              994,
+              "swapped"
+            ],
+            "offered": false,
+            "armed": false,
+            "granted": false,
+            "offers": [],
+            "grants": []
+          },
+          "1018": {
+            "origin": 816,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {},
+            "previous_pair": [
+              994,
+              "swapped"
+            ],
+            "current_pair": [
+              1018,
+              "clean"
+            ],
+            "offered": true,
+            "armed": true,
+            "granted": true,
+            "offers": [
+              897
+            ],
+            "grants": [
+              945,
+              969
+            ]
+          },
+          "1041": {
+            "origin": 816,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {},
+            "previous_pair": [
+              994,
+              "swapped"
+            ],
+            "current_pair": [
+              1018,
+              "clean"
+            ],
+            "offered": true,
+            "armed": true,
+            "granted": true,
+            "offers": [
+              897
+            ],
+            "grants": [
+              945,
+              969
+            ]
+          },
+          "1042": {
+            "origin": 816,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {},
+            "previous_pair": [
+              1018,
+              "clean"
+            ],
+            "current_pair": [
+              1042,
+              null
+            ],
+            "offered": true,
+            "armed": true,
+            "granted": true,
+            "offers": [
+              897
+            ],
+            "grants": [
+              945,
+              969
+            ]
+          },
+          "1065": {
+            "origin": 816,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {},
+            "previous_pair": [
+              1018,
+              "clean"
+            ],
+            "current_pair": [
+              1042,
+              null
+            ],
+            "offered": true,
+            "armed": true,
+            "granted": true,
+            "offers": [
+              897
+            ],
+            "grants": [
+              945,
+              969
+            ]
+          },
+          "1066": {
+            "origin": 816,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {},
+            "previous_pair": [
+              1042,
+              null
+            ],
+            "current_pair": [
+              1066,
+              "swapped"
+            ],
+            "offered": true,
+            "armed": true,
+            "granted": true,
+            "offers": [
+              897
+            ],
+            "grants": [
+              945,
+              969
+            ]
+          }
+        },
+        "receipt_writes": [
+          [
+            1041,
+            15
+          ],
+          [
+            1128,
+            0
+          ],
+          [
+            1246,
+            2
+          ],
+          [
+            1334,
+            10
+          ],
+          [
+            1427,
+            13
+          ]
+        ],
+        "deadline": 1584,
+        "at_deadline": {
+          "due": [
+            0,
+            2,
+            10,
+            13,
+            15
+          ],
+          "vertices_before_action": 24,
+          "equal_named_ring": true,
+          "equal_carriers": true,
+          "photons_before_action": [
+            0,
+            0
+          ],
+          "totals_before_action": [
+            28,
+            0
+          ],
+          "seam_decisions": {
+            "0": true,
+            "2": true,
+            "10": true,
+            "13": true,
+            "15": true
+          }
+        },
+        "contact": {
+          "t": 1584,
+          "merging": [
+            0,
+            2,
+            10,
+            13,
+            15
+          ],
+          "vertices": 19,
+          "photons": [
+            1,
+            1
+          ],
+          "named_match": true,
+          "totals": [
+            28,
+            0
+          ],
+          "offers_15": [
+            897
+          ],
+          "grants_15": [
+            945,
+            969
+          ]
+        }
+      },
+      "late": {
+        "payer_origin": 864,
+        "source13_failed": false,
+        "additional_erasures": [],
+        "latency": {
+          "201": {
+            "mark": [
+              178,
+              "swapped"
+            ],
+            "measured_delay": null
+          },
+          "202": {
+            "mark": [
+              202,
+              "clean"
+            ],
+            "measured_delay": 202
+          }
+        },
+        "choices": [
+          [
+            1066,
+            864
+          ]
+        ],
+        "margin": 23,
+        "at_15": {
+          "897": [
+            1,
+            0
+          ],
+          "1017": [
+            1,
+            0
+          ],
+          "1041": [
+            1,
+            0
+          ],
+          "1065": [
+            0,
+            1
+          ]
+        },
+        "snapshots": {
+          "897": {
+            "origin": null,
+            "candidates": [],
+            "records": {},
+            "previous_pair": [
+              850,
+              null
+            ],
+            "current_pair": [
+              874,
+              null
+            ],
+            "offered": false,
+            "armed": false,
+            "granted": false,
+            "offers": [],
+            "grants": []
+          },
+          "898": {
+            "origin": null,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {
+              "816": {
+                "offers": [
+                  897
+                ],
+                "grants": []
+              },
+              "864": {
+                "offers": [],
+                "grants": []
+              }
+            },
+            "previous_pair": [
+              874,
+              null
+            ],
+            "current_pair": [
+              898,
+              "swapped"
+            ],
+            "offered": false,
+            "armed": false,
+            "granted": false,
+            "offers": [],
+            "grants": []
+          },
+          "1017": {
+            "origin": null,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {
+              "816": {
+                "offers": [
+                  897
+                ],
+                "grants": [
+                  945,
+                  969
+                ]
+              },
+              "864": {
+                "offers": [
+                  921,
+                  945
+                ],
+                "grants": [
+                  993,
+                  1017
+                ]
+              }
+            },
+            "previous_pair": [
+              970,
+              "swapped"
+            ],
+            "current_pair": [
+              994,
+              "swapped"
+            ],
+            "offered": false,
+            "armed": false,
+            "granted": false,
+            "offers": [],
+            "grants": []
+          },
+          "1018": {
+            "origin": null,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {
+              "816": {
+                "offers": [
+                  897
+                ],
+                "grants": [
+                  945,
+                  969
+                ]
+              },
+              "864": {
+                "offers": [
+                  921,
+                  945
+                ],
+                "grants": [
+                  993,
+                  1017
+                ]
+              }
+            },
+            "previous_pair": [
+              994,
+              "swapped"
+            ],
+            "current_pair": [
+              1018,
+              "swapped"
+            ],
+            "offered": false,
+            "armed": false,
+            "granted": false,
+            "offers": [],
+            "grants": []
+          },
+          "1041": {
+            "origin": null,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {
+              "816": {
+                "offers": [
+                  897
+                ],
+                "grants": [
+                  945,
+                  969
+                ]
+              },
+              "864": {
+                "offers": [
+                  921,
+                  945
+                ],
+                "grants": [
+                  993,
+                  1017
+                ]
+              }
+            },
+            "previous_pair": [
+              994,
+              "swapped"
+            ],
+            "current_pair": [
+              1018,
+              "swapped"
+            ],
+            "offered": false,
+            "armed": false,
+            "granted": false,
+            "offers": [],
+            "grants": []
+          },
+          "1042": {
+            "origin": null,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {
+              "816": {
+                "offers": [
+                  897
+                ],
+                "grants": [
+                  945,
+                  969
+                ]
+              },
+              "864": {
+                "offers": [
+                  921,
+                  945
+                ],
+                "grants": [
+                  993,
+                  1017
+                ]
+              }
+            },
+            "previous_pair": [
+              1018,
+              "swapped"
+            ],
+            "current_pair": [
+              1042,
+              "swapped"
+            ],
+            "offered": false,
+            "armed": false,
+            "granted": false,
+            "offers": [],
+            "grants": []
+          },
+          "1065": {
+            "origin": null,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {
+              "816": {
+                "offers": [
+                  897
+                ],
+                "grants": [
+                  945,
+                  969
+                ]
+              },
+              "864": {
+                "offers": [
+                  921,
+                  945
+                ],
+                "grants": [
+                  993,
+                  1017
+                ]
+              }
+            },
+            "previous_pair": [
+              1018,
+              "swapped"
+            ],
+            "current_pair": [
+              1042,
+              "swapped"
+            ],
+            "offered": false,
+            "armed": false,
+            "granted": false,
+            "offers": [],
+            "grants": []
+          },
+          "1066": {
+            "origin": 864,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {},
+            "previous_pair": [
+              1042,
+              "swapped"
+            ],
+            "current_pair": [
+              1066,
+              "clean"
+            ],
+            "offered": true,
+            "armed": true,
+            "granted": true,
+            "offers": [
+              921,
+              945
+            ],
+            "grants": [
+              993,
+              1017
+            ]
+          },
+          "1089": {
+            "origin": 864,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {},
+            "previous_pair": [
+              1042,
+              "swapped"
+            ],
+            "current_pair": [
+              1066,
+              "clean"
+            ],
+            "offered": true,
+            "armed": true,
+            "granted": true,
+            "offers": [
+              921,
+              945
+            ],
+            "grants": [
+              993,
+              1017
+            ]
+          }
+        },
+        "receipt_writes": [
+          [
+            1089,
+            15
+          ],
+          [
+            1176,
+            0
+          ],
+          [
+            1294,
+            2
+          ],
+          [
+            1382,
+            10
+          ],
+          [
+            1475,
+            13
+          ]
+        ],
+        "deadline": 1632,
+        "at_deadline": {
+          "due": [
+            0,
+            2,
+            10,
+            13,
+            15
+          ],
+          "vertices_before_action": 24,
+          "equal_named_ring": true,
+          "equal_carriers": true,
+          "photons_before_action": [
+            0,
+            0
+          ],
+          "totals_before_action": [
+            28,
+            0
+          ],
+          "seam_decisions": {
+            "0": true,
+            "2": true,
+            "10": true,
+            "13": true,
+            "15": true
+          }
+        },
+        "contact": {
+          "t": 1632,
+          "merging": [
+            0,
+            2,
+            10,
+            13,
+            15
+          ],
+          "vertices": 19,
+          "photons": [
+            1,
+            1
+          ],
+          "named_match": true,
+          "totals": [
+            28,
+            0
+          ],
+          "offers_15": [
+            921,
+            945
+          ],
+          "grants_15": [
+            993,
+            1017
+          ]
+        }
+      },
+      "early_grants_erased": {
+        "payer_origin": 816,
+        "source13_failed": false,
+        "additional_erasures": [
+          945,
+          969
+        ],
+        "latency": {
+          "201": {
+            "mark": [
+              178,
+              "swapped"
+            ],
+            "measured_delay": null
+          },
+          "202": {
+            "mark": [
+              202,
+              "clean"
+            ],
+            "measured_delay": 202
+          }
+        },
+        "choices": [
+          [
+            1018,
+            816
+          ]
+        ],
+        "margin": 23,
+        "at_15": {
+          "897": [
+            1,
+            0
+          ],
+          "1017": [
+            0,
+            1
+          ],
+          "1041": [
+            0,
+            1
+          ],
+          "1065": [
+            0,
+            1
+          ]
+        },
+        "snapshots": {
+          "897": {
+            "origin": null,
+            "candidates": [],
+            "records": {},
+            "previous_pair": [
+              850,
+              null
+            ],
+            "current_pair": [
+              874,
+              null
+            ],
+            "offered": false,
+            "armed": false,
+            "granted": false,
+            "offers": [],
+            "grants": []
+          },
+          "898": {
+            "origin": null,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {
+              "816": {
+                "offers": [
+                  897
+                ],
+                "grants": []
+              },
+              "864": {
+                "offers": [],
+                "grants": []
+              }
+            },
+            "previous_pair": [
+              874,
+              null
+            ],
+            "current_pair": [
+              898,
+              "swapped"
+            ],
+            "offered": false,
+            "armed": false,
+            "granted": false,
+            "offers": [],
+            "grants": []
+          },
+          "1017": {
+            "origin": null,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {
+              "816": {
+                "offers": [
+                  897
+                ],
+                "grants": []
+              },
+              "864": {
+                "offers": [
+                  921
+                ],
+                "grants": [
+                  993
+                ]
+              }
+            },
+            "previous_pair": [
+              970,
+              null
+            ],
+            "current_pair": [
+              994,
+              "swapped"
+            ],
+            "offered": false,
+            "armed": false,
+            "granted": false,
+            "offers": [],
+            "grants": []
+          },
+          "1018": {
+            "origin": 816,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {},
+            "previous_pair": [
+              994,
+              "swapped"
+            ],
+            "current_pair": [
+              1018,
+              "clean"
+            ],
+            "offered": true,
+            "armed": false,
+            "granted": false,
+            "offers": [
+              897
+            ],
+            "grants": []
+          },
+          "1041": {
+            "origin": 816,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {},
+            "previous_pair": [
+              994,
+              "swapped"
+            ],
+            "current_pair": [
+              1018,
+              "clean"
+            ],
+            "offered": true,
+            "armed": false,
+            "granted": false,
+            "offers": [
+              897
+            ],
+            "grants": []
+          },
+          "1042": {
+            "origin": 816,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {},
+            "previous_pair": [
+              1018,
+              "clean"
+            ],
+            "current_pair": [
+              1042,
+              "clean"
+            ],
+            "offered": true,
+            "armed": false,
+            "granted": false,
+            "offers": [
+              897
+            ],
+            "grants": []
+          },
+          "1065": {
+            "origin": 816,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {},
+            "previous_pair": [
+              1018,
+              "clean"
+            ],
+            "current_pair": [
+              1042,
+              "clean"
+            ],
+            "offered": true,
+            "armed": false,
+            "granted": false,
+            "offers": [
+              897
+            ],
+            "grants": []
+          },
+          "1066": {
+            "origin": 816,
+            "candidates": [
+              816,
+              864
+            ],
+            "records": {},
+            "previous_pair": [
+              1042,
+              "clean"
+            ],
+            "current_pair": [
+              1066,
+              "clean"
+            ],
+            "offered": true,
+            "armed": false,
+            "granted": false,
+            "offers": [
+              897
+            ],
+            "grants": []
+          }
+        },
+        "receipt_writes": [
+          [
+            1128,
+            0
+          ],
+          [
+            1246,
+            2
+          ],
+          [
+            1334,
+            10
+          ],
+          [
+            1427,
+            13
+          ]
+        ],
+        "deadline": 1584,
+        "at_deadline": {
+          "due": [],
+          "vertices_before_action": 24,
+          "equal_named_ring": true,
+          "equal_carriers": true,
+          "photons_before_action": [
+            0,
+            0
+          ],
+          "totals_before_action": [
+            28,
+            0
+          ],
+          "seam_decisions": {
+            "0": false,
+            "2": false,
+            "10": false,
+            "13": false,
+            "15": false
+          }
+        },
+        "contact": null
+      },
+      "controls": {},
+      "identical_records_through": 1016,
+      "first_local_difference": 1017,
+      "prefix_hashes": [
+        "05a7542b559b1d3b6c3165d90a9de783bc64df5c74b46352399f24ba95898db3",
+        "05a7542b559b1d3b6c3165d90a9de783bc64df5c74b46352399f24ba95898db3"
+      ]
+    }
+  },
+  "dependencies": {
+    "python": "3.12.14"
+  }
+}

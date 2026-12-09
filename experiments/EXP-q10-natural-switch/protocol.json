@@ -1,0 +1,42 @@
+{
+  "id": "EXP-q10-natural-switch",
+  "version": 1,
+  "question_ids": [
+    "Q-04",
+    "Q-07"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130",
+    "SRC-CONE-CLOCK"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q10-natural-switch/receiver.py",
+    "experiments/EXP-q10-lorentz/axis.py",
+    "experiments/EXP-q10-lorentz/seams.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-natural-switch/registration.json"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Дискретное расстояние швов, источник до I, после I и Q, плотность площади на +x, четыре собственных отсчёта, D/C и D/M.",
+  "criterion": "Совпадение полных выходов двух таблиц при (1,1), нативный скачок на I и устойчивость двух условных прогнозов при независимом оптическом расчёте с допуском 1e-10.",
+  "argument": "Вычислить оба полных QI; по геометрии кольца перенести одну модельную калибровку на расстояние 3. Сопоставить квадратуру и независимый решатель Якоби, проверить обработчик первичных записей и подмены.",
+  "limit": "Кинетическая нормировка, круглый экран, продвижение источника на луч и две привязки условны. Физической регистрации площади и четырёх отсчётов нет.",
+  "next_test": "Зарегистрировать приход изменения источника на +x, синхронную плотность площади и четыре отметки одного зонда без переключения по заданному радиусу."
+}

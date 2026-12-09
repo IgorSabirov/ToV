@@ -1,0 +1,804 @@
+{
+  "run_id": "RUN-20261130-066b295ab6ce",
+  "experiment_id": "EXP-q01-exchange",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "f7e688791d2aa6033425f30c4922176f0e9824d4",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q01-exchange/protocol.json",
+        "sha256": "dca6931e39779f902c1d3f799dc1b082d5aedbc8b6e83f418eb48759a108c230"
+      },
+      {
+        "path": "experiments/EXP-q01-exchange/audit.py",
+        "sha256": "3d1163d9777d50ea6df017ab05c29c3047474d66e407126e37fff9ac9a0ddbab"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q01-exchange/exchange.py",
+        "sha256": "51c7ad6cd13b3ca6fea374e1fc823bbace5e09a6ec9200a9dd309ab4132a39a9"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "dca6931e39779f902c1d3f799dc1b082d5aedbc8b6e83f418eb48759a108c230",
+    "config_path": "experiments/EXP-q01-exchange/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q01-exchange/PROTOCOL.md",
+        "sha256": "dbf9b5fcaf0df8be2563151358dbd2ca1ee297385b987a878a7246dd34bfce04"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "python": "3.12.14",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q01-exchange/audit.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T19:17:59.181484+00:00",
+    "finished_at_utc": "2026-11-30T19:18:00.075570+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "profile": "fast",
+      "assertions": {
+        "onsite_work": true,
+        "named_matter": true,
+        "paired_radiation": true,
+        "zero_exchange": true,
+        "intervention": true,
+        "third_step": true,
+        "independent_checks": true,
+        "local_obstruction": true
+      },
+      "experiments": [
+        {
+          "word": "111111221212222222112121",
+          "seams": {
+            "starts": [
+              5,
+              8,
+              10,
+              19,
+              21
+            ],
+            "windows_by_seam_count": [
+              4,
+              1,
+              2,
+              0
+            ],
+            "sum_isolated": 4,
+            "predicted_parallel": 2,
+            "observed_required": 2,
+            "allocation": {
+              "first": [
+                1,
+                1,
+                1,
+                -1,
+                0
+              ],
+              "middle": [
+                1,
+                1,
+                1,
+                0,
+                -1
+              ],
+              "last": [
+                1,
+                1,
+                1,
+                1,
+                -2
+              ]
+            }
+          },
+          "native": [
+            {
+              "L": 24,
+              "N4": 4,
+              "H": 28,
+              "photons": 0
+            },
+            {
+              "L": 19,
+              "N4": 7,
+              "H": 26,
+              "photons": 0
+            },
+            {
+              "L": 23,
+              "N4": 4,
+              "H": 27,
+              "photons": 0
+            },
+            {
+              "L": 29,
+              "N4": 3,
+              "H": 32,
+              "photons": 0
+            }
+          ],
+          "published": {
+            "published": {
+              "L": 24,
+              "N4": 4,
+              "plus": 0,
+              "minus": 0,
+              "recoil": [
+                6,
+                0
+              ],
+              "total_EP": [
+                28,
+                0
+              ],
+              "port_positions": []
+            },
+            "length_cutoff_relaxed": {
+              "L": 24,
+              "N4": 4,
+              "plus": 0,
+              "minus": 0,
+              "recoil": [
+                6,
+                0
+              ],
+              "total_EP": [
+                28,
+                0
+              ],
+              "port_positions": []
+            }
+          },
+          "collect": {
+            "hops": 24,
+            "start": 6,
+            "final": 2,
+            "a_owner_votes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "prefix_sums": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2
+            ]
+          },
+          "history": [
+            {
+              "L": 24,
+              "N4": 4,
+              "plus": 0,
+              "minus": 0,
+              "recoil": [
+                6,
+                0
+              ],
+              "total_EP": [
+                28,
+                0
+              ],
+              "port_positions": []
+            },
+            {
+              "L": 19,
+              "N4": 7,
+              "plus": 1,
+              "minus": 1,
+              "recoil": [
+                4,
+                0
+              ],
+              "total_EP": [
+                28,
+                0
+              ],
+              "port_positions": [
+                [
+                  4,
+                  1
+                ],
+                [
+                  5,
+                  2
+                ]
+              ],
+              "event": {
+                "work": 2,
+                "accepted": true,
+                "reason": "ok",
+                "before": [
+                  6,
+                  0
+                ],
+                "after": [
+                  4,
+                  0
+                ],
+                "radiation_momentum_change": 0
+              },
+              "native_matter": true
+            },
+            {
+              "L": 23,
+              "N4": 4,
+              "plus": 1,
+              "minus": 0,
+              "recoil": [
+                5,
+                -1
+              ],
+              "total_EP": [
+                28,
+                0
+              ],
+              "port_positions": [
+                [
+                  3,
+                  1
+                ]
+              ],
+              "event": {
+                "work": -1,
+                "accepted": true,
+                "reason": "ok",
+                "before": [
+                  4,
+                  0
+                ],
+                "after": [
+                  5,
+                  -1
+                ],
+                "radiation_momentum_change": 1
+              },
+              "native_matter": true
+            },
+            {
+              "L": 23,
+              "N4": 4,
+              "plus": 1,
+              "minus": 0,
+              "recoil": [
+                5,
+                -1
+              ],
+              "total_EP": [
+                28,
+                0
+              ],
+              "port_positions": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "event": {
+                "work": -5,
+                "accepted": false,
+                "reason": "two-port capacity"
+              },
+              "native_matter": false
+            }
+          ],
+          "locations": 12,
+          "alternative_second_accepted": 7,
+          "intervention": {
+            "swap_indices": [
+              5,
+              6
+            ],
+            "before_total": [
+              28,
+              0
+            ],
+            "intact": {
+              "L": 23,
+              "N4": 4,
+              "plus": 1,
+              "minus": 0,
+              "recoil": [
+                5,
+                -1
+              ],
+              "total_EP": [
+                28,
+                0
+              ],
+              "port_positions": [
+                [
+                  3,
+                  1
+                ]
+              ]
+            },
+            "moved": {
+              "L": 19,
+              "N4": 7,
+              "plus": 1,
+              "minus": 1,
+              "recoil": [
+                4,
+                0
+              ],
+              "total_EP": [
+                28,
+                0
+              ],
+              "port_positions": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  6,
+                  2
+                ]
+              ]
+            },
+            "reason": "occupied or empty port"
+          }
+        },
+        {
+          "word": "111112111121222221222212",
+          "seams": {
+            "starts": [
+              4,
+              9,
+              11,
+              17,
+              22
+            ],
+            "windows_by_seam_count": [
+              3,
+              5,
+              0,
+              0
+            ],
+            "sum_isolated": 0,
+            "predicted_parallel": 0,
+            "observed_required": 0,
+            "allocation": {
+              "first": [
+                -2,
+                0,
+                1,
+                1,
+                0
+              ],
+              "middle": [
+                -2,
+                0,
+                1,
+                1,
+                0
+              ],
+              "last": [
+                -2,
+                0,
+                1,
+                1,
+                0
+              ]
+            }
+          },
+          "native": [
+            {
+              "L": 24,
+              "N4": 3,
+              "H": 27,
+              "photons": 0
+            },
+            {
+              "L": 19,
+              "N4": 8,
+              "H": 27,
+              "photons": 0
+            },
+            {
+              "L": 24,
+              "N4": 3,
+              "H": 27,
+              "photons": 0
+            },
+            {
+              "L": 29,
+              "N4": 1,
+              "H": 30,
+              "photons": 0
+            }
+          ],
+          "published": {
+            "published": {
+              "L": 24,
+              "N4": 3,
+              "plus": 0,
+              "minus": 0,
+              "recoil": [
+                6,
+                0
+              ],
+              "total_EP": [
+                27,
+                0
+              ],
+              "port_positions": []
+            },
+            "length_cutoff_relaxed": {
+              "L": 24,
+              "N4": 3,
+              "plus": 0,
+              "minus": 0,
+              "recoil": [
+                6,
+                0
+              ],
+              "total_EP": [
+                27,
+                0
+              ],
+              "port_positions": []
+            }
+          },
+          "collect": {
+            "hops": 24,
+            "start": 5,
+            "final": 0,
+            "a_owner_votes": [
+              0,
+              0,
+              -1,
+              -1,
+              0,
+              0,
+              0,
+              -1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "prefix_sums": [
+              0,
+              0,
+              0,
+              -1,
+              -1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          "history": [
+            {
+              "L": 24,
+              "N4": 3,
+              "plus": 0,
+              "minus": 0,
+              "recoil": [
+                6,
+                0
+              ],
+              "total_EP": [
+                27,
+                0
+              ],
+              "port_positions": []
+            },
+            {
+              "L": 19,
+              "N4": 8,
+              "plus": 0,
+              "minus": 0,
+              "recoil": [
+                6,
+                0
+              ],
+              "total_EP": [
+                27,
+                0
+              ],
+              "port_positions": [],
+              "event": {
+                "work": 0,
+                "accepted": true,
+                "reason": "ok",
+                "before": [
+                  6,
+                  0
+                ],
+                "after": [
+                  6,
+                  0
+                ],
+                "radiation_momentum_change": 0
+              },
+              "native_matter": true
+            },
+            {
+              "L": 24,
+              "N4": 3,
+              "plus": 0,
+              "minus": 0,
+              "recoil": [
+                6,
+                0
+              ],
+              "total_EP": [
+                27,
+                0
+              ],
+              "port_positions": [],
+              "event": {
+                "work": 0,
+                "accepted": true,
+                "reason": "ok",
+                "before": [
+                  6,
+                  0
+                ],
+                "after": [
+                  6,
+                  0
+                ],
+                "radiation_momentum_change": 0
+              },
+              "native_matter": true
+            },
+            {
+              "L": 24,
+              "N4": 3,
+              "plus": 0,
+              "minus": 0,
+              "recoil": [
+                6,
+                0
+              ],
+              "total_EP": [
+                27,
+                0
+              ],
+              "port_positions": [],
+              "event": {
+                "work": -3,
+                "accepted": false,
+                "reason": "two-port capacity"
+              },
+              "native_matter": false
+            }
+          ],
+          "locations": 12,
+          "alternative_second_accepted": 12,
+          "intervention": null
+        }
+      ],
+      "independent": {
+        "preparations": 1968,
+        "accepted": 630,
+        "occupied or empty port": 1022,
+        "ok": 630,
+        "non-timelike recoil": 66,
+        "carrier no longer unique": 82,
+        "two-port capacity": 168
+      },
+      "locality": [
+        {
+          "centre": 20,
+          "neighbourhood": [
+            [
+              -2,
+              1,
+              null
+            ],
+            [
+              -1,
+              1,
+              null
+            ],
+            [
+              0,
+              2,
+              [
+                6,
+                0
+              ]
+            ],
+            [
+              1,
+              1,
+              null
+            ],
+            [
+              2,
+              2,
+              [
+                2,
+                0
+              ]
+            ]
+          ],
+          "work": 2
+        },
+        {
+          "centre": 10,
+          "neighbourhood": [
+            [
+              -2,
+              1,
+              null
+            ],
+            [
+              -1,
+              1,
+              null
+            ],
+            [
+              0,
+              2,
+              [
+                6,
+                0
+              ]
+            ],
+            [
+              1,
+              1,
+              null
+            ],
+            [
+              2,
+              2,
+              [
+                2,
+                0
+              ]
+            ]
+          ],
+          "work": 0
+        }
+      ],
+      "dependencies": {
+        "python": "3.12.14",
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      },
+      "protocol_sha256": "dbf9b5fcaf0df8be2563151358dbd2ca1ee297385b987a878a7246dd34bfce04"
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "5987627888c203b24f515c10c1310fa44efcf4e2e2e7b3f20e25abfe6d7cbac4"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "A выпускает два встречных кванта и затем поглощает один. B проходит два штатных материальных хода без испускания. Перемещение кванта A меняет 23 вершины на 19 при одинаковом исходном балансе.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Расширение на подготовленном секторе с общей оплатой и выделенным отдающим носителем. Закон передачи разрешения в физическом времени открыт. Третий штатный ход требует дополнительного запаса."
+    ],
+    "next_test": "Проверить конечную причинную доставку вкладов швов и обратного разрешения и установить достаточность и носитель исходного запаса для третьего хода."
+  }
+}

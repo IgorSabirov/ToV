@@ -1,0 +1,108 @@
+{
+  "record_type": "supplementary observations from earlier user-provided research notes",
+  "verification_status": "USER_REPORTED_NOT_RERUN_IN_THIS_EXPERIMENT",
+  "provenance_note": "Values below were supplied in the conversation summary. The original scripts/raw arrays for these larger-chain and q-star calculations were not part of the current runnable four-site MFPT input. They are preserved without being upgraded to independently reproduced results.",
+  "uniform_chain_scaling": {
+    "fit_window": "N=3..12",
+    "rows": [
+      {
+        "gamma": 0.2,
+        "alpha_full_window": 1.025,
+        "alpha_large_N": 1.024,
+        "T_at_N12": 5.957
+      },
+      {
+        "gamma": 0.5,
+        "alpha_full_window": 1.077,
+        "alpha_large_N": 1.109,
+        "T_at_N12": 6.705
+      },
+      {
+        "gamma": 2,
+        "alpha_full_window": 1.489,
+        "alpha_large_N": 1.71,
+        "T_at_N12": 15.411
+      }
+    ],
+    "scope": "finite-size power-law fits; no asymptotic exponent established"
+  },
+  "weak_bridge": {
+    "gamma_regime": "low dephasing",
+    "alpha_full_or_initial_window": 0.78,
+    "reported_larger_N_behaviour": "right-half fit returns toward alpha approximately 1",
+    "interpretation_status": "reported as a finite-window delay, not an established new asymptotic law"
+  },
+  "wide_barrier": {
+    "gamma": 2,
+    "barrier_width_bonds": 3,
+    "J": 0.25,
+    "alpha_reported": 0.99,
+    "T_N12_with_barrier": 55.27,
+    "T_N12_without_barrier": 15.41,
+    "scope": "finite window only"
+  },
+  "multi_mediator_virtual_bridge": {
+    "detuning_fit_window": "Delta=4..10",
+    "gamma_1e_minus_4": [
+      {
+        "mediators_m": 1,
+        "alpha_fit": 2,
+        "coherent_prediction_2m": 2
+      },
+      {
+        "mediators_m": 2,
+        "alpha_fit": 3.902,
+        "coherent_prediction_2m": 4
+      },
+      {
+        "mediators_m": 3,
+        "alpha_fit": 5.893,
+        "coherent_prediction_2m": 6
+      }
+    ],
+    "gamma_1": [
+      {
+        "mediators_m": 1,
+        "alpha_fit": 2
+      },
+      {
+        "mediators_m": 2,
+        "alpha_fit": 2.1
+      },
+      {
+        "mediators_m": 3,
+        "alpha_fit": 2.053
+      }
+    ],
+    "interpretation_status": "finite-window crossover consistent with coherent superexchange at low dephasing and sequential incoherent transfer at gamma=1; not a phase boundary or asymptotic proof"
+  },
+  "separate_qstar_calculation": {
+    "scope": "separate N=4 reduced-Liouvillian threshold calculation; not the four-site detuning-reversal MFPT observable",
+    "formula": "q_star^2 = S/(S + sqrt(S^2 + 8)), S=2*gamma+kappa",
+    "reported_exact_formula_vs_sparse_diagonalization_max_abs_difference": 7.7e-12,
+    "large_gamma_expansion": "q_star = 1/sqrt(2) - sqrt(2)/(8 gamma^2) + sqrt(2) kappa/(8 gamma^3) + O(gamma^-4)",
+    "reported_N25_thresholds": [
+      {
+        "gamma": 10,
+        "q_star": 0.705371
+      },
+      {
+        "gamma": 40,
+        "q_star": 0.706996
+      },
+      {
+        "gamma": 160,
+        "q_star": 0.7071
+      }
+    ],
+    "reported_gamma160_shift_coefficient_units": -0.176768,
+    "reported_kappa_grid": {
+      "range": [
+        0.5,
+        8
+      ],
+      "q_star_spread": 2.3e-10
+    },
+    "verification_status": "reported_prior_result; exact N=25 source run not re-executed here"
+  }
+}

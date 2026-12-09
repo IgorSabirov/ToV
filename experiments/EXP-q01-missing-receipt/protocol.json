@@ -1,0 +1,42 @@
+{
+  "id": "EXP-q01-missing-receipt",
+  "version": 1,
+  "question_ids": [
+    "Q-01"
+  ],
+  "package": "A",
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "data_paths": [
+    "experiments/EXP-q01-missing-receipt/PROTOCOL.md",
+    "experiments/EXP-q01-local-witness/placements.csv"
+  ],
+  "entry": "audit.py",
+  "code_paths": [
+    "experiments/EXP-q01-missing-receipt/missing.py",
+    "experiments/EXP-q01-local-witness/witness.py",
+    "experiments/EXP-q01-confirm/confirm.py",
+    "experiments/EXP-q01-permission/permission.py",
+    "experiments/EXP-q01-signal/signal_trace.py",
+    "experiments/EXP-q01-exchange/exchange.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "observable": "Четыре чтения локального слота, причина и момент снятия разрешения, физические записи, сырые чтения шва 15, число слияний и именованный повтор.",
+  "criterion": "При полном стирании квитанции на A обе ветви согласованно ждут и после восстановления связи дают пять слияний и обмен 2h на той же материи. Выключение исходящей записи в исправном контроле оставляет четыре слияния.",
+  "argument": "Сверить две ветви, отключить только запись шва 0, проверить слепой возврат пары и все шестнадцать местных масок квитанции. Повторить контакт с фактического удержанного состояния.",
+  "limit": "Кольцо A, пять калиброванных швов, синхронные слоты, сохранный исполнитель перестановок, восстановленное чтение и новая эпоха контроллеров для повтора. Физическая калибровка h открыта.",
+  "next_test": "Проверить, каким локальным материальным событием запускается новая попытка и очищается память предшествующей эпохи после общего ожидания."
+}

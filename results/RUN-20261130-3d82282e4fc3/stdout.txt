@@ -1,0 +1,172 @@
+{
+  "profile": "deep",
+  "assertions": {
+    "ordered_placements": true,
+    "all_refusals_hold": true,
+    "all_healthy_match_named_contact": true,
+    "every_raw_difference_forecast": true,
+    "writer_inhibitions": true,
+    "each_single_sample_suffices": true,
+    "rotation_renaming": true
+  },
+  "main_cases": {
+    "A": {
+      "pairs": 20,
+      "healthy_photons": [
+        1,
+        1
+      ]
+    },
+    "A′": {
+      "pairs": 20,
+      "healthy_photons": [
+        0,
+        1
+      ]
+    },
+    "B": {
+      "pairs": 20,
+      "healthy_photons": [
+        0,
+        0
+      ]
+    },
+    "B′": {
+      "pairs": 20,
+      "healthy_photons": [
+        0,
+        1
+      ]
+    }
+  },
+  "frozen_words": 64,
+  "placement_pairs": 1360,
+  "write_range": [
+    696,
+    714
+  ],
+  "arrival_range": [
+    698,
+    733
+  ],
+  "restore_range": [
+    720,
+    738
+  ],
+  "first_refusal_bits": {
+    "1": 880,
+    "0": 480
+  },
+  "example": {
+    "case": "A",
+    "source": 13,
+    "reader": 0,
+    "writer": 15,
+    "write": 705,
+    "arrival": 720,
+    "restore": 729,
+    "refusal_bit": 1,
+    "control_bit": 0
+  },
+  "controls": {
+    "write_inhibitions": [
+      {
+        "disabled": [],
+        "events": [
+          [
+            705,
+            15,
+            "relay_no"
+          ],
+          [
+            729,
+            15,
+            "restore_relay"
+          ]
+        ],
+        "executions": 0,
+        "vertices": 24,
+        "residual": 0,
+        "bit720": 1
+      },
+      {
+        "disabled": [
+          15
+        ],
+        "events": [
+          [
+            710,
+            10,
+            "relay_no"
+          ],
+          [
+            734,
+            10,
+            "restore_relay"
+          ]
+        ],
+        "executions": 0,
+        "vertices": 24,
+        "residual": 0,
+        "bit720": 1
+      },
+      {
+        "disabled": [
+          15,
+          10
+        ],
+        "events": [
+          [
+            718,
+            2,
+            "relay_no"
+          ],
+          [
+            742,
+            2,
+            "restore_relay"
+          ]
+        ],
+        "executions": 0,
+        "vertices": 24,
+        "residual": 0,
+        "bit720": 1
+      },
+      {
+        "disabled": [
+          15,
+          10,
+          2
+        ],
+        "events": [],
+        "executions": 1,
+        "vertices": 23,
+        "residual": 1,
+        "bit720": 0
+      }
+    ],
+    "erased_reads": {
+      "720": [
+        0,
+        24,
+        0
+      ],
+      "721": [
+        0,
+        24,
+        0
+      ],
+      "720,721": [
+        1,
+        23,
+        1
+      ]
+    }
+  },
+  "rotated_renamed_cases": 24,
+  "all_rows_sha256": "9422a9c4bcf0f9d8b7012742e80ce502e31d376db7db255edd11ff8b3bbdabe3",
+  "contact_tick": 768,
+  "dependencies": {
+    "python": "3.12.14"
+  }
+}

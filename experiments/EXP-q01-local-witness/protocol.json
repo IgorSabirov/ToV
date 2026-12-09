@@ -1,0 +1,41 @@
+{
+  "id": "EXP-q01-local-witness",
+  "version": 1,
+  "question_ids": [
+    "Q-01"
+  ],
+  "package": "A",
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "data_paths": [
+    "experiments/EXP-q01-local-witness/PROTOCOL.md",
+    "results/RUN-20261130-aa25279b6c56/stdout.txt"
+  ],
+  "entry": "audit.py",
+  "code_paths": [
+    "experiments/EXP-q01-local-witness/witness.py",
+    "experiments/EXP-q01-confirm/confirm.py",
+    "experiments/EXP-q01-permission/permission.py",
+    "experiments/EXP-q01-signal/signal_trace.py",
+    "experiments/EXP-q01-exchange/exchange.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "observable": "Запись свидетеля, два сырых отсчёта шва в сравнении с исправным контролем, восстановление пары и полный именованный выход.",
+  "criterion": "На всех 20 расположениях двух потерь в каждом кольце один свидетель переносит отказ, все пять ждут. Исправный контроль исполняет эталонный контакт.",
+  "argument": "Сравнить вычисленную до каждой траектории фазу первого из трёх свидетелей с фактической записью под одним местным правилом. Отключать свидетелей и отсчёты раздельно.",
+  "limit": "Калиброванный 24-тактный оборот, пять адресуемых швов, заданный срок записи, сохранная пара и восстановление приёмника. Энергия в единицах h.",
+  "next_test": "Проверить доставку при потере обоих отсчётов отказа и сохранении хотя бы одного отсчёта следующего оборота."
+}

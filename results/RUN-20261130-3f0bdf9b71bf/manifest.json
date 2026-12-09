@@ -1,0 +1,1871 @@
+{
+  "run_id": "RUN-20261130-3f0bdf9b71bf",
+  "experiment_id": "EXP-q01-offer-erasure",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "747962bfe0af47269f8e0df3669afadbbf90cd45",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q01-offer-erasure/protocol.json",
+        "sha256": "422ab1bebf627e70ee465fd540efa5b082dabbb486729864be01eaa1ecf3993f"
+      },
+      {
+        "path": "experiments/EXP-q01-offer-erasure/check.py",
+        "sha256": "a8faadc6d63c1f96addfdb4e2e518cc49726061fdcdfbee9af00dff7fcf7f132"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q01-offer-erasure/listener.py",
+        "sha256": "6b339fe93fcc68bb889b297b6fe1ceb4d8b8968395c160cfc4fe63e76a568ca0"
+      },
+      {
+        "path": "experiments/EXP-q01-material-restart/audit.py",
+        "sha256": "5e857f5dde6ef0fa127555d497aeaaf7def7d17b74aff6f70ffad58959ab6ffc"
+      },
+      {
+        "path": "experiments/EXP-q01-material-restart/restart.py",
+        "sha256": "0382e5b1824b33260c2c4cef103249abb0b850c84f3566941a3b5b2cb171fe19"
+      },
+      {
+        "path": "experiments/EXP-q01-missing-receipt/missing.py",
+        "sha256": "e89847344d445fb9a46db3089cd02e36bff2abf1e2cbcec8bd2d0a75994bbb8d"
+      },
+      {
+        "path": "experiments/EXP-q01-local-witness/witness.py",
+        "sha256": "533dab7ae524dd75685c95e179e138f5fc8fc1a6702b94f44cd2cb604a543374"
+      },
+      {
+        "path": "experiments/EXP-q01-confirm/confirm.py",
+        "sha256": "33bbfa74faf2f280be6da7432c305b1d2bfec2604e7f029173e69aa9c136cccd"
+      },
+      {
+        "path": "experiments/EXP-q01-permission/permission.py",
+        "sha256": "7749aba2b09c00f2f2e3b86b166d0cb48fdc23ef0003f516989c75adf90dcad7"
+      },
+      {
+        "path": "experiments/EXP-q01-signal/signal_trace.py",
+        "sha256": "f3b6dadfec584f3dbb6a14727aea549a1764f352dfb9a6815fb2d4f313923029"
+      },
+      {
+        "path": "experiments/EXP-q01-exchange/exchange.py",
+        "sha256": "51c7ad6cd13b3ca6fea374e1fc823bbace5e09a6ec9200a9dd309ab4132a39a9"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "422ab1bebf627e70ee465fd540efa5b082dabbb486729864be01eaa1ecf3993f",
+    "config_path": "experiments/EXP-q01-offer-erasure/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q01-offer-erasure/PROTOCOL.md",
+        "sha256": "53e4ede8eccc1612a130a4ed2805f53aaeb3436a16bf334c2f5d6f9e02191c31"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "python": "3.12.14"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q01-offer-erasure/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:59:35.923833+00:00",
+    "finished_at_utc": "2026-11-30T20:59:37.997189+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "profile": "deep",
+      "runs": {
+        "grant13": {
+          "legacy_one": {
+            "last_tick": 898,
+            "true_origin": 816,
+            "new_offer_write": 840,
+            "received": {
+              "first": [
+                null,
+                null
+              ],
+              "second": [
+                1,
+                0
+              ],
+              "third": [
+                1,
+                0
+              ]
+            },
+            "starts": [
+              [
+                816,
+                0,
+                816
+              ],
+              [
+                852,
+                13,
+                816
+              ],
+              [
+                855,
+                10,
+                816
+              ],
+              [
+                863,
+                2,
+                816
+              ],
+              [
+                898,
+                15,
+                864
+              ]
+            ],
+            "choices_15": {
+              "850": {
+                "origin": null,
+                "direct": 816,
+                "choices": []
+              },
+              "874": {
+                "origin": null,
+                "direct": 840,
+                "choices": []
+              },
+              "898": {
+                "origin": 864,
+                "direct": 864,
+                "choices": []
+              }
+            },
+            "new_receipt_writes": [],
+            "payer_restores": [],
+            "contact": null
+          },
+          "fixed_one": {
+            "last_tick": 1584,
+            "true_origin": 816,
+            "new_offer_write": 840,
+            "received": {
+              "first": [
+                null,
+                null
+              ],
+              "second": [
+                1,
+                0
+              ],
+              "third": [
+                1,
+                0
+              ]
+            },
+            "starts": [
+              [
+                816,
+                0,
+                816
+              ],
+              [
+                852,
+                13,
+                816
+              ],
+              [
+                855,
+                10,
+                816
+              ],
+              [
+                863,
+                2,
+                816
+              ],
+              [
+                874,
+                15,
+                816
+              ]
+            ],
+            "choices_15": {
+              "850": {
+                "origin": null,
+                "direct": 816,
+                "choices": []
+              },
+              "874": {
+                "origin": 816,
+                "direct": 840,
+                "choices": [
+                  816
+                ]
+              },
+              "898": {
+                "origin": 816,
+                "direct": 864,
+                "choices": [
+                  816
+                ]
+              }
+            },
+            "new_receipt_writes": [
+              [
+                1041,
+                15,
+                "write_yes"
+              ],
+              [
+                1128,
+                0,
+                "write_yes"
+              ],
+              [
+                1246,
+                2,
+                "write_yes"
+              ],
+              [
+                1334,
+                10,
+                "write_yes"
+              ],
+              [
+                1427,
+                13,
+                "write_yes"
+              ]
+            ],
+            "payer_restores": [
+              1008
+            ],
+            "contact": {
+              "t": 1584,
+              "merging": [
+                0,
+                2,
+                10,
+                13,
+                15
+              ],
+              "vertices": 19,
+              "photons": [
+                1,
+                1
+              ],
+              "named_match": true,
+              "totals": [
+                28,
+                0
+              ],
+              "offers_15": [
+                897
+              ],
+              "grants_15": [
+                945,
+                969
+              ]
+            }
+          },
+          "two": {
+            "prefix_ticks": [
+              0,
+              898
+            ],
+            "equal_raw_samples": 899,
+            "equal_full_local_records": 899,
+            "local_prefix_sha256": [
+              "838eeea8b23a27bf628a310755d4badb914c836eb5c3ff3b97c7e3bcfc0e9b5e",
+              "838eeea8b23a27bf628a310755d4badb914c836eb5c3ff3b97c7e3bcfc0e9b5e"
+            ],
+            "raw_prefix": "000000011010111111100101000000011100111111100101000000011100111111100101000000011100111111100101000000011100111111100101000000011100111111100101000000011100111111100101000000011100111111100101000000011010111111100101000000011000111111100101000000011100111111100101000000011100111111100101000000011110111111100101000000011100111111100101000000011100111111100101000000011100111111100101000000011010111111100101000000011010111111100101000000011100111111100101000000011100111111100101000000011100111111100101000000011010111111100101000000011100111111100101000000011100111111100101000000011100111111100101000000011010111111100101000000011100111111100101000000011100111111100101000000011100111111100101000000011100111111100101000000011100111111100101000000011010111111100101000000011010111111100101000000011010111111100101000000011010111111100101000000011..0111111100101000000011..011111110010100000001110",
+            "first_later_bit_difference": 1017,
+            "first_later_local_difference": 1017,
+            "first_later_pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "all_later_raw_differences": [
+              1017,
+              1018,
+              1041,
+              1042
+            ],
+            "early": {
+              "last_tick": 1070,
+              "true_origin": 816,
+              "new_offer_write": 840,
+              "received": {
+                "first": [
+                  null,
+                  null
+                ],
+                "second": [
+                  null,
+                  null
+                ],
+                "third": [
+                  1,
+                  0
+                ]
+              },
+              "starts": [
+                [
+                  816,
+                  0,
+                  816
+                ],
+                [
+                  852,
+                  13,
+                  816
+                ],
+                [
+                  855,
+                  10,
+                  816
+                ],
+                [
+                  863,
+                  2,
+                  816
+                ]
+              ],
+              "choices_15": {
+                "850": {
+                  "origin": null,
+                  "direct": 816,
+                  "choices": []
+                },
+                "874": {
+                  "origin": null,
+                  "direct": 840,
+                  "choices": []
+                },
+                "898": {
+                  "origin": null,
+                  "direct": 864,
+                  "choices": [
+                    816,
+                    864
+                  ]
+                }
+              },
+              "new_receipt_writes": [],
+              "payer_restores": [
+                1008
+              ],
+              "contact": null
+            },
+            "late": {
+              "last_tick": 1070,
+              "true_origin": 864,
+              "new_offer_write": 888,
+              "received": {
+                "first": [
+                  null,
+                  null
+                ],
+                "second": [
+                  null,
+                  null
+                ],
+                "third": [
+                  1,
+                  0
+                ]
+              },
+              "starts": [
+                [
+                  864,
+                  0,
+                  864
+                ],
+                [
+                  900,
+                  13,
+                  864
+                ],
+                [
+                  903,
+                  10,
+                  864
+                ],
+                [
+                  911,
+                  2,
+                  864
+                ]
+              ],
+              "choices_15": {
+                "850": {
+                  "origin": null,
+                  "direct": 816,
+                  "choices": []
+                },
+                "874": {
+                  "origin": null,
+                  "direct": 840,
+                  "choices": []
+                },
+                "898": {
+                  "origin": null,
+                  "direct": 864,
+                  "choices": [
+                    816,
+                    864
+                  ]
+                }
+              },
+              "new_receipt_writes": [],
+              "payer_restores": [
+                1056
+              ],
+              "contact": null
+            }
+          },
+          "controls": {
+            "intact": {
+              "last_tick": 1584,
+              "true_origin": 816,
+              "new_offer_write": 840,
+              "received": {
+                "first": [
+                  1,
+                  0
+                ],
+                "second": [
+                  1,
+                  0
+                ],
+                "third": [
+                  1,
+                  0
+                ]
+              },
+              "starts": [
+                [
+                  816,
+                  0,
+                  816
+                ],
+                [
+                  850,
+                  15,
+                  816
+                ],
+                [
+                  852,
+                  13,
+                  816
+                ],
+                [
+                  855,
+                  10,
+                  816
+                ],
+                [
+                  863,
+                  2,
+                  816
+                ]
+              ],
+              "choices_15": {
+                "850": {
+                  "origin": 816,
+                  "direct": 816,
+                  "choices": [
+                    816
+                  ]
+                },
+                "874": {
+                  "origin": 816,
+                  "direct": 840,
+                  "choices": [
+                    816
+                  ]
+                },
+                "898": {
+                  "origin": 816,
+                  "direct": 864,
+                  "choices": [
+                    816
+                  ]
+                }
+              },
+              "new_receipt_writes": [
+                [
+                  1041,
+                  15,
+                  "write_yes"
+                ],
+                [
+                  1128,
+                  0,
+                  "write_yes"
+                ],
+                [
+                  1246,
+                  2,
+                  "write_yes"
+                ],
+                [
+                  1334,
+                  10,
+                  "write_yes"
+                ],
+                [
+                  1427,
+                  13,
+                  "write_yes"
+                ]
+              ],
+              "payer_restores": [
+                1008
+              ],
+              "contact": {
+                "t": 1584,
+                "merging": [
+                  0,
+                  2,
+                  10,
+                  13,
+                  15
+                ],
+                "vertices": 19,
+                "photons": [
+                  1,
+                  1
+                ],
+                "named_match": true,
+                "totals": [
+                  28,
+                  0
+                ],
+                "offers_15": [
+                  873,
+                  897
+                ],
+                "grants_15": [
+                  945,
+                  969
+                ]
+              }
+            },
+            "late_first_erased": {
+              "last_tick": 1632,
+              "true_origin": 864,
+              "new_offer_write": 888,
+              "received": {
+                "first": [
+                  null,
+                  null
+                ],
+                "second": [
+                  0,
+                  1
+                ],
+                "third": [
+                  1,
+                  0
+                ]
+              },
+              "starts": [
+                [
+                  864,
+                  0,
+                  864
+                ],
+                [
+                  898,
+                  15,
+                  864
+                ],
+                [
+                  900,
+                  13,
+                  864
+                ],
+                [
+                  903,
+                  10,
+                  864
+                ],
+                [
+                  911,
+                  2,
+                  864
+                ]
+              ],
+              "choices_15": {
+                "850": {
+                  "origin": null,
+                  "direct": 816,
+                  "choices": []
+                },
+                "874": {
+                  "origin": null,
+                  "direct": 840,
+                  "choices": []
+                },
+                "898": {
+                  "origin": 864,
+                  "direct": 864,
+                  "choices": [
+                    864
+                  ]
+                }
+              },
+              "new_receipt_writes": [
+                [
+                  1089,
+                  15,
+                  "write_yes"
+                ],
+                [
+                  1176,
+                  0,
+                  "write_yes"
+                ],
+                [
+                  1294,
+                  2,
+                  "write_yes"
+                ],
+                [
+                  1382,
+                  10,
+                  "write_yes"
+                ],
+                [
+                  1475,
+                  13,
+                  "write_yes"
+                ]
+              ],
+              "payer_restores": [
+                1056
+              ],
+              "contact": {
+                "t": 1632,
+                "merging": [
+                  0,
+                  2,
+                  10,
+                  13,
+                  15
+                ],
+                "vertices": 19,
+                "photons": [
+                  1,
+                  1
+                ],
+                "named_match": true,
+                "totals": [
+                  28,
+                  0
+                ],
+                "offers_15": [
+                  921,
+                  945
+                ],
+                "grants_15": [
+                  993,
+                  1017
+                ]
+              }
+            },
+            "first_bit": {
+              "last_tick": 1584,
+              "true_origin": 816,
+              "new_offer_write": 840,
+              "received": {
+                "first": [
+                  null,
+                  0
+                ],
+                "second": [
+                  1,
+                  0
+                ],
+                "third": [
+                  1,
+                  0
+                ]
+              },
+              "starts": [
+                [
+                  816,
+                  0,
+                  816
+                ],
+                [
+                  852,
+                  13,
+                  816
+                ],
+                [
+                  855,
+                  10,
+                  816
+                ],
+                [
+                  863,
+                  2,
+                  816
+                ],
+                [
+                  874,
+                  15,
+                  816
+                ]
+              ],
+              "choices_15": {
+                "850": {
+                  "origin": null,
+                  "direct": 816,
+                  "choices": []
+                },
+                "874": {
+                  "origin": 816,
+                  "direct": 840,
+                  "choices": [
+                    816
+                  ]
+                },
+                "898": {
+                  "origin": 816,
+                  "direct": 864,
+                  "choices": [
+                    816
+                  ]
+                }
+              },
+              "new_receipt_writes": [
+                [
+                  1041,
+                  15,
+                  "write_yes"
+                ],
+                [
+                  1128,
+                  0,
+                  "write_yes"
+                ],
+                [
+                  1246,
+                  2,
+                  "write_yes"
+                ],
+                [
+                  1334,
+                  10,
+                  "write_yes"
+                ],
+                [
+                  1427,
+                  13,
+                  "write_yes"
+                ]
+              ],
+              "payer_restores": [
+                1008
+              ],
+              "contact": {
+                "t": 1584,
+                "merging": [
+                  0,
+                  2,
+                  10,
+                  13,
+                  15
+                ],
+                "vertices": 19,
+                "photons": [
+                  1,
+                  1
+                ],
+                "named_match": true,
+                "totals": [
+                  28,
+                  0
+                ],
+                "offers_15": [
+                  897
+                ],
+                "grants_15": [
+                  945,
+                  969
+                ]
+              }
+            },
+            "second_bit": {
+              "last_tick": 1584,
+              "true_origin": 816,
+              "new_offer_write": 840,
+              "received": {
+                "first": [
+                  1,
+                  null
+                ],
+                "second": [
+                  1,
+                  0
+                ],
+                "third": [
+                  1,
+                  0
+                ]
+              },
+              "starts": [
+                [
+                  816,
+                  0,
+                  816
+                ],
+                [
+                  852,
+                  13,
+                  816
+                ],
+                [
+                  855,
+                  10,
+                  816
+                ],
+                [
+                  863,
+                  2,
+                  816
+                ],
+                [
+                  874,
+                  15,
+                  816
+                ]
+              ],
+              "choices_15": {
+                "850": {
+                  "origin": null,
+                  "direct": 816,
+                  "choices": []
+                },
+                "874": {
+                  "origin": 816,
+                  "direct": 840,
+                  "choices": [
+                    816
+                  ]
+                },
+                "898": {
+                  "origin": 816,
+                  "direct": 864,
+                  "choices": [
+                    816
+                  ]
+                }
+              },
+              "new_receipt_writes": [
+                [
+                  1041,
+                  15,
+                  "write_yes"
+                ],
+                [
+                  1128,
+                  0,
+                  "write_yes"
+                ],
+                [
+                  1246,
+                  2,
+                  "write_yes"
+                ],
+                [
+                  1334,
+                  10,
+                  "write_yes"
+                ],
+                [
+                  1427,
+                  13,
+                  "write_yes"
+                ]
+              ],
+              "payer_restores": [
+                1008
+              ],
+              "contact": {
+                "t": 1584,
+                "merging": [
+                  0,
+                  2,
+                  10,
+                  13,
+                  15
+                ],
+                "vertices": 19,
+                "photons": [
+                  1,
+                  1
+                ],
+                "named_match": true,
+                "totals": [
+                  28,
+                  0
+                ],
+                "offers_15": [
+                  897
+                ],
+                "grants_15": [
+                  945,
+                  969
+                ]
+              }
+            }
+          },
+          "unmasked_local_raw_differences": [
+            849,
+            850,
+            873,
+            874
+          ]
+        },
+        "refusal13": {
+          "legacy_one": {
+            "last_tick": 898,
+            "true_origin": 816,
+            "new_offer_write": 840,
+            "received": {
+              "first": [
+                null,
+                null
+              ],
+              "second": [
+                1,
+                0
+              ],
+              "third": [
+                1,
+                0
+              ]
+            },
+            "starts": [
+              [
+                816,
+                0,
+                816
+              ],
+              [
+                852,
+                13,
+                816
+              ],
+              [
+                855,
+                10,
+                816
+              ],
+              [
+                863,
+                2,
+                816
+              ],
+              [
+                898,
+                15,
+                864
+              ]
+            ],
+            "choices_15": {
+              "850": {
+                "origin": null,
+                "direct": 816,
+                "choices": []
+              },
+              "874": {
+                "origin": null,
+                "direct": 840,
+                "choices": []
+              },
+              "898": {
+                "origin": 864,
+                "direct": 864,
+                "choices": []
+              }
+            },
+            "new_receipt_writes": [],
+            "payer_restores": [],
+            "contact": null
+          },
+          "fixed_one": {
+            "last_tick": 1584,
+            "true_origin": 816,
+            "new_offer_write": 840,
+            "received": {
+              "first": [
+                null,
+                null
+              ],
+              "second": [
+                1,
+                0
+              ],
+              "third": [
+                1,
+                0
+              ]
+            },
+            "starts": [
+              [
+                816,
+                0,
+                816
+              ],
+              [
+                852,
+                13,
+                816
+              ],
+              [
+                855,
+                10,
+                816
+              ],
+              [
+                863,
+                2,
+                816
+              ],
+              [
+                874,
+                15,
+                816
+              ]
+            ],
+            "choices_15": {
+              "850": {
+                "origin": null,
+                "direct": 816,
+                "choices": []
+              },
+              "874": {
+                "origin": 816,
+                "direct": 840,
+                "choices": [
+                  816
+                ]
+              },
+              "898": {
+                "origin": 816,
+                "direct": 864,
+                "choices": [
+                  816
+                ]
+              }
+            },
+            "new_receipt_writes": [
+              [
+                1041,
+                15,
+                "write_yes"
+              ],
+              [
+                1128,
+                0,
+                "write_yes"
+              ],
+              [
+                1246,
+                2,
+                "write_yes"
+              ],
+              [
+                1334,
+                10,
+                "write_yes"
+              ],
+              [
+                1427,
+                13,
+                "write_yes"
+              ]
+            ],
+            "payer_restores": [
+              1008
+            ],
+            "contact": {
+              "t": 1584,
+              "merging": [
+                0,
+                2,
+                10,
+                13,
+                15
+              ],
+              "vertices": 19,
+              "photons": [
+                1,
+                1
+              ],
+              "named_match": true,
+              "totals": [
+                28,
+                0
+              ],
+              "offers_15": [
+                897
+              ],
+              "grants_15": [
+                945,
+                969
+              ]
+            }
+          },
+          "two": {
+            "prefix_ticks": [
+              0,
+              898
+            ],
+            "equal_raw_samples": 899,
+            "equal_full_local_records": 899,
+            "local_prefix_sha256": [
+              "70b65b9abb72b74be57713bb09c5bb1f068dc2bbc9899d846f9c1a7a8e8652eb",
+              "70b65b9abb72b74be57713bb09c5bb1f068dc2bbc9899d846f9c1a7a8e8652eb"
+            ],
+            "raw_prefix": "000000011010111111100101000000011100111111100101000000011100111111100101000000011100111111100101000000011100111111100101000000011100111111100101000000011100111111100101000000011100111111100101000000011010111111100101000000011000111111100101000000011100111111100101000000011100111111100101000000011110111111100101000000011100111111100101000000011100111111100101000000011100111111100101000000011010111111100101000000011010111111100101000000011100111111100101000000011100111111100101000000011100111111100101000000011010111111100101000000011100111111100101000000011100111111100101000000011100111111100101000000011010111111100101000000011010111111100101000000011010111111100101000000011010111111100101000000011100111111100101000000011100111111100101000000011010111111100101000000011010111111100101000000011010111111100101000000011010111111100101000000011..0111111100101000000011..011111110010100000001110",
+            "first_later_bit_difference": 1017,
+            "first_later_local_difference": 1017,
+            "first_later_pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "all_later_raw_differences": [
+              1017,
+              1018,
+              1041,
+              1042
+            ],
+            "early": {
+              "last_tick": 1070,
+              "true_origin": 816,
+              "new_offer_write": 840,
+              "received": {
+                "first": [
+                  null,
+                  null
+                ],
+                "second": [
+                  null,
+                  null
+                ],
+                "third": [
+                  1,
+                  0
+                ]
+              },
+              "starts": [
+                [
+                  816,
+                  0,
+                  816
+                ],
+                [
+                  852,
+                  13,
+                  816
+                ],
+                [
+                  855,
+                  10,
+                  816
+                ],
+                [
+                  863,
+                  2,
+                  816
+                ]
+              ],
+              "choices_15": {
+                "850": {
+                  "origin": null,
+                  "direct": 816,
+                  "choices": []
+                },
+                "874": {
+                  "origin": null,
+                  "direct": 840,
+                  "choices": []
+                },
+                "898": {
+                  "origin": null,
+                  "direct": 864,
+                  "choices": [
+                    816,
+                    864
+                  ]
+                }
+              },
+              "new_receipt_writes": [],
+              "payer_restores": [
+                1008
+              ],
+              "contact": null
+            },
+            "late": {
+              "last_tick": 1070,
+              "true_origin": 864,
+              "new_offer_write": 888,
+              "received": {
+                "first": [
+                  null,
+                  null
+                ],
+                "second": [
+                  null,
+                  null
+                ],
+                "third": [
+                  1,
+                  0
+                ]
+              },
+              "starts": [
+                [
+                  864,
+                  0,
+                  864
+                ],
+                [
+                  900,
+                  13,
+                  864
+                ],
+                [
+                  903,
+                  10,
+                  864
+                ],
+                [
+                  911,
+                  2,
+                  864
+                ]
+              ],
+              "choices_15": {
+                "850": {
+                  "origin": null,
+                  "direct": 816,
+                  "choices": []
+                },
+                "874": {
+                  "origin": null,
+                  "direct": 840,
+                  "choices": []
+                },
+                "898": {
+                  "origin": null,
+                  "direct": 864,
+                  "choices": [
+                    816,
+                    864
+                  ]
+                }
+              },
+              "new_receipt_writes": [],
+              "payer_restores": [
+                1056
+              ],
+              "contact": null
+            }
+          },
+          "controls": {
+            "intact": {
+              "last_tick": 1584,
+              "true_origin": 816,
+              "new_offer_write": 840,
+              "received": {
+                "first": [
+                  1,
+                  0
+                ],
+                "second": [
+                  1,
+                  0
+                ],
+                "third": [
+                  1,
+                  0
+                ]
+              },
+              "starts": [
+                [
+                  816,
+                  0,
+                  816
+                ],
+                [
+                  850,
+                  15,
+                  816
+                ],
+                [
+                  852,
+                  13,
+                  816
+                ],
+                [
+                  855,
+                  10,
+                  816
+                ],
+                [
+                  863,
+                  2,
+                  816
+                ]
+              ],
+              "choices_15": {
+                "850": {
+                  "origin": 816,
+                  "direct": 816,
+                  "choices": [
+                    816
+                  ]
+                },
+                "874": {
+                  "origin": 816,
+                  "direct": 840,
+                  "choices": [
+                    816
+                  ]
+                },
+                "898": {
+                  "origin": 816,
+                  "direct": 864,
+                  "choices": [
+                    816
+                  ]
+                }
+              },
+              "new_receipt_writes": [
+                [
+                  1041,
+                  15,
+                  "write_yes"
+                ],
+                [
+                  1128,
+                  0,
+                  "write_yes"
+                ],
+                [
+                  1246,
+                  2,
+                  "write_yes"
+                ],
+                [
+                  1334,
+                  10,
+                  "write_yes"
+                ],
+                [
+                  1427,
+                  13,
+                  "write_yes"
+                ]
+              ],
+              "payer_restores": [
+                1008
+              ],
+              "contact": {
+                "t": 1584,
+                "merging": [
+                  0,
+                  2,
+                  10,
+                  13,
+                  15
+                ],
+                "vertices": 19,
+                "photons": [
+                  1,
+                  1
+                ],
+                "named_match": true,
+                "totals": [
+                  28,
+                  0
+                ],
+                "offers_15": [
+                  873,
+                  897
+                ],
+                "grants_15": [
+                  945,
+                  969
+                ]
+              }
+            },
+            "late_first_erased": {
+              "last_tick": 1632,
+              "true_origin": 864,
+              "new_offer_write": 888,
+              "received": {
+                "first": [
+                  null,
+                  null
+                ],
+                "second": [
+                  0,
+                  1
+                ],
+                "third": [
+                  1,
+                  0
+                ]
+              },
+              "starts": [
+                [
+                  864,
+                  0,
+                  864
+                ],
+                [
+                  898,
+                  15,
+                  864
+                ],
+                [
+                  900,
+                  13,
+                  864
+                ],
+                [
+                  903,
+                  10,
+                  864
+                ],
+                [
+                  911,
+                  2,
+                  864
+                ]
+              ],
+              "choices_15": {
+                "850": {
+                  "origin": null,
+                  "direct": 816,
+                  "choices": []
+                },
+                "874": {
+                  "origin": null,
+                  "direct": 840,
+                  "choices": []
+                },
+                "898": {
+                  "origin": 864,
+                  "direct": 864,
+                  "choices": [
+                    864
+                  ]
+                }
+              },
+              "new_receipt_writes": [
+                [
+                  1089,
+                  15,
+                  "write_yes"
+                ],
+                [
+                  1176,
+                  0,
+                  "write_yes"
+                ],
+                [
+                  1294,
+                  2,
+                  "write_yes"
+                ],
+                [
+                  1382,
+                  10,
+                  "write_yes"
+                ],
+                [
+                  1475,
+                  13,
+                  "write_yes"
+                ]
+              ],
+              "payer_restores": [
+                1056
+              ],
+              "contact": {
+                "t": 1632,
+                "merging": [
+                  0,
+                  2,
+                  10,
+                  13,
+                  15
+                ],
+                "vertices": 19,
+                "photons": [
+                  1,
+                  1
+                ],
+                "named_match": true,
+                "totals": [
+                  28,
+                  0
+                ],
+                "offers_15": [
+                  921,
+                  945
+                ],
+                "grants_15": [
+                  993,
+                  1017
+                ]
+              }
+            },
+            "first_bit": {
+              "last_tick": 1584,
+              "true_origin": 816,
+              "new_offer_write": 840,
+              "received": {
+                "first": [
+                  null,
+                  0
+                ],
+                "second": [
+                  1,
+                  0
+                ],
+                "third": [
+                  1,
+                  0
+                ]
+              },
+              "starts": [
+                [
+                  816,
+                  0,
+                  816
+                ],
+                [
+                  852,
+                  13,
+                  816
+                ],
+                [
+                  855,
+                  10,
+                  816
+                ],
+                [
+                  863,
+                  2,
+                  816
+                ],
+                [
+                  874,
+                  15,
+                  816
+                ]
+              ],
+              "choices_15": {
+                "850": {
+                  "origin": null,
+                  "direct": 816,
+                  "choices": []
+                },
+                "874": {
+                  "origin": 816,
+                  "direct": 840,
+                  "choices": [
+                    816
+                  ]
+                },
+                "898": {
+                  "origin": 816,
+                  "direct": 864,
+                  "choices": [
+                    816
+                  ]
+                }
+              },
+              "new_receipt_writes": [
+                [
+                  1041,
+                  15,
+                  "write_yes"
+                ],
+                [
+                  1128,
+                  0,
+                  "write_yes"
+                ],
+                [
+                  1246,
+                  2,
+                  "write_yes"
+                ],
+                [
+                  1334,
+                  10,
+                  "write_yes"
+                ],
+                [
+                  1427,
+                  13,
+                  "write_yes"
+                ]
+              ],
+              "payer_restores": [
+                1008
+              ],
+              "contact": {
+                "t": 1584,
+                "merging": [
+                  0,
+                  2,
+                  10,
+                  13,
+                  15
+                ],
+                "vertices": 19,
+                "photons": [
+                  1,
+                  1
+                ],
+                "named_match": true,
+                "totals": [
+                  28,
+                  0
+                ],
+                "offers_15": [
+                  897
+                ],
+                "grants_15": [
+                  945,
+                  969
+                ]
+              }
+            },
+            "second_bit": {
+              "last_tick": 1584,
+              "true_origin": 816,
+              "new_offer_write": 840,
+              "received": {
+                "first": [
+                  1,
+                  null
+                ],
+                "second": [
+                  1,
+                  0
+                ],
+                "third": [
+                  1,
+                  0
+                ]
+              },
+              "starts": [
+                [
+                  816,
+                  0,
+                  816
+                ],
+                [
+                  852,
+                  13,
+                  816
+                ],
+                [
+                  855,
+                  10,
+                  816
+                ],
+                [
+                  863,
+                  2,
+                  816
+                ],
+                [
+                  874,
+                  15,
+                  816
+                ]
+              ],
+              "choices_15": {
+                "850": {
+                  "origin": null,
+                  "direct": 816,
+                  "choices": []
+                },
+                "874": {
+                  "origin": 816,
+                  "direct": 840,
+                  "choices": [
+                    816
+                  ]
+                },
+                "898": {
+                  "origin": 816,
+                  "direct": 864,
+                  "choices": [
+                    816
+                  ]
+                }
+              },
+              "new_receipt_writes": [
+                [
+                  1041,
+                  15,
+                  "write_yes"
+                ],
+                [
+                  1128,
+                  0,
+                  "write_yes"
+                ],
+                [
+                  1246,
+                  2,
+                  "write_yes"
+                ],
+                [
+                  1334,
+                  10,
+                  "write_yes"
+                ],
+                [
+                  1427,
+                  13,
+                  "write_yes"
+                ]
+              ],
+              "payer_restores": [
+                1008
+              ],
+              "contact": {
+                "t": 1584,
+                "merging": [
+                  0,
+                  2,
+                  10,
+                  13,
+                  15
+                ],
+                "vertices": 19,
+                "photons": [
+                  1,
+                  1
+                ],
+                "named_match": true,
+                "totals": [
+                  28,
+                  0
+                ],
+                "offers_15": [
+                  897
+                ],
+                "grants_15": [
+                  945,
+                  969
+                ]
+              }
+            }
+          },
+          "unmasked_local_raw_differences": [
+            849,
+            850,
+            873,
+            874
+          ]
+        }
+      },
+      "assertions": {
+        "false_start_observed": true,
+        "recovered_on_second": true,
+        "matched_prefixes": true,
+        "actual_writes_and_contacts": true,
+        "both_payer_origins": true,
+        "mask_controls": true
+      },
+      "dependencies": {
+        "python": "3.12.14"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "5c0fc1fd1ee17eda546f55709a02e70ecbfb6700c65bb0b22b5daa3c7c70801c"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "После потери одного прохода шов 15 получает 816 на 874-м и все пять сливаются на 1584-м. При двух потерях 899 местных тактов одинаковы для разных истинных начал.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Кольцо A, фиксированный порт 15 и его калибровка, подготовленная фаза и исправный перенос пары. Неопределённость проверяется до указанного такта. Физическая калибровка h открыта."
+    ],
+    "next_test": "Испытать местное разрешение выбора между 816 и 864 по следующему физически различающему отсчёту и проверить достижимость согласованного контакта."
+  }
+}

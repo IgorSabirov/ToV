@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "audit": "four_site_schur_series_order_J4_v1",
+  "reference_case": {
+    "epsilon": [0, 3, 6, 0],
+    "gamma": 2,
+    "kappa": 1,
+    "coefficients": {
+      "a": -0.0242603550295858,
+      "b": -0.024260355029585803,
+      "c": -0.012076539084306753,
+      "d": 0.010506129819351276,
+      "e": -0.0060238626442914
+    },
+    "exact_rational_coefficients": {
+      "a": "-41/1690",
+      "b": "-41/1690",
+      "c": "-21040/1742221",
+      "d": "1408/134017",
+      "e": "-621/103090"
+    },
+    "Sigma4": [
+      [-0.0242603550295858, 0.0485207100591716, -0.024260355029585803, 0],
+      [0.0485207100591716, -0.078804927733463, 0.01977808785452585, 0.010506129819351276],
+      [-0.024260355029585803, 0.01977808785452585, 0.002911857909999, 0.001570409265044523],
+      [0, 0.010506129819351276, 0.001570409265044523, -0.012076539084306753]
+    ],
+    "nearest_corrections": {
+      "01": 0.0485207100591716,
+      "12": 0.01977808785452585,
+      "23": 0.001570409265044523
+    },
+    "nonlocal_corrections": {
+      "02": -0.024260355029585803,
+      "13": 0.010506129819351276,
+      "03": 0
+    }
+  },
+  "max_errors_from_recorded_execution": {
+    "Sigma2_direct_vs_formula": 2.220446049250313e-16,
+    "Sigma4_direct_vs_path_sum": 4.440892098500626e-16,
+    "equal_endpoint_rational_vs_path_sum": 4.440892098500626e-16
+  },
+  "J_expansion_sweep": [
+    {"J": 0.25, "max_abs_remainder_after_J4": 8.985548907991525e-7, "max_abs_remainder_after_J6": 3.796347845580343e-9},
+    {"J": 0.1, "max_abs_remainder_after_J4": 3.667427030465409e-9, "max_abs_remainder_after_J6": 2.4960385275784754e-12},
+    {"J": 0.05, "max_abs_remainder_after_J4": 5.72743018376759e-11, "max_abs_remainder_after_J6": 9.755088647262091e-15},
+    {"J": 0.01, "max_abs_remainder_after_J4": 3.664969261234219e-15, "max_abs_remainder_after_J6": 1.8798112214125066e-17},
+    {"J": 0.002, "max_abs_remainder_after_J4": 2.220446049250313e-16, "max_abs_remainder_after_J6": 2.221286669741408e-16}
+  ],
+  "metzler_thresholds_J_sweep": [
+    {"profile": [3, 6], "J": 0.25, "limit": 6.708203932499369, "finite_J": 6.706360271109453},
+    {"profile": [3, 6], "J": 0.05, "limit": 6.708203932499369, "finite_J": 6.708129507840339},
+    {"profile": [3, 6], "J": 0.01, "limit": 6.708203932499369, "finite_J": 6.708200954425791},
+    {"profile": [3, 6], "J": 0.005, "limit": 6.708203932499369, "finite_J": 6.70820318797248},
+    {"profile": [6, 3], "J": 0.25, "limit": 6.3644843874573365, "finite_J": 6.365345440064002},
+    {"profile": [6, 3], "J": 0.05, "limit": 6.3644843874573365, "finite_J": 6.364518315819145},
+    {"profile": [6, 3], "J": 0.01, "limit": 6.3644843874573365, "finite_J": 6.364485743767175},
+    {"profile": [6, 3], "J": 0.005, "limit": 6.3644843874573365, "finite_J": 6.364484726528353}
+  ],
+  "metzler_kappa_controls": [
+    {"profile": [3, 6], "J": 0.01, "kappa": 0.2, "finite_J": 6.708203285815037, "limit": 6.708203932499369},
+    {"profile": [3, 6], "J": 0.01, "kappa": 1, "finite_J": 6.708200954425791, "limit": 6.708203932499369},
+    {"profile": [3, 6], "J": 0.01, "kappa": 5, "finite_J": 6.708193622648162, "limit": 6.708203932499369},
+    {"profile": [6, 3], "J": 0.01, "kappa": 0.2, "finite_J": 6.638451235325522, "limit": 6.63845096364815},
+    {"profile": [6, 3], "J": 0.01, "kappa": 1, "finite_J": 6.364485743767175, "limit": 6.3644843874573365},
+    {"profile": [6, 3], "J": 0.01, "kappa": 5, "finite_J": 5.126695825503617, "limit": 5.126689419458366}
+  ],
+  "endpoint_energy_MFPT_controls": [
+    {"epsilon3": 0, "eta_infinity_norm": 0.9803921568627451, "spectral_radius": 0.14457973358565632, "T_quantum": 18600.737107126028, "T_Pauli_order2": 23310.59764705882, "relative_error": -0.20204803888960143},
+    {"epsilon3": 2, "eta_infinity_norm": 0.6681265923470772, "spectral_radius": 0.14293241616628932, "T_quantum": 11632.009949269926, "T_Pauli_order2": 22369.421176470587, "relative_error": -0.4800039814393978},
+    {"epsilon3": -2, "eta_infinity_norm": 0.24224794828666235, "spectral_radius": 0.06012818225557862, "T_quantum": 22743.490867337823, "T_Pauli_order2": 24628.244705882353, "relative_error": -0.07652814323768531}
+  ],
+  "gamma0_cross_reference": "experiments/EXP-mfpt-input-residence-scaling/GAMMA0_SYMBOLIC_DERIVATION.json",
+  "limitations": [
+    "Trajectory L1 quadrature refinement is not yet certified.",
+    "T1 population-transfer channels require a new derivation.",
+    "Coherent coupling to a trap defines a different first-hit model.",
+    "MFPT is linear in the initial density matrix wherever the inverse exists.",
+    "Gamma=0 singular MFPT is covered by the linked exact-rational sibling audit."
+  ]
+}

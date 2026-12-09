@@ -1,0 +1,360 @@
+{
+  "profile": "fast",
+  "assertions": {
+    "placements": true,
+    "recovered_contacts": true,
+    "write_cut_four": true,
+    "arrival_705": true,
+    "inverse_while_input_erased": true,
+    "receipt_masks": true,
+    "after_two_holds": true
+  },
+  "placements": 1,
+  "contact_tick": 768,
+  "example_A": {
+    "outcomes": {
+      "refusal": {
+        "contact": {
+          "merging": [],
+          "vertices": 24,
+          "photons": [
+            0,
+            0
+          ],
+          "residual_h": 0,
+          "exact_hold": true,
+          "exact_contact": false
+        },
+        "retry": {
+          "merging": [
+            0,
+            2,
+            10,
+            13,
+            15
+          ],
+          "vertices": 19,
+          "photons": [
+            1,
+            1
+          ],
+          "residual_h": 0,
+          "exact_hold": false,
+          "exact_contact": true
+        },
+        "edits": [
+          {
+            "tick": 696,
+            "action": "relay_no",
+            "pair": [
+              0,
+              1
+            ],
+            "raw": 0,
+            "pair_read_available": true
+          },
+          {
+            "tick": 744,
+            "action": "restore_relay",
+            "pair": [
+              1,
+              0
+            ],
+            "raw": null,
+            "pair_read_available": false
+          }
+        ],
+        "revoked": {
+          "0": [
+            [
+              695,
+              null
+            ]
+          ],
+          "2": [
+            [
+              646,
+              0
+            ]
+          ],
+          "10": [
+            [
+              638,
+              0
+            ]
+          ],
+          "13": [],
+          "15": [
+            [
+              633,
+              0
+            ]
+          ]
+        },
+        "reads_15": [
+          1,
+          0
+        ],
+        "missing_receipt": [
+          [
+            624,
+            null,
+            "ERASURE"
+          ],
+          [
+            625,
+            null,
+            "ERASURE"
+          ],
+          [
+            648,
+            null,
+            "ERASURE"
+          ],
+          [
+            649,
+            null,
+            "ERASURE"
+          ]
+        ],
+        "source_grants": []
+      },
+      "healthy": {
+        "contact": {
+          "merging": [],
+          "vertices": 24,
+          "photons": [
+            0,
+            0
+          ],
+          "residual_h": 0,
+          "exact_hold": true,
+          "exact_contact": false
+        },
+        "retry": {
+          "merging": [
+            0,
+            2,
+            10,
+            13,
+            15
+          ],
+          "vertices": 19,
+          "photons": [
+            1,
+            1
+          ],
+          "residual_h": 0,
+          "exact_hold": false,
+          "exact_contact": true
+        },
+        "edits": [
+          {
+            "tick": 696,
+            "action": "relay_no",
+            "pair": [
+              0,
+              1
+            ],
+            "raw": 0,
+            "pair_read_available": true
+          },
+          {
+            "tick": 744,
+            "action": "restore_relay",
+            "pair": [
+              1,
+              0
+            ],
+            "raw": null,
+            "pair_read_available": false
+          }
+        ],
+        "revoked": {
+          "0": [
+            [
+              695,
+              null
+            ]
+          ],
+          "2": [
+            [
+              718,
+              1
+            ]
+          ],
+          "10": [
+            [
+              710,
+              1
+            ]
+          ],
+          "13": [
+            [
+              707,
+              1
+            ]
+          ],
+          "15": [
+            [
+              705,
+              1
+            ]
+          ]
+        },
+        "reads_15": [
+          1,
+          0
+        ],
+        "missing_receipt": [
+          [
+            624,
+            null,
+            "ERASURE"
+          ],
+          [
+            625,
+            null,
+            "ERASURE"
+          ],
+          [
+            648,
+            null,
+            "ERASURE"
+          ],
+          [
+            649,
+            null,
+            "ERASURE"
+          ]
+        ],
+        "source_grants": [
+          131,
+          155
+        ]
+      }
+    },
+    "cut": {
+      "merging": [
+        2,
+        10,
+        13,
+        15
+      ],
+      "vertices": 20,
+      "photons": [
+        0,
+        0
+      ],
+      "residual_h": -3,
+      "exact_hold": false,
+      "exact_contact": false
+    },
+    "cut_reads_15": [
+      0,
+      1
+    ],
+    "changed_at_15": [
+      705,
+      706,
+      729,
+      730
+    ],
+    "actuator": {
+      "working": [],
+      "blocked_inverse": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    "after_two_holds": {
+      "merging": [
+        0,
+        2,
+        10,
+        13,
+        15
+      ],
+      "vertices": 19,
+      "photons": [
+        1,
+        1
+      ],
+      "residual_h": 0,
+      "exact_hold": false,
+      "exact_contact": true
+    },
+    "masks": {
+      "receipt_ticks": [
+        624,
+        625,
+        648,
+        649
+      ],
+      "counts_by_mask": {
+        "healthy": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          0
+        ],
+        "refusal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "pairs": [
+    {
+      "source": 13,
+      "reader": 0,
+      "writer_refusal_healthy": [
+        0,
+        0
+      ],
+      "retry_merges": [
+        5,
+        5
+      ],
+      "cut_merges": 4
+    }
+  ],
+  "dependencies": {
+    "python": "3.12.14"
+  }
+}

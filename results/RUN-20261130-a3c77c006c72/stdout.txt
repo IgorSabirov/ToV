@@ -1,0 +1,2722 @@
+{
+  "profile": "deep",
+  "assertions": {
+    "old_failures_fixed": true,
+    "no_partial_single_receiver": true,
+    "independent_inputs": true
+  },
+  "contact_after_Q": 720,
+  "cases": {
+    "A": {
+      "baseline": {
+        "execution": 5,
+        "length": 19,
+        "matches": true,
+        "hold": false,
+        "residual": 0,
+        "photons": [
+          1,
+          1
+        ],
+        "events": [
+          [
+            24,
+            0,
+            "send"
+          ],
+          [
+            192,
+            0,
+            "restore"
+          ],
+          [
+            225,
+            15,
+            "write_yes"
+          ],
+          [
+            297,
+            15,
+            "clear_yes"
+          ],
+          [
+            312,
+            0,
+            "write_yes"
+          ],
+          [
+            384,
+            0,
+            "clear_yes"
+          ],
+          [
+            430,
+            2,
+            "write_yes"
+          ],
+          [
+            502,
+            2,
+            "clear_yes"
+          ],
+          [
+            518,
+            10,
+            "write_yes"
+          ],
+          [
+            590,
+            10,
+            "clear_yes"
+          ],
+          [
+            611,
+            13,
+            "write_yes"
+          ],
+          [
+            683,
+            13,
+            "clear_yes"
+          ]
+        ],
+        "stations": {
+          "0": {
+            "armed": true,
+            "commit": true,
+            "rank": 1,
+            "offer_times": [
+              72,
+              96
+            ],
+            "grant_times": [
+              144,
+              168
+            ],
+            "replies": [
+              [
+                [
+                  240,
+                  1,
+                  "YES"
+                ],
+                [
+                  264,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  336,
+                  1,
+                  "YES"
+                ],
+                [
+                  360,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  432,
+                  1,
+                  "YES"
+                ],
+                [
+                  456,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  528,
+                  1,
+                  "YES"
+                ],
+                [
+                  552,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  624,
+                  1,
+                  "YES"
+                ],
+                [
+                  648,
+                  1,
+                  "YES"
+                ]
+              ]
+            ],
+            "baseline_bit": 0
+          },
+          "2": {
+            "armed": true,
+            "commit": true,
+            "rank": 2,
+            "offer_times": [
+              70,
+              94
+            ],
+            "grant_times": [
+              142,
+              166
+            ],
+            "replies": [
+              [
+                [
+                  262,
+                  1,
+                  "YES"
+                ],
+                [
+                  286,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  358,
+                  1,
+                  "YES"
+                ],
+                [
+                  382,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  454,
+                  1,
+                  "YES"
+                ],
+                [
+                  478,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  550,
+                  1,
+                  "YES"
+                ],
+                [
+                  574,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  646,
+                  1,
+                  "YES"
+                ],
+                [
+                  670,
+                  1,
+                  "YES"
+                ]
+              ]
+            ],
+            "baseline_bit": 0
+          },
+          "10": {
+            "armed": true,
+            "commit": true,
+            "rank": 3,
+            "offer_times": [
+              62,
+              86
+            ],
+            "grant_times": [
+              134,
+              158
+            ],
+            "replies": [
+              [
+                [
+                  254,
+                  1,
+                  "YES"
+                ],
+                [
+                  278,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  350,
+                  1,
+                  "YES"
+                ],
+                [
+                  374,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  446,
+                  1,
+                  "YES"
+                ],
+                [
+                  470,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  542,
+                  1,
+                  "YES"
+                ],
+                [
+                  566,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  638,
+                  1,
+                  "YES"
+                ],
+                [
+                  662,
+                  1,
+                  "YES"
+                ]
+              ]
+            ],
+            "baseline_bit": 0
+          },
+          "13": {
+            "armed": true,
+            "commit": true,
+            "rank": 4,
+            "offer_times": [
+              59,
+              83
+            ],
+            "grant_times": [
+              131,
+              155
+            ],
+            "replies": [
+              [
+                [
+                  251,
+                  1,
+                  "YES"
+                ],
+                [
+                  275,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  347,
+                  1,
+                  "YES"
+                ],
+                [
+                  371,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  443,
+                  1,
+                  "YES"
+                ],
+                [
+                  467,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  539,
+                  1,
+                  "YES"
+                ],
+                [
+                  563,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  635,
+                  1,
+                  "YES"
+                ],
+                [
+                  659,
+                  1,
+                  "YES"
+                ]
+              ]
+            ],
+            "baseline_bit": 0
+          },
+          "15": {
+            "armed": true,
+            "commit": true,
+            "rank": 0,
+            "offer_times": [
+              57,
+              81
+            ],
+            "grant_times": [
+              129,
+              153
+            ],
+            "replies": [
+              [
+                [
+                  249,
+                  1,
+                  "YES"
+                ],
+                [
+                  273,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  345,
+                  1,
+                  "YES"
+                ],
+                [
+                  369,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  441,
+                  1,
+                  "YES"
+                ],
+                [
+                  465,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  537,
+                  1,
+                  "YES"
+                ],
+                [
+                  561,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  633,
+                  1,
+                  "YES"
+                ],
+                [
+                  657,
+                  1,
+                  "YES"
+                ]
+              ]
+            ],
+            "baseline_bit": 0
+          }
+        }
+      },
+      "old_and_new": [
+        {
+          "site": 0,
+          "slot": 1,
+          "old_execution": 4,
+          "loss": {
+            "execution": 0,
+            "length": 24,
+            "residual": 0,
+            "hold": true,
+            "matches": false,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "retry": {
+            "execution": 5,
+            "length": 19,
+            "residual": 0,
+            "hold": false,
+            "matches": true,
+            "photons": [
+              1,
+              1
+            ]
+          },
+          "voted_no_at_payer": [
+            [
+              336,
+              0,
+              "NO"
+            ],
+            [
+              360,
+              0,
+              "NO"
+            ]
+          ]
+        },
+        {
+          "site": 2,
+          "slot": 2,
+          "old_execution": 4,
+          "loss": {
+            "execution": 0,
+            "length": 24,
+            "residual": 0,
+            "hold": true,
+            "matches": false,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "retry": {
+            "execution": 5,
+            "length": 19,
+            "residual": 0,
+            "hold": false,
+            "matches": true,
+            "photons": [
+              1,
+              1
+            ]
+          },
+          "voted_no_at_payer": [
+            [
+              432,
+              0,
+              "NO"
+            ],
+            [
+              456,
+              0,
+              "NO"
+            ]
+          ]
+        },
+        {
+          "site": 10,
+          "slot": 3,
+          "old_execution": 4,
+          "loss": {
+            "execution": 0,
+            "length": 24,
+            "residual": 0,
+            "hold": true,
+            "matches": false,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "retry": {
+            "execution": 5,
+            "length": 19,
+            "residual": 0,
+            "hold": false,
+            "matches": true,
+            "photons": [
+              1,
+              1
+            ]
+          },
+          "voted_no_at_payer": [
+            [
+              528,
+              0,
+              "NO"
+            ],
+            [
+              552,
+              0,
+              "NO"
+            ]
+          ]
+        },
+        {
+          "site": 13,
+          "slot": 4,
+          "old_execution": 4,
+          "loss": {
+            "execution": 0,
+            "length": 24,
+            "residual": 0,
+            "hold": true,
+            "matches": false,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "retry": {
+            "execution": 5,
+            "length": 19,
+            "residual": 0,
+            "hold": false,
+            "matches": true,
+            "photons": [
+              1,
+              1
+            ]
+          },
+          "voted_no_at_payer": [
+            [
+              624,
+              0,
+              "NO"
+            ],
+            [
+              648,
+              0,
+              "NO"
+            ]
+          ]
+        },
+        {
+          "site": 15,
+          "slot": 0,
+          "old_execution": 4,
+          "loss": {
+            "execution": 0,
+            "length": 24,
+            "residual": 0,
+            "hold": true,
+            "matches": false,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "retry": {
+            "execution": 5,
+            "length": 19,
+            "residual": 0,
+            "hold": false,
+            "matches": true,
+            "photons": [
+              1,
+              1
+            ]
+          },
+          "voted_no_at_payer": [
+            [
+              240,
+              0,
+              "NO"
+            ],
+            [
+              264,
+              0,
+              "NO"
+            ]
+          ]
+        }
+      ],
+      "physical_offer_grant_patterns": 80,
+      "replayed_execution": {
+        "5": 46080,
+        "0": 35840
+      },
+      "two_site_counterexample": {
+        "unarmed": 13,
+        "misses_no": 0,
+        "result": {
+          "execution": 1,
+          "length": 23,
+          "residual": 1,
+          "hold": false,
+          "matches": false,
+          "photons": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "A′": {
+      "baseline": {
+        "execution": 5,
+        "length": 19,
+        "matches": true,
+        "hold": false,
+        "residual": 0,
+        "photons": [
+          0,
+          1
+        ],
+        "events": [
+          [
+            24,
+            0,
+            "send"
+          ],
+          [
+            192,
+            0,
+            "restore"
+          ],
+          [
+            225,
+            15,
+            "write_yes"
+          ],
+          [
+            297,
+            15,
+            "clear_yes"
+          ],
+          [
+            312,
+            0,
+            "write_yes"
+          ],
+          [
+            384,
+            0,
+            "clear_yes"
+          ],
+          [
+            430,
+            2,
+            "write_yes"
+          ],
+          [
+            502,
+            2,
+            "clear_yes"
+          ],
+          [
+            518,
+            10,
+            "write_yes"
+          ],
+          [
+            590,
+            10,
+            "clear_yes"
+          ],
+          [
+            612,
+            12,
+            "write_yes"
+          ],
+          [
+            684,
+            12,
+            "clear_yes"
+          ]
+        ],
+        "stations": {
+          "0": {
+            "armed": true,
+            "commit": true,
+            "rank": 1,
+            "offer_times": [
+              72,
+              96
+            ],
+            "grant_times": [
+              144,
+              168
+            ],
+            "replies": [
+              [
+                [
+                  240,
+                  1,
+                  "YES"
+                ],
+                [
+                  264,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  336,
+                  1,
+                  "YES"
+                ],
+                [
+                  360,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  432,
+                  1,
+                  "YES"
+                ],
+                [
+                  456,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  528,
+                  1,
+                  "YES"
+                ],
+                [
+                  552,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  624,
+                  1,
+                  "YES"
+                ],
+                [
+                  648,
+                  1,
+                  "YES"
+                ]
+              ]
+            ],
+            "baseline_bit": 0
+          },
+          "2": {
+            "armed": true,
+            "commit": true,
+            "rank": 2,
+            "offer_times": [
+              70,
+              94
+            ],
+            "grant_times": [
+              142,
+              166
+            ],
+            "replies": [
+              [
+                [
+                  262,
+                  1,
+                  "YES"
+                ],
+                [
+                  286,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  358,
+                  1,
+                  "YES"
+                ],
+                [
+                  382,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  454,
+                  1,
+                  "YES"
+                ],
+                [
+                  478,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  550,
+                  1,
+                  "YES"
+                ],
+                [
+                  574,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  646,
+                  1,
+                  "YES"
+                ],
+                [
+                  670,
+                  1,
+                  "YES"
+                ]
+              ]
+            ],
+            "baseline_bit": 0
+          },
+          "10": {
+            "armed": true,
+            "commit": true,
+            "rank": 3,
+            "offer_times": [
+              62,
+              86
+            ],
+            "grant_times": [
+              134,
+              158
+            ],
+            "replies": [
+              [
+                [
+                  254,
+                  1,
+                  "YES"
+                ],
+                [
+                  278,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  350,
+                  1,
+                  "YES"
+                ],
+                [
+                  374,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  446,
+                  1,
+                  "YES"
+                ],
+                [
+                  470,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  542,
+                  1,
+                  "YES"
+                ],
+                [
+                  566,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  638,
+                  1,
+                  "YES"
+                ],
+                [
+                  662,
+                  1,
+                  "YES"
+                ]
+              ]
+            ],
+            "baseline_bit": 0
+          },
+          "12": {
+            "armed": true,
+            "commit": true,
+            "rank": 4,
+            "offer_times": [
+              60,
+              84
+            ],
+            "grant_times": [
+              132,
+              156
+            ],
+            "replies": [
+              [
+                [
+                  252,
+                  1,
+                  "YES"
+                ],
+                [
+                  276,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  348,
+                  1,
+                  "YES"
+                ],
+                [
+                  372,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  444,
+                  1,
+                  "YES"
+                ],
+                [
+                  468,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  540,
+                  1,
+                  "YES"
+                ],
+                [
+                  564,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  636,
+                  1,
+                  "YES"
+                ],
+                [
+                  660,
+                  1,
+                  "YES"
+                ]
+              ]
+            ],
+            "baseline_bit": 0
+          },
+          "15": {
+            "armed": true,
+            "commit": true,
+            "rank": 0,
+            "offer_times": [
+              57,
+              81
+            ],
+            "grant_times": [
+              129,
+              153
+            ],
+            "replies": [
+              [
+                [
+                  249,
+                  1,
+                  "YES"
+                ],
+                [
+                  273,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  345,
+                  1,
+                  "YES"
+                ],
+                [
+                  369,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  441,
+                  1,
+                  "YES"
+                ],
+                [
+                  465,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  537,
+                  1,
+                  "YES"
+                ],
+                [
+                  561,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  633,
+                  1,
+                  "YES"
+                ],
+                [
+                  657,
+                  1,
+                  "YES"
+                ]
+              ]
+            ],
+            "baseline_bit": 0
+          }
+        }
+      },
+      "old_and_new": [
+        {
+          "site": 0,
+          "slot": 1,
+          "old_execution": 4,
+          "loss": {
+            "execution": 0,
+            "length": 24,
+            "residual": 0,
+            "hold": true,
+            "matches": false,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "retry": {
+            "execution": 5,
+            "length": 19,
+            "residual": 0,
+            "hold": false,
+            "matches": true,
+            "photons": [
+              0,
+              1
+            ]
+          },
+          "voted_no_at_payer": [
+            [
+              336,
+              0,
+              "NO"
+            ],
+            [
+              360,
+              0,
+              "NO"
+            ]
+          ]
+        },
+        {
+          "site": 2,
+          "slot": 2,
+          "old_execution": 4,
+          "loss": {
+            "execution": 0,
+            "length": 24,
+            "residual": 0,
+            "hold": true,
+            "matches": false,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "retry": {
+            "execution": 5,
+            "length": 19,
+            "residual": 0,
+            "hold": false,
+            "matches": true,
+            "photons": [
+              0,
+              1
+            ]
+          },
+          "voted_no_at_payer": [
+            [
+              432,
+              0,
+              "NO"
+            ],
+            [
+              456,
+              0,
+              "NO"
+            ]
+          ]
+        },
+        {
+          "site": 10,
+          "slot": 3,
+          "old_execution": 4,
+          "loss": {
+            "execution": 0,
+            "length": 24,
+            "residual": 0,
+            "hold": true,
+            "matches": false,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "retry": {
+            "execution": 5,
+            "length": 19,
+            "residual": 0,
+            "hold": false,
+            "matches": true,
+            "photons": [
+              0,
+              1
+            ]
+          },
+          "voted_no_at_payer": [
+            [
+              528,
+              0,
+              "NO"
+            ],
+            [
+              552,
+              0,
+              "NO"
+            ]
+          ]
+        },
+        {
+          "site": 12,
+          "slot": 4,
+          "old_execution": 4,
+          "loss": {
+            "execution": 0,
+            "length": 24,
+            "residual": 0,
+            "hold": true,
+            "matches": false,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "retry": {
+            "execution": 5,
+            "length": 19,
+            "residual": 0,
+            "hold": false,
+            "matches": true,
+            "photons": [
+              0,
+              1
+            ]
+          },
+          "voted_no_at_payer": [
+            [
+              624,
+              0,
+              "NO"
+            ],
+            [
+              648,
+              0,
+              "NO"
+            ]
+          ]
+        },
+        {
+          "site": 15,
+          "slot": 0,
+          "old_execution": 4,
+          "loss": {
+            "execution": 0,
+            "length": 24,
+            "residual": 0,
+            "hold": true,
+            "matches": false,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "retry": {
+            "execution": 5,
+            "length": 19,
+            "residual": 0,
+            "hold": false,
+            "matches": true,
+            "photons": [
+              0,
+              1
+            ]
+          },
+          "voted_no_at_payer": [
+            [
+              240,
+              0,
+              "NO"
+            ],
+            [
+              264,
+              0,
+              "NO"
+            ]
+          ]
+        }
+      ],
+      "physical_offer_grant_patterns": 80,
+      "replayed_execution": {
+        "5": 46080,
+        "0": 35840
+      },
+      "two_site_counterexample": {
+        "unarmed": 12,
+        "misses_no": 0,
+        "result": {
+          "execution": 1,
+          "length": 23,
+          "residual": 0,
+          "hold": false,
+          "matches": false,
+          "photons": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "B": {
+      "baseline": {
+        "execution": 5,
+        "length": 19,
+        "matches": true,
+        "hold": false,
+        "residual": 0,
+        "photons": [
+          0,
+          0
+        ],
+        "events": [
+          [
+            43,
+            0,
+            "send"
+          ],
+          [
+            187,
+            0,
+            "restore"
+          ],
+          [
+            233,
+            2,
+            "write_yes"
+          ],
+          [
+            305,
+            2,
+            "clear_yes"
+          ],
+          [
+            323,
+            8,
+            "write_yes"
+          ],
+          [
+            395,
+            8,
+            "clear_yes"
+          ],
+          [
+            414,
+            13,
+            "write_yes"
+          ],
+          [
+            486,
+            13,
+            "clear_yes"
+          ],
+          [
+            504,
+            19,
+            "write_yes"
+          ],
+          [
+            576,
+            19,
+            "clear_yes"
+          ],
+          [
+            619,
+            0,
+            "write_yes"
+          ],
+          [
+            691,
+            0,
+            "clear_yes"
+          ]
+        ],
+        "stations": {
+          "0": {
+            "armed": true,
+            "commit": true,
+            "rank": 4,
+            "offer_times": [
+              67,
+              91
+            ],
+            "grant_times": [
+              139,
+              163
+            ],
+            "replies": [
+              [
+                [
+                  259,
+                  1,
+                  "YES"
+                ],
+                [
+                  283,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  355,
+                  1,
+                  "YES"
+                ],
+                [
+                  379,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  451,
+                  1,
+                  "YES"
+                ],
+                [
+                  475,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  547,
+                  1,
+                  "YES"
+                ],
+                [
+                  571,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  643,
+                  1,
+                  "YES"
+                ],
+                [
+                  667,
+                  1,
+                  "YES"
+                ]
+              ]
+            ],
+            "baseline_bit": 0
+          },
+          "2": {
+            "armed": true,
+            "commit": true,
+            "rank": 0,
+            "offer_times": [
+              65,
+              89
+            ],
+            "grant_times": [
+              137,
+              161
+            ],
+            "replies": [
+              [
+                [
+                  257,
+                  1,
+                  "YES"
+                ],
+                [
+                  281,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  353,
+                  1,
+                  "YES"
+                ],
+                [
+                  377,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  449,
+                  1,
+                  "YES"
+                ],
+                [
+                  473,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  545,
+                  1,
+                  "YES"
+                ],
+                [
+                  569,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  641,
+                  1,
+                  "YES"
+                ],
+                [
+                  665,
+                  1,
+                  "YES"
+                ]
+              ]
+            ],
+            "baseline_bit": 0
+          },
+          "8": {
+            "armed": true,
+            "commit": true,
+            "rank": 1,
+            "offer_times": [
+              59,
+              83
+            ],
+            "grant_times": [
+              131,
+              155
+            ],
+            "replies": [
+              [
+                [
+                  251,
+                  1,
+                  "YES"
+                ],
+                [
+                  275,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  347,
+                  1,
+                  "YES"
+                ],
+                [
+                  371,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  443,
+                  1,
+                  "YES"
+                ],
+                [
+                  467,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  539,
+                  1,
+                  "YES"
+                ],
+                [
+                  563,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  635,
+                  1,
+                  "YES"
+                ],
+                [
+                  659,
+                  1,
+                  "YES"
+                ]
+              ]
+            ],
+            "baseline_bit": 0
+          },
+          "13": {
+            "armed": true,
+            "commit": true,
+            "rank": 2,
+            "offer_times": [
+              54,
+              78
+            ],
+            "grant_times": [
+              150,
+              174
+            ],
+            "replies": [
+              [
+                [
+                  246,
+                  1,
+                  "YES"
+                ],
+                [
+                  270,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  342,
+                  1,
+                  "YES"
+                ],
+                [
+                  366,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  438,
+                  1,
+                  "YES"
+                ],
+                [
+                  462,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  534,
+                  1,
+                  "YES"
+                ],
+                [
+                  558,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  630,
+                  1,
+                  "YES"
+                ],
+                [
+                  654,
+                  1,
+                  "YES"
+                ]
+              ]
+            ],
+            "baseline_bit": 0
+          },
+          "19": {
+            "armed": true,
+            "commit": true,
+            "rank": 3,
+            "offer_times": [
+              72,
+              96
+            ],
+            "grant_times": [
+              144,
+              168
+            ],
+            "replies": [
+              [
+                [
+                  240,
+                  1,
+                  "YES"
+                ],
+                [
+                  264,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  336,
+                  1,
+                  "YES"
+                ],
+                [
+                  360,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  432,
+                  1,
+                  "YES"
+                ],
+                [
+                  456,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  528,
+                  1,
+                  "YES"
+                ],
+                [
+                  552,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  624,
+                  1,
+                  "YES"
+                ],
+                [
+                  648,
+                  1,
+                  "YES"
+                ]
+              ]
+            ],
+            "baseline_bit": 0
+          }
+        }
+      },
+      "old_and_new": [
+        {
+          "site": 0,
+          "slot": 4,
+          "old_execution": 4,
+          "loss": {
+            "execution": 0,
+            "length": 24,
+            "residual": 0,
+            "hold": true,
+            "matches": false,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "retry": {
+            "execution": 5,
+            "length": 19,
+            "residual": 0,
+            "hold": false,
+            "matches": true,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "voted_no_at_payer": [
+            [
+              643,
+              0,
+              "NO"
+            ],
+            [
+              667,
+              0,
+              "NO"
+            ]
+          ]
+        },
+        {
+          "site": 2,
+          "slot": 0,
+          "old_execution": 4,
+          "loss": {
+            "execution": 0,
+            "length": 24,
+            "residual": 0,
+            "hold": true,
+            "matches": false,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "retry": {
+            "execution": 5,
+            "length": 19,
+            "residual": 0,
+            "hold": false,
+            "matches": true,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "voted_no_at_payer": [
+            [
+              259,
+              0,
+              "NO"
+            ],
+            [
+              283,
+              0,
+              "NO"
+            ]
+          ]
+        },
+        {
+          "site": 8,
+          "slot": 1,
+          "old_execution": 4,
+          "loss": {
+            "execution": 0,
+            "length": 24,
+            "residual": 0,
+            "hold": true,
+            "matches": false,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "retry": {
+            "execution": 5,
+            "length": 19,
+            "residual": 0,
+            "hold": false,
+            "matches": true,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "voted_no_at_payer": [
+            [
+              355,
+              0,
+              "NO"
+            ],
+            [
+              379,
+              0,
+              "NO"
+            ]
+          ]
+        },
+        {
+          "site": 13,
+          "slot": 2,
+          "old_execution": 4,
+          "loss": {
+            "execution": 0,
+            "length": 24,
+            "residual": 0,
+            "hold": true,
+            "matches": false,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "retry": {
+            "execution": 5,
+            "length": 19,
+            "residual": 0,
+            "hold": false,
+            "matches": true,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "voted_no_at_payer": [
+            [
+              451,
+              0,
+              "NO"
+            ],
+            [
+              475,
+              0,
+              "NO"
+            ]
+          ]
+        },
+        {
+          "site": 19,
+          "slot": 3,
+          "old_execution": 4,
+          "loss": {
+            "execution": 0,
+            "length": 24,
+            "residual": 0,
+            "hold": true,
+            "matches": false,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "retry": {
+            "execution": 5,
+            "length": 19,
+            "residual": 0,
+            "hold": false,
+            "matches": true,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "voted_no_at_payer": [
+            [
+              547,
+              0,
+              "NO"
+            ],
+            [
+              571,
+              0,
+              "NO"
+            ]
+          ]
+        }
+      ],
+      "physical_offer_grant_patterns": 80,
+      "replayed_execution": {
+        "5": 46080,
+        "0": 35840
+      },
+      "two_site_counterexample": {
+        "unarmed": 0,
+        "misses_no": 2,
+        "result": {
+          "execution": 1,
+          "length": 23,
+          "residual": -1,
+          "hold": false,
+          "matches": false,
+          "photons": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "B′": {
+      "baseline": {
+        "execution": 5,
+        "length": 19,
+        "matches": true,
+        "hold": false,
+        "residual": 0,
+        "photons": [
+          0,
+          1
+        ],
+        "events": [
+          [
+            43,
+            0,
+            "send"
+          ],
+          [
+            187,
+            0,
+            "restore"
+          ],
+          [
+            233,
+            2,
+            "write_yes"
+          ],
+          [
+            305,
+            2,
+            "clear_yes"
+          ],
+          [
+            323,
+            8,
+            "write_yes"
+          ],
+          [
+            395,
+            8,
+            "clear_yes"
+          ],
+          [
+            415,
+            12,
+            "write_yes"
+          ],
+          [
+            487,
+            12,
+            "clear_yes"
+          ],
+          [
+            504,
+            19,
+            "write_yes"
+          ],
+          [
+            576,
+            19,
+            "clear_yes"
+          ],
+          [
+            619,
+            0,
+            "write_yes"
+          ],
+          [
+            691,
+            0,
+            "clear_yes"
+          ]
+        ],
+        "stations": {
+          "0": {
+            "armed": true,
+            "commit": true,
+            "rank": 4,
+            "offer_times": [
+              67,
+              91
+            ],
+            "grant_times": [
+              139,
+              163
+            ],
+            "replies": [
+              [
+                [
+                  259,
+                  1,
+                  "YES"
+                ],
+                [
+                  283,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  355,
+                  1,
+                  "YES"
+                ],
+                [
+                  379,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  451,
+                  1,
+                  "YES"
+                ],
+                [
+                  475,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  547,
+                  1,
+                  "YES"
+                ],
+                [
+                  571,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  643,
+                  1,
+                  "YES"
+                ],
+                [
+                  667,
+                  1,
+                  "YES"
+                ]
+              ]
+            ],
+            "baseline_bit": 0
+          },
+          "2": {
+            "armed": true,
+            "commit": true,
+            "rank": 0,
+            "offer_times": [
+              65,
+              89
+            ],
+            "grant_times": [
+              137,
+              161
+            ],
+            "replies": [
+              [
+                [
+                  257,
+                  1,
+                  "YES"
+                ],
+                [
+                  281,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  353,
+                  1,
+                  "YES"
+                ],
+                [
+                  377,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  449,
+                  1,
+                  "YES"
+                ],
+                [
+                  473,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  545,
+                  1,
+                  "YES"
+                ],
+                [
+                  569,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  641,
+                  1,
+                  "YES"
+                ],
+                [
+                  665,
+                  1,
+                  "YES"
+                ]
+              ]
+            ],
+            "baseline_bit": 0
+          },
+          "8": {
+            "armed": true,
+            "commit": true,
+            "rank": 1,
+            "offer_times": [
+              59,
+              83
+            ],
+            "grant_times": [
+              131,
+              155
+            ],
+            "replies": [
+              [
+                [
+                  251,
+                  1,
+                  "YES"
+                ],
+                [
+                  275,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  347,
+                  1,
+                  "YES"
+                ],
+                [
+                  371,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  443,
+                  1,
+                  "YES"
+                ],
+                [
+                  467,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  539,
+                  1,
+                  "YES"
+                ],
+                [
+                  563,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  635,
+                  1,
+                  "YES"
+                ],
+                [
+                  659,
+                  1,
+                  "YES"
+                ]
+              ]
+            ],
+            "baseline_bit": 0
+          },
+          "12": {
+            "armed": true,
+            "commit": true,
+            "rank": 2,
+            "offer_times": [
+              55,
+              79
+            ],
+            "grant_times": [
+              151,
+              175
+            ],
+            "replies": [
+              [
+                [
+                  247,
+                  1,
+                  "YES"
+                ],
+                [
+                  271,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  343,
+                  1,
+                  "YES"
+                ],
+                [
+                  367,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  439,
+                  1,
+                  "YES"
+                ],
+                [
+                  463,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  535,
+                  1,
+                  "YES"
+                ],
+                [
+                  559,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  631,
+                  1,
+                  "YES"
+                ],
+                [
+                  655,
+                  1,
+                  "YES"
+                ]
+              ]
+            ],
+            "baseline_bit": 0
+          },
+          "19": {
+            "armed": true,
+            "commit": true,
+            "rank": 3,
+            "offer_times": [
+              72,
+              96
+            ],
+            "grant_times": [
+              144,
+              168
+            ],
+            "replies": [
+              [
+                [
+                  240,
+                  1,
+                  "YES"
+                ],
+                [
+                  264,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  336,
+                  1,
+                  "YES"
+                ],
+                [
+                  360,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  432,
+                  1,
+                  "YES"
+                ],
+                [
+                  456,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  528,
+                  1,
+                  "YES"
+                ],
+                [
+                  552,
+                  1,
+                  "YES"
+                ]
+              ],
+              [
+                [
+                  624,
+                  1,
+                  "YES"
+                ],
+                [
+                  648,
+                  1,
+                  "YES"
+                ]
+              ]
+            ],
+            "baseline_bit": 0
+          }
+        }
+      },
+      "old_and_new": [
+        {
+          "site": 0,
+          "slot": 4,
+          "old_execution": 4,
+          "loss": {
+            "execution": 0,
+            "length": 24,
+            "residual": 0,
+            "hold": true,
+            "matches": false,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "retry": {
+            "execution": 5,
+            "length": 19,
+            "residual": 0,
+            "hold": false,
+            "matches": true,
+            "photons": [
+              0,
+              1
+            ]
+          },
+          "voted_no_at_payer": [
+            [
+              643,
+              0,
+              "NO"
+            ],
+            [
+              667,
+              0,
+              "NO"
+            ]
+          ]
+        },
+        {
+          "site": 2,
+          "slot": 0,
+          "old_execution": 4,
+          "loss": {
+            "execution": 0,
+            "length": 24,
+            "residual": 0,
+            "hold": true,
+            "matches": false,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "retry": {
+            "execution": 5,
+            "length": 19,
+            "residual": 0,
+            "hold": false,
+            "matches": true,
+            "photons": [
+              0,
+              1
+            ]
+          },
+          "voted_no_at_payer": [
+            [
+              259,
+              0,
+              "NO"
+            ],
+            [
+              283,
+              0,
+              "NO"
+            ]
+          ]
+        },
+        {
+          "site": 8,
+          "slot": 1,
+          "old_execution": 4,
+          "loss": {
+            "execution": 0,
+            "length": 24,
+            "residual": 0,
+            "hold": true,
+            "matches": false,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "retry": {
+            "execution": 5,
+            "length": 19,
+            "residual": 0,
+            "hold": false,
+            "matches": true,
+            "photons": [
+              0,
+              1
+            ]
+          },
+          "voted_no_at_payer": [
+            [
+              355,
+              0,
+              "NO"
+            ],
+            [
+              379,
+              0,
+              "NO"
+            ]
+          ]
+        },
+        {
+          "site": 12,
+          "slot": 2,
+          "old_execution": 4,
+          "loss": {
+            "execution": 0,
+            "length": 24,
+            "residual": 0,
+            "hold": true,
+            "matches": false,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "retry": {
+            "execution": 5,
+            "length": 19,
+            "residual": 0,
+            "hold": false,
+            "matches": true,
+            "photons": [
+              0,
+              1
+            ]
+          },
+          "voted_no_at_payer": [
+            [
+              451,
+              0,
+              "NO"
+            ],
+            [
+              475,
+              0,
+              "NO"
+            ]
+          ]
+        },
+        {
+          "site": 19,
+          "slot": 3,
+          "old_execution": 4,
+          "loss": {
+            "execution": 0,
+            "length": 24,
+            "residual": 0,
+            "hold": true,
+            "matches": false,
+            "photons": [
+              0,
+              0
+            ]
+          },
+          "retry": {
+            "execution": 5,
+            "length": 19,
+            "residual": 0,
+            "hold": false,
+            "matches": true,
+            "photons": [
+              0,
+              1
+            ]
+          },
+          "voted_no_at_payer": [
+            [
+              547,
+              0,
+              "NO"
+            ],
+            [
+              571,
+              0,
+              "NO"
+            ]
+          ]
+        }
+      ],
+      "physical_offer_grant_patterns": 80,
+      "replayed_execution": {
+        "5": 46080,
+        "0": 35840
+      },
+      "two_site_counterexample": {
+        "unarmed": 0,
+        "misses_no": 2,
+        "result": {
+          "execution": 1,
+          "length": 23,
+          "residual": -1,
+          "hold": false,
+          "matches": false,
+          "photons": [
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "single_receiver_outcomes": {
+    "5": 184320,
+    "0": 143360
+  },
+  "previously_frozen_words": {
+    "commit": 64
+  },
+  "previous_sender_check": {
+    "contact": 36,
+    "no_neutral_write": 13,
+    "old_veto_ignored": 15
+  },
+  "dependencies": {
+    "python": "3.12.14"
+  }
+}

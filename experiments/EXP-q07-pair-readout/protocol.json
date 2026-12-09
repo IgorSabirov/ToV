@@ -1,0 +1,17 @@
+{
+  "id": "EXP-q07-pair-readout",
+  "version": 1,
+  "question_ids": ["Q-07"],
+  "package": "D",
+  "interfaces": ["IF-Q07-Q10-Sol"],
+  "sources": ["SRC-SOL"],
+  "entry": "check.py",
+  "code_paths": ["experiments/EXP-q07-pair-readout/generate.py", "experiments/EXP-q07-expanding-phase/probe.py", "experiments/EXP-q07-expanding-phase/reader.py", "experiments/EXP-q10-sol-axial/photometer.py", "requirements-ci.txt"],
+  "data_paths": ["experiments/EXP-q07-pair-readout/DESIGN.md", "experiments/EXP-q07-pair-readout/prediction.json", "results/RUN-20261130-519e46296663/stdout.txt"],
+  "profiles": ["fast", "deep"],
+  "observable": "Разность фаз A−B по двум квадратурам для полного зонда и двух наблюдаемых с исключённой парой мгновенных мод.",
+  "criterion": "Контрасты после исключения 1↔2 и 0↔3 равны 0.001128303 и 0.000992888 рад в пределах 0.00002 рад. Те же траектории восстанавливают показание полного зонда. Перестановка меток нарушает оба допуска.",
+  "argument": "Полное состояние распространяется в синусном базисе на двух изменяющихся фонах. На каждой отметке в операторе зонда вычитается пара сопряжённых элементов. Ряды q0 и q90 для каждой наблюдаемой читает отдельный процесс.",
+  "limit": "Одна орбита Sol, заданные закон переноса и окно, идеальная селекция мгновенных мод. Прибор, реализующий такой зонд, открыт.",
+  "next_test": "Проверить перенос роли пары 1↔2 на заранее выбранное второе окно без повторной подготовки начальных состояний."
+}

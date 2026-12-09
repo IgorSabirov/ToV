@@ -1,0 +1,127 @@
+{
+  "upstream": {
+    "repository": "IgorSabirov/vm-lab",
+    "commit": "008436d070a4fa31e43dc7e67975af12e8ad91b8",
+    "paths": {
+      "report": "analysis/R135_PHYSICAL_SECTOR_X_20261120/REPORT.md",
+      "verify_py": "analysis/R135_PHYSICAL_SECTOR_X_20261120/verify.py",
+      "checks_json": "analysis/R135_PHYSICAL_SECTOR_X_20261120/CHECKS.json",
+      "neighbor_original": "analysis/R135_PHYSICAL_SECTOR_X_20261120/NEIGHBOR_ORIGINAL.txt"
+    },
+    "git_blob_sha1": {
+      "verify_py": "648acd2e635530fbfba957620ea94d2d88aee7ab",
+      "checks_json": "5cfd9d5b10a9e7428be5a577f1b6118f239ed20a",
+      "neighbor_original": "fb83af468b79f3191f442eb9f18021c553082b46",
+      "report": "d4ed9d6b5b592ef948b1cd46fa4950251fac0365"
+    },
+    "embedded_sha256": {
+      "neighbor_original": "a819d8a02d40b49feb5c332c296e803f6f6acea7aad59fbf4d5ee0e1714ec389",
+      "ADD_named_engine": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+    },
+    "interpretation": "ToV independently recomputes cyclic word statistics, all 576 three-point displacements, four-point counts, M_plus, M_minus, L2 and operator trace. Pinned ADD transition primitives are also locally rerun for the R131_24 and short directional witnesses and compared with pinned upstream lengths. The full upstream verify.py exhaustive campaign is not rerun.",
+    "source_anchors": {
+      "report_count_definitions": "REPORT.md §4 lines 68-79",
+      "verify_cyclic_counter": "verify.py lines 19-20",
+      "verify_Mplus_Mminus": "verify.py lines 39-51",
+      "verify_pair_assertions": "verify.py lines 116-133",
+      "checks_reference": "CHECKS.json / R131_24"
+    }
+  },
+  "R131_24": {
+    "rows": [
+      {
+        "word": "111111221212222222112121",
+        "lengths": [
+          24,
+          19,
+          23
+        ],
+        "counts": {
+          "N12": 5,
+          "N21": 5,
+          "N212": 3,
+          "N121": 3,
+          "N2121": 2,
+          "N1212": 2
+        },
+        "n_right": 2,
+        "n_left": 2,
+        "M_plus": 4,
+        "M_minus": 0,
+        "L2": 23
+      },
+      {
+        "word": "111112111121222221222212",
+        "lengths": [
+          24,
+          19,
+          24
+        ],
+        "counts": {
+          "N12": 5,
+          "N21": 5,
+          "N212": 3,
+          "N121": 3,
+          "N2121": 1,
+          "N1212": 1
+        },
+        "n_right": 1,
+        "n_left": 1,
+        "M_plus": 2,
+        "M_minus": 0,
+        "L2": 24
+      }
+    ],
+    "equal_triples_all_offsets": true
+  },
+  "counting_contract": {
+    "semantics": "Cyclic directed windows: every one of L start positions contributes once; windows may overlap and wrap across the final/initial boundary.",
+    "N_abab": "N_(a,b,a,b) is the count of the directed contiguous four-word (a,b,a,b) on the ring.",
+    "n_right": "sum_{a=0}^2 N_(a,a+1,a,a+1), labels modulo 3.",
+    "n_left": "sum_{a=0}^2 N_(a+1,a,a+1,a), labels modulo 3.",
+    "M_plus": "n_right+n_left",
+    "M_minus": "n_right-n_left",
+    "L2": "L0 - 2*N12 + N21 + N212 + N121 - N2121",
+    "L2_uses_same_cyclic_counter": true
+  },
+  "short_directional_control": {
+    "rows": [
+      {
+        "word": "00121221",
+        "lengths": [
+          8,
+          6,
+          8,
+          9,
+          10
+        ],
+        "n_right": 1,
+        "n_left": 0,
+        "M_plus": 1,
+        "M_minus": 1
+      },
+      {
+        "word": "22121001",
+        "lengths": [
+          8,
+          6,
+          7,
+          9,
+          9
+        ],
+        "n_right": 0,
+        "n_left": 1,
+        "M_plus": 1,
+        "M_minus": -1
+      }
+    ],
+    "source": "R135 REPORT.md §4; upstream CHECKS.json short.rows",
+    "purpose": "Verify the orientation/sign convention: reflection preserves M_plus and reverses M_minus."
+  },
+  "local_execution": {
+    "transition_primitives": "r135_add_engine.py transcribed from pinned upstream verify.py and rerun locally by ToV",
+    "two_step_identity": "L2 equals actual post-F2 ring length for raw words over {0,1,2}",
+    "extended_audit": "R135_EXTENDED_AUDIT.json; event counters, channel support, exhaustive/random checks and later orbit",
+    "scope_limit": "The second channel is inactive for raw masks {0,1,2}; see REPORT.md §23."
+  }
+}
