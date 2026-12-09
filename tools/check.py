@@ -11,7 +11,7 @@ from urllib.parse import unquote, urlsplit
 from jsonschema import Draft202012Validator, ValidationError
 import yaml
 
-from intake import digest, download, valid_path
+from intake import digest, download, valid_path, source_lines
 
 
 def require(condition, message):
@@ -67,7 +67,7 @@ def validate_sources(rows, schema, online):
         raw = download(source['repository'],source['commit'],source['path']) if online else None
         if raw is not None:
             require(digest(raw) == source['sha256'], f'{key}: donor SHA-256')
-            donor_lines = raw.splitlines(keepends=True)
+            donor_lines = source_lines(raw, keepends=True)
             require(len(donor_lines) == source['line_count'], f'{key}: donor length')
         previous = 0
         for part in source['excerpts']:
@@ -76,14 +76,18 @@ def validate_sources(rows, schema, online):
             previous = b
             require(part['file'].startswith('provenance/'+key+'/'), f'{key}: unrelated snapshot')
             data = local(part['file']).read_bytes()
-            require(digest(data) == part['sha256'] and len(data.splitlines()) == b-a+1, f'{key}: excerpt {a}-{b}')
+            require(digest(data) == part['sha256'] and len(source_lines(data)) == b-a+1, f'{key}: excerpt {a}-{b}')
             if raw is not None:
-                require(data == b''.join(donor_lines[a-1:b]), f'{key}: excerpt differs from origin')
+                require(data == ''.join(donor_lines[a-1:b]).encode('utf-8'), f'{key}: excerpt differs from origin')
 
 
 def check_links():
     for p in Path('.').rglob('*.md'):
         if any(part.startswith('.') or part=='build' for part in p.parts):
+            continue
+        # Donor README files are verbatim upstream snapshots; relative links
+        # resolve in their source repositories, not in this ToV tree.
+        if p.is_relative_to(Path('closure/donor_readmes')):
             continue
         for raw in re.findall(r'\[[^\]\n]*\]\(([^\s)]+)\)',p.read_text()):
             ref=urlsplit(raw.strip('<>'))
@@ -194,7 +198,8 @@ def audit(base=None, online=False):
     list(graph.static_order())
     q10=read('closure/Q10.json');schema('closure',q10)
     require(set(q10['outcomes'])=={'CLOSURE_IN_SCOPE','NO_GO','OPEN'},'Q10 outcomes')
-    require((q10['inputs'].keys()|q10['outputs'].keys())<=qs.keys(),'Unknown Q10 input/output owner')
+    require(q10['inputs'].keys() <= qs.keys() | {'Q10'} and q10['outputs'].keys() <= qs.keys(),
+            'Unknown Q10 input/output owner')
     expected={v for vs in q10['inputs'].values() for v in vs}-{v for vs in q10['outputs'].values() for v in vs}
     require(indexed(q10['residuals']).keys()==expected,'Q10 residual inventory mismatch')
     for r in q10['residuals']:
@@ -262,6 +267,18 @@ def audit(base=None, online=False):
     require({p.parent for p in Path('results').glob('RUN-*/*')}=={p.parent for p in manifests},'Orphan result files')
     rv=Draft202012Validator(read('schemas/run-manifest.schema.json'))
     for p in manifests:validate_run(p,rv,specs)
+    for receipt in q10.get('received_inputs', []):
+        producer = receipt['producer']
+        edge = edges.get(receipt['interface'], {})
+        require((edge.get('source'), edge.get('target')) == (producer, 'Q10'), 'Invalid Q10 input direction')
+        run = read(local(f"results/{receipt['run']}/manifest.json"))
+        require(run['status'] == 'passed' and producer in specs[run['experiment_id']]['question_ids'],
+                'Q10 receipt requires a successful producer run')
+        fields = set(receipt['fields'])
+        require(fields <= set(q10['inputs'].get(producer, [])) & set(q10['outputs'].get(producer, [])),
+                'Q10 receipt fields must be supplied and consumed')
+        payload = run['diagnostics']['details'].get('q10_input', {})
+        require(isinstance(payload, dict) and fields <= payload.keys(), 'Q10 receipt fields missing from result')
     check_links()
     changes=git_changes(base)
     if base:

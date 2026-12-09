@@ -1,0 +1,109 @@
+{
+  "run": 46455907198,
+  "attempt": 1,
+  "github_job": 141978703825,
+  "github_clock": {
+    "clock": "CLOCK_MONOTONIC_RAW",
+    "resolution_s": 1e-09,
+    "clocksource": "tsc",
+    "machine": "x86_64"
+  },
+  "events": [
+    {
+      "event": 1,
+      "send_ns": 17736656197215,
+      "github_ns": 23810585015,
+      "ack_ns": 17745330789351,
+      "cue": "485aa376ed34b90698984302c2b870b5b9d8b49f",
+      "github_polls": 8
+    },
+    {
+      "event": 2,
+      "send_ns": 17753876848177,
+      "github_ns": 41976257336,
+      "ack_ns": 17763213045428,
+      "cue": "3c5eda75bca42a7f5db5495d2eb5d4649b0223b9",
+      "github_polls": 15
+    },
+    {
+      "event": 3,
+      "send_ns": 17771807879183,
+      "github_ns": 57452236216,
+      "ack_ns": 17777543352690,
+      "cue": "fc2fcff64e16c6319e87d0d2ef88163293d8e0eb",
+      "github_polls": 13
+    },
+    {
+      "event": 4,
+      "send_ns": 17786128399986,
+      "github_ns": 74037059172,
+      "ack_ns": 17795055438648,
+      "cue": "52c75a394c25fe1ce17667ce681f1c8f3038e4d3",
+      "github_polls": 14
+    },
+    {
+      "event": 5,
+      "send_ns": 17803636606002,
+      "github_ns": 90502139830,
+      "ack_ns": 17812460682615,
+      "cue": "11c60b8e20c48b0dc05c50b28d5bee786171dfbc",
+      "github_polls": 14
+    },
+    {
+      "event": 6,
+      "send_ns": 17821104921305,
+      "github_ns": 108464122668,
+      "ack_ns": 17830758821204,
+      "cue": "8567885f43a5d7c350151c61cd61517715fe0283",
+      "github_polls": 15
+    },
+    {
+      "event": 7,
+      "send_ns": 17839343316920,
+      "github_ns": 127476312243,
+      "ack_ns": 17859837364750,
+      "cue": "20f6c0d2cf5b7c4fda5283abae933d53359737f5",
+      "github_polls": 16
+    },
+    {
+      "event": 8,
+      "send_ns": 17868376888645,
+      "github_ns": 155684731856,
+      "ack_ns": 17877234933123,
+      "cue": "8056788fefe231b606737d420c6f595ff744fb3b",
+      "github_polls": 23
+    },
+    {
+      "event": 9,
+      "send_ns": 17885798424217,
+      "github_ns": 172218237088,
+      "ack_ns": 17893681934459,
+      "cue": "dfebf24f503c2ace4602a35dd719d03fdf02dc5d",
+      "github_polls": 14
+    },
+    {
+      "event": 10,
+      "send_ns": 17902286524698,
+      "github_ns": 189947664163,
+      "ack_ns": 17910873027690,
+      "cue": "642176677a13f05d9890d93e61f901f667d411c4",
+      "github_polls": 15
+    },
+    {
+      "event": 11,
+      "send_ns": 17919450440959,
+      "github_ns": 207398226101,
+      "ack_ns": 17928674449230,
+      "cue": "e332821bc746b3b18796e86df8a5f4242401e57f",
+      "github_polls": 15
+    },
+    {
+      "event": 12,
+      "send_ns": 17937256318599,
+      "github_ns": 225179858104,
+      "ack_ns": 17947877278676,
+      "cue": "6e5355d40b8fb378bbe80d57a5335fdb86107c3a",
+      "github_polls": 15
+    }
+  ]
+}

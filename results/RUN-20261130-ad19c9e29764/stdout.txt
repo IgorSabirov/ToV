@@ -1,0 +1,288 @@
+{
+  "profile": "fast",
+  "assertions": {
+    "two_routes_to_partition": true,
+    "local_and_total_energy": true,
+    "response_derivative": true,
+    "response_sign": true,
+    "gibbs_balance": true,
+    "cutoff": true,
+    "haar_and_fusion": true,
+    "static_pair": true,
+    "native_budget": true,
+    "native_gap_threshold": true,
+    "probe_origin": true
+  },
+  "dependencies": {
+    "python": "3.12.14",
+    "numpy": "2.3.5"
+  },
+  "primary": {
+    "parameters": {
+      "L": 8,
+      "beta": 1.0,
+      "J": 1.0,
+      "h": 1.0,
+      "kappa": 0.25,
+      "cutoff": 12,
+      "couplings": [
+        -0.5,
+        0.0,
+        0.5
+      ]
+    },
+    "protocol_sha256": "dda6d75491b6bc2628d650d55a4aff5013d8bfa69ab27548a5204a8a4eeec529",
+    "runtime": {
+      "python": "3.12.14",
+      "numpy": "2.3.5"
+    },
+    "neutral": [
+      {
+        "log_Z": 8.019518171386345,
+        "U": 12.749028859229107,
+        "F": -8.019518171386345,
+        "S": 20.76854703061545,
+        "U_site": 1.5936286074036383,
+        "max_site_sum_error": 0.0,
+        "prob_a": 0.4495279349199379,
+        "prob_m": 0.011283183782083001,
+        "prob_nontrivial_flux": 0.12784843530595477,
+        "mean_C2": 0.17913318807094403,
+        "node_four_bit_entropy": 2.5455970322005497,
+        "response": -0.0005445364068930574,
+        "response_difference": -0.0005445364079093018,
+        "lam": -0.5,
+        "abs_U_derivative_error": 5.3310245107240917e-11,
+        "relative_Z_transfer_error": 0.0,
+        "cutoff_max_difference": 1.1102230246251565e-16,
+        "omitted_Z_fraction_upper": 1.417615287485065e-23,
+        "bit_balance_error": 1.5446013614014463e-16
+      },
+      {
+        "log_Z": 8.01730077599132,
+        "U": 12.74242608448458,
+        "F": -8.01730077599132,
+        "S": 20.7597268604759,
+        "U_site": 1.5928032605605724,
+        "max_site_sum_error": 0.0,
+        "prob_a": 0.44905756325697777,
+        "prob_m": 0.010880811450944364,
+        "prob_nontrivial_flux": 0.12591238474110555,
+        "mean_C2": 0.17615842547855104,
+        "node_four_bit_entropy": 2.5455012980672516,
+        "response": -4.336808689942018e-19,
+        "response_difference": 0.0,
+        "lam": 0.0,
+        "abs_U_derivative_error": 2.645705876602733e-11,
+        "relative_Z_transfer_error": 1.776356839400252e-15,
+        "cutoff_max_difference": 0.0,
+        "omitted_Z_fraction_upper": 1.4341278567657727e-47,
+        "bit_balance_error": 1.0320305245001397e-16
+      },
+      {
+        "log_Z": 8.015615283664712,
+        "U": 12.737295211662284,
+        "F": -8.015615283664712,
+        "S": 20.752910495326994,
+        "U_site": 1.5921619014577855,
+        "max_site_sum_error": 0.0,
+        "prob_a": 0.44871284328220945,
+        "prob_m": 0.010598035410368212,
+        "prob_nontrivial_flux": 0.12443787448401977,
+        "mean_C2": 0.1739840728697095,
+        "node_four_bit_entropy": 2.545430569817152,
+        "response": 0.0003638486451164385,
+        "response_difference": 0.0003638486456569723,
+        "lam": 0.5,
+        "abs_U_derivative_error": 3.3367086871294305e-11,
+        "relative_Z_transfer_error": 0.0,
+        "cutoff_max_difference": 2.7755575615628914e-17,
+        "omitted_Z_fraction_upper": 1.4341278567657727e-47,
+        "bit_balance_error": 1.5294140165443786e-16
+      }
+    ],
+    "probes": {
+      "rows": [
+        {
+          "word": "111111221212222222112121",
+          "lam": -0.5,
+          "N4": 4,
+          "arc_N4": 3,
+          "energy_with_pair_minus_neutral": 0.8333333333333333
+        },
+        {
+          "word": "111111221212222222112121",
+          "lam": 0.0,
+          "N4": 4,
+          "arc_N4": 3,
+          "energy_with_pair_minus_neutral": 1.3333333333333333
+        },
+        {
+          "word": "111111221212222222112121",
+          "lam": 0.5,
+          "N4": 4,
+          "arc_N4": 3,
+          "energy_with_pair_minus_neutral": 1.8333333333333333
+        },
+        {
+          "word": "111112111121222221222212",
+          "lam": -0.5,
+          "N4": 3,
+          "arc_N4": 2,
+          "energy_with_pair_minus_neutral": 1.0
+        },
+        {
+          "word": "111112111121222221222212",
+          "lam": 0.0,
+          "N4": 3,
+          "arc_N4": 2,
+          "energy_with_pair_minus_neutral": 1.3333333333333333
+        },
+        {
+          "word": "111112111121222221222212",
+          "lam": 0.5,
+          "N4": 3,
+          "arc_N4": 2,
+          "energy_with_pair_minus_neutral": 1.6666666666666665
+        }
+      ],
+      "comparisons": 3312,
+      "maximum_error": 0.0
+    },
+    "character_test": {
+      "grid": 31,
+      "pairs": 315,
+      "orthogonality_error": 9.199412379004533e-16,
+      "fusion_error": 1.031759061776853e-15
+    }
+  },
+  "controls": {
+    "native": [
+      [
+        {
+          "n": 0,
+          "L": 24,
+          "port_counts": [
+            12,
+            12,
+            0,
+            0
+          ],
+          "N4": 4,
+          "H_X": 28
+        },
+        {
+          "n": 1,
+          "L": 19,
+          "port_counts": [
+            12,
+            12,
+            0,
+            0
+          ],
+          "N4": 7,
+          "H_X": 26
+        },
+        {
+          "n": 2,
+          "L": 23,
+          "port_counts": [
+            12,
+            12,
+            0,
+            0
+          ],
+          "N4": 4,
+          "H_X": 27
+        }
+      ],
+      [
+        {
+          "n": 0,
+          "L": 24,
+          "port_counts": [
+            12,
+            12,
+            0,
+            0
+          ],
+          "N4": 3,
+          "H_X": 27
+        },
+        {
+          "n": 1,
+          "L": 19,
+          "port_counts": [
+            12,
+            12,
+            0,
+            0
+          ],
+          "N4": 8,
+          "H_X": 27
+        },
+        {
+          "n": 2,
+          "L": 24,
+          "port_counts": [
+            12,
+            12,
+            0,
+            0
+          ],
+          "N4": 3,
+          "H_X": 27
+        }
+      ]
+    ],
+    "shift": {
+      "histogram_delta_active_edges": {
+        "-1": 4,
+        "0": 13,
+        "1": 6,
+        "2": 1
+      },
+      "mean_delta_V_over_h_at_plus_half": "1/36",
+      "per_start_delta_active_edges": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    "fixed_charge_response": {
+      "-0.5": -0.0001736400543597197,
+      "0.0": 2.168404344971009e-19,
+      "0.5": 0.00014098139212899332
+    },
+    "first_native_step": {
+      "released_h": 2,
+      "minimum_nonzero_flux_energy_h": {
+        "-0.5": "31/6",
+        "0.0": "19/3",
+        "0.5": "15/2"
+      },
+      "uniform_exclusion_for_kappa_over_h_at_least": "1/8"
+    }
+  }
+}

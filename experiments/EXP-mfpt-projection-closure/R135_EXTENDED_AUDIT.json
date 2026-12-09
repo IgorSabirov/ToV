@@ -1,0 +1,431 @@
+{
+  "audit": "R135_SECOND_STEP_EVENTS_AND_CHANNEL_SUPPORT",
+  "source_commit": "vm-lab@008436d070a4fa31e43dc7e67975af12e8ad91b8",
+  "engine_source_commit": "vm-lab@008436d070a4fa31e43dc7e67975af12e8ad91b8",
+  "transition": "forward=transport(interact(state, eps), channels=len(eps))",
+  "initial_domain": "cyclic words over integer labels {0,1,2}; masks initially equal labels",
+  "exhaustive": {
+    "lengths": [
+      1,
+      7
+    ],
+    "words_tested": 3279,
+    "event_count_mismatches": 0,
+    "second_interaction_length_mismatches": 0,
+    "single_vs_two_channel_full_state_mismatches": 0,
+    "mask_support_violations": 0,
+    "maximum_mask_value_seen": 3
+  },
+  "seeded_random": {
+    "seed": 0,
+    "lengths": [
+      9,
+      12,
+      24,
+      40
+    ],
+    "words_per_length": 200,
+    "words_tested": 800,
+    "formula_vs_F2_length_mismatches": 0,
+    "single_vs_two_channel_full_state_mismatches": 0,
+    "mask_support_violations": 0
+  },
+  "witness_second_step_events": [
+    {
+      "word": "111111221212222222112121",
+      "L0": 24,
+      "L1": 19,
+      "predicted_merges": 1,
+      "observed_merges": 1,
+      "predicted_splits": 5,
+      "observed_splits": 5,
+      "L2_from_events": 23,
+      "L2_from_word_identity": 23,
+      "masks_after_F1": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "111112111121222221222212",
+      "L0": 24,
+      "L1": 19,
+      "predicted_merges": 0,
+      "observed_merges": 0,
+      "predicted_splits": 5,
+      "observed_splits": 5,
+      "L2_from_events": 24,
+      "L2_from_word_identity": 24,
+      "masks_after_F1": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "00121221",
+      "L0": 8,
+      "L1": 6,
+      "predicted_merges": 0,
+      "observed_merges": 0,
+      "predicted_splits": 2,
+      "observed_splits": 2,
+      "L2_from_events": 8,
+      "L2_from_word_identity": 8,
+      "masks_after_F1": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "word": "22121001",
+      "L0": 8,
+      "L1": 6,
+      "predicted_merges": 1,
+      "observed_merges": 1,
+      "predicted_splits": 2,
+      "observed_splits": 2,
+      "L2_from_events": 7,
+      "L2_from_word_identity": 7,
+      "masks_after_F1": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "channel2_activation_positive_control": {
+    "initial_masks": [
+      8,
+      4
+    ],
+    "two_channel_interaction_length": 1,
+    "two_channel_interaction_masks": [
+      12
+    ],
+    "one_channel_interaction_length": 2,
+    "one_channel_interaction_masks": [
+      8,
+      4
+    ],
+    "two_channel_forward_length": 1,
+    "two_channel_forward_masks": [
+      12
+    ],
+    "one_channel_forward_length": 2,
+    "one_channel_forward_masks": [
+      0,
+      0
+    ],
+    "distinguishes_second_channel": true
+  },
+  "witness_orbits": [
+    {
+      "word": "111111221212222222112121",
+      "lengths_F0_to_F4": [
+        24,
+        19,
+        23,
+        29,
+        32
+      ],
+      "raw_word_L2_formula": 23
+    },
+    {
+      "word": "111112111121222221222212",
+      "lengths_F0_to_F4": [
+        24,
+        19,
+        24,
+        29,
+        33
+      ],
+      "raw_word_L2_formula": 24
+    },
+    {
+      "word": "00121221",
+      "lengths_F0_to_F4": [
+        8,
+        6,
+        8,
+        9,
+        10
+      ],
+      "raw_word_L2_formula": 8
+    },
+    {
+      "word": "22121001",
+      "lengths_F0_to_F4": [
+        8,
+        6,
+        7,
+        9,
+        9
+      ],
+      "raw_word_L2_formula": 7
+    }
+  ],
+  "later_step_observation": {
+    "A_B_equal_length_after_F3": true,
+    "A_B_different_length_after_F4": true,
+    "warning": "The raw-word L2 identity is a two-step statement on the declared initial domain; it is not a recurrence on arbitrary structured post-F states."
+  },
+  "small_integer_21_21_search": {
+    "cyclic": {
+      "coefficient_range": [
+        -3,
+        3
+      ],
+      "basis_order": [
+        "12",
+        "21",
+        "212",
+        "121",
+        "2121",
+        "1212"
+      ],
+      "candidate_vectors_tested": 117649,
+      "vectors_returning_21_21": 406,
+      "first_8_hit_vectors": [
+        [
+          -3,
+          0,
+          1,
+          3,
+          -3,
+          3
+        ],
+        [
+          -3,
+          0,
+          1,
+          3,
+          -2,
+          2
+        ],
+        [
+          -3,
+          0,
+          1,
+          3,
+          -1,
+          1
+        ],
+        [
+          -3,
+          0,
+          1,
+          3,
+          0,
+          0
+        ],
+        [
+          -3,
+          0,
+          1,
+          3,
+          1,
+          -1
+        ],
+        [
+          -3,
+          0,
+          1,
+          3,
+          2,
+          -2
+        ],
+        [
+          -3,
+          0,
+          1,
+          3,
+          3,
+          -3
+        ],
+        [
+          -3,
+          0,
+          2,
+          2,
+          -3,
+          3
+        ]
+      ]
+    },
+    "linear_nonoverlap": {
+      "coefficient_range": [
+        -3,
+        3
+      ],
+      "basis_order": [
+        "12",
+        "21",
+        "212",
+        "121",
+        "2121",
+        "1212"
+      ],
+      "candidate_vectors_tested": 117649,
+      "vectors_returning_21_21": 198,
+      "first_8_hit_vectors": [
+        [
+          -3,
+          0,
+          1,
+          3,
+          -1,
+          3
+        ],
+        [
+          -3,
+          0,
+          2,
+          2,
+          0,
+          2
+        ],
+        [
+          -3,
+          0,
+          2,
+          3,
+          1,
+          0
+        ],
+        [
+          -3,
+          0,
+          3,
+          0,
+          0,
+          3
+        ],
+        [
+          -3,
+          0,
+          3,
+          1,
+          1,
+          1
+        ],
+        [
+          -3,
+          0,
+          3,
+          2,
+          2,
+          -1
+        ],
+        [
+          -3,
+          0,
+          3,
+          3,
+          3,
+          -3
+        ],
+        [
+          -3,
+          2,
+          -1,
+          2,
+          -3,
+          3
+        ]
+      ]
+    },
+    "linear_overlap": {
+      "coefficient_range": [
+        -3,
+        3
+      ],
+      "basis_order": [
+        "12",
+        "21",
+        "212",
+        "121",
+        "2121",
+        "1212"
+      ],
+      "candidate_vectors_tested": 117649,
+      "vectors_returning_21_21": 208,
+      "first_8_hit_vectors": [
+        [
+          -3,
+          -1,
+          3,
+          2,
+          -2,
+          3
+        ],
+        [
+          -3,
+          0,
+          1,
+          3,
+          -3,
+          3
+        ],
+        [
+          -3,
+          0,
+          2,
+          2,
+          -2,
+          2
+        ],
+        [
+          -3,
+          0,
+          3,
+          1,
+          -1,
+          1
+        ],
+        [
+          -3,
+          0,
+          3,
+          3,
+          0,
+          -3
+        ],
+        [
+          -3,
+          1,
+          0,
+          3,
+          -3,
+          2
+        ],
+        [
+          -3,
+          1,
+          1,
+          2,
+          -2,
+          1
+        ],
+        [
+          -3,
+          1,
+          2,
+          1,
+          -1,
+          0
+        ]
+      ]
+    }
+  },
+  "interpretation_limits": [
+    "The two-channel call eps=(1,-1) reduces exactly to eps=(1,) on the declared initial domain because masks remain in {0,1,2,3}; channel-2 bits 2 and 3 never occur.",
+    "The formula is verified for the second transition from raw ternary words, not asserted for F3 or later transitions.",
+    "The 21/21 search counts arbitrary coefficient vectors in a bounded six-statistic linear family; its hits are not candidate derivations and do not identify the missing source routine.",
+    "The full upstream vm-lab verify.py campaign is not rerun; the pinned transition primitives are locally executed."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "SRC-TIME03",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "27b931c71c9c17c3fc3657c5ac868d431ad883a4",
+  "path": "analysis/TIME_OBSERVER_AUDIT_20261128/EXPERIMENTS.md",
+  "pr": 235,
+  "sha256": "f0f19419ac23b7e498aac7d5d75fd48580326adf71e7b82be80966059acabacf",
+  "line_count": 46,
+  "excerpts": [
+    {
+      "lines": [
+        7,
+        8
+      ],
+      "file": "provenance/SRC-TIME03/7-8.txt",
+      "sha256": "7ce33046bc3dcc53aef2f7ce5ed9b1e32f3fb58cfc1b5a72e3878f0e8691b382"
+    },
+    {
+      "lines": [
+        11,
+        11
+      ],
+      "file": "provenance/SRC-TIME03/11-11.txt",
+      "sha256": "2d75dd88ec7ccf492861b614d5ddeacd384f3b06a2ec6904fa82f18b6a808d6a"
+    },
+    {
+      "lines": [
+        41,
+        41
+      ],
+      "file": "provenance/SRC-TIME03/41-41.txt",
+      "sha256": "67a30479b005302ddf26db1d667f31fb88f1d252f0369bbbbc682328c3190efc"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}

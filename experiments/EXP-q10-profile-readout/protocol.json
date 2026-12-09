@@ -1,0 +1,41 @@
+{
+  "id": "EXP-q10-profile-readout",
+  "version": 1,
+  "question_ids": [
+    "Q-04",
+    "Q-07"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130",
+    "SRC-CONE-CLOCK"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q10-profile-readout/calibration.py",
+    "experiments/EXP-q10-profile-readout/forecast.py",
+    "experiments/EXP-q10-profile-readout/instrument.py",
+    "experiments/EXP-q10-profile-readout/readout.py",
+    "requirements-ci.txt"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-profile-readout/PLAN.md",
+    "experiments/EXP-q10-profile-readout/areas.json",
+    "experiments/EXP-q10-profile-readout/forecasts.json",
+    "results/RUN-20261130-fe055dbb1d65/stdout.txt"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Плотности площади при встрече на d=2 и d=3 и при расхождении на d=3, четыре собственные отметки и D/C.",
+  "criterion": "На двух модельных калибровках три профиля различимы при четвёртом радиусе 1.60 и шаге 0.00001; нулевая связь, ранний четвёртый срез и искажённая запись дают предусмотренные контроли. Невязка независимых решений меньше 1e-9.",
+  "argument": "Восстановить длительности Q и I по приходам, уравнять конечную площадь подгонкой амплитуды для каждого профиля и проверить заранее зафиксированные прогнозы по синтетическим часам.",
+  "limit": "Синтетические повторы в заданном кинетическом и оптическом словаре. Физические площади, ошибки их регистрации, независимые тики и форма связи неизвестны.",
+  "next_test": "При штатном ходе записать три площади на именованных границах, затем на независимом повторе четыре тика с поздним четвёртым срезом. Учесть ошибки площадей и прибора."
+}

@@ -1,0 +1,109 @@
+name: TIME-03 immutable receipts
+on:
+  workflow_dispatch:
+  push:
+    branches: [research/plan-time03-clock-transfer-20261130]
+    paths:
+      - '.github/workflows/time03-receipts.yml'
+      - 'experiments/EXP-time03-clock-transfer/receipts/action.yml'
+      - 'experiments/EXP-time03-clock-transfer/receipts/capture.py'
+      - 'experiments/EXP-time03-clock-transfer/receipts/common.py'
+permissions:
+  contents: read
+jobs:
+  receipts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Receipt READY
+        uses: ./experiments/EXP-time03-clock-transfer/receipts
+        with:
+          event: READY
+      - name: Receipt E01
+        uses: ./experiments/EXP-time03-clock-transfer/receipts
+        with:
+          event: E01
+      - name: Receipt E02
+        uses: ./experiments/EXP-time03-clock-transfer/receipts
+        with:
+          event: E02
+      - name: Receipt E03
+        uses: ./experiments/EXP-time03-clock-transfer/receipts
+        with:
+          event: E03
+      - name: Receipt E04
+        uses: ./experiments/EXP-time03-clock-transfer/receipts
+        with:
+          event: E04
+      - name: Receipt E05
+        uses: ./experiments/EXP-time03-clock-transfer/receipts
+        with:
+          event: E05
+      - name: Read engineering decision
+        id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 experiments/EXP-time03-clock-transfer/receipts/capture.py gate
+      - name: Receipt M01
+        if: steps.gate.outputs.decision == 'GO'
+        uses: ./experiments/EXP-time03-clock-transfer/receipts
+        with:
+          event: M01
+      - name: Receipt M02
+        if: steps.gate.outputs.decision == 'GO'
+        uses: ./experiments/EXP-time03-clock-transfer/receipts
+        with:
+          event: M02
+      - name: Receipt M03
+        if: steps.gate.outputs.decision == 'GO'
+        uses: ./experiments/EXP-time03-clock-transfer/receipts
+        with:
+          event: M03
+      - name: Receipt M04
+        if: steps.gate.outputs.decision == 'GO'
+        uses: ./experiments/EXP-time03-clock-transfer/receipts
+        with:
+          event: M04
+      - name: Receipt M05
+        if: steps.gate.outputs.decision == 'GO'
+        uses: ./experiments/EXP-time03-clock-transfer/receipts
+        with:
+          event: M05
+      - name: Receipt M06
+        if: steps.gate.outputs.decision == 'GO'
+        uses: ./experiments/EXP-time03-clock-transfer/receipts
+        with:
+          event: M06
+      - name: Receipt M07
+        if: steps.gate.outputs.decision == 'GO'
+        uses: ./experiments/EXP-time03-clock-transfer/receipts
+        with:
+          event: M07
+      - name: Receipt M08
+        if: steps.gate.outputs.decision == 'GO'
+        uses: ./experiments/EXP-time03-clock-transfer/receipts
+        with:
+          event: M08
+      - name: Receipt M09
+        if: steps.gate.outputs.decision == 'GO'
+        uses: ./experiments/EXP-time03-clock-transfer/receipts
+        with:
+          event: M09
+      - name: Receipt M10
+        if: steps.gate.outputs.decision == 'GO'
+        uses: ./experiments/EXP-time03-clock-transfer/receipts
+        with:
+          event: M10
+      - name: Receipt M11
+        if: steps.gate.outputs.decision == 'GO'
+        uses: ./experiments/EXP-time03-clock-transfer/receipts
+        with:
+          event: M11
+      - name: Receipt M12
+        if: steps.gate.outputs.decision == 'GO'
+        uses: ./experiments/EXP-time03-clock-transfer/receipts
+        with:
+          event: M12

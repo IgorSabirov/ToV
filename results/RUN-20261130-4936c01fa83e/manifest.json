@@ -1,0 +1,472 @@
+{
+  "run_id": "RUN-20261130-4936c01fa83e",
+  "experiment_id": "EXP-q10-partner-memory",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "486ce775f8e4ef8315c464710fd7543efb078442",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q10-partner-memory/protocol.json",
+        "sha256": "a543eccf05a2f3c83dcfc40c0e470e42ae8199b9b5cd67efaa530c7c5f8c0776"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-memory/check.py",
+        "sha256": "32f72746e5ecf8d59b416501d4374e4a2f3f88a53b38c36f9a8d1e5fa8a6339f"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q10-meeting-pulse/native.py",
+        "sha256": "3b8206a293d29d70db4bdb53c12e34a476b52296397922de64e02a63c7efabbb"
+      },
+      {
+        "path": "experiments/EXP-q10-meeting-pulse/optics.py",
+        "sha256": "95d8c345215274a8bb8d15f29e34f2d437ed7b52dd8a083ca99c5ffb47310b64"
+      },
+      {
+        "path": "experiments/EXP-q10-lorentz/axis.py",
+        "sha256": "202ef9b51c07569c2559587058d0d9bdb6c9b606fe9ac00004e70fc8fd4cf82e"
+      },
+      {
+        "path": "experiments/EXP-q10-local-arrival/arrival.py",
+        "sha256": "54dff70b5830919823759c4fc1d1a5c075ef3f075c3760de34df0b351722a15b"
+      },
+      {
+        "path": "experiments/EXP-q10-lorentz/seams.py",
+        "sha256": "39d942e722b6933550d5970a75d60ad20dc5e8b0ee0973b4b5b8425a4fc4d7b5"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/check.py",
+        "sha256": "f107c4897709a6d39418f0a213caa0fa950b9edc26bfced3eb5c6afb1cd09c96"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      },
+      {
+        "path": "experiments/EXP-q10-local-arrival/check.py",
+        "sha256": "85a8bea4849c0188308d8e9b5486f26acc82ed1609a974104ab352179eabe165"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "a543eccf05a2f3c83dcfc40c0e470e42ae8199b9b5cd67efaa530c7c5f8c0776",
+    "config_path": "experiments/EXP-q10-partner-memory/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q10-partner-memory/PLAN.md",
+        "sha256": "d27e7952d43217c6402ef3f745bd66e4b2502ca82a8a7b00d07db0cc4ebc45ac"
+      },
+      {
+        "path": "results/RUN-20261130-fe055dbb1d65/stdout.txt",
+        "sha256": "f9cb02d9dbbddd746abe269d750ef577dc452f65d1948b2368802d3ae9e7abbc"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q10-partner-memory/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:03:08.085509+00:00",
+    "finished_at_utc": "2026-11-30T20:03:09.808269+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "named_gate": true,
+        "nearest_b1_memory": true,
+        "veto_included": true,
+        "instantaneous_collision": true,
+        "archived_optics": true,
+        "third_carrier_counterexample": true
+      },
+      "profile": "deep",
+      "census": {
+        "launch_veto": {
+          "directed_histories": 304,
+          "samples": 7600,
+          "positive": 816,
+          "onsets": 636,
+          "exits": 636
+        },
+        "two_joins": {
+          "directed_histories": 2896,
+          "samples": 72400,
+          "positive": 9042,
+          "onsets": 6430,
+          "exits": 6262
+        }
+      },
+      "archive_samples": 300,
+      "coincident_readings": [
+        {
+          "h": 9,
+          "phase": "Q",
+          "overlap": false,
+          "word": 3,
+          "reader_carrier": [
+            4,
+            1
+          ],
+          "local_kk": "9/64",
+          "global_kk": "9/32"
+        },
+        {
+          "h": 17,
+          "phase": "Q",
+          "overlap": true,
+          "word": 3,
+          "reader_carrier": [
+            4,
+            1
+          ],
+          "local_kk": "9/64",
+          "global_kk": "9/32"
+        }
+      ],
+      "local_optics": {
+        "d2_iq1.0": {
+          "onset": 1,
+          "exit": 2,
+          "first_pulse": {
+            "on": {
+              "u": 0.5039910224660803,
+              "area": 0.2500000000000001,
+              "slope": 0.9762812094883317
+            },
+            "off": {
+              "u": 1.0079820449321606,
+              "area": 0.9416797665653381,
+              "slope": 0.8802279876159208
+            }
+          },
+          "receivers": {
+            "1.1": {
+              "radii": [
+                0.2,
+                0.45,
+                0.75,
+                1.1
+              ],
+              "cut_u": [
+                0.20025084753607397,
+                0.4528974399812597,
+                0.765333566835808,
+                1.1576330782791058
+              ],
+              "proper_stamps": [
+                0.28319746446222266,
+                0.6404937019855522,
+                1.1344985940763883,
+                1.7547785846424433
+              ],
+              "D_over_C": 1.736038405737631,
+              "D_over_M": 1.2556150768887524
+            },
+            "1.6": {
+              "radii": [
+                0.2,
+                0.45,
+                0.75,
+                1.6
+              ],
+              "cut_u": [
+                0.20025084753607397,
+                0.4528974399812597,
+                0.765333566835808,
+                1.8036948439958513
+              ],
+              "proper_stamps": [
+                0.28319746446222266,
+                0.6404937019855522,
+                1.1344985940763883,
+                2.776291929049944
+              ],
+              "D_over_C": 4.595047925368527,
+              "D_over_M": 3.3234353773801657
+            }
+          }
+        },
+        "d2_iq0.125": {
+          "onset": 1,
+          "exit": 2,
+          "first_pulse": {
+            "on": {
+              "u": 0.5039910224660803,
+              "area": 0.2500000000000001,
+              "slope": 0.9762812094883317
+            },
+            "off": {
+              "u": 0.5669899002743404,
+              "area": 0.3149884841910735,
+              "slope": 0.9676622119414857
+            }
+          },
+          "receivers": {
+            "1.1": {
+              "radii": [
+                0.2,
+                0.45,
+                0.75,
+                1.1
+              ],
+              "cut_u": [
+                0.20025084753607397,
+                0.4528974399812597,
+                0.7644181808032059,
+                1.1481375863128214
+              ],
+              "proper_stamps": [
+                0.28319746446222266,
+                0.6404937019855522,
+                1.1330512416757244,
+                1.7397648935837986
+              ],
+              "D_over_C": 1.698068964044042,
+              "D_over_M": 1.2317619831577615
+            },
+            "1.6": {
+              "radii": [
+                0.2,
+                0.45,
+                0.75,
+                1.6
+              ],
+              "cut_u": [
+                0.20025084753607397,
+                0.4528974399812597,
+                0.7644181808032059,
+                1.7714395589992646
+              ],
+              "proper_stamps": [
+                0.28319746446222266,
+                0.6404937019855522,
+                1.1330512416757244,
+                2.7252918454664092
+              ],
+              "D_over_C": 4.45635983974424,
+              "D_over_M": 3.2325981748086403
+            }
+          }
+        },
+        "d3_iq1.0": {
+          "onset": 3,
+          "exit": 5,
+          "first_pulse": {
+            "on": {
+              "u": 1.511973067398241,
+              "area": 1.9775390625000007,
+              "slope": 0.7932284827092694
+            },
+            "off": {
+              "u": 2.5199551123304014,
+              "area": 3.8891239250002565,
+              "slope": 0.3026188744990187
+            }
+          },
+          "receivers": {
+            "1.1": {
+              "radii": [
+                0.2,
+                0.45,
+                0.75,
+                1.1
+              ],
+              "cut_u": [
+                0.20025084753607397,
+                0.4528974399812597,
+                0.7638516387100515,
+                1.1465201979610802
+              ],
+              "proper_stamps": [
+                0.28319746446222266,
+                0.6404937019855522,
+                1.1321554599733608,
+                1.737207578057535
+              ],
+              "D_over_C": 1.69341866647747,
+              "D_over_M": 1.230626763733732
+            },
+            "1.6": {
+              "radii": [
+                0.2,
+                0.45,
+                0.75,
+                1.6
+              ],
+              "cut_u": [
+                0.20025084753607397,
+                0.4528974399812597,
+                0.7638516387100515,
+                1.774185607667131
+              ],
+              "proper_stamps": [
+                0.28319746446222266,
+                0.6404937019855522,
+                1.1321554599733608,
+                2.7296337296444735
+              ],
+              "D_over_C": 4.471019008608525,
+              "D_over_M": 3.2491407837148167
+            }
+          }
+        },
+        "d3_iq0.125": {
+          "onset": 3,
+          "exit": 5,
+          "first_pulse": {
+            "on": {
+              "u": 1.0709809227404206,
+              "area": 1.067096497663457,
+              "slope": 0.8943821368341955
+            },
+            "off": {
+              "u": 1.637970823014761,
+              "area": 2.2086508559360842,
+              "slope": 0.6919951180636504
+            }
+          },
+          "receivers": {
+            "1.1": {
+              "radii": [
+                0.2,
+                0.45,
+                0.75,
+                1.1
+              ],
+              "cut_u": [
+                0.20025084753607397,
+                0.4528974399812597,
+                0.7638516387100515,
+                1.1468440189964204
+              ],
+              "proper_stamps": [
+                0.28319746446222266,
+                0.6404937019855522,
+                1.1321554599733608,
+                1.7377195840705093
+              ],
+              "D_over_C": 1.6948516678897532,
+              "D_over_M": 1.2316681422925808
+            },
+            "1.6": {
+              "radii": [
+                0.2,
+                0.45,
+                0.75,
+                1.6
+              ],
+              "cut_u": [
+                0.20025084753607397,
+                0.4528974399812597,
+                0.7638516387100515,
+                1.8084978583134497
+              ],
+              "proper_stamps": [
+                0.28319746446222266,
+                0.6404937019855522,
+                1.1321554599733608,
+                2.783886161488949
+              ],
+              "D_over_C": 4.622860607111036,
+              "D_over_M": 3.359485814547621
+            }
+          }
+        }
+      },
+      "max_difference_to_archive": 0.0,
+      "three_b1_control": [
+        {
+          "phase": "I",
+          "word": 3,
+          "signal": false,
+          "actual": false
+        },
+        {
+          "phase": "Q",
+          "word": 3,
+          "signal": true,
+          "actual": true
+        },
+        {
+          "phase": "I",
+          "word": 3,
+          "signal": true,
+          "actual": true
+        },
+        {
+          "phase": "Q",
+          "word": 3,
+          "signal": false,
+          "actual": false
+        },
+        {
+          "phase": "I",
+          "word": 3,
+          "signal": false,
+          "actual": false
+        },
+        {
+          "phase": "Q",
+          "word": 3,
+          "signal": true,
+          "actual": false
+        }
+      ],
+      "physical_source": null,
+      "physical_measurements": null
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "5025da102b106fb1272a514ba82cf91068c682b2815bcd87a49f179245286d7c"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Локальное решение и внутренний бит совпадают с проверкой по именам на каждом срезе всех направленных приготовлений, включая вето. Короткая оптическая серия воспроизводится до 1e-10. На трёх b₁ предъявлен отказ двоичного правила.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Читателю даны один бит начальной памяти, известная ориентация и обновление при штатном Q. Физическая память, связь с внешним лучом и длительность в секундах не зарегистрированы."
+    ],
+    "next_test": "Проверить, хранит ли собственная степень свободы порта бит принадлежности без внешней памяти и без изменения исследуемого материального хода."
+  }
+}

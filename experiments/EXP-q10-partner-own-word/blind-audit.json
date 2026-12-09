@@ -1,0 +1,1462 @@
+[
+  {
+    "prep": [
+      2,
+      [
+        1,
+        1,
+        1,
+        10,
+        5,
+        10
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        3,
+        3
+      ],
+      "A"
+    ],
+    "totals": {
+      "unknown": 1,
+      "correct_yes": 4,
+      "false_yes": 4,
+      "correct_no": 3,
+      "false_no": 4
+    },
+    "controls": {
+      "distance_only": {
+        "unknown": 1,
+        "false_no": 6,
+        "false_yes": 5,
+        "correct_no": 2,
+        "correct_yes": 2
+      },
+      "previous": {
+        "unknown": 3,
+        "false_yes": 5,
+        "correct_no": 2,
+        "correct_yes": 2,
+        "false_no": 4
+      }
+    },
+    "rows": [
+      {
+        "h": 1,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          3
+        ],
+        "encountered_b1": [
+          "atom",
+          3
+        ],
+        "prediction": null,
+        "truth": true,
+        "outcome": "unknown",
+        "distance_only": "unknown",
+        "previous": "unknown"
+      },
+      {
+        "h": 5,
+        "reader": [
+          "atom",
+          2
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": true,
+        "truth": true,
+        "outcome": "correct_yes",
+        "distance_only": "false_no",
+        "previous": "unknown"
+      },
+      {
+        "h": 6,
+        "reader": [
+          "atom",
+          2
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": true,
+        "truth": true,
+        "outcome": "correct_yes",
+        "distance_only": "false_no",
+        "previous": "unknown"
+      },
+      {
+        "h": 9,
+        "reader": [
+          "atom",
+          2
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          3
+        ],
+        "prediction": true,
+        "truth": false,
+        "outcome": "false_yes",
+        "distance_only": "false_yes",
+        "previous": "false_yes"
+      },
+      {
+        "h": 9,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          3
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": false,
+        "truth": false,
+        "outcome": "correct_no",
+        "distance_only": "false_yes",
+        "previous": "false_yes"
+      },
+      {
+        "h": 10,
+        "reader": [
+          "atom",
+          2
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          3
+        ],
+        "prediction": false,
+        "truth": false,
+        "outcome": "correct_no",
+        "distance_only": "correct_no",
+        "previous": "correct_no"
+      },
+      {
+        "h": 12,
+        "reader": [
+          "atom",
+          2
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          3
+        ],
+        "prediction": false,
+        "truth": false,
+        "outcome": "correct_no",
+        "distance_only": "correct_no",
+        "previous": "correct_no"
+      },
+      {
+        "h": 13,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          3
+        ],
+        "encountered_b1": [
+          "atom",
+          3
+        ],
+        "prediction": true,
+        "truth": true,
+        "outcome": "correct_yes",
+        "distance_only": "correct_yes",
+        "previous": "correct_yes"
+      },
+      {
+        "h": 19,
+        "reader": [
+          "atom",
+          2
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": false,
+        "truth": true,
+        "outcome": "false_no",
+        "distance_only": "false_no",
+        "previous": "false_no"
+      },
+      {
+        "h": 20,
+        "reader": [
+          "atom",
+          2
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": false,
+        "truth": true,
+        "outcome": "false_no",
+        "distance_only": "false_no",
+        "previous": "false_no"
+      },
+      {
+        "h": 21,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          3
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": true,
+        "truth": false,
+        "outcome": "false_yes",
+        "distance_only": "false_yes",
+        "previous": "false_yes"
+      },
+      {
+        "h": 22,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          3
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": true,
+        "truth": false,
+        "outcome": "false_yes",
+        "distance_only": "false_yes",
+        "previous": "false_yes"
+      },
+      {
+        "h": 27,
+        "reader": [
+          "atom",
+          2
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          3
+        ],
+        "prediction": true,
+        "truth": false,
+        "outcome": "false_yes",
+        "distance_only": "false_yes",
+        "previous": "false_yes"
+      },
+      {
+        "h": 29,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          3
+        ],
+        "encountered_b1": [
+          "atom",
+          3
+        ],
+        "prediction": false,
+        "truth": true,
+        "outcome": "false_no",
+        "distance_only": "false_no",
+        "previous": "false_no"
+      },
+      {
+        "h": 30,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          3
+        ],
+        "encountered_b1": [
+          "atom",
+          3
+        ],
+        "prediction": false,
+        "truth": true,
+        "outcome": "false_no",
+        "distance_only": "false_no",
+        "previous": "false_no"
+      },
+      {
+        "h": 32,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          3
+        ],
+        "encountered_b1": [
+          "atom",
+          3
+        ],
+        "prediction": true,
+        "truth": true,
+        "outcome": "correct_yes",
+        "distance_only": "correct_yes",
+        "previous": "correct_yes"
+      }
+    ]
+  },
+  {
+    "prep": [
+      3,
+      [
+        1,
+        5,
+        10,
+        1,
+        1,
+        2
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      "B"
+    ],
+    "totals": {
+      "correct_yes": 6,
+      "false_no": 3,
+      "correct_no": 2,
+      "false_yes": 4,
+      "unknown": 1
+    },
+    "controls": {
+      "distance_only": {
+        "correct_yes": 6,
+        "false_yes": 6,
+        "false_no": 3,
+        "unknown": 1
+      },
+      "previous": {
+        "correct_yes": 6,
+        "false_yes": 6,
+        "false_no": 3,
+        "unknown": 1
+      }
+    },
+    "rows": [
+      {
+        "h": 3,
+        "reader": [
+          "atom",
+          1
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": true,
+        "truth": true,
+        "outcome": "correct_yes",
+        "distance_only": "correct_yes",
+        "previous": "correct_yes"
+      },
+      {
+        "h": 3,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          2
+        ],
+        "encountered_b1": [
+          "atom",
+          2
+        ],
+        "prediction": false,
+        "truth": true,
+        "outcome": "false_no",
+        "distance_only": "correct_yes",
+        "previous": "correct_yes"
+      },
+      {
+        "h": 4,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          2
+        ],
+        "encountered_b1": [
+          "atom",
+          2
+        ],
+        "prediction": false,
+        "truth": true,
+        "outcome": "false_no",
+        "distance_only": "correct_yes",
+        "previous": "correct_yes"
+      },
+      {
+        "h": 9,
+        "reader": [
+          "atom",
+          1
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          2
+        ],
+        "prediction": false,
+        "truth": false,
+        "outcome": "correct_no",
+        "distance_only": "false_yes",
+        "previous": "false_yes"
+      },
+      {
+        "h": 9,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          2
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": true,
+        "truth": false,
+        "outcome": "false_yes",
+        "distance_only": "false_yes",
+        "previous": "false_yes"
+      },
+      {
+        "h": 10,
+        "reader": [
+          "atom",
+          1
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          2
+        ],
+        "prediction": false,
+        "truth": false,
+        "outcome": "correct_no",
+        "distance_only": "false_yes",
+        "previous": "false_yes"
+      },
+      {
+        "h": 10,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          2
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": true,
+        "truth": false,
+        "outcome": "false_yes",
+        "distance_only": "false_yes",
+        "previous": "false_yes"
+      },
+      {
+        "h": 15,
+        "reader": [
+          "atom",
+          1
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": true,
+        "truth": true,
+        "outcome": "correct_yes",
+        "distance_only": "correct_yes",
+        "previous": "correct_yes"
+      },
+      {
+        "h": 16,
+        "reader": [
+          "atom",
+          1
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": true,
+        "truth": true,
+        "outcome": "correct_yes",
+        "distance_only": "correct_yes",
+        "previous": "correct_yes"
+      },
+      {
+        "h": 17,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          2
+        ],
+        "encountered_b1": [
+          "atom",
+          2
+        ],
+        "prediction": true,
+        "truth": true,
+        "outcome": "correct_yes",
+        "distance_only": "false_no",
+        "previous": "false_no"
+      },
+      {
+        "h": 18,
+        "reader": [
+          "atom",
+          1
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": false,
+        "truth": true,
+        "outcome": "false_no",
+        "distance_only": "false_no",
+        "previous": "false_no"
+      },
+      {
+        "h": 18,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          2
+        ],
+        "encountered_b1": [
+          "atom",
+          2
+        ],
+        "prediction": true,
+        "truth": true,
+        "outcome": "correct_yes",
+        "distance_only": "false_no",
+        "previous": "false_no"
+      },
+      {
+        "h": 23,
+        "reader": [
+          "atom",
+          1
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          2
+        ],
+        "prediction": null,
+        "truth": false,
+        "outcome": "unknown",
+        "distance_only": "unknown",
+        "previous": "unknown"
+      },
+      {
+        "h": 23,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          2
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": true,
+        "truth": false,
+        "outcome": "false_yes",
+        "distance_only": "false_yes",
+        "previous": "false_yes"
+      },
+      {
+        "h": 24,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          2
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": true,
+        "truth": false,
+        "outcome": "false_yes",
+        "distance_only": "false_yes",
+        "previous": "false_yes"
+      },
+      {
+        "h": 29,
+        "reader": [
+          "atom",
+          1
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": true,
+        "truth": true,
+        "outcome": "correct_yes",
+        "distance_only": "correct_yes",
+        "previous": "correct_yes"
+      }
+    ]
+  },
+  {
+    "prep": [
+      2,
+      [
+        5,
+        1,
+        13,
+        2,
+        5,
+        2
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        3
+      ],
+      "A"
+    ],
+    "totals": {
+      "false_yes": 3,
+      "correct_no": 5,
+      "false_no": 3,
+      "unknown": 5
+    },
+    "controls": {
+      "distance_only": {
+        "false_yes": 3,
+        "correct_no": 5,
+        "false_no": 3,
+        "unknown": 5
+      },
+      "previous": {
+        "false_yes": 4,
+        "false_no": 3,
+        "correct_no": 5,
+        "unknown": 4
+      }
+    },
+    "rows": [
+      {
+        "h": 0,
+        "reader": [
+          "atom",
+          2
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          3
+        ],
+        "prediction": true,
+        "truth": false,
+        "outcome": "false_yes",
+        "distance_only": "false_yes",
+        "previous": "false_yes"
+      },
+      {
+        "h": 0,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          3
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": false,
+        "truth": false,
+        "outcome": "correct_no",
+        "distance_only": "correct_no",
+        "previous": "false_yes"
+      },
+      {
+        "h": 1,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          3
+        ],
+        "encountered_b1": [
+          "atom",
+          3
+        ],
+        "prediction": false,
+        "truth": true,
+        "outcome": "false_no",
+        "distance_only": "false_no",
+        "previous": "false_no"
+      },
+      {
+        "h": 5,
+        "reader": [
+          "atom",
+          2
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": false,
+        "truth": true,
+        "outcome": "false_no",
+        "distance_only": "false_no",
+        "previous": "false_no"
+      },
+      {
+        "h": 7,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          3
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": false,
+        "truth": false,
+        "outcome": "correct_no",
+        "distance_only": "correct_no",
+        "previous": "correct_no"
+      },
+      {
+        "h": 9,
+        "reader": [
+          "atom",
+          2
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          3
+        ],
+        "prediction": true,
+        "truth": false,
+        "outcome": "false_yes",
+        "distance_only": "false_yes",
+        "previous": "false_yes"
+      },
+      {
+        "h": 10,
+        "reader": [
+          "atom",
+          2
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          3
+        ],
+        "prediction": true,
+        "truth": false,
+        "outcome": "false_yes",
+        "distance_only": "false_yes",
+        "previous": "false_yes"
+      },
+      {
+        "h": 12,
+        "reader": [
+          "atom",
+          2
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          3
+        ],
+        "prediction": false,
+        "truth": false,
+        "outcome": "correct_no",
+        "distance_only": "correct_no",
+        "previous": "correct_no"
+      },
+      {
+        "h": 13,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          3
+        ],
+        "encountered_b1": [
+          "atom",
+          3
+        ],
+        "prediction": null,
+        "truth": true,
+        "outcome": "unknown",
+        "distance_only": "unknown",
+        "previous": "unknown"
+      },
+      {
+        "h": 14,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          3
+        ],
+        "encountered_b1": [
+          "atom",
+          3
+        ],
+        "prediction": null,
+        "truth": true,
+        "outcome": "unknown",
+        "distance_only": "unknown",
+        "previous": "unknown"
+      },
+      {
+        "h": 19,
+        "reader": [
+          "atom",
+          2
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": false,
+        "truth": true,
+        "outcome": "false_no",
+        "distance_only": "false_no",
+        "previous": "false_no"
+      },
+      {
+        "h": 21,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          3
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": null,
+        "truth": false,
+        "outcome": "unknown",
+        "distance_only": "unknown",
+        "previous": "unknown"
+      },
+      {
+        "h": 22,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          3
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": null,
+        "truth": false,
+        "outcome": "unknown",
+        "distance_only": "unknown",
+        "previous": "unknown"
+      },
+      {
+        "h": 24,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          3
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": null,
+        "truth": false,
+        "outcome": "unknown",
+        "distance_only": "unknown",
+        "previous": "correct_no"
+      },
+      {
+        "h": 25,
+        "reader": [
+          "atom",
+          2
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          3
+        ],
+        "prediction": false,
+        "truth": false,
+        "outcome": "correct_no",
+        "distance_only": "correct_no",
+        "previous": "correct_no"
+      },
+      {
+        "h": 26,
+        "reader": [
+          "atom",
+          2
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          3
+        ],
+        "prediction": false,
+        "truth": false,
+        "outcome": "correct_no",
+        "distance_only": "correct_no",
+        "previous": "correct_no"
+      }
+    ]
+  },
+  {
+    "prep": [
+      3,
+      [
+        13,
+        5,
+        2,
+        1,
+        5,
+        2
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        3
+      ],
+      "A"
+    ],
+    "totals": {
+      "correct_no": 6,
+      "correct_yes": 6,
+      "false_no": 2,
+      "false_yes": 2
+    },
+    "controls": {
+      "distance_only": {
+        "correct_no": 6,
+        "correct_yes": 6,
+        "false_no": 2,
+        "false_yes": 2
+      },
+      "previous": {
+        "correct_no": 6,
+        "correct_yes": 6,
+        "false_no": 2,
+        "false_yes": 2
+      }
+    },
+    "rows": [
+      {
+        "h": 0,
+        "reader": [
+          "atom",
+          1
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          2
+        ],
+        "prediction": false,
+        "truth": false,
+        "outcome": "correct_no",
+        "distance_only": "correct_no",
+        "previous": "correct_no"
+      },
+      {
+        "h": 0,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          2
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": false,
+        "truth": false,
+        "outcome": "correct_no",
+        "distance_only": "correct_no",
+        "previous": "correct_no"
+      },
+      {
+        "h": 3,
+        "reader": [
+          "atom",
+          1
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": true,
+        "truth": true,
+        "outcome": "correct_yes",
+        "distance_only": "correct_yes",
+        "previous": "correct_yes"
+      },
+      {
+        "h": 3,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          2
+        ],
+        "encountered_b1": [
+          "atom",
+          2
+        ],
+        "prediction": false,
+        "truth": true,
+        "outcome": "false_no",
+        "distance_only": "false_no",
+        "previous": "false_no"
+      },
+      {
+        "h": 4,
+        "reader": [
+          "atom",
+          1
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": true,
+        "truth": true,
+        "outcome": "correct_yes",
+        "distance_only": "correct_yes",
+        "previous": "correct_yes"
+      },
+      {
+        "h": 4,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          2
+        ],
+        "encountered_b1": [
+          "atom",
+          2
+        ],
+        "prediction": false,
+        "truth": true,
+        "outcome": "false_no",
+        "distance_only": "false_no",
+        "previous": "false_no"
+      },
+      {
+        "h": 9,
+        "reader": [
+          "atom",
+          1
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          2
+        ],
+        "prediction": true,
+        "truth": false,
+        "outcome": "false_yes",
+        "distance_only": "false_yes",
+        "previous": "false_yes"
+      },
+      {
+        "h": 9,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          2
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": false,
+        "truth": false,
+        "outcome": "correct_no",
+        "distance_only": "correct_no",
+        "previous": "correct_no"
+      },
+      {
+        "h": 10,
+        "reader": [
+          "atom",
+          1
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          2
+        ],
+        "prediction": true,
+        "truth": false,
+        "outcome": "false_yes",
+        "distance_only": "false_yes",
+        "previous": "false_yes"
+      },
+      {
+        "h": 10,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          2
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": false,
+        "truth": false,
+        "outcome": "correct_no",
+        "distance_only": "correct_no",
+        "previous": "correct_no"
+      },
+      {
+        "h": 17,
+        "reader": [
+          "atom",
+          1
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": true,
+        "truth": true,
+        "outcome": "correct_yes",
+        "distance_only": "correct_yes",
+        "previous": "correct_yes"
+      },
+      {
+        "h": 17,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          2
+        ],
+        "encountered_b1": [
+          "atom",
+          2
+        ],
+        "prediction": true,
+        "truth": true,
+        "outcome": "correct_yes",
+        "distance_only": "correct_yes",
+        "previous": "correct_yes"
+      },
+      {
+        "h": 21,
+        "reader": [
+          "atom",
+          1
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          2
+        ],
+        "prediction": false,
+        "truth": false,
+        "outcome": "correct_no",
+        "distance_only": "correct_no",
+        "previous": "correct_no"
+      },
+      {
+        "h": 21,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          2
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": false,
+        "truth": false,
+        "outcome": "correct_no",
+        "distance_only": "correct_no",
+        "previous": "correct_no"
+      },
+      {
+        "h": 27,
+        "reader": [
+          "atom",
+          4
+        ],
+        "target": [
+          "atom",
+          2
+        ],
+        "encountered_b1": [
+          "atom",
+          2
+        ],
+        "prediction": true,
+        "truth": true,
+        "outcome": "correct_yes",
+        "distance_only": "correct_yes",
+        "previous": "correct_yes"
+      },
+      {
+        "h": 29,
+        "reader": [
+          "atom",
+          1
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_b1": [
+          "atom",
+          5
+        ],
+        "prediction": true,
+        "truth": true,
+        "outcome": "correct_yes",
+        "distance_only": "correct_yes",
+        "previous": "correct_yes"
+      }
+    ]
+  }
+]

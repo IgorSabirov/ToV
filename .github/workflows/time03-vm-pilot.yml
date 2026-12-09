@@ -1,0 +1,67 @@
+name: TIME-03 two-VM pilot
+on:
+  push:
+    branches: [research/plan-time03-clock-transfer-20261130]
+    paths:
+      - '.github/workflows/time03-vm-pilot.yml'
+      - 'experiments/EXP-time03-clock-transfer/vm_probe.py'
+permissions:
+  contents: read
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Describe guest clock
+        run: python3 experiments/EXP-time03-clock-transfer/vm_probe.py describe
+      - name: TIME03 event 01
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 experiments/EXP-time03-clock-transfer/vm_probe.py 1
+      - name: TIME03 event 02
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 experiments/EXP-time03-clock-transfer/vm_probe.py 2
+      - name: TIME03 event 03
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 experiments/EXP-time03-clock-transfer/vm_probe.py 3
+      - name: TIME03 event 04
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 experiments/EXP-time03-clock-transfer/vm_probe.py 4
+      - name: TIME03 event 05
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 experiments/EXP-time03-clock-transfer/vm_probe.py 5
+      - name: TIME03 event 06
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 experiments/EXP-time03-clock-transfer/vm_probe.py 6
+      - name: TIME03 event 07
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 experiments/EXP-time03-clock-transfer/vm_probe.py 7
+      - name: TIME03 event 08
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 experiments/EXP-time03-clock-transfer/vm_probe.py 8
+      - name: TIME03 event 09
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 experiments/EXP-time03-clock-transfer/vm_probe.py 9
+      - name: TIME03 event 10
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 experiments/EXP-time03-clock-transfer/vm_probe.py 10
+      - name: TIME03 event 11
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 experiments/EXP-time03-clock-transfer/vm_probe.py 11
+      - name: TIME03 event 12
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 experiments/EXP-time03-clock-transfer/vm_probe.py 12

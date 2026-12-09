@@ -28,4 +28,7 @@ if __name__ == '__main__':
         spec=json.loads(p.read_text())
         if affected(spec,paths):
             print('Testing '+spec['id'],flush=True)
-            subprocess.run([sys.executable,'tools/reproduce.py',spec['id'],'--profile','fast'],check=True)
+            profile=spec.get('pr_profile','fast')
+            if profile not in spec.get('profiles', []):
+                sys.exit('Invalid pr_profile for '+spec['id'])
+            subprocess.run([sys.executable,'tools/reproduce.py',spec['id'],'--profile',profile],check=True)

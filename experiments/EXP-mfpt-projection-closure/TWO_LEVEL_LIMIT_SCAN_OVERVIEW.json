@@ -1,0 +1,49 @@
+{
+  "record": "MFPT_ENDPOINT_TWO_LEVEL_LIMIT_N2_TO_N8",
+  "status": "PASS_WITH_SCOPE_LIMITS",
+  "conclusion": "No uniform convergence of the full open-system endpoint Schur operator and memory kernel to the static E=0 two-level Feshbach surrogate is established over N=2..8. N=2 is exact by construction; the finite scan shows a nonzero static error plateau at high detuning and large mismatches in frequency/time-resolved response.",
+  "model": {
+    "N_values": [2, 3, 4, 5, 6, 7, 8],
+    "J": 1.0,
+    "gamma_values": [0.0001, 0.01, 0.05, 0.2, 1.0],
+    "kappa": "gamma/2",
+    "onsite": "[0, Delta, ..., Delta, 0]",
+    "projection_P": "two endpoint populations |0><0| and |N-1><N-1|",
+    "projection_Q": "all remaining N^2-2 Liouville components including mediator populations and all coherences",
+    "two_level_reference": "static Hilbert-space Feshbach reduction at E=0; apply endpoint dephasing and terminal sink afterwards; not exact dissipative elimination"
+  },
+  "scan": {
+    "case_count": 215,
+    "frequency_rows": 16340,
+    "frequency_u": "0 plus 37 log-spaced values from 1e-6 to 1e3 on positive real and imaginary s/J axes",
+    "kernel_rows": 108360,
+    "time": "Jt=0..20 step 0.05 plus 101 log points t/tau_full=1e-6..1e2 and anchors 0.1, 1, 3"
+  },
+  "assertions": {
+    "N2_exact_control": true,
+    "Q_eigenbasis_condition_number_max": 17.28751255306445,
+    "all_frequency_and_kernel_samples_finite": true,
+    "all_full_and_two_level_generators_stable": true,
+    "modal_envelope_max_violation": 7.771561172376096e-16,
+    "spectral_K_vs_direct_expm_max_relative_error_over_K0": 7.202360449956871e-14
+  },
+  "delta6_gamma0p01": [
+    {"N": 3, "J_eff_abs": 0.16666666666666666, "L_eff_s0_relative_error": 0.04754268452839585, "L_eff_max_relative_error_on_frequency_grid": 1.0917982078789803, "K_N0_over_K_20": 18.0, "K_normalized_shape_max_distance_on_time_grid": 1.881842082860599},
+    {"N": 4, "J_eff_abs": 0.02857142857142857, "L_eff_s0_relative_error": 0.09814927994880672, "L_eff_max_relative_error_on_frequency_grid": 1.0493850966295604, "K_N0_over_K_20": 612.5, "K_normalized_shape_max_distance_on_time_grid": 1.9169153103792047},
+    {"N": 5, "J_eff_abs": 0.004901960784313725, "L_eff_s0_relative_error": 0.04894886116246826, "L_eff_max_relative_error_on_frequency_grid": 0.9999510476412689, "K_N0_over_K_20": 20807.999999999996, "K_normalized_shape_max_distance_on_time_grid": 1.8818504688538495},
+    {"N": 6, "J_eff_abs": 0.0008410428931875525, "L_eff_s0_relative_error": 0.10844454442536763, "L_eff_max_relative_error_on_frequency_grid": 0.9999889850188267, "K_N0_over_K_20": 706860.5000000002, "K_normalized_shape_max_distance_on_time_grid": 1.8664157666632955},
+    {"N": 7, "J_eff_abs": 0.00014430014430014427, "L_eff_s0_relative_error": 0.11866125223081134, "L_eff_max_relative_error_on_frequency_grid": 0.9998499878585023, "K_N0_over_K_20": 24012450.0, "K_normalized_shape_max_distance_on_time_grid": 1.8664229901922495},
+    {"N": 8, "J_eff_abs": 2.475799064147954e-05, "L_eff_s0_relative_error": 0.11901782975328311, "L_eff_max_relative_error_on_frequency_grid": 0.9999947583012214, "K_N0_over_K_20": 815716440.4999999, "K_normalized_shape_max_distance_on_time_grid": 1.8664230735192495}
+  ],
+  "selected_static_error_s0_gamma_0p01": [
+    {"Delta": 2, "N": [2,3,4,5,6,7,8], "L_eff_s0_relative_error": [0.0,0.31030210159204774,0.6509755875659615,0.8494725330138165,0.9411857216385318,0.9780231922135145,0.9913428256342743]},
+    {"Delta": 6, "N": [3,4,5,6,7,8], "L_eff_s0_relative_error": [0.04754268452839585,0.09814927994880672,0.04894886116246826,0.10844454442536763,0.11866125223081134,0.11901782975328311]},
+    {"Delta": 10, "N": [3,4,5,6,7,8], "L_eff_s0_relative_error": [0.017600957111818086,0.028277259686131668,0.038901305040329334,0.04382545384682556,0.04388912145435011,0.0438898739255011]}
+  ],
+  "max_errors": {
+    "N2_exact_control": 0.0,
+    "max_modal_envelope_violation": 7.771561172376096e-16,
+    "max_spectral_vs_direct_expm_over_K0": 7.202360449956871e-14,
+    "max_Q_eigenbasis_condition_number": 17.28751255306445
+  }
+}

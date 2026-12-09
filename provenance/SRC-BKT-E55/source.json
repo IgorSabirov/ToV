@@ -1,0 +1,28 @@
+{
+  "id": "SRC-BKT-E55",
+  "repository": "IgorSabirov/vm-lab",
+  "commit": "27b931c71c9c17c3fc3657c5ac868d431ad883a4",
+  "path": "analysis/BKT_SOUND_20261124/paired/REPEAT_BOXES.md",
+  "pr": 235,
+  "sha256": "b224742680f63d34ae4b51afe55202b892bb04eb5d3310388d44582a1dd63110",
+  "line_count": 30,
+  "excerpts": [
+    {
+      "lines": [
+        3,
+        14
+      ],
+      "file": "provenance/SRC-BKT-E55/3-14.txt",
+      "sha256": "1eab1be5a04a951a4a1a2cdba4397a889978e8d64a8dba16cafe9c420b4c7b3d"
+    },
+    {
+      "lines": [
+        22,
+        28
+      ],
+      "file": "provenance/SRC-BKT-E55/22-28.txt",
+      "sha256": "76d78cac2a3962f62fa75ac4803ef7218350a249986704f373980fc8e7ed1f81"
+    }
+  ],
+  "admission": "SOURCE_ONLY"
+}

@@ -1,0 +1,34 @@
+{
+  "engine": "SymPy 1.14.0",
+  "equation": "(kappa/2){P_sink,X}+i[H,X]=|0><0|",
+  "arithmetic": "exact symbolic rational functions; no floating point",
+  "N4": {
+    "energies": "[0,a,b,0]",
+    "tau_sites": [
+      "1/kappa+(a-b)^2/(J^2*kappa)+kappa/(4*J^2)+b^2*kappa/(4*J^4)+a^2*b^2*kappa/(4*J^6)",
+      "1/kappa+(a-b)^2/(J^2*kappa)+kappa/(4*J^2)+b^2*kappa/(4*J^4)",
+      "1/kappa+kappa/(4*J^2)",
+      "1/kappa"
+    ],
+    "formula_residuals": ["0","0","0","0"],
+    "profile_reversal_delta": [
+      "kappa*(a^2-b^2)/(4*J^4)",
+      "kappa*(a^2-b^2)/(4*J^4)",
+      "0",
+      "0"
+    ],
+    "reversal_identity_residuals": ["0","0","0","0"],
+    "leading_tau0_J_to_zero": "a^2*b^2*kappa/(4*J^6)",
+    "small_J_ratio_coefficient": "(b^2-a^2)/(a^2*b^2)"
+  },
+  "N3": {
+    "energies": "[0,D,0]",
+    "tau_sites": [
+      "1/kappa+kappa/(4*J^2)+D^2*kappa/(4*J^4)",
+      "1/kappa+kappa/(4*J^2)",
+      "1/kappa"
+    ],
+    "formula_residuals": ["0","0","0"]
+  },
+  "all_symbolic_identities_exact": true
+}

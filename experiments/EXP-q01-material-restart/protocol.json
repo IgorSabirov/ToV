@@ -1,0 +1,42 @@
+{
+  "id": "EXP-q01-material-restart",
+  "version": 1,
+  "question_ids": [
+    "Q-01"
+  ],
+  "package": "A",
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "data_paths": [
+    "experiments/EXP-q01-material-restart/PROTOCOL.md"
+  ],
+  "entry": "audit.py",
+  "code_paths": [
+    "experiments/EXP-q01-material-restart/restart.py",
+    "experiments/EXP-q01-missing-receipt/missing.py",
+    "experiments/EXP-q01-local-witness/witness.py",
+    "experiments/EXP-q01-confirm/confirm.py",
+    "experiments/EXP-q01-permission/permission.py",
+    "experiments/EXP-q01-signal/signal_trace.py",
+    "experiments/EXP-q01-exchange/exchange.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "observable": "Сырые пары на швах 15 и 0, местные очистки непрерывной памяти, измеренные начала нового цикла, записи пяти свежих квитанций и полный выход.",
+  "criterion": "При исполненном возврате обе истории A дают пять местных очисток, общее начало и точный контакт с 2h. При блокировке возврата все остаются в ожидании.",
+  "argument": "Удерживать те же объекты и материю, через полные Q сравнить исполнение, блокировку и задержку одной обратной перестановки, отдельно выключить новое физическое предложение.",
+  "limit": "Испытаны A и пара швов (13,0), постоянный Q, калиброванная фаза и задержки, исправное чтение и доставка нового предложения после разрыва. Правило контроллера является расширением. Физическая калибровка h открыта.",
+  "next_test": "Испытать потерю первого чтения нового предложения отдельным швом и проверить возможность общего начала без неоднозначности на целый оборот."
+}

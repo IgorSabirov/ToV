@@ -1,0 +1,55 @@
+{
+  "id": "EXP-q10-partner-origin",
+  "version": 1,
+  "question_ids": [
+    "Q-04",
+    "Q-07"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130",
+    "SRC-CONE-CLOCK"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q10-meeting-pulse/native.py",
+    "experiments/EXP-q10-meeting-pulse/optics.py",
+    "experiments/EXP-q10-lorentz/axis.py",
+    "experiments/EXP-q10-local-arrival/arrival.py",
+    "experiments/EXP-q10-lorentz/seams.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt",
+    "experiments/EXP-q10-local-arrival/check.py",
+    "experiments/EXP-q10-partner-memory/check.py",
+    "experiments/EXP-q10-partner-neighborhood/reader.py",
+    "experiments/EXP-q10-partner-neighborhood/check.py",
+    "experiments/EXP-q10-partner-momentum/readout.py",
+    "experiments/EXP-q10-partner-second-port/second_port.py",
+    "experiments/EXP-q10-partner-b2-structure/structure.py",
+    "experiments/EXP-q10-partner-b2-structure/empty_port.py",
+    "experiments/EXP-q10-partner-origin/origin.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-partner-origin/PLAN.md",
+    "experiments/EXP-q10-partner-b2-structure/empty-witness.json",
+    "experiments/EXP-q10-partner-second-port/lookup.json"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Восстановление принадлежности b₁ после добавления имени первоначального a₁ к именам и материальному срезу.",
+  "criterion": "Сверить прежнюю пару, ошибки переноса, заполнение таблицы и противоположные исходы при двух фиксированных именах.",
+  "argument": "Повторить предыдущую сетку, испытать новые импульсы без повторной калибровки и проверить найденные пары прямым переносом.",
+  "limit": "Конечные двухносительные приготовления. На исходной калибровочной орбите b₂(+2)=0 при каждом занятом собственном порту.",
+  "next_test": "Проверить условия достаточности двух исходных имён или наблюдаемый материальный признак, разделяющий полученную пару."
+}

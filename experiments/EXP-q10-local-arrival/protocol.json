@@ -1,0 +1,43 @@
+{
+  "id": "EXP-q10-local-arrival",
+  "version": 1,
+  "question_ids": [
+    "Q-04",
+    "Q-07"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130",
+    "SRC-CONE-CLOCK"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q10-local-arrival/arrival.py",
+    "experiments/EXP-q10-lorentz/seams.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-local-arrival/PLAN.md",
+    "experiments/EXP-q10-local-arrival/CALIBRATION.json",
+    "experiments/EXP-q10-local-arrival/PORT_TEST.md"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Первый общий именованный узел b₁ и встречного a₁, локальное чтение по окончании Q, регистр в узле и число полушагов от I₀.",
+  "criterion": "Для (1,1) проверяется предсказанный приход при d=3 на Q₁ после одной калибровки. Перебор сверяет локальное срабатывание с именованной встречей после каждого разрешённого запуска. Вето подсчитывается отдельно.",
+  "argument": "Провести точную трассировку нативных владельцев через I,Q, сравнить с чтением одного бита на читателе и с изменением только исходного импульса отправителя. Проверить ориентированное расстояние, повороты и переименования.",
+  "limit": "Один дискретный портовый читатель, две таблицы, два расположения на шестичленном кольце. Калибровка модельная, локального интерфейса с оптическим +x и независимого наблюдения площади и четырёх отметок нет.",
+  "next_test": "Связать это Q-событие с местным изменением среды на луче, учитывая восстановление исходного Tkk к моменту встречи при d=3. Затем одновременно зарегистрировать фактическую площадь и четыре отсчёта."
+}

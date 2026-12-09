@@ -1,0 +1,53 @@
+{
+  "calibration_word": [
+    1,
+    1,
+    5,
+    6,
+    5,
+    6
+  ],
+  "rearranged_word": [
+    1,
+    5,
+    6,
+    1,
+    5,
+    6
+  ],
+  "trial_word": [
+    1,
+    5,
+    2,
+    1,
+    5,
+    2
+  ],
+  "carriers": [
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      0
+    ]
+  ],
+  "radius_at_two_edges": 0.5,
+  "receiver_radii": [
+    0.2,
+    0.45,
+    0.75,
+    1.1
+  ],
+  "chi": 0.125,
+  "generator": "+x",
+  "W": 0,
+  "normalization": "c=8πG=1, h/V=1/16; initial slope 1 in port tetrad",
+  "physical_trial": {
+    "switch_event": null,
+    "area_density": null,
+    "probe_ticks": null
+  },
+  "scope": "Условный прогноз. Пустые измерительные поля не участвуют в вычислении."
+}

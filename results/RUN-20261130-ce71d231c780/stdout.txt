@@ -1,0 +1,4557 @@
+{
+  "assertions": {
+    "two_edge_calibration": true,
+    "heldout_three_edge": true,
+    "rotation_renaming": true,
+    "counterfactual_difference_at_crossing": true,
+    "temporary_source": true,
+    "local_sensor_on_every_accepted_case": true,
+    "verified_gap_recurrence": true
+  },
+  "profile": "deep",
+  "core": [
+    {
+      "mask": 1,
+      "distance": 2,
+      "direction": "forward",
+      "table": "A",
+      "first": 1,
+      "stage": "Q",
+      "number_Q": 1,
+      "local_first": 1,
+      "trace": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 1,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              3
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              3
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": true,
+          "size": 4,
+          "forward_gap": 0,
+          "Tkk": "9/32"
+        }
+      ],
+      "control": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            0
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 1,
+          "Tkk": "25/64"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              3
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              3
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              4,
+              0
+            ]
+          ],
+          "at_sender": [
+            4,
+            0
+          ],
+          "coincident": true,
+          "size": 4,
+          "forward_gap": 0,
+          "Tkk": "25/64"
+        }
+      ],
+      "first_local_difference": 1
+    },
+    {
+      "mask": 1,
+      "distance": 2,
+      "direction": "reverse",
+      "table": "A",
+      "first": 5,
+      "stage": "Q",
+      "number_Q": 3,
+      "local_first": 5,
+      "trace": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 3,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              5
+            ],
+            [
+              "l",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                1
+              ]
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 2,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 2,
+          "stage": "I",
+          "q_count": 1,
+          "sender": [
+            "l",
+            [
+              "atom",
+              0
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                1
+              ]
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 2,
+          "Tkk": "3/8"
+        },
+        {
+          "h": 3,
+          "stage": "Q",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "atom",
+            1
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 1,
+          "Tkk": "3/8"
+        },
+        {
+          "h": 4,
+          "stage": "I",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "atom",
+            1
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": false,
+          "size": 7,
+          "forward_gap": 1,
+          "Tkk": "21/64"
+        },
+        {
+          "h": 5,
+          "stage": "Q",
+          "q_count": 3,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "l",
+              [
+                "atom",
+                1
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "l",
+              [
+                "atom",
+                1
+              ]
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              3,
+              0
+            ]
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": true,
+          "size": 7,
+          "forward_gap": 0,
+          "Tkk": "21/64"
+        }
+      ],
+      "control": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            0
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 3,
+          "Tkk": "25/64"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              5
+            ],
+            [
+              "l",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                1
+              ]
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            4,
+            0
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 2,
+          "Tkk": "25/64"
+        },
+        {
+          "h": 2,
+          "stage": "I",
+          "q_count": 1,
+          "sender": [
+            "l",
+            [
+              "atom",
+              0
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                1
+              ]
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            -1
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 2,
+          "Tkk": "25/48"
+        },
+        {
+          "h": 3,
+          "stage": "Q",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "atom",
+            1
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            -1
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 1,
+          "Tkk": "25/48"
+        },
+        {
+          "h": 4,
+          "stage": "I",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "atom",
+            1
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            -1
+          ],
+          "coincident": false,
+          "size": 7,
+          "forward_gap": 1,
+          "Tkk": "91/192"
+        },
+        {
+          "h": 5,
+          "stage": "Q",
+          "q_count": 3,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "l",
+              [
+                "atom",
+                1
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "l",
+              [
+                "atom",
+                1
+              ]
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              3,
+              -1
+            ]
+          ],
+          "at_sender": [
+            3,
+            -1
+          ],
+          "coincident": true,
+          "size": 7,
+          "forward_gap": 0,
+          "Tkk": "91/192"
+        }
+      ],
+      "first_local_difference": 5
+    },
+    {
+      "mask": 1,
+      "distance": 2,
+      "direction": "forward",
+      "table": "B",
+      "first": 1,
+      "stage": "Q",
+      "number_Q": 1,
+      "local_first": 1,
+      "trace": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 1,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              3
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              3
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": true,
+          "size": 4,
+          "forward_gap": 0,
+          "Tkk": "9/32"
+        }
+      ],
+      "control": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            0
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 1,
+          "Tkk": "25/64"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              3
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              3
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              4,
+              0
+            ]
+          ],
+          "at_sender": [
+            4,
+            0
+          ],
+          "coincident": true,
+          "size": 4,
+          "forward_gap": 0,
+          "Tkk": "25/64"
+        }
+      ],
+      "first_local_difference": 1
+    },
+    {
+      "mask": 1,
+      "distance": 2,
+      "direction": "reverse",
+      "table": "B",
+      "first": 5,
+      "stage": "Q",
+      "number_Q": 3,
+      "local_first": 5,
+      "trace": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 3,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              5
+            ],
+            [
+              "l",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                1
+              ]
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 2,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 2,
+          "stage": "I",
+          "q_count": 1,
+          "sender": [
+            "l",
+            [
+              "atom",
+              0
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                1
+              ]
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 2,
+          "Tkk": "3/8"
+        },
+        {
+          "h": 3,
+          "stage": "Q",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "atom",
+            1
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 1,
+          "Tkk": "3/8"
+        },
+        {
+          "h": 4,
+          "stage": "I",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "atom",
+            1
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": false,
+          "size": 7,
+          "forward_gap": 1,
+          "Tkk": "21/64"
+        },
+        {
+          "h": 5,
+          "stage": "Q",
+          "q_count": 3,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "l",
+              [
+                "atom",
+                1
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "l",
+              [
+                "atom",
+                1
+              ]
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              3,
+              0
+            ]
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": true,
+          "size": 7,
+          "forward_gap": 0,
+          "Tkk": "21/64"
+        }
+      ],
+      "control": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            0
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 3,
+          "Tkk": "25/64"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              5
+            ],
+            [
+              "l",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                1
+              ]
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            4,
+            0
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 2,
+          "Tkk": "25/64"
+        },
+        {
+          "h": 2,
+          "stage": "I",
+          "q_count": 1,
+          "sender": [
+            "l",
+            [
+              "atom",
+              0
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                1
+              ]
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            -1
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 2,
+          "Tkk": "25/48"
+        },
+        {
+          "h": 3,
+          "stage": "Q",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "atom",
+            1
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            -1
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 1,
+          "Tkk": "25/48"
+        },
+        {
+          "h": 4,
+          "stage": "I",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "atom",
+            1
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            -1
+          ],
+          "coincident": false,
+          "size": 7,
+          "forward_gap": 1,
+          "Tkk": "91/192"
+        },
+        {
+          "h": 5,
+          "stage": "Q",
+          "q_count": 3,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "l",
+              [
+                "atom",
+                1
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "l",
+              [
+                "atom",
+                1
+              ]
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              3,
+              -1
+            ]
+          ],
+          "at_sender": [
+            3,
+            -1
+          ],
+          "coincident": true,
+          "size": 7,
+          "forward_gap": 0,
+          "Tkk": "91/192"
+        }
+      ],
+      "first_local_difference": 5
+    },
+    {
+      "mask": 1,
+      "distance": 3,
+      "direction": "forward",
+      "table": "A",
+      "first": 3,
+      "stage": "Q",
+      "number_Q": 2,
+      "local_first": 3,
+      "trace": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 2,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "l",
+              [
+                "atom",
+                3
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 1,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 2,
+          "stage": "I",
+          "q_count": 1,
+          "sender": [
+            "l",
+            [
+              "atom",
+              3
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 1,
+          "Tkk": "3/8"
+        },
+        {
+          "h": 3,
+          "stage": "Q",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              3,
+              0
+            ]
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": true,
+          "size": 6,
+          "forward_gap": 0,
+          "Tkk": "3/8"
+        }
+      ],
+      "control": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            0
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 2,
+          "Tkk": "25/64"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "l",
+              [
+                "atom",
+                3
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            4,
+            0
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 1,
+          "Tkk": "25/64"
+        },
+        {
+          "h": 2,
+          "stage": "I",
+          "q_count": 1,
+          "sender": [
+            "l",
+            [
+              "atom",
+              3
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            -1
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 1,
+          "Tkk": "25/48"
+        },
+        {
+          "h": 3,
+          "stage": "Q",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              3,
+              -1
+            ]
+          ],
+          "at_sender": [
+            3,
+            -1
+          ],
+          "coincident": true,
+          "size": 6,
+          "forward_gap": 0,
+          "Tkk": "25/48"
+        }
+      ],
+      "first_local_difference": 3
+    },
+    {
+      "mask": 1,
+      "distance": 3,
+      "direction": "reverse",
+      "table": "A",
+      "first": 3,
+      "stage": "Q",
+      "number_Q": 2,
+      "local_first": 3,
+      "trace": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 2,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              5
+            ],
+            [
+              "l",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "atom",
+              1
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 1,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 2,
+          "stage": "I",
+          "q_count": 1,
+          "sender": [
+            "l",
+            [
+              "atom",
+              0
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "atom",
+              1
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 1,
+          "Tkk": "3/8"
+        },
+        {
+          "h": 3,
+          "stage": "Q",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              3,
+              0
+            ]
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": true,
+          "size": 6,
+          "forward_gap": 0,
+          "Tkk": "3/8"
+        }
+      ],
+      "control": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            0
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 2,
+          "Tkk": "25/64"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              5
+            ],
+            [
+              "l",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "atom",
+              1
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            4,
+            0
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 1,
+          "Tkk": "25/64"
+        },
+        {
+          "h": 2,
+          "stage": "I",
+          "q_count": 1,
+          "sender": [
+            "l",
+            [
+              "atom",
+              0
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "atom",
+              1
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            -1
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 1,
+          "Tkk": "25/48"
+        },
+        {
+          "h": 3,
+          "stage": "Q",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              3,
+              -1
+            ]
+          ],
+          "at_sender": [
+            3,
+            -1
+          ],
+          "coincident": true,
+          "size": 6,
+          "forward_gap": 0,
+          "Tkk": "25/48"
+        }
+      ],
+      "first_local_difference": 3
+    },
+    {
+      "mask": 1,
+      "distance": 3,
+      "direction": "forward",
+      "table": "B",
+      "first": 3,
+      "stage": "Q",
+      "number_Q": 2,
+      "local_first": 3,
+      "trace": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 2,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "l",
+              [
+                "atom",
+                3
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 1,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 2,
+          "stage": "I",
+          "q_count": 1,
+          "sender": [
+            "l",
+            [
+              "atom",
+              3
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 1,
+          "Tkk": "3/8"
+        },
+        {
+          "h": 3,
+          "stage": "Q",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              3,
+              0
+            ]
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": true,
+          "size": 6,
+          "forward_gap": 0,
+          "Tkk": "3/8"
+        }
+      ],
+      "control": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            0
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 2,
+          "Tkk": "25/64"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "l",
+              [
+                "atom",
+                3
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            4,
+            0
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 1,
+          "Tkk": "25/64"
+        },
+        {
+          "h": 2,
+          "stage": "I",
+          "q_count": 1,
+          "sender": [
+            "l",
+            [
+              "atom",
+              3
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            -1
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 1,
+          "Tkk": "25/48"
+        },
+        {
+          "h": 3,
+          "stage": "Q",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              3,
+              -1
+            ]
+          ],
+          "at_sender": [
+            3,
+            -1
+          ],
+          "coincident": true,
+          "size": 6,
+          "forward_gap": 0,
+          "Tkk": "25/48"
+        }
+      ],
+      "first_local_difference": 3
+    },
+    {
+      "mask": 1,
+      "distance": 3,
+      "direction": "reverse",
+      "table": "B",
+      "first": 3,
+      "stage": "Q",
+      "number_Q": 2,
+      "local_first": 3,
+      "trace": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 2,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              5
+            ],
+            [
+              "l",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "atom",
+              1
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 1,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 2,
+          "stage": "I",
+          "q_count": 1,
+          "sender": [
+            "l",
+            [
+              "atom",
+              0
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "atom",
+              1
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 1,
+          "Tkk": "3/8"
+        },
+        {
+          "h": 3,
+          "stage": "Q",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              3,
+              0
+            ]
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": true,
+          "size": 6,
+          "forward_gap": 0,
+          "Tkk": "3/8"
+        }
+      ],
+      "control": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            0
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 2,
+          "Tkk": "25/64"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              5
+            ],
+            [
+              "l",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "atom",
+              1
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            4,
+            0
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 1,
+          "Tkk": "25/64"
+        },
+        {
+          "h": 2,
+          "stage": "I",
+          "q_count": 1,
+          "sender": [
+            "l",
+            [
+              "atom",
+              0
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "atom",
+              1
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            -1
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 1,
+          "Tkk": "25/48"
+        },
+        {
+          "h": 3,
+          "stage": "Q",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              3,
+              -1
+            ]
+          ],
+          "at_sender": [
+            3,
+            -1
+          ],
+          "coincident": true,
+          "size": 6,
+          "forward_gap": 0,
+          "Tkk": "25/48"
+        }
+      ],
+      "first_local_difference": 3
+    },
+    {
+      "mask": 5,
+      "distance": 2,
+      "direction": "forward",
+      "table": "A",
+      "first": 1,
+      "stage": "Q",
+      "number_Q": 1,
+      "local_first": 1,
+      "trace": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "at_reader": [
+            11,
+            [
+              4,
+              3
+            ]
+          ],
+          "at_sender": [
+            4,
+            3
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 1,
+          "Tkk": "17/32"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              3
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              3
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "at_reader": [
+            11,
+            [
+              4,
+              3
+            ]
+          ],
+          "at_sender": [
+            4,
+            3
+          ],
+          "coincident": true,
+          "size": 4,
+          "forward_gap": 0,
+          "Tkk": "17/32"
+        }
+      ]
+    },
+    {
+      "mask": 5,
+      "distance": 2,
+      "direction": "reverse",
+      "table": "A",
+      "first": 5,
+      "stage": "Q",
+      "number_Q": 3,
+      "local_first": 5,
+      "trace": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ],
+          "at_reader": [
+            11,
+            [
+              4,
+              3
+            ]
+          ],
+          "at_sender": [
+            4,
+            3
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 3,
+          "Tkk": "17/32"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              5
+            ],
+            [
+              "l",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                1
+              ]
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            4,
+            3
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 2,
+          "Tkk": "17/32"
+        },
+        {
+          "h": 2,
+          "stage": "I",
+          "q_count": 1,
+          "sender": [
+            "l",
+            [
+              "atom",
+              0
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                1
+              ]
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 2,
+          "Tkk": "3/8"
+        },
+        {
+          "h": 3,
+          "stage": "Q",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "atom",
+            1
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 1,
+          "Tkk": "3/8"
+        },
+        {
+          "h": 4,
+          "stage": "I",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "atom",
+            1
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": false,
+          "size": 7,
+          "forward_gap": 1,
+          "Tkk": "21/64"
+        },
+        {
+          "h": 5,
+          "stage": "Q",
+          "q_count": 3,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "l",
+              [
+                "atom",
+                1
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "l",
+              [
+                "atom",
+                1
+              ]
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              3,
+              0
+            ]
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": true,
+          "size": 7,
+          "forward_gap": 0,
+          "Tkk": "21/64"
+        }
+      ]
+    },
+    {
+      "mask": 5,
+      "distance": 2,
+      "direction": "forward",
+      "table": "B",
+      "first": 1,
+      "stage": "Q",
+      "number_Q": 1,
+      "local_first": 1,
+      "trace": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "at_reader": [
+            7,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 1,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              3
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              3
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "at_reader": [
+            7,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": true,
+          "size": 4,
+          "forward_gap": 0,
+          "Tkk": "9/32"
+        }
+      ]
+    },
+    {
+      "mask": 5,
+      "distance": 2,
+      "direction": "reverse",
+      "table": "B",
+      "first": 5,
+      "stage": "Q",
+      "number_Q": 3,
+      "local_first": 5,
+      "trace": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "atom",
+              3
+            ]
+          ],
+          "at_reader": [
+            7,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 3,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              5
+            ],
+            [
+              "l",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                1
+              ]
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "at_reader": [
+            5,
+            null
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 2,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 2,
+          "stage": "I",
+          "q_count": 1,
+          "sender": [
+            "l",
+            [
+              "atom",
+              0
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                1
+              ]
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "at_reader": [
+            5,
+            null
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 2,
+          "Tkk": "3/8"
+        },
+        {
+          "h": 3,
+          "stage": "Q",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "atom",
+            1
+          ],
+          "at_reader": [
+            5,
+            null
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 1,
+          "Tkk": "3/8"
+        },
+        {
+          "h": 4,
+          "stage": "I",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "atom",
+            1
+          ],
+          "at_reader": [
+            5,
+            null
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": false,
+          "size": 7,
+          "forward_gap": 1,
+          "Tkk": "21/64"
+        },
+        {
+          "h": 5,
+          "stage": "Q",
+          "q_count": 3,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "l",
+              [
+                "atom",
+                1
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "l",
+              [
+                "atom",
+                1
+              ]
+            ]
+          ],
+          "at_reader": [
+            7,
+            [
+              3,
+              0
+            ]
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": true,
+          "size": 7,
+          "forward_gap": 0,
+          "Tkk": "21/64"
+        }
+      ]
+    },
+    {
+      "mask": 5,
+      "distance": 3,
+      "direction": "forward",
+      "table": "A",
+      "first": 3,
+      "stage": "Q",
+      "number_Q": 2,
+      "local_first": 3,
+      "trace": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "at_reader": [
+            11,
+            [
+              4,
+              3
+            ]
+          ],
+          "at_sender": [
+            4,
+            3
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 2,
+          "Tkk": "17/32"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "l",
+              [
+                "atom",
+                3
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            4,
+            3
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 1,
+          "Tkk": "17/32"
+        },
+        {
+          "h": 2,
+          "stage": "I",
+          "q_count": 1,
+          "sender": [
+            "l",
+            [
+              "atom",
+              3
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 1,
+          "Tkk": "3/8"
+        },
+        {
+          "h": 3,
+          "stage": "Q",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              3,
+              0
+            ]
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": true,
+          "size": 6,
+          "forward_gap": 0,
+          "Tkk": "3/8"
+        }
+      ]
+    },
+    {
+      "mask": 5,
+      "distance": 3,
+      "direction": "reverse",
+      "table": "A",
+      "first": 3,
+      "stage": "Q",
+      "number_Q": 2,
+      "local_first": 3,
+      "trace": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "at_reader": [
+            11,
+            [
+              4,
+              3
+            ]
+          ],
+          "at_sender": [
+            4,
+            3
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 2,
+          "Tkk": "17/32"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              5
+            ],
+            [
+              "l",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "atom",
+              1
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            4,
+            3
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 1,
+          "Tkk": "17/32"
+        },
+        {
+          "h": 2,
+          "stage": "I",
+          "q_count": 1,
+          "sender": [
+            "l",
+            [
+              "atom",
+              0
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "atom",
+              1
+            ]
+          ],
+          "at_reader": [
+            1,
+            null
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 1,
+          "Tkk": "3/8"
+        },
+        {
+          "h": 3,
+          "stage": "Q",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "at_reader": [
+            3,
+            [
+              3,
+              0
+            ]
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": true,
+          "size": 6,
+          "forward_gap": 0,
+          "Tkk": "3/8"
+        }
+      ]
+    },
+    {
+      "mask": 5,
+      "distance": 3,
+      "direction": "forward",
+      "table": "B",
+      "first": 3,
+      "stage": "Q",
+      "number_Q": 2,
+      "local_first": 3,
+      "trace": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "at_reader": [
+            7,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 2,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              2
+            ],
+            [
+              "l",
+              [
+                "atom",
+                3
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "at_reader": [
+            5,
+            null
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 1,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 2,
+          "stage": "I",
+          "q_count": 1,
+          "sender": [
+            "l",
+            [
+              "atom",
+              3
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ],
+            [
+              "atom",
+              4
+            ]
+          ],
+          "at_reader": [
+            5,
+            null
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 1,
+          "Tkk": "3/8"
+        },
+        {
+          "h": 3,
+          "stage": "Q",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                3
+              ]
+            ]
+          ],
+          "at_reader": [
+            7,
+            [
+              3,
+              0
+            ]
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": true,
+          "size": 6,
+          "forward_gap": 0,
+          "Tkk": "3/8"
+        }
+      ]
+    },
+    {
+      "mask": 5,
+      "distance": 3,
+      "direction": "reverse",
+      "table": "B",
+      "first": 3,
+      "stage": "Q",
+      "number_Q": 2,
+      "local_first": 3,
+      "trace": [
+        {
+          "h": 0,
+          "stage": "I",
+          "q_count": 0,
+          "sender": [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          "at_reader": [
+            7,
+            [
+              4,
+              1
+            ]
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 2,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 1,
+          "stage": "Q",
+          "q_count": 1,
+          "sender": [
+            "v",
+            [
+              "atom",
+              5
+            ],
+            [
+              "l",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "atom",
+              1
+            ]
+          ],
+          "at_reader": [
+            5,
+            null
+          ],
+          "at_sender": [
+            4,
+            1
+          ],
+          "coincident": false,
+          "size": 4,
+          "forward_gap": 1,
+          "Tkk": "9/32"
+        },
+        {
+          "h": 2,
+          "stage": "I",
+          "q_count": 1,
+          "sender": [
+            "l",
+            [
+              "atom",
+              0
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ],
+            [
+              "atom",
+              1
+            ]
+          ],
+          "at_reader": [
+            5,
+            null
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": false,
+          "size": 6,
+          "forward_gap": 1,
+          "Tkk": "3/8"
+        },
+        {
+          "h": 3,
+          "stage": "Q",
+          "q_count": 2,
+          "sender": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "reader": [
+            "v",
+            [
+              "r",
+              [
+                "l",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            [
+              "r",
+              [
+                "atom",
+                0
+              ]
+            ]
+          ],
+          "at_reader": [
+            7,
+            [
+              3,
+              0
+            ]
+          ],
+          "at_sender": [
+            3,
+            0
+          ],
+          "coincident": true,
+          "size": 6,
+          "forward_gap": 0,
+          "Tkk": "3/8"
+        }
+      ]
+    }
+  ],
+  "rotation_renaming_checks": 192,
+  "census": {
+    "counts": {
+      "same_event": 2896,
+      "launch_veto": 304
+    },
+    "by_direction": {
+      "d2/fwd": {
+        "identity_h1": 724,
+        "same_event": 724,
+        "launch_veto": 76
+      },
+      "d2/rev": {
+        "identity_h5": 724,
+        "same_event": 724,
+        "launch_veto": 76
+      },
+      "d3/fwd": {
+        "identity_h3": 724,
+        "same_event": 724,
+        "launch_veto": 76
+      },
+      "d3/rev": {
+        "identity_h3": 724,
+        "same_event": 724,
+        "launch_veto": 76
+      }
+    },
+    "first_failures": []
+  },
+  "optical_anchor": 0.5039910224660803,
+  "old_radius_law_affine_ratio": 1.5156056450617836,
+  "no_measured_optical_event": true,
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}

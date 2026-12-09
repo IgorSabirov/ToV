@@ -1,0 +1,43 @@
+{
+  "id": "EXP-x27-slot-reuse",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-X27-HQ",
+    "IF-C2-U010"
+  ],
+  "sources": [
+    "SRC-X27-SCOPE",
+    "SRC-U010-PLAN"
+  ],
+  "entry": "run_reuse.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Один FIFO и слот после двух переназначений, живой старый дескриптор, остаточные байты, EOF, pending и происхождение импульсов.",
+  "criterion": "48 историй и 96 переназначений. Полное правило даёт 64/64 правильных пар, немедленная очистка с копией 0/32 при внешнем (1,1) во всех 96.",
+  "argument": "EOF после запрета выдачи старых пишущих концов и окончание принятого эффекта позволяют стереть закрытие. Состояние нового назначения не хранит сведения о прежнем.",
+  "limit": "Единственный учтённый FIFO и владелец выдачи, отсутствие запоздалого открытия и служебных команд. Одна пара родителей, два оборота одной записи, без оценки времени при бесконечном удержании.",
+  "next_test": "Проверить повтор служебной команды прежнего закрытия после нового назначения того же слота.",
+  "code_paths": [
+    "experiments/EXP-x27-slot-reuse/slot.py",
+    "experiments/EXP-x27-slot-reuse/verify_reuse.py",
+    "experiments/EXP-x27-receiver-restart/station.py",
+    "experiments/EXP-x27-generation-wrap/run_wrap.py",
+    "experiments/EXP-x27-generation-wrap/apparatus.py",
+    "experiments/EXP-x27-generation-wrap/verify_wrap.py",
+    "experiments/EXP-x27-second-generation-output/verify_generation.py",
+    "experiments/EXP-x27-addressed-output/run_address.py",
+    "experiments/EXP-x27-addressed-output/instruments.py",
+    "experiments/EXP-x27-addressed-output/verify_address.py",
+    "experiments/EXP-x27-external-pulse/devices.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-x27-slot-reuse/PREREG.md",
+    "results/RUN-20261130-f4f68ca2bd42/evidence.jsonl.xz"
+  ]
+}

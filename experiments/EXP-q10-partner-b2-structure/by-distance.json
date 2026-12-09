@@ -1,0 +1,64 @@
+{
+  "strata": [
+    {
+      "d": 2,
+      "second_b1_empty": false,
+      "b2": false,
+      "keys": 998,
+      "ambiguous": 20
+    },
+    {
+      "d": 2,
+      "second_b1_empty": false,
+      "b2": true,
+      "keys": 505,
+      "ambiguous": 20
+    },
+    {
+      "d": 2,
+      "second_b1_empty": true,
+      "b2": false,
+      "keys": 3788,
+      "ambiguous": 26
+    },
+    {
+      "d": 2,
+      "second_b1_empty": true,
+      "b2": true,
+      "keys": 117,
+      "ambiguous": 0
+    },
+    {
+      "d": 3,
+      "second_b1_empty": false,
+      "b2": false,
+      "keys": 321,
+      "ambiguous": 0
+    },
+    {
+      "d": 3,
+      "second_b1_empty": false,
+      "b2": true,
+      "keys": 171,
+      "ambiguous": 0
+    },
+    {
+      "d": 3,
+      "second_b1_empty": true,
+      "b2": false,
+      "keys": 2282,
+      "ambiguous": 0
+    },
+    {
+      "d": 3,
+      "second_b1_empty": true,
+      "b2": true,
+      "keys": 1995,
+      "ambiguous": 0
+    }
+  ],
+  "union": {
+    "keys": 10171,
+    "ambiguous": 69
+  }
+}

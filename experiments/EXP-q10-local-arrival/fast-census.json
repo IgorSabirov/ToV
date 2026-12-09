@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "same_event": 1060,
+    "launch_veto": 92
+  },
+  "by_direction": {
+    "d2/fwd": {
+      "identity_h1": 265,
+      "same_event": 265,
+      "launch_veto": 23
+    },
+    "d2/rev": {
+      "identity_h5": 265,
+      "same_event": 265,
+      "launch_veto": 23
+    },
+    "d3/fwd": {
+      "identity_h3": 265,
+      "same_event": 265,
+      "launch_veto": 23
+    },
+    "d3/rev": {
+      "identity_h3": 265,
+      "same_event": 265,
+      "launch_veto": 23
+    }
+  },
+  "first_failures": []
+}

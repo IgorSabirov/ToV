@@ -814,6 +814,43 @@
             ],
             "additionalProperties": false
           }
+        },
+        "received_inputs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "properties": {
+              "producer": {
+                "type": "string",
+                "pattern": "^Q-0[1-9]$"
+              },
+              "interface": {
+                "type": "string",
+                "pattern": "^IF-[a-zA-Z0-9-]+$"
+              },
+              "run": {
+                "type": "string",
+                "pattern": "^RUN-[A-Za-z0-9-]+$"
+              },
+              "fields": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "required": [
+              "producer",
+              "interface",
+              "run",
+              "fields"
+            ],
+            "additionalProperties": false
+          }
         }
       },
       "required": [
@@ -1003,6 +1040,13 @@
         "next_test": {
           "type": "string",
           "minLength": 1
+        },
+        "pr_profile": {
+          "type": "string",
+          "enum": [
+            "fast",
+            "deep"
+          ]
         }
       },
       "required": [

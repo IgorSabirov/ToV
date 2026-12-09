@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "calibration_sha256": "c9e261bdfab0218301a50d7de49b34b4e6fc380a705ac4068b84e4d323c59699",
+  "run": "bench-equal_step-01",
+  "receiver": "simulated-counter-01",
+  "origin": "single-launch-01",
+  "tick_unit": "virtual-tick",
+  "error_ticks": 1,
+  "source_type": "synthetic_equal_step",
+  "registration": "R130-cell-count-flat-echo-v1",
+  "registry_sha256": "4a7322733a895eaab8b824f9cc58fd259de6318b3e53e6736a26ee99bf70b23a",
+  "calibration_ticks": 2450,
+  "optical_ratio": "sqrt(32)-5",
+  "ratio_exact_enclosure": [
+    "328427124746190097603377/500000000000000000000000",
+    "131370849898476039041351/200000000000000000000000"
+  ],
+  "optical_point_ticks_approx": 1609.2929112563315,
+  "optical_calibration_only_ticks": [
+    "50249350086167084933316681/31250000000000000000000",
+    "80530330987765811932348163/50000000000000000000000"
+  ],
+  "optical_with_tolerance_ticks": [
+    "48719350086167084933316681/31250000000000000000000",
+    "82982330987765811932348163/50000000000000000000000"
+  ],
+  "equal_step_point_ticks": 2450,
+  "tolerance_ratio": "1/50"
+}
