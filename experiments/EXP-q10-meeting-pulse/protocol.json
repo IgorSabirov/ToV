@@ -1,0 +1,44 @@
+{
+  "id": "EXP-q10-meeting-pulse",
+  "version": 1,
+  "question_ids": [
+    "Q-04",
+    "Q-07"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130",
+    "SRC-CONE-CLOCK"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q10-meeting-pulse/native.py",
+    "experiments/EXP-q10-meeting-pulse/optics.py",
+    "experiments/EXP-q10-lorentz/axis.py",
+    "experiments/EXP-q10-local-arrival/arrival.py",
+    "experiments/EXP-q10-lorentz/seams.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-meeting-pulse/PLAN.md"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Реакция первого I после встречи, потоки a₂,b₂, импульс тела, продолжительность контакта, площади включения и выключения, четыре собственные отметки в двух оптических моделях.",
+  "criterion": "Вычислить нативные выходы для пустого и занятого a₂ и длительность совместного владения. Получить условные приёмы для λ=0,1; расхождение квадратуры гармонических участков и DOP853 с независимым расчётом задержки ниже 1e-9.",
+  "argument": "Проследить штатные I,Q, инверсию локальной таблицы и единичное вмешательство. В явно добавленном кинетическом взаимодействии построить кусочно-постоянную приливную матрицу по владельцам, прочесть площадь на границах встреч и сравнить приёмы до и после воздействия.",
+  "limit": "Заданы оптический фон, контакт света с отмеченной парой, константа связи и длительности полушагов. Единичное активное вмешательство не является пассивной регистрацией. Физическая площадь, секундная ширина и четыре независимых тика отсутствуют.",
+  "next_test": "Независимо определить длительности I и Q и связать локальный вклад носителя с измеряемой фокусировкой на +x. Проверить отличие четырёх отсчётов при включении и выключении контакта на видимом окне."
+}
