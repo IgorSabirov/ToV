@@ -1,0 +1,291 @@
+{
+  "run_id": "RUN-20261130-15b2278c353c",
+  "experiment_id": "EXP-q07-sol-spectrum",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "0f12670118325bac142d21e28a3c06979de19ade",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q07-sol-spectrum/protocol.json",
+        "sha256": "e74f9614e37312e61fcc6a749e571f99803b4f8713e95c3989275d579adfdb7f"
+      },
+      {
+        "path": "experiments/EXP-q07-sol-spectrum/check.py",
+        "sha256": "75badc9edb0e3952f4fa646990da52d0ba33643b407bf2e5baa41553260de3d7"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "e74f9614e37312e61fcc6a749e571f99803b4f8713e95c3989275d579adfdb7f",
+    "config_path": "experiments/EXP-q07-sol-spectrum/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q07-sol-spectrum/MODEL.md",
+        "sha256": "157ce7d76a6566e82bf889fe910356e6539db51696300dfb6f8ade847b1b4765"
+      },
+      {
+        "path": "provenance/SRC-SOL/61-63.txt",
+        "sha256": "601b3407566ac0e3182e7f232fcca85b857cf3c601a92bed1a02b611075e7fd9"
+      },
+      {
+        "path": "provenance/SRC-SOL/79-87.txt",
+        "sha256": "3c7e253c21b7c347f89ec52896d90c9dc88fff0e3cc1afe98117b9aa75ee837a"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q07-sol-spectrum/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T19:50:59.834836+00:00",
+    "finished_at_utc": "2026-11-30T19:51:00.250639+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "independent_three_levels": true,
+        "box_and_basis_refinement": true,
+        "positive_simple_order": true,
+        "probe_selection": true,
+        "signed_determinants": true,
+        "odd_level_at_schur_pole": true,
+        "frequency_transfer": true,
+        "wrong_generator_rejected_after_calibration": true
+      },
+      "dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0"
+      },
+      "intervals": 1024,
+      "hermite_basis_size": 24,
+      "diagnostics_in_b_order": [
+        {
+          "fd_coarse": [
+            43.95645340598785,
+            61.707986030523024,
+            80.34803254977712
+          ],
+          "fd_fine": [
+            43.95713347726146,
+            61.71162245364461,
+            80.35816196997916
+          ],
+          "fd_richardson": [
+            43.957360167686,
+            61.71283459468514,
+            80.36153844337984
+          ],
+          "fd_vs_hermite": 8.005471414662679e-07,
+          "hermite_basis_change": 4.167347356087703e-09,
+          "box_change_fixed_spacing": 1.3713474800169934e-11,
+          "odd_probe_weight_difference": 2.8223620199899213e-06,
+          "even_probe_01_abs": 2.6996110230671554e-15,
+          "max_relative_determinant_error": 1.176836406102666e-14,
+          "half_chain_pole_minus_full_odd_level": -7.815970093361102e-14,
+          "central_site_weight_at_odd_level": 3.120714085384681e-31,
+          "central_site_weight_at_ground_level": 0.13982246798230427
+        },
+        {
+          "fd_coarse": [
+            41.02114447169245,
+            52.65069057939766,
+            64.68657664466052
+          ],
+          "fd_fine": [
+            41.021804199161735,
+            52.65414873180653,
+            64.69602519440801
+          ],
+          "fd_richardson": [
+            41.02202410831816,
+            52.65530144927615,
+            64.6991747109905
+          ],
+          "fd_vs_hermite": 1.157158223463739e-06,
+          "hermite_basis_change": 8.32869773148559e-10,
+          "box_change_fixed_spacing": 1.688249540165998e-11,
+          "odd_probe_weight_difference": 2.8544259881788103e-06,
+          "even_probe_01_abs": 1.2643492042276368e-15,
+          "max_relative_determinant_error": 1.554312234475219e-14,
+          "half_chain_pole_minus_full_odd_level": -3.552713678800501e-14,
+          "central_site_weight_at_odd_level": 1.3518239669429408e-32,
+          "central_site_weight_at_ground_level": 0.17049791186628296
+        },
+        {
+          "fd_coarse": [
+            39.57313268250191,
+            48.21623435981378,
+            57.09050442921351
+          ],
+          "fd_fine": [
+            39.57378224927105,
+            48.219602882250896,
+            57.099609366254434
+          ],
+          "fd_richardson": [
+            39.57399877152743,
+            48.220725723063275,
+            57.10264434526808
+          ],
+          "fd_vs_hermite": 1.5133985513671178e-06,
+          "hermite_basis_change": 1.609663513590931e-10,
+          "box_change_fixed_spacing": 5.130118552187923e-12,
+          "odd_probe_weight_difference": 2.870843716546584e-06,
+          "even_probe_01_abs": 9.019790216306211e-16,
+          "max_relative_determinant_error": 2.55351295663786e-14,
+          "half_chain_pole_minus_full_odd_level": -8.526512829121202e-14,
+          "central_site_weight_at_odd_level": 1.6369329354620308e-32,
+          "central_site_weight_at_ground_level": 0.19666199775208995
+        }
+      ],
+      "fd_frequency_ratios": [
+        1.0,
+        0.694739068836144,
+        0.5330167221949207
+      ],
+      "wrong_L_frequency_ratios": [
+        1.0,
+        0.6551938246950433,
+        0.48698933584698045
+      ],
+      "q10_input": {
+        "orbit_spectrum": {
+          "k0": [
+            1,
+            0
+          ],
+          "A": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "nu": 35.31057016298704,
+          "generator": "sqrt(L_b)",
+          "parities": [
+            "even",
+            "odd",
+            "even"
+          ],
+          "units": "model angular frequencies",
+          "rows": [
+            {
+              "b": 1.0,
+              "lambda": [
+                43.957360147265206,
+                61.71283439871986,
+                80.3615376428327
+              ],
+              "omega": [
+                6.630034701814554,
+                7.855751676238237,
+                8.964459696090596
+              ],
+              "delta_omega_01": 1.2257169744236824,
+              "w_01_squared": 0.056303319264541817
+            },
+            {
+              "b": 2.25,
+              "lambda": [
+                41.02202407775684,
+                52.65530116184178,
+                64.69917355383228
+              ],
+              "omega": [
+                6.404843798076331,
+                7.256397257719686,
+                8.043579648006991
+              ],
+              "delta_omega_01": 0.8515534596433554,
+              "w_01_squared": 0.038198739464276606
+            },
+            {
+              "b": 4.0,
+              "lambda": [
+                39.57399873082096,
+                48.22072534418503,
+                57.10264283186953
+              ],
+              "omega": [
+                6.29078681333432,
+                6.944114439162493,
+                7.5566290653881865
+              ],
+              "delta_omega_01": 0.6533276258281733,
+              "w_01_squared": 0.028910039423916015
+            }
+          ]
+        },
+        "sol_transition_transfer": {
+          "reference_b": 1,
+          "transition": [
+            0,
+            1
+          ],
+          "probe": "w",
+          "b": [
+            1.0,
+            2.25,
+            4.0
+          ],
+          "frequency_over_reference": [
+            1.0,
+            0.6947390608209091,
+            0.5330167073319354
+          ],
+          "frequency_standard_hz": null,
+          "physical_readings_hz": null
+        }
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "8eb8746f90a85dbaebbfd232dd888962f217d7411d55501d60674cfea805d0b9"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Три уровня при b=1, 9/4, 4 согласуются в пределах 4e-6 двумя методами. Отношения частот совпадают до 2e-7. Чётный зонд гасит переход. На симметричной сетке прямой определитель, произведение и формула Шура согласуются до 1e-9. Подмена Ω на L после общей калибровки различима на обоих проверочных фонах.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Одна орбита заданного Sol, заданная семья b, модельные единицы, слабый пробный зонд. Внешняя частотная калибровка и закон изменения метрики открыты."
+    ],
+    "next_test": "Для заданных независимо осевых длин при общей монодромии и фиксированной поперечной метрике сопоставить вторую спектральную частоту с прогнозом после одной калибровки."
+  }
+}

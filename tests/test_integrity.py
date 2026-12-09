@@ -41,6 +41,18 @@ class Corpus(unittest.TestCase):
     def test_q10_covers_residuals(self):
         self.reject('closure/Q10.json',lambda x:x['residuals'].pop(),'residual inventory')
 
+    def test_received_input_has_directed_producer(self):
+        self.reject('closure/Q10.json', lambda x: x['received_inputs'][0].update(interface='IF-C4-Cobs'),
+                    'input direction')
+
+    def test_received_field_exists_in_producer_result(self):
+        def claim_missing_field(q10):
+            producer = q10['received_inputs'][0]['producer']
+            q10['received_inputs'][0]['fields'].append('unobserved')
+            q10['inputs'][producer].append('unobserved')
+            q10['outputs'][producer].append('unobserved')
+        self.reject('closure/Q10.json', claim_missing_field, 'missing from result')
+
     def test_unallocated_is_visible(self):
         self.reject('catalog/intake.json',lambda x:x[0].update(unallocated=''),'remainder')
 

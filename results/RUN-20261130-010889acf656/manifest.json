@@ -1,0 +1,898 @@
+{
+  "run_id": "RUN-20261130-010889acf656",
+  "experiment_id": "EXP-q10-partner-name",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "c5a3efbe7da6df666ba8842707e3be6771afcc26",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q10-partner-name/protocol.json",
+        "sha256": "a64929d73380c7a0af180911e4aa1872dcc7017eb087be1de9dd21c961febeca"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-name/check.py",
+        "sha256": "1993223347d2233e9dd5c177e442eaa28a89481f6f227c37de635baea540ccf3"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q10-meeting-pulse/native.py",
+        "sha256": "3b8206a293d29d70db4bdb53c12e34a476b52296397922de64e02a63c7efabbb"
+      },
+      {
+        "path": "experiments/EXP-q10-meeting-pulse/optics.py",
+        "sha256": "95d8c345215274a8bb8d15f29e34f2d437ed7b52dd8a083ca99c5ffb47310b64"
+      },
+      {
+        "path": "experiments/EXP-q10-lorentz/axis.py",
+        "sha256": "202ef9b51c07569c2559587058d0d9bdb6c9b606fe9ac00004e70fc8fd4cf82e"
+      },
+      {
+        "path": "experiments/EXP-q10-local-arrival/arrival.py",
+        "sha256": "54dff70b5830919823759c4fc1d1a5c075ef3f075c3760de34df0b351722a15b"
+      },
+      {
+        "path": "experiments/EXP-q10-lorentz/seams.py",
+        "sha256": "39d942e722b6933550d5970a75d60ad20dc5e8b0ee0973b4b5b8425a4fc4d7b5"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/check.py",
+        "sha256": "f107c4897709a6d39418f0a213caa0fa950b9edc26bfced3eb5c6afb1cd09c96"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      },
+      {
+        "path": "experiments/EXP-q10-local-arrival/check.py",
+        "sha256": "85a8bea4849c0188308d8e9b5486f26acc82ed1609a974104ab352179eabe165"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-memory/check.py",
+        "sha256": "32f72746e5ecf8d59b416501d4374e4a2f3f88a53b38c36f9a8d1e5fa8a6339f"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "a64929d73380c7a0af180911e4aa1872dcc7017eb087be1de9dd21c961febeca",
+    "config_path": "experiments/EXP-q10-partner-name/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q10-partner-name/PLAN.md",
+        "sha256": "1475baf7229acf4b7ff78d19b39287203b68d137ad4355f370c4b24ef6264bb8"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q10-partner-name/check.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:12:18.789183+00:00",
+    "finished_at_utc": "2026-11-30T20:12:21.300380+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "assertions": {
+        "exact_input_collision": true,
+        "both_seams_fixed_in_strong_witness": true,
+        "occupied_and_local_fields_identical": true,
+        "memory_crosscheck": true,
+        "reachable_relabelled_histories": true
+      },
+      "representation_counts": {
+        "first": 24,
+        "both_seams": 24
+      },
+      "witnesses": {
+        "first": {
+          "preparation": [
+            1,
+            5,
+            2,
+            1,
+            5,
+            2
+          ],
+          "table": "A",
+          "swap_before_I0": [
+            1,
+            3
+          ],
+          "original_first": {
+            "h": 27,
+            "phase": "Q",
+            "reader_index": 1,
+            "local_name": [
+              "v",
+              [
+                "l",
+                [
+                  "r",
+                  [
+                    "atom",
+                    3
+                  ]
+                ]
+              ],
+              [
+                "l",
+                [
+                  "r",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      3
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "anchors": [
+              [
+                "atom",
+                2
+              ],
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ],
+              [
+                "atom",
+                1
+              ]
+            ],
+            "local_word": 3,
+            "carrier": [
+              4,
+              1
+            ],
+            "occupied": true,
+            "target_now": [
+              "v",
+              [
+                "l",
+                [
+                  "r",
+                  [
+                    "atom",
+                    3
+                  ]
+                ]
+              ],
+              [
+                "l",
+                [
+                  "r",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      3
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "own_b1_now": [
+              "v",
+              [
+                "l",
+                [
+                  "r",
+                  [
+                    "atom",
+                    0
+                  ]
+                ]
+              ],
+              [
+                "l",
+                [
+                  "r",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      0
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "actual": true,
+            "memory_gate": true
+          },
+          "original_second": {
+            "h": 59,
+            "phase": "Q",
+            "reader_index": 1,
+            "local_name": [
+              "v",
+              [
+                "l",
+                [
+                  "r",
+                  [
+                    "atom",
+                    1
+                  ]
+                ]
+              ],
+              [
+                "l",
+                [
+                  "r",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "anchors": [
+              [
+                "atom",
+                2
+              ],
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ],
+              [
+                "atom",
+                1
+              ]
+            ],
+            "local_word": 3,
+            "carrier": [
+              4,
+              1
+            ],
+            "occupied": true,
+            "target_now": [
+              "v",
+              [
+                "l",
+                [
+                  "r",
+                  [
+                    "atom",
+                    4
+                  ]
+                ]
+              ],
+              [
+                "l",
+                [
+                  "r",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      4
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "own_b1_now": [
+              "v",
+              [
+                "l",
+                [
+                  "r",
+                  [
+                    "atom",
+                    1
+                  ]
+                ]
+              ],
+              [
+                "l",
+                [
+                  "r",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "actual": false,
+            "memory_gate": false
+          },
+          "relabelled_second": {
+            "h": 59,
+            "phase": "Q",
+            "reader_index": 1,
+            "local_name": [
+              "v",
+              [
+                "l",
+                [
+                  "r",
+                  [
+                    "atom",
+                    3
+                  ]
+                ]
+              ],
+              [
+                "l",
+                [
+                  "r",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      3
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "anchors": [
+              [
+                "atom",
+                2
+              ],
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ],
+              [
+                "atom",
+                3
+              ]
+            ],
+            "local_word": 3,
+            "carrier": [
+              4,
+              1
+            ],
+            "occupied": true,
+            "target_now": [
+              "v",
+              [
+                "l",
+                [
+                  "r",
+                  [
+                    "atom",
+                    4
+                  ]
+                ]
+              ],
+              [
+                "l",
+                [
+                  "r",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      4
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "own_b1_now": [
+              "v",
+              [
+                "l",
+                [
+                  "r",
+                  [
+                    "atom",
+                    3
+                  ]
+                ]
+              ],
+              [
+                "l",
+                [
+                  "r",
+                  [
+                    "r",
+                    [
+                      "atom",
+                      3
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "actual": false,
+            "memory_gate": false
+          },
+          "original_seam_joints": [
+            [
+              "v",
+              [
+                "atom",
+                1
+              ],
+              [
+                "atom",
+                2
+              ]
+            ],
+            [
+              "v",
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ]
+            ]
+          ],
+          "relabelled_seam_joints": [
+            [
+              "v",
+              [
+                "atom",
+                3
+              ],
+              [
+                "atom",
+                2
+              ]
+            ],
+            [
+              "v",
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ]
+            ]
+          ]
+        },
+        "both_seams": {
+          "preparation": [
+            1,
+            5,
+            2,
+            1,
+            5,
+            2
+          ],
+          "table": "A",
+          "swap_before_I0": [
+            0,
+            3
+          ],
+          "original_first": {
+            "h": 3,
+            "phase": "Q",
+            "reader_index": 1,
+            "local_name": [
+              "v",
+              [
+                "r",
+                [
+                  "l",
+                  [
+                    "atom",
+                    3
+                  ]
+                ]
+              ],
+              [
+                "r",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ],
+            "anchors": [
+              [
+                "atom",
+                2
+              ],
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ],
+              [
+                "atom",
+                1
+              ]
+            ],
+            "local_word": 3,
+            "carrier": [
+              3,
+              0
+            ],
+            "occupied": true,
+            "target_now": [
+              "v",
+              [
+                "r",
+                [
+                  "l",
+                  [
+                    "atom",
+                    3
+                  ]
+                ]
+              ],
+              [
+                "r",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ],
+            "own_b1_now": [
+              "v",
+              [
+                "r",
+                [
+                  "l",
+                  [
+                    "atom",
+                    0
+                  ]
+                ]
+              ],
+              [
+                "r",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            "actual": true,
+            "memory_gate": true
+          },
+          "original_second": {
+            "h": 291,
+            "phase": "Q",
+            "reader_index": 1,
+            "local_name": [
+              "v",
+              [
+                "r",
+                [
+                  "l",
+                  [
+                    "atom",
+                    0
+                  ]
+                ]
+              ],
+              [
+                "r",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            "anchors": [
+              [
+                "atom",
+                2
+              ],
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ],
+              [
+                "atom",
+                1
+              ]
+            ],
+            "local_word": 3,
+            "carrier": [
+              3,
+              0
+            ],
+            "occupied": true,
+            "target_now": [
+              "v",
+              [
+                "r",
+                [
+                  "l",
+                  [
+                    "atom",
+                    3
+                  ]
+                ]
+              ],
+              [
+                "r",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ],
+            "own_b1_now": [
+              "v",
+              [
+                "r",
+                [
+                  "l",
+                  [
+                    "atom",
+                    0
+                  ]
+                ]
+              ],
+              [
+                "r",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            "actual": false,
+            "memory_gate": false
+          },
+          "relabelled_second": {
+            "h": 291,
+            "phase": "Q",
+            "reader_index": 1,
+            "local_name": [
+              "v",
+              [
+                "r",
+                [
+                  "l",
+                  [
+                    "atom",
+                    3
+                  ]
+                ]
+              ],
+              [
+                "r",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ],
+            "anchors": [
+              [
+                "atom",
+                2
+              ],
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ],
+              [
+                "atom",
+                1
+              ]
+            ],
+            "local_word": 3,
+            "carrier": [
+              3,
+              0
+            ],
+            "occupied": true,
+            "target_now": [
+              "v",
+              [
+                "r",
+                [
+                  "l",
+                  [
+                    "atom",
+                    0
+                  ]
+                ]
+              ],
+              [
+                "r",
+                [
+                  "atom",
+                  0
+                ]
+              ]
+            ],
+            "own_b1_now": [
+              "v",
+              [
+                "r",
+                [
+                  "l",
+                  [
+                    "atom",
+                    3
+                  ]
+                ]
+              ],
+              [
+                "r",
+                [
+                  "atom",
+                  3
+                ]
+              ]
+            ],
+            "actual": false,
+            "memory_gate": false
+          },
+          "original_seam_joints": [
+            [
+              "v",
+              [
+                "atom",
+                1
+              ],
+              [
+                "atom",
+                2
+              ]
+            ],
+            [
+              "v",
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ]
+            ]
+          ],
+          "relabelled_seam_joints": [
+            [
+              "v",
+              [
+                "atom",
+                1
+              ],
+              [
+                "atom",
+                2
+              ]
+            ],
+            [
+              "v",
+              [
+                "atom",
+                4
+              ],
+              [
+                "atom",
+                5
+              ]
+            ]
+          ]
+        }
+      },
+      "census": {
+        "all_samples": 80000,
+        "occupied_samples": 23814,
+        "with_partner": 9858,
+        "literal_same_h_example": null,
+        "key_classes": {
+          "names_mod_renaming": {
+            "total": 48,
+            "opposite_answers": 9
+          },
+          "rich_mod_renaming": {
+            "total": 679,
+            "opposite_answers": 28
+          },
+          "rich_mod_renaming_same_h": {
+            "total": 717,
+            "opposite_answers": 0
+          },
+          "rich_literal": {
+            "total": 1048,
+            "opposite_answers": 0
+          },
+          "rich_literal_same_h": {
+            "total": 1058,
+            "opposite_answers": 0
+          }
+        }
+      },
+      "profile": "deep",
+      "physical_optical_measurements": null
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "680824a3530fca802256be0ade1a5ee6269c0f3593e46527f404aead4c8ac3d7"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Предъявить в допущенной паре траекторий буквально совпадающие входы и противоположные ответы при занятых b₁. Проверить их при обеих таблицах, поворотах списка и общем переименовании.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Вход ограничен текущим именем и именем партнёра. Усиленный вход также фиксирует имена обоих швов, фазу, слово и регистр. Начальное кольцо со всем порядком имён, история и внешний счётчик не подаются. Физический закон фокусировки открыт."
+    ],
+    "next_test": "Установить, существует ли доступная источнику материальная переменная, различная в состояниях с тождественным именованным запросом, и проверить её локальный перенос."
+  }
+}

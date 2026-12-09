@@ -1,0 +1,113 @@
+MFPT exact-gamma-zero execution receipt
+==========================================
+
+Execution date: 2026-12-06
+Model: nearest-neighbour finite chain, source at site 0, absorbing sink at site N-1.
+Coherent limit: gamma = 0.
+Arithmetic: exact fractions.Fraction; complex Liouvillian over Q(i).
+Independent cross-check: Hermitian real-coordinate rational solver and NumPy full-Liouvillian solver from check.py.
+
+1. Exact rational results, J=1/4, kappa=1
+
+[0,3,6,0] vs [0,6,3,0]
+  tauA = [334229, 2453, 5, 1]
+  tauB = [332501, 725, 5, 1]
+  dtau = [-1728, -1728, 0, 0]
+  dT = -3456; source_share = 1/2; site1_share = 1/2
+
+[0,2,5,0] vs [0,5,2,0]
+  tauA = [104149, 1749, 5, 1]
+  tauB = [102805, 405, 5, 1]
+  dtau = [-1344, -1344, 0, 0]
+  dT = -2688; source_share = 1/2; site1_share = 1/2
+
+[0,1,4,0] vs [0,4,1,0]
+  tauA = [17557, 1173, 5, 1]
+  tauB = [16597, 213, 5, 1]
+  dtau = [-960, -960, 0, 0]
+  dT = -1920; source_share = 1/2; site1_share = 1/2
+
+N=3: [0,3,0] vs [0,6,0]
+  tauA = [581, 5, 1]
+  tauB = [2309, 5, 1]
+  dtau = [1728, 0, 0]
+  dT = 1728; source_share = 1; site1_share = 0
+
+2. J,kappa controls, [0,3,6,0] vs [0,6,3,0]
+
+J=1/4, kappa=2: dtau=[-3456,-3456,0,0], dT=-6912, source_share=1/2
+J=1/8, kappa=1: dtau=[-27648,-27648,0,0], dT=-55296, source_share=1/2
+
+3. Independent floating Lindblad cross-check
+
+Maximum relative discrepancy between exact rational populations and NumPy full-Liouvillian solves over all eight profile instances: 3.607e-14.
+
+4. Exact rational confirmation of J-dependence, kappa=1
+
+For J = 1/4, 1/8, 1/16, 1/32, 1/64:
+
+  tau_source(3,6) = 81/J^6 + 9/J^4 + (37/4)/J^2 + 1
+  tau_source(6,3) = 81/J^6 + (9/4)/J^4 + (37/4)/J^2 + 1
+
+Exact source values in that J order:
+  (3,6): 334229, 21271121, 1359546689, 86982534401, 5566428648449
+  (6,3): 332501, 21243473, 1359104321, 86975456513, 5566315402241
+
+At these five rational J points:
+  delta_tau_source = -27/(4 J^4)
+  delta_tau_site1  = -27/(4 J^4)
+  delta_tau_site2  = delta_tau_sink = 0
+  delta_T          = -27/(2 J^4)
+
+The small-J ratio obeys
+  1 - tau_source(6,3)/tau_source(3,6) ~ J^2/12.
+The exact rational pointwise checks support the displayed polynomial; the arbitrary-J identity is supported separately by the symbolic derivation.
+
+Least-squares float fit:
+  (3,6): A=81, B=9.00000000086, C=9.24999919659, D=1.00013092726; max relative residual=3.539e-10
+  (6,3): A=81, B=2.24999999941, C=9.25000070162, D=0.999878896865; max relative residual=3.309e-10
+
+5. N=3 formula, kappa=1
+
+  tau_source = Delta^2/(4 J^4) + 1 + 1/(4 J^2)
+
+Exact matches:
+  Delta=3, J=1/4: 581
+  Delta=3, J=1/8: 9233
+  Delta=6, J=1/4: 2309
+  Delta=6, J=1/8: 36881
+
+6. Defects found in the initial alternative Hermitian-reduced rational solver
+
+- A single idx dictionary keyed by (i,j) for both real and imaginary variables caused key collisions and overwrote real off-diagonal indices. Use separate real and imaginary index maps.
+- At the sink diagonal, {P,X}_{ss}=2X_ss. The coefficient is kappa, not kappa/2. Using kappa/2 doubles sink residence and corrupts the diagonal solution.
+- After both corrections, the Hermitian-reduced rational solver reproduces the full Q(i) solver exactly for all listed cases.
+
+7. Parameter-dependent redistribution
+
+At N=4, J=1/4, kappa=1:
+- gamma=0: source and site 1 each carry exactly 50% of signed Delta T.
+- gamma=0.01: source carries approximately 98.64% of Delta T at the parent anchor.
+The signed fraction is undefined when Delta T=0 and may lie outside [0,1] near cancellations. The coherent-limit identity is not a finite-gamma identity.
+
+8. Symbolic coherent-limit solution
+
+For N=4, energies (0,a,b,0):
+  tau_0 = 1/kappa + (a-b)^2/(J^2 kappa) + kappa/(4J^2)
+          + b^2 kappa/(4J^4) + a^2 b^2 kappa/(4J^6)
+  tau_1 = 1/kappa + (a-b)^2/(J^2 kappa) + kappa/(4J^2)
+          + b^2 kappa/(4J^4)
+  tau_2 = 1/kappa + kappa/(4J^2)
+  tau_3 = 1/kappa
+
+Under (a,b)->(b,a):
+  delta_tau_0 = delta_tau_1 = kappa*(a^2-b^2)/(4J^4)
+  delta_tau_2 = delta_tau_3 = 0
+  delta_MFPT = kappa*(a^2-b^2)/(2J^4)
+
+For N=3, energies (0,D,0):
+  tau_0 = 1/kappa + kappa/(4J^2) + D^2*kappa/(4J^4)
+  tau_1 = 1/kappa + kappa/(4J^2)
+  tau_2 = 1/kappa
+
+The SymPy 1.14.0 symbolic derivation reports identically zero formula residuals. These closed forms apply to the stated finite chains at gamma=0; they do not prove a universal arbitrary-N law or explain the finite-gamma causal pathway.

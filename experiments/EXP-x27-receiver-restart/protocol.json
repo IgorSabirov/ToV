@@ -1,0 +1,43 @@
+{
+  "id": "EXP-x27-receiver-restart",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-X27-HQ",
+    "IF-C2-U010"
+  ],
+  "sources": [
+    "SRC-X27-SCOPE",
+    "SRC-U010-PLAN"
+  ],
+  "entry": "run_receiver.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "SIGKILL отдельного приёмника, pending и ответ устройства, EOF, запись и чтение квитанции, допуск и маркеры X/Y по источникам.",
+  "criterion": "В полном профиле ожидаются 24/24 правильных возобновления с точной квитанцией и 0/8 при допуске по чужой квитанции, хотя счёт линий равен (1,1) во всех 32 историях.",
+  "argument": "Сохранившаяся запись запроса на устройстве позволяет новому приёмнику проверить его исход. Сохранённая квитанция данного закрытия позволяет повторить подтверждение после утраты отправителя ACK.",
+  "limit": "Один FIFO, один учтённый отложенный пакет, доверенное хранилище и разные номера закрытий, прежний читатель действительно погиб. Устройство и координатор сохраняются.",
+  "next_test": "Потеря приёмника после изъятия байтов из FIFO до регистрации pending на устройстве.",
+  "code_paths": [
+    "experiments/EXP-x27-receiver-restart/station.py",
+    "experiments/EXP-x27-receiver-restart/verify_receiver.py",
+    "experiments/EXP-x27-channel-drain/old_writer.py",
+    "experiments/EXP-x27-generation-wrap/run_wrap.py",
+    "experiments/EXP-x27-generation-wrap/apparatus.py",
+    "experiments/EXP-x27-generation-wrap/verify_wrap.py",
+    "experiments/EXP-x27-second-generation-output/verify_generation.py",
+    "experiments/EXP-x27-addressed-output/run_address.py",
+    "experiments/EXP-x27-addressed-output/instruments.py",
+    "experiments/EXP-x27-addressed-output/verify_address.py",
+    "experiments/EXP-x27-external-pulse/devices.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-x27-receiver-restart/PREREG.md",
+    "results/RUN-20261130-f4f68ca2bd42/evidence.jsonl.xz"
+  ]
+}

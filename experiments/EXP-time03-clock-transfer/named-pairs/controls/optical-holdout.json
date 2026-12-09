@@ -1,0 +1,25 @@
+{
+  "run": "bench-optical-01",
+  "receiver": "simulated-counter-01",
+  "origin": "single-launch-01",
+  "tick_unit": "virtual-tick",
+  "error_ticks": 1,
+  "source_type": "synthetic_optical",
+  "registration": "R130-cell-count-flat-echo-v1",
+  "events": [
+    {
+      "step": 21,
+      "N": 25,
+      "name": "1c18a14b8c445687ecff5502498b3e5401a3eb7d5035fd72a2a4beb05cc77c9b",
+      "state": "c17de0f064457a8393667f5e36da368a32fc76cb1ab50bfd8fcfcb3a1a84bb6f",
+      "ticks": 107072
+    },
+    {
+      "step": 28,
+      "N": 32,
+      "name": "a5dc0696198aedee5ec9870976ca72a022ad5d3db8d693606a513f1347f2387f",
+      "state": "07484b9e7fa494aa401277533dbcb00f7a2b8c4299653ffc8cf155502aa48b29",
+      "ticks": 108001
+    }
+  ]
+}

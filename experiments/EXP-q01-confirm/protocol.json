@@ -1,0 +1,40 @@
+{
+  "id": "EXP-q01-confirm",
+  "version": 1,
+  "question_ids": [
+    "Q-01"
+  ],
+  "package": "A",
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "data_paths": [
+    "experiments/EXP-q01-confirm/PROTOCOL.md",
+    "results/RUN-20261130-aa25279b6c56/stdout.txt"
+  ],
+  "entry": "audit.py",
+  "code_paths": [
+    "experiments/EXP-q01-confirm/confirm.py",
+    "experiments/EXP-q01-permission/permission.py",
+    "experiments/EXP-q01-signal/signal_trace.py",
+    "experiments/EXP-q01-exchange/exchange.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "observable": "Пять адресных ответов, два сырых чтения каждого ответа, число исполненных швов, имена, излучение, отдача и повтор после восстановления.",
+  "criterion": "При выпадениях чтения на одном шве допускаются только пять слияний или общее ожидание. Все 20 поздних отказов дают ожидание и успешный повтор на сохранившейся материи.",
+  "argument": "Положительная квитанция изменяет пару материальных битов на одном обороте. Исходный бит означает отказ, пропуск сохраняет неопределённость. Проверить аргумент по числу неисправных приёмников и вмешательства в последний слот.",
+  "limit": "После исправной подготовки выпадают чтения у одного шва. Исполнители записи и перенос Q функционируют, биты не подменяются, контроллеры синхронны. Два разнесённых отказа допускают частичный контакт.",
+  "next_test": "Проверить общую блокировку при двух разнесённых отказах и реализацию контроллера на степенях свободы ToV."
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "distances": [
+      2,
+      2
+    ],
+    "empty_plus2_with_b2": false,
+    "same_words_and_registers_on_whole_ring": true,
+    "differing_literal_names": [
+      -3,
+      3
+    ],
+    "extra_name_distinguishes_up_to_renaming": {
+      "-3": true,
+      "3": true
+    }
+  },
+  {
+    "distances": [
+      3,
+      3
+    ],
+    "empty_plus2_with_b2": false,
+    "same_words_and_registers_on_whole_ring": true,
+    "differing_literal_names": [
+      -3
+    ],
+    "extra_name_distinguishes_up_to_renaming": {
+      "-3": true,
+      "3": false
+    }
+  },
+  {
+    "distances": [
+      3,
+      3
+    ],
+    "empty_plus2_with_b2": true,
+    "same_words_and_registers_on_whole_ring": true,
+    "differing_literal_names": [
+      -3
+    ],
+    "extra_name_distinguishes_up_to_renaming": {
+      "-3": true,
+      "3": false
+    }
+  }
+]

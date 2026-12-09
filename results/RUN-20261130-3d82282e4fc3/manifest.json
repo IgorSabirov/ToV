@@ -1,0 +1,293 @@
+{
+  "run_id": "RUN-20261130-3d82282e4fc3",
+  "experiment_id": "EXP-q01-local-witness",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "4854b13655a5f556c66a3801c71d95ff5345aa7a",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q01-local-witness/protocol.json",
+        "sha256": "79dd290762f548f4b9f094d2fe44f3b8488ca8d9bb03cccebfd6784cbf969eaa"
+      },
+      {
+        "path": "experiments/EXP-q01-local-witness/audit.py",
+        "sha256": "a013760e26c83c823d09e4bf4790798ba13e889eca5fd3293fa6d6590f8e8f8b"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q01-local-witness/witness.py",
+        "sha256": "f23c31b832af8e5af674cf960ddbaa39c0c227139fc924f88fb89d857a0b22f2"
+      },
+      {
+        "path": "experiments/EXP-q01-confirm/confirm.py",
+        "sha256": "33bbfa74faf2f280be6da7432c305b1d2bfec2604e7f029173e69aa9c136cccd"
+      },
+      {
+        "path": "experiments/EXP-q01-permission/permission.py",
+        "sha256": "7749aba2b09c00f2f2e3b86b166d0cb48fdc23ef0003f516989c75adf90dcad7"
+      },
+      {
+        "path": "experiments/EXP-q01-signal/signal_trace.py",
+        "sha256": "f3b6dadfec584f3dbb6a14727aea549a1764f352dfb9a6815fb2d4f313923029"
+      },
+      {
+        "path": "experiments/EXP-q01-exchange/exchange.py",
+        "sha256": "51c7ad6cd13b3ca6fea374e1fc823bbace5e09a6ec9200a9dd309ab4132a39a9"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "79dd290762f548f4b9f094d2fe44f3b8488ca8d9bb03cccebfd6784cbf969eaa",
+    "config_path": "experiments/EXP-q01-local-witness/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q01-local-witness/PROTOCOL.md",
+        "sha256": "aff79068f5df45f1e9cb0a8a36c8282c3dcda7cc587b110190da193bc5c404f7"
+      },
+      {
+        "path": "results/RUN-20261130-aa25279b6c56/stdout.txt",
+        "sha256": "d431595ebc213e9b3574e1384a3c8e78782179cd3c3a6ac6386f6186f169ff32"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {
+      "python": "3.12.14"
+    }
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q01-local-witness/audit.py --profile deep",
+    "profile": "deep",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:23:30.846637+00:00",
+    "finished_at_utc": "2026-11-30T20:23:42.113603+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "profile": "deep",
+      "assertions": {
+        "ordered_placements": true,
+        "all_refusals_hold": true,
+        "all_healthy_match_named_contact": true,
+        "every_raw_difference_forecast": true,
+        "writer_inhibitions": true,
+        "each_single_sample_suffices": true,
+        "rotation_renaming": true
+      },
+      "main_cases": {
+        "A": {
+          "pairs": 20,
+          "healthy_photons": [
+            1,
+            1
+          ]
+        },
+        "A′": {
+          "pairs": 20,
+          "healthy_photons": [
+            0,
+            1
+          ]
+        },
+        "B": {
+          "pairs": 20,
+          "healthy_photons": [
+            0,
+            0
+          ]
+        },
+        "B′": {
+          "pairs": 20,
+          "healthy_photons": [
+            0,
+            1
+          ]
+        }
+      },
+      "frozen_words": 64,
+      "placement_pairs": 1360,
+      "write_range": [
+        696,
+        714
+      ],
+      "arrival_range": [
+        698,
+        733
+      ],
+      "restore_range": [
+        720,
+        738
+      ],
+      "first_refusal_bits": {
+        "1": 880,
+        "0": 480
+      },
+      "example": {
+        "case": "A",
+        "source": 13,
+        "reader": 0,
+        "writer": 15,
+        "write": 705,
+        "arrival": 720,
+        "restore": 729,
+        "refusal_bit": 1,
+        "control_bit": 0
+      },
+      "controls": {
+        "write_inhibitions": [
+          {
+            "disabled": [],
+            "events": [
+              [
+                705,
+                15,
+                "relay_no"
+              ],
+              [
+                729,
+                15,
+                "restore_relay"
+              ]
+            ],
+            "executions": 0,
+            "vertices": 24,
+            "residual": 0,
+            "bit720": 1
+          },
+          {
+            "disabled": [
+              15
+            ],
+            "events": [
+              [
+                710,
+                10,
+                "relay_no"
+              ],
+              [
+                734,
+                10,
+                "restore_relay"
+              ]
+            ],
+            "executions": 0,
+            "vertices": 24,
+            "residual": 0,
+            "bit720": 1
+          },
+          {
+            "disabled": [
+              15,
+              10
+            ],
+            "events": [
+              [
+                718,
+                2,
+                "relay_no"
+              ],
+              [
+                742,
+                2,
+                "restore_relay"
+              ]
+            ],
+            "executions": 0,
+            "vertices": 24,
+            "residual": 0,
+            "bit720": 1
+          },
+          {
+            "disabled": [
+              15,
+              10,
+              2
+            ],
+            "events": [],
+            "executions": 1,
+            "vertices": 23,
+            "residual": 1,
+            "bit720": 0
+          }
+        ],
+        "erased_reads": {
+          "720": [
+            0,
+            24,
+            0
+          ],
+          "721": [
+            0,
+            24,
+            0
+          ],
+          "720,721": [
+            1,
+            23,
+            1
+          ]
+        }
+      },
+      "rotated_renamed_cases": 24,
+      "all_rows_sha256": "9422a9c4bcf0f9d8b7012742e80ce502e31d376db7db255edd11ff8b3bbdabe3",
+      "contact_tick": 768,
+      "dependencies": {
+        "python": "3.12.14"
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "48982f00178958c194fb9b8f789f2e4cfd79bf8278561a6a406e70bc3a69ddc5"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "На всех 20 расположениях двух потерь в каждом кольце один свидетель переносит отказ, все пять ждут. Исправный контроль исполняет эталонный контакт.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Калиброванный 24-тактный оборот, пять адресуемых швов, заданный срок записи, сохранная пара и восстановление приёмника. Энергия в единицах h."
+    ],
+    "next_test": "Проверить доставку при потере обоих отсчётов отказа и сохранении хотя бы одного отсчёта следующего оборота."
+  }
+}

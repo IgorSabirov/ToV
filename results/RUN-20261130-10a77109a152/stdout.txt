@@ -1,0 +1,297 @@
+{
+  "profile": "fast",
+  "assertions": {
+    "old_pairs": true,
+    "raw_histories": true,
+    "all_fault_masks": true
+  },
+  "cases": [
+    {
+      "case": "A",
+      "totals": {
+        "old_partial_fixed_with_retry": 20,
+        "indistinguishable_full_slots": 20
+      },
+      "counts_by_erased": {
+        "0": {
+          "0": 20
+        },
+        "1": {
+          "0": 80
+        },
+        "2": {
+          "0": 120
+        },
+        "3": {
+          "0": 80
+        },
+        "4": {
+          "1": 20
+        }
+      },
+      "example": {
+        "sender": 13,
+        "reader": 0,
+        "rank": 4,
+        "lost_final": [
+          131,
+          155
+        ],
+        "lost_reply": [
+          624,
+          648
+        ],
+        "local": [
+          [
+            624,
+            null,
+            "ERASURE"
+          ],
+          [
+            625,
+            1,
+            "NO"
+          ],
+          [
+            648,
+            null,
+            "ERASURE"
+          ],
+          [
+            649,
+            1,
+            "NO"
+          ]
+        ],
+        "old_merges": 1,
+        "new_merges": 0,
+        "repeated_contact_photons": [
+          1,
+          1
+        ],
+        "all_erased_merges": 1,
+        "erased_interval": [
+          600,
+          696
+        ],
+        "equal_raw_samples": 720
+      }
+    },
+    {
+      "case": "A′",
+      "totals": {
+        "old_partial_fixed_with_retry": 20,
+        "indistinguishable_full_slots": 20
+      },
+      "counts_by_erased": {
+        "0": {
+          "0": 20
+        },
+        "1": {
+          "0": 80
+        },
+        "2": {
+          "0": 120
+        },
+        "3": {
+          "0": 80
+        },
+        "4": {
+          "1": 20
+        }
+      },
+      "example": {
+        "sender": 0,
+        "reader": 2,
+        "rank": 1,
+        "lost_final": [
+          144,
+          168
+        ],
+        "lost_reply": [
+          358,
+          382
+        ],
+        "local": [
+          [
+            358,
+            null,
+            "ERASURE"
+          ],
+          [
+            359,
+            1,
+            "NO"
+          ],
+          [
+            382,
+            null,
+            "ERASURE"
+          ],
+          [
+            383,
+            1,
+            "NO"
+          ]
+        ],
+        "old_merges": 1,
+        "new_merges": 0,
+        "repeated_contact_photons": [
+          0,
+          1
+        ],
+        "all_erased_merges": 1,
+        "erased_interval": [
+          312,
+          408
+        ],
+        "equal_raw_samples": 720
+      }
+    },
+    {
+      "case": "B",
+      "totals": {
+        "old_partial_fixed_with_retry": 20,
+        "indistinguishable_full_slots": 20
+      },
+      "counts_by_erased": {
+        "0": {
+          "0": 20
+        },
+        "1": {
+          "0": 80
+        },
+        "2": {
+          "0": 120
+        },
+        "3": {
+          "0": 80
+        },
+        "4": {
+          "1": 20
+        }
+      },
+      "example": {
+        "sender": 0,
+        "reader": 2,
+        "rank": 4,
+        "lost_final": [
+          139,
+          163
+        ],
+        "lost_reply": [
+          641,
+          665
+        ],
+        "local": [
+          [
+            641,
+            null,
+            "ERASURE"
+          ],
+          [
+            642,
+            1,
+            "NO"
+          ],
+          [
+            665,
+            null,
+            "ERASURE"
+          ],
+          [
+            666,
+            1,
+            "NO"
+          ]
+        ],
+        "old_merges": 1,
+        "new_merges": 0,
+        "repeated_contact_photons": [
+          0,
+          0
+        ],
+        "all_erased_merges": 1,
+        "erased_interval": [
+          600,
+          696
+        ],
+        "equal_raw_samples": 720
+      }
+    },
+    {
+      "case": "B′",
+      "totals": {
+        "old_partial_fixed_with_retry": 20,
+        "indistinguishable_full_slots": 20
+      },
+      "counts_by_erased": {
+        "0": {
+          "0": 20
+        },
+        "1": {
+          "0": 80
+        },
+        "2": {
+          "0": 120
+        },
+        "3": {
+          "0": 80
+        },
+        "4": {
+          "1": 20
+        }
+      },
+      "example": {
+        "sender": 0,
+        "reader": 2,
+        "rank": 4,
+        "lost_final": [
+          139,
+          163
+        ],
+        "lost_reply": [
+          641,
+          665
+        ],
+        "local": [
+          [
+            641,
+            null,
+            "ERASURE"
+          ],
+          [
+            642,
+            1,
+            "NO"
+          ],
+          [
+            665,
+            null,
+            "ERASURE"
+          ],
+          [
+            666,
+            1,
+            "NO"
+          ]
+        ],
+        "old_merges": 1,
+        "new_merges": 0,
+        "repeated_contact_photons": [
+          0,
+          1
+        ],
+        "all_erased_merges": 1,
+        "erased_interval": [
+          600,
+          696
+        ],
+        "equal_raw_samples": 720
+      }
+    }
+  ],
+  "dependencies": {
+    "python": "3.12.14"
+  }
+}

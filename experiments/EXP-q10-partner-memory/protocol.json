@@ -1,0 +1,46 @@
+{
+  "id": "EXP-q10-partner-memory",
+  "version": 1,
+  "question_ids": [
+    "Q-04",
+    "Q-07"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130",
+    "SRC-CONE-CLOCK"
+  ],
+  "entry": "check.py",
+  "code_paths": [
+    "experiments/EXP-q10-meeting-pulse/native.py",
+    "experiments/EXP-q10-meeting-pulse/optics.py",
+    "experiments/EXP-q10-lorentz/axis.py",
+    "experiments/EXP-q10-local-arrival/arrival.py",
+    "experiments/EXP-q10-lorentz/seams.py",
+    "experiments/EXP-contact-recoil/check.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt",
+    "experiments/EXP-q10-local-arrival/check.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-partner-memory/PLAN.md",
+    "results/RUN-20261130-fe055dbb1d65/stdout.txt"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Присутствие именно b₁ другого шва у a₁, границы окон и условные показания площади и четырёх приёмов.",
+  "criterion": "Локальное решение и внутренний бит совпадают с проверкой по именам на каждом срезе всех направленных приготовлений, включая вето. Короткая оптическая серия воспроизводится до 1e-10. На трёх b₁ предъявлен отказ двоичного правила.",
+  "argument": "Сопоставить двухсостоянийный счётчик проходов с циклическим порядком двух носителей, провести полную траекторию и сравнить с независимыми именованными путями.",
+  "limit": "Читателю даны один бит начальной памяти, известная ориентация и обновление при штатном Q. Физическая память, связь с внешним лучом и длительность в секундах не зарегистрированы.",
+  "next_test": "Проверить, хранит ли собственная степень свободы порта бит принадлежности без внешней памяти и без изменения исследуемого материального хода."
+}

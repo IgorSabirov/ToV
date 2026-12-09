@@ -1,0 +1,52 @@
+{
+  "fresh_empty_second_b1_with_b2": {
+    "2": {
+      "unknown": 348,
+      "false_no": 92,
+      "false_yes": 8,
+      "correct": 128
+    },
+    "3": {
+      "false_no": 19268,
+      "correct": 17916,
+      "false_yes": 10796,
+      "unknown": 15524
+    }
+  },
+  "fresh_charged_classes": {
+    "2": {
+      "keys": 56,
+      "mixed": 0
+    },
+    "3": {
+      "keys": 1798,
+      "mixed": 0
+    }
+  },
+  "late": {
+    "reference": {
+      "keys": 20015,
+      "mixed": 13
+    },
+    "phase": {
+      "keys": 30132,
+      "mixed": 8
+    },
+    "own_a2": {
+      "keys": 20126,
+      "mixed": 10
+    },
+    "own_b2": {
+      "keys": 20121,
+      "mixed": 8
+    },
+    "own_word": {
+      "keys": 20236,
+      "mixed": 0
+    },
+    "own_b2_plus_phase": {
+      "keys": 30289,
+      "mixed": 8
+    }
+  }
+}

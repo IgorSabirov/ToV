@@ -12,6 +12,10 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def source_lines(data, keepends=False):
+    """Split UTF-8 source on Unicode line boundaries without changing its bytes."""
+    return data.decode('utf-8').splitlines(keepends=keepends)
+
 def valid_path(value):
     return (isinstance(value, str) and bool(value) and '\\' not in value
             and not PurePosixPath(value).is_absolute()
@@ -33,8 +37,7 @@ def prepare(source_id, repo, commit, path, pr, out):
     if not re.fullmatch('SRC-[A-Za-z0-9-]+', source_id):
         raise ValueError('Invalid source ID')
     data = download(repo, commit, path)
-    data.decode('utf-8')
-    lines = len(data.splitlines())
+    lines = len(source_lines(data))
     if not lines:
         raise ValueError('Empty source')
     sha = digest(data)

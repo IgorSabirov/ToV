@@ -1,0 +1,39 @@
+{
+  "id": "EXP-q01-pair-read",
+  "version": 1,
+  "question_ids": [
+    "Q-01"
+  ],
+  "package": "A",
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "data_paths": [
+    "experiments/EXP-q01-pair-read/PROTOCOL.md"
+  ],
+  "entry": "audit.py",
+  "code_paths": [
+    "experiments/EXP-q01-confirm/confirm.py",
+    "experiments/EXP-q01-permission/permission.py",
+    "experiments/EXP-q01-signal/signal_trace.py",
+    "experiments/EXP-q01-exchange/exchange.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "observable": "Два физических бита переставляемой пары, стирания в двух оборотах, число слияний и совпадение всей местной истории при потере слота.",
+  "criterion": "Достаточно любого одного из четырёх отсчётов отрицательного ответа. Все 80 прежних отказов дают общий останов и успешный повтор. При потере полного слота сохраняется контрпример.",
+  "argument": "Без изменения записи и транспорта добавить чтение соседнего бита. На четырёх приготовленных кольцах перебрать роли двух швов и все 16 масок потери ответа.",
+  "limit": "Проверена потеря разрешения одним швом и чтений его ответа другим при исправных переносе, подготовке и записи. Длительность в секундах и энергия h не откалиброваны.",
+  "next_test": "Передать фактически прочитанный отказ через третий шов вне потерянного слота и повторно сравнить местные истории. Буфер и цена передачи должны быть явными."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "EXP-q01-signal",
+  "version": 1,
+  "question_ids": [
+    "Q-01"
+  ],
+  "package": "A",
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "data_paths": [
+    "experiments/EXP-q01-signal/PROTOCOL.md"
+  ],
+  "entry": "audit.py",
+  "code_paths": [
+    "experiments/EXP-q01-signal/signal_trace.py",
+    "experiments/EXP-q01-exchange/exchange.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "observable": "Занятость и приход материального знака на отмеченном b1, время локального вычисления цены первого хода, сдвиг регистрации при задержке на одном именованном ребре.",
+  "criterion": "Одна формула по прибывшим знакам даёт 2, 1, 0, 1 на четырёх приготовлениях. Задержка последнего пакета сдвигает регистрацию на один ход во всех четырёх случаях.",
+  "argument": "Проследить исходные a1 при штатном I и Q, сверить с независимым первым шагом и с двумя вмешательствами на переносе Q.",
+  "limit": "Пассивная трёхзначная метка и память добавлены. Зарегистрирована цена прошлого шага. Энергетическое разрешение первого хода и физическая калибровка h открыты.",
+  "next_test": "Закодировать знак в доступной штатной степени свободы и испытать отложенный контакт с возвратом разрешения пяти швам."
+}

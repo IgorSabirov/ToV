@@ -19,12 +19,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
       - name: Install dependencies for numerical experiments
         if: >-
-          contains(fromJSON('["EXP-add-contact-law","EXP-bbn-binding-feedback","EXP-bbn-binding-response","EXP-port-null-projection","EXP-figure16-raster","EXP-contact-recoil","EXP-contact-shell-comparison","EXP-total-source-delay","EXP-source-jump-delay","EXP-registered-contact"]'), inputs.experiment)
+          contains(fromJSON('["EXP-add-contact-law","EXP-bbn-binding-feedback","EXP-bbn-binding-response","EXP-port-null-projection","EXP-figure16-raster","EXP-contact-recoil","EXP-mfpt-projection-closure","EXP-mfpt-input-residence-scaling","EXP-contact-shell-comparison","EXP-total-source-delay","EXP-source-jump-delay","EXP-registered-contact"]'), inputs.experiment)
         run: |
           python3 -m venv "$RUNNER_TEMP/tov-numerics"
           "$RUNNER_TEMP/tov-numerics/bin/pip" install -r requirements-ci.txt
@@ -32,11 +32,20 @@ jobs:
       - name: Install readers for the original figure files
         if: inputs.experiment == 'EXP-figure16-raster' && inputs.profile == 'deep'
         run: python3 -m pip install -r experiments/EXP-figure16-raster/requirements-deep.txt
+      - name: Install SymPy for exact coherent-limit derivation
+        if: inputs.experiment == 'EXP-mfpt-input-residence-scaling'
+        run: python3 -m pip install -r experiments/EXP-mfpt-input-residence-scaling/requirements-symbolic.txt
+      - name: Run exact gamma-zero rational and symbolic receipts
+        if: inputs.experiment == 'EXP-mfpt-input-residence-scaling'
+        run: |
+          mkdir -p build/runs
+          python3 experiments/EXP-mfpt-input-residence-scaling/gamma0_exact.py --json build/runs/gamma0_exact_results.json --csv build/runs/gamma0_exact_data.csv
+          python3 experiments/EXP-mfpt-input-residence-scaling/derive_symbolic.py --json build/runs/gamma0_symbolic_derivation.json
       - env:
           EXP: ${{ inputs.experiment }}
           PROFILE: ${{ inputs.profile }}
         run: python3 tools/reproduce.py "$EXP" --profile "$PROFILE"
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         if: always()
         with:
           name: run-${{ github.run_id }}-${{ github.run_attempt }}

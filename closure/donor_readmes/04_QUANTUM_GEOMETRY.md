@@ -33,7 +33,7 @@ Inventory basis: ToV computational donor inventory, QG01–QG07. Internal ToV im
 **SL2Cfoam-next** is a library for computing spin foam amplitudes of covariant Loop Quantum Gravity. The library is optimized for computing the Lorentzian EPRL vertex amplitude [Engle et al., 2008] for all possible boundary intertwiners at fixed boundary spins. The amplitudes are stored in 5-dimensional arrays of double-precision numbers and can be manipulated using the provided C bindings or a convenient Julia module.
 
 ## Quickstart
-To start computing spin foam amplitudes immediately, follow the new [quickstart guide](QUICKSTART.md).
+To start computing spin foam amplitudes immediately, follow the new [quickstart guide](https://github.com/qg-cpt-marseille/sl2cfoam-next/blob/b0ac46961e10db551753586f1fa8aa0a9377b91b/QUICKSTART.md).
 
 ## Features
 
@@ -480,7 +480,7 @@ Bug reports, feature requests and contributions are welcome. Open an [issue](htt
 
 ## License and acknowledgements
 
-DiFfRG is distributed under the GNU General Public License v3 or later (see [LICENSE](LICENSE)), with an additional permission for linking against NVIDIA CUDA (see [LICENSE.exceptions](LICENSE.exceptions)). Changes between versions are listed in [CHANGELOG.md](CHANGELOG.md).
+DiFfRG is distributed under the GNU General Public License v3 or later (see [LICENSE](https://github.com/satfra/DiFfRG/blob/c93b429393897f89f3411d66fc9e087f4beeff0a/LICENSE)), with an additional permission for linking against NVIDIA CUDA (see [LICENSE.exceptions](https://github.com/satfra/DiFfRG/blob/c93b429393897f89f3411d66fc9e087f4beeff0a/LICENSE.exceptions)). Changes between versions are listed in [CHANGELOG.md](https://github.com/satfra/DiFfRG/blob/c93b429393897f89f3411d66fc9e087f4beeff0a/CHANGELOG.md).
 
 DiFfRG builds on [deal.II](https://www.dealii.org/) (finite elements), [Kokkos](https://github.com/kokkos/kokkos) (CPU/GPU parallelism), [SUNDIALS](https://computing.llnl.gov/projects/sundials) (implicit time stepping), [Boost](https://www.boost.org/) (explicit time stepping, math), [autodiff](https://github.com/autodiff/autodiff) (Jacobians), [Eigen](https://eigen.tuxfamily.org/), [HDF5](https://www.hdfgroup.org/solutions/hdf5/), [spdlog](https://github.com/gabime/spdlog) and [Catch2](https://github.com/catchorg/Catch2).
 

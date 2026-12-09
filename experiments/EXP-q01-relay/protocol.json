@@ -1,0 +1,39 @@
+{
+  "id": "EXP-q01-relay",
+  "version": 1,
+  "question_ids": [
+    "Q-01"
+  ],
+  "package": "A",
+  "interfaces": [
+    "IF-C2-F"
+  ],
+  "sources": [
+    "SRC-ADD-HX",
+    "SRC-R130"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "data_paths": [
+    "experiments/EXP-q01-relay/PROTOCOL.md"
+  ],
+  "entry": "audit.py",
+  "code_paths": [
+    "experiments/EXP-q01-confirm/confirm.py",
+    "experiments/EXP-q01-permission/permission.py",
+    "experiments/EXP-q01-signal/signal_trace.py",
+    "experiments/EXP-q01-exchange/exchange.py",
+    "experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-r130-crosscheck/r130_reference.py",
+    "requirements-ci.txt"
+  ],
+  "observable": "Собственные чтения отказа на шве 2, имена и биты при записи, сырой отсчёт шва 0 на такте 720, пять местных решений и полный выход.",
+  "criterion": "Прогноз 718→720 даёт 1 при ретрансляции отказа и 0 в контроле. После снятия записи весь A ждёт либо исполняет эталонный контакт с двумя встречными квантами.",
+  "argument": "При одном и том же окне потери у шва 0 сравнить две траектории с фактической передачей через шов 2. Выключить запись, стереть одно или два чтения и задержать передачу на один оборот.",
+  "limit": "Проверена одна подготовка A, назначенный ретранслятор 2 и восстановленный канал к шву 0. Локальная память и разрешение записи добавлены к штатному Q. Физическая калибровка h открыта.",
+  "next_test": "Проверить выбор свидетеля и доставку отказа для других расположений двух швов без назначения ретранслятора по имени."
+}

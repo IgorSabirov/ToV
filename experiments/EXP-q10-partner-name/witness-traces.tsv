@@ -1,0 +1,645 @@
+preparation	h	phase	reader_name	target_initial	target_owner	other_b1_owner	word	energy	momentum	with_target	one_bit_gate
+original	0	I	v(4,5)	2	v(1,2)	v(4,5)	3	4	1	0	0
+original	1	Q	v(r(3),4)	2	v(2,l(3))	v(5,l(0))	1			0	0
+original	2	I	v(r(3),4)	2	l(3)	l(0)	1			0	0
+original	3	Q	v(r(l(3)),r(3))	2	v(r(l(3)),r(3))	v(r(l(0)),r(0))	3	3	0	1	1
+original	4	I	v(r(l(3)),r(3))	2	v(r(l(3)),r(3))	v(r(l(0)),r(0))	3	3	0	1	1
+original	5	Q	l(3)	2	v(r(3),4)	v(r(0),1)	1			0	0
+original	6	I	l(3)	2	4	1	1			0	0
+original	7	Q	v(r(2),l(l(3)))	2	v(r(4),l(5))	v(r(1),l(2))	1			0	0
+original	8	I	v(r(2),l(l(3)))	2	v(r(4),l(5))	v(r(1),l(2))	1			0	0
+original	9	Q	2	2	5	2	3	4	1	0	0
+original	10	I	2	2	5	2	3	4	1	0	0
+original	11	Q	v(r(1),l(2))	2	v(r(5),l(l(0)))	v(r(2),l(l(3)))	1			0	0
+original	12	I	v(r(1),l(2))	2	v(r(5),l(l(0)))	v(r(2),l(l(3)))	1			0	0
+original	13	Q	1	2	l(0)	l(3)	1			0	0
+original	14	I	1	2	v(5,l(0))	v(2,l(3))	1			0	0
+original	15	Q	v(r(r(0)),l(1))	2	v(l(0),l(r(0)))	v(l(3),l(r(3)))	1			0	0
+original	16	I	v(r(r(0)),l(1))	2	v(v(r(4),5),v(l(0),l(r(0))))	v(v(r(1),2),v(l(3),l(r(3))))	1			0	0
+original	17	Q	v(v(l(0),l(r(0))),r(r(0)))	2	v(v(l(0),l(r(0))),r(r(0)))	v(v(l(3),l(r(3))),r(r(3)))	3	4	1	1	1
+original	18	I	v(l(0),l(r(0)))	2	r(r(0))	r(r(3))	5			0	0
+original	19	Q	v(v(r(4),5),l(0))	2	v(r(r(r(0))),l(1))	v(r(r(r(3))),l(4))	5			0	0
+original	20	I	v(v(r(4),5),l(0))	2	v(r(r(r(0))),l(1))	v(r(r(r(3))),l(4))	5			0	0
+original	21	Q	v(l(4),v(r(4),5))	2	v(l(1),v(r(1),2))	v(l(4),v(r(4),5))	7	3	0	0	0
+original	22	I	l(4)	2	v(r(1),2)	v(r(4),5)	1			0	0
+original	23	Q	v(r(r(r(3))),l(l(4)))	2	v(2,l(3))	v(5,l(0))	1			0	0
+original	24	I	v(r(r(r(3))),l(l(4)))	2	v(2,l(3))	v(5,l(0))	1			0	0
+original	25	Q	r(r(3))	2	v(l(3),l(r(3)))	v(l(0),l(r(0)))	1			0	0
+original	26	I	r(r(3))	2	v(l(3),l(r(3)))	v(l(0),l(r(0)))	1			0	0
+original	27	Q	v(l(r(3)),l(r(r(3))))	2	v(l(r(3)),l(r(r(3))))	v(l(r(0)),l(r(r(0))))	3	4	1	1	1
+original	28	I	v(l(r(3)),l(r(r(3))))	2	v(l(r(3)),l(r(r(3))))	v(l(r(0)),l(r(r(0))))	3	4	1	1	1
+original	29	Q	v(l(3),l(r(3)))	2	r(r(3))	r(r(0))	1			0	0
+original	30	I	v(v(l(3),l(r(3))),r(r(3)))	2	v(v(l(3),l(r(3))),r(r(3)))	v(v(l(0),l(r(0))),r(r(0)))	7	3	0	1	1
+original	31	Q	v(2,v(l(3),l(r(3))))	2	v(r(r(3)),l(l(4)))	v(r(r(0)),l(l(1)))	5			0	0
+original	32	I	v(v(2,v(l(3),l(r(3)))),v(r(r(3)),l(l(4))))	2	v(v(2,v(l(3),l(r(3)))),v(r(r(3)),l(l(4))))	v(v(5,v(l(0),l(r(0)))),v(r(r(0)),l(l(1))))	3	4	1	1	1
+original	33	Q	v(r(1),v(2,v(l(3),l(r(3)))))	2	v(v(r(r(3)),l(l(4))),r(l(4)))	v(v(r(r(0)),l(l(1))),r(l(1)))	1			0	0
+original	34	I	v(r(1),v(2,v(l(3),l(r(3)))))	2	r(l(4))	r(l(1))	1			0	0
+original	35	Q	v(r(r(l(1))),r(1))	2	v(r(r(l(4))),r(4))	v(r(r(l(1))),r(1))	3	3	0	0	0
+original	36	I	v(r(r(l(1))),r(1))	2	v(r(r(l(4))),r(4))	v(r(r(l(1))),r(1))	3	3	0	0	0
+original	37	Q	r(l(1))	2	v(r(4),v(5,v(l(0),l(r(0)))))	v(r(1),v(2,v(l(3),l(r(3)))))	1			0	0
+original	38	I	r(l(1))	2	v(5,v(l(0),l(r(0))))	v(2,v(l(3),l(r(3))))	1			0	0
+original	39	Q	v(l(l(1)),l(r(l(1))))	2	v(v(l(0),l(r(0))),r(r(0)))	v(v(l(3),l(r(3))),r(r(3)))	1			0	0
+original	40	I	v(l(l(1)),l(r(l(1))))	2	v(v(l(0),l(r(0))),r(r(0)))	v(v(l(3),l(r(3))),r(r(3)))	1			0	0
+original	41	Q	v(r(r(0)),l(l(1)))	2	v(r(r(0)),l(l(1)))	v(r(r(3)),l(l(4)))	3	4	1	1	1
+original	42	I	v(r(r(0)),l(l(1)))	2	v(r(r(0)),l(l(1)))	v(r(r(3)),l(l(4)))	3	4	1	1	1
+original	43	Q	v(v(l(0),l(r(0))),r(r(0)))	2	v(l(l(1)),l(r(l(1))))	v(l(l(4)),l(r(l(4))))	1			0	0
+original	44	I	v(v(l(0),l(r(0))),r(r(0)))	2	v(l(l(1)),l(r(l(1))))	v(l(l(4)),l(r(l(4))))	1			0	0
+original	45	Q	v(5,v(l(0),l(r(0))))	2	r(l(1))	r(l(4))	1			0	0
+original	46	I	v(5,v(l(0),l(r(0))))	2	v(v(r(r(0)),l(l(1))),r(l(1)))	v(v(r(r(3)),l(l(4))),r(l(4)))	1			0	0
+original	47	Q	v(r(r(4)),5)	2	v(r(l(1)),l(r(1)))	v(r(l(4)),l(r(4)))	1			0	0
+original	48	I	v(r(r(4)),5)	2	v(v(v(l(0),l(r(0))),v(r(r(0)),l(l(1)))),v(r(l(1)),l(r(1))))	v(v(v(l(3),l(r(3))),v(r(r(3)),l(l(4)))),v(r(l(4)),l(r(4))))	1			0	0
+original	49	Q	v(v(r(l(4)),l(r(4))),r(r(4)))	2	v(v(r(l(1)),l(r(1))),r(r(1)))	v(v(r(l(4)),l(r(4))),r(r(4)))	3	4	1	0	0
+original	50	I	v(r(l(4)),l(r(4)))	2	r(r(1))	r(r(4))	5			0	0
+original	51	Q	v(v(v(l(3),l(r(3))),v(r(r(3)),l(l(4)))),r(l(4)))	2	v(r(r(r(1))),2)	v(r(r(r(4))),5)	5			0	0
+original	52	I	v(v(v(l(3),l(r(3))),v(r(r(3)),l(l(4)))),r(l(4)))	2	v(r(r(r(1))),2)	v(r(r(r(4))),5)	5			0	0
+original	53	Q	v(2,v(v(l(3),l(r(3))),v(r(r(3)),l(l(4)))))	2	v(2,v(v(l(3),l(r(3))),v(r(r(3)),l(l(4)))))	v(5,v(v(l(0),l(r(0))),v(r(r(0)),l(l(1)))))	7	3	0	1	1
+original	54	I	2	2	v(v(l(3),l(r(3))),v(r(r(3)),l(l(4))))	v(v(l(0),l(r(0))),v(r(r(0)),l(l(1))))	1			0	0
+original	55	Q	v(r(r(r(1))),l(2))	2	v(v(r(r(3)),l(l(4))),r(l(4)))	v(v(r(r(0)),l(l(1))),r(l(1)))	1			0	0
+original	56	I	v(r(r(r(1))),l(2))	2	v(v(r(r(3)),l(l(4))),r(l(4)))	v(v(r(r(0)),l(l(1))),r(l(1)))	1			0	0
+original	57	Q	r(r(1))	2	v(r(l(4)),l(r(4)))	v(r(l(1)),l(r(1)))	1			0	0
+original	58	I	r(r(1))	2	v(r(l(4)),l(r(4)))	v(r(l(1)),l(r(1)))	1			0	0
+original	59	Q	v(l(r(1)),l(r(r(1))))	2	v(l(r(4)),l(r(r(4))))	v(l(r(1)),l(r(r(1))))	3	4	1	0	0
+original	60	I	v(l(r(1)),l(r(r(1))))	2	v(l(r(4)),l(r(r(4))))	v(l(r(1)),l(r(r(1))))	3	4	1	0	0
+original	61	Q	v(r(l(1)),l(r(1)))	2	r(r(4))	r(r(1))	1			0	0
+original	62	I	v(v(r(l(1)),l(r(1))),r(r(1)))	2	v(v(r(l(4)),l(r(4))),r(r(4)))	v(v(r(l(1)),l(r(1))),r(r(1)))	7	3	0	0	0
+original	63	Q	v(v(r(r(0)),l(l(1))),v(r(l(1)),l(r(1))))	2	v(r(r(4)),l(5))	v(r(r(1)),l(2))	5			0	0
+original	64	I	v(v(v(r(r(0)),l(l(1))),v(r(l(1)),l(r(1)))),v(r(r(1)),l(2)))	2	v(v(v(r(r(3)),l(l(4))),v(r(l(4)),l(r(4)))),v(r(r(4)),l(5)))	v(v(v(r(r(0)),l(l(1))),v(r(l(1)),l(r(1)))),v(r(r(1)),l(2)))	3	4	1	0	0
+original	65	Q	v(v(l(0),l(r(0))),v(v(r(r(0)),l(l(1))),v(r(l(1)),l(r(1)))))	2	v(v(r(r(4)),l(5)),r(5))	v(v(r(r(1)),l(2)),r(2))	1			0	0
+original	66	I	v(v(l(0),l(r(0))),v(v(r(r(0)),l(l(1))),v(r(l(1)),l(r(1)))))	2	r(5)	r(2)	1			0	0
+original	67	Q	v(r(r(5)),v(l(0),l(r(0))))	2	v(r(r(5)),v(l(0),l(r(0))))	v(r(r(2)),v(l(3),l(r(3))))	3	3	0	1	1
+original	68	I	v(r(r(5)),v(l(0),l(r(0))))	2	v(r(r(5)),v(l(0),l(r(0))))	v(r(r(2)),v(l(3),l(r(3))))	3	3	0	1	1
+original	69	Q	r(5)	2	v(v(l(0),l(r(0))),v(v(r(r(0)),l(l(1))),v(r(l(1)),l(r(1)))))	v(v(l(3),l(r(3))),v(v(r(r(3)),l(l(4))),v(r(l(4)),l(r(4)))))	1			0	0
+original	70	I	r(5)	2	v(v(r(r(0)),l(l(1))),v(r(l(1)),l(r(1))))	v(v(r(r(3)),l(l(4))),v(r(l(4)),l(r(4))))	1			0	0
+original	71	Q	v(l(5),l(r(5)))	2	v(v(r(l(1)),l(r(1))),r(r(1)))	v(v(r(l(4)),l(r(4))),r(r(4)))	1			0	0
+original	72	I	v(l(5),l(r(5)))	2	v(v(r(l(1)),l(r(1))),r(r(1)))	v(v(r(l(4)),l(r(4))),r(r(4)))	1			0	0
+original	73	Q	v(r(r(4)),l(5))	2	v(r(r(1)),l(2))	v(r(r(4)),l(5))	3	4	1	0	0
+original	74	I	v(r(r(4)),l(5))	2	v(r(r(1)),l(2))	v(r(r(4)),l(5))	3	4	1	0	0
+original	75	Q	v(v(r(l(4)),l(r(4))),r(r(4)))	2	v(l(2),l(r(2)))	v(l(5),l(r(5)))	1			0	0
+original	76	I	v(v(r(l(4)),l(r(4))),r(r(4)))	2	v(l(2),l(r(2)))	v(l(5),l(r(5)))	1			0	0
+original	77	Q	v(v(r(r(3)),l(l(4))),v(r(l(4)),l(r(4))))	2	r(2)	r(5)	1			0	0
+original	78	I	v(v(r(r(3)),l(l(4))),v(r(l(4)),l(r(4))))	2	v(v(r(r(1)),l(2)),r(2))	v(v(r(r(4)),l(5)),r(5))	1			0	0
+original	79	Q	v(l(r(3)),v(r(r(3)),l(l(4))))	2	v(r(2),l(3))	v(r(5),l(0))	1			0	0
+original	80	I	v(l(r(3)),v(r(r(3)),l(l(4))))	2	v(v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2))),v(r(2),l(3)))	v(v(v(r(l(4)),l(r(4))),v(r(r(4)),l(5))),v(r(5),l(0)))	1			0	0
+original	81	Q	v(v(r(2),l(3)),l(r(3)))	2	v(v(r(2),l(3)),l(r(3)))	v(v(r(5),l(0)),l(r(0)))	3	4	1	1	1
+original	82	I	v(r(2),l(3))	2	l(r(3))	l(r(0))	5			0	0
+original	83	Q	v(v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2))),r(2))	2	v(r(l(r(3))),v(r(r(3)),l(l(4))))	v(r(l(r(0))),v(r(r(0)),l(l(1))))	5			0	0
+original	84	I	v(v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2))),r(2))	2	v(r(l(r(3))),v(r(r(3)),l(l(4))))	v(r(l(r(0))),v(r(r(0)),l(l(1))))	5			0	0
+original	85	Q	v(v(r(r(0)),l(l(1))),v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2))))	2	v(v(r(r(3)),l(l(4))),v(v(r(l(4)),l(r(4))),v(r(r(4)),l(5))))	v(v(r(r(0)),l(l(1))),v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2))))	7	3	0	0	0
+original	86	I	v(r(r(0)),l(l(1)))	2	v(v(r(l(4)),l(r(4))),v(r(r(4)),l(5)))	v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2)))	1			0	0
+original	87	Q	v(r(l(r(0))),r(r(0)))	2	v(v(r(r(4)),l(5)),r(5))	v(v(r(r(1)),l(2)),r(2))	1			0	0
+original	88	I	v(r(l(r(0))),r(r(0)))	2	v(v(r(r(4)),l(5)),r(5))	v(v(r(r(1)),l(2)),r(2))	1			0	0
+original	89	Q	l(r(0))	2	v(r(5),l(0))	v(r(2),l(3))	1			0	0
+original	90	I	l(r(0))	2	v(r(5),l(0))	v(r(2),l(3))	1			0	0
+original	91	Q	v(l(0),l(l(r(0))))	2	v(l(0),l(l(r(0))))	v(l(3),l(l(r(3))))	3	4	1	1	1
+original	92	I	v(l(0),l(l(r(0))))	2	v(l(0),l(l(r(0))))	v(l(3),l(l(r(3))))	3	4	1	1	1
+original	93	Q	v(r(5),l(0))	2	l(r(0))	l(r(3))	1			0	0
+original	94	I	v(v(r(5),l(0)),l(r(0)))	2	v(v(r(5),l(0)),l(r(0)))	v(v(r(2),l(3)),l(r(3)))	7	3	0	1	1
+original	95	Q	v(v(r(r(4)),l(5)),v(r(5),l(0)))	2	r(0)	r(3)	5			0	0
+original	96	I	v(v(v(r(r(4)),l(5)),v(r(5),l(0))),r(0))	2	v(v(v(r(r(4)),l(5)),v(r(5),l(0))),r(0))	v(v(v(r(r(1)),l(2)),v(r(2),l(3))),r(3))	3	4	1	1	1
+original	97	Q	v(v(r(l(4)),l(r(4))),v(v(r(r(4)),l(5)),v(r(5),l(0))))	2	v(r(0),l(l(1)))	v(r(3),l(l(4)))	1			0	0
+original	98	I	v(v(r(l(4)),l(r(4))),v(v(r(r(4)),l(5)),v(r(5),l(0))))	2	l(l(1))	l(l(4))	1			0	0
+original	99	Q	v(r(l(l(4))),v(r(l(4)),l(r(4))))	2	v(r(l(l(1))),v(r(l(1)),l(r(1))))	v(r(l(l(4))),v(r(l(4)),l(r(4))))	3	3	0	0	0
+original	100	I	v(r(l(l(4))),v(r(l(4)),l(r(4))))	2	v(r(l(l(1))),v(r(l(1)),l(r(1))))	v(r(l(l(4))),v(r(l(4)),l(r(4))))	3	3	0	0	0
+original	101	Q	l(l(4))	2	v(v(r(l(1)),l(r(1))),v(v(r(r(1)),l(2)),v(r(2),l(3))))	v(v(r(l(4)),l(r(4))),v(v(r(r(4)),l(5)),v(r(5),l(0))))	1			0	0
+original	102	I	l(l(4))	2	v(v(r(r(1)),l(2)),v(r(2),l(3)))	v(v(r(r(4)),l(5)),v(r(5),l(0)))	1			0	0
+original	103	Q	v(r(r(3)),l(l(l(4))))	2	v(v(r(2),l(3)),l(r(3)))	v(v(r(5),l(0)),l(r(0)))	1			0	0
+original	104	I	v(r(r(3)),l(l(l(4))))	2	v(v(r(2),l(3)),l(r(3)))	v(v(r(5),l(0)),l(r(0)))	1			0	0
+original	105	Q	r(3)	2	r(3)	r(0)	3	4	1	1	1
+original	106	I	r(3)	2	r(3)	r(0)	3	4	1	1	1
+original	107	Q	v(v(r(2),l(3)),l(r(3)))	2	v(r(r(3)),l(l(l(4))))	v(r(r(0)),l(l(l(1))))	1			0	0
+original	108	I	v(v(r(2),l(3)),l(r(3)))	2	v(r(r(3)),l(l(l(4))))	v(r(r(0)),l(l(l(1))))	1			0	0
+original	109	Q	v(v(r(r(1)),l(2)),v(r(2),l(3)))	2	l(l(4))	l(l(1))	1			0	0
+original	110	I	v(v(r(r(1)),l(2)),v(r(2),l(3)))	2	v(r(3),l(l(4)))	v(r(0),l(l(1)))	1			0	0
+original	111	Q	v(l(r(1)),v(r(r(1)),l(2)))	2	l(4)	l(1)	1			0	0
+original	112	I	v(l(r(1)),v(r(r(1)),l(2)))	2	v(v(v(r(2),l(3)),r(3)),l(4))	v(v(v(r(5),l(0)),r(0)),l(1))	1			0	0
+original	113	Q	v(l(1),l(r(1)))	2	v(l(4),l(r(4)))	v(l(1),l(r(1)))	3	4	1	0	0
+original	114	I	l(1)	2	l(r(4))	l(r(1))	5			0	0
+original	115	Q	v(v(v(r(5),l(0)),r(0)),l(l(1)))	2	v(r(l(r(4))),v(r(r(4)),l(5)))	v(r(l(r(1))),v(r(r(1)),l(2)))	5			0	0
+original	116	I	v(v(v(r(5),l(0)),r(0)),l(l(1)))	2	v(r(l(r(4))),v(r(r(4)),l(5)))	v(r(l(r(1))),v(r(r(1)),l(2)))	5			0	0
+original	117	Q	v(v(r(r(4)),l(5)),v(v(r(5),l(0)),r(0)))	2	v(v(r(r(4)),l(5)),v(v(r(5),l(0)),r(0)))	v(v(r(r(1)),l(2)),v(v(r(2),l(3)),r(3)))	7	3	0	1	1
+original	118	I	v(r(r(4)),l(5))	2	v(v(r(5),l(0)),r(0))	v(v(r(2),l(3)),r(3))	1			0	0
+original	119	Q	v(r(l(r(4))),r(r(4)))	2	v(r(0),l(l(1)))	v(r(3),l(l(4)))	1			0	0
+original	120	I	v(r(l(r(4))),r(r(4)))	2	v(r(0),l(l(1)))	v(r(3),l(l(4)))	1			0	0
+original	121	Q	l(r(4))	2	l(1)	l(4)	1			0	0
+original	122	I	l(r(4))	2	l(1)	l(4)	1			0	0
+original	123	Q	v(r(l(4)),l(l(r(4))))	2	v(r(l(1)),l(l(r(1))))	v(r(l(4)),l(l(r(4))))	3	4	1	0	0
+original	124	I	v(r(l(4)),l(l(r(4))))	2	v(r(l(1)),l(l(r(1))))	v(r(l(4)),l(l(r(4))))	3	4	1	0	0
+original	125	Q	l(4)	2	l(r(1))	l(r(4))	1			0	0
+original	126	I	v(l(4),l(r(4)))	2	v(l(1),l(r(1)))	v(l(4),l(r(4)))	7	3	0	0	0
+original	127	Q	v(r(3),l(4))	2	r(1)	r(4)	5			0	0
+original	128	I	v(v(r(3),l(4)),r(4))	2	v(v(r(0),l(1)),r(1))	v(v(r(3),l(4)),r(4))	3	4	1	0	0
+original	129	Q	v(v(r(2),l(3)),v(r(3),l(4)))	2	v(r(1),l(2))	v(r(4),l(5))	1			0	0
+original	130	I	v(v(r(2),l(3)),v(r(3),l(4)))	2	l(2)	l(5)	1			0	0
+original	131	Q	v(r(l(2)),v(r(2),l(3)))	2	v(r(l(2)),v(r(2),l(3)))	v(r(l(5)),v(r(5),l(0)))	3	3	0	1	1
+original	132	I	v(r(l(2)),v(r(2),l(3)))	2	v(r(l(2)),v(r(2),l(3)))	v(r(l(5)),v(r(5),l(0)))	3	3	0	1	1
+original	133	Q	l(2)	2	v(v(r(2),l(3)),v(r(3),l(4)))	v(v(r(5),l(0)),v(r(0),l(1)))	1			0	0
+original	134	I	l(2)	2	v(r(3),l(4))	v(r(0),l(1))	1			0	0
+original	135	Q	v(r(r(1)),l(l(2)))	2	v(l(4),l(r(4)))	v(l(1),l(r(1)))	1			0	0
+original	136	I	v(r(r(1)),l(l(2)))	2	v(l(4),l(r(4)))	v(l(1),l(r(1)))	1			0	0
+original	137	Q	r(1)	2	r(4)	r(1)	3	4	1	0	0
+original	138	I	r(1)	2	r(4)	r(1)	3	4	1	0	0
+original	139	Q	v(l(1),l(r(1)))	2	v(r(r(4)),l(l(5)))	v(r(r(1)),l(l(2)))	1			0	0
+original	140	I	v(l(1),l(r(1)))	2	v(r(r(4)),l(l(5)))	v(r(r(1)),l(l(2)))	1			0	0
+original	141	Q	v(r(0),l(1))	2	l(5)	l(2)	1			0	0
+original	142	I	v(r(0),l(1))	2	v(r(4),l(5))	v(r(1),l(2))	1			0	0
+original	143	Q	0	2	5	2	1			0	0
+original	144	I	0	2	v(4,5)	v(1,2)	1			0	0
+original	145	Q	v(5,l(0))	2	v(5,l(0))	v(2,l(3))	3	4	1	1	1
+original	146	I	5	2	l(0)	l(3)	5			0	0
+original	147	Q	v(4,l(5))	2	v(r(l(0)),r(0))	v(r(l(3)),r(3))	5			0	0
+original	148	I	v(4,l(5))	2	v(r(l(0)),r(0))	v(r(l(3)),r(3))	5			0	0
+original	149	Q	v(r(3),4)	2	v(r(0),1)	v(r(3),4)	7	3	0	0	0
+original	150	I	r(3)	2	1	4	1			0	0
+original	151	Q	v(r(l(3)),l(r(3)))	2	v(r(1),l(2))	v(r(4),l(5))	1			0	0
+original	152	I	v(r(l(3)),l(r(3)))	2	v(r(1),l(2))	v(r(4),l(5))	1			0	0
+original	153	Q	l(3)	2	2	5	1			0	0
+original	154	I	l(3)	2	2	5	1			0	0
+original	155	Q	v(r(2),l(l(3)))	2	v(r(2),l(l(3)))	v(r(5),l(l(0)))	3	4	1	1	1
+original	156	I	v(r(2),l(l(3)))	2	v(r(2),l(l(3)))	v(r(5),l(l(0)))	3	4	1	1	1
+original	157	Q	2	2	l(3)	l(0)	1			0	0
+original	158	I	v(2,l(3))	2	v(2,l(3))	v(5,l(0))	7	3	0	1	1
+original	159	Q	v(r(1),2)	2	v(l(3),l(r(3)))	v(l(0),l(r(0)))	5			0	0
+original	160	I	v(v(r(1),2),v(l(3),l(r(3))))	2	v(v(r(1),2),v(l(3),l(r(3))))	v(v(r(4),5),v(l(0),l(r(0))))	3	4	1	1	1
+original	161	Q	v(l(1),v(r(1),2))	2	v(v(l(3),l(r(3))),r(r(3)))	v(v(l(0),l(r(0))),r(r(0)))	1			0	0
+original	162	I	v(l(1),v(r(1),2))	2	r(r(3))	r(r(0))	1			0	0
+original	163	Q	v(r(r(r(0))),l(1))	2	v(r(r(r(3))),l(4))	v(r(r(r(0))),l(1))	3	3	0	0	0
+original	164	I	v(r(r(r(0))),l(1))	2	v(r(r(r(3))),l(4))	v(r(r(r(0))),l(1))	3	3	0	0	0
+original	165	Q	r(r(0))	2	v(l(4),v(r(4),5))	v(l(1),v(r(1),2))	1			0	0
+original	166	I	r(r(0))	2	v(r(4),5)	v(r(1),2)	1			0	0
+original	167	Q	v(l(r(0)),l(r(r(0))))	2	v(5,l(0))	v(2,l(3))	1			0	0
+original	168	I	v(l(r(0)),l(r(r(0))))	2	v(5,l(0))	v(2,l(3))	1			0	0
+original	169	Q	v(l(0),l(r(0)))	2	v(l(0),l(r(0)))	v(l(3),l(r(3)))	3	4	1	1	1
+original	170	I	v(l(0),l(r(0)))	2	v(l(0),l(r(0)))	v(l(3),l(r(3)))	3	4	1	1	1
+original	171	Q	v(5,l(0))	2	v(l(r(0)),l(r(r(0))))	v(l(r(3)),l(r(r(3))))	1			0	0
+original	172	I	v(5,l(0))	2	v(l(r(0)),l(r(r(0))))	v(l(r(3)),l(r(r(3))))	1			0	0
+original	173	Q	v(r(4),5)	2	r(r(0))	r(r(3))	1			0	0
+original	174	I	v(r(4),5)	2	v(v(l(0),l(r(0))),r(r(0)))	v(v(l(3),l(r(3))),r(r(3)))	1			0	0
+original	175	Q	v(r(l(4)),r(4))	2	v(r(r(0)),l(l(1)))	v(r(r(3)),l(l(4)))	1			0	0
+original	176	I	v(r(l(4)),r(4))	2	v(v(5,v(l(0),l(r(0)))),v(r(r(0)),l(l(1))))	v(v(2,v(l(3),l(r(3)))),v(r(r(3)),l(l(4))))	1			0	0
+original	177	Q	v(v(r(r(3)),l(l(4))),r(l(4)))	2	v(v(r(r(0)),l(l(1))),r(l(1)))	v(v(r(r(3)),l(l(4))),r(l(4)))	3	4	1	0	0
+original	178	I	v(r(r(3)),l(l(4)))	2	r(l(1))	r(l(4))	5			0	0
+original	179	Q	v(v(2,v(l(3),l(r(3)))),r(r(3)))	2	v(r(r(l(1))),r(1))	v(r(r(l(4))),r(4))	5			0	0
+original	180	I	v(v(2,v(l(3),l(r(3)))),r(r(3)))	2	v(r(r(l(1))),r(1))	v(r(r(l(4))),r(4))	5			0	0
+original	181	Q	v(r(1),v(2,v(l(3),l(r(3)))))	2	v(r(1),v(2,v(l(3),l(r(3)))))	v(r(4),v(5,v(l(0),l(r(0)))))	7	3	0	1	1
+original	182	I	r(1)	2	v(2,v(l(3),l(r(3))))	v(5,v(l(0),l(r(0))))	1			0	0
+original	183	Q	v(r(r(l(1))),l(r(1)))	2	v(v(l(3),l(r(3))),r(r(3)))	v(v(l(0),l(r(0))),r(r(0)))	1			0	0
+original	184	I	v(r(r(l(1))),l(r(1)))	2	v(v(l(3),l(r(3))),r(r(3)))	v(v(l(0),l(r(0))),r(r(0)))	1			0	0
+original	185	Q	r(l(1))	2	v(r(r(3)),l(l(4)))	v(r(r(0)),l(l(1)))	1			0	0
+original	186	I	r(l(1))	2	v(r(r(3)),l(l(4)))	v(r(r(0)),l(l(1)))	1			0	0
+original	187	Q	v(l(l(1)),l(r(l(1))))	2	v(l(l(4)),l(r(l(4))))	v(l(l(1)),l(r(l(1))))	3	4	1	0	0
+original	188	I	v(l(l(1)),l(r(l(1))))	2	v(l(l(4)),l(r(l(4))))	v(l(l(1)),l(r(l(1))))	3	4	1	0	0
+original	189	Q	v(r(r(0)),l(l(1)))	2	r(l(4))	r(l(1))	1			0	0
+original	190	I	v(v(r(r(0)),l(l(1))),r(l(1)))	2	v(v(r(r(3)),l(l(4))),r(l(4)))	v(v(r(r(0)),l(l(1))),r(l(1)))	7	3	0	0	0
+original	191	Q	v(v(l(0),l(r(0))),v(r(r(0)),l(l(1))))	2	v(r(l(4)),l(r(4)))	v(r(l(1)),l(r(1)))	5			0	0
+original	192	I	v(v(v(l(0),l(r(0))),v(r(r(0)),l(l(1)))),v(r(l(1)),l(r(1))))	2	v(v(v(l(3),l(r(3))),v(r(r(3)),l(l(4)))),v(r(l(4)),l(r(4))))	v(v(v(l(0),l(r(0))),v(r(r(0)),l(l(1)))),v(r(l(1)),l(r(1))))	3	4	1	0	0
+original	193	Q	v(5,v(v(l(0),l(r(0))),v(r(r(0)),l(l(1)))))	2	v(v(r(l(4)),l(r(4))),r(r(4)))	v(v(r(l(1)),l(r(1))),r(r(1)))	1			0	0
+original	194	I	v(5,v(v(l(0),l(r(0))),v(r(r(0)),l(l(1)))))	2	r(r(4))	r(r(1))	1			0	0
+original	195	Q	v(r(r(r(4))),5)	2	v(r(r(r(4))),5)	v(r(r(r(1))),2)	3	3	0	1	1
+original	196	I	v(r(r(r(4))),5)	2	v(r(r(r(4))),5)	v(r(r(r(1))),2)	3	3	0	1	1
+original	197	Q	r(r(4))	2	v(5,v(v(l(0),l(r(0))),v(r(r(0)),l(l(1)))))	v(2,v(v(l(3),l(r(3))),v(r(r(3)),l(l(4)))))	1			0	0
+original	198	I	r(r(4))	2	v(v(l(0),l(r(0))),v(r(r(0)),l(l(1))))	v(v(l(3),l(r(3))),v(r(r(3)),l(l(4))))	1			0	0
+original	199	Q	v(l(r(4)),l(r(r(4))))	2	v(v(r(r(0)),l(l(1))),r(l(1)))	v(v(r(r(3)),l(l(4))),r(l(4)))	1			0	0
+original	200	I	v(l(r(4)),l(r(r(4))))	2	v(v(r(r(0)),l(l(1))),r(l(1)))	v(v(r(r(3)),l(l(4))),r(l(4)))	1			0	0
+original	201	Q	v(r(l(4)),l(r(4)))	2	v(r(l(1)),l(r(1)))	v(r(l(4)),l(r(4)))	3	4	1	0	0
+original	202	I	v(r(l(4)),l(r(4)))	2	v(r(l(1)),l(r(1)))	v(r(l(4)),l(r(4)))	3	4	1	0	0
+original	203	Q	v(v(r(r(3)),l(l(4))),r(l(4)))	2	v(l(r(1)),l(r(r(1))))	v(l(r(4)),l(r(r(4))))	1			0	0
+original	204	I	v(v(r(r(3)),l(l(4))),r(l(4)))	2	v(l(r(1)),l(r(r(1))))	v(l(r(4)),l(r(r(4))))	1			0	0
+original	205	Q	v(v(l(3),l(r(3))),v(r(r(3)),l(l(4))))	2	r(r(1))	r(r(4))	1			0	0
+original	206	I	v(v(l(3),l(r(3))),v(r(r(3)),l(l(4))))	2	v(v(r(l(1)),l(r(1))),r(r(1)))	v(v(r(l(4)),l(r(4))),r(r(4)))	1			0	0
+original	207	Q	v(r(2),v(l(3),l(r(3))))	2	v(r(r(1)),l(2))	v(r(r(4)),l(5))	1			0	0
+original	208	I	v(r(2),v(l(3),l(r(3))))	2	v(v(v(r(r(0)),l(l(1))),v(r(l(1)),l(r(1)))),v(r(r(1)),l(2)))	v(v(v(r(r(3)),l(l(4))),v(r(l(4)),l(r(4)))),v(r(r(4)),l(5)))	1			0	0
+original	209	Q	v(v(r(r(1)),l(2)),r(2))	2	v(v(r(r(1)),l(2)),r(2))	v(v(r(r(4)),l(5)),r(5))	3	4	1	1	1
+original	210	I	v(r(r(1)),l(2))	2	r(2)	r(5)	5			0	0
+original	211	Q	v(v(v(r(r(0)),l(l(1))),v(r(l(1)),l(r(1)))),r(r(1)))	2	v(r(r(2)),v(l(3),l(r(3))))	v(r(r(5)),v(l(0),l(r(0))))	5			0	0
+original	212	I	v(v(v(r(r(0)),l(l(1))),v(r(l(1)),l(r(1)))),r(r(1)))	2	v(r(r(2)),v(l(3),l(r(3))))	v(r(r(5)),v(l(0),l(r(0))))	5			0	0
+original	213	Q	v(v(l(0),l(r(0))),v(v(r(r(0)),l(l(1))),v(r(l(1)),l(r(1)))))	2	v(v(l(3),l(r(3))),v(v(r(r(3)),l(l(4))),v(r(l(4)),l(r(4)))))	v(v(l(0),l(r(0))),v(v(r(r(0)),l(l(1))),v(r(l(1)),l(r(1)))))	7	3	0	0	0
+original	214	I	v(l(0),l(r(0)))	2	v(v(r(r(3)),l(l(4))),v(r(l(4)),l(r(4))))	v(v(r(r(0)),l(l(1))),v(r(l(1)),l(r(1))))	1			0	0
+original	215	Q	v(r(r(5)),l(0))	2	v(v(r(l(4)),l(r(4))),r(r(4)))	v(v(r(l(1)),l(r(1))),r(r(1)))	1			0	0
+original	216	I	v(r(r(5)),l(0))	2	v(v(r(l(4)),l(r(4))),r(r(4)))	v(v(r(l(1)),l(r(1))),r(r(1)))	1			0	0
+original	217	Q	r(5)	2	v(r(r(4)),l(5))	v(r(r(1)),l(2))	1			0	0
+original	218	I	r(5)	2	v(r(r(4)),l(5))	v(r(r(1)),l(2))	1			0	0
+original	219	Q	v(l(5),l(r(5)))	2	v(l(5),l(r(5)))	v(l(2),l(r(2)))	3	4	1	1	1
+original	220	I	v(l(5),l(r(5)))	2	v(l(5),l(r(5)))	v(l(2),l(r(2)))	3	4	1	1	1
+original	221	Q	v(r(r(4)),l(5))	2	r(5)	r(2)	1			0	0
+original	222	I	v(v(r(r(4)),l(5)),r(5))	2	v(v(r(r(4)),l(5)),r(5))	v(v(r(r(1)),l(2)),r(2))	7	3	0	1	1
+original	223	Q	v(v(r(l(4)),l(r(4))),v(r(r(4)),l(5)))	2	v(r(5),l(0))	v(r(2),l(3))	5			0	0
+original	224	I	v(v(v(r(l(4)),l(r(4))),v(r(r(4)),l(5))),v(r(5),l(0)))	2	v(v(v(r(l(4)),l(r(4))),v(r(r(4)),l(5))),v(r(5),l(0)))	v(v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2))),v(r(2),l(3)))	3	4	1	1	1
+original	225	Q	v(v(r(r(3)),l(l(4))),v(v(r(l(4)),l(r(4))),v(r(r(4)),l(5))))	2	v(v(r(5),l(0)),l(r(0)))	v(v(r(2),l(3)),l(r(3)))	1			0	0
+original	226	I	v(v(r(r(3)),l(l(4))),v(v(r(l(4)),l(r(4))),v(r(r(4)),l(5))))	2	l(r(0))	l(r(3))	1			0	0
+original	227	Q	v(r(l(r(3))),v(r(r(3)),l(l(4))))	2	v(r(l(r(0))),v(r(r(0)),l(l(1))))	v(r(l(r(3))),v(r(r(3)),l(l(4))))	3	3	0	0	0
+original	228	I	v(r(l(r(3))),v(r(r(3)),l(l(4))))	2	v(r(l(r(0))),v(r(r(0)),l(l(1))))	v(r(l(r(3))),v(r(r(3)),l(l(4))))	3	3	0	0	0
+original	229	Q	l(r(3))	2	v(v(r(r(0)),l(l(1))),v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2))))	v(v(r(r(3)),l(l(4))),v(v(r(l(4)),l(r(4))),v(r(r(4)),l(5))))	1			0	0
+original	230	I	l(r(3))	2	v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2)))	v(v(r(l(4)),l(r(4))),v(r(r(4)),l(5)))	1			0	0
+original	231	Q	v(l(3),l(l(r(3))))	2	v(v(r(r(1)),l(2)),r(2))	v(v(r(r(4)),l(5)),r(5))	1			0	0
+original	232	I	v(l(3),l(l(r(3))))	2	v(v(r(r(1)),l(2)),r(2))	v(v(r(r(4)),l(5)),r(5))	1			0	0
+original	233	Q	v(r(2),l(3))	2	v(r(2),l(3))	v(r(5),l(0))	3	4	1	1	1
+original	234	I	v(r(2),l(3))	2	v(r(2),l(3))	v(r(5),l(0))	3	4	1	1	1
+original	235	Q	v(v(r(r(1)),l(2)),r(2))	2	v(l(3),l(l(r(3))))	v(l(0),l(l(r(0))))	1			0	0
+original	236	I	v(v(r(r(1)),l(2)),r(2))	2	v(l(3),l(l(r(3))))	v(l(0),l(l(r(0))))	1			0	0
+original	237	Q	v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2)))	2	l(r(3))	l(r(0))	1			0	0
+original	238	I	v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2)))	2	v(v(r(2),l(3)),l(r(3)))	v(v(r(5),l(0)),l(r(0)))	1			0	0
+original	239	Q	v(l(l(1)),v(r(l(1)),l(r(1))))	2	r(3)	r(0)	1			0	0
+original	240	I	v(l(l(1)),v(r(l(1)),l(r(1))))	2	v(v(v(r(r(1)),l(2)),v(r(2),l(3))),r(3))	v(v(v(r(r(4)),l(5)),v(r(5),l(0))),r(0))	1			0	0
+original	241	Q	v(r(0),l(l(1)))	2	v(r(3),l(l(4)))	v(r(0),l(l(1)))	3	4	1	0	0
+original	242	I	r(0)	2	l(l(4))	l(l(1))	5			0	0
+original	243	Q	v(v(v(r(r(4)),l(5)),v(r(5),l(0))),l(r(0)))	2	v(r(l(l(4))),v(r(l(4)),l(r(4))))	v(r(l(l(1))),v(r(l(1)),l(r(1))))	5			0	0
+original	244	I	v(v(v(r(r(4)),l(5)),v(r(5),l(0))),l(r(0)))	2	v(r(l(l(4))),v(r(l(4)),l(r(4))))	v(r(l(l(1))),v(r(l(1)),l(r(1))))	5			0	0
+original	245	Q	v(v(r(l(4)),l(r(4))),v(v(r(r(4)),l(5)),v(r(5),l(0))))	2	v(v(r(l(4)),l(r(4))),v(v(r(r(4)),l(5)),v(r(5),l(0))))	v(v(r(l(1)),l(r(1))),v(v(r(r(1)),l(2)),v(r(2),l(3))))	7	3	0	1	1
+original	246	I	v(r(l(4)),l(r(4)))	2	v(v(r(r(4)),l(5)),v(r(5),l(0)))	v(v(r(r(1)),l(2)),v(r(2),l(3)))	1			0	0
+original	247	Q	v(r(l(l(4))),r(l(4)))	2	v(v(r(5),l(0)),l(r(0)))	v(v(r(2),l(3)),l(r(3)))	1			0	0
+original	248	I	v(r(l(l(4))),r(l(4)))	2	v(v(r(5),l(0)),l(r(0)))	v(v(r(2),l(3)),l(r(3)))	1			0	0
+original	249	Q	l(l(4))	2	r(0)	r(3)	1			0	0
+original	250	I	l(l(4))	2	r(0)	r(3)	1			0	0
+original	251	Q	v(r(r(3)),l(l(l(4))))	2	v(r(r(0)),l(l(l(1))))	v(r(r(3)),l(l(l(4))))	3	4	1	0	0
+original	252	I	v(r(r(3)),l(l(l(4))))	2	v(r(r(0)),l(l(l(1))))	v(r(r(3)),l(l(l(4))))	3	4	1	0	0
+original	253	Q	r(3)	2	l(l(1))	l(l(4))	1			0	0
+original	254	I	v(r(3),l(l(4)))	2	v(r(0),l(l(1)))	v(r(3),l(l(4)))	7	3	0	0	0
+original	255	Q	v(v(r(2),l(3)),r(3))	2	l(1)	l(4)	5			0	0
+original	256	I	v(v(v(r(2),l(3)),r(3)),l(4))	2	v(v(v(r(5),l(0)),r(0)),l(1))	v(v(v(r(2),l(3)),r(3)),l(4))	3	4	1	0	0
+original	257	Q	v(v(r(r(1)),l(2)),v(v(r(2),l(3)),r(3)))	2	v(l(1),l(r(1)))	v(l(4),l(r(4)))	1			0	0
+original	258	I	v(v(r(r(1)),l(2)),v(v(r(2),l(3)),r(3)))	2	l(r(1))	l(r(4))	1			0	0
+original	259	Q	v(r(l(r(1))),v(r(r(1)),l(2)))	2	v(r(l(r(1))),v(r(r(1)),l(2)))	v(r(l(r(4))),v(r(r(4)),l(5)))	3	3	0	1	1
+original	260	I	v(r(l(r(1))),v(r(r(1)),l(2)))	2	v(r(l(r(1))),v(r(r(1)),l(2)))	v(r(l(r(4))),v(r(r(4)),l(5)))	3	3	0	1	1
+original	261	Q	l(r(1))	2	v(v(r(r(1)),l(2)),v(v(r(2),l(3)),r(3)))	v(v(r(r(4)),l(5)),v(v(r(5),l(0)),r(0)))	1			0	0
+original	262	I	l(r(1))	2	v(v(r(2),l(3)),r(3))	v(v(r(5),l(0)),r(0))	1			0	0
+original	263	Q	v(r(l(1)),l(l(r(1))))	2	v(r(3),l(l(4)))	v(r(0),l(l(1)))	1			0	0
+original	264	I	v(r(l(1)),l(l(r(1))))	2	v(r(3),l(l(4)))	v(r(0),l(l(1)))	1			0	0
+original	265	Q	l(1)	2	l(4)	l(1)	3	4	1	0	0
+original	266	I	l(1)	2	l(4)	l(1)	3	4	1	0	0
+original	267	Q	v(r(0),l(l(1)))	2	v(r(l(4)),l(l(r(4))))	v(r(l(1)),l(l(r(1))))	1			0	0
+original	268	I	v(r(0),l(l(1)))	2	v(r(l(4)),l(l(r(4))))	v(r(l(1)),l(l(r(1))))	1			0	0
+original	269	Q	v(v(r(5),l(0)),r(0))	2	l(r(4))	l(r(1))	1			0	0
+original	270	I	v(v(r(5),l(0)),r(0))	2	v(l(4),l(r(4)))	v(l(1),l(r(1)))	1			0	0
+original	271	Q	v(l(5),v(r(5),l(0)))	2	r(4)	r(1)	1			0	0
+original	272	I	v(l(5),v(r(5),l(0)))	2	v(v(r(3),l(4)),r(4))	v(v(r(0),l(1)),r(1))	1			0	0
+original	273	Q	v(r(4),l(5))	2	v(r(4),l(5))	v(r(1),l(2))	3	4	1	1	1
+original	274	I	r(4)	2	l(5)	l(2)	5			0	0
+original	275	Q	v(v(r(3),l(4)),l(r(4)))	2	v(r(l(5)),v(r(5),l(0)))	v(r(l(2)),v(r(2),l(3)))	5			0	0
+original	276	I	v(v(r(3),l(4)),l(r(4)))	2	v(r(l(5)),v(r(5),l(0)))	v(r(l(2)),v(r(2),l(3)))	5			0	0
+original	277	Q	v(v(r(2),l(3)),v(r(3),l(4)))	2	v(v(r(5),l(0)),v(r(0),l(1)))	v(v(r(2),l(3)),v(r(3),l(4)))	7	3	0	0	0
+original	278	I	v(r(2),l(3))	2	v(r(0),l(1))	v(r(3),l(4))	1			0	0
+original	279	Q	v(r(l(2)),r(2))	2	v(l(1),l(r(1)))	v(l(4),l(r(4)))	1			0	0
+original	280	I	v(r(l(2)),r(2))	2	v(l(1),l(r(1)))	v(l(4),l(r(4)))	1			0	0
+original	281	Q	l(2)	2	r(1)	r(4)	1			0	0
+original	282	I	l(2)	2	r(1)	r(4)	1			0	0
+original	283	Q	v(r(r(1)),l(l(2)))	2	v(r(r(1)),l(l(2)))	v(r(r(4)),l(l(5)))	3	4	1	1	1
+original	284	I	v(r(r(1)),l(l(2)))	2	v(r(r(1)),l(l(2)))	v(r(r(4)),l(l(5)))	3	4	1	1	1
+original	285	Q	r(1)	2	l(2)	l(5)	1			0	0
+original	286	I	v(r(1),l(2))	2	v(r(1),l(2))	v(r(4),l(5))	7	3	0	1	1
+original	287	Q	1	2	2	5	5			0	0
+original	288	I	v(1,2)	2	v(1,2)	v(4,5)	3	4	1	1	1
+original	289	Q	v(r(0),1)	2	v(2,l(3))	v(5,l(0))	1			0	0
+original	290	I	v(r(0),1)	2	l(3)	l(0)	1			0	0
+original	291	Q	v(r(l(0)),r(0))	2	v(r(l(3)),r(3))	v(r(l(0)),r(0))	3	3	0	0	0
+swap_1_3	0	I	v(4,5)	2	v(3,2)	v(4,5)	3	4	1	0	0
+swap_1_3	1	Q	v(r(1),4)	2	v(2,l(1))	v(5,l(0))	1			0	0
+swap_1_3	2	I	v(r(1),4)	2	l(1)	l(0)	1			0	0
+swap_1_3	3	Q	v(r(l(1)),r(1))	2	v(r(l(1)),r(1))	v(r(l(0)),r(0))	3	3	0	1	1
+swap_1_3	4	I	v(r(l(1)),r(1))	2	v(r(l(1)),r(1))	v(r(l(0)),r(0))	3	3	0	1	1
+swap_1_3	5	Q	l(1)	2	v(r(1),4)	v(r(0),3)	1			0	0
+swap_1_3	6	I	l(1)	2	4	3	1			0	0
+swap_1_3	7	Q	v(r(2),l(l(1)))	2	v(r(4),l(5))	v(r(3),l(2))	1			0	0
+swap_1_3	8	I	v(r(2),l(l(1)))	2	v(r(4),l(5))	v(r(3),l(2))	1			0	0
+swap_1_3	9	Q	2	2	5	2	3	4	1	0	0
+swap_1_3	10	I	2	2	5	2	3	4	1	0	0
+swap_1_3	11	Q	v(r(3),l(2))	2	v(r(5),l(l(0)))	v(r(2),l(l(1)))	1			0	0
+swap_1_3	12	I	v(r(3),l(2))	2	v(r(5),l(l(0)))	v(r(2),l(l(1)))	1			0	0
+swap_1_3	13	Q	3	2	l(0)	l(1)	1			0	0
+swap_1_3	14	I	3	2	v(5,l(0))	v(2,l(1))	1			0	0
+swap_1_3	15	Q	v(r(r(0)),l(3))	2	v(l(0),l(r(0)))	v(l(1),l(r(1)))	1			0	0
+swap_1_3	16	I	v(r(r(0)),l(3))	2	v(v(r(4),5),v(l(0),l(r(0))))	v(v(r(3),2),v(l(1),l(r(1))))	1			0	0
+swap_1_3	17	Q	v(v(l(0),l(r(0))),r(r(0)))	2	v(v(l(0),l(r(0))),r(r(0)))	v(v(l(1),l(r(1))),r(r(1)))	3	4	1	1	1
+swap_1_3	18	I	v(l(0),l(r(0)))	2	r(r(0))	r(r(1))	5			0	0
+swap_1_3	19	Q	v(v(r(4),5),l(0))	2	v(r(r(r(0))),l(3))	v(r(r(r(1))),l(4))	5			0	0
+swap_1_3	20	I	v(v(r(4),5),l(0))	2	v(r(r(r(0))),l(3))	v(r(r(r(1))),l(4))	5			0	0
+swap_1_3	21	Q	v(l(4),v(r(4),5))	2	v(l(3),v(r(3),2))	v(l(4),v(r(4),5))	7	3	0	0	0
+swap_1_3	22	I	l(4)	2	v(r(3),2)	v(r(4),5)	1			0	0
+swap_1_3	23	Q	v(r(r(r(1))),l(l(4)))	2	v(2,l(1))	v(5,l(0))	1			0	0
+swap_1_3	24	I	v(r(r(r(1))),l(l(4)))	2	v(2,l(1))	v(5,l(0))	1			0	0
+swap_1_3	25	Q	r(r(1))	2	v(l(1),l(r(1)))	v(l(0),l(r(0)))	1			0	0
+swap_1_3	26	I	r(r(1))	2	v(l(1),l(r(1)))	v(l(0),l(r(0)))	1			0	0
+swap_1_3	27	Q	v(l(r(1)),l(r(r(1))))	2	v(l(r(1)),l(r(r(1))))	v(l(r(0)),l(r(r(0))))	3	4	1	1	1
+swap_1_3	28	I	v(l(r(1)),l(r(r(1))))	2	v(l(r(1)),l(r(r(1))))	v(l(r(0)),l(r(r(0))))	3	4	1	1	1
+swap_1_3	29	Q	v(l(1),l(r(1)))	2	r(r(1))	r(r(0))	1			0	0
+swap_1_3	30	I	v(v(l(1),l(r(1))),r(r(1)))	2	v(v(l(1),l(r(1))),r(r(1)))	v(v(l(0),l(r(0))),r(r(0)))	7	3	0	1	1
+swap_1_3	31	Q	v(2,v(l(1),l(r(1))))	2	v(r(r(1)),l(l(4)))	v(r(r(0)),l(l(3)))	5			0	0
+swap_1_3	32	I	v(v(2,v(l(1),l(r(1)))),v(r(r(1)),l(l(4))))	2	v(v(2,v(l(1),l(r(1)))),v(r(r(1)),l(l(4))))	v(v(5,v(l(0),l(r(0)))),v(r(r(0)),l(l(3))))	3	4	1	1	1
+swap_1_3	33	Q	v(r(3),v(2,v(l(1),l(r(1)))))	2	v(v(r(r(1)),l(l(4))),r(l(4)))	v(v(r(r(0)),l(l(3))),r(l(3)))	1			0	0
+swap_1_3	34	I	v(r(3),v(2,v(l(1),l(r(1)))))	2	r(l(4))	r(l(3))	1			0	0
+swap_1_3	35	Q	v(r(r(l(3))),r(3))	2	v(r(r(l(4))),r(4))	v(r(r(l(3))),r(3))	3	3	0	0	0
+swap_1_3	36	I	v(r(r(l(3))),r(3))	2	v(r(r(l(4))),r(4))	v(r(r(l(3))),r(3))	3	3	0	0	0
+swap_1_3	37	Q	r(l(3))	2	v(r(4),v(5,v(l(0),l(r(0)))))	v(r(3),v(2,v(l(1),l(r(1)))))	1			0	0
+swap_1_3	38	I	r(l(3))	2	v(5,v(l(0),l(r(0))))	v(2,v(l(1),l(r(1))))	1			0	0
+swap_1_3	39	Q	v(l(l(3)),l(r(l(3))))	2	v(v(l(0),l(r(0))),r(r(0)))	v(v(l(1),l(r(1))),r(r(1)))	1			0	0
+swap_1_3	40	I	v(l(l(3)),l(r(l(3))))	2	v(v(l(0),l(r(0))),r(r(0)))	v(v(l(1),l(r(1))),r(r(1)))	1			0	0
+swap_1_3	41	Q	v(r(r(0)),l(l(3)))	2	v(r(r(0)),l(l(3)))	v(r(r(1)),l(l(4)))	3	4	1	1	1
+swap_1_3	42	I	v(r(r(0)),l(l(3)))	2	v(r(r(0)),l(l(3)))	v(r(r(1)),l(l(4)))	3	4	1	1	1
+swap_1_3	43	Q	v(v(l(0),l(r(0))),r(r(0)))	2	v(l(l(3)),l(r(l(3))))	v(l(l(4)),l(r(l(4))))	1			0	0
+swap_1_3	44	I	v(v(l(0),l(r(0))),r(r(0)))	2	v(l(l(3)),l(r(l(3))))	v(l(l(4)),l(r(l(4))))	1			0	0
+swap_1_3	45	Q	v(5,v(l(0),l(r(0))))	2	r(l(3))	r(l(4))	1			0	0
+swap_1_3	46	I	v(5,v(l(0),l(r(0))))	2	v(v(r(r(0)),l(l(3))),r(l(3)))	v(v(r(r(1)),l(l(4))),r(l(4)))	1			0	0
+swap_1_3	47	Q	v(r(r(4)),5)	2	v(r(l(3)),l(r(3)))	v(r(l(4)),l(r(4)))	1			0	0
+swap_1_3	48	I	v(r(r(4)),5)	2	v(v(v(l(0),l(r(0))),v(r(r(0)),l(l(3)))),v(r(l(3)),l(r(3))))	v(v(v(l(1),l(r(1))),v(r(r(1)),l(l(4)))),v(r(l(4)),l(r(4))))	1			0	0
+swap_1_3	49	Q	v(v(r(l(4)),l(r(4))),r(r(4)))	2	v(v(r(l(3)),l(r(3))),r(r(3)))	v(v(r(l(4)),l(r(4))),r(r(4)))	3	4	1	0	0
+swap_1_3	50	I	v(r(l(4)),l(r(4)))	2	r(r(3))	r(r(4))	5			0	0
+swap_1_3	51	Q	v(v(v(l(1),l(r(1))),v(r(r(1)),l(l(4)))),r(l(4)))	2	v(r(r(r(3))),2)	v(r(r(r(4))),5)	5			0	0
+swap_1_3	52	I	v(v(v(l(1),l(r(1))),v(r(r(1)),l(l(4)))),r(l(4)))	2	v(r(r(r(3))),2)	v(r(r(r(4))),5)	5			0	0
+swap_1_3	53	Q	v(2,v(v(l(1),l(r(1))),v(r(r(1)),l(l(4)))))	2	v(2,v(v(l(1),l(r(1))),v(r(r(1)),l(l(4)))))	v(5,v(v(l(0),l(r(0))),v(r(r(0)),l(l(3)))))	7	3	0	1	1
+swap_1_3	54	I	2	2	v(v(l(1),l(r(1))),v(r(r(1)),l(l(4))))	v(v(l(0),l(r(0))),v(r(r(0)),l(l(3))))	1			0	0
+swap_1_3	55	Q	v(r(r(r(3))),l(2))	2	v(v(r(r(1)),l(l(4))),r(l(4)))	v(v(r(r(0)),l(l(3))),r(l(3)))	1			0	0
+swap_1_3	56	I	v(r(r(r(3))),l(2))	2	v(v(r(r(1)),l(l(4))),r(l(4)))	v(v(r(r(0)),l(l(3))),r(l(3)))	1			0	0
+swap_1_3	57	Q	r(r(3))	2	v(r(l(4)),l(r(4)))	v(r(l(3)),l(r(3)))	1			0	0
+swap_1_3	58	I	r(r(3))	2	v(r(l(4)),l(r(4)))	v(r(l(3)),l(r(3)))	1			0	0
+swap_1_3	59	Q	v(l(r(3)),l(r(r(3))))	2	v(l(r(4)),l(r(r(4))))	v(l(r(3)),l(r(r(3))))	3	4	1	0	0
+swap_0_3	0	I	v(4,5)	2	v(1,2)	v(4,5)	3	4	1	0	0
+swap_0_3	1	Q	v(r(0),4)	2	v(2,l(0))	v(5,l(3))	1			0	0
+swap_0_3	2	I	v(r(0),4)	2	l(0)	l(3)	1			0	0
+swap_0_3	3	Q	v(r(l(0)),r(0))	2	v(r(l(0)),r(0))	v(r(l(3)),r(3))	3	3	0	1	1
+swap_0_3	4	I	v(r(l(0)),r(0))	2	v(r(l(0)),r(0))	v(r(l(3)),r(3))	3	3	0	1	1
+swap_0_3	5	Q	l(0)	2	v(r(0),4)	v(r(3),1)	1			0	0
+swap_0_3	6	I	l(0)	2	4	1	1			0	0
+swap_0_3	7	Q	v(r(2),l(l(0)))	2	v(r(4),l(5))	v(r(1),l(2))	1			0	0
+swap_0_3	8	I	v(r(2),l(l(0)))	2	v(r(4),l(5))	v(r(1),l(2))	1			0	0
+swap_0_3	9	Q	2	2	5	2	3	4	1	0	0
+swap_0_3	10	I	2	2	5	2	3	4	1	0	0
+swap_0_3	11	Q	v(r(1),l(2))	2	v(r(5),l(l(3)))	v(r(2),l(l(0)))	1			0	0
+swap_0_3	12	I	v(r(1),l(2))	2	v(r(5),l(l(3)))	v(r(2),l(l(0)))	1			0	0
+swap_0_3	13	Q	1	2	l(3)	l(0)	1			0	0
+swap_0_3	14	I	1	2	v(5,l(3))	v(2,l(0))	1			0	0
+swap_0_3	15	Q	v(r(r(3)),l(1))	2	v(l(3),l(r(3)))	v(l(0),l(r(0)))	1			0	0
+swap_0_3	16	I	v(r(r(3)),l(1))	2	v(v(r(4),5),v(l(3),l(r(3))))	v(v(r(1),2),v(l(0),l(r(0))))	1			0	0
+swap_0_3	17	Q	v(v(l(3),l(r(3))),r(r(3)))	2	v(v(l(3),l(r(3))),r(r(3)))	v(v(l(0),l(r(0))),r(r(0)))	3	4	1	1	1
+swap_0_3	18	I	v(l(3),l(r(3)))	2	r(r(3))	r(r(0))	5			0	0
+swap_0_3	19	Q	v(v(r(4),5),l(3))	2	v(r(r(r(3))),l(1))	v(r(r(r(0))),l(4))	5			0	0
+swap_0_3	20	I	v(v(r(4),5),l(3))	2	v(r(r(r(3))),l(1))	v(r(r(r(0))),l(4))	5			0	0
+swap_0_3	21	Q	v(l(4),v(r(4),5))	2	v(l(1),v(r(1),2))	v(l(4),v(r(4),5))	7	3	0	0	0
+swap_0_3	22	I	l(4)	2	v(r(1),2)	v(r(4),5)	1			0	0
+swap_0_3	23	Q	v(r(r(r(0))),l(l(4)))	2	v(2,l(0))	v(5,l(3))	1			0	0
+swap_0_3	24	I	v(r(r(r(0))),l(l(4)))	2	v(2,l(0))	v(5,l(3))	1			0	0
+swap_0_3	25	Q	r(r(0))	2	v(l(0),l(r(0)))	v(l(3),l(r(3)))	1			0	0
+swap_0_3	26	I	r(r(0))	2	v(l(0),l(r(0)))	v(l(3),l(r(3)))	1			0	0
+swap_0_3	27	Q	v(l(r(0)),l(r(r(0))))	2	v(l(r(0)),l(r(r(0))))	v(l(r(3)),l(r(r(3))))	3	4	1	1	1
+swap_0_3	28	I	v(l(r(0)),l(r(r(0))))	2	v(l(r(0)),l(r(r(0))))	v(l(r(3)),l(r(r(3))))	3	4	1	1	1
+swap_0_3	29	Q	v(l(0),l(r(0)))	2	r(r(0))	r(r(3))	1			0	0
+swap_0_3	30	I	v(v(l(0),l(r(0))),r(r(0)))	2	v(v(l(0),l(r(0))),r(r(0)))	v(v(l(3),l(r(3))),r(r(3)))	7	3	0	1	1
+swap_0_3	31	Q	v(2,v(l(0),l(r(0))))	2	v(r(r(0)),l(l(4)))	v(r(r(3)),l(l(1)))	5			0	0
+swap_0_3	32	I	v(v(2,v(l(0),l(r(0)))),v(r(r(0)),l(l(4))))	2	v(v(2,v(l(0),l(r(0)))),v(r(r(0)),l(l(4))))	v(v(5,v(l(3),l(r(3)))),v(r(r(3)),l(l(1))))	3	4	1	1	1
+swap_0_3	33	Q	v(r(1),v(2,v(l(0),l(r(0)))))	2	v(v(r(r(0)),l(l(4))),r(l(4)))	v(v(r(r(3)),l(l(1))),r(l(1)))	1			0	0
+swap_0_3	34	I	v(r(1),v(2,v(l(0),l(r(0)))))	2	r(l(4))	r(l(1))	1			0	0
+swap_0_3	35	Q	v(r(r(l(1))),r(1))	2	v(r(r(l(4))),r(4))	v(r(r(l(1))),r(1))	3	3	0	0	0
+swap_0_3	36	I	v(r(r(l(1))),r(1))	2	v(r(r(l(4))),r(4))	v(r(r(l(1))),r(1))	3	3	0	0	0
+swap_0_3	37	Q	r(l(1))	2	v(r(4),v(5,v(l(3),l(r(3)))))	v(r(1),v(2,v(l(0),l(r(0)))))	1			0	0
+swap_0_3	38	I	r(l(1))	2	v(5,v(l(3),l(r(3))))	v(2,v(l(0),l(r(0))))	1			0	0
+swap_0_3	39	Q	v(l(l(1)),l(r(l(1))))	2	v(v(l(3),l(r(3))),r(r(3)))	v(v(l(0),l(r(0))),r(r(0)))	1			0	0
+swap_0_3	40	I	v(l(l(1)),l(r(l(1))))	2	v(v(l(3),l(r(3))),r(r(3)))	v(v(l(0),l(r(0))),r(r(0)))	1			0	0
+swap_0_3	41	Q	v(r(r(3)),l(l(1)))	2	v(r(r(3)),l(l(1)))	v(r(r(0)),l(l(4)))	3	4	1	1	1
+swap_0_3	42	I	v(r(r(3)),l(l(1)))	2	v(r(r(3)),l(l(1)))	v(r(r(0)),l(l(4)))	3	4	1	1	1
+swap_0_3	43	Q	v(v(l(3),l(r(3))),r(r(3)))	2	v(l(l(1)),l(r(l(1))))	v(l(l(4)),l(r(l(4))))	1			0	0
+swap_0_3	44	I	v(v(l(3),l(r(3))),r(r(3)))	2	v(l(l(1)),l(r(l(1))))	v(l(l(4)),l(r(l(4))))	1			0	0
+swap_0_3	45	Q	v(5,v(l(3),l(r(3))))	2	r(l(1))	r(l(4))	1			0	0
+swap_0_3	46	I	v(5,v(l(3),l(r(3))))	2	v(v(r(r(3)),l(l(1))),r(l(1)))	v(v(r(r(0)),l(l(4))),r(l(4)))	1			0	0
+swap_0_3	47	Q	v(r(r(4)),5)	2	v(r(l(1)),l(r(1)))	v(r(l(4)),l(r(4)))	1			0	0
+swap_0_3	48	I	v(r(r(4)),5)	2	v(v(v(l(3),l(r(3))),v(r(r(3)),l(l(1)))),v(r(l(1)),l(r(1))))	v(v(v(l(0),l(r(0))),v(r(r(0)),l(l(4)))),v(r(l(4)),l(r(4))))	1			0	0
+swap_0_3	49	Q	v(v(r(l(4)),l(r(4))),r(r(4)))	2	v(v(r(l(1)),l(r(1))),r(r(1)))	v(v(r(l(4)),l(r(4))),r(r(4)))	3	4	1	0	0
+swap_0_3	50	I	v(r(l(4)),l(r(4)))	2	r(r(1))	r(r(4))	5			0	0
+swap_0_3	51	Q	v(v(v(l(0),l(r(0))),v(r(r(0)),l(l(4)))),r(l(4)))	2	v(r(r(r(1))),2)	v(r(r(r(4))),5)	5			0	0
+swap_0_3	52	I	v(v(v(l(0),l(r(0))),v(r(r(0)),l(l(4)))),r(l(4)))	2	v(r(r(r(1))),2)	v(r(r(r(4))),5)	5			0	0
+swap_0_3	53	Q	v(2,v(v(l(0),l(r(0))),v(r(r(0)),l(l(4)))))	2	v(2,v(v(l(0),l(r(0))),v(r(r(0)),l(l(4)))))	v(5,v(v(l(3),l(r(3))),v(r(r(3)),l(l(1)))))	7	3	0	1	1
+swap_0_3	54	I	2	2	v(v(l(0),l(r(0))),v(r(r(0)),l(l(4))))	v(v(l(3),l(r(3))),v(r(r(3)),l(l(1))))	1			0	0
+swap_0_3	55	Q	v(r(r(r(1))),l(2))	2	v(v(r(r(0)),l(l(4))),r(l(4)))	v(v(r(r(3)),l(l(1))),r(l(1)))	1			0	0
+swap_0_3	56	I	v(r(r(r(1))),l(2))	2	v(v(r(r(0)),l(l(4))),r(l(4)))	v(v(r(r(3)),l(l(1))),r(l(1)))	1			0	0
+swap_0_3	57	Q	r(r(1))	2	v(r(l(4)),l(r(4)))	v(r(l(1)),l(r(1)))	1			0	0
+swap_0_3	58	I	r(r(1))	2	v(r(l(4)),l(r(4)))	v(r(l(1)),l(r(1)))	1			0	0
+swap_0_3	59	Q	v(l(r(1)),l(r(r(1))))	2	v(l(r(4)),l(r(r(4))))	v(l(r(1)),l(r(r(1))))	3	4	1	0	0
+swap_0_3	60	I	v(l(r(1)),l(r(r(1))))	2	v(l(r(4)),l(r(r(4))))	v(l(r(1)),l(r(r(1))))	3	4	1	0	0
+swap_0_3	61	Q	v(r(l(1)),l(r(1)))	2	r(r(4))	r(r(1))	1			0	0
+swap_0_3	62	I	v(v(r(l(1)),l(r(1))),r(r(1)))	2	v(v(r(l(4)),l(r(4))),r(r(4)))	v(v(r(l(1)),l(r(1))),r(r(1)))	7	3	0	0	0
+swap_0_3	63	Q	v(v(r(r(3)),l(l(1))),v(r(l(1)),l(r(1))))	2	v(r(r(4)),l(5))	v(r(r(1)),l(2))	5			0	0
+swap_0_3	64	I	v(v(v(r(r(3)),l(l(1))),v(r(l(1)),l(r(1)))),v(r(r(1)),l(2)))	2	v(v(v(r(r(0)),l(l(4))),v(r(l(4)),l(r(4)))),v(r(r(4)),l(5)))	v(v(v(r(r(3)),l(l(1))),v(r(l(1)),l(r(1)))),v(r(r(1)),l(2)))	3	4	1	0	0
+swap_0_3	65	Q	v(v(l(3),l(r(3))),v(v(r(r(3)),l(l(1))),v(r(l(1)),l(r(1)))))	2	v(v(r(r(4)),l(5)),r(5))	v(v(r(r(1)),l(2)),r(2))	1			0	0
+swap_0_3	66	I	v(v(l(3),l(r(3))),v(v(r(r(3)),l(l(1))),v(r(l(1)),l(r(1)))))	2	r(5)	r(2)	1			0	0
+swap_0_3	67	Q	v(r(r(5)),v(l(3),l(r(3))))	2	v(r(r(5)),v(l(3),l(r(3))))	v(r(r(2)),v(l(0),l(r(0))))	3	3	0	1	1
+swap_0_3	68	I	v(r(r(5)),v(l(3),l(r(3))))	2	v(r(r(5)),v(l(3),l(r(3))))	v(r(r(2)),v(l(0),l(r(0))))	3	3	0	1	1
+swap_0_3	69	Q	r(5)	2	v(v(l(3),l(r(3))),v(v(r(r(3)),l(l(1))),v(r(l(1)),l(r(1)))))	v(v(l(0),l(r(0))),v(v(r(r(0)),l(l(4))),v(r(l(4)),l(r(4)))))	1			0	0
+swap_0_3	70	I	r(5)	2	v(v(r(r(3)),l(l(1))),v(r(l(1)),l(r(1))))	v(v(r(r(0)),l(l(4))),v(r(l(4)),l(r(4))))	1			0	0
+swap_0_3	71	Q	v(l(5),l(r(5)))	2	v(v(r(l(1)),l(r(1))),r(r(1)))	v(v(r(l(4)),l(r(4))),r(r(4)))	1			0	0
+swap_0_3	72	I	v(l(5),l(r(5)))	2	v(v(r(l(1)),l(r(1))),r(r(1)))	v(v(r(l(4)),l(r(4))),r(r(4)))	1			0	0
+swap_0_3	73	Q	v(r(r(4)),l(5))	2	v(r(r(1)),l(2))	v(r(r(4)),l(5))	3	4	1	0	0
+swap_0_3	74	I	v(r(r(4)),l(5))	2	v(r(r(1)),l(2))	v(r(r(4)),l(5))	3	4	1	0	0
+swap_0_3	75	Q	v(v(r(l(4)),l(r(4))),r(r(4)))	2	v(l(2),l(r(2)))	v(l(5),l(r(5)))	1			0	0
+swap_0_3	76	I	v(v(r(l(4)),l(r(4))),r(r(4)))	2	v(l(2),l(r(2)))	v(l(5),l(r(5)))	1			0	0
+swap_0_3	77	Q	v(v(r(r(0)),l(l(4))),v(r(l(4)),l(r(4))))	2	r(2)	r(5)	1			0	0
+swap_0_3	78	I	v(v(r(r(0)),l(l(4))),v(r(l(4)),l(r(4))))	2	v(v(r(r(1)),l(2)),r(2))	v(v(r(r(4)),l(5)),r(5))	1			0	0
+swap_0_3	79	Q	v(l(r(0)),v(r(r(0)),l(l(4))))	2	v(r(2),l(0))	v(r(5),l(3))	1			0	0
+swap_0_3	80	I	v(l(r(0)),v(r(r(0)),l(l(4))))	2	v(v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2))),v(r(2),l(0)))	v(v(v(r(l(4)),l(r(4))),v(r(r(4)),l(5))),v(r(5),l(3)))	1			0	0
+swap_0_3	81	Q	v(v(r(2),l(0)),l(r(0)))	2	v(v(r(2),l(0)),l(r(0)))	v(v(r(5),l(3)),l(r(3)))	3	4	1	1	1
+swap_0_3	82	I	v(r(2),l(0))	2	l(r(0))	l(r(3))	5			0	0
+swap_0_3	83	Q	v(v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2))),r(2))	2	v(r(l(r(0))),v(r(r(0)),l(l(4))))	v(r(l(r(3))),v(r(r(3)),l(l(1))))	5			0	0
+swap_0_3	84	I	v(v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2))),r(2))	2	v(r(l(r(0))),v(r(r(0)),l(l(4))))	v(r(l(r(3))),v(r(r(3)),l(l(1))))	5			0	0
+swap_0_3	85	Q	v(v(r(r(3)),l(l(1))),v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2))))	2	v(v(r(r(0)),l(l(4))),v(v(r(l(4)),l(r(4))),v(r(r(4)),l(5))))	v(v(r(r(3)),l(l(1))),v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2))))	7	3	0	0	0
+swap_0_3	86	I	v(r(r(3)),l(l(1)))	2	v(v(r(l(4)),l(r(4))),v(r(r(4)),l(5)))	v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2)))	1			0	0
+swap_0_3	87	Q	v(r(l(r(3))),r(r(3)))	2	v(v(r(r(4)),l(5)),r(5))	v(v(r(r(1)),l(2)),r(2))	1			0	0
+swap_0_3	88	I	v(r(l(r(3))),r(r(3)))	2	v(v(r(r(4)),l(5)),r(5))	v(v(r(r(1)),l(2)),r(2))	1			0	0
+swap_0_3	89	Q	l(r(3))	2	v(r(5),l(3))	v(r(2),l(0))	1			0	0
+swap_0_3	90	I	l(r(3))	2	v(r(5),l(3))	v(r(2),l(0))	1			0	0
+swap_0_3	91	Q	v(l(3),l(l(r(3))))	2	v(l(3),l(l(r(3))))	v(l(0),l(l(r(0))))	3	4	1	1	1
+swap_0_3	92	I	v(l(3),l(l(r(3))))	2	v(l(3),l(l(r(3))))	v(l(0),l(l(r(0))))	3	4	1	1	1
+swap_0_3	93	Q	v(r(5),l(3))	2	l(r(3))	l(r(0))	1			0	0
+swap_0_3	94	I	v(v(r(5),l(3)),l(r(3)))	2	v(v(r(5),l(3)),l(r(3)))	v(v(r(2),l(0)),l(r(0)))	7	3	0	1	1
+swap_0_3	95	Q	v(v(r(r(4)),l(5)),v(r(5),l(3)))	2	r(3)	r(0)	5			0	0
+swap_0_3	96	I	v(v(v(r(r(4)),l(5)),v(r(5),l(3))),r(3))	2	v(v(v(r(r(4)),l(5)),v(r(5),l(3))),r(3))	v(v(v(r(r(1)),l(2)),v(r(2),l(0))),r(0))	3	4	1	1	1
+swap_0_3	97	Q	v(v(r(l(4)),l(r(4))),v(v(r(r(4)),l(5)),v(r(5),l(3))))	2	v(r(3),l(l(1)))	v(r(0),l(l(4)))	1			0	0
+swap_0_3	98	I	v(v(r(l(4)),l(r(4))),v(v(r(r(4)),l(5)),v(r(5),l(3))))	2	l(l(1))	l(l(4))	1			0	0
+swap_0_3	99	Q	v(r(l(l(4))),v(r(l(4)),l(r(4))))	2	v(r(l(l(1))),v(r(l(1)),l(r(1))))	v(r(l(l(4))),v(r(l(4)),l(r(4))))	3	3	0	0	0
+swap_0_3	100	I	v(r(l(l(4))),v(r(l(4)),l(r(4))))	2	v(r(l(l(1))),v(r(l(1)),l(r(1))))	v(r(l(l(4))),v(r(l(4)),l(r(4))))	3	3	0	0	0
+swap_0_3	101	Q	l(l(4))	2	v(v(r(l(1)),l(r(1))),v(v(r(r(1)),l(2)),v(r(2),l(0))))	v(v(r(l(4)),l(r(4))),v(v(r(r(4)),l(5)),v(r(5),l(3))))	1			0	0
+swap_0_3	102	I	l(l(4))	2	v(v(r(r(1)),l(2)),v(r(2),l(0)))	v(v(r(r(4)),l(5)),v(r(5),l(3)))	1			0	0
+swap_0_3	103	Q	v(r(r(0)),l(l(l(4))))	2	v(v(r(2),l(0)),l(r(0)))	v(v(r(5),l(3)),l(r(3)))	1			0	0
+swap_0_3	104	I	v(r(r(0)),l(l(l(4))))	2	v(v(r(2),l(0)),l(r(0)))	v(v(r(5),l(3)),l(r(3)))	1			0	0
+swap_0_3	105	Q	r(0)	2	r(0)	r(3)	3	4	1	1	1
+swap_0_3	106	I	r(0)	2	r(0)	r(3)	3	4	1	1	1
+swap_0_3	107	Q	v(v(r(2),l(0)),l(r(0)))	2	v(r(r(0)),l(l(l(4))))	v(r(r(3)),l(l(l(1))))	1			0	0
+swap_0_3	108	I	v(v(r(2),l(0)),l(r(0)))	2	v(r(r(0)),l(l(l(4))))	v(r(r(3)),l(l(l(1))))	1			0	0
+swap_0_3	109	Q	v(v(r(r(1)),l(2)),v(r(2),l(0)))	2	l(l(4))	l(l(1))	1			0	0
+swap_0_3	110	I	v(v(r(r(1)),l(2)),v(r(2),l(0)))	2	v(r(0),l(l(4)))	v(r(3),l(l(1)))	1			0	0
+swap_0_3	111	Q	v(l(r(1)),v(r(r(1)),l(2)))	2	l(4)	l(1)	1			0	0
+swap_0_3	112	I	v(l(r(1)),v(r(r(1)),l(2)))	2	v(v(v(r(2),l(0)),r(0)),l(4))	v(v(v(r(5),l(3)),r(3)),l(1))	1			0	0
+swap_0_3	113	Q	v(l(1),l(r(1)))	2	v(l(4),l(r(4)))	v(l(1),l(r(1)))	3	4	1	0	0
+swap_0_3	114	I	l(1)	2	l(r(4))	l(r(1))	5			0	0
+swap_0_3	115	Q	v(v(v(r(5),l(3)),r(3)),l(l(1)))	2	v(r(l(r(4))),v(r(r(4)),l(5)))	v(r(l(r(1))),v(r(r(1)),l(2)))	5			0	0
+swap_0_3	116	I	v(v(v(r(5),l(3)),r(3)),l(l(1)))	2	v(r(l(r(4))),v(r(r(4)),l(5)))	v(r(l(r(1))),v(r(r(1)),l(2)))	5			0	0
+swap_0_3	117	Q	v(v(r(r(4)),l(5)),v(v(r(5),l(3)),r(3)))	2	v(v(r(r(4)),l(5)),v(v(r(5),l(3)),r(3)))	v(v(r(r(1)),l(2)),v(v(r(2),l(0)),r(0)))	7	3	0	1	1
+swap_0_3	118	I	v(r(r(4)),l(5))	2	v(v(r(5),l(3)),r(3))	v(v(r(2),l(0)),r(0))	1			0	0
+swap_0_3	119	Q	v(r(l(r(4))),r(r(4)))	2	v(r(3),l(l(1)))	v(r(0),l(l(4)))	1			0	0
+swap_0_3	120	I	v(r(l(r(4))),r(r(4)))	2	v(r(3),l(l(1)))	v(r(0),l(l(4)))	1			0	0
+swap_0_3	121	Q	l(r(4))	2	l(1)	l(4)	1			0	0
+swap_0_3	122	I	l(r(4))	2	l(1)	l(4)	1			0	0
+swap_0_3	123	Q	v(r(l(4)),l(l(r(4))))	2	v(r(l(1)),l(l(r(1))))	v(r(l(4)),l(l(r(4))))	3	4	1	0	0
+swap_0_3	124	I	v(r(l(4)),l(l(r(4))))	2	v(r(l(1)),l(l(r(1))))	v(r(l(4)),l(l(r(4))))	3	4	1	0	0
+swap_0_3	125	Q	l(4)	2	l(r(1))	l(r(4))	1			0	0
+swap_0_3	126	I	v(l(4),l(r(4)))	2	v(l(1),l(r(1)))	v(l(4),l(r(4)))	7	3	0	0	0
+swap_0_3	127	Q	v(r(0),l(4))	2	r(1)	r(4)	5			0	0
+swap_0_3	128	I	v(v(r(0),l(4)),r(4))	2	v(v(r(3),l(1)),r(1))	v(v(r(0),l(4)),r(4))	3	4	1	0	0
+swap_0_3	129	Q	v(v(r(2),l(0)),v(r(0),l(4)))	2	v(r(1),l(2))	v(r(4),l(5))	1			0	0
+swap_0_3	130	I	v(v(r(2),l(0)),v(r(0),l(4)))	2	l(2)	l(5)	1			0	0
+swap_0_3	131	Q	v(r(l(2)),v(r(2),l(0)))	2	v(r(l(2)),v(r(2),l(0)))	v(r(l(5)),v(r(5),l(3)))	3	3	0	1	1
+swap_0_3	132	I	v(r(l(2)),v(r(2),l(0)))	2	v(r(l(2)),v(r(2),l(0)))	v(r(l(5)),v(r(5),l(3)))	3	3	0	1	1
+swap_0_3	133	Q	l(2)	2	v(v(r(2),l(0)),v(r(0),l(4)))	v(v(r(5),l(3)),v(r(3),l(1)))	1			0	0
+swap_0_3	134	I	l(2)	2	v(r(0),l(4))	v(r(3),l(1))	1			0	0
+swap_0_3	135	Q	v(r(r(1)),l(l(2)))	2	v(l(4),l(r(4)))	v(l(1),l(r(1)))	1			0	0
+swap_0_3	136	I	v(r(r(1)),l(l(2)))	2	v(l(4),l(r(4)))	v(l(1),l(r(1)))	1			0	0
+swap_0_3	137	Q	r(1)	2	r(4)	r(1)	3	4	1	0	0
+swap_0_3	138	I	r(1)	2	r(4)	r(1)	3	4	1	0	0
+swap_0_3	139	Q	v(l(1),l(r(1)))	2	v(r(r(4)),l(l(5)))	v(r(r(1)),l(l(2)))	1			0	0
+swap_0_3	140	I	v(l(1),l(r(1)))	2	v(r(r(4)),l(l(5)))	v(r(r(1)),l(l(2)))	1			0	0
+swap_0_3	141	Q	v(r(3),l(1))	2	l(5)	l(2)	1			0	0
+swap_0_3	142	I	v(r(3),l(1))	2	v(r(4),l(5))	v(r(1),l(2))	1			0	0
+swap_0_3	143	Q	3	2	5	2	1			0	0
+swap_0_3	144	I	3	2	v(4,5)	v(1,2)	1			0	0
+swap_0_3	145	Q	v(5,l(3))	2	v(5,l(3))	v(2,l(0))	3	4	1	1	1
+swap_0_3	146	I	5	2	l(3)	l(0)	5			0	0
+swap_0_3	147	Q	v(4,l(5))	2	v(r(l(3)),r(3))	v(r(l(0)),r(0))	5			0	0
+swap_0_3	148	I	v(4,l(5))	2	v(r(l(3)),r(3))	v(r(l(0)),r(0))	5			0	0
+swap_0_3	149	Q	v(r(0),4)	2	v(r(3),1)	v(r(0),4)	7	3	0	0	0
+swap_0_3	150	I	r(0)	2	1	4	1			0	0
+swap_0_3	151	Q	v(r(l(0)),l(r(0)))	2	v(r(1),l(2))	v(r(4),l(5))	1			0	0
+swap_0_3	152	I	v(r(l(0)),l(r(0)))	2	v(r(1),l(2))	v(r(4),l(5))	1			0	0
+swap_0_3	153	Q	l(0)	2	2	5	1			0	0
+swap_0_3	154	I	l(0)	2	2	5	1			0	0
+swap_0_3	155	Q	v(r(2),l(l(0)))	2	v(r(2),l(l(0)))	v(r(5),l(l(3)))	3	4	1	1	1
+swap_0_3	156	I	v(r(2),l(l(0)))	2	v(r(2),l(l(0)))	v(r(5),l(l(3)))	3	4	1	1	1
+swap_0_3	157	Q	2	2	l(0)	l(3)	1			0	0
+swap_0_3	158	I	v(2,l(0))	2	v(2,l(0))	v(5,l(3))	7	3	0	1	1
+swap_0_3	159	Q	v(r(1),2)	2	v(l(0),l(r(0)))	v(l(3),l(r(3)))	5			0	0
+swap_0_3	160	I	v(v(r(1),2),v(l(0),l(r(0))))	2	v(v(r(1),2),v(l(0),l(r(0))))	v(v(r(4),5),v(l(3),l(r(3))))	3	4	1	1	1
+swap_0_3	161	Q	v(l(1),v(r(1),2))	2	v(v(l(0),l(r(0))),r(r(0)))	v(v(l(3),l(r(3))),r(r(3)))	1			0	0
+swap_0_3	162	I	v(l(1),v(r(1),2))	2	r(r(0))	r(r(3))	1			0	0
+swap_0_3	163	Q	v(r(r(r(3))),l(1))	2	v(r(r(r(0))),l(4))	v(r(r(r(3))),l(1))	3	3	0	0	0
+swap_0_3	164	I	v(r(r(r(3))),l(1))	2	v(r(r(r(0))),l(4))	v(r(r(r(3))),l(1))	3	3	0	0	0
+swap_0_3	165	Q	r(r(3))	2	v(l(4),v(r(4),5))	v(l(1),v(r(1),2))	1			0	0
+swap_0_3	166	I	r(r(3))	2	v(r(4),5)	v(r(1),2)	1			0	0
+swap_0_3	167	Q	v(l(r(3)),l(r(r(3))))	2	v(5,l(3))	v(2,l(0))	1			0	0
+swap_0_3	168	I	v(l(r(3)),l(r(r(3))))	2	v(5,l(3))	v(2,l(0))	1			0	0
+swap_0_3	169	Q	v(l(3),l(r(3)))	2	v(l(3),l(r(3)))	v(l(0),l(r(0)))	3	4	1	1	1
+swap_0_3	170	I	v(l(3),l(r(3)))	2	v(l(3),l(r(3)))	v(l(0),l(r(0)))	3	4	1	1	1
+swap_0_3	171	Q	v(5,l(3))	2	v(l(r(3)),l(r(r(3))))	v(l(r(0)),l(r(r(0))))	1			0	0
+swap_0_3	172	I	v(5,l(3))	2	v(l(r(3)),l(r(r(3))))	v(l(r(0)),l(r(r(0))))	1			0	0
+swap_0_3	173	Q	v(r(4),5)	2	r(r(3))	r(r(0))	1			0	0
+swap_0_3	174	I	v(r(4),5)	2	v(v(l(3),l(r(3))),r(r(3)))	v(v(l(0),l(r(0))),r(r(0)))	1			0	0
+swap_0_3	175	Q	v(r(l(4)),r(4))	2	v(r(r(3)),l(l(1)))	v(r(r(0)),l(l(4)))	1			0	0
+swap_0_3	176	I	v(r(l(4)),r(4))	2	v(v(5,v(l(3),l(r(3)))),v(r(r(3)),l(l(1))))	v(v(2,v(l(0),l(r(0)))),v(r(r(0)),l(l(4))))	1			0	0
+swap_0_3	177	Q	v(v(r(r(0)),l(l(4))),r(l(4)))	2	v(v(r(r(3)),l(l(1))),r(l(1)))	v(v(r(r(0)),l(l(4))),r(l(4)))	3	4	1	0	0
+swap_0_3	178	I	v(r(r(0)),l(l(4)))	2	r(l(1))	r(l(4))	5			0	0
+swap_0_3	179	Q	v(v(2,v(l(0),l(r(0)))),r(r(0)))	2	v(r(r(l(1))),r(1))	v(r(r(l(4))),r(4))	5			0	0
+swap_0_3	180	I	v(v(2,v(l(0),l(r(0)))),r(r(0)))	2	v(r(r(l(1))),r(1))	v(r(r(l(4))),r(4))	5			0	0
+swap_0_3	181	Q	v(r(1),v(2,v(l(0),l(r(0)))))	2	v(r(1),v(2,v(l(0),l(r(0)))))	v(r(4),v(5,v(l(3),l(r(3)))))	7	3	0	1	1
+swap_0_3	182	I	r(1)	2	v(2,v(l(0),l(r(0))))	v(5,v(l(3),l(r(3))))	1			0	0
+swap_0_3	183	Q	v(r(r(l(1))),l(r(1)))	2	v(v(l(0),l(r(0))),r(r(0)))	v(v(l(3),l(r(3))),r(r(3)))	1			0	0
+swap_0_3	184	I	v(r(r(l(1))),l(r(1)))	2	v(v(l(0),l(r(0))),r(r(0)))	v(v(l(3),l(r(3))),r(r(3)))	1			0	0
+swap_0_3	185	Q	r(l(1))	2	v(r(r(0)),l(l(4)))	v(r(r(3)),l(l(1)))	1			0	0
+swap_0_3	186	I	r(l(1))	2	v(r(r(0)),l(l(4)))	v(r(r(3)),l(l(1)))	1			0	0
+swap_0_3	187	Q	v(l(l(1)),l(r(l(1))))	2	v(l(l(4)),l(r(l(4))))	v(l(l(1)),l(r(l(1))))	3	4	1	0	0
+swap_0_3	188	I	v(l(l(1)),l(r(l(1))))	2	v(l(l(4)),l(r(l(4))))	v(l(l(1)),l(r(l(1))))	3	4	1	0	0
+swap_0_3	189	Q	v(r(r(3)),l(l(1)))	2	r(l(4))	r(l(1))	1			0	0
+swap_0_3	190	I	v(v(r(r(3)),l(l(1))),r(l(1)))	2	v(v(r(r(0)),l(l(4))),r(l(4)))	v(v(r(r(3)),l(l(1))),r(l(1)))	7	3	0	0	0
+swap_0_3	191	Q	v(v(l(3),l(r(3))),v(r(r(3)),l(l(1))))	2	v(r(l(4)),l(r(4)))	v(r(l(1)),l(r(1)))	5			0	0
+swap_0_3	192	I	v(v(v(l(3),l(r(3))),v(r(r(3)),l(l(1)))),v(r(l(1)),l(r(1))))	2	v(v(v(l(0),l(r(0))),v(r(r(0)),l(l(4)))),v(r(l(4)),l(r(4))))	v(v(v(l(3),l(r(3))),v(r(r(3)),l(l(1)))),v(r(l(1)),l(r(1))))	3	4	1	0	0
+swap_0_3	193	Q	v(5,v(v(l(3),l(r(3))),v(r(r(3)),l(l(1)))))	2	v(v(r(l(4)),l(r(4))),r(r(4)))	v(v(r(l(1)),l(r(1))),r(r(1)))	1			0	0
+swap_0_3	194	I	v(5,v(v(l(3),l(r(3))),v(r(r(3)),l(l(1)))))	2	r(r(4))	r(r(1))	1			0	0
+swap_0_3	195	Q	v(r(r(r(4))),5)	2	v(r(r(r(4))),5)	v(r(r(r(1))),2)	3	3	0	1	1
+swap_0_3	196	I	v(r(r(r(4))),5)	2	v(r(r(r(4))),5)	v(r(r(r(1))),2)	3	3	0	1	1
+swap_0_3	197	Q	r(r(4))	2	v(5,v(v(l(3),l(r(3))),v(r(r(3)),l(l(1)))))	v(2,v(v(l(0),l(r(0))),v(r(r(0)),l(l(4)))))	1			0	0
+swap_0_3	198	I	r(r(4))	2	v(v(l(3),l(r(3))),v(r(r(3)),l(l(1))))	v(v(l(0),l(r(0))),v(r(r(0)),l(l(4))))	1			0	0
+swap_0_3	199	Q	v(l(r(4)),l(r(r(4))))	2	v(v(r(r(3)),l(l(1))),r(l(1)))	v(v(r(r(0)),l(l(4))),r(l(4)))	1			0	0
+swap_0_3	200	I	v(l(r(4)),l(r(r(4))))	2	v(v(r(r(3)),l(l(1))),r(l(1)))	v(v(r(r(0)),l(l(4))),r(l(4)))	1			0	0
+swap_0_3	201	Q	v(r(l(4)),l(r(4)))	2	v(r(l(1)),l(r(1)))	v(r(l(4)),l(r(4)))	3	4	1	0	0
+swap_0_3	202	I	v(r(l(4)),l(r(4)))	2	v(r(l(1)),l(r(1)))	v(r(l(4)),l(r(4)))	3	4	1	0	0
+swap_0_3	203	Q	v(v(r(r(0)),l(l(4))),r(l(4)))	2	v(l(r(1)),l(r(r(1))))	v(l(r(4)),l(r(r(4))))	1			0	0
+swap_0_3	204	I	v(v(r(r(0)),l(l(4))),r(l(4)))	2	v(l(r(1)),l(r(r(1))))	v(l(r(4)),l(r(r(4))))	1			0	0
+swap_0_3	205	Q	v(v(l(0),l(r(0))),v(r(r(0)),l(l(4))))	2	r(r(1))	r(r(4))	1			0	0
+swap_0_3	206	I	v(v(l(0),l(r(0))),v(r(r(0)),l(l(4))))	2	v(v(r(l(1)),l(r(1))),r(r(1)))	v(v(r(l(4)),l(r(4))),r(r(4)))	1			0	0
+swap_0_3	207	Q	v(r(2),v(l(0),l(r(0))))	2	v(r(r(1)),l(2))	v(r(r(4)),l(5))	1			0	0
+swap_0_3	208	I	v(r(2),v(l(0),l(r(0))))	2	v(v(v(r(r(3)),l(l(1))),v(r(l(1)),l(r(1)))),v(r(r(1)),l(2)))	v(v(v(r(r(0)),l(l(4))),v(r(l(4)),l(r(4)))),v(r(r(4)),l(5)))	1			0	0
+swap_0_3	209	Q	v(v(r(r(1)),l(2)),r(2))	2	v(v(r(r(1)),l(2)),r(2))	v(v(r(r(4)),l(5)),r(5))	3	4	1	1	1
+swap_0_3	210	I	v(r(r(1)),l(2))	2	r(2)	r(5)	5			0	0
+swap_0_3	211	Q	v(v(v(r(r(3)),l(l(1))),v(r(l(1)),l(r(1)))),r(r(1)))	2	v(r(r(2)),v(l(0),l(r(0))))	v(r(r(5)),v(l(3),l(r(3))))	5			0	0
+swap_0_3	212	I	v(v(v(r(r(3)),l(l(1))),v(r(l(1)),l(r(1)))),r(r(1)))	2	v(r(r(2)),v(l(0),l(r(0))))	v(r(r(5)),v(l(3),l(r(3))))	5			0	0
+swap_0_3	213	Q	v(v(l(3),l(r(3))),v(v(r(r(3)),l(l(1))),v(r(l(1)),l(r(1)))))	2	v(v(l(0),l(r(0))),v(v(r(r(0)),l(l(4))),v(r(l(4)),l(r(4)))))	v(v(l(3),l(r(3))),v(v(r(r(3)),l(l(1))),v(r(l(1)),l(r(1)))))	7	3	0	0	0
+swap_0_3	214	I	v(l(3),l(r(3)))	2	v(v(r(r(0)),l(l(4))),v(r(l(4)),l(r(4))))	v(v(r(r(3)),l(l(1))),v(r(l(1)),l(r(1))))	1			0	0
+swap_0_3	215	Q	v(r(r(5)),l(3))	2	v(v(r(l(4)),l(r(4))),r(r(4)))	v(v(r(l(1)),l(r(1))),r(r(1)))	1			0	0
+swap_0_3	216	I	v(r(r(5)),l(3))	2	v(v(r(l(4)),l(r(4))),r(r(4)))	v(v(r(l(1)),l(r(1))),r(r(1)))	1			0	0
+swap_0_3	217	Q	r(5)	2	v(r(r(4)),l(5))	v(r(r(1)),l(2))	1			0	0
+swap_0_3	218	I	r(5)	2	v(r(r(4)),l(5))	v(r(r(1)),l(2))	1			0	0
+swap_0_3	219	Q	v(l(5),l(r(5)))	2	v(l(5),l(r(5)))	v(l(2),l(r(2)))	3	4	1	1	1
+swap_0_3	220	I	v(l(5),l(r(5)))	2	v(l(5),l(r(5)))	v(l(2),l(r(2)))	3	4	1	1	1
+swap_0_3	221	Q	v(r(r(4)),l(5))	2	r(5)	r(2)	1			0	0
+swap_0_3	222	I	v(v(r(r(4)),l(5)),r(5))	2	v(v(r(r(4)),l(5)),r(5))	v(v(r(r(1)),l(2)),r(2))	7	3	0	1	1
+swap_0_3	223	Q	v(v(r(l(4)),l(r(4))),v(r(r(4)),l(5)))	2	v(r(5),l(3))	v(r(2),l(0))	5			0	0
+swap_0_3	224	I	v(v(v(r(l(4)),l(r(4))),v(r(r(4)),l(5))),v(r(5),l(3)))	2	v(v(v(r(l(4)),l(r(4))),v(r(r(4)),l(5))),v(r(5),l(3)))	v(v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2))),v(r(2),l(0)))	3	4	1	1	1
+swap_0_3	225	Q	v(v(r(r(0)),l(l(4))),v(v(r(l(4)),l(r(4))),v(r(r(4)),l(5))))	2	v(v(r(5),l(3)),l(r(3)))	v(v(r(2),l(0)),l(r(0)))	1			0	0
+swap_0_3	226	I	v(v(r(r(0)),l(l(4))),v(v(r(l(4)),l(r(4))),v(r(r(4)),l(5))))	2	l(r(3))	l(r(0))	1			0	0
+swap_0_3	227	Q	v(r(l(r(0))),v(r(r(0)),l(l(4))))	2	v(r(l(r(3))),v(r(r(3)),l(l(1))))	v(r(l(r(0))),v(r(r(0)),l(l(4))))	3	3	0	0	0
+swap_0_3	228	I	v(r(l(r(0))),v(r(r(0)),l(l(4))))	2	v(r(l(r(3))),v(r(r(3)),l(l(1))))	v(r(l(r(0))),v(r(r(0)),l(l(4))))	3	3	0	0	0
+swap_0_3	229	Q	l(r(0))	2	v(v(r(r(3)),l(l(1))),v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2))))	v(v(r(r(0)),l(l(4))),v(v(r(l(4)),l(r(4))),v(r(r(4)),l(5))))	1			0	0
+swap_0_3	230	I	l(r(0))	2	v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2)))	v(v(r(l(4)),l(r(4))),v(r(r(4)),l(5)))	1			0	0
+swap_0_3	231	Q	v(l(0),l(l(r(0))))	2	v(v(r(r(1)),l(2)),r(2))	v(v(r(r(4)),l(5)),r(5))	1			0	0
+swap_0_3	232	I	v(l(0),l(l(r(0))))	2	v(v(r(r(1)),l(2)),r(2))	v(v(r(r(4)),l(5)),r(5))	1			0	0
+swap_0_3	233	Q	v(r(2),l(0))	2	v(r(2),l(0))	v(r(5),l(3))	3	4	1	1	1
+swap_0_3	234	I	v(r(2),l(0))	2	v(r(2),l(0))	v(r(5),l(3))	3	4	1	1	1
+swap_0_3	235	Q	v(v(r(r(1)),l(2)),r(2))	2	v(l(0),l(l(r(0))))	v(l(3),l(l(r(3))))	1			0	0
+swap_0_3	236	I	v(v(r(r(1)),l(2)),r(2))	2	v(l(0),l(l(r(0))))	v(l(3),l(l(r(3))))	1			0	0
+swap_0_3	237	Q	v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2)))	2	l(r(0))	l(r(3))	1			0	0
+swap_0_3	238	I	v(v(r(l(1)),l(r(1))),v(r(r(1)),l(2)))	2	v(v(r(2),l(0)),l(r(0)))	v(v(r(5),l(3)),l(r(3)))	1			0	0
+swap_0_3	239	Q	v(l(l(1)),v(r(l(1)),l(r(1))))	2	r(0)	r(3)	1			0	0
+swap_0_3	240	I	v(l(l(1)),v(r(l(1)),l(r(1))))	2	v(v(v(r(r(1)),l(2)),v(r(2),l(0))),r(0))	v(v(v(r(r(4)),l(5)),v(r(5),l(3))),r(3))	1			0	0
+swap_0_3	241	Q	v(r(3),l(l(1)))	2	v(r(0),l(l(4)))	v(r(3),l(l(1)))	3	4	1	0	0
+swap_0_3	242	I	r(3)	2	l(l(4))	l(l(1))	5			0	0
+swap_0_3	243	Q	v(v(v(r(r(4)),l(5)),v(r(5),l(3))),l(r(3)))	2	v(r(l(l(4))),v(r(l(4)),l(r(4))))	v(r(l(l(1))),v(r(l(1)),l(r(1))))	5			0	0
+swap_0_3	244	I	v(v(v(r(r(4)),l(5)),v(r(5),l(3))),l(r(3)))	2	v(r(l(l(4))),v(r(l(4)),l(r(4))))	v(r(l(l(1))),v(r(l(1)),l(r(1))))	5			0	0
+swap_0_3	245	Q	v(v(r(l(4)),l(r(4))),v(v(r(r(4)),l(5)),v(r(5),l(3))))	2	v(v(r(l(4)),l(r(4))),v(v(r(r(4)),l(5)),v(r(5),l(3))))	v(v(r(l(1)),l(r(1))),v(v(r(r(1)),l(2)),v(r(2),l(0))))	7	3	0	1	1
+swap_0_3	246	I	v(r(l(4)),l(r(4)))	2	v(v(r(r(4)),l(5)),v(r(5),l(3)))	v(v(r(r(1)),l(2)),v(r(2),l(0)))	1			0	0
+swap_0_3	247	Q	v(r(l(l(4))),r(l(4)))	2	v(v(r(5),l(3)),l(r(3)))	v(v(r(2),l(0)),l(r(0)))	1			0	0
+swap_0_3	248	I	v(r(l(l(4))),r(l(4)))	2	v(v(r(5),l(3)),l(r(3)))	v(v(r(2),l(0)),l(r(0)))	1			0	0
+swap_0_3	249	Q	l(l(4))	2	r(3)	r(0)	1			0	0
+swap_0_3	250	I	l(l(4))	2	r(3)	r(0)	1			0	0
+swap_0_3	251	Q	v(r(r(0)),l(l(l(4))))	2	v(r(r(3)),l(l(l(1))))	v(r(r(0)),l(l(l(4))))	3	4	1	0	0
+swap_0_3	252	I	v(r(r(0)),l(l(l(4))))	2	v(r(r(3)),l(l(l(1))))	v(r(r(0)),l(l(l(4))))	3	4	1	0	0
+swap_0_3	253	Q	r(0)	2	l(l(1))	l(l(4))	1			0	0
+swap_0_3	254	I	v(r(0),l(l(4)))	2	v(r(3),l(l(1)))	v(r(0),l(l(4)))	7	3	0	0	0
+swap_0_3	255	Q	v(v(r(2),l(0)),r(0))	2	l(1)	l(4)	5			0	0
+swap_0_3	256	I	v(v(v(r(2),l(0)),r(0)),l(4))	2	v(v(v(r(5),l(3)),r(3)),l(1))	v(v(v(r(2),l(0)),r(0)),l(4))	3	4	1	0	0
+swap_0_3	257	Q	v(v(r(r(1)),l(2)),v(v(r(2),l(0)),r(0)))	2	v(l(1),l(r(1)))	v(l(4),l(r(4)))	1			0	0
+swap_0_3	258	I	v(v(r(r(1)),l(2)),v(v(r(2),l(0)),r(0)))	2	l(r(1))	l(r(4))	1			0	0
+swap_0_3	259	Q	v(r(l(r(1))),v(r(r(1)),l(2)))	2	v(r(l(r(1))),v(r(r(1)),l(2)))	v(r(l(r(4))),v(r(r(4)),l(5)))	3	3	0	1	1
+swap_0_3	260	I	v(r(l(r(1))),v(r(r(1)),l(2)))	2	v(r(l(r(1))),v(r(r(1)),l(2)))	v(r(l(r(4))),v(r(r(4)),l(5)))	3	3	0	1	1
+swap_0_3	261	Q	l(r(1))	2	v(v(r(r(1)),l(2)),v(v(r(2),l(0)),r(0)))	v(v(r(r(4)),l(5)),v(v(r(5),l(3)),r(3)))	1			0	0
+swap_0_3	262	I	l(r(1))	2	v(v(r(2),l(0)),r(0))	v(v(r(5),l(3)),r(3))	1			0	0
+swap_0_3	263	Q	v(r(l(1)),l(l(r(1))))	2	v(r(0),l(l(4)))	v(r(3),l(l(1)))	1			0	0
+swap_0_3	264	I	v(r(l(1)),l(l(r(1))))	2	v(r(0),l(l(4)))	v(r(3),l(l(1)))	1			0	0
+swap_0_3	265	Q	l(1)	2	l(4)	l(1)	3	4	1	0	0
+swap_0_3	266	I	l(1)	2	l(4)	l(1)	3	4	1	0	0
+swap_0_3	267	Q	v(r(3),l(l(1)))	2	v(r(l(4)),l(l(r(4))))	v(r(l(1)),l(l(r(1))))	1			0	0
+swap_0_3	268	I	v(r(3),l(l(1)))	2	v(r(l(4)),l(l(r(4))))	v(r(l(1)),l(l(r(1))))	1			0	0
+swap_0_3	269	Q	v(v(r(5),l(3)),r(3))	2	l(r(4))	l(r(1))	1			0	0
+swap_0_3	270	I	v(v(r(5),l(3)),r(3))	2	v(l(4),l(r(4)))	v(l(1),l(r(1)))	1			0	0
+swap_0_3	271	Q	v(l(5),v(r(5),l(3)))	2	r(4)	r(1)	1			0	0
+swap_0_3	272	I	v(l(5),v(r(5),l(3)))	2	v(v(r(0),l(4)),r(4))	v(v(r(3),l(1)),r(1))	1			0	0
+swap_0_3	273	Q	v(r(4),l(5))	2	v(r(4),l(5))	v(r(1),l(2))	3	4	1	1	1
+swap_0_3	274	I	r(4)	2	l(5)	l(2)	5			0	0
+swap_0_3	275	Q	v(v(r(0),l(4)),l(r(4)))	2	v(r(l(5)),v(r(5),l(3)))	v(r(l(2)),v(r(2),l(0)))	5			0	0
+swap_0_3	276	I	v(v(r(0),l(4)),l(r(4)))	2	v(r(l(5)),v(r(5),l(3)))	v(r(l(2)),v(r(2),l(0)))	5			0	0
+swap_0_3	277	Q	v(v(r(2),l(0)),v(r(0),l(4)))	2	v(v(r(5),l(3)),v(r(3),l(1)))	v(v(r(2),l(0)),v(r(0),l(4)))	7	3	0	0	0
+swap_0_3	278	I	v(r(2),l(0))	2	v(r(3),l(1))	v(r(0),l(4))	1			0	0
+swap_0_3	279	Q	v(r(l(2)),r(2))	2	v(l(1),l(r(1)))	v(l(4),l(r(4)))	1			0	0
+swap_0_3	280	I	v(r(l(2)),r(2))	2	v(l(1),l(r(1)))	v(l(4),l(r(4)))	1			0	0
+swap_0_3	281	Q	l(2)	2	r(1)	r(4)	1			0	0
+swap_0_3	282	I	l(2)	2	r(1)	r(4)	1			0	0
+swap_0_3	283	Q	v(r(r(1)),l(l(2)))	2	v(r(r(1)),l(l(2)))	v(r(r(4)),l(l(5)))	3	4	1	1	1
+swap_0_3	284	I	v(r(r(1)),l(l(2)))	2	v(r(r(1)),l(l(2)))	v(r(r(4)),l(l(5)))	3	4	1	1	1
+swap_0_3	285	Q	r(1)	2	l(2)	l(5)	1			0	0
+swap_0_3	286	I	v(r(1),l(2))	2	v(r(1),l(2))	v(r(4),l(5))	7	3	0	1	1
+swap_0_3	287	Q	1	2	2	5	5			0	0
+swap_0_3	288	I	v(1,2)	2	v(1,2)	v(4,5)	3	4	1	1	1
+swap_0_3	289	Q	v(r(3),1)	2	v(2,l(0))	v(5,l(3))	1			0	0
+swap_0_3	290	I	v(r(3),1)	2	l(0)	l(3)	1			0	0
+swap_0_3	291	Q	v(r(l(3)),r(3))	2	v(r(l(0)),r(0))	v(r(l(3)),r(3))	3	3	0	0	0

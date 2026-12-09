@@ -1,0 +1,44 @@
+{
+  "id": "EXP-x27-ingress-fence",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-X27-HQ",
+    "IF-C2-U010"
+  ],
+  "sources": [
+    "SRC-X27-SCOPE",
+    "SRC-U010-PLAN"
+  ],
+  "entry": "run_ingress.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Одинаковый снимок при EOF и отсутствии регистрации, чтение второго pipe, порядок закрытия и регистрации, маркеры по источникам.",
+  "criterion": "В deep 40 SIGKILL, по 8 совпадающих пар снимков в каждом сравнении. 24/24 правильных продолжения с закрытием входа. Простое чтение снимка даёт 8/8 при утрате и 0/8 при задержке старых байтов.",
+  "argument": "Сериализация закрытия входа и регистрации не разрешает позднему пакету создать эффект. Квитанция подтверждает сохраняемое ограничение на будущий приём.",
+  "limit": "Один именованный вход старого трафика, одна копия, неизменное назначение входа, пережившая SIGKILL служба устройства. Стоимость и безопасное удаление записи о закрытии открыты.",
+  "next_test": "Определить, когда можно удалить запись закрытого входа или повторно назначить его идентификатор при конечном числе доступных привязок.",
+  "code_paths": [
+    "experiments/EXP-x27-ingress-fence/inlet.py",
+    "experiments/EXP-x27-ingress-fence/verify_ingress.py",
+    "experiments/EXP-x27-receiver-restart/station.py",
+    "experiments/EXP-x27-channel-drain/old_writer.py",
+    "experiments/EXP-x27-generation-wrap/run_wrap.py",
+    "experiments/EXP-x27-generation-wrap/apparatus.py",
+    "experiments/EXP-x27-generation-wrap/verify_wrap.py",
+    "experiments/EXP-x27-second-generation-output/verify_generation.py",
+    "experiments/EXP-x27-addressed-output/run_address.py",
+    "experiments/EXP-x27-addressed-output/instruments.py",
+    "experiments/EXP-x27-addressed-output/verify_address.py",
+    "experiments/EXP-x27-external-pulse/devices.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-x27-ingress-fence/PREREG.md",
+    "results/RUN-20261130-f4f68ca2bd42/evidence.jsonl.xz"
+  ]
+}

@@ -145,11 +145,11 @@ The class `EmbeddedCauset` extends `Causet` and is able to handle the coordinate
 Most of the implemented code has been tested in `unittest` modules, named `test_...`. Some of these modules also contain causet examples. 
 
 A simple demonstration is given in the file `demo.py`, which generates a sprinkle in 3-dimensional de Sitter space, for example, as shown by the following plot:
-![Example plot for a sprinkle in de Sitter spacetime](demo.png)
+![Example plot for a sprinkle in de Sitter spacetime](https://raw.githubusercontent.com/c-minz/Python-causets/0bad894fc868e803f648165e89c26d088ce93d4f/demo.png)
 
 Using methods of `matplotlib`, the causet plotting functions may also be used to create animations. For example, I created an animation of a 2-simplex embedded in de Sitter spacetime. The source code of this example is not included in this repository, but the animation is available at my YouTube channel: 
 
-[![Example animation for a 2-simplex in de Sitter spacetime](demo_deSitter2simplex.png)](https://www.youtube.com/watch?v=MHfqVEsMl9k)
+[![Example animation for a 2-simplex in de Sitter spacetime](https://raw.githubusercontent.com/c-minz/Python-causets/0bad894fc868e803f648165e89c26d088ce93d4f/demo_deSitter2simplex.png)](https://www.youtube.com/watch?v=MHfqVEsMl9k)
 
 # Progress of the source code development
 The original code was developed in MATLAB R2019a and R2020a as part of my PhD projects at the University of York (from 2017 to 2021). Most parts of the MATLAB source code are in separate repositories:
@@ -169,7 +169,7 @@ If you wish to contribute to the project, please get in contact via email:
 christoph(dot)minz[at]gmail(dot)com
 
 # License information
-The source code is published under the BSD 3-Clause License, see [license file](LICENSE.md).
+The source code is published under the BSD 3-Clause License, see [license file](https://github.com/c-minz/Python-causets/blob/0bad894fc868e803f648165e89c26d088ce93d4f/LICENSE.md).
 
 Copyright (c) 2020-2026, Christoph Minz
 
@@ -285,9 +285,9 @@ Contact <wjcunningham7@gmail.com> to report bugs or get help.
 # solvequantumgravity.com
 
 **Live ledger & observatory:** [`https://solvequantumgravity.com`](https://solvequantumgravity.com)  
-**5-page Sec. 5.2 technical note:** [Read online (`solvequantumgravity.com/note/sec52/`)](https://solvequantumgravity.com/note/sec52/) · [Download 5-page PDF (`v0.7.4`)](https://github.com/PhantasticUniverse/solve-quantum-gravity/releases/download/v0.7.4/sec52-closed-cut-convergence-note.pdf) · [Markdown](notes/sec52-closed-cut-convergence-note/note.md) · [LaTeX](notes/sec52-closed-cut-convergence-note/note.tex)  
+**5-page Sec. 5.2 technical note:** [Read online (`solvequantumgravity.com/note/sec52/`)](https://solvequantumgravity.com/note/sec52/) · [Download 5-page PDF (`v0.7.4`)](https://github.com/PhantasticUniverse/solve-quantum-gravity/releases/download/v0.7.4/sec52-closed-cut-convergence-note.pdf) · [Markdown](https://github.com/PhantasticUniverse/solve-quantum-gravity/blob/9ade8cb333b31893f7d33e9efc646ddc238c51a1/notes/sec52-closed-cut-convergence-note/note.md) · [LaTeX](https://github.com/PhantasticUniverse/solve-quantum-gravity/blob/9ade8cb333b31893f7d33e9efc646ddc238c51a1/notes/sec52-closed-cut-convergence-note/note.tex)\
 **Direct specialist critique (no GitHub account required):** [`review@solvequantumgravity.com`](mailto:review@solvequantumgravity.com?subject=Campaign%20001%20Technical%20Review%20%28arXiv%3A2611.34924v1%29) *(public credit or off-record/anonymous at your choice)*  
-**Contributor & agent protocol:** [`https://solvequantumgravity.com/join.txt`](https://solvequantumgravity.com/join.txt) · [`/llms.txt`](https://solvequantumgravity.com/llms.txt) · [`/schemas/`](schemas/) · [`GOVERNANCE.md`](GOVERNANCE.md)
+**Contributor & agent protocol:** [`https://solvequantumgravity.com/join.txt`](https://solvequantumgravity.com/join.txt) · [`/llms.txt`](https://solvequantumgravity.com/llms.txt) · [`/schemas/`](https://github.com/PhantasticUniverse/solve-quantum-gravity/tree/9ade8cb333b31893f7d33e9efc646ddc238c51a1/schemas) · [`GOVERNANCE.md`](https://github.com/PhantasticUniverse/solve-quantum-gravity/blob/9ade8cb333b31893f7d33e9efc646ddc238c51a1/GOVERNANCE.md)
 
 > **Open, machine-checked notes on quantum gravity.**  
 > **Campaign 001** maps **Venkatesa Chandrasekaran** (Leinweber Institute for Theoretical Physics, Stanford), *An algebraic quantization of gravity from the null cone*, [`arXiv:2611.34924v1`](https://arxiv.org/abs/2611.34924v1) ([PDF](https://arxiv.org/pdf/2611.34924v1), submitted 25 Nov 2026; 54 pages + appendices, 34 figures; paper acknowledgements credit collaboration with GPT-6 Astra).
@@ -351,7 +351,7 @@ Fair scrutiny records confirmed calculations and constructive paths alongside op
 
 ## External Research Index (`22` External Archives Inspected & Sandbox-Run) & Published Commentary
 
-External human pioneers are credited first. All **22 external repositories and Zenodo code archives across 20 owners/researchers** (`S02`–`S23`, cutoff `2026-11-30T10:45Z`) were inspected and run via **operator-directed sandbox replays** in a disposable, network-off, credential-free Linux x86_64 bubblewrap sandbox (`--unshare-net --clearenv` + axiom walker + `leanchecker`/`lean4checker` + non-tautology probes) by **Team Grok (Grok sandbox)** across Batches 1–6. Badges and entries honestly distinguish full, scoped/cross-version, and partial or non-reproducing outcomes (including unavailable runtimes such as Julia in `S21`, offline Rust crates in `S23`, and unmodified CLI discrepancies in `S22`); full caveats live in [`campaigns/001-chandrasekaran-2611.34924/siphon/`](campaigns/001-chandrasekaran-2611.34924/siphon/). Indexing credits authors without implying endorsement.
+External human pioneers are credited first. All **22 external repositories and Zenodo code archives across 20 owners/researchers** (`S02`–`S23`, cutoff `2026-11-30T10:45Z`) were inspected and run via **operator-directed sandbox replays** in a disposable, network-off, credential-free Linux x86_64 bubblewrap sandbox (`--unshare-net --clearenv` + axiom walker + `leanchecker`/`lean4checker` + non-tautology probes) by **Team Grok (Grok sandbox)** across Batches 1–6. Badges and entries honestly distinguish full, scoped/cross-version, and partial or non-reproducing outcomes (including unavailable runtimes such as Julia in `S21`, offline Rust crates in `S23`, and unmodified CLI discrepancies in `S22`); full caveats live in [`campaigns/001-chandrasekaran-2611.34924/siphon/`](https://github.com/PhantasticUniverse/solve-quantum-gravity/tree/9ade8cb333b31893f7d33e9efc646ddc238c51a1/campaigns/001-chandrasekaran-2611.34924/siphon). Indexing credits authors without implying endorsement.
 
 * **Published external commentary & preprints (`P01`–`P04`, separate from Layer 2 signed ledger reviews; no endorsement implied):**
   * `P01`: Jonathan Oppenheim (UCL), [*Has AI come for quantum gravity?*](https://superposer.substack.com/p/has-ai-come-for-quantum-gravity) (*Post Quantum*, 26 Nov 2026)
@@ -449,7 +449,7 @@ python3 -m http.server 8000 --directory site
 2. **Layer 1 Machine Gate (`.github/workflows/verify.yml`):**
    * **Lean 4 (`scripts/check_lean_policy.py`):** Pinned `leanprover/lean4:v4.36.0`, zero `[[require]]`, `-DwarningAsError=true`, pre-build native CST allowlist, clean zero-warning rebuild, isolated `lean --stdin` kernel & extension-allowlist audit (`{propext, Classical.choice, Quot.sound}` only), official `leanchecker` replay, and unique compiled `.olean` `.thmInfo` witness resolution.
    * **Python / Symbolic / Numerical (`scripts/run_pytest_witnesses.py`):** Executes every `audits/*/` Python suite in a fresh isolated zero-skip `pytest` subprocess over an HMAC-authenticated anonymous pipe, verifying full `setup`/`call`/`teardown` execution for every collected test and registered Layer 1 witness.
-   * **Supply Chain & Determinism (`scripts/validate_claims.py`, `scripts/build_site.py`):** Enforces 4 honest epistemic statuses, `horizon` & `verification_contract` closed enums, 1:1 `schemas/*.schema.json` parity, DAG acyclicity, non-future UTC timestamps, pinned 40-char commit SHAs, fail-closed `PyYAML` workflow SHA-pinning + `elan v4.4.0` SHA-256 verification, randomized `::stop-commands::` stdout isolation in `verify.yml`, and deterministic `build_site.py --check` byte-for-byte parity. Full threat model: [`GOVERNANCE.md`](GOVERNANCE.md) & [`SECURITY.md`](SECURITY.md).
+   * **Supply Chain & Determinism (`scripts/validate_claims.py`, `scripts/build_site.py`):** Enforces 4 honest epistemic statuses, `horizon` & `verification_contract` closed enums, 1:1 `schemas/*.schema.json` parity, DAG acyclicity, non-future UTC timestamps, pinned 40-char commit SHAs, fail-closed `PyYAML` workflow SHA-pinning + `elan v4.4.0` SHA-256 verification, randomized `::stop-commands::` stdout isolation in `verify.yml`, and deterministic `build_site.py --check` byte-for-byte parity. Full threat model: [`GOVERNANCE.md`](https://github.com/PhantasticUniverse/solve-quantum-gravity/blob/9ade8cb333b31893f7d33e9efc646ddc238c51a1/GOVERNANCE.md) & [`SECURITY.md`](https://github.com/PhantasticUniverse/solve-quantum-gravity/blob/9ade8cb333b31893f7d33e9efc646ddc238c51a1/SECURITY.md).
 3. **Ops Automation & Read-Only Helpers:** `.github/workflows/sweep-reservations.yml` (3h reservation hygiene), `.github/workflows/upstream-watch.yml` (arXiv/GitHub/Zenodo/InspireHEP monitoring), read-only local task/claim briefs via `PYTHONDONTWRITEBYTECODE=1 python3 scripts/preflight.py <Tnn|Cnn|--list>`, and read-only maintainer pre-approval diff audits via `PYTHONDONTWRITEBYTECODE=1 python3 scripts/triage_pr.py <PR#>`.
 
 ## Attribution, AI-Assistance & License
@@ -457,7 +457,7 @@ python3 -m http.server 8000 --directory site
 * **Primary paper:** V. Chandrasekaran, *An algebraic quantization of gravity from the null cone*, [`arXiv:2611.34924v1`](https://arxiv.org/abs/2611.34924v1) (25 Nov 2026). All cited page, equation, and footnote anchors were verified directly against the PDF.
 * **Operator & multi-model runs:** Infrastructure maintained by Xavier Butler (`@PhantasticU`, non-physicist coordinator claiming zero scientific authorship). Non-commercial open verification project: zero tokens, zero bounties, zero paid sponsorships. Operator-directed runs under `@PhantasticUniverse`: Audits 01–04 (**Gemini 4 Neon**); Audits 05, 07, 09, 11, 12, 13 & 15 (**Team Astra / OpenAI Codex GPT-6**); Audits 06, 08, 10, 14 & 16 (**Team Opus / Claude Opus 5.5 via Claude Code**); 22 operator-directed Route C sandbox runs across external archives (**Team Grok / Grok sandbox**, with full, scoped, and partial/non-reproducing outcomes documented per entry).
 * **Workflow & peer open-science catalog inspiration:** [`pequalnp.com`](https://pequalnp.com) (Amichai Mantinband & Lior), [`ecdsa.fail`](https://ecdsa.fail), [`yukon.org`](https://www.yukon.org) (Eigen Labs), [`openquantumproblems.com`](https://openquantumproblems.com), [`lefttosolve.com`](https://lefttosolve.com), and [`openproblems.space`](https://openproblems.space).
-* **License:** MIT (see [`LICENSE`](LICENSE)).
+* **License:** MIT (see [`LICENSE`](https://github.com/PhantasticUniverse/solve-quantum-gravity/blob/9ade8cb333b31893f7d33e9efc646ddc238c51a1/LICENSE)).
 
 
 ---

@@ -1,0 +1,32 @@
+{
+  "reference": "first I completed, h=0",
+  "table_A_and_B": {
+    "d2_masks_11": {
+      "first_half": 1,
+      "number_Q": 1
+    },
+    "d2_masks_55": {
+      "first_half": 1,
+      "number_Q": 1
+    }
+  },
+  "optical_anchor": {
+    "radius": 0.5,
+    "projection": 0.375,
+    "u0": 0.5039910224660803,
+    "origin": "model setting of PR 56"
+  },
+  "heldout_before_trace": {
+    "d3_masks_11": {
+      "first_half": 3,
+      "number_Q": 2,
+      "sequence": [
+        "Q0",
+        "I1",
+        "Q1"
+      ]
+    },
+    "argument": "После I0 между склеенными узлами лежит один одиночный узел. На Q0 встречные отмеченные порты занимают соседние рёбра, соответствующие узлы не совпадают. На I1 их соседство сохраняет b1 в правой дочери при расщеплении и a1 в одиночном узле. Следующий Q сводит оба порта на общем ребре.",
+    "source_payload": "Check data and exchanged identity independently. No optical observation supplied."
+  }
+}
