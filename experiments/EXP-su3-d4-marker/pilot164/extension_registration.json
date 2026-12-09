@@ -1,0 +1,12 @@
+{
+  "id": "R135-P3-SU3-164-L24-HB3-OR4-extension-4096",
+  "utc": "2026-11-30T15:52:49.799477+00:00",
+  "condition": "After 2048 equal completed cycles, double existing calibration trajectories to 4096 iff the archived stability and hot/cold agreement checks fail on the predeclared half-record analysis. No heldout access. Retain the same streams and 8-cycle cadence.",
+  "files": {
+    "extend_small.py": "a7f706397acaeafe876f5ebe4c616e4a2ea6d469be0abcea3e37c86ff308d2f4",
+    "diagnostics.py": "629dde6898decd84f25ea6943fdf67cf75a29d65a88759ee5ce3f5e2309206d9",
+    "kernel.so": "97a31aa2de7b382c9c60a54add4ec205c69e67870c52fa562a4c5a5d11ef196e",
+    "driver.py": "848005af6681acff42a92a5ff4f6505464e1010303da1ed28556737ebcd5d7d1",
+    "registration.json": "948e8a399b6b2aafa7757db179612ead80988e8f2c5ae1b5da4653d0138018a9"
+  }
+}

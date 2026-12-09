@@ -726,5 +726,77 @@
     ],
     "unallocated": "Остальные сценарии сети, CLASS и оконные производные в подготовку не входят.",
     "duplicates": []
+  },
+  {
+    "source": "SRC-SU3-D4",
+    "targets": [
+      "Q-01",
+      "IF-C2-C1-SU3-MARKER"
+    ],
+    "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
+    "state": "PARTIAL",
+    "duplicates": [],
+    "coverage": [
+      {
+        "lines": [
+          1,
+          28
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          29,
+          50
+        ],
+        "targets": [
+          "Q-01",
+          "IF-C2-C1-SU3-MARKER"
+        ]
+      },
+      {
+        "lines": [
+          51,
+          77
+        ],
+        "targets": []
+      }
+    ]
+  },
+  {
+    "source": "SRC-SU3-MARKER",
+    "targets": [
+      "Q-01",
+      "IF-C2-C1-SU3-MARKER"
+    ],
+    "unallocated": "Строки вне указанных выдержек остаются в архивном источнике.",
+    "state": "PARTIAL",
+    "duplicates": [],
+    "coverage": [
+      {
+        "lines": [
+          1,
+          39
+        ],
+        "targets": []
+      },
+      {
+        "lines": [
+          40,
+          54
+        ],
+        "targets": [
+          "Q-01",
+          "IF-C2-C1-SU3-MARKER"
+        ]
+      },
+      {
+        "lines": [
+          55,
+          118
+        ],
+        "targets": []
+      }
+    ]
   }
 ]

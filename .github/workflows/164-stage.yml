@@ -1,0 +1,88 @@
+name: SU3 164 calibration segment
+on:
+  workflow_call:
+    inputs:
+      segment:
+        type: number
+        required: true
+    outputs:
+      outcome:
+        value: ${{ jobs.run.outputs.outcome }}
+permissions:
+  contents: read
+  actions: write
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 335
+    outputs:
+      outcome: ${{ steps.finish.outputs.outcome }}
+    env:
+      ROOT: experiments/EXP-su3-d4-marker
+      SEGMENT: ${{ inputs.segment }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Set deadline and checkpoint keys
+        run: |
+          echo "DEADLINE=$(($(date +%s)+16200))" >> "$GITHUB_ENV"
+          echo "KEY=su3-164-field-$GITHUB_RUN_ID-$SEGMENT" >> "$GITHUB_ENV"
+          echo "PREV=su3-164-field-$GITHUB_RUN_ID-$((SEGMENT-1))" >> "$GITHUB_ENV"
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: IgorSabirov/vm-lab
+          ref: c3bc771d1daa292d5d9fd3e1d17bf4d3d6d01c92
+          path: donor
+          sparse-checkout: |
+            analysis/R135_PHYSICAL_SECTOR_X_20261120/full_run/software
+            analysis/R135_PHYSICAL_SECTOR_X_20261120/run_design
+          persist-credentials: false
+      - name: Prepare frozen files
+        run: |
+          set -euo pipefail
+          donor=donor/analysis/R135_PHYSICAL_SECTOR_X_20261120
+          mkdir -p "$ROOT/verify_pr24/full_run"
+          cp -r "$donor/full_run/software" "$ROOT/verify_pr24/full_run/"
+          cp -r "$donor/run_design" "$ROOT/verify_pr24/"
+
+      - if: inputs.segment > 1
+        uses: actions/cache/restore@0400d5f644dc74513175e3cd8d07132dd4860809
+        with:
+          path: experiments/EXP-su3-d4-marker/pilot164/primary_run
+          key: ${{ env.PREV }}
+          fail-on-cache-miss: true
+      - name: Check budget and run one bounded segment
+        run: |
+          set -euo pipefail
+          used=$(gh api "repos/$GITHUB_REPOSITORY/actions/cache/usage" --jq .active_caches_size_in_bytes)
+          [[ "$used" =~ ^[0-9]+$ ]]
+          (( used + 2300000000 <= 9 * 1073741824 ))
+          flags=()
+          if [[ "$SEGMENT" == 1 ]]; then flags+=(--bootstrap); fi
+          docker run --rm -e OPENBLAS_NUM_THREADS=1 -e OMP_NUM_THREADS=1 \
+            -v "$GITHUB_WORKSPACE:/work" -w "/work/$ROOT" python:3.12-trixie \
+            bash -ec 'cd pilot164; g++ -std=c++17 -O3 -mavx2 -ffp-contract=off -fcx-limited-range -fPIC -shared kernel.cpp -o kernel.so; sha256sum kernel.so; cd ..; pip -q install numpy==2.3.5; exec python -u hosted164/stage.py "$@"' bash --deadline "$DEADLINE" "${flags[@]}"
+      - uses: actions/cache/save@0400d5f644dc74513175e3cd8d07132dd4860809
+        with:
+          path: experiments/EXP-su3-d4-marker/pilot164/primary_run
+          key: ${{ env.KEY }}
+      - name: Record verified state and retire older checkpoints
+        id: finish
+        run: |
+          set -euo pipefail
+          result=$(cat "$ROOT/hosted164/status.txt")
+          echo "outcome=$result" >> "$GITHUB_OUTPUT"
+          cat "$ROOT/pilot164/primary_run/handoff.json" >> "$GITHUB_STEP_SUMMARY"
+          if [[ "$SEGMENT" -gt 2 ]]; then
+            obsolete="su3-164-field-$GITHUB_RUN_ID-$((SEGMENT-2))"
+            gh api --method DELETE "repos/$GITHUB_REPOSITORY/actions/caches?key=$obsolete&ref=$GITHUB_REF"
+          fi
+          if [[ "$result" == complete ]]; then
+            echo 'SU3_FINAL_JSON_BEGIN'
+            cat "$ROOT/hosted164/primary2048.json"
+            echo
+            echo 'SU3_FINAL_JSON_END'
+          fi

@@ -1,0 +1,12 @@
+{
+  "kind": "retrospective diagnostic intervention, observed failures known before design",
+  "input": "four registered L24 calibration histories seed 13501..13504; fixed cycles 2056..4096 every 8; all 256 records per seed",
+  "outcomes": ["number of 12 streams failing the established length-or-halves check", "maximum of 12 tau estimates in retained-save units"],
+  "primary_comparison": "Chronological rows vs independently permuted whole rows within each seed; shared permutation for the three observables, no cross-chain joins",
+  "secondary": "permute intact contiguous nonoverlapping chunks of 8, 32 or 64 rows, without internal reversal or wrap shifts; compare to row permutations",
+  "control": "reverse entire trajectory; same full tau and number of failures",
+  "stream_order": ["mean plaquette", "absolute spatial mean Polyakov loop", "pooled raw M_plus/accepted at cut zero"],
+  "permutations_per_block_size": 1999,
+  "algorithm": "NumPy PCG64 seeded independently for each block size using SeedSequence([164,20261130,block_size]); generate permutations for 13501..13504 in that order for each replicate",
+  "report": "median failed streams, fraction with >= observed failures and fraction with max tau >= observed, plus-one randomization tail for primary under exchangeable chronology only; medians and central 95% range for tau. Existing chronological data alone determine eligibility. This intervention neither simulates equilibrium ensembles nor yields field confidence intervals."
+}

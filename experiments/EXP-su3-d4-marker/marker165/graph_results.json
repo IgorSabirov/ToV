@@ -1,0 +1,119 @@
+{
+  "lock": "ceb989fb0255e1b4a3cc428ee635cd52f1767d0fabc6e8a7e343e18b3245e56d",
+  "n_offset_pairs_checked": 576,
+  "A": {
+    "h6_count": 4,
+    "adjacent_singleton_domain_pairs": 4,
+    "six_equal": "1/6",
+    "raw_alternating": "1/6",
+    "k4_one_line": "1/48",
+    "k4_after_averaging_colour_and_orientation": "-1/432"
+  },
+  "B": {
+    "h6_count": 0,
+    "adjacent_singleton_domain_pairs": 2,
+    "six_equal": "0",
+    "raw_alternating": "1/12",
+    "k4_one_line": "-1/16",
+    "k4_after_averaging_colour_and_orientation": "-37/432"
+  },
+  "family": {
+    "raw_words": 4096,
+    "dihedral_representatives": 102,
+    "distinct_three_decks": 96,
+    "matched_unordered_pairs_including_development": 6,
+    "independent_pairs": 5,
+    "pairs_excluding_development": {
+      "concordant": 1,
+      "h_tie_only": 2,
+      "same_both": 2
+    },
+    "examples": {
+      "concordant": {
+        "u": "111111212211222222121122",
+        "v": "111112112111222221221222",
+        "h6_counts": [
+          2,
+          0
+        ],
+        "alternation_counts": [
+          2,
+          0
+        ],
+        "delta_k4": "1/12"
+      },
+      "h_tie_only": {
+        "u": "111112121211222221212122",
+        "v": "111121211121222212122212",
+        "h6_counts": [
+          0,
+          0
+        ],
+        "alternation_counts": [
+          8,
+          6
+        ],
+        "delta_k4": "1/12"
+      },
+      "same_both": {
+        "u": "111121122111222212211222",
+        "v": "111122111211222211222122",
+        "h6_counts": [
+          0,
+          0
+        ],
+        "alternation_counts": [
+          0,
+          0
+        ],
+        "delta_k4": "0"
+      }
+    }
+  },
+  "centre_stripe_controls": {
+    "4x24^3": {
+      "A": [
+        {
+          "mean_plaquette": "187/192",
+          "pooled_K4": "-47/432"
+        },
+        {
+          "mean_plaquette": "139/192",
+          "pooled_K4": "-47/432"
+        }
+      ],
+      "B": [
+        {
+          "mean_plaquette": "187/192",
+          "pooled_K4": "-59/432"
+        },
+        {
+          "mean_plaquette": "139/192",
+          "pooled_K4": "-59/432"
+        }
+      ]
+    },
+    "8x48^3": {
+      "A": [
+        {
+          "mean_plaquette": "763/768",
+          "pooled_K4": "-47/432"
+        },
+        {
+          "mean_plaquette": "571/768",
+          "pooled_K4": "-47/432"
+        }
+      ],
+      "B": [
+        {
+          "mean_plaquette": "763/768",
+          "pooled_K4": "-59/432"
+        },
+        {
+          "mean_plaquette": "571/768",
+          "pooled_K4": "-59/432"
+        }
+      ]
+    }
+  }
+}

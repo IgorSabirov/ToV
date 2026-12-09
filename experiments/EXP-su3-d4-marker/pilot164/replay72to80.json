@@ -1,0 +1,16 @@
+{
+  "seed": 13501,
+  "from_cycle": 72,
+  "to_cycle": 80,
+  "geometry": [
+    8,
+    48,
+    48,
+    48
+  ],
+  "beta": 6.06239,
+  "raw_field_sha256": "cdc6ff979bec3ba63e801abc5e5e7cc1a7676dd921f033ddfa713ab5a53671f3",
+  "raw_field_digest_equal": true,
+  "all_rng_words_equal": true,
+  "checked_frozen_files": 12
+}

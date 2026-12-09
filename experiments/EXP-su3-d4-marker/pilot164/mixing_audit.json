@@ -1,0 +1,602 @@
+{
+  "cadence": 8,
+  "L24": {
+    "chains": {
+      "13501": {
+        "diagnostics": {
+          "plaquette": {
+            "tau": 2.288493394845926,
+            "window": 8,
+            "halves": [
+              2.1240464169940285,
+              2.3926617754844313
+            ],
+            "ess": 55.93199451144479,
+            "length_ok": true,
+            "halves_ok": true
+          },
+          "polyakov_abs": {
+            "tau": 4.322962104969503,
+            "window": 10,
+            "halves": [
+              4.772465080241686,
+              4.079145194734071
+            ],
+            "ess": 29.609327329715974,
+            "length_ok": true,
+            "halves_ok": true
+          },
+          "M_plus_density": {
+            "tau": 1.7219186780982136,
+            "window": 10,
+            "halves": [
+              1.8711143274837914,
+              1.4483492830056184
+            ],
+            "ess": 74.33568241525238,
+            "length_ok": true,
+            "halves_ok": true
+          }
+        },
+        "strata": {
+          "low": 3,
+          "high": 103,
+          "middle": 150,
+          "switches_ignoring_middle": 4
+        },
+        "occupancy": {
+          "low": {
+            "status": "CONSTANT_STREAM_OR_HALF",
+            "count": 3
+          },
+          "high": {
+            "tau": 1.262836173322563,
+            "window": 8,
+            "halves": [
+              1.087535080136676,
+              1.3651231746734718
+            ],
+            "ess": 101.35914911530277,
+            "length_ok": true,
+            "halves_ok": true
+          }
+        },
+        "quarters": [
+          {
+            "means": [
+              0.5506480233614944,
+              0.09964224931043511,
+              0.056037055121527776
+            ],
+            "low": 0,
+            "high": 19,
+            "middle": 45,
+            "switches_ignoring_middle": 0
+          },
+          {
+            "means": [
+              0.5512694914581227,
+              0.11363766560571069,
+              0.05475305627893518
+            ],
+            "low": 0,
+            "high": 34,
+            "middle": 30,
+            "switches_ignoring_middle": 0
+          },
+          {
+            "means": [
+              0.5511164667014606,
+              0.11122047019143544,
+              0.05511022497106482
+            ],
+            "low": 1,
+            "high": 30,
+            "middle": 33,
+            "switches_ignoring_middle": 2
+          },
+          {
+            "means": [
+              0.5505902847340389,
+              0.09974233918772271,
+              0.05565125265239197
+            ],
+            "low": 2,
+            "high": 20,
+            "middle": 42,
+            "switches_ignoring_middle": 2
+          }
+        ],
+        "correlation_matrix": [
+          [
+            1.0,
+            0.768712139001816,
+            -0.49610302601130485
+          ],
+          [
+            0.768712139001816,
+            0.9999999999999998,
+            -0.5860802348613797
+          ],
+          [
+            -0.49610302601130485,
+            -0.5860802348613797,
+            1.0
+          ]
+        ],
+        "journal_hash": "c876677cd00869d65df4dcc992d31202d56fc5ac199963fa1244271f31c57c11"
+      },
+      "13502": {
+        "diagnostics": {
+          "plaquette": {
+            "tau": 21.84655946358723,
+            "window": 60,
+            "halves": [
+              11.369549141890909,
+              9.386522043182506
+            ],
+            "ess": 5.859046144695878,
+            "length_ok": false,
+            "halves_ok": false
+          },
+          "polyakov_abs": {
+            "tau": 25.3310086879825,
+            "window": 56,
+            "halves": [
+              13.703914418897813,
+              12.89329075883291
+            ],
+            "ess": 5.053095262674066,
+            "length_ok": false,
+            "halves_ok": true
+          },
+          "M_plus_density": {
+            "tau": 18.669612301315176,
+            "window": 58,
+            "halves": [
+              8.598928876775531,
+              8.375316710241082
+            ],
+            "ess": 6.856060957997669,
+            "length_ok": false,
+            "halves_ok": false
+          }
+        },
+        "strata": {
+          "low": 78,
+          "high": 56,
+          "middle": 122,
+          "switches_ignoring_middle": 4
+        },
+        "occupancy": {
+          "low": {
+            "tau": 13.480744149702925,
+            "window": 48,
+            "halves": [
+              9.376291309296711,
+              6.790697666216576
+            ],
+            "ess": 9.495024798228274,
+            "length_ok": false,
+            "halves_ok": true
+          },
+          "high": {
+            "tau": 5.608238772145244,
+            "window": 24,
+            "halves": [
+              2.4716709609527325,
+              6.424565148963209
+            ],
+            "ess": 22.823564616354215,
+            "length_ok": false,
+            "halves_ok": false
+          }
+        },
+        "quarters": [
+          {
+            "means": [
+              0.5495287804023858,
+              0.06904515639720826,
+              0.056965769073109566
+            ],
+            "low": 19,
+            "high": 12,
+            "middle": 33,
+            "switches_ignoring_middle": 1
+          },
+          {
+            "means": [
+              0.5509838582036186,
+              0.1089470995728075,
+              0.05473610206886574
+            ],
+            "low": 0,
+            "high": 28,
+            "middle": 36,
+            "switches_ignoring_middle": 0
+          },
+          {
+            "means": [
+              0.5490564505107949,
+              0.05672419943846897,
+              0.05735533914448303
+            ],
+            "low": 28,
+            "high": 15,
+            "middle": 21,
+            "switches_ignoring_middle": 1
+          },
+          {
+            "means": [
+              0.5482016768236043,
+              0.036122110883966885,
+              0.058661943600501545
+            ],
+            "low": 31,
+            "high": 1,
+            "middle": 32,
+            "switches_ignoring_middle": 2
+          }
+        ],
+        "correlation_matrix": [
+          [
+            1.0,
+            0.9148567841251175,
+            -0.7640935820237695
+          ],
+          [
+            0.9148567841251175,
+            0.9999999999999999,
+            -0.8274105143528865
+          ],
+          [
+            -0.7640935820237695,
+            -0.8274105143528866,
+            1.0
+          ]
+        ],
+        "journal_hash": "1f7d4716ea43799e785a3d1d97802961de0c559c43a382ced9ae4b00862f5b71"
+      },
+      "13503": {
+        "diagnostics": {
+          "plaquette": {
+            "tau": 22.408832382758337,
+            "window": 58,
+            "halves": [
+              2.241445891851387,
+              16.592253323591656
+            ],
+            "ess": 5.712033443495474,
+            "length_ok": false,
+            "halves_ok": false
+          },
+          "polyakov_abs": {
+            "tau": 26.94659507265332,
+            "window": 50,
+            "halves": [
+              4.428485166509118,
+              20.804367628527206
+            ],
+            "ess": 4.750136321672064,
+            "length_ok": false,
+            "halves_ok": false
+          },
+          "M_plus_density": {
+            "tau": 13.880752136042998,
+            "window": 56,
+            "halves": [
+              1.8329274029878695,
+              10.87675287716159
+            ],
+            "ess": 9.221402323555148,
+            "length_ok": false,
+            "halves_ok": false
+          }
+        },
+        "strata": {
+          "low": 41,
+          "high": 97,
+          "middle": 118,
+          "switches_ignoring_middle": 2
+        },
+        "occupancy": {
+          "low": {
+            "status": "CONSTANT_STREAM_OR_HALF",
+            "count": 41
+          },
+          "high": {
+            "tau": 10.734303894286612,
+            "window": 54,
+            "halves": [
+              1.37980562286345,
+              11.587490454542518
+            ],
+            "ess": 11.924387576555258,
+            "length_ok": false,
+            "halves_ok": false
+          }
+        },
+        "quarters": [
+          {
+            "means": [
+              0.5515283273991094,
+              0.11580789732303794,
+              0.05463663736979167
+            ],
+            "low": 0,
+            "high": 42,
+            "middle": 22,
+            "switches_ignoring_middle": 0
+          },
+          {
+            "means": [
+              0.5511995270566405,
+              0.10895235488828578,
+              0.05490300684799383
+            ],
+            "low": 0,
+            "high": 30,
+            "middle": 34,
+            "switches_ignoring_middle": 0
+          },
+          {
+            "means": [
+              0.5480751078947317,
+              0.024408160236109002,
+              0.058551176094714504
+            ],
+            "low": 29,
+            "high": 0,
+            "middle": 35,
+            "switches_ignoring_middle": 0
+          },
+          {
+            "means": [
+              0.5502847454176323,
+              0.08791872682801491,
+              0.05597413616415896
+            ],
+            "low": 12,
+            "high": 25,
+            "middle": 27,
+            "switches_ignoring_middle": 1
+          }
+        ],
+        "correlation_matrix": [
+          [
+            1.0,
+            0.8969354217558919,
+            -0.7162801160389102
+          ],
+          [
+            0.896935421755892,
+            1.0,
+            -0.759449330460521
+          ],
+          [
+            -0.7162801160389102,
+            -0.759449330460521,
+            1.0
+          ]
+        ],
+        "journal_hash": "2b181af75858fbcb57f842338cdd5ba2b5c5208ef4cf73f26a1a4e6fc757e8fa"
+      },
+      "13504": {
+        "diagnostics": {
+          "plaquette": {
+            "tau": 0.9766558747257943,
+            "window": 4,
+            "halves": [
+              0.7824760509190838,
+              1.2165935179295748
+            ],
+            "ess": 131.05946865464486,
+            "length_ok": true,
+            "halves_ok": true
+          },
+          "polyakov_abs": {
+            "tau": 3.826790273962332,
+            "window": 10,
+            "halves": [
+              2.594170107163588,
+              4.436672508248692
+            ],
+            "ess": 33.44839691658,
+            "length_ok": true,
+            "halves_ok": true
+          },
+          "M_plus_density": {
+            "tau": 0.5358267613156428,
+            "window": 2,
+            "halves": [
+              0.6285217536461712,
+              0.5
+            ],
+            "ess": 238.88317874552416,
+            "length_ok": true,
+            "halves_ok": true
+          }
+        },
+        "strata": {
+          "low": 134,
+          "high": 0,
+          "middle": 122,
+          "switches_ignoring_middle": 0
+        },
+        "occupancy": {
+          "low": {
+            "tau": 1.0587152097338277,
+            "window": 4,
+            "halves": [
+              0.7194102717112308,
+              1.498270930973693
+            ],
+            "ess": 120.90125731940752,
+            "length_ok": true,
+            "halves_ok": true
+          },
+          "high": {
+            "status": "CONSTANT_STREAM_OR_HALF",
+            "count": 0
+          }
+        },
+        "quarters": [
+          {
+            "means": [
+              0.5480836207195792,
+              0.019920962663342704,
+              0.05901459116994599
+            ],
+            "low": 28,
+            "high": 0,
+            "middle": 36,
+            "switches_ignoring_middle": 0
+          },
+          {
+            "means": [
+              0.5478841562240184,
+              0.01734842046733106,
+              0.05930771062403549
+            ],
+            "low": 37,
+            "high": 0,
+            "middle": 27,
+            "switches_ignoring_middle": 0
+          },
+          {
+            "means": [
+              0.5482267673458072,
+              0.025721947649490248,
+              0.05898030598958333
+            ],
+            "low": 25,
+            "high": 0,
+            "middle": 39,
+            "switches_ignoring_middle": 0
+          },
+          {
+            "means": [
+              0.5476434039309128,
+              0.018340007081506998,
+              0.05923537266107253
+            ],
+            "low": 44,
+            "high": 0,
+            "middle": 20,
+            "switches_ignoring_middle": 0
+          }
+        ],
+        "correlation_matrix": [
+          [
+            1.0,
+            0.26958796301850046,
+            -0.05732761207923092
+          ],
+          [
+            0.26958796301850046,
+            1.0,
+            -0.12207129358139177
+          ],
+          [
+            -0.05732761207923092,
+            -0.12207129358139178,
+            0.9999999999999999
+          ]
+        ],
+        "journal_hash": "befdf08ea10e188d8448b8d377015de59215b15e4880a54126fac3e5ae9a0f8f"
+      }
+    },
+    "provisional_cuts": [
+      0.5480386043647759,
+      0.5512296062678333
+    ],
+    "retained_per_chain": 256,
+    "tau_max": 26.94659507265332,
+    "burn_required_cycles": 4312,
+    "length_floor_if_tau_persists": 1348
+  },
+  "L48": {
+    "chains": {
+      "13501": {
+        "cycles": 72,
+        "saves": 9,
+        "start": "cold",
+        "journal_hash": "c54ad392c49860978687771e9e066c8a576847eaf28fc7db8679338ecd91acd2",
+        "last_source_hash": "bcda0e8b48dc999582715fd299a3bb8242259e793dc584722d5ff9f277783068",
+        "verified_restart_hash": "bcda0e8b48dc999582715fd299a3bb8242259e793dc584722d5ff9f277783068"
+      },
+      "13502": {
+        "cycles": 72,
+        "saves": 9,
+        "start": "hot",
+        "journal_hash": "4272d87832e7b88ffd1c9c4410c9fd198895574fb5ba074d9726e4ffe901529a",
+        "last_source_hash": "1834f7c45c806b2effba422db05c397b2c81d88669b8fa9b580c4ed251f05003",
+        "verified_restart_hash": "1834f7c45c806b2effba422db05c397b2c81d88669b8fa9b580c4ed251f05003"
+      },
+      "13503": {
+        "cycles": 64,
+        "saves": 8,
+        "start": "cold",
+        "journal_hash": "384f437c037c407802c4d794181446edd295e3ef9cb677faf6b63facf160bb2c",
+        "last_source_hash": "d897408241667e1bdf01e46c86ba3738fbb073ab95bab4539df61d79842bcf8c",
+        "verified_restart_hash": "d897408241667e1bdf01e46c86ba3738fbb073ab95bab4539df61d79842bcf8c"
+      },
+      "13504": {
+        "cycles": 64,
+        "saves": 8,
+        "start": "hot",
+        "journal_hash": "a8fd34190a61868b871ad56357e5697f0780b3b9e7334b5989837945616dbfba",
+        "last_source_hash": "aa3689ddb2e98ee4bb8b78082227d402f139adf78255d10027479b687bb37bee",
+        "verified_restart_hash": "aa3689ddb2e98ee4bb8b78082227d402f139adf78255d10027479b687bb37bee"
+      }
+    },
+    "common_saves": 8,
+    "snapshots": 34,
+    "common_after_half": 4,
+    "remaining_blocks_to_initial_2048": 990,
+    "median_timed_seconds_per_8": 115.16290427199783,
+    "serial_timed_hours_to_initial_2048": 31.669798674799402
+  },
+  "planning_normal_approximation": {
+    "se_ceiling_H6": 0.00015424883585301392,
+    "se_ceiling_D4": 0.00030849767170602785,
+    "empirical_power": null
+  },
+  "heldout_opened": false,
+  "field_D4_measured": false,
+  "external_scalar_control": {
+    "input_sha256": "46c6c7a01b73fd8a0c4dea6cfbd0ace9e1f29b567a64099003f3471162c7c858",
+    "geometry": [
+      8,
+      24,
+      24,
+      24
+    ],
+    "beta": 6.06239,
+    "units": "file rows; cadence and independent-chain histories not certified",
+    "second_half": {
+      "polyakov_abs": {
+        "tau": 0.9108748600373995,
+        "window": 6,
+        "halves": [
+          0.7360553060400363,
+          1.0543997878515174
+        ],
+        "ess": 274.4614117352358,
+        "length_ok": true,
+        "halves_ok": true
+      },
+      "plaquette": {
+        "tau": 0.5813068488954303,
+        "window": 4,
+        "halves": [
+          0.5729985343086158,
+          0.5
+        ],
+        "ess": 430.0654645219428,
+        "length_ok": true,
+        "halves_ok": true
+      }
+    }
+  }
+}
