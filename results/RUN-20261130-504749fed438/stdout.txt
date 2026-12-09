@@ -1,0 +1,587 @@
+{
+  "assertions": {
+    "native_replay": true,
+    "forecast_operand": true,
+    "local_input_before_gate": true,
+    "first_left_output": true,
+    "native_gate": true,
+    "swaps": true,
+    "blocked_edge": true,
+    "controls": true,
+    "rotations": true,
+    "compact_overlap": true,
+    "extension_replay": true,
+    "older_trace_erasure": true,
+    "older_cross_intervention": true
+  },
+  "profile": "deep",
+  "first_window": {
+    "R_read_distinct_input": [
+      -31,
+      -24,
+      -19,
+      -16,
+      -12,
+      -9,
+      -1,
+      0
+    ],
+    "R_read_distinct_boolean": [
+      0
+    ],
+    "L_read_execution_differs": [
+      0
+    ],
+    "L_own_tile_input_differs": [],
+    "L_read_distinct_candidate": [],
+    "L_read_distinct_boolean": [],
+    "L_after_I_differs": [
+      0
+    ],
+    "named_ring_after_I_differs": [
+      0
+    ],
+    "named_ring_after_Q_differs": [
+      0
+    ]
+  },
+  "targets": {
+    "A00": {
+      "reads": [
+        {
+          "owner": [
+            "atom",
+            5
+          ],
+          "input": [
+            3,
+            0
+          ],
+          "candidate": [
+            4,
+            3
+          ],
+          "eligible": true,
+          "used": true
+        },
+        {
+          "owner": [
+            "atom",
+            3
+          ],
+          "input": [
+            3,
+            0
+          ],
+          "candidate": [
+            4,
+            3
+          ],
+          "eligible": true,
+          "used": true
+        }
+      ],
+      "joined": [
+        true,
+        true
+      ],
+      "lengths": [
+        6,
+        4,
+        4
+      ],
+      "word_I": [
+        11,
+        1,
+        1,
+        11
+      ],
+      "word_Q": [
+        11,
+        1,
+        1,
+        11
+      ]
+    },
+    "A01": {
+      "reads": [
+        {
+          "owner": [
+            "atom",
+            5
+          ],
+          "input": [
+            3,
+            1
+          ],
+          "candidate": [
+            4,
+            4
+          ],
+          "eligible": false,
+          "used": false
+        }
+      ],
+      "joined": [
+        false,
+        false
+      ],
+      "lengths": [
+        6,
+        6,
+        6
+      ],
+      "word_I": [
+        5,
+        6,
+        1,
+        1,
+        5,
+        6
+      ],
+      "word_Q": [
+        4,
+        3,
+        1,
+        5,
+        4,
+        7
+      ]
+    },
+    "A10": {
+      "reads": [
+        {
+          "owner": [
+            "atom",
+            5
+          ],
+          "input": [
+            3,
+            0
+          ],
+          "candidate": [
+            4,
+            3
+          ],
+          "eligible": true,
+          "used": true
+        },
+        {
+          "owner": [
+            "atom",
+            3
+          ],
+          "input": [
+            3,
+            1
+          ],
+          "candidate": [
+            4,
+            4
+          ],
+          "eligible": false,
+          "used": false
+        }
+      ],
+      "joined": [
+        false,
+        false
+      ],
+      "lengths": [
+        6,
+        6,
+        6
+      ],
+      "word_I": [
+        5,
+        6,
+        1,
+        1,
+        5,
+        6
+      ],
+      "word_Q": [
+        4,
+        3,
+        1,
+        5,
+        4,
+        7
+      ]
+    },
+    "B00": {
+      "reads": [
+        {
+          "owner": [
+            "atom",
+            5
+          ],
+          "input": [
+            3,
+            0
+          ],
+          "candidate": [
+            4,
+            1
+          ],
+          "eligible": true,
+          "used": true
+        },
+        {
+          "owner": [
+            "atom",
+            3
+          ],
+          "input": [
+            3,
+            0
+          ],
+          "candidate": [
+            4,
+            1
+          ],
+          "eligible": true,
+          "used": true
+        }
+      ],
+      "joined": [
+        true,
+        true
+      ],
+      "lengths": [
+        6,
+        4,
+        4
+      ],
+      "word_I": [
+        7,
+        1,
+        1,
+        7
+      ],
+      "word_Q": [
+        3,
+        1,
+        5,
+        7
+      ]
+    },
+    "B01": {
+      "reads": [
+        {
+          "owner": [
+            "atom",
+            5
+          ],
+          "input": [
+            3,
+            1
+          ],
+          "candidate": [
+            4,
+            2
+          ],
+          "eligible": true,
+          "used": true
+        },
+        {
+          "owner": [
+            "atom",
+            3
+          ],
+          "input": [
+            3,
+            0
+          ],
+          "candidate": [
+            4,
+            1
+          ],
+          "eligible": true,
+          "used": true
+        }
+      ],
+      "joined": [
+        true,
+        true
+      ],
+      "lengths": [
+        6,
+        4,
+        4
+      ],
+      "word_I": [
+        7,
+        1,
+        1,
+        7
+      ],
+      "word_Q": [
+        3,
+        1,
+        5,
+        7
+      ]
+    }
+  },
+  "trace_uncompressed_sha256": "17f196090ea1eb9e72cdb98423e1f47267097c6de828689d1c17616fa5cc485b",
+  "interned_names": 148,
+  "swapped": 66,
+  "blocked": {
+    "A00": {
+      "reads": [
+        {
+          "owner": [
+            "atom",
+            5
+          ],
+          "input": [
+            3,
+            0
+          ],
+          "candidate": [
+            4,
+            3
+          ],
+          "eligible": true,
+          "used": false
+        }
+      ],
+      "joined": [
+        false,
+        false
+      ],
+      "lengths": [
+        6,
+        6,
+        6
+      ],
+      "word_I": [
+        5,
+        6,
+        1,
+        1,
+        5,
+        6
+      ],
+      "word_Q": [
+        4,
+        3,
+        1,
+        5,
+        4,
+        7
+      ]
+    },
+    "A01": {
+      "reads": [
+        {
+          "owner": [
+            "atom",
+            5
+          ],
+          "input": [
+            3,
+            1
+          ],
+          "candidate": [
+            4,
+            4
+          ],
+          "eligible": false,
+          "used": false
+        }
+      ],
+      "joined": [
+        false,
+        false
+      ],
+      "lengths": [
+        6,
+        6,
+        6
+      ],
+      "word_I": [
+        5,
+        6,
+        1,
+        1,
+        5,
+        6
+      ],
+      "word_Q": [
+        4,
+        3,
+        1,
+        5,
+        4,
+        7
+      ]
+    }
+  },
+  "extended": {
+    "stop": "different_port_words",
+    "depth": 64,
+    "words": [
+      [
+        1,
+        1,
+        11,
+        11
+      ],
+      [
+        1,
+        1,
+        5,
+        6,
+        5,
+        6
+      ]
+    ],
+    "overlap": true,
+    "named": {
+      "exact_matches_compact": true,
+      "earliest": {
+        "A00": {
+          "L_input": [
+            4,
+            3
+          ],
+          "L_port": 11,
+          "L_after": [
+            3,
+            0
+          ],
+          "L_port_after": 6,
+          "word_before": [
+            1,
+            1,
+            11,
+            11
+          ],
+          "word_after": [
+            1,
+            1,
+            5,
+            6,
+            5,
+            6
+          ]
+        },
+        "A01": {
+          "L_input": [
+            3,
+            0
+          ],
+          "L_port": 6,
+          "L_after": [
+            3,
+            0
+          ],
+          "L_port_after": 6,
+          "word_before": [
+            1,
+            1,
+            5,
+            6,
+            5,
+            6
+          ],
+          "word_after": [
+            1,
+            1,
+            5,
+            6,
+            5,
+            6
+          ]
+        }
+      },
+      "forward": {
+        "R_read_distinct_input": [
+          -64,
+          -58,
+          -44,
+          -37,
+          -31,
+          -24,
+          -19,
+          -16,
+          -12,
+          -9,
+          -1,
+          0
+        ],
+        "R_read_distinct_boolean": [
+          -64,
+          0
+        ],
+        "L_read_execution_differs": [
+          0
+        ],
+        "L_own_tile_input_differs": [
+          -64
+        ],
+        "L_read_distinct_candidate": [
+          -64
+        ],
+        "L_read_distinct_boolean": [],
+        "L_after_I_differs": [
+          0
+        ],
+        "named_ring_after_I_differs": [
+          0
+        ],
+        "named_ring_after_Q_differs": [
+          0
+        ]
+      },
+      "cuts_after_older_I_through_target": 128,
+      "only_R_j_plus_one": 128,
+      "after_I_same_ring": true,
+      "crosses": [
+        {
+          "src": "A00",
+          "isolated": true,
+          "target": true,
+          "same_I": true,
+          "joins": false
+        },
+        {
+          "src": "A01",
+          "isolated": true,
+          "target": true,
+          "same_I": true,
+          "joins": true
+        }
+      ]
+    }
+  },
+  "rotations_checked": 30,
+  "rotation_read_orders": {
+    "A00": {
+      "[3, 5]": 4,
+      "[5, 3]": 2
+    },
+    "A01": {
+      "[3, 5]": 4,
+      "[5]": 2
+    },
+    "A10": {
+      "[3]": 4,
+      "[5, 3]": 2
+    },
+    "B00": {
+      "[3, 5]": 4,
+      "[5, 3]": 2
+    },
+    "B01": {
+      "[3, 5]": 4,
+      "[5, 3]": 2
+    }
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}
