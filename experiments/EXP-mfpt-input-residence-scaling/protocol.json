@@ -1,0 +1,38 @@
+{
+  "id": "EXP-mfpt-input-residence-scaling",
+  "version": 3,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C4-Cobs",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-CONE-CLOCK",
+    "SRC-ADD-HX"
+  ],
+  "entry": "check.py",
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Интегральная населённость источника tau_in=∫p_0(t)dt и её отношение между профилями (3,6)/(6,3) в N-сайтовой цепочке с локальной чистой дефазировкой gamma и поглощающим стоком kappa на последнем сайте; отдельно вычисляются полный MFPT, точный двухсайтовый прогноз и ошибки отношения/абсолютных времён. Дополнительно добавлен точный рациональный аудит gamma=0 для N=3 и N=4, два независимых Fraction-решателя, символические формулы и проверка распределения sitewise-вклада при обращении профиля.",
+  "criterion": "N=2 воспроизводит точную двухуровневую формулу; N=4 воспроизводит якорные значения родительского EXP-mfpt-projection-closure; все решатели сохраняют backward error <1e-12, вероятность поглощения равна 1, интегральная матрица плотности положительна; публикуется карта относительной ошибки двухуровневого отношения для N=2..8, gamma и kappa, а также отдельные gamma=0 якоря. Точный слой gamma=0: два независимых решателя над Q(i)/Q дают тождественные рациональные результаты; N=3/N=4 closed forms и N=4 reversal identity проверяются символьно и в рациональных параметрических точках; точные популяции совпадают с NumPy полной матрицей в пределах 1e-11. Execution receipt records exact rational outputs, solver cross-check, J/kappa controls, and corrected alternate-solver defects.",
+  "argument": "Полная N^2×N^2 transient Lindblad-матрица формируется с column-major vectorization. Для заданного источника решается (-L)X=|0><0|; tau_in=X_00, полный MFPT=Tr X, вероятность поглощения=kappa X_(N-1,N-1). Двухуровневый benchmark является точным N=2 решением: a=gamma+kappa/2, tau_in^(2)=1/kappa+(Delta^2+a^2)/(2aJ^2). Глубокий профиль: 61 log-точка gamma∈[1e-8,1e2] и 25 log-точек kappa∈[1e-2,1e2], N=2..8, два продолжения внутреннего детюнингового профиля. Новый gamma0_exact.py выполняет full Q(i) Gaussian elimination и независимую Hermitian real-coordinate elimination над Fraction; derive_symbolic.py использует SymPy 1.14.0 для точного символьного решения N=3/N=4 и сверяет нулевые остатки формул обращения.",
+  "limit": "Для N>4 исходная постановка не задаёт единственного продолжения внутренних энергий. Поэтому отдельно изучаются две declared families: alternating repeat и linear ramp; N=4 точно совпадает с родительской моделью, N=2 — двухуровневый benchmark. Карта — конечная безразмерная сетка при фиксированном J=0.25, а не универсальная граница. Ошибка отношения и ошибка абсолютного tau_in различаются: совпадение отношения может быть тривиальным при подавлении самой асимметрии сильной дефазировкой. gamma=0 показан отдельно при kappa=1; часть coherent высоко-N/high-kappa corners требует отдельного высокоточного аудита. Точные формулы относятся только к gamma=0 и указанным конечным цепочкам; они не задают автоматически конечногамма механизм и не дают общего закона для всех N. J-scaling точек и символьное решение N=3/N=4 не следует путать с доказательством применимости этих формул к произвольным моделям.",
+  "data_paths": [
+    "experiments/EXP-mfpt-input-residence-scaling/GAMMA0_EXACT_DATA.csv",
+    "experiments/EXP-mfpt-input-residence-scaling/GAMMA0_EXACT_RESULTS.json",
+    "experiments/EXP-mfpt-input-residence-scaling/GAMMA0_SYMBOLIC_DERIVATION.json",
+    "experiments/EXP-mfpt-input-residence-scaling/requirements-symbolic.txt",
+    "experiments/EXP-mfpt-input-residence-scaling/GAMMA0_EXECUTION_RECEIPT.txt"
+  ],
+  "next_test": "Derive and test the finite-gamma perturbation of the exact gamma=0 sitewise identity for N=3/N=4; then extend exact or structured elimination to N>=5 without conflating the two declared N>4 profile families.",
+  "code_paths": [
+    "experiments/EXP-mfpt-input-residence-scaling/gamma0_exact.py",
+    "experiments/EXP-mfpt-input-residence-scaling/derive_symbolic.py"
+  ],
+  "pr_profile": "fast"
+}
