@@ -1,0 +1,14 @@
+{
+  "start_interval": [0.12, 0.13],
+  "width": 0.10,
+  "threshold_rad": 0.000020,
+  "source_geometry": "RUN-20261130-519e46296663",
+  "source_bracket": "RUN-20261130-0846e6abc3c7",
+  "forecast_endpoint_slopes_urad": [335.97, 378.41],
+  "endpoint_tolerance_urad": 1.0,
+  "radius": 0.001,
+  "ellipse": 12,
+  "degree": 14,
+  "node_allowance": 1e-8,
+  "profiles": {"fast": {"nodes": [31, 39], "cells": 400}, "deep": {"nodes": [39, 47], "cells": 800}}
+}

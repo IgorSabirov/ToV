@@ -1,0 +1,38 @@
+{
+  "id": "EXP-q07-fine-window",
+  "version": 1,
+  "question_ids": [
+    "Q-07"
+  ],
+  "package": "D",
+  "interfaces": [
+    "IF-Q07-Q10-Sol"
+  ],
+  "sources": [
+    "SRC-SOL"
+  ],
+  "entry": "measure.py",
+  "code_paths": [
+    "experiments/EXP-q07-second-window/check.py",
+    "experiments/EXP-q07-pair-readout/generate.py",
+    "experiments/EXP-q07-expanding-phase/probe.py",
+    "experiments/EXP-q07-expanding-phase/reader.py",
+    "experiments/EXP-q10-sol-axial/photometer.py",
+    "requirements-ci.txt"
+  ],
+  "data_paths": [
+    "experiments/EXP-q07-fine-window/DESIGN.md",
+    "experiments/EXP-q07-fine-window/prediction.json",
+    "results/RUN-20261130-519e46296663/stdout.txt",
+    "results/RUN-20261130-78748cc9f251/stdout.txt"
+  ],
+  "profiles": [
+    "fast",
+    "deep"
+  ],
+  "observable": "Разность контрастов A−B интеграла щели и приращения фазы зонда при сдвиге начала на 0.000010.",
+  "criterion": "Остатки на окнах с началами 0.123920 и 0.123930 различают стороны порога 20 мкрад с оценкой численной неопределённости и отклонением от прогноза меньше 0.0003 мкрад.",
+  "argument": "Запись двух квадратур с 12 десятичными знаками на точных концах окон, независимая разностная щель и раздельное уточнение четырёх параметров дискретизации.",
+  "limit": "Оценка численной сходимости на одной орбите и двух приготовлениях. Единственность пересечения и физическая единица времени остаются открытыми.",
+  "next_test": "Проверить знак производной остатка на всём ранее проверенном интервале, если требуется единственность перехода."
+}

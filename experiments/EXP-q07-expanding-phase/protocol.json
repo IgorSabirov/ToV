@@ -1,0 +1,17 @@
+{
+  "id": "EXP-q07-expanding-phase",
+  "version": 1,
+  "question_ids": ["Q-07"],
+  "package": "D",
+  "interfaces": ["IF-Q07-Q10-Sol"],
+  "sources": ["SRC-SOL"],
+  "entry": "check.py",
+  "code_paths": ["experiments/EXP-q07-expanding-phase/probe.py", "experiments/EXP-q07-expanding-phase/reader.py", "experiments/EXP-q10-sol-axial/photometer.py", "requirements-ci.txt"],
+  "data_paths": ["experiments/EXP-q07-expanding-phase/prediction.json", "experiments/EXP-q07-expanding-phase/DESIGN.md", "results/RUN-20261130-9a0d7bb66630/stdout.txt"],
+  "profiles": ["fast", "deep"],
+  "observable": "Набег фазы по двум квадратурам зонда за равное собственное время после событий A и B равной осевой длины.",
+  "criterion": "Фазы A и B и их разность воспроизводят предварительные числа полного состояния до 2e-5 рад. Контраст различает оба остальных прогноза. Удержание метрики воспроизводит замороженный контроль.",
+  "argument": "На продолжающихся траекториях геометрии интегрировать обе волновые функции в фиксированном базисе Эрмита. Независимый процесс читает две квадратуры и часы. Интеграл мгновенной щели вычисляется отдельной квадратурой.",
+  "limit": "Условный закон эволюции зонда в общем L²(dw), идеальные согласованные приготовления, без обратного действия. Физический закон связи и фазовый прибор открыты.",
+  "next_test": "Определить, какие переходы внутри каждого сектора чётности дают расхождение с интегралом мгновенной щели на общих двух приготовлениях."
+}
