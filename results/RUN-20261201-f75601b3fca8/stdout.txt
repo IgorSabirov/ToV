@@ -1,0 +1,764 @@
+{
+  "profile": "deep",
+  "assertions": {
+    "source_verified": true,
+    "prepared_pair_replayed": true,
+    "independent_owner_checked": true,
+    "grids_checked": true,
+    "witness_replay_checked": true
+  },
+  "calibration_keys": 126,
+  "prior_pair": [
+    {
+      "h": 9,
+      "reader": [
+        "atom",
+        4
+      ],
+      "target": [
+        "atom",
+        3
+      ],
+      "truth": false,
+      "old": [
+        "v(r(1),l(2))/v(r(2),l(3))/v(r(3),l(4))/v(r(4),l(0))/v(r(0),l(5))",
+        1,
+        null,
+        true
+      ],
+      "new": [
+        "v(r(2),l(3))/v(r(3),l(4))/v(r(4),l(5))/v(r(5),l(0))/v(r(0),l(1))",
+        1,
+        null,
+        true
+      ],
+      "old_guess": false,
+      "guess": false
+    },
+    {
+      "h": 17,
+      "reader": [
+        "atom",
+        0
+      ],
+      "target": [
+        "atom",
+        3
+      ],
+      "truth": true,
+      "old": [
+        "v(r(1),l(2))/v(r(2),l(3))/v(r(3),l(4))/v(r(4),l(0))/v(r(0),l(5))",
+        1,
+        null,
+        true
+      ],
+      "new": [
+        "v(r(2),l(1))/v(r(1),l(3))/v(r(3),l(4))/v(r(4),l(0))/v(r(0),l(5))",
+        1,
+        null,
+        true
+      ],
+      "old_guess": false,
+      "guess": true
+    }
+  ],
+  "totals": {
+    "previous": 1238400,
+    "fresh": 990720,
+    "long": 207360,
+    "colored": 146286
+  },
+  "scores": {
+    "previous_d2": {
+      "empty_correct": 439114,
+      "unknown": 81940,
+      "false_yes": 31016,
+      "false_no": 24408,
+      "correct": 42722
+    },
+    "previous_d3": {
+      "empty_correct": 442352,
+      "correct": 63944,
+      "false_yes": 30516,
+      "false_no": 33444,
+      "unknown": 48944
+    },
+    "fresh_d2": {
+      "empty_correct": 351748,
+      "unknown": 66954,
+      "false_yes": 24506,
+      "false_no": 19618,
+      "correct": 32534
+    },
+    "fresh_d3": {
+      "empty_correct": 354240,
+      "correct": 51056,
+      "false_yes": 23956,
+      "false_no": 27072,
+      "unknown": 39036
+    },
+    "long_d2": {
+      "empty_correct": 73168,
+      "unknown": 22846,
+      "false_yes": 2443,
+      "false_no": 1986,
+      "correct": 3237
+    },
+    "long_d3": {
+      "empty_correct": 71866,
+      "correct": 12964,
+      "false_yes": 3278,
+      "unknown": 13586,
+      "false_no": 1986
+    },
+    "colored_d2": {
+      "empty_correct": 98658,
+      "unknown": 15876,
+      "false_yes": 11250,
+      "false_no": 4494,
+      "correct": 16008
+    }
+  },
+  "change_from_control": {
+    "previous_d2": {
+      "correct_to_unknown": 18896,
+      "false_no_to_unknown": 20104,
+      "false_yes_to_false_yes": 22704,
+      "correct_to_false_no": 9840,
+      "correct_to_correct": 30328,
+      "false_no_to_false_no": 10716,
+      "unknown_to_unknown": 37904,
+      "unknown_to_false_yes": 4316,
+      "correct_to_false_yes": 3996,
+      "unknown_to_correct": 5972,
+      "unknown_to_false_no": 3852,
+      "false_yes_to_correct": 3300,
+      "false_no_to_correct": 3122,
+      "false_yes_to_unknown": 5036
+    },
+    "previous_d3": {
+      "unknown_to_correct": 17960,
+      "false_yes_to_false_yes": 23084,
+      "correct_to_correct": 40256,
+      "false_no_to_false_no": 17236,
+      "correct_to_false_no": 3120,
+      "correct_to_false_yes": 2592,
+      "unknown_to_unknown": 32432,
+      "false_yes_to_correct": 2712,
+      "correct_to_unknown": 8084,
+      "unknown_to_false_yes": 4840,
+      "false_yes_to_unknown": 5060,
+      "false_no_to_correct": 3016,
+      "unknown_to_false_no": 13088,
+      "false_no_to_unknown": 3368
+    },
+    "fresh_d2": {
+      "correct_to_unknown": 15648,
+      "false_no_to_unknown": 15832,
+      "false_yes_to_false_yes": 17988,
+      "correct_to_false_no": 8112,
+      "correct_to_correct": 23168,
+      "false_no_to_false_no": 8640,
+      "false_yes_to_correct": 2540,
+      "unknown_to_unknown": 31004,
+      "false_yes_to_unknown": 4470,
+      "unknown_to_false_no": 2866,
+      "unknown_to_correct": 4664,
+      "correct_to_false_yes": 3100,
+      "unknown_to_false_yes": 3418,
+      "false_no_to_correct": 2162
+    },
+    "fresh_d3": {
+      "unknown_to_correct": 14008,
+      "false_yes_to_false_yes": 18320,
+      "correct_to_correct": 32360,
+      "false_no_to_false_no": 13896,
+      "correct_to_false_no": 2692,
+      "unknown_to_unknown": 24216,
+      "unknown_to_false_yes": 3604,
+      "false_yes_to_correct": 2136,
+      "false_no_to_correct": 2552,
+      "false_yes_to_unknown": 4340,
+      "correct_to_unknown": 7188,
+      "correct_to_false_yes": 2032,
+      "unknown_to_false_no": 10484,
+      "false_no_to_unknown": 3292
+    },
+    "long_d2": {
+      "correct_to_unknown": 1193,
+      "false_no_to_unknown": 1639,
+      "false_yes_to_false_yes": 2080,
+      "correct_to_false_no": 1012,
+      "correct_to_correct": 2536,
+      "false_no_to_false_no": 752,
+      "correct_to_false_yes": 176,
+      "unknown_to_unknown": 19797,
+      "false_yes_to_unknown": 217,
+      "false_no_to_correct": 77,
+      "false_yes_to_correct": 151,
+      "unknown_to_correct": 473,
+      "unknown_to_false_yes": 187,
+      "unknown_to_false_no": 222
+    },
+    "long_d3": {
+      "unknown_to_correct": 2272,
+      "false_yes_to_false_yes": 3074,
+      "correct_to_correct": 10322,
+      "false_yes_to_unknown": 624,
+      "unknown_to_unknown": 11904,
+      "false_no_to_false_no": 1430,
+      "false_yes_to_correct": 92,
+      "false_no_to_correct": 278,
+      "false_no_to_unknown": 294,
+      "correct_to_unknown": 764,
+      "unknown_to_false_no": 404,
+      "unknown_to_false_yes": 174,
+      "correct_to_false_no": 152,
+      "correct_to_false_yes": 30
+    },
+    "colored_d2": {
+      "correct_to_unknown": 7896,
+      "false_no_to_unknown": 7980,
+      "false_yes_to_false_yes": 11250,
+      "correct_to_false_no": 2790,
+      "correct_to_correct": 13128,
+      "false_no_to_false_no": 1704,
+      "false_no_to_correct": 2880
+    }
+  },
+  "classes": {
+    "union": {
+      "old_keys": 34631,
+      "old_mixed": 132,
+      "new_keys": 34756,
+      "new_mixed": 13,
+      "old_classes_still_mixed": 13,
+      "mixed_at_empty_second_b1_with_b2": 0
+    },
+    "previous": {
+      "old_keys": 10171,
+      "old_mixed": 69,
+      "new_keys": 10243,
+      "new_mixed": 0,
+      "old_classes_still_mixed": 0,
+      "mixed_at_empty_second_b1_with_b2": 0
+    },
+    "previous_d2": {
+      "old_keys": 5408,
+      "old_mixed": 66,
+      "new_keys": 5474,
+      "new_mixed": 0,
+      "old_classes_still_mixed": 0,
+      "mixed_at_empty_second_b1_with_b2": 0
+    },
+    "previous_d3": {
+      "old_keys": 4769,
+      "old_mixed": 0,
+      "new_keys": 4769,
+      "new_mixed": 0,
+      "old_classes_still_mixed": 0,
+      "mixed_at_empty_second_b1_with_b2": 0
+    },
+    "fresh": {
+      "old_keys": 8903,
+      "old_mixed": 58,
+      "new_keys": 8963,
+      "new_mixed": 0,
+      "old_classes_still_mixed": 0,
+      "mixed_at_empty_second_b1_with_b2": 0
+    },
+    "fresh_d2": {
+      "old_keys": 4718,
+      "old_mixed": 56,
+      "new_keys": 4774,
+      "new_mixed": 0,
+      "old_classes_still_mixed": 0,
+      "mixed_at_empty_second_b1_with_b2": 0
+    },
+    "fresh_d3": {
+      "old_keys": 4189,
+      "old_mixed": 0,
+      "new_keys": 4189,
+      "new_mixed": 0,
+      "old_classes_still_mixed": 0,
+      "mixed_at_empty_second_b1_with_b2": 0
+    },
+    "long": {
+      "old_keys": 19959,
+      "old_mixed": 68,
+      "new_keys": 20015,
+      "new_mixed": 13,
+      "old_classes_still_mixed": 13,
+      "mixed_at_empty_second_b1_with_b2": 0
+    },
+    "long_d2": {
+      "old_keys": 14162,
+      "old_mixed": 55,
+      "new_keys": 14218,
+      "new_mixed": 0,
+      "old_classes_still_mixed": 0,
+      "mixed_at_empty_second_b1_with_b2": 0
+    },
+    "long_d3": {
+      "old_keys": 5797,
+      "old_mixed": 13,
+      "new_keys": 5797,
+      "new_mixed": 13,
+      "old_classes_still_mixed": 13,
+      "mixed_at_empty_second_b1_with_b2": 0
+    },
+    "colored": {
+      "old_keys": 56,
+      "old_mixed": 56,
+      "new_keys": 112,
+      "new_mixed": 0,
+      "old_classes_still_mixed": 0,
+      "mixed_at_empty_second_b1_with_b2": 0
+    },
+    "colored_d2": {
+      "old_keys": 56,
+      "old_mixed": 56,
+      "new_keys": 112,
+      "new_mixed": 0,
+      "old_classes_still_mixed": 0,
+      "mixed_at_empty_second_b1_with_b2": 0
+    }
+  },
+  "witnesses": {
+    "index": {
+      "window": {
+        "keys": 34756,
+        "mixed": 13
+      },
+      "full_names_phase_two_cells": {
+        "keys": 60920,
+        "mixed": 0
+      }
+    },
+    "examples": [
+      {
+        "scope": "window",
+        "distances": [
+          3,
+          3
+        ],
+        "empty_second_with_b2": false,
+        "cyclic_replays": 6,
+        "pair": [
+          {
+            "ref": [
+              277,
+              3,
+              1,
+              1,
+              -2,
+              -2,
+              "A",
+              0
+            ],
+            "labels": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "reader": [
+              "atom",
+              1
+            ],
+            "target": [
+              "atom",
+              5
+            ],
+            "ring": [
+              [
+                [
+                  "v",
+                  [
+                    "v",
+                    [
+                      "r",
+                      [
+                        "atom",
+                        5
+                      ]
+                    ],
+                    [
+                      "l",
+                      [
+                        "atom",
+                        0
+                      ]
+                    ]
+                  ],
+                  [
+                    "v",
+                    [
+                      "r",
+                      [
+                        "atom",
+                        0
+                      ]
+                    ],
+                    [
+                      "l",
+                      [
+                        "atom",
+                        1
+                      ]
+                    ]
+                  ]
+                ],
+                7,
+                [
+                  3,
+                  -2
+                ]
+              ],
+              [
+                [
+                  "r",
+                  [
+                    "atom",
+                    1
+                  ]
+                ],
+                0,
+                null
+              ],
+              [
+                [
+                  "l",
+                  [
+                    "atom",
+                    2
+                  ]
+                ],
+                1,
+                null
+              ],
+              [
+                [
+                  "v",
+                  [
+                    "v",
+                    [
+                      "r",
+                      [
+                        "atom",
+                        2
+                      ]
+                    ],
+                    [
+                      "l",
+                      [
+                        "atom",
+                        3
+                      ]
+                    ]
+                  ],
+                  [
+                    "v",
+                    [
+                      "r",
+                      [
+                        "atom",
+                        3
+                      ]
+                    ],
+                    [
+                      "l",
+                      [
+                        "atom",
+                        4
+                      ]
+                    ]
+                  ]
+                ],
+                7,
+                [
+                  3,
+                  -2
+                ]
+              ],
+              [
+                [
+                  "r",
+                  [
+                    "atom",
+                    4
+                  ]
+                ],
+                0,
+                null
+              ],
+              [
+                [
+                  "l",
+                  [
+                    "atom",
+                    5
+                  ]
+                ],
+                1,
+                null
+              ]
+            ],
+            "owner": [
+              "v",
+              [
+                "v",
+                [
+                  "r",
+                  [
+                    "atom",
+                    2
+                  ]
+                ],
+                [
+                  "l",
+                  [
+                    "atom",
+                    3
+                  ]
+                ]
+              ],
+              [
+                "v",
+                [
+                  "r",
+                  [
+                    "atom",
+                    3
+                  ]
+                ],
+                [
+                  "l",
+                  [
+                    "atom",
+                    4
+                  ]
+                ]
+              ]
+            ],
+            "truth": false,
+            "key": [
+              "r(2)/l(0)/v(v(r(0),l(3)),v(r(3),l(1)))/r(1)/l(4)",
+              -2,
+              null,
+              false
+            ]
+          },
+          {
+            "ref": [
+              70,
+              3,
+              9,
+              9,
+              -2,
+              -2,
+              "A",
+              0
+            ],
+            "labels": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "reader": [
+              "atom",
+              1
+            ],
+            "target": [
+              "atom",
+              5
+            ],
+            "ring": [
+              [
+                [
+                  "v",
+                  [
+                    "v",
+                    [
+                      "r",
+                      [
+                        "atom",
+                        5
+                      ]
+                    ],
+                    [
+                      "l",
+                      [
+                        "atom",
+                        0
+                      ]
+                    ]
+                  ],
+                  [
+                    "v",
+                    [
+                      "r",
+                      [
+                        "atom",
+                        0
+                      ]
+                    ],
+                    [
+                      "l",
+                      [
+                        "atom",
+                        1
+                      ]
+                    ]
+                  ]
+                ],
+                15,
+                [
+                  3,
+                  -2
+                ]
+              ],
+              [
+                [
+                  "r",
+                  [
+                    "atom",
+                    1
+                  ]
+                ],
+                0,
+                null
+              ],
+              [
+                [
+                  "l",
+                  [
+                    "atom",
+                    2
+                  ]
+                ],
+                1,
+                null
+              ],
+              [
+                [
+                  "v",
+                  [
+                    "v",
+                    [
+                      "r",
+                      [
+                        "atom",
+                        2
+                      ]
+                    ],
+                    [
+                      "l",
+                      [
+                        "atom",
+                        3
+                      ]
+                    ]
+                  ],
+                  [
+                    "v",
+                    [
+                      "r",
+                      [
+                        "atom",
+                        3
+                      ]
+                    ],
+                    [
+                      "l",
+                      [
+                        "atom",
+                        4
+                      ]
+                    ]
+                  ]
+                ],
+                15,
+                [
+                  3,
+                  -2
+                ]
+              ],
+              [
+                [
+                  "r",
+                  [
+                    "atom",
+                    4
+                  ]
+                ],
+                0,
+                null
+              ],
+              [
+                [
+                  "l",
+                  [
+                    "atom",
+                    5
+                  ]
+                ],
+                1,
+                null
+              ]
+            ],
+            "owner": [
+              "v",
+              [
+                "v",
+                [
+                  "r",
+                  [
+                    "atom",
+                    5
+                  ]
+                ],
+                [
+                  "l",
+                  [
+                    "atom",
+                    0
+                  ]
+                ]
+              ],
+              [
+                "v",
+                [
+                  "r",
+                  [
+                    "atom",
+                    0
+                  ]
+                ],
+                [
+                  "l",
+                  [
+                    "atom",
+                    1
+                  ]
+                ]
+              ]
+            ],
+            "truth": true,
+            "key": [
+              "r(2)/l(0)/v(v(r(0),l(3)),v(r(3),l(1)))/r(1)/l(4)",
+              -2,
+              null,
+              false
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

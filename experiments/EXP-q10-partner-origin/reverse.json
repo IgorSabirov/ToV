@@ -1,0 +1,75 @@
+[
+  {
+    "scope": "window",
+    "distances": [
+      3,
+      3
+    ],
+    "traces": [
+      {
+        "h": 277,
+        "initial_word": [
+          1,
+          5,
+          2,
+          1,
+          5,
+          2
+        ],
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "reader": [
+          "atom",
+          1
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_initial_b1": [
+          "atom",
+          2
+        ],
+        "truth": false
+      },
+      {
+        "h": 70,
+        "initial_word": [
+          1,
+          5,
+          10,
+          1,
+          5,
+          10
+        ],
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "reader": [
+          "atom",
+          1
+        ],
+        "target": [
+          "atom",
+          5
+        ],
+        "encountered_initial_b1": [
+          "atom",
+          5
+        ],
+        "truth": true
+      }
+    ]
+  }
+]

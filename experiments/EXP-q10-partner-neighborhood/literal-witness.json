@@ -1,0 +1,137 @@
+{
+  "orbit_and_preparation": "table A",
+  "representation_checks": 12,
+  "witness": {
+    "target": [
+      "atom",
+      2
+    ],
+    "baseline": {
+      "h": 288,
+      "cells": [
+        [
+          [
+            "v",
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          3,
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            "atom",
+            3
+          ],
+          1,
+          null
+        ],
+        [
+          [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          3,
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            "atom",
+            0
+          ],
+          1,
+          null
+        ]
+      ],
+      "truth": true
+    },
+    "transfer": {
+      "h": 7,
+      "cells": [
+        [
+          [
+            "v",
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ],
+          7,
+          [
+            4,
+            -2
+          ]
+        ],
+        [
+          [
+            "atom",
+            3
+          ],
+          1,
+          null
+        ],
+        [
+          [
+            "v",
+            [
+              "atom",
+              4
+            ],
+            [
+              "atom",
+              5
+            ]
+          ],
+          3,
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            "atom",
+            0
+          ],
+          1,
+          null
+        ]
+      ],
+      "truth": false,
+      "target_owner": [
+        "v",
+        [
+          "atom",
+          4
+        ],
+        [
+          "atom",
+          5
+        ]
+      ]
+    }
+  }
+}

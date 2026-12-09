@@ -1,0 +1,620 @@
+{
+  "run_id": "RUN-20261130-b3a4cc3dbd05",
+  "experiment_id": "EXP-q10-partner-momentum",
+  "experiment_version": 1,
+  "status": "passed",
+  "source": {
+    "repository": "IgorSabirov/ToV",
+    "commit": "a31133598feea6d23d963e4b5783e4e8b69fd6ac",
+    "dirty_worktree": false,
+    "code_files": [
+      {
+        "path": "experiments/EXP-q10-partner-momentum/protocol.json",
+        "sha256": "932fccdf046f508f4cabef560c872f898142cbe7d55bf2bd4570228a87801c7d"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-momentum/check.py",
+        "sha256": "c482ad01c5ab7f2a74c66201f52d90ea456525b5c1f4023bb7327506a44c11c8"
+      },
+      {
+        "path": "tools/reproduce.py",
+        "sha256": "eecb5fda5ca80bfc28dbb679f5045174583b0697700c421c96cb08e23d75bab6"
+      },
+      {
+        "path": "tools/intake.py",
+        "sha256": "f9f28b0170e36ef773382c2c0fbfd4ee4397b03d10c4d6d91881369d4041fb1c"
+      },
+      {
+        "path": "experiments/EXP-q10-meeting-pulse/native.py",
+        "sha256": "3b8206a293d29d70db4bdb53c12e34a476b52296397922de64e02a63c7efabbb"
+      },
+      {
+        "path": "experiments/EXP-q10-meeting-pulse/optics.py",
+        "sha256": "95d8c345215274a8bb8d15f29e34f2d437ed7b52dd8a083ca99c5ffb47310b64"
+      },
+      {
+        "path": "experiments/EXP-q10-lorentz/axis.py",
+        "sha256": "202ef9b51c07569c2559587058d0d9bdb6c9b606fe9ac00004e70fc8fd4cf82e"
+      },
+      {
+        "path": "experiments/EXP-q10-local-arrival/arrival.py",
+        "sha256": "54dff70b5830919823759c4fc1d1a5c075ef3f075c3760de34df0b351722a15b"
+      },
+      {
+        "path": "experiments/EXP-q10-lorentz/seams.py",
+        "sha256": "39d942e722b6933550d5970a75d60ad20dc5e8b0ee0973b4b5b8425a4fc4d7b5"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/check.py",
+        "sha256": "f107c4897709a6d39418f0a213caa0fa950b9edc26bfced3eb5c6afb1cd09c96"
+      },
+      {
+        "path": "experiments/EXP-contact-recoil/model.py",
+        "sha256": "223bc4cac0a6cbcd2d4d84811b706caa077c927b85fe71b9e691c67bdeb4d0dc"
+      },
+      {
+        "path": "experiments/EXP-add-contact-law/check.py",
+        "sha256": "97e325983884800bae50bdef18a4ad622efcdea34159582e899ffc61d1968724"
+      },
+      {
+        "path": "experiments/EXP-add-port-energy/check.py",
+        "sha256": "cf4327a9a08eafe9b6e6f725c32de9e112720f04508b46bd07b58b549c25656b"
+      },
+      {
+        "path": "experiments/EXP-r130-crosscheck/r130_reference.py",
+        "sha256": "d46a47443e610ffe42a0160aaae0487e6c0a9be9e6b96bf72ce39962cf7cf9a1"
+      },
+      {
+        "path": "requirements-ci.txt",
+        "sha256": "9b7cf1e568bb173daec5a12276a85cf21b14b88b1e3d4ab240a04d411e9cf69c"
+      },
+      {
+        "path": "experiments/EXP-q10-local-arrival/check.py",
+        "sha256": "85a8bea4849c0188308d8e9b5486f26acc82ed1609a974104ab352179eabe165"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-memory/check.py",
+        "sha256": "32f72746e5ecf8d59b416501d4374e4a2f3f88a53b38c36f9a8d1e5fa8a6339f"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-neighborhood/reader.py",
+        "sha256": "b3b13eabf86a139d5e3c6bddd68be993a7d1238eba0e29cc8c77e707b2b1030c"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-neighborhood/check.py",
+        "sha256": "03a87bbcff230f7c51c92acc2f42132e63b37a4a3a3cb3676d4f81a01b559aed"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-momentum/readout.py",
+        "sha256": "6f17b305205ccb601738228073eb089f2d471a27418127d188f729591def9ec1"
+      }
+    ]
+  },
+  "inputs": {
+    "config_sha256": "932fccdf046f508f4cabef560c872f898142cbe7d55bf2bd4570228a87801c7d",
+    "config_path": "experiments/EXP-q10-partner-momentum/protocol.json",
+    "data": [
+      {
+        "path": "experiments/EXP-q10-partner-momentum/PLAN.md",
+        "sha256": "f209fa618e5195e32f9034b87d50cb0030812c9eebfabf134a5fc6cadf32e700"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-momentum/lookup.json",
+        "sha256": "364f286c2ff70bbbd36fcfc04c79ab12818e5d8691762b3aa80b9b93a586408c"
+      },
+      {
+        "path": "experiments/EXP-q10-partner-neighborhood/orbit-lookup.json",
+        "sha256": "eb266b199e30eef04a704815504849bd828b645774333e0e8766dfed931a5d89"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "hardware": "x86_64",
+    "dependencies": {}
+  },
+  "execution": {
+    "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python experiments/EXP-q10-partner-momentum/check.py --profile fast",
+    "profile": "fast",
+    "seeds": [],
+    "started_at_utc": "2026-11-30T20:57:29.052968+00:00",
+    "finished_at_utc": "2026-11-30T20:57:30.226723+00:00",
+    "exit_code": 0,
+    "outcome": "EXECUTION_PASS"
+  },
+  "diagnostics": {
+    "numerical": "NUMERICAL_VALIDATION_PASS",
+    "details": {
+      "profile": "fast",
+      "assertions": {
+        "training_reproduced": true,
+        "representations_checked": true,
+        "transfer_complete": true,
+        "lookup_unchanged": true,
+        "earlier_pair_replayed": true,
+        "collision_search_complete": true
+      },
+      "training": {
+        "period": [
+          0,
+          576
+        ],
+        "representations": 4,
+        "occupied": 180,
+        "positive": 90,
+        "keys_by_j": {
+          "0": 54,
+          "1": 72
+        }
+      },
+      "previous_pair": [
+        {
+          "h": 288,
+          "j": 1,
+          "truth": true,
+          "prediction": true
+        },
+        {
+          "h": 7,
+          "j": -2,
+          "truth": false,
+          "prediction": null
+        }
+      ],
+      "transfer": {
+        "samples": 14976,
+        "counts": {
+          "other_d2": {
+            "unknown": 2543,
+            "empty_correct": 4945
+          },
+          "other_d3": {
+            "unknown": 2322,
+            "empty_correct": 4702,
+            "correct": 408,
+            "false_positive": 4
+          },
+          "source": {
+            "correct": 20,
+            "empty_correct": 32
+          }
+        },
+        "occupied_old_to_new": {
+          "other_d2": {
+            "unknown_to_unknown": 2543
+          },
+          "other_d3": {
+            "correct_to_unknown": 1030,
+            "correct_to_correct": 408,
+            "unknown_to_unknown": 1256,
+            "false_positive_to_unknown": 36,
+            "false_positive_to_false_positive": 4
+          },
+          "source": {
+            "correct_to_correct": 20
+          }
+        },
+        "first_wrong": {
+          "distance": 3,
+          "masks": [
+            1,
+            3
+          ],
+          "initial_momenta": [
+            0,
+            -1
+          ],
+          "table": "A",
+          "reader_index": 0,
+          "h": 7,
+          "target": [
+            "atom",
+            5
+          ],
+          "ring": [
+            [
+              [
+                "v",
+                [
+                  "atom",
+                  4
+                ],
+                [
+                  "atom",
+                  5
+                ]
+              ],
+              3,
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                "atom",
+                0
+              ],
+              1,
+              null
+            ],
+            [
+              [
+                "v",
+                [
+                  "atom",
+                  1
+                ],
+                [
+                  "atom",
+                  2
+                ]
+              ],
+              7,
+              [
+                4,
+                -2
+              ]
+            ],
+            [
+              [
+                "atom",
+                3
+              ],
+              1,
+              null
+            ]
+          ],
+          "truth": false,
+          "query": [
+            "v(1,2)/3/v(4,0)/5/v(1,2)",
+            1
+          ],
+          "prediction": true,
+          "actual_owner": [
+            "v",
+            [
+              "atom",
+              1
+            ],
+            [
+              "atom",
+              2
+            ]
+          ]
+        }
+      },
+      "collision_search": {
+        "extra_samples": 1500,
+        "occupied_with_source": 632,
+        "observations": {
+          "five_names_j": {
+            "keys": 257,
+            "ambiguous": 1
+          },
+          "literal_ring_j_fixed_ports": {
+            "keys": 307,
+            "ambiguous": 1
+          }
+        },
+        "first_opposites": {
+          "five_names_j": [
+            {
+              "distance": 3,
+              "masks": [
+                1,
+                3
+              ],
+              "initial_momenta": [
+                0,
+                -1
+              ],
+              "table": "A",
+              "reader_index": 0,
+              "h": 7,
+              "target": [
+                "atom",
+                5
+              ],
+              "ring": [
+                [
+                  [
+                    "v",
+                    [
+                      "atom",
+                      4
+                    ],
+                    [
+                      "atom",
+                      5
+                    ]
+                  ],
+                  3,
+                  [
+                    4,
+                    1
+                  ]
+                ],
+                [
+                  [
+                    "atom",
+                    0
+                  ],
+                  1,
+                  null
+                ],
+                [
+                  [
+                    "v",
+                    [
+                      "atom",
+                      1
+                    ],
+                    [
+                      "atom",
+                      2
+                    ]
+                  ],
+                  7,
+                  [
+                    4,
+                    -2
+                  ]
+                ],
+                [
+                  [
+                    "atom",
+                    3
+                  ],
+                  1,
+                  null
+                ]
+              ],
+              "truth": false
+            },
+            {
+              "distance": 3,
+              "masks": [
+                1,
+                1
+              ],
+              "initial_momenta": [
+                0,
+                0
+              ],
+              "table": "A",
+              "reader_index": 1,
+              "h": 288,
+              "target": [
+                "atom",
+                2
+              ],
+              "ring": [
+                [
+                  [
+                    "v",
+                    [
+                      "atom",
+                      1
+                    ],
+                    [
+                      "atom",
+                      2
+                    ]
+                  ],
+                  3,
+                  [
+                    4,
+                    1
+                  ]
+                ],
+                [
+                  [
+                    "atom",
+                    3
+                  ],
+                  1,
+                  null
+                ],
+                [
+                  [
+                    "v",
+                    [
+                      "atom",
+                      4
+                    ],
+                    [
+                      "atom",
+                      5
+                    ]
+                  ],
+                  3,
+                  [
+                    4,
+                    1
+                  ]
+                ],
+                [
+                  [
+                    "atom",
+                    0
+                  ],
+                  1,
+                  null
+                ]
+              ],
+              "truth": true
+            }
+          ],
+          "literal_ring_j_fixed_ports": [
+            {
+              "distance": 3,
+              "masks": [
+                3,
+                1
+              ],
+              "initial_momenta": [
+                -1,
+                0
+              ],
+              "table": "A",
+              "reader_index": 1,
+              "h": 7,
+              "target": [
+                "atom",
+                2
+              ],
+              "ring": [
+                [
+                  [
+                    "v",
+                    [
+                      "atom",
+                      1
+                    ],
+                    [
+                      "atom",
+                      2
+                    ]
+                  ],
+                  3,
+                  [
+                    4,
+                    1
+                  ]
+                ],
+                [
+                  [
+                    "atom",
+                    3
+                  ],
+                  1,
+                  null
+                ],
+                [
+                  [
+                    "v",
+                    [
+                      "atom",
+                      4
+                    ],
+                    [
+                      "atom",
+                      5
+                    ]
+                  ],
+                  7,
+                  [
+                    4,
+                    -2
+                  ]
+                ],
+                [
+                  [
+                    "atom",
+                    0
+                  ],
+                  1,
+                  null
+                ]
+              ],
+              "truth": false
+            },
+            {
+              "distance": 3,
+              "masks": [
+                1,
+                1
+              ],
+              "initial_momenta": [
+                0,
+                0
+              ],
+              "table": "A",
+              "reader_index": 1,
+              "h": 288,
+              "target": [
+                "atom",
+                2
+              ],
+              "ring": [
+                [
+                  [
+                    "v",
+                    [
+                      "atom",
+                      1
+                    ],
+                    [
+                      "atom",
+                      2
+                    ]
+                  ],
+                  3,
+                  [
+                    4,
+                    1
+                  ]
+                ],
+                [
+                  [
+                    "atom",
+                    3
+                  ],
+                  1,
+                  null
+                ],
+                [
+                  [
+                    "v",
+                    [
+                      "atom",
+                      4
+                    ],
+                    [
+                      "atom",
+                      5
+                    ]
+                  ],
+                  3,
+                  [
+                    4,
+                    1
+                  ]
+                ],
+                [
+                  [
+                    "atom",
+                    0
+                  ],
+                  1,
+                  null
+                ]
+              ],
+              "truth": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "outputs": [
+    {
+      "path": "stdout.txt",
+      "sha256": "43820b9b629663a7aa29b3274981f1b0e078fd00e4d753e10936f58a5ed5709b"
+    },
+    {
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "conclusion": {
+    "bounded_result": "Сверить таблицу со всей исходной орбитой, учесть все исходы переноса при d=2,3 и проверить совпадения входов с разным ответом.",
+    "scientific_status_change": "none",
+    "non_conclusions": [
+      "Конечное семейство приготовлений с двумя носителями. Приборная регистрация и связь с фокусировкой остаются открытыми."
+    ],
+    "next_test": "По итогам определить, какая дополнительная информация различает наблюдаемые столкновения или даёт решение для незнакомых входов."
+  }
+}

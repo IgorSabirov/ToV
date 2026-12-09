@@ -1,0 +1,54 @@
+{
+  "pair_representations": 12,
+  "original_keys": 6935,
+  "original_mixed": 3,
+  "keys_with_b2": 7969,
+  "mixed_with_b2": 0,
+  "conflicting_queries": [
+    {
+      "query": [
+        "r(1)/l(0)/v(v(r(0),l(2)),v(r(2),l(3)))/r(3)/l(4)",
+        0,
+        null
+      ],
+      "outcomes_by_b2": {
+        "0": [
+          false
+        ],
+        "1": [
+          true
+        ]
+      }
+    },
+    {
+      "query": [
+        "1/v(l(2),l(r(2)))/v(r(r(2)),l(l(0)))/v(r(l(0)),r(0))/3",
+        1,
+        null
+      ],
+      "outcomes_by_b2": {
+        "0": [
+          true
+        ],
+        "1": [
+          false
+        ]
+      }
+    },
+    {
+      "query": [
+        "v(r(1),l(2))/v(r(2),l(3))/v(r(3),l(0))/v(r(0),l(4))/v(r(4),l(5))",
+        0,
+        null
+      ],
+      "outcomes_by_b2": {
+        "0": [
+          true
+        ],
+        "1": [
+          false
+        ]
+      }
+    }
+  ]
+}
