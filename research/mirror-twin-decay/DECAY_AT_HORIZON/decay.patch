@@ -1,0 +1,304 @@
+diff --git a/include/background.h b/include/background.h
+index 0e3b9a7..be6e805 100755
+--- a/include/background.h
++++ b/include/background.h
+@@ -51,6 +51,7 @@ struct background
+ 
+   double Omega0_g; /**< \f$ \Omega_{0 \gamma} \f$: photons */
+ 
++  double heat_fraction, heat_scale, heat_b, heat_c;
+   double T_cmb; /**< \f$ T_{cmb} \f$: current CMB temperature in Kelvins */
+ 
+   double Omega0_b; /**< \f$ \Omega_{0 b} \f$: baryons */
+@@ -428,6 +429,37 @@ struct background_parameters_for_distributions {
+ 
+ };
+ 
++
++/* Each compact beta(3,3) release distribution is normalized in x=a/a_center.
++   Its mean is its center. The radiation integral carries one extra factor x. */
++struct release_history { double remaining, emitted, per_log_a; };
++static inline void release_bump(double x,double center,double half_width,double weight,
++                                struct release_history *r) {
++  const double left=center-half_width, width=2.*half_width, v=(x-left)/width;
++  if (v<=0.) { r->remaining += weight; return; }
++  if (v>=1.) { r->emitted += weight*center; return; }
++  const double v2=v*v, v3=v2*v, v4=v2*v2;
++  const double cdf=v3*(10.+v*(-15.+6.*v));
++  const double first=v4*(7.5+v*(-12.+5.*v));
++  r->remaining += weight*(1.-cdf);
++  r->emitted += weight*(left*cdf+width*first);
++  r->per_log_a += weight*x*x*30.*v2*(1.-v)*(1.-v)/width;
++}
++static inline struct release_history heat_history(const struct background *pba,double a) {
++  struct release_history r={0.,0.,0.};
++  if (pba->heat_fraction==0.) return r;
++  const double x=a/pba->heat_scale;
++  release_bump(x,1.,.23,1.-pba->heat_b-pba->heat_c,&r);
++  release_bump(x,.36,.16,.5*pba->heat_b,&r);
++  release_bump(x,1.64,.16,.5*pba->heat_b,&r);
++  release_bump(x,.68,.18,.8*pba->heat_c,&r);
++  release_bump(x,2.28,.22,.2*pba->heat_c,&r);
++  return r;
++}
++static inline double heat_temperature(const struct background *pba,double z) {
++  const double a=1./(1.+z);
++  return pba->T0_twin*pow(1.-pba->heat_fraction*(1.-heat_history(pba,a).emitted),.25);
++}
+ /**************************************************************/
+ /* @cond INCLUDE_WITH_DOXYGEN */
+ /*
+diff --git a/source/background.c b/source/background.c
+index e5c2b74..b0e86c3 100755
+--- a/source/background.c
++++ b/source/background.c
+@@ -312,9 +312,12 @@ int background_functions(
+   p_tot += 0;
+   rho_m += pvecback[pba->index_bg_rho_b];
+ 
++  const struct release_history release=heat_history(pba,a_rel);
+   /* cdm */
+   if (pba->has_cdm == _TRUE_) {
+     pvecback[pba->index_bg_rho_cdm] = pba->Omega0_cdm * pow(pba->H0,2) / pow(a_rel,3);
++    pvecback[pba->index_bg_rho_cdm] += pow(pba->H0,2)*pba->Omega0_g_twin*pba->heat_fraction
++        *release.remaining/(pba->heat_scale*pow(a_rel,3));
+     rho_tot += pvecback[pba->index_bg_rho_cdm];
+     p_tot += 0.;
+     rho_m += pvecback[pba->index_bg_rho_cdm];
+@@ -454,6 +457,10 @@ int background_functions(
+   if (pba->has_twin == _TRUE_) {
+     /* TWIN  photons */
+     pvecback[pba->index_bg_rho_g_twin] = pba->Omega0_g_twin * pow(pba->H0,2) / pow(a_rel,4);
++    const double rho_final_scaled=pvecback[pba->index_bg_rho_g_twin];
++    pvecback[pba->index_bg_rho_g_twin] *= 1.-pba->heat_fraction*(1.-release.emitted);
++    /* d(rho_g/3)/d ln(a), including isotropic release. */
++    dp_dloga += (-4.*pvecback[pba->index_bg_rho_g_twin]+rho_final_scaled*pba->heat_fraction*release.per_log_a)/3.;
+     rho_tot += pvecback[pba->index_bg_rho_g_twin];
+     p_tot += (1./3.) * pvecback[pba->index_bg_rho_g_twin];
+     rho_r += pvecback[pba->index_bg_rho_g_twin];
+diff --git a/source/input.c b/source/input.c
+index 84b22d3..5b9f521 100644
+--- a/source/input.c
++++ b/source/input.c
+@@ -954,6 +954,25 @@ int input_read_parameters(
+     if(pba->r_all_twin!=0.){
+       pba->T0_twin = pba->T_cmb*pow(pba->Delta_N_twin/7.4,1./4.);
+       pba->T0_ur_twin = pow(4./11.,1./3.)*pba->T0_twin;
++      class_read_double("heat_fraction",pba->heat_fraction);
++      class_read_double("heat_scale",pba->heat_scale);
++      class_read_double("heat_b",pba->heat_b);
++      class_read_double("heat_c",pba->heat_c);
++      class_test(pba->heat_fraction<0. || pba->heat_fraction>=1. || pba->heat_scale<=0.
++                 || pba->heat_b<0. || pba->heat_c<0. || pba->heat_b+pba->heat_c>1.00000000001,
++                 errmsg,"Invalid release history");
++      /* Optional endpoint partition of twin radiation. Keep Delta_N_twin and total
++         energy identical to the native convention before updating temperatures. */
++      double photon_fraction;
++      int have_fraction;
++      class_call(parser_read_double(pfc,"twin_photon_fraction",&photon_fraction,&have_fraction,errmsg),errmsg,errmsg);
++      if (have_fraction == _TRUE_) {
++        class_test(!(photon_fraction > 0. && photon_fraction < 1.),errmsg,
++                   "twin_photon_fraction must lie strictly between zero and one");
++        const double relative_ur = (7./8.)*3.*pow(4./11.,4./3.);
++        pba->T0_twin *= pow(photon_fraction*(1.+relative_ur),0.25);
++        pba->T0_ur_twin *= pow((1.-photon_fraction)*(1.+relative_ur)/relative_ur,0.25);
++      }
+       pba->Omega0_g_twin = pow(pba->T0_twin/pba->T_cmb,4.)*pba->Omega0_g;
+       pba->Omega0_ur_twin = 7./8.*3*pow(pba->T0_ur_twin/pba->T_cmb,4.)*pba->Omega0_g;
+       pba->Omega0_b_twin = pba->r_all_twin*pba->Omega0_cdm-pba->Omega0_g_twin-pba->Omega0_ur_twin;
+@@ -3287,6 +3306,7 @@ int input_default_params(
+   pba->Omega0_dcdmdr = 0.0;
+   pba->Omega0_dcdm = 0.0;
+   pba->Gamma_dcdm = 0.0;
++  pba->heat_fraction=0.; pba->heat_scale=1.65e-5; pba->heat_b=0.; pba->heat_c=0.;
+   pba->N_ncdm = 0;
+   pba->Omega0_ncdm_tot = 0.;
+   pba->ksi_ncdm_default = 0.;
+diff --git a/source/perturbations.c b/source/perturbations.c
+index e73778b..24417c5 100644
+--- a/source/perturbations.c
++++ b/source/perturbations.c
+@@ -634,6 +634,8 @@ int perturb_init(
+              _omegab_BIG_);
+   */
+ 
++  class_test(pba->heat_fraction>0. && ppt->gauge!=synchronous,ppt->error_message,
++             "The release clock is defined in the synchronous cold-parent frame");
+   /** - initialize all indices and lists in perturbs structure using perturb_indices() */
+ 
+   class_call(perturb_indices(ppr,
+@@ -3116,6 +3118,8 @@ int perturb_prepare_k_output(struct background * pba,
+       class_store_columntitle(ppt->scalar_titles,"theta_b",_TRUE_);
+       class_store_columntitle(ppt->scalar_titles,"psi",_TRUE_);
+       class_store_columntitle(ppt->scalar_titles,"phi",_TRUE_);
++      class_store_columntitle(ppt->scalar_titles,"zeta_uniform",ppt->gauge==synchronous);
++      class_store_columntitle(ppt->scalar_titles,"T_m_CLASS",ppt->gauge==synchronous && ppt->has_source_delta_m);
+       /* Perturbed recombination */
+       class_store_columntitle(ppt->scalar_titles,"delta_Tb",ppt->has_perturbed_recombination);
+       class_store_columntitle(ppt->scalar_titles,"delta_chi",ppt->has_perturbed_recombination);
+@@ -5115,6 +5119,9 @@ int perturb_initial_conditions(struct precision * ppr,
+ 
+     a_prime_over_a = ppw->pvecback[pba->index_bg_H]*a;
+ 
++    class_test(pba->heat_fraction>0. && a/pba->a_today>=0.20*pba->heat_scale,ppt->error_message,
++               "Start every mode before the first allowed decay. Reduce start_small_k_at_tau_c_over_tau_h.");
++
+     /* 8piG/3 rho_r(t_i) */
+     rho_r = ppw->pvecback[pba->index_bg_rho_g];
+ 
+@@ -6649,6 +6656,17 @@ int perturb_total_stress_energy(
+       ppw->delta_rho += ppw->pvecback[pba->index_bg_rho_idm_dr]*y[ppw->pv->index_pt_delta_idm_dr];
+       ppw->rho_plus_p_theta += ppw->pvecback[pba->index_bg_rho_idm_dr]*y[ppw->pv->index_pt_theta_idm_dr];
+       ppw->rho_plus_p_tot += ppw->pvecback[pba->index_bg_rho_idm_dr];
++      if (pba->has_twin) {
++        const double twin=ppw->pvecback[pba->index_bg_rho_idm_dr];
++        if (ppt->has_source_delta_m) {
++          delta_rho_m += twin*y[ppw->pv->index_pt_delta_idm_dr];
++          rho_m += twin;
++        }
++        if (ppt->has_source_delta_m || ppt->has_source_theta_m) {
++          rho_plus_p_theta_m += twin*y[ppw->pv->index_pt_theta_idm_dr];
++          rho_plus_p_m += twin;
++        }
++      }
+     }
+ 
+     /* dcdm contribution */
+@@ -8107,6 +8125,10 @@ int perturb_print_variables(double tau,
+     class_store_double(dataptr, theta_b, _TRUE_, storeidx);
+     class_store_double(dataptr, psi, _TRUE_, storeidx);
+     class_store_double(dataptr, phi, _TRUE_, storeidx);
++    if (ppt->gauge==synchronous) {
++      class_store_double(dataptr,-y[ppw->pv->index_pt_eta]+ppw->delta_rho/(3.*ppw->rho_plus_p_tot),_TRUE_,storeidx);
++      class_store_double(dataptr,ppw->delta_m,ppt->has_source_delta_m,storeidx);
++    }
+     /* perturbed recombination */
+     class_store_double(dataptr, delta_temp, ppt->has_perturbed_recombination, storeidx);
+     class_store_double(dataptr, delta_chi, ppt->has_perturbed_recombination, storeidx);
+@@ -8916,6 +8938,28 @@ int perturb_derivs(double tau,
+       }
+     }
+ 
++    /* Isotropic rest-frame emission. delta_X=delta_c in cold-comoving
++       synchronous gauge with adiabatic initial conditions and a proper-time rate. */
++    if (pba->heat_fraction>0.) {
++      const struct release_history r=heat_history(pba,a);
++      if (r.per_log_a>0.) {
++        class_test(ppw->approx[ppw->index_ap_rsa_idr]!=(int)rsa_idr_off,ppt->error_message,
++                   "Release overlaps the IDR streaming approximation");
++        const double j=a_prime_over_a*pba->heat_fraction*r.per_log_a/
++                       (1.-pba->heat_fraction*(1.-r.emitted));
++        dy[pv->index_pt_delta_idr] += j*(y[pv->index_pt_delta_cdm]-y[pv->index_pt_delta_idr]);
++        if (ppw->approx[ppw->index_ap_tca_idm_dr]==(int)tca_idm_dr_off) {
++          dy[pv->index_pt_theta_idr] -= j*y[pv->index_pt_theta_idr];
++          if (ppt->idr_nature==idr_free_streaming)
++            for (l=2;l<=pv->l_max_idr;l++)
++              dy[pv->index_pt_delta_idr+l] -= j*y[pv->index_pt_delta_idr+l];
++        } else {
++          const double drag=j*y[pv->index_pt_theta_idr]*Sinv/(1.+Sinv);
++          dy[pv->index_pt_theta_idr] -= drag;
++          dy[pv->index_pt_theta_idm_dr] -= drag;
++        }
++      }
++    }
+     /** - ---> ultra-relativistic neutrino/relics (ur) */
+ 
+     if (pba->has_ur == _TRUE_) {
+diff --git a/source/thermodynamics.c b/source/thermodynamics.c
+index 5147d79..b3a9c3e 100644
+--- a/source/thermodynamics.c
++++ b/source/thermodynamics.c
+@@ -217,11 +217,11 @@ int thermodynamics_at_z(
+       pvecthermo[pth->index_th_xe_twin] = x0_twin;
+           
+       /* Calculate Tb */
+-      pvecthermo[pth->index_th_Tb_twin] = pba->T0_twin*(1.+z);
++      pvecthermo[pth->index_th_Tb_twin] = heat_temperature(pba,z)*(1.+z);
+           
+       /* Calculate baryon equation of state parameter wb = (k_B/mu) Tb */
+       /* note that m_H / mu = 1 + (m_H/m_He-1) Y_p + x_e (1-Y_p) */
+-      pvecthermo[pth->index_th_wb_twin] = _k_B_ / ( _c_ * _c_ * _m_H_twin ) * (1. + (1./_not4_ - 1.) * pth->YHe_twin + x0_twin * (1.-pth->YHe_twin)) * pba->T0_twin * (1.+z);
++      pvecthermo[pth->index_th_wb_twin] = _k_B_ / ( _c_ * _c_ * _m_H_twin ) * (1. + (1./_not4_ - 1.) * pth->YHe_twin + x0_twin * (1.-pth->YHe_twin)) * heat_temperature(pba,z) * (1.+z);
+           
+       /* Calculate baryon adiabatic sound speed cb2 = (k_B/mu) Tb (1-1/3 dlnTb/dlna) = (k_B/mu) Tb (1+1/3 (1+z) dlnTb/dz) */
+       /* note that m_H / mu = 1 + (m_H/m_He-1) Y_p + x_e (1-Y_p) */
+@@ -4494,7 +4494,7 @@ int thermodynamics_recombination_twin(
+   
+   /* z_initial (defined here)*/
+   /* Guess the maximum redshift that will be required */
+-  zinitial=floor(preco->CB1_He2_twin/(preco->Tnow_twin*32));//ppr->recfast_z_initial;
++  zinitial=floor(preco->CB1_He2_twin/(heat_temperature(pba,1.e12)*32));//ppr->recfast_z_initial;
+   if (pba->r_all_twin < 0.01){zinitial = floor(zinitial*0.01/pba->r_all_twin);} 
+   if (zinitial<10000) {zinitial=10000;}
+   pth->z_reco_twin = zinitial;
+@@ -4525,7 +4525,7 @@ int thermodynamics_recombination_twin(
+   x_e = 1.+2.*preco->fHe_twin;
+   y_twin[0] = 1; /**Assuming that the Helium recombination is now complete */
+   y_twin[1] = 1.;
+-  y_twin[2] = preco->Tnow_twin*(1.+z); /**Assuming that the Tb is same as T of dark photons */
++  y_twin[2] = heat_temperature(pba,z)*(1.+z); /**Assuming that the Tb is same as T of dark photons */
+ 
+   /** Opening a file to store the output of recombination in a file (for Debugging) */
+   /*FILE *fTWINreco = fopen("recombination_twin.dat", "w");
+@@ -4550,13 +4550,13 @@ int thermodynamics_recombination_twin(
+             x_H0_twin = 1.;
+             x_He0_twin = 1.;
+             
+-            rhs = exp( 1.5*log(preco->CR_twin*preco->Tnow_twin/(1.+z)) - preco->CB1_He2_twin/(preco->Tnow_twin*(1.+z)) ) / preco->Nnow_twin;
++            rhs = exp( 1.5*log(preco->CR_twin*heat_temperature(pba,z)/(1.+z)) - preco->CB1_He2_twin/(heat_temperature(pba,z)*(1.+z)) ) / preco->Nnow_twin;
+             
+             x_e = 0.5*(sqrt(pow((rhs-1.-preco->fHe_twin),2) + 4.*(1.+2.*preco->fHe_twin)*rhs) - (rhs-1.-preco->fHe_twin));
+             
+             y_twin[0] = 1;
+             y_twin[1] = 1;
+-            y_twin[2] = preco->Tnow_twin*(1.+z); /**Assuming that the Tb is same as T of dark photons */
++            y_twin[2] = heat_temperature(pba,z)*(1.+z); /**Assuming that the Tb is same as T of dark photons */
+             
+         }
+         /**  Second Helium recombination (Using Saha Equation) */
+@@ -4564,8 +4564,8 @@ int thermodynamics_recombination_twin(
+               if(flag[1]==1)
+               { if (pth->thermodynamics_verbose > 0) {printf("\nStarting He II -> He I recombination at z = %0.2f",z);};flag[1]=0;}
+           
+-          rhs = 4.*exp(1.5*log(preco->CR_twin*preco->Tnow_twin/(1.+z)) - preco->CB1_He1_twin/(preco->Tnow_twin*(1.+z)))/preco->Nnow_twin;
+-          //rhs = 4.*exp(1.5*log(preco->CR_twin*1.4*preco->Tnow_twin/(1.+z)) - preco->CB1_He1_twin/(1.4*preco->Tnow_twin*(1.+z)))/preco->Nnow_twin;
++          rhs = 4.*exp(1.5*log(preco->CR_twin*heat_temperature(pba,z)/(1.+z)) - preco->CB1_He1_twin/(heat_temperature(pba,z)*(1.+z)))/preco->Nnow_twin;
++          //rhs = 4.*exp(1.5*log(preco->CR_twin*1.4*heat_temperature(pba,z)/(1.+z)) - preco->CB1_He1_twin/(1.4*heat_temperature(pba,z)*(1.+z)))/preco->Nnow_twin;
+ 
+           x_He0_twin = 0.5*(sqrt(pow((rhs-1.),2) + 4.*(1.+preco->fHe_twin)*rhs )- (rhs-1.));
+ 
+@@ -4574,7 +4574,7 @@ int thermodynamics_recombination_twin(
+           x_He0_twin = (x_e-1.)/preco->fHe_twin;
+           y_twin[0] = 1;
+           y_twin[1] = x_He0_twin;
+-          y_twin[2] = preco->Tnow_twin*(1.+z); /**Assuming that the Tb is same as T of dark photons */
++          y_twin[2] = heat_temperature(pba,z)*(1.+z); /**Assuming that the Tb is same as T of dark photons */
+         }
+         /**  Hydrogen recombination */
+         else {
+@@ -4584,13 +4584,13 @@ int thermodynamics_recombination_twin(
+             }
+             if (x_e > 0.1)
+             {
+-              y_twin[2] = preco->Tnow_twin * (1. + z); /**Assuming that the Tb is same as T of mirror photons till x_e > 0.1*/
++              y_twin[2] = heat_temperature(pba,z) * (1. + z); /**Assuming that the Tb is same as T of mirror photons till x_e > 0.1*/
+             }
+             if(x_e > 0.99){
+-                rhs = exp(1.5*log(preco->CR_twin*preco->Tnow_twin/(1.+z)) - preco->CB1_twin/(preco->Tnow_twin*(1.+z)))/preco->Nnow_twin;
++                rhs = exp(1.5*log(preco->CR_twin*heat_temperature(pba,z)/(1.+z)) - preco->CB1_twin/(heat_temperature(pba,z)*(1.+z)))/preco->Nnow_twin;
+                 x_e = 0.5*(sqrt(pow(rhs,2)+4.*rhs) - rhs);
+                 y_twin[0]=x_e;
+-                y_twin[2] = preco->Tnow_twin * (1. + z); /**Assuming that the Tb is same as T of dark photons */
++                y_twin[2] = heat_temperature(pba,z) * (1. + z); /**Assuming that the Tb is same as T of dark photons */
+             }
+             else{
+             
+@@ -4986,7 +4986,7 @@ int thermodynamics_derivs_twin(
+   double epsilon0_twin = 13.6*_eV_*pba->ratio_vev_twin;
+   
+   x = y_twin[0]; /**x_e*/
+-  Trad = preco->Tnow_twin * (1.+z);
++  Trad = heat_temperature(pba,z) * (1.+z);
+   Tmat = y_twin[2];
+   n_H = preco->Nnow_twin * (1.+z) * (1.+z) * (1.+z);
+   n_He = preco->fHe_twin * n_H;
