@@ -2,7 +2,7 @@
 
 [Автоматический реестр](README.md) · [Все источники](SOURCES.json) · [Снимок main](https://github.com/IgorSabirov/ToV/tree/4ecc773f3296c67bc305130e01f3ac7f0fb358db)
 
-Проверено веток без служебной work-register — 147. PR — 132, открытых — 71. Коммитов по первому родителю main — 70.
+Проверено веток без служебной work-register — 147. PR — 133, открытых — 71. Коммитов по первому родителю main — 70.
 
 ## Опыты без привязанного паспорта в results
 
@@ -25,6 +25,7 @@
 
 | PR | Изменено путей учёта | Заголовок |
 |---:|---:|---|
+| [#133](https://github.com/IgorSabirov/ToV/pull/133) | 0 | Bump pyyaml from 6.0.4 to 6.0.5 |
 | [#132](https://github.com/IgorSabirov/ToV/pull/132) | 0 | Bump numpy from 2.3.5 to 2.6.0 |
 | [#131](https://github.com/IgorSabirov/ToV/pull/131) | 0 | Bump rpds-py from 2026.9.1 to 2026.12.2 |
 | [#130](https://github.com/IgorSabirov/ToV/pull/130) | 0 | Bump scipy from 1.17.0 to 1.18.1 |
@@ -37,7 +38,6 @@
 | [#120](https://github.com/IgorSabirov/ToV/pull/120) | 1 | Intake SRC-BT: preserve source bytes, no claims |
 | [#118](https://github.com/IgorSabirov/ToV/pull/118) | 2 | QCD-DE: внешний приём доноров, интерфейсы ToV и постановка моста |
 | [#116](https://github.com/IgorSabirov/ToV/pull/116) | 1 | Baker: audit the full-width endpoint hypothesis and record variable report |
-| [#114](https://github.com/IgorSabirov/ToV/pull/114) | 0 | Bump numpy from 2.3.5 to 2.5.5 |
 | [#113](https://github.com/IgorSabirov/ToV/pull/113) | 1 | M block: complete README-only donor collection |
 | [#112](https://github.com/IgorSabirov/ToV/pull/112) | 1 | Donor source corpus and physical transfer analysis (9+1) |
 | [#111](https://github.com/IgorSabirov/ToV/pull/111) | 22 | BH1 → Q04 → Q10 · Перенос исходного a₂, продольный контроль и полная серия опытов |

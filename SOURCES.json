@@ -9,9 +9,9 @@
     "codex/q10-beal-recoil-20261217": "dbc9a431dd698c0f9db52169739b6277eb99fce3",
     "dependabot/github_actions/actions/checkout-7.0.1": "d74b20fc8e92ab7a5e1a63c7853b783be6f3126c",
     "dependabot/github_actions/actions/upload-artifact-7.0.2": "de59d2f103f1dbc2e9c597c083ce2dffe8bcca60",
-    "dependabot/pip/numpy-2.5.5": "a86b6a773986a75a09eb6fbaee8b3ebdad02dad0",
     "dependabot/pip/numpy-2.6.0": "5ffa6adf040e32d619d2af1555d7071d53306d16",
     "dependabot/pip/pyyaml-6.0.4": "cbe6f696876d258bcc8a47a3809ae541bba4e9b1",
+    "dependabot/pip/pyyaml-6.0.5": "f88e4585e4ab4692390b78d0f987ec611a50a110",
     "dependabot/pip/rpds-py-2026.12.2": "742179ffaf67ae6966d4d6c3729ffe1a620ff543",
     "dependabot/pip/rpds-py-2026.9.1": "2639f68f0a9aab04872801ce3c8f393dd1ce67d6",
     "dependabot/pip/scipy-1.18.1": "696b2ff4b827a188a3836ebe43f4ed4da5080077",
@@ -2021,7 +2021,7 @@
       "draft": false,
       "paths": [],
       "sha": "a86b6a773986a75a09eb6fbaee8b3ebdad02dad0",
-      "state": "open",
+      "state": "closed",
       "title": "Bump numpy from 2.3.5 to 2.5.5"
     },
     "115": {
@@ -2186,6 +2186,14 @@
       "sha": "5ffa6adf040e32d619d2af1555d7071d53306d16",
       "state": "open",
       "title": "Bump numpy from 2.3.5 to 2.6.0"
+    },
+    "133": {
+      "base": "main",
+      "draft": false,
+      "paths": [],
+      "sha": "f88e4585e4ab4692390b78d0f987ec611a50a110",
+      "state": "open",
+      "title": "Bump pyyaml from 6.0.4 to 6.0.5"
     }
   },
   "repository": "IgorSabirov/ToV"
