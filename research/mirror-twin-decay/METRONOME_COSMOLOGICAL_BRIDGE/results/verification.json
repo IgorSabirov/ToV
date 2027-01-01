@@ -1,0 +1,23 @@
+{
+  "class_runs": 44,
+  "max_background_relative": 9.970940928472061e-08,
+  "max_equal_endpoint_relative": 0.0,
+  "max_grid_change_percentage_points_at_k02": 0.0004317975689115995,
+  "percent_dual_broad_relative_to_dual_near_refined": {
+    "r01": -0.011960941970734495,
+    "r05": -0.06901748229540816,
+    "r10": -0.13070080099699677
+  },
+  "out_of_fold": {
+    "results": {
+      "geometry": 0.004607474774768,
+      "history": 0.0027877477816487,
+      "improvement": 0.3949510484755565
+    },
+    "cyclic": {
+      "geometry": 0.0047582660299614,
+      "history": 0.0032341110542401,
+      "improvement": 0.32031731015545273
+    }
+  }
+}
