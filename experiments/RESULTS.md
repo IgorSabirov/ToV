@@ -81,3 +81,31 @@
 | X27 · потеря приёмника | Два прогона по 32 SIGKILL | 24/24 по происхождению при сверке текущего закрытия. Подлинная прежняя квитанция в слабом контроле дала 0/8 при внешнем (1,1) в 8/8. [Отчёт](EXP-x27-receiver-restart/RESULT.md) | [Основной](../results/RUN-20261130-b3f394efaca3/manifest.json) · [Повтор](../results/RUN-20261130-e4a88f3a19cc/manifest.json) |
 | X27 · пакет до регистрации | Два прогона по 40 SIGKILL | По одному снимку 8/8 при потере и 0/8 при поздней доставке. Проверенное закрытие входа дало 24/24, включая 8 ожиданий и 8 поздних отказов. [Отчёт](EXP-x27-ingress-fence/RESULT.md) | [Основной](../results/RUN-20261130-eb2e045745ac/manifest.json) · [Повтор](../results/RUN-20261130-2c5be248aa5a/manifest.json) |
 | X27 · очистка одного слота | Два прогона по 48 историй и 96 переназначений | EOF и окончание принятого эффекта дали 64/64. Немедленная очистка при оставшейся копии дала 0/32. [Отчёт](EXP-x27-slot-reuse/RESULT.md) | [Основной](../results/RUN-20261130-01bfca0cbd31/manifest.json) · [Повтор](../results/RUN-20261130-5103d7843b6b/manifest.json) |
+
+## Дополнительные паспорта из основной ветки
+
+[Живой реестр работ](https://github.com/IgorSabirov/ToV/tree/work-register) · [Сверка с паспортами](https://github.com/IgorSabirov/ToV/blob/work-register/COVERAGE.md)
+
+Восстановлены ссылки на 12 уже существовавших запусков. Их статус и условия воспроизведения приведены в каждом паспорте.
+
+| Опыт | Паспорт |
+|---|---|
+| EXP-q01-confirm | [RUN-20261130-dababaf94a09](../results/RUN-20261130-dababaf94a09/manifest.json) |
+| EXP-q01-local-witness | [RUN-20261130-c9a414ce8e81](../results/RUN-20261130-c9a414ce8e81/manifest.json) |
+| EXP-q01-material-restart | [RUN-20261130-875552e7a48c](../results/RUN-20261130-875552e7a48c/manifest.json) |
+| EXP-q01-missing-receipt | [RUN-20261130-a404ccb0ff97](../results/RUN-20261130-a404ccb0ff97/manifest.json) |
+| EXP-q01-offer-erasure | [RUN-20261130-ebcae8a82dde](../results/RUN-20261130-ebcae8a82dde/manifest.json) |
+| EXP-q01-pair-read | [RUN-20261130-10a77109a152](../results/RUN-20261130-10a77109a152/manifest.json) |
+| EXP-q01-permission | [RUN-20261130-bbd990ccb607](../results/RUN-20261130-bbd990ccb607/manifest.json) |
+| EXP-q01-relay | [RUN-20261130-0ebc34a8b973](../results/RUN-20261130-0ebc34a8b973/manifest.json) |
+| EXP-q01-return-choice | [RUN-20261130-3840b2d5efa5](../results/RUN-20261130-3840b2d5efa5/manifest.json) |
+| EXP-q01-second-lap | [RUN-20261130-eb34aaefde47](../results/RUN-20261130-eb34aaefde47/manifest.json) |
+| EXP-q01-signal | [RUN-20261130-177e6998144e](../results/RUN-20261130-177e6998144e/manifest.json) |
+| EXP-q10-partner-neighborhood | [RUN-20261130-572cef3d0210](../results/RUN-20261130-572cef3d0210/manifest.json) |
+
+## Материалы без отдельного RUN на 1 января 2027 г.
+
+- [Масштабирование времени пребывания](EXP-mfpt-input-residence-scaling/REPORT.md) и [замыкание проекции MFPT](EXP-mfpt-projection-closure/REPORT.md) имеют протоколы и отчёты.
+- [Перенос часов TIME03](EXP-time03-clock-transfer/VM_RESULT.md) включает [именованные пары](EXP-time03-clock-transfer/named-pairs/RESULT.md) и [квитанции](EXP-time03-clock-transfer/receipts/RESULT.md).
+- [Ширина звука BKT](EXP-bkt-sound-width/PLAN.md) представлена планом.
+- [Осевой фотометр Sol](EXP-q10-sol-axial/photometer.py) представлен программным модулем.

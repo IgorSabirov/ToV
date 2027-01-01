@@ -1,5 +1,7 @@
 # ToV · 9+1
 
+[**Автоматический реестр работ**](https://github.com/IgorSabirov/ToV/tree/work-register) · [Сверка пропусков](https://github.com/IgorSabirov/ToV/blob/work-register/COVERAGE.md) · [Как работает регистрация](WORKS.md)
+
 Рабочий репозиторий девяти направлений ToV. Q10 проверяет возможность совместной динамики физических степеней свободы и геометрии. Его статус — **PROPOSED**. История исследований и исходные расчёты хранятся в [vm-lab](https://github.com/IgorSabirov/vm-lab).
 
 | Вы хотите | Где работать |
