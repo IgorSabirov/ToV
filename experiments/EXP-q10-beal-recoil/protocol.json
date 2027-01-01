@@ -1,0 +1,45 @@
+{
+  "id": "EXP-q10-beal-recoil",
+  "version": 1,
+  "question_ids": [
+    "Q-04"
+  ],
+  "package": "B",
+  "interfaces": [
+    "IF-C2-F",
+    "IF-C2-CHARGE"
+  ],
+  "sources": [
+    "SRC-R130",
+    "SRC-ADD-HX"
+  ],
+  "entry": "run.py",
+  "code_paths": [
+    "requirements-ci.txt",
+    "experiments/EXP-q10-beal-recoil/check.py",
+    "experiments/EXP-q10-beal-recoil/upstream/experiments/EXP-add-contact-law/check.py",
+    "experiments/EXP-q10-beal-recoil/upstream/experiments/EXP-add-port-energy/check.py",
+    "experiments/EXP-q10-beal-recoil/upstream/experiments/EXP-contact-recoil/model.py",
+    "experiments/EXP-q10-beal-recoil/upstream/experiments/EXP-r130-crosscheck/r130_reference.py"
+  ],
+  "data_paths": [
+    "experiments/EXP-q10-beal-recoil/README.md",
+    "experiments/EXP-q10-beal-recoil/results/examples.json",
+    "experiments/EXP-q10-beal-recoil/results/pairs.csv",
+    "experiments/EXP-q10-beal-recoil/results/scan.csv",
+    "experiments/EXP-q10-beal-recoil/results/summary.json",
+    "experiments/EXP-q10-beal-recoil/sources.json",
+    "experiments/EXP-q10-beal-recoil/upstream/closure/PROJECTION_CLOSURE.md.txt",
+    "experiments/EXP-q10-beal-recoil/upstream/closure/README.md.txt",
+    "experiments/EXP-q10-beal-recoil/SHA256SUMS"
+  ],
+  "profiles": [
+    "fast"
+  ],
+  "observable": "Длина, числа квантов, импульс излучения, N4 и регистр носителя после двух шагов QI с отдачей в семействе (012)^N.",
+  "criterion": "Для 2193 подготовок проверены формулы через C3, C6 и C7, оба обратных шага и сохранение полных энергии и импульса. На двух входах с одинаковыми парными корреляциями получены импульсы излучения 0 и 1. Четыре файла результатов должны совпасть побайтно.",
+  "argument": "Целочисленный расчёт по сериям допусков сопоставляется со штатной именованной динамикой ToV. Полный перебор смешанных слов из 2–10 блоков, 160 перестановок с зерном 243 и семь целевых примеров. Отбор степеней при N=243 также проверяется прямым перебором.",
+  "limit": "Степенность задана условием отбора. Границы импульса относятся к выбранным регистрам, таблице middle, LIMIT=12 и второму шагу. Физическое замыкание Q10 остаётся открытым.",
+  "next_test": "Проверить достаточность тех же корреляций для прогноза на третьем шаге при фиксированных исходных регистрах.",
+  "pr_profile": "fast"
+}

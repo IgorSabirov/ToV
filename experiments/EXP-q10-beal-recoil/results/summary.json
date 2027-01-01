@@ -1,0 +1,13 @@
+{
+  "carrier_pair_shifts": 243,
+  "exhaustive": 2026,
+  "full_ring_pair_shifts": 729,
+  "permutations": 160,
+  "positive_power_parts_243": [
+    27,
+    216
+  ],
+  "reverse_steps": 4386,
+  "targeted": 7,
+  "violations": 0
+}
