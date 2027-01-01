@@ -1,0 +1,2192 @@
+{
+  "branches": {
+    "baker-width-tail-audit-20261202": "e53b5e324b602359fd89b8f77d6fbbd2ae545b27",
+    "bh1-common-scalar-source": "e46731a3bd82b535fa5a5fd8aef728fa9221441c",
+    "bh1-material-source-transfer": "3380569de1b76955c6219b0aaf9f88392a60df67",
+    "bh1-transverse-event-ranging": "7087b870108b355a5458b0b61af27d4e1ddafb29",
+    "bh1-two-energy-shell-clock": "22f31210a7c82ebecb1611c22e63bb76e52239be",
+    "boundary-channels": "e6b6ef198cca5729a5aeae5d8c092daea9f7809f",
+    "codex/q10-beal-recoil-20261217": "dbc9a431dd698c0f9db52169739b6277eb99fce3",
+    "dependabot/github_actions/actions/checkout-7.0.1": "d74b20fc8e92ab7a5e1a63c7853b783be6f3126c",
+    "dependabot/github_actions/actions/upload-artifact-7.0.2": "de59d2f103f1dbc2e9c597c083ce2dffe8bcca60",
+    "dependabot/pip/numpy-2.5.5": "a86b6a773986a75a09eb6fbaee8b3ebdad02dad0",
+    "dependabot/pip/numpy-2.6.0": "5ffa6adf040e32d619d2af1555d7071d53306d16",
+    "dependabot/pip/pyyaml-6.0.4": "cbe6f696876d258bcc8a47a3809ae541bba4e9b1",
+    "dependabot/pip/rpds-py-2026.12.2": "742179ffaf67ae6966d4d6c3729ffe1a620ff543",
+    "dependabot/pip/rpds-py-2026.9.1": "2639f68f0a9aab04872801ce3c8f393dd1ce67d6",
+    "dependabot/pip/scipy-1.18.1": "696b2ff4b827a188a3836ebe43f4ed4da5080077",
+    "docs/github-actions-node24-compatibility": "57d808d1d867847ce7782e756dcbb7d3271ab0d6",
+    "docs/r133-q02-material-transport-analysis": "62f39262d41cd5cb917676018186528c12f8b855",
+    "donor-readme-corpus-20261201": "177035bdaceeea0b3bc92e1369ec33f40c94b51e",
+    "evidence/x27-68-46497158918": "ce15418ba0520f2f9f69c7000f11dc24e047e19e",
+    "evidence/x27-74-46499651798": "e3fd8eb4aaecb6ce8b3dd5e26ff49befdd21ff49",
+    "evidence/x27-79-46502491167": "a3137f881ec793adaad4a7e4a36614bc539fa07f",
+    "evidence/x27-85-46505637713": "d3dbbd3d52a691e06598dd22534d77254cb10c3a",
+    "evidence/x27-89-46508267343": "e7ca0ba92ad35d62fe1a8501985cf6083ac95d1a",
+    "evidence/x27-92-46510167656": "bcb0c60a5fa3c2ae0e4c79cb1707a994c21cc417",
+    "evidence/x27-92-46510571574": "b1cf43e9b2cdc4b635188bff2936d78f12f6433e",
+    "evidence/x27-96-46512502225": "fe44cd4006a106a5f0fc40765a749fc49d1644ac",
+    "execution/x27-68-github": "2660718f0833fd0198eb3c572225df8026093dee",
+    "execution/x27-74-github": "99b41a14e7985dd48b1ac44248857506c51c2d87",
+    "execution/x27-79-github": "4a16e883344da49d4c24bfb061dff3c171a985d1",
+    "execution/x27-85-github": "80c9bc7b11aa9248d4f4a184f1135f96ce86cb33",
+    "execution/x27-89-github": "ec571862bf23e32307742e1308d14dbb9fb13e72",
+    "execution/x27-92-github": "69677b2ac20cbbc3e3586c89a853cb9abdf13122",
+    "execution/x27-96-github": "28f1c34d8c3b01c041d94ebe1aa92c6ba9ef2cf8",
+    "infra/automatic-work-register-20270101": "fc055409d27fe1f763309969da52a471ded033ec",
+    "intake/SRC-BT": "7e39953055763a2aebe829d83eabb9e614db9f3a",
+    "intake/SRC-PADIC-STRINGS": "f0d0f7c7d3f04764295705122c984d6dc03c0482",
+    "intake/SRC-VACUUM-2": "da29a848bf5e4adffe4ea3a87de74805ec7c9291",
+    "main": "4ecc773f3296c67bc305130e01f3ac7f0fb358db",
+    "navigation/repository-reader": "e6da0853e89bf7c4263301e48a1d67913dfe8235",
+    "q04-closed-shell-ruler": "9c138d03ac0d4e7711346ca1b30d045ec11561ff",
+    "q04-named-cut-continuation": "f599aa1fc772e6ce3a2871ae2cd249df0967d056",
+    "q04-schwarzschild-probe-clock": "155103a0fca350e78410ae1e258a3ef587f897f7",
+    "q04-shared-face-register": "830d826587088f0c5f0e25836008524b373ccb10",
+    "research/add-port-energy-source": "3c12b8af61a2263fcdeca86a4995bbe3ca8ffaba",
+    "research/ai-first-architecture-20261128": "4703a790d406b2447a4b38e3f44eded14058a045",
+    "research/ccc-null-optics": "e5b4366e139cd8da81411e17e3a89f527db07e5d",
+    "research/contacts-receiver-bbn": "1c461da40545217053ef89bcf5d3174f0bc7492b",
+    "research/event-clock-calibration": "3e1f5f68b434e95c1cdb3ddf4a6c261baef66ffd",
+    "research/figure-guard-detector-and-response": "bff26918880ae33be921eb09e8cf242e6e74ea94",
+    "research/integrity-foundation-20261130": "5b6f6a7e5f7f6361adc1554c8765865c69fb9ebf",
+    "research/mfpt-projection-closure": "9680d24f942dc6a12d944592dda4f29870eda5df",
+    "research/mirror-twin-decay-at-horizon": "76004d2051a7e1e2b5c1fdb0432846e7b97554b1",
+    "research/mirror-twin-higgs-donor": "ead547db4bce994ee2d885fd466f9a9209c687a3",
+    "research/multing-kinematic-closure-20261205": "19c763509ada7ef292db15a3d897e0ccf6fca9cc",
+    "research/null-source-jump-at-cuts": "0286c3878d3ab0326d2f72de47cb960086a5a51f",
+    "research/padic-spectral-bridge-20261204": "40e2c377e5bd975f74c9019ddfdbda8cb5e6e3c0",
+    "research/paired-shell-comparison": "f26ea72eec3ffc3be74017d041e63a5a65b8a01b",
+    "research/pion-photon-seam3-20261202": "495af8336def45770dd63be18b0b7c4cfc185fe0",
+    "research/plan-bkt-sound-width-20261130": "25999acdc2d3ced5d9c03621613e09f25524aabf",
+    "research/plan-fw-response-zero-20261130": "9dec305baaeb7bff615c7c008782275b2027d0c5",
+    "research/plan-r133-marked-spinor-20261130": "78012995ce9ca8ff3b9eae1a27f11732912b768d",
+    "research/plan-scale09-ring-port-20261130": "7f79827498eadca037e937175d5720790f1ae8fc",
+    "research/plan-su3-d4-marker-20261130": "a2541278459bc84958d0210028a9414fc3445c59",
+    "research/plan-time03-clock-transfer-20261130": "663596374943a55802c57f7d8e0f446db7128cf6",
+    "research/plan-x27-successor-readiness-20261130": "705dc926e72757cf025cb20675192323c34cda65",
+    "research/preregister-contact-and-port-readout": "869e66fd8a9b3b0d07490e159124a658054c021d",
+    "research/preregister-etaprime-contact-carrier": "80409ff6bb07e3b1bdb7287e6cf0fe52b4cb111f",
+    "research/q01-q09-internal-links": "e1d2c297daa013501a458d69f038eac315351f47",
+    "research/q01-ring-exchange": "37fbc4f8b9cdaad001c7549f753dd578933e4eaf",
+    "research/q02-bounded-seam": "246cbdf7e264871335d5d35b619077e7bd44e84f",
+    "research/q02-continuous-marginals": "ae358b966725e838c1fd1da91d90e4830f779084",
+    "research/q02-free-arrival-control": "9cb22d37d1868e3d26e079605269da5a0130dfff",
+    "research/q02-native-port-energy": "df31fcd590d5e09aa1bb1d5a948754fb269dfa9f",
+    "research/q02-receivers-next-f": "3b2d66b07389261da3becc714e42c6acbffad06d",
+    "research/q02-seam-work-register": "551dc974c35fc785419e173fbdf48f15f2e0afec",
+    "research/q02-verified-transport": "84d00b4dae420d46552afc826c206654272fdf59",
+    "research/q03-continuum-input": "307cd9a12f1ec175b15f4bba1fb1fb71fa494b54",
+    "research/q04-named-momentum-cut": "110925cc7c143d02296e43c08f63cb3805119557",
+    "research/q04-receiver-position": "00b6d0c7cafbd8fb91645b1b6a7dfce750e08b02",
+    "research/q04-return-clock": "8516cab3c3c9f03a81a799704b2a6e48260308dc",
+    "research/q04-six-port-readout": "0d72dfc1e1f6f45608e69466e17e55c37299fbef",
+    "research/q04-sol-input": "482e6ddcaf4592b8d471cb3b95673a659bd7e5f4",
+    "research/q04-two-cell-records": "d83bec6a4872843fe371c7714386aab9e25e8d3c",
+    "research/q04-two-contact-routing": "ac81888dea997e50c78bf454067f51587fc932d1",
+    "research/q05-chiral-input": "25c34c0ef89df5e63a26bc8e4c82a6cefaf289cc",
+    "research/q06-fock-input": "ed9cff11710651f302d05587172544934cd7cb8a",
+    "research/q07-sol-spectrum": "bbc7f293ac020bd2c933d25ab6aec4d15f7bbd76",
+    "research/q08-material-input": "470f1487abd2f843028c1dbf1c38caf93e5c9012",
+    "research/q09-verified-gauge-inputs": "d6e64dcdb2cfe3d9e9c16a106df13a3d9b49d1bc",
+    "research/q10-causal-seam-decision": "a8ffd2b7664fabb1fbf5e216a1af64dc35fde5f6",
+    "research/q10-clock-domain": "def6d8bd0c8393fa298683c35764d36f538a4638",
+    "research/q10-delayed-reset": "40d17ac1b28fbc980c2d78a2d8179dac621c78cb",
+    "research/q10-donors-r151": "7b26bc6b127e731a8ba435a87fb53f9d8e683559",
+    "research/q10-first-seam-delivery": "8b6923fd356b33ad8dacf53f7b6e777f5865131a",
+    "research/q10-gate-receipt": "a1b550338aa564cd39a1e2bfe00fb8bfa746f157",
+    "research/q10-i6-read": "350753eb051005d31df3a8207f50d2070bd20c30",
+    "research/q10-left-classes": "d3fe2779c299ee6ae2f6a4ba490d6a77f788f717",
+    "research/q10-left-shift": "565a3c0925689895bdae95f19efa2d28c0c09908",
+    "research/q10-local-arrival": "9c74bf845ce3d3bcde0a31acc55a4bf30a97d1f4",
+    "research/q10-lorentz-contact-clock": "f0e328a3fe389161a9533cd0d9318c08ad8e71b3",
+    "research/q10-meeting-pulse": "ce1d06d9cb8347cbe214fe7ec21240a771eb0765",
+    "research/q10-native-veto-lineage": "e61374f55671704ad5f85167862dc8bfb95ea282",
+    "research/q10-native-writer": "03aa16fcc2728172d5fcc895a223348d95073f4d",
+    "research/q10-natural-switch-four-receptions": "acd6afa9182872025cb33c64492211f676a2a252",
+    "research/q10-profile-readout": "227fcc7d82b7e4cda43b598593952ea76f329753",
+    "research/q10-q02-area-readout": "5433debe11d8096c1b58a321a318ffbc6d336d29",
+    "research/q10-q4-port-write": "2bb7b2a7cedf3b5fe1494f775d4abea9d2189a4a",
+    "research/q10-sol-axial-readout": "8fc054fde03cf10b71fc1222fd1b51d65bb5a3e3",
+    "research/q10-source-mask": "cc144336e21763254606a842494a71d8c891664e",
+    "research/q10-veto-arrival": "58873b4f2e3e2ce5f5e2bd168aa6b52222a420a4",
+    "research/qcd-de-bridge-pr118": "9f063e5b148cce8743effba3d621be155482278a",
+    "research/r113-original-fw-transfer": "fd32abe56d98d96f3e58e6ccf1d75e48a46e6a24",
+    "research/r133-common-edge-ab-20261130": "5d8f75bf6a6c2adc351cd2a50d807740297d4821",
+    "research/r133-daughter-pair-contraction": "dc2f72d4e01336118b896791b8b63d55aa4321f1",
+    "research/r133-left-daughter-seven": "baefcd38e2b77bb70f53fc55fec66b9a75216111",
+    "research/r133-left-merge-singleton": "d5d3ea982a4f9cff691efb0590381808d832f4c5",
+    "research/r133-reader-one-bit": "6d666122797f24755315bf641cc59359291debbe",
+    "research/r133-second-step-pair-20261130": "0bb3cf16553e10d52e28ab5996941487eb82bd6f",
+    "research/r133-surviving-mark-22": "c6ac02bd5f310a7d5f08512c41665d33ee2ef751",
+    "research/r133-third-local-cuts": "d69a31d96139e0cb0322a37b7818d3be71c5fb8a",
+    "research/r133-two-output-vertices-20261130": "e93bea03269e0d48ae89b4bc35beef7cb6df629e",
+    "research/raw-contact-journals": "fbff254a49bbb723b73a83330080836fadec4d95",
+    "research/reversible-recoil-carrier": "132ad76011259f86124c22cd855333df3cfd8eaf",
+    "research/review-port-projection-abundances": "7fc7684066dbcc764ef85e38bbaed8bc79299fdb",
+    "research/rotating-information-literature": "51bbede6ac5d7a19dc1b4f03617c1b7a04ad6d61",
+    "research/scalar-vacuum-phenomenology-20261205": "2e8aa377ed8bb73e38da88f60e1987d29e48ca02",
+    "research/space-donors-and-dimension": "8c3eeebe30029c9a495cbd8c12c0fef2ca83b824",
+    "research/total-source-heldout-delay": "12d32e9ab47b8a17d59454222afd97b24ee9703d",
+    "research/x27-a0-loss-experiment": "92e6ff108bcf36d41b2ef3e48fb31aee2556c351",
+    "research/x27-addressed-output": "cfb2e405beb5409e3a4feaadeaf23ab1022c7a5b",
+    "research/x27-channel-drain": "fc87f187a344667beceab538bd6f8d931e5fe5bb",
+    "research/x27-combined-kernel": "8d7eb9c77883a90aa943f79a882bb04c39ef409d",
+    "research/x27-d-buffer": "3ee4f4d8d35a24905a2af77cf80e3aa69c61b7ef",
+    "research/x27-d-ref": "dc13e6251dcdcdc39880f7a2c9ce1cd792d94296",
+    "research/x27-delayed-command": "953a33d339b4a6945becc9ce9fca6a1ed6ef3c79",
+    "research/x27-external-pulse": "518b9f81d6a21958b9c14a108ad72e8ef0d77daf",
+    "research/x27-generation-wrap": "5b1895ea31f87c91fa4ab11889673a3031354d0e",
+    "research/x27-ingress-fence": "940f522f1b76d363af6adc0d6f0334b689f3ac6b",
+    "research/x27-once-boundary": "7d26bda677cbdcf6b42e622492e1bd725c23cd83",
+    "research/x27-once-restart": "b39d95ad6c0d8ddb2860158943d2d177925f6ae0",
+    "research/x27-receiver-restart": "ec79767464a1528628fdd69fa32051b7093db1c2",
+    "research/x27-second-generation-output": "97bf723118771e84c52ebd3871f06a6156539a21",
+    "research/x27-slot-reuse": "3a4b760735cd0da6e1873af0f4845cee81e8df2d",
+    "research/x27-v051-hq-g0": "eac6088b3a49b5387df783276ff6c6eaa4c1e2f1",
+    "research/x27-writer-swap": "bb35933fe4da587e43134f1eb315cd3cd01b4fe0",
+    "space/github-donor-register": "643cac7ec93f92e03861bcaa2564ef085b46906c",
+    "tov/block-m-readme-20261201": "cf0adc8ba9b0e4e7fff27c01ea81a8b592f290f5"
+  },
+  "main": "4ecc773f3296c67bc305130e01f3ac7f0fb358db",
+  "main_commits": 70,
+  "other_branches": {
+    "docs/github-actions-node24-compatibility": {
+      "paths": [],
+      "sha": "57d808d1d867847ce7782e756dcbb7d3271ab0d6"
+    },
+    "evidence/x27-68-46497158918": {
+      "paths": [
+        "delivery"
+      ],
+      "sha": "ce15418ba0520f2f9f69c7000f11dc24e047e19e"
+    },
+    "evidence/x27-74-46499651798": {
+      "paths": [
+        "delivery"
+      ],
+      "sha": "e3fd8eb4aaecb6ce8b3dd5e26ff49befdd21ff49"
+    },
+    "evidence/x27-79-46502491167": {
+      "paths": [
+        "delivery"
+      ],
+      "sha": "a3137f881ec793adaad4a7e4a36614bc539fa07f"
+    },
+    "evidence/x27-85-46505637713": {
+      "paths": [
+        "delivery"
+      ],
+      "sha": "d3dbbd3d52a691e06598dd22534d77254cb10c3a"
+    },
+    "evidence/x27-89-46508267343": {
+      "paths": [
+        "delivery"
+      ],
+      "sha": "e7ca0ba92ad35d62fe1a8501985cf6083ac95d1a"
+    },
+    "evidence/x27-92-46510167656": {
+      "paths": [
+        "delivery"
+      ],
+      "sha": "bcb0c60a5fa3c2ae0e4c79cb1707a994c21cc417"
+    },
+    "evidence/x27-92-46510571574": {
+      "paths": [
+        "delivery"
+      ],
+      "sha": "b1cf43e9b2cdc4b635188bff2936d78f12f6433e"
+    },
+    "evidence/x27-96-46512502225": {
+      "paths": [
+        "delivery"
+      ],
+      "sha": "fe44cd4006a106a5f0fc40765a749fc49d1644ac"
+    },
+    "execution/x27-68-github": {
+      "paths": [],
+      "sha": "2660718f0833fd0198eb3c572225df8026093dee"
+    },
+    "execution/x27-74-github": {
+      "paths": [],
+      "sha": "99b41a14e7985dd48b1ac44248857506c51c2d87"
+    },
+    "execution/x27-79-github": {
+      "paths": [],
+      "sha": "4a16e883344da49d4c24bfb061dff3c171a985d1"
+    },
+    "execution/x27-85-github": {
+      "paths": [],
+      "sha": "80c9bc7b11aa9248d4f4a184f1135f96ce86cb33"
+    },
+    "execution/x27-89-github": {
+      "paths": [],
+      "sha": "ec571862bf23e32307742e1308d14dbb9fb13e72"
+    },
+    "execution/x27-92-github": {
+      "paths": [],
+      "sha": "69677b2ac20cbbc3e3586c89a853cb9abdf13122"
+    },
+    "execution/x27-96-github": {
+      "paths": [],
+      "sha": "28f1c34d8c3b01c041d94ebe1aa92c6ba9ef2cf8"
+    }
+  },
+  "pulls": {
+    "1": {
+      "base": "main",
+      "draft": false,
+      "sha": "4703a790d406b2447a4b38e3f44eded14058a045",
+      "state": "merged",
+      "title": "ARCH-001 · Девять направлений ToV и проверка динамического замыкания Q10"
+    },
+    "2": {
+      "base": "main",
+      "draft": false,
+      "sha": "5b6f6a7e5f7f6361adc1554c8765865c69fb9ebf",
+      "state": "merged",
+      "title": "CI-001 · Проверка целостности ToV и воспроизводимый опыт с 14 зарядами"
+    },
+    "3": {
+      "base": "main",
+      "draft": false,
+      "sha": "d74b20fc8e92ab7a5e1a63c7853b783be6f3126c",
+      "state": "merged",
+      "title": "Bump actions/checkout from 4.2.2 to 7.0.1"
+    },
+    "4": {
+      "base": "main",
+      "draft": false,
+      "sha": "de59d2f103f1dbc2e9c597c083ce2dffe8bcca60",
+      "state": "merged",
+      "title": "Bump actions/upload-artifact from 4.6.2 to 7.0.2"
+    },
+    "5": {
+      "base": "main",
+      "draft": false,
+      "sha": "faf856d034d7b08ef98802e0cd1746047942d4f1",
+      "state": "merged",
+      "title": "Bump typing-extensions from 4.15.0 to 4.16.0"
+    },
+    "6": {
+      "base": "main",
+      "draft": false,
+      "sha": "cbe6f696876d258bcc8a47a3809ae541bba4e9b1",
+      "state": "merged",
+      "title": "Bump pyyaml from 6.0.3 to 6.0.4"
+    },
+    "7": {
+      "base": "main",
+      "draft": false,
+      "sha": "561ced76da7bcf35254a72fd0ba8402cf07e98dd",
+      "state": "merged",
+      "title": "Bump attrs from 25.4.0 to 26.1.0"
+    },
+    "8": {
+      "base": "main",
+      "draft": false,
+      "sha": "2639f68f0a9aab04872801ce3c8f393dd1ce67d6",
+      "state": "merged",
+      "title": "Bump rpds-py from 0.30.0 to 2026.9.1"
+    },
+    "9": {
+      "base": "main",
+      "draft": false,
+      "sha": "3e1f5f68b434e95c1cdb3ddf4a6c261baef66ffd",
+      "state": "merged",
+      "title": "От шага ADD к физическим часам: шесть подходов и проверка длительности"
+    },
+    "10": {
+      "base": "main",
+      "draft": false,
+      "paths": [
+        "closure/EVENT_CLOCK.md"
+      ],
+      "sha": "e6da0853e89bf7c4263301e48a1d67913dfe8235",
+      "state": "open",
+      "title": "Навигация ToV для внешнего читателя по теме и по ID"
+    },
+    "11": {
+      "base": "main",
+      "draft": false,
+      "sha": "def6d8bd0c8393fa298683c35764d36f538a4638",
+      "state": "merged",
+      "title": "Q10: срезы ADD, задержка прибора и полный возврат"
+    },
+    "12": {
+      "base": "main",
+      "draft": false,
+      "sha": "e5b4366e139cd8da81411e17e3a89f527db07e5d",
+      "state": "merged",
+      "title": "CCC+TL и нулевой конус: фокусировка материей в t и τ"
+    },
+    "13": {
+      "base": "main",
+      "draft": false,
+      "sha": "3c12b8af61a2263fcdeca86a4995bbe3ca8ffaba",
+      "state": "merged",
+      "title": "Именованные порты ADD: поток, цена параллельных слияний и предел для Глаубера"
+    },
+    "14": {
+      "base": "main",
+      "draft": false,
+      "sha": "1c461da40545217053ef89bcf5d3174f0bc7492b",
+      "state": "merged",
+      "title": "Автономные контакты ADD, задержка материального луча и обратная связь BBN"
+    },
+    "15": {
+      "base": "main",
+      "draft": false,
+      "sha": "7fc7684066dbcc764ef85e38bbaed8bc79299fdb",
+      "state": "merged",
+      "title": "Проверить по рецензии проекцию портов ADD, задержку приёмника и отклик обилий"
+    },
+    "16": {
+      "base": "main",
+      "draft": false,
+      "sha": "bff26918880ae33be921eb09e8cf242e6e74ea94",
+      "state": "merged",
+      "title": "Проверить по рецензии #15 движение приёмника, чувствительность срезов и исходники рисунка 16"
+    },
+    "17": {
+      "base": "main",
+      "draft": false,
+      "sha": "132ad76011259f86124c22cd855333df3cfd8eaf",
+      "state": "merged",
+      "title": "Построить обратимый носитель отдачи для именованного контакта ADD"
+    },
+    "18": {
+      "base": "main",
+      "draft": false,
+      "sha": "f26ea72eec3ffc3be74017d041e63a5a65b8a01b",
+      "state": "merged",
+      "title": "Сравнить чистое поглощение и исходную таблицу на одном носителе отдачи"
+    },
+    "19": {
+      "base": "main",
+      "draft": false,
+      "sha": "12d32e9ab47b8a17d59454222afd97b24ee9703d",
+      "state": "merged",
+      "title": "Связать полную проекцию двух состояний ADD с задержкой отдельного луча"
+    },
+    "20": {
+      "base": "main",
+      "draft": false,
+      "sha": "0286c3878d3ab0326d2f72de47cb960086a5a51f",
+      "state": "merged",
+      "title": "Проверить задержку при скачке источника на трёх срезах ADD"
+    },
+    "21": {
+      "base": "main",
+      "draft": false,
+      "sha": "869e66fd8a9b3b0d07490e159124a658054c021d",
+      "state": "merged",
+      "title": "Предсказать J по заранее зарегистрированным срезу и направлению выходов (5,5)"
+    },
+    "22": {
+      "base": "main",
+      "draft": false,
+      "sha": "fbff254a49bbb723b73a83330080836fadec4d95",
+      "state": "merged",
+      "title": "Проверка двух сырых журналов для опыта (5,5)"
+    },
+    "23": {
+      "base": "main",
+      "draft": false,
+      "paths": [
+        "experiments/EXP-scale09-ring-port",
+        "provenance/SRC-SCALE09-LAB"
+      ],
+      "sha": "7f79827498eadca037e937175d5720790f1ae8fc",
+      "state": "open",
+      "title": "SCALE-09-LAB · Измерить спектр и портовые веса кольца 6+1"
+    },
+    "24": {
+      "base": "main",
+      "draft": false,
+      "paths": [
+        "experiments/EXP-su3-d4-marker",
+        "provenance/SRC-SU3-D4",
+        "provenance/SRC-SU3-MARKER",
+        "results/RUN-20261130-377588e2c78c"
+      ],
+      "sha": "a2541278459bc84958d0210028a9414fc3445c59",
+      "state": "open",
+      "title": "R135 · Измерить D₄ в SU(3) и проверить графовый маркер"
+    },
+    "25": {
+      "base": "main",
+      "draft": false,
+      "sha": "25999acdc2d3ced5d9c03621613e09f25524aabf",
+      "state": "merged",
+      "title": "E55 · Проверить ширину второго звука в двух коробках ³⁹K"
+    },
+    "26": {
+      "base": "main",
+      "draft": false,
+      "sha": "663596374943a55802c57f7d8e0f446db7128cf6",
+      "state": "merged",
+      "title": "TIME-03 · Проверить перенос длительности между автономными часами"
+    },
+    "27": {
+      "base": "main",
+      "draft": false,
+      "sha": "78012995ce9ca8ff3b9eae1a27f11732912b768d",
+      "state": "merged",
+      "title": "R133 T3/T4 · Сравнить перенос спинора через исчезающую вершину"
+    },
+    "28": {
+      "base": "main",
+      "draft": false,
+      "sha": "705dc926e72757cf025cb20675192323c34cda65",
+      "state": "merged",
+      "title": "X27/U010 · Проследить использование записи и готовность следующего носителя"
+    },
+    "29": {
+      "base": "main",
+      "draft": false,
+      "paths": [
+        "experiments/EXP-fw-response-zero",
+        "provenance/SRC-FW-BLOCK24"
+      ],
+      "sha": "9dec305baaeb7bff615c7c008782275b2027d0c5",
+      "state": "open",
+      "title": "Block 24 · Проверить слежение нуля отклика за точкой Фридриха–Винтгена"
+    },
+    "30": {
+      "base": "main",
+      "draft": false,
+      "sha": "7b26bc6b127e731a8ba435a87fb53f9d8e683559",
+      "state": "merged",
+      "title": "Q10 · установить границы доноров и воспроизвести порядок и длительности R151"
+    },
+    "31": {
+      "base": "main",
+      "draft": false,
+      "sha": "eac6088b3a49b5387df783276ff6c6eaa4c1e2f1",
+      "state": "merged",
+      "title": "X27 v0.5.1 · Контрпример G0 и четыре разбиения H-Q"
+    },
+    "32": {
+      "base": "main",
+      "draft": false,
+      "sha": "5d8f75bf6a6c2adc351cd2a50d807740297d4821",
+      "state": "merged",
+      "title": "R133 · Две реализации на общем уточнении AB и ограничение для физической вершины"
+    },
+    "33": {
+      "base": "main",
+      "draft": false,
+      "sha": "e93bea03269e0d48ae89b4bc35beef7cb6df629e",
+      "state": "merged",
+      "title": "R133 · Активное кодирование через две соседние вершины после Q"
+    },
+    "34": {
+      "base": "main",
+      "draft": false,
+      "sha": "92e6ff108bcf36d41b2ef3e48fb31aee2556c351",
+      "state": "merged",
+      "title": "X27 после A0 · явный отказ и происхождение нового аппарата D"
+    },
+    "35": {
+      "base": "main",
+      "draft": false,
+      "paths": [
+        "experiments/EXP-r133-second-step-pair",
+        "experiments/EXP-r133-two-output-vertices",
+        "results/RUN-20261130-fb8072672b8d"
+      ],
+      "sha": "0bb3cf16553e10d52e28ab5996941487eb82bd6f",
+      "state": "open",
+      "title": "R133 · Второй F: смена кода на p′, J(m,q′) без повторной подготовки"
+    },
+    "36": {
+      "base": "main",
+      "draft": false,
+      "sha": "8d7eb9c77883a90aa943f79a882bb04c39ef409d",
+      "state": "merged",
+      "title": "X27 · Проверка объединённого ядра с отказом и локальным изготовлением"
+    },
+    "37": {
+      "base": "main",
+      "draft": false,
+      "sha": "80409ff6bb07e3b1bdb7287e6cf0fe52b4cb111f",
+      "state": "merged",
+      "title": "Один кандидат до луча: π⁺π⁻γ → η′ и перенос на (3,3)"
+    },
+    "38": {
+      "base": "research/r133-second-step-pair-20261130",
+      "draft": false,
+      "paths": [
+        "experiments/EXP-r133-second-step-pair",
+        "experiments/EXP-r133-two-output-vertices",
+        "results/RUN-20261130-fb8072672b8d"
+      ],
+      "sha": "62f39262d41cd5cb917676018186528c12f8b855",
+      "state": "open",
+      "title": "Q-02 · Что R133 устанавливает о переносе материи на меняющемся графе"
+    },
+    "39": {
+      "base": "research/plan-fw-response-zero-20261130",
+      "draft": false,
+      "paths": [
+        "experiments/EXP-fw-response-zero",
+        "provenance/SRC-FW-BLOCK24"
+      ],
+      "sha": "fd32abe56d98d96f3e58e6ccf1d75e48a46e6a24",
+      "state": "open",
+      "title": "R113 · Перенос FW и нуль отклика исходного закона сил 22–23"
+    },
+    "40": {
+      "base": "docs/r133-q02-material-transport-analysis",
+      "draft": false,
+      "paths": [
+        "experiments/EXP-r133-second-step-pair",
+        "experiments/EXP-r133-surviving-mark",
+        "experiments/EXP-r133-two-output-vertices",
+        "results/RUN-20261130-41ce17206b37",
+        "results/RUN-20261130-fb8072672b8d"
+      ],
+      "sha": "c6ac02bd5f310a7d5f08512c41665d33ee2ef751",
+      "state": "open",
+      "title": "R133 · Сохраняющийся узел на втором F: 19 согласований и 3 расхождения имён"
+    },
+    "41": {
+      "base": "main",
+      "draft": false,
+      "sha": "f0e328a3fe389161a9533cd0d9318c08ad8e71b3",
+      "state": "merged",
+      "title": "Q10 · Один источник, два шва и одни часы в движущихся системах"
+    },
+    "42": {
+      "base": "main",
+      "draft": false,
+      "sha": "7d26bda677cbdcf6b42e622492e1bd725c23cd83",
+      "state": "merged",
+      "title": "X27 · Граница выдачи D.once при 4F/5F и повторный расчёт H-Q/G0"
+    },
+    "43": {
+      "base": "research/r133-surviving-mark-22",
+      "draft": false,
+      "paths": [
+        "experiments/EXP-r133-daughter-pair",
+        "experiments/EXP-r133-second-step-pair",
+        "experiments/EXP-r133-surviving-mark",
+        "experiments/EXP-r133-two-output-vertices",
+        "results/RUN-20261130-41ce17206b37",
+        "results/RUN-20261130-9c4622f965e3",
+        "results/RUN-20261130-fb8072672b8d"
+      ],
+      "sha": "dc2f72d4e01336118b896791b8b63d55aa4321f1",
+      "state": "open",
+      "title": "R133 · Два грубых потомка в одном тонком узле: 3 исправления и 19 сохранённых допусков"
+    },
+    "44": {
+      "base": "research/r133-daughter-pair-contraction",
+      "draft": false,
+      "paths": [
+        "experiments/EXP-r133-daughter-pair",
+        "experiments/EXP-r133-left-daughter",
+        "experiments/EXP-r133-second-step-pair",
+        "experiments/EXP-r133-surviving-mark",
+        "experiments/EXP-r133-two-output-vertices",
+        "results/RUN-20261130-29c09869aea5",
+        "results/RUN-20261130-41ce17206b37",
+        "results/RUN-20261130-9c4622f965e3",
+        "results/RUN-20261130-fb8072672b8d"
+      ],
+      "sha": "baefcd38e2b77bb70f53fc55fec66b9a75216111",
+      "state": "open",
+      "title": "R133 · Семь расщеплений отмеченного узла: левая дочь и правый контроль"
+    },
+    "45": {
+      "base": "main",
+      "draft": false,
+      "sha": "bb35933fe4da587e43134f1eb315cd3cd01b4fe0",
+      "state": "merged",
+      "title": "X27 · Кто завершает запись D.once после замены W"
+    },
+    "46": {
+      "base": "research/r133-left-daughter-seven",
+      "draft": false,
+      "paths": [
+        "experiments/EXP-r133-daughter-pair",
+        "experiments/EXP-r133-left-daughter",
+        "experiments/EXP-r133-left-merge",
+        "experiments/EXP-r133-second-step-pair",
+        "experiments/EXP-r133-surviving-mark",
+        "experiments/EXP-r133-two-output-vertices",
+        "results/RUN-20261130-1f984ba5e39d",
+        "results/RUN-20261130-29c09869aea5",
+        "results/RUN-20261130-41ce17206b37",
+        "results/RUN-20261130-9c4622f965e3",
+        "results/RUN-20261130-a26851e42c0e",
+        "results/RUN-20261130-fb8072672b8d"
+      ],
+      "sha": "d5d3ea982a4f9cff691efb0590381808d832f4c5",
+      "state": "open",
+      "title": "R133 · Левое слияние и полный охват 32 приготовлений на втором F"
+    },
+    "47": {
+      "base": "main",
+      "draft": false,
+      "sha": "3ee4f4d8d35a24905a2af77cf80e3aa69c61b7ef",
+      "state": "merged",
+      "title": "X27 · Точная запись D.once через носитель D.buf после завершения старого процесса"
+    },
+    "48": {
+      "base": "research/r133-left-merge-singleton",
+      "draft": false,
+      "paths": [
+        "experiments/EXP-r133-daughter-pair",
+        "experiments/EXP-r133-left-daughter",
+        "experiments/EXP-r133-left-merge",
+        "experiments/EXP-r133-second-step-pair",
+        "experiments/EXP-r133-surviving-mark",
+        "experiments/EXP-r133-third-local-cuts",
+        "experiments/EXP-r133-two-output-vertices",
+        "results/RUN-20261130-1f984ba5e39d",
+        "results/RUN-20261130-29c09869aea5",
+        "results/RUN-20261130-41ce17206b37",
+        "results/RUN-20261130-8485ff977777",
+        "results/RUN-20261130-9c4622f965e3",
+        "results/RUN-20261130-a26851e42c0e",
+        "results/RUN-20261130-fb8072672b8d"
+      ],
+      "sha": "d69a31d96139e0cb0322a37b7818d3be71c5fb8a",
+      "state": "open",
+      "title": "R133: единое локальное продолжение 32 выходов на третий F"
+    },
+    "49": {
+      "base": "main",
+      "draft": false,
+      "sha": "dc13e6251dcdcdc39880f7a2c9ce1cd792d94296",
+      "state": "merged",
+      "title": "X27 · Проверка родителя D.once по независимой записи D.ref"
+    },
+    "50": {
+      "base": "research/r133-third-local-cuts",
+      "draft": false,
+      "paths": [
+        "experiments/EXP-r133-daughter-pair",
+        "experiments/EXP-r133-left-daughter",
+        "experiments/EXP-r133-left-merge",
+        "experiments/EXP-r133-reader-one-bit",
+        "experiments/EXP-r133-second-step-pair",
+        "experiments/EXP-r133-surviving-mark",
+        "experiments/EXP-r133-third-local-cuts",
+        "experiments/EXP-r133-two-output-vertices",
+        "results/RUN-20261130-1f984ba5e39d",
+        "results/RUN-20261130-29c09869aea5",
+        "results/RUN-20261130-41ce17206b37",
+        "results/RUN-20261130-8485ff977777",
+        "results/RUN-20261130-9c4622f965e3",
+        "results/RUN-20261130-a26851e42c0e",
+        "results/RUN-20261130-cbf193aa30a2",
+        "results/RUN-20261130-fb8072672b8d"
+      ],
+      "sha": "6d666122797f24755315bf641cc59359291debbe",
+      "state": "open",
+      "title": "R133: формула двух имён, 512 новых колец и предел одного бита"
+    },
+    "51": {
+      "base": "main",
+      "draft": false,
+      "sha": "8c3eeebe30029c9a495cbd8c12c0fef2ca83b824",
+      "state": "merged",
+      "title": "Пространство ToV · 18 доноров, метрика кольца и проверка размерности"
+    },
+    "52": {
+      "base": "main",
+      "draft": false,
+      "sha": "b39d95ad6c0d8ddb2860158943d2d177925f6ae0",
+      "state": "merged",
+      "title": "X27 · Однократность выдачи D.once при остановке W"
+    },
+    "53": {
+      "base": "main",
+      "draft": false,
+      "paths": [
+        "closure/Q10_CAUSAL_SEAM.md",
+        "closure/Q10_LORENTZ.md",
+        "experiments/EXP-q10-causal-seam",
+        "results/RUN-20261130-9076d5be67c2"
+      ],
+      "sha": "a8ffd2b7664fabb1fbf5e216a1af64dc35fde5f6",
+      "state": "open",
+      "title": "Q10 · Когда первый шов получает причинно достаточные данные"
+    },
+    "54": {
+      "base": "main",
+      "draft": false,
+      "sha": "518b9f81d6a21958b9c14a108ad72e8ef0d77daf",
+      "state": "merged",
+      "title": "X27 · Сколько внешних импульсов даёт одна квитанция D.once"
+    },
+    "55": {
+      "base": "main",
+      "draft": false,
+      "paths": [
+        "closure/Q10_LORENTZ.md",
+        "closure/Q10_NATIVE_VETO.md",
+        "experiments/EXP-q10-veto-lineage",
+        "results/RUN-20261130-504749fed438"
+      ],
+      "sha": "e61374f55671704ad5f85167862dc8bfb95ea282",
+      "state": "open",
+      "title": "Q10 · Нативная предыстория левого шва и путь правого запрета"
+    },
+    "56": {
+      "base": "main",
+      "draft": false,
+      "sha": "acd6afa9182872025cb33c64492211f676a2a252",
+      "state": "merged",
+      "title": "Q10 · Именованный срез (1,1) и четыре отметки независимого зонда"
+    },
+    "57": {
+      "base": "main",
+      "draft": false,
+      "sha": "643cac7ec93f92e03861bcaa2564ef085b46906c",
+      "state": "merged",
+      "title": "Пространство ToV · Код и данные доноров, проверка геометрии кольца"
+    },
+    "58": {
+      "base": "main",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-q02-frame-transport",
+        "results/RUN-20261130-0e45d246a59f",
+        "results/RUN-20261130-9d0bedfee5b0"
+      ],
+      "sha": "84d00b4dae420d46552afc826c206654272fdf59",
+      "state": "open",
+      "title": "Q02 → Q10 · Именованный перенос поля и материи как проверенный вход"
+    },
+    "59": {
+      "base": "main",
+      "draft": false,
+      "sha": "cfb2e405beb5409e3a4feaadeaf23ab1022c7a5b",
+      "state": "merged",
+      "title": "X27 · Адресуемый след действия после остановки до записи ID"
+    },
+    "60": {
+      "base": "main",
+      "draft": false,
+      "sha": "9c74bf845ce3d3bcde0a31acc55a4bf30a97d1f4",
+      "state": "merged",
+      "title": "Q10 · Когда встречный порт регистрирует приход на двух и трёх рёбрах"
+    },
+    "61": {
+      "base": "main",
+      "draft": false,
+      "sha": "37fbc4f8b9cdaad001c7549f753dd578933e4eaf",
+      "state": "merged",
+      "title": "Q‑01 · Модель кольца и носитель двух квантов при перестройке"
+    },
+    "62": {
+      "base": "main",
+      "draft": false,
+      "paths": [
+        "closure/EVENT_CLOCK.md",
+        "experiments/EXP-q04-sol-control",
+        "results/RUN-20261130-b16829ba97a5"
+      ],
+      "sha": "482e6ddcaf4592b8d471cb3b95673a659bd7e5f4",
+      "state": "open",
+      "title": "Q04 → Q10. Модель на фиксированном Sol и передача проверенных данных"
+    },
+    "63": {
+      "base": "research/q10-native-veto-lineage",
+      "draft": false,
+      "paths": [
+        "closure/Q10_LORENTZ.md",
+        "closure/Q10_NATIVE_VETO.md",
+        "closure/Q10_SEAM_DELIVERY.md",
+        "experiments/EXP-q10-seam-delivery",
+        "experiments/EXP-q10-veto-lineage",
+        "results/RUN-20261130-0b09e6ea8156",
+        "results/RUN-20261130-504749fed438"
+      ],
+      "sha": "8b6923fd356b33ad8dacf53f7b6e777f5865131a",
+      "state": "open",
+      "title": "Q10 · Когда левый шов получает решение при поздней смене правого импульса"
+    },
+    "64": {
+      "base": "main",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-q03-address-duration",
+        "experiments/EXP-q03-before-i4",
+        "experiments/EXP-q03-collision-counters",
+        "experiments/EXP-q03-crossed-a1",
+        "experiments/EXP-q03-crossed-arc",
+        "experiments/EXP-q03-marked-circle",
+        "experiments/EXP-q03-moving-boundary-flux",
+        "experiments/EXP-q03-paired-distance",
+        "experiments/EXP-q03-right-a1",
+        "experiments/EXP-q03-source23",
+        "experiments/EXP-q03-split-conductance",
+        "experiments/EXP-q03-split-pulse",
+        "experiments/EXP-q03-split-reservoir",
+        "experiments/EXP-q03-two-point",
+        "provenance/SRC-Q03-INCIDENCE",
+        "provenance/SRC-Q03-ROUTING",
+        "provenance/SRC-Q03-SCALE",
+        "results/RUN-20261130-068e9d8cfc5e",
+        "results/RUN-20261130-0b1da6052331",
+        "results/RUN-20261130-0b43aeba94cf",
+        "results/RUN-20261130-0db8593b4336",
+        "results/RUN-20261130-15824a9acfab",
+        "results/RUN-20261130-1961fc486b77",
+        "results/RUN-20261130-2f1e65de0dfb",
+        "results/RUN-20261130-33e3a854a71d",
+        "results/RUN-20261130-34c64bc0cfeb",
+        "results/RUN-20261130-37b242b888a1",
+        "results/RUN-20261130-5f0cbe49f2af",
+        "results/RUN-20261130-62a169ca8033",
+        "results/RUN-20261130-7011f1488643",
+        "results/RUN-20261130-702d4b119b86",
+        "results/RUN-20261130-740d2e957e73",
+        "results/RUN-20261130-74dd9ef5b42d",
+        "results/RUN-20261130-7aaf88211091",
+        "results/RUN-20261130-810180ce6a8e",
+        "results/RUN-20261130-84de9057405f",
+        "results/RUN-20261130-88a7b1f37469",
+        "results/RUN-20261130-8a3ee6c73be4",
+        "results/RUN-20261130-8adfefe4cb6b",
+        "results/RUN-20261130-97ec4d21bd37",
+        "results/RUN-20261130-a358ec3bf46f",
+        "results/RUN-20261130-a97809c4d6e4",
+        "results/RUN-20261130-aab26576586f",
+        "results/RUN-20261130-b15bf1e9d369",
+        "results/RUN-20261130-b1c15a7d91a5",
+        "results/RUN-20261130-b1ffb00d3de9",
+        "results/RUN-20261130-be33720b92ca",
+        "results/RUN-20261130-c021d62c1675",
+        "results/RUN-20261130-ce6920661cc0",
+        "results/RUN-20261130-d136a32e2d2c",
+        "results/RUN-20261130-e221aec14a62",
+        "results/RUN-20261130-e5781c78828a",
+        "results/RUN-20261130-f3091782e913",
+        "results/RUN-20261130-f57aebfe9d2b"
+      ],
+      "sha": "307cd9a12f1ec175b15f4bba1fb1fb71fa494b54",
+      "state": "open",
+      "title": "Q03 → Q10 · Спектральный интервал и независимое расстояние на том же кольце"
+    },
+    "65": {
+      "base": "main",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-q05-chiral-sector",
+        "experiments/EXP-q05-detuning-reversal",
+        "experiments/EXP-q05-detuning-window",
+        "experiments/EXP-q05-readout-window",
+        "experiments/EXP-q05-reversal-time",
+        "experiments/EXP-q05-sector-transport",
+        "experiments/EXP-q05-squared-contact",
+        "experiments/EXP-q05-two-contact-switch",
+        "experiments/EXP-q05-weak-contact",
+        "provenance/SRC-R143-CHIRAL",
+        "results/RUN-20261130-36412c72129f",
+        "results/RUN-20261130-3815ebde4f2b",
+        "results/RUN-20261130-3a4faa595b85",
+        "results/RUN-20261130-5561eb0cc902",
+        "results/RUN-20261130-5e145e1c606a",
+        "results/RUN-20261130-7e389a4a7779",
+        "results/RUN-20261130-907a243d4038",
+        "results/RUN-20261130-91bea25825b5",
+        "results/RUN-20261130-dc3fc2d27cb0",
+        "results/RUN-20261130-e84b5fa4a560"
+      ],
+      "sha": "25c34c0ef89df5e63a26bc8e4c82a6cefaf289cc",
+      "state": "open",
+      "title": "Q05 → Q10. Нулевые моды, локальное чтение и перенос между секторами"
+    },
+    "66": {
+      "base": "main",
+      "draft": false,
+      "sha": "ce1d06d9cb8347cbe214fe7ec21240a771eb0765",
+      "state": "merged",
+      "title": "Q10 · Излучение и длительность воздействия в узле встречи"
+    },
+    "67": {
+      "base": "research/q04-sol-input",
+      "draft": false,
+      "paths": [
+        "closure/EVENT_CLOCK.md",
+        "experiments/EXP-q04-sol-control",
+        "experiments/EXP-q10-sol-axial",
+        "provenance/SRC-SOL-EKG",
+        "results/RUN-20261130-77bd160189bf",
+        "results/RUN-20261130-b16829ba97a5"
+      ],
+      "sha": "8fc054fde03cf10b71fc1222fd1b51d65bb5a3e3",
+      "state": "open",
+      "title": "Q10. Осевой отклик Sol на два давления при общей начальной геометрии"
+    },
+    "68": {
+      "base": "main",
+      "draft": false,
+      "sha": "97bf723118771e84c52ebd3871f06a6156539a21",
+      "state": "merged",
+      "title": "X27 · Вторая пара работ на тех же выходах"
+    },
+    "69": {
+      "base": "research/q10-first-seam-delivery",
+      "draft": false,
+      "paths": [
+        "closure/Q10_LORENTZ.md",
+        "closure/Q10_NATIVE_VETO.md",
+        "closure/Q10_SEAM_DELIVERY.md",
+        "closure/Q10_VETO_ARRIVAL.md",
+        "experiments/EXP-q10-local-arrival",
+        "experiments/EXP-q10-seam-delivery",
+        "experiments/EXP-q10-veto-arrival",
+        "experiments/EXP-q10-veto-lineage",
+        "results/RUN-20261130-0b09e6ea8156",
+        "results/RUN-20261130-504749fed438",
+        "results/RUN-20261130-5c9af103c211"
+      ],
+      "sha": "58873b4f2e3e2ce5f5e2bd168aa6b52222a420a4",
+      "state": "open",
+      "title": "Q10 · Приход правого допуска на Q₂ и два разных срока у исходного левого прибора"
+    },
+    "70": {
+      "base": "main",
+      "draft": false,
+      "sha": "227fcc7d82b7e4cda43b598593952ea76f329753",
+      "state": "merged",
+      "title": "Q10 — различение трёх профилей воздействия по четырём отметкам при общей конечной площади"
+    },
+    "71": {
+      "base": "research/q02-verified-transport",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-q02-frame-transport",
+        "experiments/EXP-q02-paired-orientation",
+        "experiments/EXP-q10-q02-area",
+        "results/RUN-20261130-0e45d246a59f",
+        "results/RUN-20261130-58dcfb09dc2d",
+        "results/RUN-20261130-9d0bedfee5b0",
+        "results/RUN-20261130-db92b853938b",
+        "results/RUN-20261130-e1047a27a01e"
+      ],
+      "sha": "5433debe11d8096c1b58a321a318ffbc6d336d29",
+      "state": "open",
+      "title": "Q10 · Площадь на двух именованных приготовлениях Q02 и знак отклика"
+    },
+    "72": {
+      "base": "research/q10-sol-axial-readout",
+      "draft": false,
+      "paths": [
+        "closure/EVENT_CLOCK.md",
+        "experiments/EXP-q04-named-cut",
+        "experiments/EXP-q04-sol-control",
+        "experiments/EXP-q10-sol-axial",
+        "provenance/SRC-SOL-EKG",
+        "results/RUN-20261130-121e3f1a1382",
+        "results/RUN-20261130-77bd160189bf",
+        "results/RUN-20261130-b16829ba97a5"
+      ],
+      "sha": "110925cc7c143d02296e43c08f63cb3805119557",
+      "state": "open",
+      "title": "Q04 → Q10. Именованный разрез, перенос импульса и отдача контакта"
+    },
+    "73": {
+      "base": "research/q10-veto-arrival",
+      "draft": false,
+      "paths": [
+        "closure/Q10_LORENTZ.md",
+        "closure/Q10_NATIVE_VETO.md",
+        "closure/Q10_Q4_PORT_WRITE.md",
+        "closure/Q10_SEAM_DELIVERY.md",
+        "closure/Q10_VETO_ARRIVAL.md",
+        "experiments/EXP-q10-local-arrival",
+        "experiments/EXP-q10-q4-port-write",
+        "experiments/EXP-q10-seam-delivery",
+        "experiments/EXP-q10-veto-arrival",
+        "experiments/EXP-q10-veto-lineage",
+        "results/RUN-20261130-0b09e6ea8156",
+        "results/RUN-20261130-38d5764ee168",
+        "results/RUN-20261130-504749fed438",
+        "results/RUN-20261130-5c9af103c211"
+      ],
+      "sha": "2bb7b2a7cedf3b5fe1494f775d4abea9d2189a4a",
+      "state": "open",
+      "title": "Q10 · Исходный прибор читает правый допуск на Q₄ после условной записи на Q₂"
+    },
+    "74": {
+      "base": "main",
+      "draft": false,
+      "sha": "953a33d339b4a6945becc9ce9fca6a1ed6ef3c79",
+      "state": "merged",
+      "title": "X27 · Запоздалая команда после смены поколения"
+    },
+    "75": {
+      "base": "research/q10-q02-area-readout",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-q02-frame-transport",
+        "experiments/EXP-q02-paired-orientation",
+        "experiments/EXP-q02-port-energy",
+        "experiments/EXP-q10-q02-area",
+        "provenance/SRC-R133-PORT-ENERGY",
+        "results/RUN-20261130-0e45d246a59f",
+        "results/RUN-20261130-58dcfb09dc2d",
+        "results/RUN-20261130-63c520961be8",
+        "results/RUN-20261130-9d0bedfee5b0",
+        "results/RUN-20261130-db92b853938b",
+        "results/RUN-20261130-e1047a27a01e",
+        "results/RUN-20261130-e6d2f887e7a9"
+      ],
+      "sha": "df31fcd590d5e09aa1bb1d5a948754fb269dfa9f",
+      "state": "open",
+      "title": "Q02 → Q10 · Энергия мод R133 и поток после возврата в отмеченный узел"
+    },
+    "76": {
+      "base": "main",
+      "draft": false,
+      "sha": "bbc7f293ac020bd2c933d25ab6aec4d15f7bbd76",
+      "state": "merged",
+      "title": "Q07 → Q10. Спектр одной орбиты Sol и частота после одной калибровки"
+    },
+    "77": {
+      "base": "research/q10-q4-port-write",
+      "draft": false,
+      "paths": [
+        "closure/Q10_LORENTZ.md",
+        "closure/Q10_NATIVE_VETO.md",
+        "closure/Q10_Q4_PORT_WRITE.md",
+        "closure/Q10_SEAM_DELIVERY.md",
+        "closure/Q10_SOURCE_MASK.md",
+        "closure/Q10_VETO_ARRIVAL.md",
+        "experiments/EXP-q10-local-arrival",
+        "experiments/EXP-q10-q4-port-write",
+        "experiments/EXP-q10-seam-delivery",
+        "experiments/EXP-q10-source-mask",
+        "experiments/EXP-q10-veto-arrival",
+        "experiments/EXP-q10-veto-lineage",
+        "results/RUN-20261130-0b09e6ea8156",
+        "results/RUN-20261130-2ac7dcd5a80d",
+        "results/RUN-20261130-38d5764ee168",
+        "results/RUN-20261130-504749fed438",
+        "results/RUN-20261130-5c9af103c211"
+      ],
+      "sha": "cc144336e21763254606a842494a71d8c891664e",
+      "state": "open",
+      "title": "Q10 · Штатный a₂ атома 5 доставляет признак допуска на Q₁ при одинаковой чётности"
+    },
+    "78": {
+      "base": "main",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-q06-calibrated-exchange",
+        "experiments/EXP-q06-coherent-port-memory",
+        "experiments/EXP-q06-fock-exchange",
+        "experiments/EXP-q06-native-phase-echo",
+        "experiments/EXP-q06-native-phase-trigger",
+        "experiments/EXP-q06-native-radius",
+        "experiments/EXP-q06-register-contact",
+        "provenance/SRC-R132-FOCK",
+        "results/RUN-20261130-01ee661563c2",
+        "results/RUN-20261130-244fa4f4602c",
+        "results/RUN-20261130-34637baf58da",
+        "results/RUN-20261130-368811e0aa4c",
+        "results/RUN-20261130-3a2f2273877d",
+        "results/RUN-20261130-40db4b0721d7",
+        "results/RUN-20261130-66e38d0b335c",
+        "results/RUN-20261130-785d811fdfac",
+        "results/RUN-20261130-7a61cd530a41",
+        "results/RUN-20261130-8e0dc0176c8b",
+        "results/RUN-20261130-b2f76a1e3750",
+        "results/RUN-20261130-c570f1f94924",
+        "results/RUN-20261130-caf77e8e49a3",
+        "results/RUN-20261130-de7be8038e09"
+      ],
+      "sha": "ed9cff11710651f302d05587172544934cd7cb8a",
+      "state": "open",
+      "title": "Q06 → Q10 · Заполнение, перестройка кольца и знак именованного обмена"
+    },
+    "79": {
+      "base": "main",
+      "draft": false,
+      "sha": "5b1895ea31f87c91fa4ab11889673a3031354d0e",
+      "state": "merged",
+      "title": "X27 · Оборот метки поколения и происхождение импульса"
+    },
+    "80": {
+      "base": "research/q02-native-port-energy",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-q02-frame-transport",
+        "experiments/EXP-q02-paired-orientation",
+        "experiments/EXP-q02-port-energy",
+        "experiments/EXP-q02-receiver-rewrite",
+        "experiments/EXP-q10-q02-area",
+        "provenance/SRC-R133-PORT-ENERGY",
+        "results/RUN-20261130-0e45d246a59f",
+        "results/RUN-20261130-502adbb988cd",
+        "results/RUN-20261130-58dcfb09dc2d",
+        "results/RUN-20261130-63c520961be8",
+        "results/RUN-20261130-9d0bedfee5b0",
+        "results/RUN-20261130-db92b853938b",
+        "results/RUN-20261130-e1047a27a01e",
+        "results/RUN-20261130-e6d2f887e7a9",
+        "results/RUN-20261130-e9f9532615c4"
+      ],
+      "sha": "3b2d66b07389261da3becc714e42c6acbffad06d",
+      "state": "open",
+      "title": "Q02 → Q10 · Показания приёмников и баланс энергии через следующий именованный F"
+    },
+    "81": {
+      "base": "research/q10-source-mask",
+      "draft": false,
+      "paths": [
+        "closure/Q10_GATE_RECEIPT.md",
+        "closure/Q10_LORENTZ.md",
+        "closure/Q10_NATIVE_VETO.md",
+        "closure/Q10_Q4_PORT_WRITE.md",
+        "closure/Q10_SEAM_DELIVERY.md",
+        "closure/Q10_SOURCE_MASK.md",
+        "closure/Q10_VETO_ARRIVAL.md",
+        "experiments/EXP-q10-gate-receipt",
+        "experiments/EXP-q10-local-arrival",
+        "experiments/EXP-q10-q4-port-write",
+        "experiments/EXP-q10-seam-delivery",
+        "experiments/EXP-q10-source-mask",
+        "experiments/EXP-q10-veto-arrival",
+        "experiments/EXP-q10-veto-lineage",
+        "results/RUN-20261130-0b09e6ea8156",
+        "results/RUN-20261130-2ac7dcd5a80d",
+        "results/RUN-20261130-38d5764ee168",
+        "results/RUN-20261130-4d33118e7f7d",
+        "results/RUN-20261130-504749fed438",
+        "results/RUN-20261130-5c9af103c211"
+      ],
+      "sha": "a1b550338aa564cd39a1e2bfe00fb8bfa746f157",
+      "state": "open",
+      "title": "Q10 · Исторический допуск R сохраняется после сброса источника и читается на Q₀"
+    },
+    "82": {
+      "base": "research/q10-gate-receipt",
+      "draft": false,
+      "paths": [
+        "closure/Q10_GATE_RECEIPT.md",
+        "closure/Q10_LORENTZ.md",
+        "closure/Q10_NATIVE_VETO.md",
+        "closure/Q10_NATIVE_WRITER.md",
+        "closure/Q10_Q4_PORT_WRITE.md",
+        "closure/Q10_SEAM_DELIVERY.md",
+        "closure/Q10_SOURCE_MASK.md",
+        "closure/Q10_VETO_ARRIVAL.md",
+        "experiments/EXP-q10-gate-receipt",
+        "experiments/EXP-q10-local-arrival",
+        "experiments/EXP-q10-native-writer",
+        "experiments/EXP-q10-q4-port-write",
+        "experiments/EXP-q10-seam-delivery",
+        "experiments/EXP-q10-source-mask",
+        "experiments/EXP-q10-veto-arrival",
+        "experiments/EXP-q10-veto-lineage",
+        "results/RUN-20261130-0b09e6ea8156",
+        "results/RUN-20261130-2ac7dcd5a80d",
+        "results/RUN-20261130-38d5764ee168",
+        "results/RUN-20261130-4d33118e7f7d",
+        "results/RUN-20261130-504749fed438",
+        "results/RUN-20261130-5c9af103c211",
+        "results/RUN-20261130-a84832339d04"
+      ],
+      "sha": "03aa16fcc2728172d5fcc895a223348d95073f4d",
+      "state": "open",
+      "title": "Q10 · Какой бит штатная склейка записывает на соседе R"
+    },
+    "83": {
+      "base": "research/q02-receivers-next-f",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-q02-frame-transport",
+        "experiments/EXP-q02-paired-orientation",
+        "experiments/EXP-q02-port-energy",
+        "experiments/EXP-q02-receiver-rewrite",
+        "experiments/EXP-q02-seam-work",
+        "experiments/EXP-q10-q02-area",
+        "provenance/SRC-R133-PORT-ENERGY",
+        "results/RUN-20261130-0b9b40f0facd",
+        "results/RUN-20261130-0e45d246a59f",
+        "results/RUN-20261130-3ba83b5d8eff",
+        "results/RUN-20261130-502adbb988cd",
+        "results/RUN-20261130-58dcfb09dc2d",
+        "results/RUN-20261130-63c520961be8",
+        "results/RUN-20261130-9d0bedfee5b0",
+        "results/RUN-20261130-db92b853938b",
+        "results/RUN-20261130-e1047a27a01e",
+        "results/RUN-20261130-e6d2f887e7a9",
+        "results/RUN-20261130-e9f9532615c4"
+      ],
+      "sha": "551dc974c35fc785419e173fbdf48f15f2e0afec",
+      "state": "open",
+      "title": "Q02 → Q10 · Измерение работы шва и полный баланс на именованной перестройке"
+    },
+    "84": {
+      "base": "main",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-q09-free-link",
+        "experiments/EXP-q09-gauge-controls",
+        "experiments/EXP-q09-second-free-link",
+        "experiments/EXP-q09-sheet-area",
+        "experiments/EXP-q09-sheet-feedback",
+        "provenance/SRC-R149-Q09-SEAM",
+        "results/RUN-20261130-092a6cecb8a1",
+        "results/RUN-20261130-10249a127795",
+        "results/RUN-20261130-3ac747023138",
+        "results/RUN-20261130-4794f4b1c915",
+        "results/RUN-20261130-6b313e393345",
+        "results/RUN-20261130-7ea668cdf1e0",
+        "results/RUN-20261130-a50914706fc4",
+        "results/RUN-20261130-b0e419b14c72",
+        "results/RUN-20261130-bccadedcc86a",
+        "results/RUN-20261130-e7490111dfa2",
+        "results/RUN-20261130-ecffb648e46c",
+        "results/RUN-20261130-f434756ea796"
+      ],
+      "sha": "d6e64dcdb2cfe3d9e9c16a106df13a3d9b49d1bc",
+      "state": "open",
+      "title": "Q09 → Q10 · материальные петли, площадь и обратное действие на поток"
+    },
+    "85": {
+      "base": "main",
+      "draft": false,
+      "sha": "fc87f187a344667beceab538bd6f8d931e5fe5bb",
+      "state": "merged",
+      "title": "X27 · Как канал освобождает прежнюю метку"
+    },
+    "86": {
+      "base": "main",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-q08-bond-force",
+        "experiments/EXP-q08-bond-release",
+        "experiments/EXP-q08-ehrenfest",
+        "experiments/EXP-q08-wall-material",
+        "provenance/SRC-R150-LAYERS",
+        "results/RUN-20261130-01adf52a5928",
+        "results/RUN-20261130-0e26dd74a6c4",
+        "results/RUN-20261130-12b506366ae7",
+        "results/RUN-20261130-49047d041dbe",
+        "results/RUN-20261130-5e174c7f80fd",
+        "results/RUN-20261130-6bffc094fb85",
+        "results/RUN-20261130-a9c4cc8829c7",
+        "results/RUN-20261130-e95d45d7c963"
+      ],
+      "sha": "470f1487abd2f843028c1dbf1c38caf93e5c9012",
+      "state": "open",
+      "title": "Q08 → Q10 · Локальное число частиц и энергия связей на одной стенке"
+    },
+    "87": {
+      "base": "research/q10-native-writer",
+      "draft": false,
+      "paths": [
+        "closure/Q10_DELAYED_RESET.md",
+        "closure/Q10_GATE_RECEIPT.md",
+        "closure/Q10_LORENTZ.md",
+        "closure/Q10_NATIVE_VETO.md",
+        "closure/Q10_NATIVE_WRITER.md",
+        "closure/Q10_Q4_PORT_WRITE.md",
+        "closure/Q10_SEAM_DELIVERY.md",
+        "closure/Q10_SOURCE_MASK.md",
+        "closure/Q10_VETO_ARRIVAL.md",
+        "experiments/EXP-q10-delayed-reset",
+        "experiments/EXP-q10-gate-receipt",
+        "experiments/EXP-q10-local-arrival",
+        "experiments/EXP-q10-native-writer",
+        "experiments/EXP-q10-q4-port-write",
+        "experiments/EXP-q10-seam-delivery",
+        "experiments/EXP-q10-source-mask",
+        "experiments/EXP-q10-veto-arrival",
+        "experiments/EXP-q10-veto-lineage",
+        "results/RUN-20261130-0b09e6ea8156",
+        "results/RUN-20261130-2ac7dcd5a80d",
+        "results/RUN-20261130-38d5764ee168",
+        "results/RUN-20261130-4d33118e7f7d",
+        "results/RUN-20261130-4f461f196ef1",
+        "results/RUN-20261130-504749fed438",
+        "results/RUN-20261130-5c9af103c211",
+        "results/RUN-20261130-a84832339d04"
+      ],
+      "sha": "40d17ac1b28fbc980c2d78a2d8179dac621c78cb",
+      "state": "open",
+      "title": "Q10 · Задержанный сброс R и 78-шаговый период свободной импульсной пары"
+    },
+    "88": {
+      "base": "research/q02-seam-work-register",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-q02-bounded-seam",
+        "experiments/EXP-q02-frame-transport",
+        "experiments/EXP-q02-paired-orientation",
+        "experiments/EXP-q02-port-energy",
+        "experiments/EXP-q02-receiver-rewrite",
+        "experiments/EXP-q02-seam-work",
+        "experiments/EXP-q10-q02-area",
+        "provenance/SRC-R133-PORT-ENERGY",
+        "results/RUN-20261130-0b9b40f0facd",
+        "results/RUN-20261130-0e45d246a59f",
+        "results/RUN-20261130-1b899ec4aea2",
+        "results/RUN-20261130-3b9db859f79e",
+        "results/RUN-20261130-3ba83b5d8eff",
+        "results/RUN-20261130-502adbb988cd",
+        "results/RUN-20261130-58dcfb09dc2d",
+        "results/RUN-20261130-63c520961be8",
+        "results/RUN-20261130-9d0bedfee5b0",
+        "results/RUN-20261130-db92b853938b",
+        "results/RUN-20261130-e1047a27a01e",
+        "results/RUN-20261130-e6d2f887e7a9",
+        "results/RUN-20261130-e9f9532615c4"
+      ],
+      "sha": "246cbdf7e264871335d5d35b619077e7bd44e84f",
+      "state": "open",
+      "title": "Q02 → Q10 · Массивный накопитель сохраняет фазовый обмен и меняет знак правой дочери"
+    },
+    "89": {
+      "base": "main",
+      "draft": false,
+      "sha": "ec79767464a1528628fdd69fa32051b7093db1c2",
+      "state": "merged",
+      "title": "X27 · Возврат метки после потери приёмника"
+    },
+    "90": {
+      "base": "research/q10-delayed-reset",
+      "draft": false,
+      "paths": [
+        "closure/Q10_DELAYED_RESET.md",
+        "closure/Q10_GATE_RECEIPT.md",
+        "closure/Q10_LEFT_SHIFT.md",
+        "closure/Q10_LORENTZ.md",
+        "closure/Q10_NATIVE_VETO.md",
+        "closure/Q10_NATIVE_WRITER.md",
+        "closure/Q10_Q4_PORT_WRITE.md",
+        "closure/Q10_SEAM_DELIVERY.md",
+        "closure/Q10_SOURCE_MASK.md",
+        "closure/Q10_VETO_ARRIVAL.md",
+        "experiments/EXP-q10-delayed-reset",
+        "experiments/EXP-q10-gate-receipt",
+        "experiments/EXP-q10-left-shift",
+        "experiments/EXP-q10-local-arrival",
+        "experiments/EXP-q10-native-writer",
+        "experiments/EXP-q10-q4-port-write",
+        "experiments/EXP-q10-seam-delivery",
+        "experiments/EXP-q10-source-mask",
+        "experiments/EXP-q10-veto-arrival",
+        "experiments/EXP-q10-veto-lineage",
+        "results/RUN-20261130-0b09e6ea8156",
+        "results/RUN-20261130-2ac7dcd5a80d",
+        "results/RUN-20261130-30de716eb5bc",
+        "results/RUN-20261130-38d5764ee168",
+        "results/RUN-20261130-4d33118e7f7d",
+        "results/RUN-20261130-4f461f196ef1",
+        "results/RUN-20261130-504749fed438",
+        "results/RUN-20261130-5c9af103c211",
+        "results/RUN-20261130-a84832339d04"
+      ],
+      "sha": "565a3c0925689895bdae95f19efa2d28c0c09908",
+      "state": "open",
+      "title": "Q10 · Семь узлов на I₄₅ и период 64 при втором левом вето"
+    },
+    "91": {
+      "base": "research/q02-bounded-seam",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-q02-bounded-seam",
+        "experiments/EXP-q02-frame-transport",
+        "experiments/EXP-q02-free-arrival",
+        "experiments/EXP-q02-paired-orientation",
+        "experiments/EXP-q02-port-energy",
+        "experiments/EXP-q02-receiver-rewrite",
+        "experiments/EXP-q02-seam-work",
+        "experiments/EXP-q10-q02-area",
+        "provenance/SRC-R133-PORT-ENERGY",
+        "results/RUN-20261130-0b9b40f0facd",
+        "results/RUN-20261130-0d86a246252b",
+        "results/RUN-20261130-0e45d246a59f",
+        "results/RUN-20261130-1b899ec4aea2",
+        "results/RUN-20261130-1e59847ff0be",
+        "results/RUN-20261130-3b9db859f79e",
+        "results/RUN-20261130-3ba83b5d8eff",
+        "results/RUN-20261130-502adbb988cd",
+        "results/RUN-20261130-58dcfb09dc2d",
+        "results/RUN-20261130-63c520961be8",
+        "results/RUN-20261130-9d0bedfee5b0",
+        "results/RUN-20261130-db92b853938b",
+        "results/RUN-20261130-e1047a27a01e",
+        "results/RUN-20261130-e6d2f887e7a9",
+        "results/RUN-20261130-e9f9532615c4"
+      ],
+      "sha": "9cb22d37d1868e3d26e079605269da5a0130dfff",
+      "state": "open",
+      "title": "Q02 → Q10 · Общее свободное расписание воспроизводит смену знака правой дочери"
+    },
+    "92": {
+      "base": "main",
+      "draft": false,
+      "sha": "940f522f1b76d363af6adc0d6f0334b689f3ac6b",
+      "state": "merged",
+      "title": "X27 · Потеря приёмника между извлечением и регистрацией пакета"
+    },
+    "93": {
+      "base": "research/q10-left-shift",
+      "draft": false,
+      "paths": [
+        "closure/Q10_DELAYED_RESET.md",
+        "closure/Q10_GATE_RECEIPT.md",
+        "closure/Q10_I6_READ.md",
+        "closure/Q10_LEFT_SHIFT.md",
+        "closure/Q10_LORENTZ.md",
+        "closure/Q10_NATIVE_VETO.md",
+        "closure/Q10_NATIVE_WRITER.md",
+        "closure/Q10_Q4_PORT_WRITE.md",
+        "closure/Q10_SEAM_DELIVERY.md",
+        "closure/Q10_SOURCE_MASK.md",
+        "closure/Q10_VETO_ARRIVAL.md",
+        "experiments/EXP-q10-delayed-reset",
+        "experiments/EXP-q10-gate-receipt",
+        "experiments/EXP-q10-i6-read",
+        "experiments/EXP-q10-left-shift",
+        "experiments/EXP-q10-local-arrival",
+        "experiments/EXP-q10-native-writer",
+        "experiments/EXP-q10-q4-port-write",
+        "experiments/EXP-q10-seam-delivery",
+        "experiments/EXP-q10-source-mask",
+        "experiments/EXP-q10-veto-arrival",
+        "experiments/EXP-q10-veto-lineage",
+        "results/RUN-20261130-0b09e6ea8156",
+        "results/RUN-20261130-2ac7dcd5a80d",
+        "results/RUN-20261130-30de716eb5bc",
+        "results/RUN-20261130-38d5764ee168",
+        "results/RUN-20261130-3daf715bb7e1",
+        "results/RUN-20261130-4d33118e7f7d",
+        "results/RUN-20261130-4f461f196ef1",
+        "results/RUN-20261130-504749fed438",
+        "results/RUN-20261130-5c9af103c211",
+        "results/RUN-20261130-a84832339d04"
+      ],
+      "sha": "350753eb051005d31df3a8207f50d2070bd20c30",
+      "state": "open",
+      "title": "Q10 · Правый контакт I₆ читается исходным левым прибором на Q₆"
+    },
+    "94": {
+      "base": "research/q04-named-momentum-cut",
+      "draft": false,
+      "paths": [
+        "closure/EVENT_CLOCK.md",
+        "experiments/EXP-q04-named-cut",
+        "experiments/EXP-q04-receiver-position",
+        "experiments/EXP-q04-sol-control",
+        "experiments/EXP-q10-sol-axial",
+        "provenance/SRC-SOL-EKG",
+        "results/RUN-20261130-121e3f1a1382",
+        "results/RUN-20261130-6db2ade5ae6a",
+        "results/RUN-20261130-77bd160189bf",
+        "results/RUN-20261130-b16829ba97a5",
+        "results/RUN-20261130-e490ea26a74e"
+      ],
+      "sha": "00b6d0c7cafbd8fb91645b1b6a7dfce750e08b02",
+      "state": "open",
+      "title": "Q04 → Q10. Две позиции поглотителя по отметкам станций"
+    },
+    "95": {
+      "base": "research/q10-i6-read",
+      "draft": false,
+      "paths": [
+        "closure/Q10_DELAYED_RESET.md",
+        "closure/Q10_GATE_RECEIPT.md",
+        "closure/Q10_I6_READ.md",
+        "closure/Q10_LEFT_CLASSES.md",
+        "closure/Q10_LEFT_SHIFT.md",
+        "closure/Q10_LORENTZ.md",
+        "closure/Q10_NATIVE_VETO.md",
+        "closure/Q10_NATIVE_WRITER.md",
+        "closure/Q10_Q4_PORT_WRITE.md",
+        "closure/Q10_SEAM_DELIVERY.md",
+        "closure/Q10_SOURCE_MASK.md",
+        "closure/Q10_VETO_ARRIVAL.md",
+        "experiments/EXP-q10-delayed-reset",
+        "experiments/EXP-q10-gate-receipt",
+        "experiments/EXP-q10-i6-read",
+        "experiments/EXP-q10-left-classes",
+        "experiments/EXP-q10-left-shift",
+        "experiments/EXP-q10-local-arrival",
+        "experiments/EXP-q10-native-writer",
+        "experiments/EXP-q10-q4-port-write",
+        "experiments/EXP-q10-seam-delivery",
+        "experiments/EXP-q10-source-mask",
+        "experiments/EXP-q10-veto-arrival",
+        "experiments/EXP-q10-veto-lineage",
+        "results/RUN-20261130-0b09e6ea8156",
+        "results/RUN-20261130-2ac7dcd5a80d",
+        "results/RUN-20261130-30de716eb5bc",
+        "results/RUN-20261130-339c4a7b446e",
+        "results/RUN-20261130-38d5764ee168",
+        "results/RUN-20261130-3daf715bb7e1",
+        "results/RUN-20261130-4d33118e7f7d",
+        "results/RUN-20261130-4f461f196ef1",
+        "results/RUN-20261130-504749fed438",
+        "results/RUN-20261130-5c9af103c211",
+        "results/RUN-20261130-a84832339d04"
+      ],
+      "sha": "d3fe2779c299ee6ae2f6a4ba490d6a77f788f717",
+      "state": "open",
+      "title": "Q10 · Два класса полных левых историй и точный предел 8/10"
+    },
+    "96": {
+      "base": "main",
+      "draft": false,
+      "sha": "3a4b760735cd0da6e1873af0f4845cee81e8df2d",
+      "state": "merged",
+      "title": "X27 · Когда можно забыть закрытие и снова выдать тот же вход"
+    },
+    "97": {
+      "base": "research/q02-free-arrival-control",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-q02-bounded-seam",
+        "experiments/EXP-q02-frame-transport",
+        "experiments/EXP-q02-free-arrival",
+        "experiments/EXP-q02-marginal-bound",
+        "experiments/EXP-q02-paired-orientation",
+        "experiments/EXP-q02-port-energy",
+        "experiments/EXP-q02-receiver-rewrite",
+        "experiments/EXP-q02-seam-work",
+        "experiments/EXP-q10-q02-area",
+        "provenance/SRC-R133-PORT-ENERGY",
+        "results/RUN-20261130-0b9b40f0facd",
+        "results/RUN-20261130-0d86a246252b",
+        "results/RUN-20261130-0e45d246a59f",
+        "results/RUN-20261130-0fc9688bcb33",
+        "results/RUN-20261130-1a8d98ade4b4",
+        "results/RUN-20261130-1b899ec4aea2",
+        "results/RUN-20261130-1e59847ff0be",
+        "results/RUN-20261130-3b9db859f79e",
+        "results/RUN-20261130-3ba83b5d8eff",
+        "results/RUN-20261130-502adbb988cd",
+        "results/RUN-20261130-58dcfb09dc2d",
+        "results/RUN-20261130-63c520961be8",
+        "results/RUN-20261130-9d0bedfee5b0",
+        "results/RUN-20261130-db92b853938b",
+        "results/RUN-20261130-e1047a27a01e",
+        "results/RUN-20261130-e6d2f887e7a9",
+        "results/RUN-20261130-e9f9532615c4"
+      ],
+      "sha": "ae358b966725e838c1fd1da91d90e4830f779084",
+      "state": "open",
+      "title": "Q02 → Q10 · Распределения входа достаточно для отрицательного знака правой дочери"
+    },
+    "98": {
+      "base": "research/q04-receiver-position",
+      "draft": false,
+      "paths": [
+        "closure/EVENT_CLOCK.md",
+        "experiments/EXP-q04-named-cut",
+        "experiments/EXP-q04-receiver-position",
+        "experiments/EXP-q04-ring-return",
+        "experiments/EXP-q04-sol-control",
+        "experiments/EXP-q10-sol-axial",
+        "provenance/SRC-SOL-EKG",
+        "results/RUN-20261130-121e3f1a1382",
+        "results/RUN-20261130-33019a697f36",
+        "results/RUN-20261130-6db2ade5ae6a",
+        "results/RUN-20261130-77bd160189bf",
+        "results/RUN-20261130-8a1e62763bef",
+        "results/RUN-20261130-b16829ba97a5",
+        "results/RUN-20261130-e490ea26a74e"
+      ],
+      "sha": "8516cab3c3c9f03a81a799704b2a6e48260308dc",
+      "state": "open",
+      "title": "Q04 → Q10. Время оборота на удержанном кольце и два закона длины"
+    },
+    "99": {
+      "base": "main",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-q04-schwarzschild-clock",
+        "experiments/EXP-q04-tidal-clock",
+        "results/RUN-20261201-590e65b5e2d8",
+        "results/RUN-20261201-8c9cf28d3d80",
+        "results/RUN-20261201-98aa09e1db72",
+        "results/RUN-20261201-b3d5ebd92f7e"
+      ],
+      "sha": "155103a0fca350e78410ae1e258a3ef587f897f7",
+      "state": "open",
+      "title": "Q04 → Q10 · Три сферы Шварцшильда, показания часов и проверка конечного продолжения"
+    },
+    "100": {
+      "base": "q04-schwarzschild-probe-clock",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-bh1-two-energy-clock",
+        "experiments/EXP-q04-schwarzschild-clock",
+        "experiments/EXP-q04-tidal-clock",
+        "results/RUN-20261201-175cb2189dac",
+        "results/RUN-20261201-590e65b5e2d8",
+        "results/RUN-20261201-6b654636f2d7",
+        "results/RUN-20261201-8c9cf28d3d80",
+        "results/RUN-20261201-98aa09e1db72",
+        "results/RUN-20261201-b3d5ebd92f7e"
+      ],
+      "sha": "22f31210a7c82ebecb1611c22e63bb76e52239be",
+      "state": "open",
+      "title": "BH1 → Q04 → Q10 · Проверить две энергии одним зондом после одной калибровки"
+    },
+    "101": {
+      "base": "bh1-two-energy-shell-clock",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-bh1-two-energy-clock",
+        "experiments/EXP-q04-named-cut-tail",
+        "experiments/EXP-q04-schwarzschild-clock",
+        "experiments/EXP-q04-tidal-clock",
+        "results/RUN-20261201-175cb2189dac",
+        "results/RUN-20261201-590e65b5e2d8",
+        "results/RUN-20261201-6b654636f2d7",
+        "results/RUN-20261201-820037ddaa5d",
+        "results/RUN-20261201-8c9cf28d3d80",
+        "results/RUN-20261201-98aa09e1db72",
+        "results/RUN-20261201-b3d5ebd92f7e",
+        "results/RUN-20261201-f9b940eca701"
+      ],
+      "sha": "f599aa1fc772e6ce3a2871ae2cd249df0967d056",
+      "state": "open",
+      "title": "Q04 → Q10 · Именованные срезы к предельному адресу и собственное время зонда BH1"
+    },
+    "102": {
+      "base": "q04-named-cut-continuation",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-bh1-common-scalar",
+        "experiments/EXP-bh1-two-energy-clock",
+        "experiments/EXP-q04-named-cut-tail",
+        "experiments/EXP-q04-schwarzschild-clock",
+        "experiments/EXP-q04-tidal-clock",
+        "results/RUN-20261201-175cb2189dac",
+        "results/RUN-20261201-2b67bab562a1",
+        "results/RUN-20261201-590e65b5e2d8",
+        "results/RUN-20261201-65ebd1faa758",
+        "results/RUN-20261201-6b654636f2d7",
+        "results/RUN-20261201-820037ddaa5d",
+        "results/RUN-20261201-8c9cf28d3d80",
+        "results/RUN-20261201-98aa09e1db72",
+        "results/RUN-20261201-b3d5ebd92f7e",
+        "results/RUN-20261201-f9b940eca701"
+      ],
+      "sha": "e46731a3bd82b535fa5a5fd8aef728fa9221441c",
+      "state": "open",
+      "title": "BH1: один приготовленный скалярный пакет на двух ветвях и проверка трёхобъёма R130"
+    },
+    "103": {
+      "base": "bh1-common-scalar-source",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-bh1-common-scalar",
+        "experiments/EXP-bh1-transverse-ranging",
+        "experiments/EXP-bh1-two-energy-clock",
+        "experiments/EXP-q04-named-cut-tail",
+        "experiments/EXP-q04-schwarzschild-clock",
+        "experiments/EXP-q04-tidal-clock",
+        "results/RUN-20261201-175cb2189dac",
+        "results/RUN-20261201-2b67bab562a1",
+        "results/RUN-20261201-590e65b5e2d8",
+        "results/RUN-20261201-65ebd1faa758",
+        "results/RUN-20261201-6b654636f2d7",
+        "results/RUN-20261201-820037ddaa5d",
+        "results/RUN-20261201-8c9cf28d3d80",
+        "results/RUN-20261201-98aa09e1db72",
+        "results/RUN-20261201-a28fa65e2887",
+        "results/RUN-20261201-b3d5ebd92f7e",
+        "results/RUN-20261201-df393200d270",
+        "results/RUN-20261201-f9b940eca701"
+      ],
+      "sha": "7087b870108b355a5458b0b61af27d4e1ddafb29",
+      "state": "open",
+      "title": "BH1: измерить поперечные расстояния на 65 событиях порта a₂"
+    },
+    "104": {
+      "base": "bh1-common-scalar-source",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-bh1-common-scalar",
+        "experiments/EXP-bh1-two-energy-clock",
+        "experiments/EXP-q04-echo-face",
+        "experiments/EXP-q04-named-cut-tail",
+        "experiments/EXP-q04-schwarzschild-clock",
+        "experiments/EXP-q04-shared-face",
+        "experiments/EXP-q04-tidal-clock",
+        "results/RUN-20261201-175cb2189dac",
+        "results/RUN-20261201-1dd696197c24",
+        "results/RUN-20261201-2b67bab562a1",
+        "results/RUN-20261201-590e65b5e2d8",
+        "results/RUN-20261201-5ff522a5bfc2",
+        "results/RUN-20261201-65ebd1faa758",
+        "results/RUN-20261201-6b654636f2d7",
+        "results/RUN-20261201-820037ddaa5d",
+        "results/RUN-20261201-8c9cf28d3d80",
+        "results/RUN-20261201-98aa09e1db72",
+        "results/RUN-20261201-b3d5ebd92f7e",
+        "results/RUN-20261201-dd6fd16a5983",
+        "results/RUN-20261201-ddf0444aac8c",
+        "results/RUN-20261201-f9b940eca701"
+      ],
+      "sha": "830d826587088f0c5f0e25836008524b373ccb10",
+      "state": "open",
+      "title": "Q04 → Q10 · Две ячейки на общей грани и независимый контроль первого прихода"
+    },
+    "105": {
+      "base": "q04-shared-face-register",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-bh1-common-scalar",
+        "experiments/EXP-bh1-two-energy-clock",
+        "experiments/EXP-q04-closed-shell",
+        "experiments/EXP-q04-echo-face",
+        "experiments/EXP-q04-named-cut-tail",
+        "experiments/EXP-q04-schwarzschild-clock",
+        "experiments/EXP-q04-shared-face",
+        "experiments/EXP-q04-tidal-clock",
+        "results/RUN-20261201-175cb2189dac",
+        "results/RUN-20261201-1dd696197c24",
+        "results/RUN-20261201-2b67bab562a1",
+        "results/RUN-20261201-590e65b5e2d8",
+        "results/RUN-20261201-5ff522a5bfc2",
+        "results/RUN-20261201-65ebd1faa758",
+        "results/RUN-20261201-6b654636f2d7",
+        "results/RUN-20261201-820037ddaa5d",
+        "results/RUN-20261201-86d328010d44",
+        "results/RUN-20261201-8c9cf28d3d80",
+        "results/RUN-20261201-98aa09e1db72",
+        "results/RUN-20261201-b3d5ebd92f7e",
+        "results/RUN-20261201-bde533730e6f",
+        "results/RUN-20261201-dd6fd16a5983",
+        "results/RUN-20261201-ddf0444aac8c",
+        "results/RUN-20261201-f9b940eca701"
+      ],
+      "sha": "9c138d03ac0d4e7711346ca1b30d045ec11561ff",
+      "state": "open",
+      "title": "Q04 → Q10 · Замкнутая оболочка, отдельное радиальное эхо и сумма показаний до центра"
+    },
+    "106": {
+      "base": "q04-closed-shell-ruler",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "closure/rotating-information",
+        "experiments/EXP-bh1-common-scalar",
+        "experiments/EXP-bh1-two-energy-clock",
+        "experiments/EXP-q04-closed-shell",
+        "experiments/EXP-q04-echo-face",
+        "experiments/EXP-q04-named-cut-tail",
+        "experiments/EXP-q04-schwarzschild-clock",
+        "experiments/EXP-q04-shared-face",
+        "experiments/EXP-q04-tidal-clock",
+        "results/RUN-20261201-175cb2189dac",
+        "results/RUN-20261201-1dd696197c24",
+        "results/RUN-20261201-2b67bab562a1",
+        "results/RUN-20261201-590e65b5e2d8",
+        "results/RUN-20261201-5ff522a5bfc2",
+        "results/RUN-20261201-65ebd1faa758",
+        "results/RUN-20261201-6b654636f2d7",
+        "results/RUN-20261201-820037ddaa5d",
+        "results/RUN-20261201-86d328010d44",
+        "results/RUN-20261201-8c9cf28d3d80",
+        "results/RUN-20261201-98aa09e1db72",
+        "results/RUN-20261201-b3d5ebd92f7e",
+        "results/RUN-20261201-bde533730e6f",
+        "results/RUN-20261201-dd6fd16a5983",
+        "results/RUN-20261201-ddf0444aac8c",
+        "results/RUN-20261201-f9b940eca701"
+      ],
+      "sha": "51bbede6ac5d7a19dc1b4f03617c1b7a04ad6d61",
+      "state": "open",
+      "title": "BH1 и Q04 · Сохранение информации и собственное время при вращении"
+    },
+    "107": {
+      "base": "research/rotating-information-literature",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "closure/rotating-information",
+        "experiments/EXP-bh1-common-scalar",
+        "experiments/EXP-bh1-two-energy-clock",
+        "experiments/EXP-q04-closed-shell",
+        "experiments/EXP-q04-echo-face",
+        "experiments/EXP-q04-named-cut-tail",
+        "experiments/EXP-q04-port-memory",
+        "experiments/EXP-q04-schwarzschild-clock",
+        "experiments/EXP-q04-shared-face",
+        "experiments/EXP-q04-tidal-clock",
+        "results/RUN-20261201-175cb2189dac",
+        "results/RUN-20261201-1dd696197c24",
+        "results/RUN-20261201-2b67bab562a1",
+        "results/RUN-20261201-590e65b5e2d8",
+        "results/RUN-20261201-5ff522a5bfc2",
+        "results/RUN-20261201-65ebd1faa758",
+        "results/RUN-20261201-6b654636f2d7",
+        "results/RUN-20261201-752f79282d67",
+        "results/RUN-20261201-820037ddaa5d",
+        "results/RUN-20261201-86d328010d44",
+        "results/RUN-20261201-8c9cf28d3d80",
+        "results/RUN-20261201-98aa09e1db72",
+        "results/RUN-20261201-b3d5ebd92f7e",
+        "results/RUN-20261201-bde533730e6f",
+        "results/RUN-20261201-ce993c443b2a",
+        "results/RUN-20261201-dd6fd16a5983",
+        "results/RUN-20261201-ddf0444aac8c",
+        "results/RUN-20261201-f9b940eca701"
+      ],
+      "sha": "d83bec6a4872843fe371c7714386aab9e25e8d3c",
+      "state": "open",
+      "title": "Q04 → Q10 · Две материальные записи, защита первой и границы хранения"
+    },
+    "108": {
+      "base": "main",
+      "draft": false,
+      "paths": [
+        "boundary",
+        "closure/CONFINEMENT.md",
+        "experiments/EXP-q01-q09-links",
+        "provenance/SRC-Q01-Q09-LINKS",
+        "results/RUN-20261201-42fe6b3b4045",
+        "results/RUN-20261201-828d65e2ceca"
+      ],
+      "sha": "e1d2c297daa013501a458d69f038eac315351f47",
+      "state": "open",
+      "title": "Q01–Q09 · Внутренние связи, 36 пар и четыре воспроизводимых расчёта"
+    },
+    "109": {
+      "base": "research/q04-two-cell-records",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "closure/rotating-information",
+        "experiments/EXP-bh1-common-scalar",
+        "experiments/EXP-bh1-two-energy-clock",
+        "experiments/EXP-q04-closed-shell",
+        "experiments/EXP-q04-echo-face",
+        "experiments/EXP-q04-named-cut-tail",
+        "experiments/EXP-q04-port-memory",
+        "experiments/EXP-q04-probe-routing",
+        "experiments/EXP-q04-schwarzschild-clock",
+        "experiments/EXP-q04-shared-face",
+        "experiments/EXP-q04-tidal-clock",
+        "results/RUN-20261201-175cb2189dac",
+        "results/RUN-20261201-1dd696197c24",
+        "results/RUN-20261201-2b67bab562a1",
+        "results/RUN-20261201-590e65b5e2d8",
+        "results/RUN-20261201-5ff522a5bfc2",
+        "results/RUN-20261201-65ebd1faa758",
+        "results/RUN-20261201-6b654636f2d7",
+        "results/RUN-20261201-752f79282d67",
+        "results/RUN-20261201-820037ddaa5d",
+        "results/RUN-20261201-86d328010d44",
+        "results/RUN-20261201-8c9cf28d3d80",
+        "results/RUN-20261201-98aa09e1db72",
+        "results/RUN-20261201-b3d5ebd92f7e",
+        "results/RUN-20261201-bde533730e6f",
+        "results/RUN-20261201-ce993c443b2a",
+        "results/RUN-20261201-d5ff680f7e1f",
+        "results/RUN-20261201-dd6fd16a5983",
+        "results/RUN-20261201-ddf0444aac8c",
+        "results/RUN-20261201-f9b940eca701",
+        "results/RUN-20261201-ff57485b4fe4"
+      ],
+      "sha": "ac81888dea997e50c78bf454067f51587fc932d1",
+      "state": "open",
+      "title": "Q04 · Два контакта, материальный адрес шва и полные журналы шести этапов"
+    },
+    "110": {
+      "base": "research/q04-two-contact-routing",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "closure/rotating-information",
+        "experiments/EXP-bh1-common-scalar",
+        "experiments/EXP-bh1-two-energy-clock",
+        "experiments/EXP-q04-closed-shell",
+        "experiments/EXP-q04-echo-face",
+        "experiments/EXP-q04-named-cut-tail",
+        "experiments/EXP-q04-port-memory",
+        "experiments/EXP-q04-probe-routing",
+        "experiments/EXP-q04-schwarzschild-clock",
+        "experiments/EXP-q04-shared-face",
+        "experiments/EXP-q04-six-port-readout",
+        "experiments/EXP-q04-tidal-clock",
+        "results/RUN-20261201-175cb2189dac",
+        "results/RUN-20261201-1dd696197c24",
+        "results/RUN-20261201-2b67bab562a1",
+        "results/RUN-20261201-432b4d08b3cd",
+        "results/RUN-20261201-590e65b5e2d8",
+        "results/RUN-20261201-5ff522a5bfc2",
+        "results/RUN-20261201-65ebd1faa758",
+        "results/RUN-20261201-6b654636f2d7",
+        "results/RUN-20261201-752f79282d67",
+        "results/RUN-20261201-820037ddaa5d",
+        "results/RUN-20261201-86d328010d44",
+        "results/RUN-20261201-8c9cf28d3d80",
+        "results/RUN-20261201-98aa09e1db72",
+        "results/RUN-20261201-b3d5ebd92f7e",
+        "results/RUN-20261201-b7d752b8d3fb",
+        "results/RUN-20261201-bde533730e6f",
+        "results/RUN-20261201-ce993c443b2a",
+        "results/RUN-20261201-d5ff680f7e1f",
+        "results/RUN-20261201-dd6fd16a5983",
+        "results/RUN-20261201-ddf0444aac8c",
+        "results/RUN-20261201-f9b940eca701",
+        "results/RUN-20261201-ff57485b4fe4"
+      ],
+      "sha": "0d72dfc1e1f6f45608e69466e17e55c37299fbef",
+      "state": "open",
+      "title": "Q04 → Q10 · Шесть материальных записей и выпуск груза по b₁"
+    },
+    "111": {
+      "base": "bh1-transverse-event-ranging",
+      "draft": false,
+      "paths": [
+        "closure/inputs",
+        "experiments/EXP-bh1-common-scalar",
+        "experiments/EXP-bh1-material-transfer",
+        "experiments/EXP-bh1-transverse-ranging",
+        "experiments/EXP-bh1-two-energy-clock",
+        "experiments/EXP-q04-named-cut-tail",
+        "experiments/EXP-q04-schwarzschild-clock",
+        "experiments/EXP-q04-tidal-clock",
+        "results/RUN-20261201-175cb2189dac",
+        "results/RUN-20261201-2b67bab562a1",
+        "results/RUN-20261201-590e65b5e2d8",
+        "results/RUN-20261201-65ebd1faa758",
+        "results/RUN-20261201-6b654636f2d7",
+        "results/RUN-20261201-80ba822ee304",
+        "results/RUN-20261201-820037ddaa5d",
+        "results/RUN-20261201-8c9cf28d3d80",
+        "results/RUN-20261201-98aa09e1db72",
+        "results/RUN-20261201-a28fa65e2887",
+        "results/RUN-20261201-b3d5ebd92f7e",
+        "results/RUN-20261201-c96d272d480e",
+        "results/RUN-20261201-df393200d270",
+        "results/RUN-20261201-f9b940eca701"
+      ],
+      "sha": "3380569de1b76955c6219b0aaf9f88392a60df67",
+      "state": "open",
+      "title": "BH1 → Q04 → Q10 · Перенос исходного a₂, продольный контроль и полная серия опытов"
+    },
+    "112": {
+      "base": "main",
+      "draft": true,
+      "paths": [
+        "donor_readmes"
+      ],
+      "sha": "177035bdaceeea0b3bc92e1369ec33f40c94b51e",
+      "state": "open",
+      "title": "Donor source corpus and physical transfer analysis (9+1)"
+    },
+    "113": {
+      "base": "main",
+      "draft": false,
+      "paths": [
+        "05_MATTER.md"
+      ],
+      "sha": "cf0adc8ba9b0e4e7fff27c01ea81a8b592f290f5",
+      "state": "open",
+      "title": "M block: complete README-only donor collection"
+    },
+    "114": {
+      "base": "main",
+      "draft": false,
+      "paths": [],
+      "sha": "a86b6a773986a75a09eb6fbaee8b3ebdad02dad0",
+      "state": "open",
+      "title": "Bump numpy from 2.3.5 to 2.5.5"
+    },
+    "115": {
+      "base": "main",
+      "draft": false,
+      "sha": "495af8336def45770dd63be18b0b7c4cfc185fe0",
+      "state": "merged",
+      "title": "Документировать пион-фотонную постановку шва (3) и переписку лабораторий"
+    },
+    "116": {
+      "base": "main",
+      "draft": true,
+      "paths": [
+        "research/baker_width_tail_audit_20261202"
+      ],
+      "sha": "e53b5e324b602359fd89b8f77d6fbbd2ae545b27",
+      "state": "open",
+      "title": "Baker: audit the full-width endpoint hypothesis and record variable report"
+    },
+    "117": {
+      "base": "main",
+      "draft": false,
+      "sha": "e6b6ef198cca5729a5aeae5d8c092daea9f7809f",
+      "state": "merged",
+      "title": "Граничные каналы: схема, данные и счётная проверка"
+    },
+    "118": {
+      "base": "main",
+      "draft": false,
+      "paths": [
+        "closure/donors.md",
+        "closure/qcd_de"
+      ],
+      "sha": "9f063e5b148cce8743effba3d621be155482278a",
+      "state": "open",
+      "title": "QCD-DE: внешний приём доноров, интерфейсы ToV и постановка моста"
+    },
+    "119": {
+      "base": "main",
+      "draft": false,
+      "sha": "da29a848bf5e4adffe4ea3a87de74805ec7c9291",
+      "state": "merged",
+      "title": "Intake SRC-VACUUM-2: preserve source bytes and map allocation"
+    },
+    "120": {
+      "base": "intake/SRC-VACUUM-2",
+      "draft": false,
+      "paths": [
+        "provenance/SRC-BT"
+      ],
+      "sha": "7e39953055763a2aebe829d83eabb9e614db9f3a",
+      "state": "open",
+      "title": "Intake SRC-BT: preserve source bytes, no claims"
+    },
+    "121": {
+      "base": "intake/SRC-BT",
+      "draft": false,
+      "paths": [
+        "provenance/SRC-BT",
+        "provenance/SRC-PADIC-STRINGS"
+      ],
+      "sha": "f0d0f7c7d3f04764295705122c984d6dc03c0482",
+      "state": "open",
+      "title": "Intake SRC-PADIC-STRINGS: preserve source bytes, no claims"
+    },
+    "122": {
+      "base": "intake/SRC-PADIC-STRINGS",
+      "draft": false,
+      "paths": [
+        "provenance/SRC-BT",
+        "provenance/SRC-PADIC-STRINGS",
+        "research/TV122"
+      ],
+      "sha": "40e2c377e5bd975f74c9019ddfdbda8cb5e6e3c0",
+      "state": "open",
+      "title": "ToV#122: p-adic spectral bridge programme and donor map"
+    },
+    "123": {
+      "base": "intake/SRC-VACUUM-2",
+      "draft": true,
+      "paths": [
+        "research/SCALAR_VACUUM_FANO_20261205"
+      ],
+      "sha": "2e8aa377ed8bb73e38da88f60e1987d29e48ca02",
+      "state": "open",
+      "title": "Scalar vacuum → hadronic resonance phenomenology: research bridge and falsification contract"
+    },
+    "124": {
+      "base": "main",
+      "draft": true,
+      "paths": [
+        "closure/MULTING_KINEMATIC_CLOSURE.md",
+        "provenance/SRC-MULTING-AUDIT",
+        "provenance/SRC-MULTING-CODE"
+      ],
+      "sha": "19c763509ada7ef292db15a3d897e0ccf6fca9cc",
+      "state": "open",
+      "title": "C7 → C8 · MULTING: force-to-H(z) kinematic closure audit"
+    },
+    "125": {
+      "base": "main",
+      "draft": false,
+      "sha": "9680d24f942dc6a12d944592dda4f29870eda5df",
+      "state": "merged",
+      "title": "MFPT / projection closure: four-site Lindblad audit and cross-domain contract"
+    },
+    "126": {
+      "base": "main",
+      "draft": false,
+      "sha": "ead547db4bce994ee2d885fd466f9a9209c687a3",
+      "state": "merged",
+      "title": "H-MIRROR: карточка Mirror Twin Higgs и включение class_twin в реестр доноров"
+    },
+    "127": {
+      "base": "main",
+      "draft": false,
+      "paths": [
+        "closure/MIRROR_TWIN_HIGGS.md",
+        "research/mirror-twin-decay"
+      ],
+      "sha": "76004d2051a7e1e2b5c1fdb0432846e7b97554b1",
+      "state": "open",
+      "title": "H-MIRROR: перенос возмущений через распад при согласованной конечной кривизне"
+    },
+    "128": {
+      "base": "main",
+      "draft": false,
+      "paths": [
+        "experiments/EXP-q10-beal-recoil"
+      ],
+      "sha": "dbc9a431dd698c0f9db52169739b6277eb99fce3",
+      "state": "open",
+      "title": "Q10 · Контакт Арриги с отдачей, степенной отбор Била и импульс излучения"
+    },
+    "129": {
+      "base": "main",
+      "draft": false,
+      "sha": "fc055409d27fe1f763309969da52a471ded033ec",
+      "state": "merged",
+      "title": "Автоматическая регистрация работ на GitHub и восстановление пропусков"
+    },
+    "130": {
+      "base": "main",
+      "draft": false,
+      "paths": [],
+      "sha": "696b2ff4b827a188a3836ebe43f4ed4da5080077",
+      "state": "open",
+      "title": "Bump scipy from 1.17.0 to 1.18.1"
+    },
+    "131": {
+      "base": "main",
+      "draft": false,
+      "paths": [],
+      "sha": "742179ffaf67ae6966d4d6c3729ffe1a620ff543",
+      "state": "open",
+      "title": "Bump rpds-py from 2026.9.1 to 2026.12.2"
+    },
+    "132": {
+      "base": "main",
+      "draft": false,
+      "paths": [],
+      "sha": "5ffa6adf040e32d619d2af1555d7071d53306d16",
+      "state": "open",
+      "title": "Bump numpy from 2.3.5 to 2.6.0"
+    }
+  },
+  "repository": "IgorSabirov/ToV"
+}
