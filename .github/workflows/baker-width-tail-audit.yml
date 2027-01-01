@@ -1,0 +1,31 @@
+name: Baker width-tail audit
+on:
+  push:
+    paths:
+      - "research/baker_width_tail_audit_20261202/**"
+      - ".github/workflows/baker-width-tail-audit.yml"
+  pull_request:
+    paths:
+      - "research/baker_width_tail_audit_20261202/**"
+      - ".github/workflows/baker-width-tail-audit.yml"
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recompute variable report
+        run: |
+          cd research/baker_width_tail_audit_20261202
+          python3 analyze_baker_width_tail.py --output analysis.json
+      - name: Run regression tests
+        run: |
+          cd research/baker_width_tail_audit_20261202
+          python3 -m unittest -v test_analyze_baker_width_tail.py
+      - name: Upload analysis JSON
+        uses: actions/upload-artifact@v4
+        with:
+          name: baker-width-tail-analysis
+          path: research/baker_width_tail_audit_20261202/analysis.json

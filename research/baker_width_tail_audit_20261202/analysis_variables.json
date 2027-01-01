@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "title": "Baker full-field width tail and endpoint audit",
+  "generated_for_commit": "new PR branch based on main",
+  "source_article": "arXiv:2409.20168v1; EPJ C 85, 29 (2025)",
+  "variables": {
+    "beta": 6.3942,
+    "lattice_spacing_a_fm": 0.15203,
+    "source_separation_d_fm": 0.912182,
+    "midplane_xl_fm": 0.456091,
+    "scaling_profile_grace_set": "G0.S0",
+    "full_integral_grace_set": "G0.S2",
+    "np_integral_grace_set": "G0.S0",
+    "measured_outer_radius_fm": 2.128424,
+    "next_lattice_radius_fm": 2.280454,
+    "candidate_boundary_field_GeV2": 0,
+    "transverse_spacing_fm": 0.15203,
+    "measure": "2*pi*r*dr",
+    "width_formula": "sqrt(I2/I0)",
+    "I0_definition": "2*pi*integral[r*E(r)]dr; signed field",
+    "I2_definition": "2*pi*integral[r^3*E(r)]dr; signed field",
+    "sigma_definition": "sqrt(0.5*integral[E(r)^2 d^2x]/(hbar*c)^2)"
+  },
+  "target_full": {
+    "author_integrated": {
+      "width_fm": 0.158464,
+      "width_error_fm": 0.05371,
+      "sqrt_sigma_eff_GeV": 0.464997,
+      "sqrt_sigma_eff_error_GeV": 0.000124
+    },
+    "integrate_to_last_stored_node": {
+      "n_radial_nodes": 15,
+      "r_max_fm": 2.128424,
+      "I0": 0.13160555748148564,
+      "I2": 0.007601303696091234,
+      "width_fm": 0.2403294140296118,
+      "width_diagonal_error_fm": 0.06327481605501113,
+      "sqrt_sigma_eff_GeV": 0.4649849453559453,
+      "sqrt_sigma_diagonal_error_GeV": 0.0006498540049154942
+    },
+    "append_next_zero_node_hypothesis": {
+      "n_radial_nodes": 16,
+      "r_max_fm": 2.280454,
+      "appended_field_GeV2": 0,
+      "I0": 0.13071103497100797,
+      "I2": 0.003548947905961523,
+      "width_fm": 0.1647758973913812,
+      "width_diagonal_error_fm": 0.10508255220244363,
+      "sqrt_sigma_eff_GeV": 0.4649958138239982,
+      "sqrt_sigma_diagonal_error_GeV": 0.0006499313592759486,
+      "absolute_width_residual_from_author_fm": 0.006311897391381216
+    }
+  },
+  "target_np_control": {
+    "author_integrated": {
+      "width_fm": 0.564672,
+      "width_error_fm": 0.143845,
+      "sqrt_sigma_eff_GeV": 0.354552,
+      "sqrt_sigma_eff_error_GeV": 0.000319
+    },
+    "integrate_to_last_stored_node": {
+      "I0": 0.11419359290033072,
+      "I2": 0.037753455231820936,
+      "width_fm": 0.5749862823162002,
+      "width_diagonal_error_fm": 0.044580548820239305,
+      "sqrt_sigma_eff_GeV": 0.3545516318742643,
+      "sqrt_sigma_diagonal_error_GeV": 0.001919482353629267
+    },
+    "append_next_zero_node_hypothesis": {
+      "I0": 0.11398413604985984,
+      "I2": 0.036804576169700086,
+      "width_fm": 0.5682359476712935,
+      "width_diagonal_error_fm": 0.0501247567426434,
+      "sqrt_sigma_eff_GeV": 0.35455241339215315,
+      "sqrt_sigma_diagonal_error_GeV": 0.0019194843977205697
+    }
+  },
+  "five_profile_controls": {
+    "full": [
+      {
+        "set": "G0.S0",
+        "d_fm": 0.912182,
+        "author_width": 0.158464,
+        "last_node": 0.240329414,
+        "next_zero": 0.1647758974
+      },
+      {
+        "set": "G0.S1",
+        "d_fm": 0.886605,
+        "author_width": 0.321108,
+        "last_node": 0.338816211,
+        "next_zero": 0.3288638588
+      },
+      {
+        "set": "G0.S2",
+        "d_fm": 0.854799,
+        "author_width": 0.54767,
+        "last_node": 0.569745986,
+        "next_zero": 0.5853012241
+      },
+      {
+        "set": "G0.S3",
+        "d_fm": 0.959801,
+        "author_width": 0.502093,
+        "last_node": 0.5686342613,
+        "next_zero": 0.5937669188
+      },
+      {
+        "set": "G0.S4",
+        "d_fm": 0.949777,
+        "author_width": 0.494548,
+        "last_node": 0.4638239276,
+        "next_zero": 0.4734399786
+      }
+    ],
+    "np": [
+      {
+        "set": "G0.S0",
+        "d_fm": 0.912182,
+        "author_width": 0.564672,
+        "last_node": 0.5749862823,
+        "next_zero": 0.5682359477
+      },
+      {
+        "set": "G0.S1",
+        "d_fm": 0.886605,
+        "author_width": 0.739608,
+        "last_node": 0.6796973952,
+        "next_zero": 0.6926543961
+      },
+      {
+        "set": "G0.S2",
+        "d_fm": 0.854799,
+        "author_width": 0.712877,
+        "last_node": 0.6596061172,
+        "next_zero": 0.675540281
+      },
+      {
+        "set": "G0.S3",
+        "d_fm": 0.959801,
+        "author_width": 0.614954,
+        "last_node": 0.6693646541,
+        "next_zero": 0.6807753052
+      },
+      {
+        "set": "G0.S4",
+        "d_fm": 0.949777,
+        "author_width": 0.526818,
+        "last_node": 0.4894149928,
+        "next_zero": 0.4997516804
+      }
+    ]
+  },
+  "full_3d_table": {
+    "grid_shape_xl_by_xt": [
+      7,
+      29
+    ],
+    "rows": 203,
+    "interpolated_midplane_xl_fm": 0.456091,
+    "interpolation_bracket_xl_fm": [
+      0.380076,
+      0.532106
+    ],
+    "cylindrical_width_fm": 0.3412029862068871,
+    "sqrt_half_I2_GeV": 0.5816849564950513,
+    "core_scale_factor_tested": 1.25,
+    "max_abs_relative_core_residual": 0.0015942721733281928,
+    "interpretation": "central core matches 1.25 times the scaling midplane; constant factor changes sqrt sigma but cancels in width"
+  },
+  "np_grid_7x29": {
+    "status": "NOT_FOUND_IN_ARXIV_ANCILLARY_INDEX",
+    "available": "five 1-D midplane NP scaling profiles, each with 29 signed transverse coordinates",
+    "not_available": "seven longitudinal NP slices at d=6a=0.912182 fm",
+    "other_np_surface": "ENP_1064_0532.agr: beta=6.3942, d=7a=1.064 fm, x_l=0.532 fm",
+    "exact_curl_reconstruction_requires": "transverse E_y on the corresponding grid plus boundary prescription"
+  },
+  "candidate_typo": {
+    "interpretation": "possible omitted next radial boundary node / off-by-one endpoint",
+    "status": "HYPOTHESIS_NOT_VERIFIED",
+    "author_source_typo_confirmed": false,
+    "reasoning": "the published author value is present in the author's Grace output; next-node E=0 is a sensitivity scenario that approaches it at the target, but does not improve the five full-field cases uniformly"
+  },
+  "covariance_and_inference": {
+    "uncertainty_model": "diagonal pointwise ERR propagation after +/- folding",
+    "cross_coordinate_covariance": "not available",
+    "cross_ensemble_covariance": "not available",
+    "independent_error_significance_claimed": false
+  },
+  "source_hashes": {
+    "Ex_FULL_d0.9fm_scaling_normfact.agr": {
+      "sha256": "90faabfc5a243e840d7e3349488f0c814ed225b9c3aa9cb965bfd28457223d6a",
+      "git_blob_sha1": "6b937f146326b4fffc9e9b7257d46d9e8afb81b3"
+    },
+    "Ex_NP_d0.9fm_scaling_normfact.agr": {
+      "sha256": "68e4e9e879910ad339c73c4f4ce2e97af3786f1f7fb2820a055d28a5202e539e",
+      "git_blob_sha1": "a1466b0701ddbf167363290372f5753ffd636d89"
+    },
+    "width_from_integral.agr": {
+      "sha256": "eb6cde15b32f2454c8a7dafdfd6f7f2cc9613c6fe81d3c51a1bab2cf7414ffc3",
+      "git_blob_sha1": "307763597ae28b365330afd459782b51d1f11aef"
+    },
+    "sqrtstring_from_integral.agr": {
+      "original_sha256": "b9c775a7b754e7ff1d0ba8aeaebfea22a923a61304ad3f861e900ab4c2dd8ee6",
+      "original_git_blob_sha1": "fc8e3211b7c0369fedd772d4232879ffa3cbee47",
+      "branch_copy_git_blob_sha1": "668d41a18948241ba2d6ad0914b3a21627681500",
+      "note": "UTF-8-normalized copy; G0.S0 and G0.S2 numeric triplets compared row-by-row and unchanged"
+    },
+    "EX_FULL-3d.dat": {
+      "sha256": "9a9951ddfee7cfd921f8b51a628698d0fa63163377cd8587b031aae2ab0ed87f",
+      "git_blob_sha1": "e7b6c49e9f5ad22b41d4f13211bf9e607329a7fa"
+    }
+  },
+  "no_tov_scientific_result": true
+}
